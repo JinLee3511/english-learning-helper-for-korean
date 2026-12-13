@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "abstemious",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "절제하는",
+  "meaning_en": "Not indulging in food or drink.",
+  "examples": [
+   {
+    "en": "He leads an <b>abstemious</b> life.",
+    "ko": "그는 절제된 삶을 산다."
+   }
+  ],
+  "note": "abstain(삼가다)과 관련돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "acrid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "매캐한, 신랄한",
+  "meaning_en": "Sharp and bitter in smell or taste.",
+  "examples": [
+   {
+    "en": "<b>Acrid</b> smoke filled the room.",
+    "ko": "매캐한 연기가 방을 채웠다."
+   }
+  ],
+  "note": "화재 기사에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "admonition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "훈계, 경고",
+  "meaning_en": "A firm warning.",
+  "examples": [
+   {
+    "en": "She ignored her mother's <b>admonition</b>.",
+    "ko": "그녀는 엄마의 훈계를 무시했다."
+   }
+  ],
+  "note": "admonish는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "aggrandize",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "과대 포장하다, 강화하다",
+  "meaning_en": "To make seem greater.",
+  "examples": [
+   {
+    "en": "He <b>aggrandized</b> his role in the project.",
+    "ko": "그는 프로젝트에서 자기 역할을 부풀렸다."
+   }
+  ],
+  "note": "self-aggrandizing은 자화자찬하는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "amalgamate",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "합병하다",
+  "meaning_en": "To combine into one.",
+  "examples": [
+   {
+    "en": "The two schools <b>amalgamated</b> last year.",
+    "ko": "두 학교가 작년에 통합됐다."
+   }
+  ],
+  "note": "merge의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "apocalyptic",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "종말론적인",
+  "meaning_en": "Predicting disaster or the end of the world.",
+  "examples": [
+   {
+    "en": "The scene after the storm looked <b>apocalyptic</b>.",
+    "ko": "폭풍이 지나간 뒤 풍경은 종말 같았다."
+   }
+  ],
+  "note": "apocalypse는 종말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "astound",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "크게 놀라게 하다",
+  "meaning_en": "To shock with wonder.",
+  "examples": [
+   {
+    "en": "Her talent <b>astounded</b> the judges.",
+    "ko": "그녀의 재능이 심사위원들을 크게 놀라게 했다."
+   }
+  ],
+  "note": "astounding은 놀라운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "awry",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "빗나가, 엉망으로",
+  "meaning_en": "Away from the planned course.",
+  "examples": [
+   {
+    "en": "The plan went <b>awry</b>.",
+    "ko": "계획이 틀어졌다."
+   }
+  ],
+  "note": "go awry로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bastion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보루, 요새",
+  "meaning_en": "A stronghold of a belief or activity.",
+  "examples": [
+   {
+    "en": "The town is a <b>bastion</b> of tradition.",
+    "ko": "그 마을은 전통의 보루다."
+   }
+  ],
+  "note": "비유적으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "behemoth",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "거대 기업, 거대한 것",
+  "meaning_en": "Something enormous.",
+  "examples": [
+   {
+    "en": "The tech <b>behemoth</b> bought another startup.",
+    "ko": "그 거대 기술 기업이 또 스타트업을 인수했다."
+   }
+  ],
+  "note": "giant와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bellwether",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선행 지표, 선도자",
+  "meaning_en": "Something that indicates trends.",
+  "examples": [
+   {
+    "en": "This state is a political <b>bellwether</b>.",
+    "ko": "이 주는 정치 풍향계다."
+   }
+  ],
+  "note": "원래 방울 단 우두머리 양이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bewilder",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "어리둥절하게 하다",
+  "meaning_en": "To confuse greatly.",
+  "examples": [
+   {
+    "en": "The new rules <b>bewildered</b> everyone.",
+    "ko": "새 규칙에 모두가 어리둥절했다."
+   }
+  ],
+  "note": "bewildered는 당황한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bigot",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "편견이 심한 사람",
+  "meaning_en": "An intolerant, prejudiced person.",
+  "examples": [
+   {
+    "en": "Don't listen to that <b>bigot</b>.",
+    "ko": "저 편협한 사람 말은 듣지 마."
+   }
+  ],
+  "note": "bigotry는 편협함이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blasphemy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신성 모독",
+  "meaning_en": "Disrespect toward God or sacred things.",
+  "examples": [
+   {
+    "en": "Some called the painting <b>blasphemy</b>.",
+    "ko": "일부는 그 그림을 신성 모독이라 불렀다."
+   }
+  ],
+  "note": "농담으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "병충해, 골칫거리",
+  "meaning_en": "Something that spoils or damages.",
+  "examples": [
+   {
+    "en": "Graffiti is a <b>blight</b> on the neighborhood.",
+    "ko": "낙서는 동네의 골칫거리다."
+   }
+  ],
+  "note": "urban blight는 도시 황폐화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bluster",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "고함치며 허세 부리다",
+  "meaning_en": "To talk loudly with empty threats.",
+  "examples": [
+   {
+    "en": "He <b>blustered</b> but did nothing.",
+    "ko": "그는 큰소리만 치고 아무것도 안 했다."
+   }
+  ],
+  "note": "blustery는 바람이 세찬이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "boisterous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "떠들썩한",
+  "meaning_en": "Noisy and energetic.",
+  "examples": [
+   {
+    "en": "The <b>boisterous</b> crowd cheered all night.",
+    "ko": "떠들썩한 군중이 밤새 환호했다."
+   }
+  ],
+  "note": "rowdy와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bourgeois",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "부르주아의, 속물적인",
+  "meaning_en": "Middle-class, materialistic.",
+  "examples": [
+   {
+    "en": "He mocks his parents' <b>bourgeois</b> values.",
+    "ko": "그는 부모의 중산층 가치관을 비웃는다."
+   }
+  ],
+  "note": "프랑스어 발음 부어즈와예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brash",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "자신만만하고 무례한",
+  "meaning_en": "Self-assertive in a rude way.",
+  "examples": [
+   {
+    "en": "The <b>brash</b> young CEO made enemies.",
+    "ko": "거침없는 젊은 CEO는 적을 만들었다."
+   }
+  ],
+  "note": "cocky와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bravado",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "허세",
+  "meaning_en": "A show of boldness to impress.",
+  "examples": [
+   {
+    "en": "His <b>bravado</b> hid his fear.",
+    "ko": "그의 허세는 두려움을 감췄다."
+   }
+  ],
+  "note": "bravery(용기)와 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brusque",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "퉁명스러운",
+  "meaning_en": "Abrupt and curt.",
+  "examples": [
+   {
+    "en": "Her <b>brusque</b> reply surprised me.",
+    "ko": "그녀의 퉁명스러운 대답에 놀랐다."
+   }
+  ],
+  "note": "curt와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cacophony",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "불협화음, 소음",
+  "meaning_en": "Harsh mix of sounds.",
+  "examples": [
+   {
+    "en": "A <b>cacophony</b> of car horns filled the street.",
+    "ko": "자동차 경적 소리가 거리를 가득 메웠다."
+   }
+  ],
+  "note": "symphony의 반대 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cadence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "억양, 리듬",
+  "meaning_en": "Rhythm of speech or music.",
+  "examples": [
+   {
+    "en": "I love the <b>cadence</b> of her voice.",
+    "ko": "그녀 목소리의 리듬감이 좋다."
+   }
+  ],
+  "note": "달리기 케이던스도 같은 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "camaraderie",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "동지애",
+  "meaning_en": "Friendship among a group.",
+  "examples": [
+   {
+    "en": "There's great <b>camaraderie</b> on the team.",
+    "ko": "팀원 간의 동지애가 대단하다."
+   }
+  ],
+  "note": "comrade와 관련돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cantankerous",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "심술궂은",
+  "meaning_en": "Bad-tempered and argumentative.",
+  "examples": [
+   {
+    "en": "The <b>cantankerous</b> old man yelled at kids.",
+    "ko": "심술궂은 노인이 아이들에게 소리쳤다."
+   }
+  ],
+  "note": "grumpy보다 강해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carnage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대학살, 참상",
+  "meaning_en": "Mass killing or destruction.",
+  "examples": [
+   {
+    "en": "The crash left a scene of <b>carnage</b>.",
+    "ko": "그 충돌 사고 현장은 참혹했다."
+   }
+  ],
+  "note": "뉴스 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "catharsis",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "카타르시스",
+  "meaning_en": "Release of strong emotions.",
+  "examples": [
+   {
+    "en": "Crying can be a form of <b>catharsis</b>.",
+    "ko": "우는 것도 일종의 카타르시스다."
+   }
+  ],
+  "note": "cathartic은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cavalier",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "무신경한, 경솔한",
+  "meaning_en": "Showing careless disregard.",
+  "examples": [
+   {
+    "en": "He's <b>cavalier</b> about deadlines.",
+    "ko": "그는 마감에 무신경하다."
+   }
+  ],
+  "note": "명사로 기사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chauvinist",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "(남성) 우월주의자",
+  "meaning_en": "Someone believing their group is superior.",
+  "examples": [
+   {
+    "en": "Her boss is a male <b>chauvinist</b>.",
+    "ko": "그녀의 상사는 남성 우월주의자다."
+   }
+  ],
+  "note": "chauvinism은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chicanery",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "속임수",
+  "meaning_en": "Trickery to deceive.",
+  "examples": [
+   {
+    "en": "The election was full of <b>chicanery</b>.",
+    "ko": "그 선거는 속임수투성이였다."
+   }
+  ],
+  "note": "trickery의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "circumvent",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "피해 가다, 회피하다",
+  "meaning_en": "To find a way around.",
+  "examples": [
+   {
+    "en": "They <b>circumvented</b> the rules.",
+    "ko": "그들은 규칙을 교묘히 피해 갔다."
+   }
+  ],
+  "note": "get around와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clemency",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "관용, 사면",
+  "meaning_en": "Mercy in punishment.",
+  "examples": [
+   {
+    "en": "The governor granted him <b>clemency</b>.",
+    "ko": "주지사가 그에게 사면을 베풀었다."
+   }
+  ],
+  "note": "법률 뉴스에 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coerce",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "강요하다",
+  "meaning_en": "To force by threats.",
+  "examples": [
+   {
+    "en": "He was <b>coerced</b> into signing.",
+    "ko": "그는 강압에 의해 서명했다."
+   }
+  ],
+  "note": "coercion은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cohesive",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "결속력 있는",
+  "meaning_en": "Forming a united whole.",
+  "examples": [
+   {
+    "en": "They're a <b>cohesive</b> team.",
+    "ko": "그들은 결속력이 강한 팀이다."
+   }
+  ],
+  "note": "cohesion은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "collusion",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공모, 결탁",
+  "meaning_en": "Secret cooperation to cheat.",
+  "examples": [
+   {
+    "en": "They were accused of <b>collusion</b>.",
+    "ko": "그들은 담합 혐의를 받았다."
+   }
+  ],
+  "note": "collude는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "colloquial",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "구어체의",
+  "meaning_en": "Used in casual conversation.",
+  "examples": [
+   {
+    "en": "\"Gonna\" is <b>colloquial</b> English.",
+    "ko": "gonna는 구어체 영어다."
+   }
+  ],
+  "note": "colloquialism은 구어 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "complicit",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "공모한, 연루된",
+  "meaning_en": "Involved in wrongdoing.",
+  "examples": [
+   {
+    "en": "Staying silent made him <b>complicit</b>.",
+    "ko": "침묵함으로써 그도 공범이 됐다."
+   }
+  ],
+  "note": "complicit in으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conflagration",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대화재",
+  "meaning_en": "A large destructive fire.",
+  "examples": [
+   {
+    "en": "The <b>conflagration</b> destroyed the forest.",
+    "ko": "대화재가 숲을 파괴했다."
+   }
+  ],
+  "note": "큰 분쟁을 비유하기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conformity",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "순응, 동조",
+  "meaning_en": "Following accepted rules or norms.",
+  "examples": [
+   {
+    "en": "School rewards <b>conformity</b>.",
+    "ko": "학교는 순응을 보상한다."
+   }
+  ],
+  "note": "conform은 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "consecrate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "봉헌하다, 신성하게 하다",
+  "meaning_en": "To make sacred.",
+  "examples": [
+   {
+    "en": "The church was <b>consecrated</b> in 1850.",
+    "ko": "그 교회는 1850년에 봉헌됐다."
+   }
+  ],
+  "note": "종교 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "consummate",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "완벽한, 노련한",
+  "meaning_en": "Highly skilled; complete.",
+  "examples": [
+   {
+    "en": "She's a <b>consummate</b> professional.",
+    "ko": "그녀는 완벽한 프로다."
+   }
+  ],
+  "note": "동사로는 완성하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contemptuous",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "경멸하는",
+  "meaning_en": "Showing contempt.",
+  "examples": [
+   {
+    "en": "He gave a <b>contemptuous</b> laugh.",
+    "ko": "그는 경멸하듯 웃었다."
+   }
+  ],
+  "note": "contemptible(경멸받을 만한)과 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contingent",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "~에 달린",
+  "meaning_en": "Dependent on something.",
+  "examples": [
+   {
+    "en": "The offer is <b>contingent</b> on a background check.",
+    "ko": "그 제안은 신원 조회 결과에 달려 있다."
+   }
+  ],
+  "note": "contingent on/upon으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "corpulent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비대한",
+  "meaning_en": "Fat.",
+  "examples": [
+   {
+    "en": "The <b>corpulent</b> king could barely walk.",
+    "ko": "비대한 왕은 거의 걷지 못했다."
+   }
+  ],
+  "note": "fat의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "covert",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "은밀한",
+  "meaning_en": "Not openly shown.",
+  "examples": [
+   {
+    "en": "It was a <b>covert</b> operation.",
+    "ko": "그건 비밀 작전이었다."
+   }
+  ],
+  "note": "overt의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "culminate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "정점에 이르다, 결국 ~이 되다",
+  "meaning_en": "To reach a climax.",
+  "examples": [
+   {
+    "en": "Years of work <b>culminated</b> in a gold medal.",
+    "ko": "수년간의 노력이 금메달로 결실을 맺었다."
+   }
+  ],
+  "note": "culminate in으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "curtail",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "축소하다, 단축하다",
+  "meaning_en": "To cut short or reduce.",
+  "examples": [
+   {
+    "en": "The trip was <b>curtailed</b> by the storm.",
+    "ko": "여행이 폭풍 때문에 단축됐다."
+   }
+  ],
+  "note": "cut back과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dauntless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "겁 없는",
+  "meaning_en": "Fearless.",
+  "examples": [
+   {
+    "en": "The <b>dauntless</b> firefighters ran inside.",
+    "ko": "겁 없는 소방관들이 안으로 뛰어들었다."
+   }
+  ],
+  "note": "daunting은 벅찬이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "decadent",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "퇴폐적인, 호사스러운",
+  "meaning_en": "Self-indulgent; luxuriously rich.",
+  "examples": [
+   {
+    "en": "This chocolate cake is <b>decadent</b>.",
+    "ko": "이 초콜릿 케이크 너무 호사스러워."
+   }
+  ],
+  "note": "음식 칭찬으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "decimate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "대량으로 죽이다, 크게 줄이다",
+  "meaning_en": "To destroy a large part of.",
+  "examples": [
+   {
+    "en": "The disease <b>decimated</b> the population.",
+    "ko": "그 병으로 인구가 크게 줄었다."
+   }
+  ],
+  "note": "원래 열 명 중 하나를 죽이다예요."
+ }
+]

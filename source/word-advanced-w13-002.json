@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "effrontery",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "뻔뻔함",
+  "meaning_en": "Shameless boldness.",
+  "examples": [
+   {
+    "en": "He had the <b>effrontery</b> to ask for a raise after that.",
+    "ko": "그런 일을 하고도 그는 뻔뻔하게 월급 인상을 요구했다."
+   }
+  ],
+  "note": "have the effrontery to로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enervate",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "기력을 빼앗다",
+  "meaning_en": "To make weak or tired.",
+  "examples": [
+   {
+    "en": "The heat <b>enervated</b> us all.",
+    "ko": "더위가 우리 모두의 기력을 빼앗았다."
+   }
+  ],
+  "note": "energize의 반대로 오해하기 쉬워요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enigma",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수수께끼 (같은 사람)",
+  "meaning_en": "A mysterious person or thing.",
+  "examples": [
+   {
+    "en": "Her new neighbor is a total <b>enigma</b>.",
+    "ko": "그녀의 새 이웃은 완전히 수수께끼 같은 사람이다."
+   }
+  ],
+  "note": "enigmatic은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "euphemism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "완곡어법",
+  "meaning_en": "A mild word replacing a harsh one.",
+  "examples": [
+   {
+    "en": "\"Let go\" is a <b>euphemism</b> for \"fired\".",
+    "ko": "let go는 해고의 완곡한 표현이다."
+   }
+  ],
+  "note": "euphemistic은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exculpate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "무죄를 밝히다",
+  "meaning_en": "To show someone is not guilty.",
+  "examples": [
+   {
+    "en": "New evidence <b>exculpated</b> the suspect.",
+    "ko": "새로운 증거로 용의자의 무죄가 밝혀졌다."
+   }
+  ],
+  "note": "exonerate와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exhaustive",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "철저한, 총망라한",
+  "meaning_en": "Complete and thorough.",
+  "examples": [
+   {
+    "en": "This is not an <b>exhaustive</b> list.",
+    "ko": "이게 전부를 망라한 목록은 아니야."
+   }
+  ],
+  "note": "exhausting(지치게 하는)과 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "expedient",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "편의적인, 득이 되는",
+  "meaning_en": "Convenient, though maybe not moral.",
+  "examples": [
+   {
+    "en": "It was politically <b>expedient</b> to stay quiet.",
+    "ko": "침묵하는 게 정치적으로 유리했다."
+   }
+  ],
+  "note": "명사로 방편이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "florid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "화려하게 꾸민, 혈색 좋은",
+  "meaning_en": "Overly elaborate; red-faced.",
+  "examples": [
+   {
+    "en": "His <b>florid</b> writing style is hard to read.",
+    "ko": "그의 화려한 문체는 읽기 힘들다."
+   }
+  ],
+  "note": "flowery와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gaffe",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "실언, 실수",
+  "meaning_en": "An embarrassing mistake in public.",
+  "examples": [
+   {
+    "en": "The minister's <b>gaffe</b> went viral.",
+    "ko": "장관의 실언이 화제가 됐다."
+   }
+  ],
+  "note": "정치 뉴스 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "garrulous",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "수다스러운",
+  "meaning_en": "Talking too much about trivial things.",
+  "examples": [
+   {
+    "en": "Our <b>garrulous</b> driver never stopped talking.",
+    "ko": "수다스러운 기사님은 말을 멈추지 않았다."
+   }
+  ],
+  "note": "talkative보다 부정적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "guile",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "교활함, 간계",
+  "meaning_en": "Clever but deceitful intelligence.",
+  "examples": [
+   {
+    "en": "He won through <b>guile</b>, not strength.",
+    "ko": "그는 힘이 아닌 꾀로 이겼다."
+   }
+  ],
+  "note": "guileless는 순진한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "harangue",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "장황하게 늘어놓다, 열변하다",
+  "meaning_en": "To lecture someone angrily.",
+  "examples": [
+   {
+    "en": "He <b>harangued</b> the staff for an hour.",
+    "ko": "그는 한 시간 동안 직원들에게 장광설을 늘어놓았다."
+   }
+  ],
+  "note": "명사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hedonism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쾌락주의",
+  "meaning_en": "Living for pleasure.",
+  "examples": [
+   {
+    "en": "Vegas is a city built on <b>hedonism</b>.",
+    "ko": "라스베이거스는 쾌락주의 위에 세워진 도시다."
+   }
+  ],
+  "note": "hedonist는 쾌락주의자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hegemony",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "패권",
+  "meaning_en": "Dominance of one group or country.",
+  "examples": [
+   {
+    "en": "They challenged American <b>hegemony</b>.",
+    "ko": "그들은 미국의 패권에 도전했다."
+   }
+  ],
+  "note": "국제 정치 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heresy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이단, 이단적 주장",
+  "meaning_en": "A belief against accepted views.",
+  "examples": [
+   {
+    "en": "Saying pineapple belongs on pizza is <b>heresy</b> to some.",
+    "ko": "피자에 파인애플이 어울린다는 말은 일부에겐 이단이다."
+   }
+  ],
+  "note": "농담조로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hyperbole",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "과장법",
+  "meaning_en": "Exaggeration for effect.",
+  "examples": [
+   {
+    "en": "\"I've told you a million times\" is <b>hyperbole</b>.",
+    "ko": "백만 번 말했다는 건 과장법이다."
+   }
+  ],
+  "note": "발음은 하이퍼볼리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "iconoclast",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "우상 파괴자, 인습 타파자",
+  "meaning_en": "Someone who attacks traditions.",
+  "examples": [
+   {
+    "en": "The director is a true <b>iconoclast</b>.",
+    "ko": "그 감독은 진정한 인습 타파자다."
+   }
+  ],
+  "note": "iconoclastic은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ignominious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "굴욕적인",
+  "meaning_en": "Deserving or causing shame.",
+  "examples": [
+   {
+    "en": "The champion suffered an <b>ignominious</b> defeat.",
+    "ko": "챔피언은 굴욕적인 패배를 당했다."
+   }
+  ],
+  "note": "ignominy는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "immutable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "불변의",
+  "meaning_en": "Unable to change.",
+  "examples": [
+   {
+    "en": "Some people see gender roles as <b>immutable</b>.",
+    "ko": "어떤 사람들은 성 역할을 불변의 것으로 본다."
+   }
+  ],
+  "note": "mutable은 변할 수 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impasse",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "교착 상태",
+  "meaning_en": "A situation with no progress.",
+  "examples": [
+   {
+    "en": "Negotiations reached an <b>impasse</b>.",
+    "ko": "협상이 교착 상태에 빠졌다."
+   }
+  ],
+  "note": "deadlock과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impervious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "영향받지 않는",
+  "meaning_en": "Not affected by something.",
+  "examples": [
+   {
+    "en": "He seems <b>impervious</b> to criticism.",
+    "ko": "그는 비판에도 끄떡없어 보인다."
+   }
+  ],
+  "note": "impervious to로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "implacable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "달랠 수 없는, 확고한",
+  "meaning_en": "Impossible to calm or stop.",
+  "examples": [
+   {
+    "en": "She faced an <b>implacable</b> enemy.",
+    "ko": "그녀는 결코 물러서지 않는 적을 마주했다."
+   }
+  ],
+  "note": "placate는 달래다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impudent",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "무례한, 건방진",
+  "meaning_en": "Rude and disrespectful.",
+  "examples": [
+   {
+    "en": "The <b>impudent</b> boy talked back to the teacher.",
+    "ko": "그 건방진 소년은 선생님께 말대꾸했다."
+   }
+  ],
+  "note": "cheeky와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impunity",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "처벌받지 않음",
+  "meaning_en": "Freedom from punishment.",
+  "examples": [
+   {
+    "en": "They broke the rules with <b>impunity</b>.",
+    "ko": "그들은 아무런 처벌 없이 규칙을 어겼다."
+   }
+  ],
+  "note": "with impunity로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incipient",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "초기의",
+  "meaning_en": "Beginning to develop.",
+  "examples": [
+   {
+    "en": "Doctors caught the <b>incipient</b> infection.",
+    "ko": "의사들은 감염을 초기에 잡았다."
+   }
+  ],
+  "note": "nascent와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incongruous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "어울리지 않는",
+  "meaning_en": "Out of place.",
+  "examples": [
+   {
+    "en": "A tuxedo looked <b>incongruous</b> at the beach party.",
+    "ko": "턱시도는 해변 파티에 어울리지 않았다."
+   }
+  ],
+  "note": "congruous는 어울리는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incorrigible",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "구제 불능의",
+  "meaning_en": "Unable to be corrected.",
+  "examples": [
+   {
+    "en": "He's an <b>incorrigible</b> flirt.",
+    "ko": "그는 구제 불능의 바람둥이다."
+   }
+  ],
+  "note": "애정 섞인 농담으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "indefatigable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "지칠 줄 모르는",
+  "meaning_en": "Never getting tired.",
+  "examples": [
+   {
+    "en": "She's an <b>indefatigable</b> campaigner.",
+    "ko": "그녀는 지칠 줄 모르는 운동가다."
+   }
+  ],
+  "note": "tireless와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inept",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "서투른, 무능한",
+  "meaning_en": "Lacking skill.",
+  "examples": [
+   {
+    "en": "The government's response was <b>inept</b>.",
+    "ko": "정부의 대응은 무능했다."
+   }
+  ],
+  "note": "ineptitude는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "infamy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "악명",
+  "meaning_en": "Fame for being bad.",
+  "examples": [
+   {
+    "en": "The scandal brought him lasting <b>infamy</b>.",
+    "ko": "그 스캔들로 그는 영원한 악명을 얻었다."
+   }
+  ],
+  "note": "infamous는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ingenuous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "순진한, 꾸밈없는",
+  "meaning_en": "Innocent and trusting.",
+  "examples": [
+   {
+    "en": "Her <b>ingenuous</b> smile won everyone over.",
+    "ko": "그녀의 꾸밈없는 미소가 모두의 마음을 샀다."
+   }
+  ],
+  "note": "ingenious(독창적인)와 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insatiable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "만족할 줄 모르는",
+  "meaning_en": "Impossible to satisfy.",
+  "examples": [
+   {
+    "en": "He has an <b>insatiable</b> appetite for success.",
+    "ko": "그는 성공에 대한 욕구가 끝이 없다."
+   }
+  ],
+  "note": "insatiable curiosity도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insolent",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "무례한",
+  "meaning_en": "Rude and disrespectful.",
+  "examples": [
+   {
+    "en": "The <b>insolent</b> reply got him fired.",
+    "ko": "무례한 답장으로 그는 해고됐다."
+   }
+  ],
+  "note": "impudent와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intrepid",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "용맹한, 대담한",
+  "meaning_en": "Fearless and adventurous.",
+  "examples": [
+   {
+    "en": "An <b>intrepid</b> explorer crossed the desert alone.",
+    "ko": "용감한 탐험가가 홀로 사막을 건넜다."
+   }
+  ],
+  "note": "fearless보다 문어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "irreverent",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "불경한, 격식 없는",
+  "meaning_en": "Not showing respect for serious things.",
+  "examples": [
+   {
+    "en": "The show has an <b>irreverent</b> sense of humor.",
+    "ko": "그 쇼는 성역 없는 유머 감각을 갖고 있다."
+   }
+  ],
+  "note": "칭찬으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "juxtapose",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "나란히 놓다, 병치하다",
+  "meaning_en": "To place side by side for contrast.",
+  "examples": [
+   {
+    "en": "The photo <b>juxtaposes</b> wealth and poverty.",
+    "ko": "그 사진은 부와 가난을 나란히 보여 준다."
+   }
+  ],
+  "note": "juxtaposition은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "languid",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "나른한",
+  "meaning_en": "Relaxed and slow.",
+  "examples": [
+   {
+    "en": "We spent a <b>languid</b> afternoon by the pool.",
+    "ko": "우리는 수영장 옆에서 나른한 오후를 보냈다."
+   }
+  ],
+  "note": "lazy보다 긍정적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "largesse",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "(아낌없는) 베풂",
+  "meaning_en": "Generous giving.",
+  "examples": [
+   {
+    "en": "The museum relies on the <b>largesse</b> of donors.",
+    "ko": "그 박물관은 기부자들의 후한 베풂에 의존한다."
+   }
+  ],
+  "note": "largess로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "latent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잠재적인",
+  "meaning_en": "Present but not yet visible.",
+  "examples": [
+   {
+    "en": "He has a <b>latent</b> talent for music.",
+    "ko": "그는 음악에 잠재된 재능이 있다."
+   }
+  ],
+  "note": "potential과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "levity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경솔함, 가벼운 분위기",
+  "meaning_en": "Humor in a serious situation.",
+  "examples": [
+   {
+    "en": "A little <b>levity</b> helped ease the tension.",
+    "ko": "약간의 농담이 긴장을 풀어 줬다."
+   }
+  ],
+  "note": "gravity의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mandate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "권한, 명령",
+  "meaning_en": "Official authority or order.",
+  "examples": [
+   {
+    "en": "The new mayor has a strong <b>mandate</b>.",
+    "ko": "새 시장은 강력한 위임을 받았다."
+   }
+  ],
+  "note": "mandatory는 의무적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "meander",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "구불구불 흐르다, 두서없이 이어지다",
+  "meaning_en": "To wander slowly without direction.",
+  "examples": [
+   {
+    "en": "The conversation <b>meandered</b> for hours.",
+    "ko": "대화는 몇 시간 동안 두서없이 이어졌다."
+   }
+  ],
+  "note": "강에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mendacious",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "거짓말하는",
+  "meaning_en": "Not telling the truth.",
+  "examples": [
+   {
+    "en": "The report was <b>mendacious</b>.",
+    "ko": "그 보고서는 거짓투성이였다."
+   }
+  ],
+  "note": "mendacity는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "munificent",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "후한, 아낌없는",
+  "meaning_en": "Very generous.",
+  "examples": [
+   {
+    "en": "They received a <b>munificent</b> donation.",
+    "ko": "그들은 아주 후한 기부를 받았다."
+   }
+  ],
+  "note": "generous의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "obdurate",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "완고한",
+  "meaning_en": "Stubbornly refusing to change.",
+  "examples": [
+   {
+    "en": "He remained <b>obdurate</b> despite our pleas.",
+    "ko": "우리가 애원했지만 그는 끝까지 완고했다."
+   }
+  ],
+  "note": "stubborn보다 강해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opaque",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "불투명한, 이해하기 힘든",
+  "meaning_en": "Not see-through; unclear.",
+  "examples": [
+   {
+    "en": "The company's pricing is <b>opaque</b>.",
+    "ko": "그 회사의 가격 정책은 불투명하다."
+   }
+  ],
+  "note": "transparent의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opportunist",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기회주의자",
+  "meaning_en": "Someone who exploits chances selfishly.",
+  "examples": [
+   {
+    "en": "He's a political <b>opportunist</b>.",
+    "ko": "그는 정치적 기회주의자다."
+   }
+  ],
+  "note": "opportunistic은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opulent",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "호화로운",
+  "meaning_en": "Rich and luxurious.",
+  "examples": [
+   {
+    "en": "The hotel lobby was <b>opulent</b>.",
+    "ko": "호텔 로비는 호화로웠다."
+   }
+  ],
+  "note": "lavish와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ostensible",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "표면상의",
+  "meaning_en": "Seeming true but maybe not.",
+  "examples": [
+   {
+    "en": "The <b>ostensible</b> reason for the trip was work.",
+    "ko": "그 여행의 표면상 이유는 업무였다."
+   }
+  ],
+  "note": "ostensibly는 부사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "parsimonious",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "인색한",
+  "meaning_en": "Very unwilling to spend.",
+  "examples": [
+   {
+    "en": "Her <b>parsimonious</b> uncle never buys gifts.",
+    "ko": "인색한 그녀 삼촌은 선물을 사는 법이 없다."
+   }
+  ],
+  "note": "stingy의 격식체예요."
+ }
+]

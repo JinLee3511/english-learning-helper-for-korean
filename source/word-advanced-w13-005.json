@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "decree",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법령, 포고",
+  "meaning_en": "An official order.",
+  "examples": [
+   {
+    "en": "The king issued a <b>decree</b>.",
+    "ko": "왕이 칙령을 내렸다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "defunct",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "없어진, 기능을 멈춘",
+  "meaning_en": "No longer existing or working.",
+  "examples": [
+   {
+    "en": "The company is now <b>defunct</b>.",
+    "ko": "그 회사는 이제 없어졌다."
+   }
+  ],
+  "note": "폐업 기업에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deluge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폭우, 쇄도",
+  "meaning_en": "A flood; an overwhelming amount.",
+  "examples": [
+   {
+    "en": "We got a <b>deluge</b> of complaints.",
+    "ko": "불만이 쇄도했다."
+   }
+  ],
+  "note": "a deluge of로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deplete",
+  "type": "단어 · 동사",
+  "context": "돈",
+  "meaning_ko": "고갈시키다",
+  "meaning_en": "To use up.",
+  "examples": [
+   {
+    "en": "The trip <b>depleted</b> our savings.",
+    "ko": "그 여행으로 저축이 바닥났다."
+   }
+  ],
+  "note": "depletion은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "depravity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "타락",
+  "meaning_en": "Moral corruption.",
+  "examples": [
+   {
+    "en": "The film shows the <b>depravity</b> of war.",
+    "ko": "그 영화는 전쟁의 타락상을 보여 준다."
+   }
+  ],
+  "note": "depraved는 타락한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deprecate",
+  "type": "단어 · 동사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "비난하다, 사용 중지 예정으로 하다",
+  "meaning_en": "To disapprove of; to phase out (in software).",
+  "examples": [
+   {
+    "en": "This function is <b>deprecated</b>.",
+    "ko": "이 함수는 더 이상 권장되지 않는다."
+   }
+  ],
+  "note": "self-deprecating은 자기 비하적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "derelict",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "버려진, 방치된",
+  "meaning_en": "Abandoned and in bad condition.",
+  "examples": [
+   {
+    "en": "They turned a <b>derelict</b> factory into a gallery.",
+    "ko": "그들은 버려진 공장을 갤러리로 바꿨다."
+   }
+  ],
+  "note": "dereliction of duty는 직무 유기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deviate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "벗어나다",
+  "meaning_en": "To depart from a standard.",
+  "examples": [
+   {
+    "en": "Don't <b>deviate</b> from the script.",
+    "ko": "대본에서 벗어나지 마."
+   }
+  ],
+  "note": "deviation은 편차예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "devious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "교활한",
+  "meaning_en": "Using dishonest tricks.",
+  "examples": [
+   {
+    "en": "She came up with a <b>devious</b> plan.",
+    "ko": "그녀는 교활한 계획을 세웠다."
+   }
+  ],
+  "note": "sneaky보다 강해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dexterity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손재주, 민첩함",
+  "meaning_en": "Skill with the hands.",
+  "examples": [
+   {
+    "en": "Surgery requires great <b>dexterity</b>.",
+    "ko": "수술은 뛰어난 손재주가 필요하다."
+   }
+  ],
+  "note": "dexterous는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diminutive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아주 작은",
+  "meaning_en": "Very small.",
+  "examples": [
+   {
+    "en": "The <b>diminutive</b> actress has a huge voice.",
+    "ko": "작은 체구의 그 배우는 목소리가 엄청 크다."
+   }
+  ],
+  "note": "문법에선 지소사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "discord",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "불화",
+  "meaning_en": "Disagreement.",
+  "examples": [
+   {
+    "en": "Money caused <b>discord</b> in the family.",
+    "ko": "돈이 가족 불화를 일으켰다."
+   }
+  ],
+  "note": "harmony의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "discrepancy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "불일치",
+  "meaning_en": "A difference that shouldn't exist.",
+  "examples": [
+   {
+    "en": "There's a <b>discrepancy</b> in the numbers.",
+    "ko": "숫자가 맞지 않는다."
+   }
+  ],
+  "note": "회계 감사에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disgruntled",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "불만을 품은",
+  "meaning_en": "Unhappy and annoyed.",
+  "examples": [
+   {
+    "en": "A <b>disgruntled</b> employee leaked the data.",
+    "ko": "불만을 품은 직원이 데이터를 유출했다."
+   }
+  ],
+  "note": "disgruntled customer도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disillusioned",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "환멸을 느낀",
+  "meaning_en": "Disappointed after learning the truth.",
+  "examples": [
+   {
+    "en": "She's <b>disillusioned</b> with politics.",
+    "ko": "그녀는 정치에 환멸을 느낀다."
+   }
+  ],
+  "note": "disillusionment는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disingenuous",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "솔직하지 못한, 위선적인",
+  "meaning_en": "Pretending to know less; insincere.",
+  "examples": [
+   {
+    "en": "It's <b>disingenuous</b> to say you didn't know.",
+    "ko": "몰랐다고 하는 건 솔직하지 못한 거야."
+   }
+  ],
+  "note": "ingenuous의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disparate",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "이질적인",
+  "meaning_en": "Very different.",
+  "examples": [
+   {
+    "en": "The book connects <b>disparate</b> ideas.",
+    "ko": "그 책은 이질적인 생각들을 연결한다."
+   }
+  ],
+  "note": "disparity는 격차예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "docile",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "온순한",
+  "meaning_en": "Quiet and easy to control.",
+  "examples": [
+   {
+    "en": "The dog is very <b>docile</b>.",
+    "ko": "그 개는 매우 온순하다."
+   }
+  ],
+  "note": "순종적이라는 부정적 뉘앙스도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dormant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "휴면의, 잠복한",
+  "meaning_en": "Inactive but able to wake.",
+  "examples": [
+   {
+    "en": "The volcano has been <b>dormant</b> for centuries.",
+    "ko": "그 화산은 수 세기 동안 휴면 상태였다."
+   }
+  ],
+  "note": "dormant account는 휴면 계좌예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "draconian",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "가혹한",
+  "meaning_en": "Excessively harsh.",
+  "examples": [
+   {
+    "en": "The new law is <b>draconian</b>.",
+    "ko": "새 법은 너무 가혹하다."
+   }
+  ],
+  "note": "고대 아테네의 드라코에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "edify",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "교화하다, 깨우치다",
+  "meaning_en": "To improve morally or intellectually.",
+  "examples": [
+   {
+    "en": "The program aims to <b>edify</b> young viewers.",
+    "ko": "그 프로그램은 어린 시청자를 깨우치는 게 목표다."
+   }
+  ],
+  "note": "edifying은 유익한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "effervescent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "거품이 이는, 활기찬",
+  "meaning_en": "Bubbly; lively.",
+  "examples": [
+   {
+    "en": "Her <b>effervescent</b> personality lights up the room.",
+    "ko": "그녀의 활기찬 성격이 방을 환하게 한다."
+   }
+  ],
+  "note": "탄산음료에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "egalitarian",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "평등주의의",
+  "meaning_en": "Believing all people are equal.",
+  "examples": [
+   {
+    "en": "The company has an <b>egalitarian</b> culture.",
+    "ko": "그 회사는 평등한 문화를 갖고 있다."
+   }
+  ],
+  "note": "egalitarianism은 평등주의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "elucidate",
+  "type": "단어 · 동사",
+  "context": "학교",
+  "meaning_ko": "설명하다, 밝히다",
+  "meaning_en": "To make clear.",
+  "examples": [
+   {
+    "en": "Could you <b>elucidate</b> that point?",
+    "ko": "그 부분을 좀 더 설명해 주시겠어요?"
+   }
+  ],
+  "note": "explain의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emaciated",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "수척한",
+  "meaning_en": "Very thin from hunger or illness.",
+  "examples": [
+   {
+    "en": "The rescued dog was <b>emaciated</b>.",
+    "ko": "구조된 개는 수척했다."
+   }
+  ],
+  "note": "skinny보다 심각해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "empathetic",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "공감하는",
+  "meaning_en": "Able to understand others' feelings.",
+  "examples": [
+   {
+    "en": "She's an <b>empathetic</b> listener.",
+    "ko": "그녀는 공감하며 잘 들어 준다."
+   }
+  ],
+  "note": "empathic이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "empirical",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "실증적인, 경험적인",
+  "meaning_en": "Based on observation.",
+  "examples": [
+   {
+    "en": "There's no <b>empirical</b> evidence for that.",
+    "ko": "그걸 뒷받침할 실증적 증거가 없다."
+   }
+  ],
+  "note": "논문에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enmity",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "적대감",
+  "meaning_en": "Hostility.",
+  "examples": [
+   {
+    "en": "There's long-standing <b>enmity</b> between the families.",
+    "ko": "두 가문 사이에는 오랜 적대감이 있다."
+   }
+  ],
+  "note": "enemy와 관련돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ensue",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "뒤따르다",
+  "meaning_en": "To happen as a result.",
+  "examples": [
+   {
+    "en": "Chaos <b>ensued</b>.",
+    "ko": "혼란이 뒤따랐다."
+   }
+  ],
+  "note": "ensuing은 뒤이은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "entail",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "수반하다",
+  "meaning_en": "To involve as a necessary part.",
+  "examples": [
+   {
+    "en": "What does the job <b>entail</b>?",
+    "ko": "그 일은 무엇을 수반하나요?"
+   }
+  ],
+  "note": "면접에서 자주 물어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "entrenched",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "확고히 자리 잡은",
+  "meaning_en": "Firmly established and hard to change.",
+  "examples": [
+   {
+    "en": "Racism is deeply <b>entrenched</b>.",
+    "ko": "인종 차별은 뿌리 깊게 박혀 있다."
+   }
+  ],
+  "note": "trench(참호)에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "eradicate",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "근절하다",
+  "meaning_en": "To destroy completely.",
+  "examples": [
+   {
+    "en": "The goal is to <b>eradicate</b> polio.",
+    "ko": "목표는 소아마비 근절이다."
+   }
+  ],
+  "note": "wipe out과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "errant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잘못된 방향의, 일탈한",
+  "meaning_en": "Straying from the right course.",
+  "examples": [
+   {
+    "en": "An <b>errant</b> ball broke the window.",
+    "ko": "빗나간 공이 창문을 깼다."
+   }
+  ],
+  "note": "errand(심부름)와 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "espouse",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "지지하다, 신봉하다",
+  "meaning_en": "To adopt or support a belief.",
+  "examples": [
+   {
+    "en": "He <b>espouses</b> traditional values.",
+    "ko": "그는 전통적 가치를 지지한다."
+   }
+  ],
+  "note": "원래 결혼하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "euphoria",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "희열",
+  "meaning_en": "Intense happiness.",
+  "examples": [
+   {
+    "en": "The <b>euphoria</b> of winning lasted days.",
+    "ko": "우승의 희열이 며칠 동안 이어졌다."
+   }
+  ],
+  "note": "euphoric은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "evasive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "얼버무리는",
+  "meaning_en": "Avoiding direct answers.",
+  "examples": [
+   {
+    "en": "He was <b>evasive</b> about his plans.",
+    "ko": "그는 계획에 대해 얼버무렸다."
+   }
+  ],
+  "note": "evade는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exalt",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "칭송하다, 높이다",
+  "meaning_en": "To praise highly.",
+  "examples": [
+   {
+    "en": "The poem <b>exalts</b> nature.",
+    "ko": "그 시는 자연을 칭송한다."
+   }
+  ],
+  "note": "exult(기뻐 날뛰다)와 헷갈려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exuberant",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "활기 넘치는",
+  "meaning_en": "Full of energy and joy.",
+  "examples": [
+   {
+    "en": "The kids were <b>exuberant</b> on the last day of school.",
+    "ko": "방학식 날 아이들은 신이 났다."
+   }
+  ],
+  "note": "exuberance는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fabricate",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "날조하다, 제작하다",
+  "meaning_en": "To make up; to manufacture.",
+  "examples": [
+   {
+    "en": "He <b>fabricated</b> his résumé.",
+    "ko": "그는 이력서를 날조했다."
+   }
+  ],
+  "note": "fabrication은 조작이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "facade",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "건물 정면, 겉치레",
+  "meaning_en": "A building's front; a false appearance.",
+  "examples": [
+   {
+    "en": "Her cheerfulness was just a <b>facade</b>.",
+    "ko": "그녀의 쾌활함은 겉치레일 뿐이었다."
+   }
+  ],
+  "note": "façade로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fallible",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "틀릴 수 있는",
+  "meaning_en": "Able to make mistakes.",
+  "examples": [
+   {
+    "en": "Even experts are <b>fallible</b>.",
+    "ko": "전문가도 틀릴 수 있다."
+   }
+  ],
+  "note": "infallible은 절대 틀리지 않는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fanatical",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "광적인",
+  "meaning_en": "Extremely enthusiastic.",
+  "examples": [
+   {
+    "en": "He's <b>fanatical</b> about football.",
+    "ko": "그는 축구에 광적이다."
+   }
+  ],
+  "note": "fanatic은 광신자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "feign",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "~인 척하다",
+  "meaning_en": "To pretend.",
+  "examples": [
+   {
+    "en": "She <b>feigned</b> illness to skip work.",
+    "ko": "그녀는 꾀병을 부려 회사를 빠졌다."
+   }
+  ],
+  "note": "g는 묵음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "felicity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "큰 행복, 적절함",
+  "meaning_en": "Great happiness; apt expression.",
+  "examples": [
+   {
+    "en": "They wished the couple <b>felicity</b>.",
+    "ko": "그들은 그 부부의 행복을 빌었다."
+   }
+  ],
+  "note": "문어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fervor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "열정",
+  "meaning_en": "Intense feeling.",
+  "examples": [
+   {
+    "en": "They sang with religious <b>fervor</b>.",
+    "ko": "그들은 종교적 열정으로 노래했다."
+   }
+  ],
+  "note": "fervent는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fiasco",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "대실패",
+  "meaning_en": "A complete failure.",
+  "examples": [
+   {
+    "en": "The launch was a total <b>fiasco</b>.",
+    "ko": "출시는 완전한 대실패였다."
+   }
+  ],
+  "note": "disaster와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "figurative",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "비유적인",
+  "meaning_en": "Not literal.",
+  "examples": [
+   {
+    "en": "I meant it in a <b>figurative</b> sense.",
+    "ko": "비유적인 의미로 한 말이었어."
+   }
+  ],
+  "note": "literal의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "finesse",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "세련된 솜씨",
+  "meaning_en": "Skill and delicacy.",
+  "examples": [
+   {
+    "en": "She handled the negotiation with <b>finesse</b>.",
+    "ko": "그녀는 협상을 능숙하게 처리했다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flamboyant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "화려한, 과시적인",
+  "meaning_en": "Showy and confident.",
+  "examples": [
+   {
+    "en": "He's known for his <b>flamboyant</b> outfits.",
+    "ko": "그는 화려한 옷차림으로 유명하다."
+   }
+  ],
+  "note": "부정·긍정 모두 가능해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fledgling",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "신생의, 초보의",
+  "meaning_en": "New and inexperienced.",
+  "examples": [
+   {
+    "en": "The <b>fledgling</b> startup needs funding.",
+    "ko": "그 신생 스타트업은 자금이 필요하다."
+   }
+  ],
+  "note": "원래 갓 깃털 난 새끼 새예요."
+ }
+]

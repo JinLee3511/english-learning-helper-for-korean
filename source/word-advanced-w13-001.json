@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "abscond",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "(돈을 갖고) 도주하다",
+  "meaning_en": "To leave secretly, often with stolen money.",
+  "examples": [
+   {
+    "en": "The treasurer <b>absconded</b> with the club's funds.",
+    "ko": "회계 담당자가 동호회 자금을 들고 도주했다."
+   }
+  ],
+  "note": "뉴스 범죄 기사에 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abstruse",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "난해한",
+  "meaning_en": "Hard to understand.",
+  "examples": [
+   {
+    "en": "The lecture was too <b>abstruse</b> for most students.",
+    "ko": "그 강의는 대부분 학생에게 너무 난해했다."
+   }
+  ],
+  "note": "obscure, esoteric과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "acrimony",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "신랄함, 악감정",
+  "meaning_en": "Bitter anger in speech or behavior.",
+  "examples": [
+   {
+    "en": "The divorce ended in <b>acrimony</b>.",
+    "ko": "그 이혼은 험악하게 끝났다."
+   }
+  ],
+  "note": "acrimonious는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "altruism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이타심",
+  "meaning_en": "Caring about others more than yourself.",
+  "examples": [
+   {
+    "en": "Her volunteering came from pure <b>altruism</b>.",
+    "ko": "그녀의 봉사는 순수한 이타심에서 나왔다."
+   }
+  ],
+  "note": "반대는 selfishness예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "anecdotal",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "일화적인, 개인 경험에 근거한",
+  "meaning_en": "Based on personal stories, not research.",
+  "examples": [
+   {
+    "en": "The evidence is purely <b>anecdotal</b>.",
+    "ko": "그 증거는 순전히 개인 경험담일 뿐이다."
+   }
+  ],
+  "note": "anecdote는 일화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "aversion",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "혐오, 반감",
+  "meaning_en": "A strong dislike.",
+  "examples": [
+   {
+    "en": "I have an <b>aversion</b> to small talk.",
+    "ko": "나는 잡담을 정말 싫어한다."
+   }
+  ],
+  "note": "have an aversion to로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "beguile",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "현혹하다, 매혹하다",
+  "meaning_en": "To charm or trick someone.",
+  "examples": [
+   {
+    "en": "He <b>beguiled</b> investors with big promises.",
+    "ko": "그는 거창한 약속으로 투자자들을 현혹했다."
+   }
+  ],
+  "note": "beguiling은 매혹적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bereft",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "~을 잃은, 상실감에 빠진",
+  "meaning_en": "Deprived of something; deeply sad from loss.",
+  "examples": [
+   {
+    "en": "She was <b>bereft</b> after her dog died.",
+    "ko": "개가 죽은 뒤 그녀는 깊은 상실감에 빠졌다."
+   }
+  ],
+  "note": "bereft of hope는 희망을 잃은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bucolic",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "목가적인",
+  "meaning_en": "Relating to pleasant country life.",
+  "examples": [
+   {
+    "en": "They retired to a <b>bucolic</b> village.",
+    "ko": "그들은 목가적인 시골 마을로 은퇴했다."
+   }
+  ],
+  "note": "pastoral과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cajole",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "구슬리다",
+  "meaning_en": "To persuade with flattery.",
+  "examples": [
+   {
+    "en": "She <b>cajoled</b> her brother into driving her.",
+    "ko": "그녀는 오빠를 구슬려서 태워 달라고 했다."
+   }
+  ],
+  "note": "cajole A into -ing 구조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "callous",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "냉담한, 무신경한",
+  "meaning_en": "Cruelly insensitive.",
+  "examples": [
+   {
+    "en": "That was a <b>callous</b> thing to say.",
+    "ko": "그건 정말 무신경한 말이었어."
+   }
+  ],
+  "note": "callus(굳은살)와 발음이 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "candor",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "솔직함",
+  "meaning_en": "Honesty in speech.",
+  "examples": [
+   {
+    "en": "I appreciate your <b>candor</b>.",
+    "ko": "솔직하게 말해 줘서 고마워."
+   }
+  ],
+  "note": "candid는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "capricious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "변덕스러운",
+  "meaning_en": "Changing mood or behavior suddenly.",
+  "examples": [
+   {
+    "en": "The weather here is <b>capricious</b>.",
+    "ko": "이곳 날씨는 변덕스럽다."
+   }
+  ],
+  "note": "fickle보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "castigate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "혹평하다, 질책하다",
+  "meaning_en": "To criticize severely.",
+  "examples": [
+   {
+    "en": "The critic <b>castigated</b> the film.",
+    "ko": "평론가는 그 영화를 혹평했다."
+   }
+  ],
+  "note": "chastise와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "caustic",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "신랄한, 부식성의",
+  "meaning_en": "Sarcastic in a hurtful way; able to burn.",
+  "examples": [
+   {
+    "en": "His <b>caustic</b> remarks upset everyone.",
+    "ko": "그의 신랄한 말에 모두 기분이 상했다."
+   }
+  ],
+  "note": "화학에선 부식성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "censure",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "견책, 비난",
+  "meaning_en": "Formal strong disapproval.",
+  "examples": [
+   {
+    "en": "The senator faced <b>censure</b> from his party.",
+    "ko": "그 상원 의원은 당의 견책을 받았다."
+   }
+  ],
+  "note": "censor(검열)와 헷갈리지 마세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cerebral",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "지적인, 머리를 쓰는",
+  "meaning_en": "Intellectual rather than emotional.",
+  "examples": [
+   {
+    "en": "It's a <b>cerebral</b> thriller, not an action movie.",
+    "ko": "그건 액션 영화가 아니라 머리 쓰는 스릴러야."
+   }
+  ],
+  "note": "대뇌의라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chagrin",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "원통함, 분함",
+  "meaning_en": "Annoyance from failure or embarrassment.",
+  "examples": [
+   {
+    "en": "Much to my <b>chagrin</b>, she won again.",
+    "ko": "분하게도 그녀가 또 이겼다."
+   }
+  ],
+  "note": "much to one's chagrin이 관용구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "charlatan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사기꾼, 돌팔이",
+  "meaning_en": "Someone who falsely claims skill.",
+  "examples": [
+   {
+    "en": "The \"healer\" turned out to be a <b>charlatan</b>.",
+    "ko": "그 치료사는 돌팔이로 밝혀졌다."
+   }
+  ],
+  "note": "quack과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chastise",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꾸짖다",
+  "meaning_en": "To scold severely.",
+  "examples": [
+   {
+    "en": "The coach <b>chastised</b> him for being late.",
+    "ko": "코치는 늦은 그를 꾸짖었다."
+   }
+  ],
+  "note": "scold보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "circumspect",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "신중한",
+  "meaning_en": "Careful to consider risks.",
+  "examples": [
+   {
+    "en": "Be <b>circumspect</b> about what you post online.",
+    "ko": "온라인에 뭘 올릴지 신중해라."
+   }
+  ],
+  "note": "cautious보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clandestine",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "은밀한",
+  "meaning_en": "Done secretly.",
+  "examples": [
+   {
+    "en": "They held <b>clandestine</b> meetings at night.",
+    "ko": "그들은 밤에 은밀한 모임을 가졌다."
+   }
+  ],
+  "note": "첩보물에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coalesce",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "합쳐지다",
+  "meaning_en": "To come together into one.",
+  "examples": [
+   {
+    "en": "The protests <b>coalesced</b> into a movement.",
+    "ko": "시위들이 하나의 운동으로 합쳐졌다."
+   }
+  ],
+  "note": "merge보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cogent",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "설득력 있는",
+  "meaning_en": "Clear and convincing.",
+  "examples": [
+   {
+    "en": "She made a <b>cogent</b> argument.",
+    "ko": "그녀는 설득력 있는 주장을 폈다."
+   }
+  ],
+  "note": "compelling과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cognizant",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "인지하고 있는",
+  "meaning_en": "Aware of something.",
+  "examples": [
+   {
+    "en": "We are <b>cognizant</b> of the risks.",
+    "ko": "우리는 위험을 인지하고 있다."
+   }
+  ],
+  "note": "cognizant of로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "commensurate",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "상응하는",
+  "meaning_en": "In proportion to.",
+  "examples": [
+   {
+    "en": "Salary will be <b>commensurate</b> with experience.",
+    "ko": "급여는 경력에 상응해 책정됩니다."
+   }
+  ],
+  "note": "채용 공고 단골 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conciliatory",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "회유적인, 달래는",
+  "meaning_en": "Intended to end anger.",
+  "examples": [
+   {
+    "en": "He sent a <b>conciliatory</b> email.",
+    "ko": "그는 화해하려는 이메일을 보냈다."
+   }
+  ],
+  "note": "conciliate는 달래다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "condone",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "묵인하다",
+  "meaning_en": "To accept behavior that is wrong.",
+  "examples": [
+   {
+    "en": "We do not <b>condone</b> violence.",
+    "ko": "우리는 폭력을 묵인하지 않는다."
+   }
+  ],
+  "note": "주로 부정문에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conducive",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "도움이 되는, 좋은 환경의",
+  "meaning_en": "Making something likely to happen.",
+  "examples": [
+   {
+    "en": "Noise isn't <b>conducive</b> to studying.",
+    "ko": "소음은 공부하기에 좋은 환경이 아니다."
+   }
+  ],
+  "note": "conducive to 뒤엔 명사가 와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "confound",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "당혹스럽게 하다, 좌절시키다",
+  "meaning_en": "To confuse or surprise; to prove wrong.",
+  "examples": [
+   {
+    "en": "The results <b>confounded</b> the experts.",
+    "ko": "그 결과는 전문가들을 당혹스럽게 했다."
+   }
+  ],
+  "note": "confounding variable은 교란 변수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "congenial",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "마음이 맞는, 쾌적한",
+  "meaning_en": "Pleasant and friendly.",
+  "examples": [
+   {
+    "en": "It's a <b>congenial</b> place to work.",
+    "ko": "그곳은 일하기 쾌적한 곳이다."
+   }
+  ],
+  "note": "congenital(선천적)과 다른 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conjecture",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "추측",
+  "meaning_en": "An opinion without proof.",
+  "examples": [
+   {
+    "en": "That's pure <b>conjecture</b>.",
+    "ko": "그건 순전히 추측이야."
+   }
+  ],
+  "note": "speculation과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "connoisseur",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "감정가, 전문가",
+  "meaning_en": "An expert judge of taste.",
+  "examples": [
+   {
+    "en": "He's a wine <b>connoisseur</b>.",
+    "ko": "그는 와인 감정가다."
+   }
+  ],
+  "note": "프랑스어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contentious",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "논쟁을 부르는",
+  "meaning_en": "Causing disagreement.",
+  "examples": [
+   {
+    "en": "Immigration is a <b>contentious</b> issue.",
+    "ko": "이민은 논쟁적인 사안이다."
+   }
+  ],
+  "note": "controversial과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contrite",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "깊이 뉘우치는",
+  "meaning_en": "Feeling sorry for wrongdoing.",
+  "examples": [
+   {
+    "en": "He looked genuinely <b>contrite</b>.",
+    "ko": "그는 진심으로 뉘우치는 듯 보였다."
+   }
+  ],
+  "note": "contrition은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conundrum",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "난제",
+  "meaning_en": "A confusing, difficult problem.",
+  "examples": [
+   {
+    "en": "Where to live is a real <b>conundrum</b>.",
+    "ko": "어디 살지가 진짜 난제야."
+   }
+  ],
+  "note": "dilemma와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "convoluted",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "복잡하게 얽힌",
+  "meaning_en": "Too complex to follow.",
+  "examples": [
+   {
+    "en": "The plot is way too <b>convoluted</b>.",
+    "ko": "줄거리가 너무 복잡하게 꼬였어."
+   }
+  ],
+  "note": "대개 부정적인 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "copious",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "풍부한, 많은",
+  "meaning_en": "Abundant in quantity.",
+  "examples": [
+   {
+    "en": "She took <b>copious</b> notes.",
+    "ko": "그녀는 필기를 엄청 많이 했다."
+   }
+  ],
+  "note": "copious amounts of로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "corroborate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "입증하다, 뒷받침하다",
+  "meaning_en": "To confirm with evidence.",
+  "examples": [
+   {
+    "en": "Witnesses <b>corroborated</b> his story.",
+    "ko": "목격자들이 그의 진술을 뒷받침했다."
+   }
+  ],
+  "note": "법정 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "credulous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잘 믿는",
+  "meaning_en": "Too ready to believe things.",
+  "examples": [
+   {
+    "en": "<b>Credulous</b> fans believed the rumor.",
+    "ko": "쉽게 믿는 팬들이 그 소문을 믿었다."
+   }
+  ],
+  "note": "incredulous는 믿지 않는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "culpable",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "과실이 있는, 책임이 있는",
+  "meaning_en": "Deserving blame.",
+  "examples": [
+   {
+    "en": "The company was found <b>culpable</b>.",
+    "ko": "그 회사는 과실이 있는 것으로 판명됐다."
+   }
+  ],
+  "note": "culprit은 범인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cursory",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "대충 하는",
+  "meaning_en": "Quick and not thorough.",
+  "examples": [
+   {
+    "en": "I only gave it a <b>cursory</b> glance.",
+    "ko": "나는 그걸 대충 훑어봤을 뿐이야."
+   }
+  ],
+  "note": "cursory look/glance로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dearth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부족, 결핍",
+  "meaning_en": "A lack of something.",
+  "examples": [
+   {
+    "en": "There's a <b>dearth</b> of good restaurants here.",
+    "ko": "여긴 괜찮은 식당이 부족해."
+   }
+  ],
+  "note": "shortage보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debilitate",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "쇠약하게 하다",
+  "meaning_en": "To make very weak.",
+  "examples": [
+   {
+    "en": "The illness <b>debilitated</b> him for months.",
+    "ko": "그 병으로 그는 몇 달간 쇠약해졌다."
+   }
+  ],
+  "note": "debilitating은 심신을 약화시키는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "denounce",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "맹렬히 비난하다",
+  "meaning_en": "To publicly condemn.",
+  "examples": [
+   {
+    "en": "Leaders <b>denounced</b> the attack.",
+    "ko": "지도자들이 그 공격을 규탄했다."
+   }
+  ],
+  "note": "condemn과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "didactic",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "교훈적인, 가르치려 드는",
+  "meaning_en": "Meant to teach, often preachy.",
+  "examples": [
+   {
+    "en": "The film is a bit <b>didactic</b>.",
+    "ko": "그 영화는 좀 가르치려 든다."
+   }
+  ],
+  "note": "부정적일 때가 많아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "digress",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(주제에서) 벗어나다",
+  "meaning_en": "To stray from the main topic.",
+  "examples": [
+   {
+    "en": "Sorry, I <b>digress</b>.",
+    "ko": "미안, 얘기가 옆길로 샜네."
+   }
+  ],
+  "note": "but I digress가 관용 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disdain",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "경멸",
+  "meaning_en": "A feeling that something is unworthy.",
+  "examples": [
+   {
+    "en": "She looked at him with <b>disdain</b>.",
+    "ko": "그녀는 경멸하는 눈빛으로 그를 봤다."
+   }
+  ],
+  "note": "disdainful은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disseminate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "퍼뜨리다, 보급하다",
+  "meaning_en": "To spread information widely.",
+  "examples": [
+   {
+    "en": "The study was <b>disseminated</b> online.",
+    "ko": "그 연구는 온라인으로 널리 퍼졌다."
+   }
+  ],
+  "note": "spread보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "divergent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "갈라지는, 다른",
+  "meaning_en": "Different; moving apart.",
+  "examples": [
+   {
+    "en": "We have <b>divergent</b> views on this.",
+    "ko": "우리는 이 문제에 대해 견해가 다르다."
+   }
+  ],
+  "note": "diverge는 동사예요."
+ }
+]

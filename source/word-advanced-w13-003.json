@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "partisan",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "당파적인",
+  "meaning_en": "Strongly supporting one party.",
+  "examples": [
+   {
+    "en": "The debate became bitterly <b>partisan</b>.",
+    "ko": "토론은 심하게 당파적으로 흘렀다."
+   }
+  ],
+  "note": "bipartisan은 초당적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pensive",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "생각에 잠긴",
+  "meaning_en": "Deeply thoughtful, often sadly.",
+  "examples": [
+   {
+    "en": "She looked <b>pensive</b> as she stared out the window.",
+    "ko": "그녀는 창밖을 보며 생각에 잠긴 듯했다."
+   }
+  ],
+  "note": "thoughtful보다 문어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perplex",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "당황하게 하다",
+  "meaning_en": "To confuse completely.",
+  "examples": [
+   {
+    "en": "His sudden silence <b>perplexed</b> me.",
+    "ko": "그의 갑작스러운 침묵이 나를 당혹스럽게 했다."
+   }
+  ],
+  "note": "perplexed는 어리둥절한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "philanthropy",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자선 (활동)",
+  "meaning_en": "Giving money to help others.",
+  "examples": [
+   {
+    "en": "She devoted her fortune to <b>philanthropy</b>.",
+    "ko": "그녀는 재산을 자선 활동에 바쳤다."
+   }
+  ],
+  "note": "philanthropist는 자선가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "경건한, 독실한 척하는",
+  "meaning_en": "Very religious; falsely moral.",
+  "examples": [
+   {
+    "en": "Spare me your <b>pious</b> lectures.",
+    "ko": "그 독실한 척하는 설교는 집어치워."
+   }
+  ],
+  "note": "위선적이라는 비꼼으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pithy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "간결하고 함축적인",
+  "meaning_en": "Short and full of meaning.",
+  "examples": [
+   {
+    "en": "He's known for <b>pithy</b> one-liners.",
+    "ko": "그는 간결하고 핵심을 찌르는 한마디로 유명하다."
+   }
+  ],
+  "note": "succinct와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plethora",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "과다, 다량",
+  "meaning_en": "Too much of something.",
+  "examples": [
+   {
+    "en": "There's a <b>plethora</b> of options on the menu.",
+    "ko": "메뉴에 선택지가 넘쳐난다."
+   }
+  ],
+  "note": "a plethora of로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "predilection",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "편애, 선호",
+  "meaning_en": "A strong liking.",
+  "examples": [
+   {
+    "en": "He has a <b>predilection</b> for spicy food.",
+    "ko": "그는 매운 음식을 유난히 좋아한다."
+   }
+  ],
+  "note": "preference의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "preposterous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "터무니없는",
+  "meaning_en": "Completely ridiculous.",
+  "examples": [
+   {
+    "en": "That's a <b>preposterous</b> idea.",
+    "ko": "그건 터무니없는 생각이야."
+   }
+  ],
+  "note": "absurd와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prodigal",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "낭비하는, 방탕한",
+  "meaning_en": "Wastefully spending.",
+  "examples": [
+   {
+    "en": "The <b>prodigal</b> son returned home broke.",
+    "ko": "방탕한 아들이 빈털터리로 집에 돌아왔다."
+   }
+  ],
+  "note": "prodigal son은 돌아온 탕아예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "punctilious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "격식을 꼼꼼히 차리는",
+  "meaning_en": "Very careful about rules and details.",
+  "examples": [
+   {
+    "en": "He's <b>punctilious</b> about etiquette.",
+    "ko": "그는 예절을 아주 꼼꼼히 지킨다."
+   }
+  ],
+  "note": "punctual(시간 엄수)과 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "querulous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "불평하는, 짜증 섞인",
+  "meaning_en": "Complaining in a whining way.",
+  "examples": [
+   {
+    "en": "A <b>querulous</b> voice came from the back seat.",
+    "ko": "뒷좌석에서 투덜거리는 목소리가 들렸다."
+   }
+  ],
+  "note": "whiny의 문어체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rapport",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "친밀한 관계, 교감",
+  "meaning_en": "A friendly connection.",
+  "examples": [
+   {
+    "en": "She quickly built <b>rapport</b> with her clients.",
+    "ko": "그녀는 고객들과 금세 친밀감을 쌓았다."
+   }
+  ],
+  "note": "t는 묵음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rectify",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "바로잡다",
+  "meaning_en": "To correct something wrong.",
+  "examples": [
+   {
+    "en": "We'll <b>rectify</b> the error immediately.",
+    "ko": "즉시 오류를 바로잡겠습니다."
+   }
+  ],
+  "note": "fix의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "relegate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(낮은 지위로) 밀어내다, 강등시키다",
+  "meaning_en": "To move to a lower position.",
+  "examples": [
+   {
+    "en": "He was <b>relegated</b> to the bench.",
+    "ko": "그는 벤치로 밀려났다."
+   }
+  ],
+  "note": "축구 리그 강등에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "relinquish",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "포기하다, 내주다",
+  "meaning_en": "To give up control.",
+  "examples": [
+   {
+    "en": "He refused to <b>relinquish</b> power.",
+    "ko": "그는 권력 이양을 거부했다."
+   }
+  ],
+  "note": "give up의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reminisce",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "추억에 잠기다",
+  "meaning_en": "To talk about pleasant past events.",
+  "examples": [
+   {
+    "en": "We <b>reminisced</b> about our school days.",
+    "ko": "우리는 학창 시절을 추억했다."
+   }
+  ],
+  "note": "reminisce about로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "renounce",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "포기하다, 버리다",
+  "meaning_en": "To formally give up.",
+  "examples": [
+   {
+    "en": "She <b>renounced</b> her citizenship.",
+    "ko": "그녀는 시민권을 포기했다."
+   }
+  ],
+  "note": "renunciation은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rescind",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "철회하다, 폐지하다",
+  "meaning_en": "To officially cancel.",
+  "examples": [
+   {
+    "en": "The company <b>rescinded</b> the job offer.",
+    "ko": "회사는 채용 제안을 철회했다."
+   }
+  ],
+  "note": "revoke와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "resolute",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "단호한",
+  "meaning_en": "Determined and firm.",
+  "examples": [
+   {
+    "en": "She remained <b>resolute</b> in her decision.",
+    "ko": "그녀는 결정에 흔들림이 없었다."
+   }
+  ],
+  "note": "resolution은 결심이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reverence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "숭배, 경외",
+  "meaning_en": "Deep respect.",
+  "examples": [
+   {
+    "en": "They speak of him with <b>reverence</b>.",
+    "ko": "그들은 그를 경외심을 담아 이야기한다."
+   }
+  ],
+  "note": "revere는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rhetoric",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "미사여구, 수사",
+  "meaning_en": "Persuasive (often empty) speech.",
+  "examples": [
+   {
+    "en": "It's all <b>rhetoric</b> and no action.",
+    "ko": "다 말뿐이고 행동은 없어."
+   }
+  ],
+  "note": "rhetorical question은 수사 의문문이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sagacious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "현명한",
+  "meaning_en": "Wise and good at judging.",
+  "examples": [
+   {
+    "en": "She's a <b>sagacious</b> leader.",
+    "ko": "그녀는 현명한 지도자다."
+   }
+  ],
+  "note": "sage는 현자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sanguine",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "낙관적인",
+  "meaning_en": "Optimistic, especially in a bad situation.",
+  "examples": [
+   {
+    "en": "He's <b>sanguine</b> about the economy.",
+    "ko": "그는 경제를 낙관한다."
+   }
+  ],
+  "note": "원래 피의라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sardonic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "냉소적인, 비웃는",
+  "meaning_en": "Mocking in a cynical way.",
+  "examples": [
+   {
+    "en": "He gave a <b>sardonic</b> smile.",
+    "ko": "그는 냉소적인 미소를 지었다."
+   }
+  ],
+  "note": "sarcastic과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scrupulous",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "꼼꼼한, 양심적인",
+  "meaning_en": "Very careful and honest.",
+  "examples": [
+   {
+    "en": "She keeps <b>scrupulous</b> records.",
+    "ko": "그녀는 꼼꼼하게 기록을 남긴다."
+   }
+  ],
+  "note": "unscrupulous는 파렴치한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scrutinize",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "면밀히 조사하다",
+  "meaning_en": "To examine closely.",
+  "examples": [
+   {
+    "en": "The deal will be <b>scrutinized</b> by regulators.",
+    "ko": "그 거래는 규제 당국의 면밀한 조사를 받을 것이다."
+   }
+  ],
+  "note": "scrutiny는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sedentary",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "주로 앉아서 하는",
+  "meaning_en": "Involving little movement.",
+  "examples": [
+   {
+    "en": "A <b>sedentary</b> lifestyle is bad for your back.",
+    "ko": "앉아서만 지내는 생활은 허리에 안 좋다."
+   }
+  ],
+  "note": "desk job과 함께 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "servile",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "비굴한",
+  "meaning_en": "Too eager to obey.",
+  "examples": [
+   {
+    "en": "His <b>servile</b> attitude toward the boss is annoying.",
+    "ko": "상사에 대한 그의 비굴한 태도가 거슬린다."
+   }
+  ],
+  "note": "subservient와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "solace",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "위안",
+  "meaning_en": "Comfort in sadness.",
+  "examples": [
+   {
+    "en": "She found <b>solace</b> in music.",
+    "ko": "그녀는 음악에서 위안을 얻었다."
+   }
+  ],
+  "note": "find solace in으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "solicitous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "세심하게 챙기는",
+  "meaning_en": "Showing care for others.",
+  "examples": [
+   {
+    "en": "The staff were <b>solicitous</b> of our needs.",
+    "ko": "직원들은 우리 요구를 세심하게 챙겼다."
+   }
+  ],
+  "note": "solicit(간청하다)과 연결돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spurious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "그럴싸하지만 거짓인",
+  "meaning_en": "False but seeming real.",
+  "examples": [
+   {
+    "en": "He made <b>spurious</b> claims about his degree.",
+    "ko": "그는 학위에 대해 거짓 주장을 했다."
+   }
+  ],
+  "note": "bogus와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "squander",
+  "type": "단어 · 동사",
+  "context": "돈",
+  "meaning_ko": "낭비하다",
+  "meaning_en": "To waste foolishly.",
+  "examples": [
+   {
+    "en": "Don't <b>squander</b> this opportunity.",
+    "ko": "이 기회를 날리지 마."
+   }
+  ],
+  "note": "squander money/chance로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stoic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "금욕적인, 감정을 드러내지 않는",
+  "meaning_en": "Enduring pain without complaint.",
+  "examples": [
+   {
+    "en": "He remained <b>stoic</b> at the funeral.",
+    "ko": "그는 장례식에서 담담함을 유지했다."
+   }
+  ],
+  "note": "스토아 철학에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strident",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "귀에 거슬리는, 강경한",
+  "meaning_en": "Loud and harsh; forceful.",
+  "examples": [
+   {
+    "en": "Her <b>strident</b> criticism made headlines.",
+    "ko": "그녀의 강경한 비판이 헤드라인을 장식했다."
+   }
+  ],
+  "note": "소리에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stringent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "엄격한",
+  "meaning_en": "Strict and precise.",
+  "examples": [
+   {
+    "en": "The lab has <b>stringent</b> safety rules.",
+    "ko": "그 연구소는 안전 규정이 엄격하다."
+   }
+  ],
+  "note": "strict보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stymie",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "방해하다, 좌절시키다",
+  "meaning_en": "To block progress.",
+  "examples": [
+   {
+    "en": "Red tape <b>stymied</b> the project.",
+    "ko": "관료주의가 프로젝트를 가로막았다."
+   }
+  ],
+  "note": "thwart와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "subjugate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "정복하다, 예속시키다",
+  "meaning_en": "To bring under control by force.",
+  "examples": [
+   {
+    "en": "The empire <b>subjugated</b> its neighbors.",
+    "ko": "그 제국은 이웃 나라들을 예속시켰다."
+   }
+  ],
+  "note": "역사 서술에 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "succinct",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "간결한",
+  "meaning_en": "Brief and clear.",
+  "examples": [
+   {
+    "en": "Please keep your answers <b>succinct</b>.",
+    "ko": "답은 간결하게 해 주세요."
+   }
+  ],
+  "note": "concise와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "superfluous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "불필요한",
+  "meaning_en": "More than needed.",
+  "examples": [
+   {
+    "en": "Cut any <b>superfluous</b> words.",
+    "ko": "불필요한 단어는 다 빼."
+   }
+  ],
+  "note": "redundant와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "surreptitious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "몰래 하는",
+  "meaning_en": "Done secretly.",
+  "examples": [
+   {
+    "en": "She took a <b>surreptitious</b> glance at her phone.",
+    "ko": "그녀는 몰래 휴대폰을 힐끗 봤다."
+   }
+  ],
+  "note": "furtive와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "timorous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "소심한",
+  "meaning_en": "Showing fear.",
+  "examples": [
+   {
+    "en": "A <b>timorous</b> voice answered the phone.",
+    "ko": "겁먹은 목소리가 전화를 받았다."
+   }
+  ],
+  "note": "timid의 문어체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "torpid",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "무기력한, 둔한",
+  "meaning_en": "Slow and inactive.",
+  "examples": [
+   {
+    "en": "The economy remains <b>torpid</b>.",
+    "ko": "경제가 여전히 무기력하다."
+   }
+  ],
+  "note": "torpor는 무기력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tractable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "다루기 쉬운",
+  "meaning_en": "Easy to control or deal with.",
+  "examples": [
+   {
+    "en": "The problem is more <b>tractable</b> than it looks.",
+    "ko": "그 문제는 보기보다 다루기 쉽다."
+   }
+  ],
+  "note": "intractable은 다루기 힘든이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "truculent",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "반항적인, 공격적인",
+  "meaning_en": "Eager to argue or fight.",
+  "examples": [
+   {
+    "en": "The <b>truculent</b> teenager slammed the door.",
+    "ko": "반항적인 십 대가 문을 쾅 닫았다."
+   }
+  ],
+  "note": "aggressive보다 문어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "venerate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "숭배하다",
+  "meaning_en": "To respect deeply.",
+  "examples": [
+   {
+    "en": "The monk is <b>venerated</b> by locals.",
+    "ko": "그 승려는 지역 주민들에게 숭배받는다."
+   }
+  ],
+  "note": "revere와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vex",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "짜증 나게 하다, 괴롭히다",
+  "meaning_en": "To annoy or worry.",
+  "examples": [
+   {
+    "en": "The question has <b>vexed</b> scientists for years.",
+    "ko": "그 질문은 수년간 과학자들을 괴롭혀 왔다."
+   }
+  ],
+  "note": "vexing은 골치 아픈이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inadvertent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무심코 한, 의도치 않은",
+  "meaning_en": "Not intentional.",
+  "examples": [
+   {
+    "en": "It was an <b>inadvertent</b> mistake.",
+    "ko": "그건 의도치 않은 실수였다."
+   }
+  ],
+  "note": "inadvertently는 부사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "aberrant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "일탈적인, 비정상적인",
+  "meaning_en": "Departing from what's normal.",
+  "examples": [
+   {
+    "en": "His <b>aberrant</b> behavior worried his teachers.",
+    "ko": "그의 비정상적인 행동이 선생님들을 걱정시켰다."
+   }
+  ],
+  "note": "aberration은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abrogate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "폐기하다",
+  "meaning_en": "To officially cancel a law or agreement.",
+  "examples": [
+   {
+    "en": "The treaty was <b>abrogated</b> in 1990.",
+    "ko": "그 조약은 1990년에 폐기됐다."
+   }
+  ],
+  "note": "법률·외교 용어예요."
+ }
+]

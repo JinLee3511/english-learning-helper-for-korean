@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "briefly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "잠깐, 간단히",
+  "meaning_en": "For a short time; in few words.",
+  "examples": [
+   {
+    "en": "Let me <b>briefly</b> explain.",
+    "ko": "간단히 설명할게."
+   }
+  ],
+  "note": "brief는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "definitely",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "확실히, 당연히",
+  "meaning_en": "Certainly; without doubt.",
+  "examples": [
+   {
+    "en": "I'm <b>definitely</b> coming.",
+    "ko": "나 무조건 갈게."
+   }
+  ],
+  "note": "대답으로 Definitely!만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deliberately",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "일부러",
+  "meaning_en": "On purpose.",
+  "examples": [
+   {
+    "en": "Did you <b>deliberately</b> ignore me?",
+    "ko": "너 일부러 나 무시했어?"
+   }
+  ],
+  "note": "on purpose와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "easily",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "쉽게",
+  "meaning_en": "Without difficulty.",
+  "examples": [
+   {
+    "en": "She <b>easily</b> passed the test.",
+    "ko": "그녀는 시험을 쉽게 통과했다."
+   }
+  ],
+  "note": "easily the best는 단연 최고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exactly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "정확히",
+  "meaning_en": "Precisely.",
+  "examples": [
+   {
+    "en": "That's <b>exactly</b> what I wanted.",
+    "ko": "그게 딱 내가 원하던 거야."
+   }
+  ],
+  "note": "대답으로 Exactly!는 바로 그거야예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "increasingly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "점점 더",
+  "meaning_en": "More and more.",
+  "examples": [
+   {
+    "en": "It's getting <b>increasingly</b> hard to find a job.",
+    "ko": "일자리 구하기가 점점 더 어려워진다."
+   }
+  ],
+  "note": "형용사 앞에 붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "initially",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "처음에는",
+  "meaning_en": "At the beginning.",
+  "examples": [
+   {
+    "en": "<b>Initially</b>, I didn't like him.",
+    "ko": "처음엔 그가 싫었어."
+   }
+  ],
+  "note": "at first와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "merely",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "단지",
+  "meaning_en": "Only; just.",
+  "examples": [
+   {
+    "en": "It was <b>merely</b> a suggestion.",
+    "ko": "그건 단지 제안이었을 뿐이야."
+   }
+  ],
+  "note": "just보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recently",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "최근에",
+  "meaning_en": "Not long ago.",
+  "examples": [
+   {
+    "en": "I <b>recently</b> moved to Busan.",
+    "ko": "최근에 부산으로 이사했어."
+   }
+  ],
+  "note": "lately와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "simply",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "그냥, 간단히",
+  "meaning_en": "Just; in an easy way.",
+  "examples": [
+   {
+    "en": "I <b>simply</b> forgot.",
+    "ko": "그냥 깜빡했어."
+   }
+  ],
+  "note": "강조로 simply amazing처럼도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "somewhat",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "다소",
+  "meaning_en": "To some degree.",
+  "examples": [
+   {
+    "en": "I was <b>somewhat</b> surprised.",
+    "ko": "좀 놀랐어."
+   }
+  ],
+  "note": "a little보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "specifically",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "특히, 구체적으로",
+  "meaning_en": "Particularly; in detail.",
+  "examples": [
+   {
+    "en": "I <b>specifically</b> asked for no onions.",
+    "ko": "양파 빼 달라고 분명히 말했는데요."
+   }
+  ],
+  "note": "구체적으로 강조할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strictly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "엄격하게",
+  "meaning_en": "In a strict way.",
+  "examples": [
+   {
+    "en": "Smoking is <b>strictly</b> prohibited.",
+    "ko": "흡연은 엄격히 금지돼 있다."
+   }
+  ],
+  "note": "strictly speaking은 엄밀히 말하면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "suddenly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "갑자기",
+  "meaning_en": "Quickly and unexpectedly.",
+  "examples": [
+   {
+    "en": "<b>Suddenly</b>, the lights went out.",
+    "ko": "갑자기 불이 나갔다."
+   }
+  ],
+  "note": "all of a sudden도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "usually",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "보통",
+  "meaning_en": "Most of the time.",
+  "examples": [
+   {
+    "en": "I <b>usually</b> walk to work.",
+    "ko": "난 보통 걸어서 출근해."
+   }
+  ],
+  "note": "빈도 부사는 일반동사 앞에 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "나누다, 공유하다",
+  "meaning_en": "To give part to others or use together.",
+  "examples": [
+   {
+    "en": "Can I <b>share</b> your umbrella?",
+    "ko": "우산 같이 써도 될까?"
+   }
+  ],
+  "note": "SNS 공유도 share예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solve",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "해결하다, 풀다",
+  "meaning_en": "To find an answer.",
+  "examples": [
+   {
+    "en": "We <b>solved</b> the problem together.",
+    "ko": "우리는 함께 문제를 해결했다."
+   }
+  ],
+  "note": "solution은 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "succeed",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "성공하다",
+  "meaning_en": "To achieve a goal.",
+  "examples": [
+   {
+    "en": "If you keep trying, you'll <b>succeed</b>.",
+    "ko": "계속 노력하면 성공할 거야."
+   }
+  ],
+  "note": "succeed in + -ing예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "suggest",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "제안하다",
+  "meaning_en": "To offer an idea.",
+  "examples": [
+   {
+    "en": "I <b>suggest</b> we leave early.",
+    "ko": "일찍 출발하자고 제안할게."
+   }
+  ],
+  "note": "suggest 뒤에 that절이나 -ing가 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "supply",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "공급하다",
+  "meaning_en": "To provide.",
+  "examples": [
+   {
+    "en": "The farm <b>supplies</b> eggs to local shops.",
+    "ko": "그 농장은 동네 가게에 달걀을 공급한다."
+   }
+  ],
+  "note": "명사로는 공급품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strive",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "노력하다, 애쓰다",
+  "meaning_en": "To try very hard.",
+  "examples": [
+   {
+    "en": "We <b>strive</b> to make customers happy.",
+    "ko": "저희는 고객 만족을 위해 노력합니다."
+   }
+  ],
+  "note": "try hard보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "substitute",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "대체하다",
+  "meaning_en": "To use one thing instead of another.",
+  "examples": [
+   {
+    "en": "You can <b>substitute</b> butter with oil.",
+    "ko": "버터 대신 기름을 써도 돼."
+   }
+  ],
+  "note": "명사로 대체품·교체 선수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sue",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "고소하다",
+  "meaning_en": "To take legal action against.",
+  "examples": [
+   {
+    "en": "She <b>sued</b> the company.",
+    "ko": "그녀는 회사를 고소했다."
+   }
+  ],
+  "note": "lawsuit은 소송이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "summarize",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "요약하다",
+  "meaning_en": "To give the main points.",
+  "examples": [
+   {
+    "en": "Can you <b>summarize</b> the article?",
+    "ko": "그 기사 요약해 줄래?"
+   }
+  ],
+  "note": "summary는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "supervise",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "감독하다",
+  "meaning_en": "To watch and direct.",
+  "examples": [
+   {
+    "en": "She <b>supervises</b> a team of ten.",
+    "ko": "그녀는 10명의 팀을 관리한다."
+   }
+  ],
+  "note": "supervisor는 관리자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tempt",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "유혹하다",
+  "meaning_en": "To make someone want something.",
+  "examples": [
+   {
+    "en": "Don't <b>tempt</b> me with cake.",
+    "ko": "케이크로 날 유혹하지 마."
+   }
+  ],
+  "note": "tempting은 끌리는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "terminate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "끝내다, 해지하다",
+  "meaning_en": "To end officially.",
+  "examples": [
+   {
+    "en": "They <b>terminated</b> the contract.",
+    "ko": "그들은 계약을 해지했다."
+   }
+  ],
+  "note": "end보다 공식적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tighten",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "조이다",
+  "meaning_en": "To make tighter.",
+  "examples": [
+   {
+    "en": "<b>Tighten</b> the screw a bit more.",
+    "ko": "나사를 좀 더 조여."
+   }
+  ],
+  "note": "tighten your belt는 허리띠를 졸라매다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trace",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "추적하다",
+  "meaning_en": "To find the origin or path.",
+  "examples": [
+   {
+    "en": "Police <b>traced</b> the call.",
+    "ko": "경찰이 전화를 추적했다."
+   }
+  ],
+  "note": "명사로는 흔적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unite",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "단결하다, 통합하다",
+  "meaning_en": "To join together.",
+  "examples": [
+   {
+    "en": "The crisis <b>united</b> the town.",
+    "ko": "그 위기가 마을을 단결시켰다."
+   }
+  ],
+  "note": "United States의 united예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "utilize",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "활용하다",
+  "meaning_en": "To use effectively.",
+  "examples": [
+   {
+    "en": "<b>Utilize</b> your free time well.",
+    "ko": "자유 시간을 잘 활용해."
+   }
+  ],
+  "note": "use보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "yield",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "양보하다, 산출하다",
+  "meaning_en": "To give way; to produce.",
+  "examples": [
+   {
+    "en": "<b>Yield</b> to pedestrians.",
+    "ko": "보행자에게 양보하세요."
+   }
+  ],
+  "note": "미국 도로 표지판에서 볼 수 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "retain",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "유지하다, 보유하다",
+  "meaning_en": "To keep.",
+  "examples": [
+   {
+    "en": "The soup <b>retains</b> heat well.",
+    "ko": "그 수프는 열을 잘 유지한다."
+   }
+  ],
+  "note": "keep보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "retrieve",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "되찾다, 가져오다",
+  "meaning_en": "To get back.",
+  "examples": [
+   {
+    "en": "I need to <b>retrieve</b> my files.",
+    "ko": "파일을 복구해야 해."
+   }
+  ],
+  "note": "개가 공을 물어 올 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prosper",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "번영하다",
+  "meaning_en": "To succeed and grow.",
+  "examples": [
+   {
+    "en": "The town <b>prospered</b> after the new port opened.",
+    "ko": "새 항구가 생긴 뒤 마을이 번창했다."
+   }
+  ],
+  "note": "prosperity는 번영이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "presume",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "추정하다",
+  "meaning_en": "To suppose something is true.",
+  "examples": [
+   {
+    "en": "I <b>presume</b> you're the new teacher?",
+    "ko": "새로 오신 선생님이시죠?"
+   }
+  ],
+  "note": "assume과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nourish",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "영양분을 주다",
+  "meaning_en": "To feed for health.",
+  "examples": [
+   {
+    "en": "This cream <b>nourishes</b> dry skin.",
+    "ko": "이 크림은 건조한 피부에 영양을 준다."
+   }
+  ],
+  "note": "화장품 광고에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "migrate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "이주하다",
+  "meaning_en": "To move to another place.",
+  "examples": [
+   {
+    "en": "Birds <b>migrate</b> south in winter.",
+    "ko": "새들은 겨울에 남쪽으로 이동한다."
+   }
+  ],
+  "note": "데이터 이전에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "multiply",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "곱하다, 늘어나다",
+  "meaning_en": "To increase in number.",
+  "examples": [
+   {
+    "en": "Problems <b>multiplied</b> quickly.",
+    "ko": "문제가 빠르게 늘어났다."
+   }
+  ],
+  "note": "수학의 곱하기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "manipulate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "조종하다",
+  "meaning_en": "To control unfairly.",
+  "examples": [
+   {
+    "en": "He tried to <b>manipulate</b> her.",
+    "ko": "그는 그녀를 조종하려 했다."
+   }
+  ],
+  "note": "부정적인 뜻이 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "instruct",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "지시하다, 가르치다",
+  "meaning_en": "To tell or teach.",
+  "examples": [
+   {
+    "en": "We were <b>instructed</b> to wait.",
+    "ko": "우리는 기다리라는 지시를 받았다."
+   }
+  ],
+  "note": "instructor는 강사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "foresee",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "예견하다",
+  "meaning_en": "To predict.",
+  "examples": [
+   {
+    "en": "Nobody could <b>foresee</b> the storm.",
+    "ko": "아무도 그 폭풍을 예상하지 못했다."
+   }
+  ],
+  "note": "fore(앞)+see예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flourish",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "번성하다, 잘 자라다",
+  "meaning_en": "To grow well.",
+  "examples": [
+   {
+    "en": "Her business is <b>flourishing</b>.",
+    "ko": "그녀의 사업이 번창하고 있다."
+   }
+  ],
+  "note": "식물이 잘 자랄 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dwell",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "곱씹다, 살다",
+  "meaning_en": "To keep thinking about; to live.",
+  "examples": [
+   {
+    "en": "Don't <b>dwell</b> on your mistakes.",
+    "ko": "실수를 너무 곱씹지 마."
+   }
+  ],
+  "note": "dwell on으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "derive",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "얻다, 유래하다",
+  "meaning_en": "To get from a source.",
+  "examples": [
+   {
+    "en": "The word is <b>derived</b> from Latin.",
+    "ko": "그 단어는 라틴어에서 유래했다."
+   }
+  ],
+  "note": "derive pleasure from은 ~에서 즐거움을 얻다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cultivate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "재배하다, 기르다",
+  "meaning_en": "To grow plants; to develop.",
+  "examples": [
+   {
+    "en": "Try to <b>cultivate</b> good habits.",
+    "ko": "좋은 습관을 길러 봐."
+   }
+  ],
+  "note": "관계를 쌓을 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "concede",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "인정하다, 내주다",
+  "meaning_en": "To admit something unwillingly.",
+  "examples": [
+   {
+    "en": "I <b>concede</b> that you were right.",
+    "ko": "네가 옳았다는 거 인정해."
+   }
+  ],
+  "note": "경기에서 점수를 내줄 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compose",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "작곡하다, 구성하다",
+  "meaning_en": "To create music or writing.",
+  "examples": [
+   {
+    "en": "He <b>composed</b> a song for her.",
+    "ko": "그는 그녀를 위해 노래를 작곡했다."
+   }
+  ],
+  "note": "compose yourself는 마음을 가라앉히다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sponsor",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "후원하다",
+  "meaning_en": "To support with money.",
+  "examples": [
+   {
+    "en": "A bank <b>sponsors</b> the festival.",
+    "ko": "한 은행이 그 축제를 후원한다."
+   }
+  ],
+  "note": "명사로 후원자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "empathy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공감",
+  "meaning_en": "The ability to share others' feelings.",
+  "examples": [
+   {
+    "en": "Good doctors show <b>empathy</b>.",
+    "ko": "좋은 의사는 공감할 줄 안다."
+   }
+  ],
+  "note": "sympathy는 동정에 가까워요."
+ }
+]

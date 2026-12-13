@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "achievement",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "성취, 업적",
+  "meaning_en": "Something done successfully with effort.",
+  "examples": [
+   {
+    "en": "Finishing the marathon was a big <b>achievement</b>.",
+    "ko": "마라톤 완주는 큰 성취였다."
+   }
+  ],
+  "note": "achieve는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "agreement",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "합의, 동의",
+  "meaning_en": "A shared decision or contract.",
+  "examples": [
+   {
+    "en": "We finally reached an <b>agreement</b>.",
+    "ko": "우리는 마침내 합의에 이르렀다."
+   }
+  ],
+  "note": "reach an agreement로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ambition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "야망, 포부",
+  "meaning_en": "A strong wish to succeed.",
+  "examples": [
+   {
+    "en": "Her <b>ambition</b> is to open a bakery.",
+    "ko": "그녀의 꿈은 빵집을 여는 것이다."
+   }
+  ],
+  "note": "ambitious는 야심 찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "barrier",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장벽",
+  "meaning_en": "Something that blocks.",
+  "examples": [
+   {
+    "en": "Language can be a <b>barrier</b> at first.",
+    "ko": "처음엔 언어가 장벽이 될 수 있다."
+   }
+  ],
+  "note": "language barrier는 언어 장벽이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "burden",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부담, 짐",
+  "meaning_en": "A heavy load or duty.",
+  "examples": [
+   {
+    "en": "I don't want to be a <b>burden</b> to you.",
+    "ko": "너한테 짐이 되고 싶지 않아."
+   }
+  ],
+  "note": "정신적 부담에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "capacity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수용력, 능력",
+  "meaning_en": "The maximum amount; ability.",
+  "examples": [
+   {
+    "en": "The hall has a <b>capacity</b> of 500.",
+    "ko": "그 홀은 500명을 수용한다."
+   }
+  ],
+  "note": "at full capacity는 꽉 찬 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "commitment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "헌신, 약속",
+  "meaning_en": "A promise or dedication.",
+  "examples": [
+   {
+    "en": "Having a dog is a big <b>commitment</b>.",
+    "ko": "개를 키우는 건 큰 책임이 따르는 일이다."
+   }
+  ],
+  "note": "commit은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consequence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "결과",
+  "meaning_en": "A result, often bad.",
+  "examples": [
+   {
+    "en": "Think about the <b>consequences</b> first.",
+    "ko": "결과를 먼저 생각해 봐."
+   }
+  ],
+  "note": "주로 복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "contribution",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기여, 기부",
+  "meaning_en": "Something given to help.",
+  "examples": [
+   {
+    "en": "Thanks for your <b>contribution</b> to the project.",
+    "ko": "프로젝트에 기여해 줘서 고마워."
+   }
+  ],
+  "note": "contribute는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "criticism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비판",
+  "meaning_en": "Words pointing out faults.",
+  "examples": [
+   {
+    "en": "He doesn't take <b>criticism</b> well.",
+    "ko": "그는 비판을 잘 못 받아들인다."
+   }
+  ],
+  "note": "constructive criticism은 건설적 비판이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "decision",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "결정",
+  "meaning_en": "A choice made after thinking.",
+  "examples": [
+   {
+    "en": "It was a tough <b>decision</b>.",
+    "ko": "어려운 결정이었어."
+   }
+  ],
+  "note": "make a decision으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "delight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기쁨",
+  "meaning_en": "Great pleasure.",
+  "examples": [
+   {
+    "en": "To my <b>delight</b>, she said yes.",
+    "ko": "기쁘게도 그녀가 승낙했다."
+   }
+  ],
+  "note": "delightful은 즐거운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "difference",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "차이",
+  "meaning_en": "The way things are not the same.",
+  "examples": [
+   {
+    "en": "Can you tell the <b>difference</b>?",
+    "ko": "차이 알겠어?"
+   }
+  ],
+  "note": "make a difference는 변화를 만들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "discovery",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발견",
+  "meaning_en": "Finding something new.",
+  "examples": [
+   {
+    "en": "The <b>discovery</b> of the old letters surprised us.",
+    "ko": "옛 편지들을 발견해서 놀랐다."
+   }
+  ],
+  "note": "discover는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emphasis",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "강조",
+  "meaning_en": "Special importance.",
+  "examples": [
+   {
+    "en": "The school puts <b>emphasis</b> on reading.",
+    "ko": "그 학교는 독서를 강조한다."
+   }
+  ],
+  "note": "put emphasis on으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "factor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "요인",
+  "meaning_en": "Something that affects a result.",
+  "examples": [
+   {
+    "en": "Price is the main <b>factor</b> for me.",
+    "ko": "나한텐 가격이 제일 중요한 요인이야."
+   }
+  ],
+  "note": "key factor는 핵심 요인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "failure",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "실패",
+  "meaning_en": "Lack of success.",
+  "examples": [
+   {
+    "en": "<b>Failure</b> is part of learning.",
+    "ko": "실패는 배움의 일부다."
+   }
+  ],
+  "note": "fail은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flexibility",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유연성",
+  "meaning_en": "Ability to change easily.",
+  "examples": [
+   {
+    "en": "I like the <b>flexibility</b> of remote work.",
+    "ko": "재택근무의 유연함이 좋아."
+   }
+  ],
+  "note": "flexible은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frustration",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "좌절감, 짜증",
+  "meaning_en": "Feeling upset because you can't do something.",
+  "examples": [
+   {
+    "en": "I understand your <b>frustration</b>.",
+    "ko": "네가 답답한 거 이해해."
+   }
+  ],
+  "note": "frustrated는 짜증 난 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "goal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "목표",
+  "meaning_en": "Something you aim to achieve.",
+  "examples": [
+   {
+    "en": "My <b>goal</b> is to read 20 books this year.",
+    "ko": "올해 목표는 책 20권 읽기야."
+   }
+  ],
+  "note": "축구의 골도 같은 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "investment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "투자",
+  "meaning_en": "Money or time put in for future gain.",
+  "examples": [
+   {
+    "en": "A good mattress is a smart <b>investment</b>.",
+    "ko": "좋은 매트리스는 현명한 투자야."
+   }
+  ],
+  "note": "invest는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "journey",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여정",
+  "meaning_en": "A long trip.",
+  "examples": [
+   {
+    "en": "Life is a <b>journey</b>.",
+    "ko": "인생은 여정이다."
+   }
+  ],
+  "note": "trip보다 길고 의미 있는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "judgment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "판단",
+  "meaning_en": "An opinion or decision.",
+  "examples": [
+   {
+    "en": "I trust your <b>judgment</b>.",
+    "ko": "네 판단을 믿어."
+   }
+  ],
+  "note": "영국식 철자는 judgement예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "knowledge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지식",
+  "meaning_en": "Information and understanding.",
+  "examples": [
+   {
+    "en": "He has a lot of <b>knowledge</b> about wine.",
+    "ko": "그는 와인에 대해 아는 게 많다."
+   }
+  ],
+  "note": "셀 수 없는 명사예요. k는 묵음."
+ },
+ {
+  "level": "intermediate",
+  "expression": "memory",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기억, 추억",
+  "meaning_en": "Something remembered.",
+  "examples": [
+   {
+    "en": "I have good <b>memories</b> of that summer.",
+    "ko": "그 여름에 좋은 추억이 있어."
+   }
+  ],
+  "note": "컴퓨터 메모리에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "minority",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소수",
+  "meaning_en": "The smaller group.",
+  "examples": [
+   {
+    "en": "Only a <b>minority</b> voted against it.",
+    "ko": "소수만이 반대표를 던졌다."
+   }
+  ],
+  "note": "반대는 majority예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "motivation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "동기, 의욕",
+  "meaning_en": "The reason or energy to do something.",
+  "examples": [
+   {
+    "en": "I've lost all <b>motivation</b> to study.",
+    "ko": "공부할 의욕이 다 사라졌어."
+   }
+  ],
+  "note": "motivate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perspective",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관점",
+  "meaning_en": "A way of seeing things.",
+  "examples": [
+   {
+    "en": "Try to see it from my <b>perspective</b>.",
+    "ko": "내 입장에서 한번 봐 줘."
+   }
+  ],
+  "note": "put things in perspective는 균형 있게 보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "schedule",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "일정",
+  "meaning_en": "A plan of times and events.",
+  "examples": [
+   {
+    "en": "My <b>schedule</b> is packed this week.",
+    "ko": "이번 주 일정이 꽉 찼어."
+   }
+  ],
+  "note": "미국은 스케줄, 영국은 셰듈 발음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shortage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부족",
+  "meaning_en": "Not enough of something.",
+  "examples": [
+   {
+    "en": "There's a <b>shortage</b> of nurses.",
+    "ko": "간호사가 부족하다."
+   }
+  ],
+  "note": "short(모자란)에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solution",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해결책",
+  "meaning_en": "A way to fix a problem.",
+  "examples": [
+   {
+    "en": "We need a better <b>solution</b>.",
+    "ko": "더 나은 해결책이 필요해."
+   }
+  ],
+  "note": "solve는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "source",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원천, 출처",
+  "meaning_en": "Where something comes from.",
+  "examples": [
+   {
+    "en": "What's your <b>source</b> for that news?",
+    "ko": "그 소식 출처가 어디야?"
+   }
+  ],
+  "note": "source of income은 수입원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strategy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전략",
+  "meaning_en": "A plan to reach a goal.",
+  "examples": [
+   {
+    "en": "What's your <b>strategy</b> for the exam?",
+    "ko": "시험 전략이 뭐야?"
+   }
+  ],
+  "note": "전술은 tactic이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strength",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "힘, 강점",
+  "meaning_en": "Power; a good quality.",
+  "examples": [
+   {
+    "en": "Patience is her greatest <b>strength</b>.",
+    "ko": "인내심이 그녀의 가장 큰 강점이다."
+   }
+  ],
+  "note": "반대는 weakness예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stress",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스트레스, 강조",
+  "meaning_en": "Mental pressure; emphasis.",
+  "examples": [
+   {
+    "en": "Exercise helps with <b>stress</b>.",
+    "ko": "운동은 스트레스 해소에 도움이 된다."
+   }
+  ],
+  "note": "동사로 강조하다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "success",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "성공",
+  "meaning_en": "Achieving what you wanted.",
+  "examples": [
+   {
+    "en": "The party was a huge <b>success</b>.",
+    "ko": "파티는 대성공이었다."
+   }
+  ],
+  "note": "successful은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "suggestion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "제안",
+  "meaning_en": "An idea offered.",
+  "examples": [
+   {
+    "en": "Can I make a <b>suggestion</b>?",
+    "ko": "제안 하나 해도 될까?"
+   }
+  ],
+  "note": "make a suggestion으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "summary",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "요약",
+  "meaning_en": "A short version of the main points.",
+  "examples": [
+   {
+    "en": "Give me a quick <b>summary</b>.",
+    "ko": "간단히 요약해 줘."
+   }
+  ],
+  "note": "in summary는 요약하면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "support",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지지, 지원",
+  "meaning_en": "Help and encouragement.",
+  "examples": [
+   {
+    "en": "Thanks for your <b>support</b>.",
+    "ko": "응원해 줘서 고마워."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surface",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "표면",
+  "meaning_en": "The outside or top layer.",
+  "examples": [
+   {
+    "en": "Wipe the <b>surface</b> clean.",
+    "ko": "표면을 깨끗이 닦아."
+   }
+  ],
+  "note": "on the surface는 겉으로는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "talent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재능",
+  "meaning_en": "A natural ability.",
+  "examples": [
+   {
+    "en": "She has a real <b>talent</b> for drawing.",
+    "ko": "그녀는 그림에 진짜 재능이 있다."
+   }
+  ],
+  "note": "talented는 재능 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "target",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "목표, 대상",
+  "meaning_en": "Something aimed at.",
+  "examples": [
+   {
+    "en": "We hit our sales <b>target</b>.",
+    "ko": "우리는 판매 목표를 달성했다."
+   }
+  ],
+  "note": "target audience는 목표 고객층이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tendency",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경향",
+  "meaning_en": "A usual way of behaving.",
+  "examples": [
+   {
+    "en": "He has a <b>tendency</b> to exaggerate.",
+    "ko": "그는 과장하는 경향이 있다."
+   }
+  ],
+  "note": "tend to는 동사 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tradition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전통",
+  "meaning_en": "A custom passed down.",
+  "examples": [
+   {
+    "en": "It's a family <b>tradition</b>.",
+    "ko": "그건 우리 가족 전통이야."
+   }
+  ],
+  "note": "traditional은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "victory",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "승리",
+  "meaning_en": "A win.",
+  "examples": [
+   {
+    "en": "The team celebrated their <b>victory</b>.",
+    "ko": "팀은 승리를 축하했다."
+   }
+  ],
+  "note": "win보다 무게 있는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weakness",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "약점",
+  "meaning_en": "A weak point.",
+  "examples": [
+   {
+    "en": "Chocolate is my <b>weakness</b>.",
+    "ko": "초콜릿은 내 약점이야."
+   }
+  ],
+  "note": "못 참는 것을 농담처럼 말할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wealth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부, 재산",
+  "meaning_en": "A lot of money or possessions.",
+  "examples": [
+   {
+    "en": "Health is more important than <b>wealth</b>.",
+    "ko": "건강이 재산보다 중요하다."
+   }
+  ],
+  "note": "wealthy는 부유한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breakthrough",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "돌파구",
+  "meaning_en": "An important new discovery or progress.",
+  "examples": [
+   {
+    "en": "Scientists made a <b>breakthrough</b> in cancer research.",
+    "ko": "과학자들이 암 연구에서 돌파구를 찾았다."
+   }
+  ],
+  "note": "막혀 있던 일이 풀릴 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dilemma",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "딜레마",
+  "meaning_en": "A hard choice between two options.",
+  "examples": [
+   {
+    "en": "I'm in a real <b>dilemma</b>.",
+    "ko": "나 진짜 딜레마에 빠졌어."
+   }
+  ],
+  "note": "두 선택지 모두 어려울 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compromise",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "타협",
+  "meaning_en": "An agreement where both sides give up something.",
+  "examples": [
+   {
+    "en": "Let's find a <b>compromise</b>.",
+    "ko": "타협점을 찾아보자."
+   }
+  ],
+  "note": "동사로도 써요."
+ }
+]

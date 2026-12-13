@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "cease",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "멈추다, 중단하다",
+  "meaning_en": "To stop.",
+  "examples": [
+   {
+    "en": "The noise finally <b>ceased</b> at midnight.",
+    "ko": "소음이 자정에야 멈췄다."
+   }
+  ],
+  "note": "stop보다 격식 있어요. never cease to amaze는 늘 놀랍다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "confuse",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "혼란스럽게 하다, 헷갈리다",
+  "meaning_en": "To make unclear; to mix up.",
+  "examples": [
+   {
+    "en": "I always <b>confuse</b> the twins.",
+    "ko": "난 늘 그 쌍둥이를 헷갈려."
+   }
+  ],
+  "note": "confused는 혼란스러운, confusing은 헷갈리게 하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consume",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "소비하다, 먹다",
+  "meaning_en": "To use up or eat.",
+  "examples": [
+   {
+    "en": "This car <b>consumes</b> a lot of fuel.",
+    "ko": "이 차는 연료를 많이 먹는다."
+   }
+  ],
+  "note": "consumer는 소비자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "disappoint",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "실망시키다",
+  "meaning_en": "To make someone sad by failing them.",
+  "examples": [
+   {
+    "en": "I don't want to <b>disappoint</b> my parents.",
+    "ko": "부모님을 실망시키고 싶지 않아."
+   }
+  ],
+  "note": "disappointed는 실망한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "discourage",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "의욕을 꺾다, 말리다",
+  "meaning_en": "To make less confident or stop from doing.",
+  "examples": [
+   {
+    "en": "Don't let one failure <b>discourage</b> you.",
+    "ko": "한 번 실패로 기죽지 마."
+   }
+  ],
+  "note": "반대는 encourage예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "endure",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "견디다",
+  "meaning_en": "To bear something difficult.",
+  "examples": [
+   {
+    "en": "She <b>endured</b> years of pain.",
+    "ko": "그녀는 수년간의 고통을 견뎠다."
+   }
+  ],
+  "note": "put up with보다 무거운 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "oppose",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "반대하다",
+  "meaning_en": "To disagree with and act against.",
+  "examples": [
+   {
+    "en": "Many residents <b>oppose</b> the new road.",
+    "ko": "많은 주민이 새 도로에 반대한다."
+   }
+  ],
+  "note": "be opposed to + 명사도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "promote",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "홍보하다, 승진시키다",
+  "meaning_en": "To advertise; to move up in rank.",
+  "examples": [
+   {
+    "en": "She got <b>promoted</b> to manager.",
+    "ko": "그녀는 매니저로 승진했다."
+   }
+  ],
+  "note": "get promoted로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "qualify",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "자격을 얻다",
+  "meaning_en": "To meet the requirements.",
+  "examples": [
+   {
+    "en": "Our team <b>qualified</b> for the finals.",
+    "ko": "우리 팀이 결승 진출 자격을 얻었다."
+   }
+  ],
+  "note": "qualified는 자격 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "satisfy",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "만족시키다",
+  "meaning_en": "To please or meet a need.",
+  "examples": [
+   {
+    "en": "Nothing seems to <b>satisfy</b> him.",
+    "ko": "걔는 뭘 해도 만족을 못 하는 것 같아."
+   }
+  ],
+  "note": "satisfied는 만족한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seek",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "찾다, 구하다",
+  "meaning_en": "To look for.",
+  "examples": [
+   {
+    "en": "He's <b>seeking</b> advice from a lawyer.",
+    "ko": "그는 변호사에게 조언을 구하고 있다."
+   }
+  ],
+  "note": "look for보다 격식 있어요. 과거형 sought."
+ },
+ {
+  "level": "intermediate",
+  "expression": "select",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "고르다, 선택하다",
+  "meaning_en": "To choose carefully.",
+  "examples": [
+   {
+    "en": "<b>Select</b> your seat on the screen.",
+    "ko": "화면에서 좌석을 선택하세요."
+   }
+  ],
+  "note": "choose보다 신중한 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "submit",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "제출하다",
+  "meaning_en": "To hand in.",
+  "examples": [
+   {
+    "en": "<b>Submit</b> your report by Friday.",
+    "ko": "금요일까지 보고서를 제출하세요."
+   }
+  ],
+  "note": "hand in과 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "suffer",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "고통받다, 시달리다",
+  "meaning_en": "To experience pain or difficulty.",
+  "examples": [
+   {
+    "en": "He <b>suffers</b> from back pain.",
+    "ko": "그는 허리 통증에 시달린다."
+   }
+  ],
+  "note": "suffer from + 병명이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surround",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "둘러싸다",
+  "meaning_en": "To be all around.",
+  "examples": [
+   {
+    "en": "The house is <b>surrounded</b> by trees.",
+    "ko": "그 집은 나무로 둘러싸여 있다."
+   }
+  ],
+  "note": "surroundings는 주변 환경이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "survive",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "살아남다, 버텨 내다",
+  "meaning_en": "To continue to live or exist.",
+  "examples": [
+   {
+    "en": "I barely <b>survived</b> finals week.",
+    "ko": "기말고사 주간 겨우 버텼어."
+   }
+  ],
+  "note": "과장해서 힘든 일을 버틴 것에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "threaten",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "위협하다",
+  "meaning_en": "To say you will cause harm.",
+  "examples": [
+   {
+    "en": "He <b>threatened</b> to quit.",
+    "ko": "그는 그만두겠다고 협박했다."
+   }
+  ],
+  "note": "threaten to + 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "transform",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "완전히 바꾸다",
+  "meaning_en": "To change completely.",
+  "examples": [
+   {
+    "en": "The new paint <b>transformed</b> the room.",
+    "ko": "새 페인트로 방이 완전히 달라졌다."
+   }
+  ],
+  "note": "change보다 변화가 커요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "advertise",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "광고하다",
+  "meaning_en": "To promote publicly.",
+  "examples": [
+   {
+    "en": "They <b>advertise</b> on social media.",
+    "ko": "그들은 SNS에 광고한다."
+   }
+  ],
+  "note": "ad, advertisement는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "amaze",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "깜짝 놀라게 하다",
+  "meaning_en": "To surprise greatly.",
+  "examples": [
+   {
+    "en": "Her talent never fails to <b>amaze</b> me.",
+    "ko": "그녀의 재능은 늘 날 놀라게 해."
+   }
+  ],
+  "note": "amazing은 놀라운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "assist",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "돕다",
+  "meaning_en": "To help.",
+  "examples": [
+   {
+    "en": "Can I <b>assist</b> you with anything?",
+    "ko": "도와드릴 일 있을까요?"
+   }
+  ],
+  "note": "help보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bend",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "구부리다",
+  "meaning_en": "To make or become curved.",
+  "examples": [
+   {
+    "en": "<b>Bend</b> your knees when you lift.",
+    "ko": "들 때 무릎을 굽혀."
+   }
+  ],
+  "note": "bend the rules는 규칙을 융통성 있게 적용하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bury",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "묻다",
+  "meaning_en": "To put under the ground.",
+  "examples": [
+   {
+    "en": "The dog <b>buried</b> its bone.",
+    "ko": "개가 뼈다귀를 묻었다."
+   }
+  ],
+  "note": "발음은 베리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clarify",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "명확히 하다",
+  "meaning_en": "To make clearer.",
+  "examples": [
+   {
+    "en": "Could you <b>clarify</b> what you mean?",
+    "ko": "무슨 뜻인지 분명히 말해 줄래?"
+   }
+  ],
+  "note": "회의에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "classify",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "분류하다",
+  "meaning_en": "To arrange into groups.",
+  "examples": [
+   {
+    "en": "Books are <b>classified</b> by subject.",
+    "ko": "책은 주제별로 분류돼 있다."
+   }
+  ],
+  "note": "classified는 기밀의라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compensate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "보상하다",
+  "meaning_en": "To make up for a loss.",
+  "examples": [
+   {
+    "en": "The airline <b>compensated</b> us for the delay.",
+    "ko": "항공사가 지연에 대해 보상해 줬다."
+   }
+  ],
+  "note": "compensate for + 손해예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "conceal",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "숨기다",
+  "meaning_en": "To hide.",
+  "examples": [
+   {
+    "en": "He tried to <b>conceal</b> his anger.",
+    "ko": "그는 화를 숨기려 했다."
+   }
+  ],
+  "note": "hide보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "conduct",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "수행하다, 지휘하다",
+  "meaning_en": "To carry out; to lead.",
+  "examples": [
+   {
+    "en": "We <b>conducted</b> a survey.",
+    "ko": "우리는 설문 조사를 실시했다."
+   }
+  ],
+  "note": "명사는 행동이라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "congratulate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "축하하다",
+  "meaning_en": "To praise for success.",
+  "examples": [
+   {
+    "en": "I <b>congratulated</b> her on her new job.",
+    "ko": "새 직장 얻은 걸 축하해 줬다."
+   }
+  ],
+  "note": "congratulate A on B 형태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "conserve",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "아끼다, 보존하다",
+  "meaning_en": "To save from waste.",
+  "examples": [
+   {
+    "en": "Turn off lights to <b>conserve</b> energy.",
+    "ko": "에너지를 아끼려면 불을 꺼."
+   }
+  ],
+  "note": "save보다 환경적인 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "construct",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "건설하다",
+  "meaning_en": "To build.",
+  "examples": [
+   {
+    "en": "They're <b>constructing</b> a new bridge.",
+    "ko": "그들은 새 다리를 짓고 있다."
+   }
+  ],
+  "note": "under construction은 공사 중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "convert",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "바꾸다, 전환하다",
+  "meaning_en": "To change into another form.",
+  "examples": [
+   {
+    "en": "We <b>converted</b> the garage into a gym.",
+    "ko": "차고를 헬스장으로 바꿨다."
+   }
+  ],
+  "note": "convert A into B예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "define",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "정의하다",
+  "meaning_en": "To explain the meaning.",
+  "examples": [
+   {
+    "en": "How do you <b>define</b> success?",
+    "ko": "너는 성공을 어떻게 정의해?"
+   }
+  ],
+  "note": "definition은 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dismiss",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "무시하다, 해산시키다",
+  "meaning_en": "To reject; to let go.",
+  "examples": [
+   {
+    "en": "Don't <b>dismiss</b> his idea so fast.",
+    "ko": "걔 생각을 그렇게 빨리 무시하지 마."
+   }
+  ],
+  "note": "수업을 마칠 때 Class dismissed라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emerge",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "나타나다",
+  "meaning_en": "To come out or appear.",
+  "examples": [
+   {
+    "en": "The sun <b>emerged</b> from the clouds.",
+    "ko": "해가 구름 사이로 나왔다."
+   }
+  ],
+  "note": "emergency와 같은 뿌리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "enhance",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "향상시키다",
+  "meaning_en": "To improve.",
+  "examples": [
+   {
+    "en": "Lighting can <b>enhance</b> a photo.",
+    "ko": "조명이 사진을 살려 준다."
+   }
+  ],
+  "note": "improve보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frighten",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "겁주다",
+  "meaning_en": "To make afraid.",
+  "examples": [
+   {
+    "en": "Sorry, I didn't mean to <b>frighten</b> you.",
+    "ko": "미안, 겁주려던 건 아니었어."
+   }
+  ],
+  "note": "scare와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "generate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "만들어 내다",
+  "meaning_en": "To produce.",
+  "examples": [
+   {
+    "en": "The event <b>generated</b> a lot of interest.",
+    "ko": "그 행사는 큰 관심을 불러일으켰다."
+   }
+  ],
+  "note": "전기·아이디어·수익 등에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grasp",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꽉 쥐다, 이해하다",
+  "meaning_en": "To hold firmly; to understand.",
+  "examples": [
+   {
+    "en": "It took me a while to <b>grasp</b> the rules.",
+    "ko": "규칙을 이해하는 데 시간이 좀 걸렸어."
+   }
+  ],
+  "note": "understand의 비유적 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "illustrate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "보여 주다, 삽화를 그리다",
+  "meaning_en": "To explain with examples or pictures.",
+  "examples": [
+   {
+    "en": "Let me <b>illustrate</b> with a story.",
+    "ko": "이야기로 예를 들어 볼게."
+   }
+  ],
+  "note": "illustrator는 삽화가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "investigate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "조사하다",
+  "meaning_en": "To examine carefully.",
+  "examples": [
+   {
+    "en": "Police are <b>investigating</b> the fire.",
+    "ko": "경찰이 화재를 조사하고 있다."
+   }
+  ],
+  "note": "look into보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "linger",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "오래 남다, 머무르다",
+  "meaning_en": "To stay longer than expected.",
+  "examples": [
+   {
+    "en": "The smell <b>lingered</b> for days.",
+    "ko": "냄새가 며칠 동안 남아 있었다."
+   }
+  ],
+  "note": "여운이 남을 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "modify",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "수정하다",
+  "meaning_en": "To change slightly.",
+  "examples": [
+   {
+    "en": "You can <b>modify</b> the recipe.",
+    "ko": "레시피를 조금 바꿔도 돼."
+   }
+  ],
+  "note": "change보다 부분적인 변경이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "observe",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "관찰하다",
+  "meaning_en": "To watch carefully.",
+  "examples": [
+   {
+    "en": "Kids learn by <b>observing</b> adults.",
+    "ko": "아이들은 어른을 관찰하며 배운다."
+   }
+  ],
+  "note": "규칙을 지키다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overwhelm",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "압도하다",
+  "meaning_en": "To be too much for someone.",
+  "examples": [
+   {
+    "en": "All the choices <b>overwhelmed</b> me.",
+    "ko": "선택지가 너무 많아 압도됐어."
+   }
+  ],
+  "note": "overwhelmed는 벅찬 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perceive",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "인식하다",
+  "meaning_en": "To notice or understand.",
+  "examples": [
+   {
+    "en": "How do others <b>perceive</b> you?",
+    "ko": "다른 사람들이 너를 어떻게 봐?"
+   }
+  ],
+  "note": "perception은 인식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pollute",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "오염시키다",
+  "meaning_en": "To make dirty or harmful.",
+  "examples": [
+   {
+    "en": "Factories <b>pollute</b> the river.",
+    "ko": "공장들이 강을 오염시킨다."
+   }
+  ],
+  "note": "pollution은 오염이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "possess",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "소유하다",
+  "meaning_en": "To own or have.",
+  "examples": [
+   {
+    "en": "He <b>possesses</b> a rare talent.",
+    "ko": "그는 보기 드문 재능을 지녔다."
+   }
+  ],
+  "note": "have보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reinforce",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "강화하다",
+  "meaning_en": "To make stronger.",
+  "examples": [
+   {
+    "en": "Praise <b>reinforces</b> good habits.",
+    "ko": "칭찬은 좋은 습관을 강화한다."
+   }
+  ],
+  "note": "건물·생각 모두에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "restrict",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "제한하다",
+  "meaning_en": "To limit.",
+  "examples": [
+   {
+    "en": "The app <b>restricts</b> screen time for kids.",
+    "ko": "그 앱은 아이들의 화면 시간을 제한한다."
+   }
+  ],
+  "note": "restriction은 제한이에요."
+ }
+]

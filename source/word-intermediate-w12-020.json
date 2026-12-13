@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "revive",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "되살리다, 회복시키다",
+  "meaning_en": "To bring back to life or use.",
+  "examples": [
+   {
+    "en": "They <b>revived</b> an old tradition.",
+    "ko": "그들은 옛 전통을 되살렸다."
+   }
+  ],
+  "note": "revival은 부활이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "revolve",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "회전하다, 중심으로 돌다",
+  "meaning_en": "To turn in a circle; to center on.",
+  "examples": [
+   {
+    "en": "His life <b>revolves</b> around his kids.",
+    "ko": "그의 삶은 아이들 중심으로 돌아간다."
+   }
+  ],
+  "note": "revolve around로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roam",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "돌아다니다",
+  "meaning_en": "To wander freely.",
+  "examples": [
+   {
+    "en": "Chickens <b>roam</b> freely on the farm.",
+    "ko": "농장에서 닭들이 자유롭게 돌아다닌다."
+   }
+  ],
+  "note": "roaming은 해외 로밍이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "salute",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "경례하다, 경의를 표하다",
+  "meaning_en": "To show respect, often with a hand gesture.",
+  "examples": [
+   {
+    "en": "The soldiers <b>saluted</b> the flag.",
+    "ko": "군인들이 국기에 경례했다."
+   }
+  ],
+  "note": "명사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seal",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "봉하다, 밀봉하다",
+  "meaning_en": "To close tightly.",
+  "examples": [
+   {
+    "en": "<b>Seal</b> the envelope before mailing it.",
+    "ko": "부치기 전에 봉투를 봉해."
+   }
+  ],
+  "note": "seal the deal은 계약을 성사시키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shatter",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "산산조각 나다",
+  "meaning_en": "To break into many pieces.",
+  "examples": [
+   {
+    "en": "The glass <b>shattered</b> on the floor.",
+    "ko": "유리가 바닥에 산산조각 났다."
+   }
+  ],
+  "note": "꿈·희망이 깨질 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shed",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(털·잎을) 떨어뜨리다, 흘리다",
+  "meaning_en": "To let fall off; to get rid of.",
+  "examples": [
+   {
+    "en": "My dog <b>sheds</b> everywhere.",
+    "ko": "우리 개 털이 사방에 빠져."
+   }
+  ],
+  "note": "shed tears는 눈물을 흘리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shove",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "밀치다",
+  "meaning_en": "To push roughly.",
+  "examples": [
+   {
+    "en": "Someone <b>shoved</b> me on the subway.",
+    "ko": "지하철에서 누가 날 밀쳤어."
+   }
+  ],
+  "note": "push보다 거칠어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shudder",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "몸서리치다",
+  "meaning_en": "To shake from fear or disgust.",
+  "examples": [
+   {
+    "en": "I <b>shudder</b> to think what could have happened.",
+    "ko": "무슨 일이 생겼을지 생각만 해도 몸서리쳐져."
+   }
+  ],
+  "note": "shiver는 추위로 떨다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sift",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "체로 치다, 면밀히 살피다",
+  "meaning_en": "To pass through a sieve; to examine.",
+  "examples": [
+   {
+    "en": "<b>Sift</b> the flour before mixing.",
+    "ko": "섞기 전에 밀가루를 체에 쳐."
+   }
+  ],
+  "note": "sift through는 샅샅이 살피다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "simulate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "모의 실험하다, 흉내 내다",
+  "meaning_en": "To imitate conditions.",
+  "examples": [
+   {
+    "en": "The game <b>simulates</b> real driving.",
+    "ko": "그 게임은 실제 운전을 재현한다."
+   }
+  ],
+  "note": "simulation은 시뮬레이션이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skim",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "대충 훑어보다",
+  "meaning_en": "To read quickly for main points.",
+  "examples": [
+   {
+    "en": "I only <b>skimmed</b> the report.",
+    "ko": "보고서는 대충 훑어만 봤어."
+   }
+  ],
+  "note": "skim milk는 탈지유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slam",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쾅 닫다, 혹평하다",
+  "meaning_en": "To shut loudly; to criticize.",
+  "examples": [
+   {
+    "en": "She <b>slammed</b> the door.",
+    "ko": "그녀는 문을 쾅 닫았다."
+   }
+  ],
+  "note": "slam dunk는 덩크슛이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slash",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "대폭 줄이다, 베다",
+  "meaning_en": "To cut greatly; to cut with a blade.",
+  "examples": [
+   {
+    "en": "The store <b>slashed</b> its prices.",
+    "ko": "가게가 가격을 대폭 낮췄다."
+   }
+  ],
+  "note": "/ 기호 이름도 slash예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smash",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "박살 내다",
+  "meaning_en": "To break violently.",
+  "examples": [
+   {
+    "en": "The ball <b>smashed</b> the window.",
+    "ko": "공이 창문을 박살 냈다."
+   }
+  ],
+  "note": "smash hit은 대히트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smear",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "번지게 하다, 비방하다",
+  "meaning_en": "To spread messily; to damage a reputation.",
+  "examples": [
+   {
+    "en": "My makeup got <b>smeared</b> in the rain.",
+    "ko": "비 때문에 화장이 번졌어."
+   }
+  ],
+  "note": "smear campaign은 흑색선전이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soar",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "치솟다",
+  "meaning_en": "To rise quickly; to fly high.",
+  "examples": [
+   {
+    "en": "Prices have <b>soared</b> this year.",
+    "ko": "올해 물가가 치솟았다."
+   }
+  ],
+  "note": "eagle이 하늘 높이 날 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sob",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "흐느끼다",
+  "meaning_en": "To cry loudly.",
+  "examples": [
+   {
+    "en": "The child <b>sobbed</b> after losing her toy.",
+    "ko": "아이는 장난감을 잃고 흐느꼈다."
+   }
+  ],
+  "note": "sob story는 눈물 짜는 사연이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "specify",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "명시하다",
+  "meaning_en": "To state exactly.",
+  "examples": [
+   {
+    "en": "Please <b>specify</b> the date and time.",
+    "ko": "날짜와 시간을 명시해 주세요."
+   }
+  ],
+  "note": "specific은 구체적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speculate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "추측하다, 투기하다",
+  "meaning_en": "To guess; to invest riskily.",
+  "examples": [
+   {
+    "en": "Fans <b>speculated</b> about the ending.",
+    "ko": "팬들이 결말을 추측했다."
+   }
+  ],
+  "note": "speculation은 추측이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spin",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "돌다, 돌리다",
+  "meaning_en": "To turn around quickly.",
+  "examples": [
+   {
+    "en": "My head is <b>spinning</b>.",
+    "ko": "머리가 빙빙 돌아."
+   }
+  ],
+  "note": "put a spin on은 다르게 포장하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sprint",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "전력 질주하다",
+  "meaning_en": "To run very fast.",
+  "examples": [
+   {
+    "en": "I <b>sprinted</b> to catch the bus.",
+    "ko": "버스 잡으려고 전력 질주했어."
+   }
+  ],
+  "note": "업무 단위 sprint도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stagger",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "비틀거리다, 시차를 두다",
+  "meaning_en": "To walk unsteadily; to spread out times.",
+  "examples": [
+   {
+    "en": "He <b>staggered</b> home after the party.",
+    "ko": "그는 파티 후 비틀거리며 집에 갔다."
+   }
+  ],
+  "note": "staggering은 어마어마한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "startle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "깜짝 놀라게 하다",
+  "meaning_en": "To surprise suddenly.",
+  "examples": [
+   {
+    "en": "Sorry, I didn't mean to <b>startle</b> you.",
+    "ko": "미안, 놀라게 하려던 건 아니야."
+   }
+  ],
+  "note": "startled는 놀란이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "steer",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "조종하다, 이끌다",
+  "meaning_en": "To control direction.",
+  "examples": [
+   {
+    "en": "She <b>steered</b> the conversation to work.",
+    "ko": "그녀는 대화를 일 얘기로 돌렸다."
+   }
+  ],
+  "note": "steering wheel은 핸들이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stimulate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "자극하다, 활성화하다",
+  "meaning_en": "To encourage activity.",
+  "examples": [
+   {
+    "en": "Coffee <b>stimulates</b> the brain.",
+    "ko": "커피는 뇌를 자극한다."
+   }
+  ],
+  "note": "stimulus는 자극이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sting",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쏘다, 따끔거리다",
+  "meaning_en": "To hurt with a small sharp pain.",
+  "examples": [
+   {
+    "en": "A bee <b>stung</b> me on the arm.",
+    "ko": "벌이 팔을 쏘았다."
+   }
+  ],
+  "note": "과거형 stung이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stitch",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꿰매다",
+  "meaning_en": "To sew.",
+  "examples": [
+   {
+    "en": "The doctor <b>stitched</b> up the cut.",
+    "ko": "의사가 상처를 꿰맸다."
+   }
+  ],
+  "note": "stitches는 바늘땀·봉합이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stomp",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쿵쿵 걷다",
+  "meaning_en": "To walk heavily, often angrily.",
+  "examples": [
+   {
+    "en": "He <b>stomped</b> out of the room.",
+    "ko": "그는 쿵쿵거리며 방을 나갔다."
+   }
+  ],
+  "note": "화났을 때의 걸음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strain",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "무리하게 하다, 거르다",
+  "meaning_en": "To overwork; to filter liquid.",
+  "examples": [
+   {
+    "en": "Don't <b>strain</b> your eyes.",
+    "ko": "눈을 혹사하지 마."
+   }
+  ],
+  "note": "명사로 부담·긴장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stumble",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "발이 걸리다, 우연히 발견하다",
+  "meaning_en": "To trip; to find by chance.",
+  "examples": [
+   {
+    "en": "I <b>stumbled</b> upon a great café.",
+    "ko": "우연히 괜찮은 카페를 발견했어."
+   }
+  ],
+  "note": "stumble across/upon으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subside",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "가라앉다",
+  "meaning_en": "To become less strong.",
+  "examples": [
+   {
+    "en": "The pain <b>subsided</b> after an hour.",
+    "ko": "통증이 한 시간 뒤 가라앉았다."
+   }
+  ],
+  "note": "폭풍·홍수에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "summon",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "소환하다, 부르다",
+  "meaning_en": "To order to come.",
+  "examples": [
+   {
+    "en": "He was <b>summoned</b> to the principal's office.",
+    "ko": "그는 교장실로 불려 갔다."
+   }
+  ],
+  "note": "용기를 내다는 summon up courage예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surpass",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "능가하다",
+  "meaning_en": "To be better than.",
+  "examples": [
+   {
+    "en": "Sales <b>surpassed</b> our expectations.",
+    "ko": "판매량이 예상을 뛰어넘었다."
+   }
+  ],
+  "note": "exceed와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "suspend",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "정지시키다, 매달다",
+  "meaning_en": "To stop for a time; to hang.",
+  "examples": [
+   {
+    "en": "His license was <b>suspended</b>.",
+    "ko": "그의 면허가 정지됐다."
+   }
+  ],
+  "note": "suspense는 긴장감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sustain",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "지속하다, 입다",
+  "meaning_en": "To keep going; to suffer (injury).",
+  "examples": [
+   {
+    "en": "He <b>sustained</b> minor injuries.",
+    "ko": "그는 가벼운 부상을 입었다."
+   }
+  ],
+  "note": "sustainable은 지속 가능한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sway",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "흔들리다, 마음을 흔들다",
+  "meaning_en": "To move side to side; to influence.",
+  "examples": [
+   {
+    "en": "The trees <b>swayed</b> in the wind.",
+    "ko": "나무들이 바람에 흔들렸다."
+   }
+  ],
+  "note": "sway voters는 유권자를 움직이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swell",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "붓다, 부풀다",
+  "meaning_en": "To become bigger.",
+  "examples": [
+   {
+    "en": "My ankle started to <b>swell</b>.",
+    "ko": "발목이 붓기 시작했어."
+   }
+  ],
+  "note": "swollen은 부은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swirl",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "소용돌이치다",
+  "meaning_en": "To move in a twisting pattern.",
+  "examples": [
+   {
+    "en": "Leaves <b>swirled</b> in the wind.",
+    "ko": "나뭇잎이 바람에 소용돌이쳤다."
+   }
+  ],
+  "note": "아이스크림 소용돌이 모양도 swirl이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trample",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "짓밟다",
+  "meaning_en": "To step heavily on.",
+  "examples": [
+   {
+    "en": "The crowd <b>trampled</b> the flowers.",
+    "ko": "사람들이 꽃을 짓밟았다."
+   }
+  ],
+  "note": "권리를 짓밟다에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tug",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "잡아당기다",
+  "meaning_en": "To pull quickly.",
+  "examples": [
+   {
+    "en": "The child <b>tugged</b> at my sleeve.",
+    "ko": "아이가 내 소매를 잡아당겼다."
+   }
+  ],
+  "note": "tug of war는 줄다리기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wag",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(꼬리를) 흔들다",
+  "meaning_en": "To move from side to side.",
+  "examples": [
+   {
+    "en": "The dog <b>wagged</b> its tail.",
+    "ko": "개가 꼬리를 흔들었다."
+   }
+  ],
+  "note": "손가락을 까딱일 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weave",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "짜다, 누비다",
+  "meaning_en": "To make cloth; to move in and out.",
+  "examples": [
+   {
+    "en": "He <b>weaved</b> through the traffic.",
+    "ko": "그는 차 사이를 요리조리 빠져나갔다."
+   }
+  ],
+  "note": "천을 짤 때 과거형은 wove예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weep",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "울다",
+  "meaning_en": "To cry.",
+  "examples": [
+   {
+    "en": "She <b>wept</b> at the news.",
+    "ko": "그녀는 그 소식에 울었다."
+   }
+  ],
+  "note": "cry보다 문학적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whirl",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "빙빙 돌다",
+  "meaning_en": "To spin quickly.",
+  "examples": [
+   {
+    "en": "The dancers <b>whirled</b> across the floor.",
+    "ko": "무용수들이 무대를 빙빙 돌았다."
+   }
+  ],
+  "note": "give it a whirl은 한번 해 보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "withstand",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "견뎌 내다",
+  "meaning_en": "To resist or survive.",
+  "examples": [
+   {
+    "en": "The building can <b>withstand</b> earthquakes.",
+    "ko": "그 건물은 지진에 견딜 수 있다."
+   }
+  ],
+  "note": "과거형 withstood예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "replicate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "복제하다, 재현하다",
+  "meaning_en": "To copy exactly.",
+  "examples": [
+   {
+    "en": "Scientists couldn't <b>replicate</b> the results.",
+    "ko": "과학자들이 결과를 재현하지 못했다."
+   }
+  ],
+  "note": "replica는 복제품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reproduce",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "복제하다, 번식하다",
+  "meaning_en": "To copy; to have offspring.",
+  "examples": [
+   {
+    "en": "Rabbits <b>reproduce</b> quickly.",
+    "ko": "토끼는 빠르게 번식한다."
+   }
+  ],
+  "note": "reproduction은 번식·복제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offset",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "상쇄하다",
+  "meaning_en": "To balance one thing against another.",
+  "examples": [
+   {
+    "en": "Higher prices <b>offset</b> the extra costs.",
+    "ko": "가격 인상으로 추가 비용을 상쇄했다."
+   }
+  ],
+  "note": "carbon offset은 탄소 상쇄예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "counsel",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "상담하다, 조언하다",
+  "meaning_en": "To give professional advice.",
+  "examples": [
+   {
+    "en": "She <b>counsels</b> students about careers.",
+    "ko": "그녀는 학생들에게 진로 상담을 한다."
+   }
+  ],
+  "note": "counselor는 상담사예요."
+ }
+]

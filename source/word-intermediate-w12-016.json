@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "formal wear",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "정장, 예복",
+  "meaning_en": "Clothes for formal events.",
+  "examples": [
+   {
+    "en": "The invitation says <b>formal wear</b>.",
+    "ko": "초대장에 정장 차림이라고 쓰여 있어."
+   }
+  ],
+  "note": "dress code에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "casual wear",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "평상복",
+  "meaning_en": "Everyday relaxed clothes.",
+  "examples": [
+   {
+    "en": "Fridays are for <b>casual wear</b> at our office.",
+    "ko": "우리 회사는 금요일에 평상복을 입어."
+   }
+  ],
+  "note": "casual Friday라는 말도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "activewear",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "운동복",
+  "meaning_en": "Clothes for exercise.",
+  "examples": [
+   {
+    "en": "She wears <b>activewear</b> all day.",
+    "ko": "그녀는 하루 종일 운동복을 입는다."
+   }
+  ],
+  "note": "athleisure도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loungewear",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "라운지웨어, 홈웨어",
+  "meaning_en": "Comfortable clothes for home.",
+  "examples": [
+   {
+    "en": "I live in <b>loungewear</b> on weekends.",
+    "ko": "주말엔 홈웨어만 입고 살아."
+   }
+  ],
+  "note": "lounge는 편히 쉬다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cardigan",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "카디건",
+  "meaning_en": "A knitted sweater that opens at the front.",
+  "examples": [
+   {
+    "en": "Grab a <b>cardigan</b> in case it gets cold.",
+    "ko": "추울 수 있으니 카디건 챙겨."
+   }
+  ],
+  "note": "단추가 있는 스웨터예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turtleneck",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "목폴라",
+  "meaning_en": "A sweater with a high folded collar.",
+  "examples": [
+   {
+    "en": "He always wears a black <b>turtleneck</b>.",
+    "ko": "그는 항상 검은 목폴라를 입는다."
+   }
+  ],
+  "note": "영국은 polo neck이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blazer",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "블레이저, 재킷",
+  "meaning_en": "A smart jacket.",
+  "examples": [
+   {
+    "en": "Wear a <b>blazer</b> to the interview.",
+    "ko": "면접엔 재킷을 입어."
+   }
+  ],
+  "note": "suit jacket보다 캐주얼해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vest",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "조끼(미), 러닝셔츠(영)",
+  "meaning_en": "Sleeveless jacket (US); undershirt (UK).",
+  "examples": [
+   {
+    "en": "He wore a <b>vest</b> over his shirt.",
+    "ko": "그는 셔츠 위에 조끼를 입었다."
+   }
+  ],
+  "note": "미국·영국 뜻이 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overcoat",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "오버코트",
+  "meaning_en": "A long warm coat.",
+  "examples": [
+   {
+    "en": "He buttoned up his <b>overcoat</b>.",
+    "ko": "그는 오버코트 단추를 채웠다."
+   }
+  ],
+  "note": "겨울 외투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trench coat",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "트렌치코트",
+  "meaning_en": "A long belted raincoat.",
+  "examples": [
+   {
+    "en": "A beige <b>trench coat</b> never goes out of style.",
+    "ko": "베이지 트렌치코트는 유행을 안 타."
+   }
+  ],
+  "note": "원래 군용이었어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parka",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "파카",
+  "meaning_en": "A warm hooded winter jacket.",
+  "examples": [
+   {
+    "en": "You'll need a <b>parka</b> in Canada.",
+    "ko": "캐나다에선 파카가 필요할 거야."
+   }
+  ],
+  "note": "패딩과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "windbreaker",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "바람막이",
+  "meaning_en": "A light jacket that blocks wind.",
+  "examples": [
+   {
+    "en": "Bring a <b>windbreaker</b> for the hike.",
+    "ko": "등산할 때 바람막이 챙겨."
+   }
+  ],
+  "note": "영국은 windcheater예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tank top",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "민소매 티",
+  "meaning_en": "A sleeveless top.",
+  "examples": [
+   {
+    "en": "It's too hot; I'm wearing a <b>tank top</b>.",
+    "ko": "너무 더워서 민소매 입었어."
+   }
+  ],
+  "note": "나시는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blouse",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "블라우스",
+  "meaning_en": "A woman's shirt.",
+  "examples": [
+   {
+    "en": "She wore a silk <b>blouse</b>.",
+    "ko": "그녀는 실크 블라우스를 입었다."
+   }
+  ],
+  "note": "주로 여성복이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jumpsuit",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "점프슈트",
+  "meaning_en": "A one-piece outfit with pants.",
+  "examples": [
+   {
+    "en": "That <b>jumpsuit</b> looks great on you.",
+    "ko": "그 점프슈트 너한테 잘 어울려."
+   }
+  ],
+  "note": "상하의가 붙은 옷이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overalls",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "멜빵바지",
+  "meaning_en": "Pants with a bib and straps.",
+  "examples": [
+   {
+    "en": "The farmer wore blue <b>overalls</b>.",
+    "ko": "농부는 파란 멜빵바지를 입었다."
+   }
+  ],
+  "note": "항상 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tights",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "스타킹(두꺼운), 타이츠",
+  "meaning_en": "Thick close-fitting leg wear.",
+  "examples": [
+   {
+    "en": "Wear <b>tights</b> under your skirt in winter.",
+    "ko": "겨울엔 치마 아래 타이츠를 신어."
+   }
+  ],
+  "note": "얇은 건 stockings예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "khakis",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "면바지",
+  "meaning_en": "Light brown cotton pants.",
+  "examples": [
+   {
+    "en": "<b>Khakis</b> and a shirt is a safe choice.",
+    "ko": "면바지에 셔츠면 무난해."
+   }
+  ],
+  "note": "색 이름 khaki에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slacks",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "정장 바지",
+  "meaning_en": "Formal trousers.",
+  "examples": [
+   {
+    "en": "He wore gray <b>slacks</b> to work.",
+    "ko": "그는 회색 정장 바지를 입고 출근했다."
+   }
+  ],
+  "note": "약간 옛날 말 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tuxedo",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "턱시도",
+  "meaning_en": "A formal black suit.",
+  "examples": [
+   {
+    "en": "The groom wore a <b>tuxedo</b>.",
+    "ko": "신랑은 턱시도를 입었다."
+   }
+  ],
+  "note": "tux로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loafers",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "로퍼",
+  "meaning_en": "Slip-on leather shoes.",
+  "examples": [
+   {
+    "en": "These <b>loafers</b> go with everything.",
+    "ko": "이 로퍼는 아무 옷이랑 어울려."
+   }
+  ],
+  "note": "끈 없는 구두예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slippers",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "실내화, 슬리퍼",
+  "meaning_en": "Soft shoes for indoors.",
+  "examples": [
+   {
+    "en": "Put on your <b>slippers</b>; the floor is cold.",
+    "ko": "실내화 신어, 바닥 차가워."
+   }
+  ],
+  "note": "밖에서 신는 건 flip-flops예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sole",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "신발 밑창, 발바닥",
+  "meaning_en": "The bottom of a shoe or foot.",
+  "examples": [
+   {
+    "en": "The <b>sole</b> of my shoe came off.",
+    "ko": "신발 밑창이 떨어졌어."
+   }
+  ],
+  "note": "유일한이라는 형용사 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cuff",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "소맷부리",
+  "meaning_en": "The end of a sleeve.",
+  "examples": [
+   {
+    "en": "There's a stain on your <b>cuff</b>.",
+    "ko": "소매 끝에 얼룩 있어."
+   }
+  ],
+  "note": "off the cuff는 즉석에서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hem",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "단, 옷단",
+  "meaning_en": "The folded edge of cloth.",
+  "examples": [
+   {
+    "en": "Can you take up the <b>hem</b> of these pants?",
+    "ko": "이 바지 단 좀 줄여 줄래요?"
+   }
+  ],
+  "note": "동사로 단을 처리하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buckle",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "버클",
+  "meaning_en": "A clasp on a belt or shoe.",
+  "examples": [
+   {
+    "en": "My belt <b>buckle</b> is broken.",
+    "ko": "벨트 버클이 고장 났어."
+   }
+  ],
+  "note": "buckle up은 안전벨트 매다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mittens",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "벙어리장갑",
+  "meaning_en": "Gloves without finger parts.",
+  "examples": [
+   {
+    "en": "The kid wore red <b>mittens</b>.",
+    "ko": "아이는 빨간 벙어리장갑을 꼈다."
+   }
+  ],
+  "note": "gloves는 손가락 장갑이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beanie",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "비니",
+  "meaning_en": "A close-fitting knit hat.",
+  "examples": [
+   {
+    "en": "He never takes off his <b>beanie</b>.",
+    "ko": "그는 비니를 절대 안 벗어."
+   }
+  ],
+  "note": "겨울 털모자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brim",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "챙, 가장자리",
+  "meaning_en": "The edge of a hat or cup.",
+  "examples": [
+   {
+    "en": "A hat with a wide <b>brim</b> blocks the sun.",
+    "ko": "챙 넓은 모자가 햇빛을 막아 줘."
+   }
+  ],
+  "note": "filled to the brim은 가득 찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brooch",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "브로치",
+  "meaning_en": "A decorative pin.",
+  "examples": [
+   {
+    "en": "She wore a gold <b>brooch</b>.",
+    "ko": "그녀는 금 브로치를 달았다."
+   }
+  ],
+  "note": "발음은 브로치(브루치 아님)예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tote bag",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "토트백",
+  "meaning_en": "A large open bag.",
+  "examples": [
+   {
+    "en": "I carry my laptop in a <b>tote bag</b>.",
+    "ko": "노트북을 토트백에 넣고 다녀."
+   }
+  ],
+  "note": "에코백도 tote bag이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "linen",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "리넨, 침구류",
+  "meaning_en": "A cool fabric; sheets and towels.",
+  "examples": [
+   {
+    "en": "<b>Linen</b> shirts are perfect for summer.",
+    "ko": "리넨 셔츠는 여름에 딱이야."
+   }
+  ],
+  "note": "bed linen은 침구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "denim",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "데님",
+  "meaning_en": "Strong cotton used for jeans.",
+  "examples": [
+   {
+    "en": "I love my <b>denim</b> jacket.",
+    "ko": "내 데님 재킷 너무 좋아."
+   }
+  ],
+  "note": "청바지 원단이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "polyester",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "폴리에스터",
+  "meaning_en": "A synthetic fabric.",
+  "examples": [
+   {
+    "en": "This shirt is 100% <b>polyester</b>.",
+    "ko": "이 셔츠는 폴리에스터 100%야."
+   }
+  ],
+  "note": "잘 안 구겨져요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "velvet",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "벨벳",
+  "meaning_en": "A soft fabric with thick short hairs.",
+  "examples": [
+   {
+    "en": "She wore a red <b>velvet</b> dress.",
+    "ko": "그녀는 빨간 벨벳 드레스를 입었다."
+   }
+  ],
+  "note": "red velvet cake도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lace",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "레이스, 끈",
+  "meaning_en": "Delicate patterned fabric; a shoelace.",
+  "examples": [
+   {
+    "en": "The dress has <b>lace</b> sleeves.",
+    "ko": "그 드레스는 소매가 레이스야."
+   }
+  ],
+  "note": "shoelace는 신발끈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plaid",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "체크무늬",
+  "meaning_en": "A pattern of crossing stripes.",
+  "examples": [
+   {
+    "en": "He wore a <b>plaid</b> flannel shirt.",
+    "ko": "그는 체크무늬 플란넬 셔츠를 입었다."
+   }
+  ],
+  "note": "영국은 tartan을 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "polka dot",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "물방울무늬",
+  "meaning_en": "A pattern of round dots.",
+  "examples": [
+   {
+    "en": "She wore a <b>polka dot</b> skirt.",
+    "ko": "그녀는 물방울무늬 치마를 입었다."
+   }
+  ],
+  "note": "도트 무늬예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pastel",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "파스텔 색의",
+  "meaning_en": "Soft and light in color.",
+  "examples": [
+   {
+    "en": "<b>Pastel</b> colors are popular this spring.",
+    "ko": "올봄엔 파스텔 색이 유행이야."
+   }
+  ],
+  "note": "명사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chic",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "세련된, 멋진",
+  "meaning_en": "Stylish and elegant.",
+  "examples": [
+   {
+    "en": "Her apartment is so <b>chic</b>.",
+    "ko": "그녀 집 정말 세련됐다."
+   }
+  ],
+  "note": "발음은 쉬크예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sloppy",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "단정치 못한, 엉성한",
+  "meaning_en": "Messy or careless.",
+  "examples": [
+   {
+    "en": "Don't look <b>sloppy</b> at the interview.",
+    "ko": "면접에 후줄근하게 가지 마."
+   }
+  ],
+  "note": "일을 대충 할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snug",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "꼭 맞는, 아늑한",
+  "meaning_en": "Fitting closely; warm and cozy.",
+  "examples": [
+   {
+    "en": "These jeans are a bit <b>snug</b>.",
+    "ko": "이 청바지 좀 끼어."
+   }
+  ],
+  "note": "아늑한 방에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fitted",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "몸에 딱 맞는",
+  "meaning_en": "Shaped to fit the body.",
+  "examples": [
+   {
+    "en": "A <b>fitted</b> shirt looks sharper.",
+    "ko": "몸에 맞는 셔츠가 더 깔끔해 보여."
+   }
+  ],
+  "note": "fitted sheet는 매트리스 커버예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cropped",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "짧게 자른(크롭)",
+  "meaning_en": "Cut short.",
+  "examples": [
+   {
+    "en": "<b>Cropped</b> jackets are trending.",
+    "ko": "크롭 재킷이 유행이야."
+   }
+  ],
+  "note": "사진 자르기도 crop이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sleeveless",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "민소매의",
+  "meaning_en": "Without sleeves.",
+  "examples": [
+   {
+    "en": "A <b>sleeveless</b> dress is cool in summer.",
+    "ko": "민소매 원피스는 여름에 시원해."
+   }
+  ],
+  "note": "tank top과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thrift store",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "중고 가게",
+  "meaning_en": "A shop selling used items cheaply.",
+  "examples": [
+   {
+    "en": "I found this jacket at a <b>thrift store</b>.",
+    "ko": "이 재킷 중고 가게에서 찾았어."
+   }
+  ],
+  "note": "thrifting은 중고 쇼핑이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boutique",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "부티크, 작은 가게",
+  "meaning_en": "A small fashionable shop.",
+  "examples": [
+   {
+    "en": "She opened a <b>boutique</b> downtown.",
+    "ko": "그녀는 시내에 부티크를 열었다."
+   }
+  ],
+  "note": "boutique hotel도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fitting room",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "탈의실",
+  "meaning_en": "A room to try on clothes.",
+  "examples": [
+   {
+    "en": "The <b>fitting rooms</b> are in the back.",
+    "ko": "탈의실은 뒤쪽에 있어요."
+   }
+  ],
+  "note": "changing room이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "return policy",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "환불 규정",
+  "meaning_en": "Rules for returning items.",
+  "examples": [
+   {
+    "en": "What's your <b>return policy</b>?",
+    "ko": "환불 규정이 어떻게 되나요?"
+   }
+  ],
+  "note": "쇼핑 전에 꼭 확인해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tailor",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "재단사, 수선집",
+  "meaning_en": "A person who makes or fixes clothes.",
+  "examples": [
+   {
+    "en": "Take the suit to a <b>tailor</b>.",
+    "ko": "그 정장 수선집에 맡겨."
+   }
+  ],
+  "note": "tailor-made는 맞춤형이에요."
+ }
+]

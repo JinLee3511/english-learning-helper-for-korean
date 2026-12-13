@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "eyelid",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "눈꺼풀",
+  "meaning_en": "The skin that covers the eye.",
+  "examples": [
+   {
+    "en": "My <b>eyelid</b> keeps twitching.",
+    "ko": "눈꺼풀이 계속 떨려."
+   }
+  ],
+  "note": "double eyelid는 쌍꺼풀이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cheekbone",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "광대뼈",
+  "meaning_en": "The bone below the eye.",
+  "examples": [
+   {
+    "en": "She has high <b>cheekbones</b>.",
+    "ko": "그녀는 광대가 높다."
+   }
+  ],
+  "note": "영어에선 칭찬으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jawline",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "턱선",
+  "meaning_en": "The outline of the lower face.",
+  "examples": [
+   {
+    "en": "He has a sharp <b>jawline</b>.",
+    "ko": "그는 턱선이 날렵하다."
+   }
+  ],
+  "note": "외모 칭찬 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freckle",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "주근깨",
+  "meaning_en": "A small brown spot on the skin.",
+  "examples": [
+   {
+    "en": "She has <b>freckles</b> on her nose.",
+    "ko": "그녀는 코에 주근깨가 있다."
+   }
+  ],
+  "note": "주로 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skin tone",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "피부 톤",
+  "meaning_en": "The color of your skin.",
+  "examples": [
+   {
+    "en": "This foundation matches my <b>skin tone</b>.",
+    "ko": "이 파운데이션이 내 피부 톤에 맞아."
+   }
+  ],
+  "note": "complexion과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pores",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "모공",
+  "meaning_en": "Tiny holes in the skin.",
+  "examples": [
+   {
+    "en": "This mask helps clean your <b>pores</b>.",
+    "ko": "이 마스크는 모공 청소에 좋아."
+   }
+  ],
+  "note": "주로 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tattoo",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "문신",
+  "meaning_en": "A picture drawn on skin with ink.",
+  "examples": [
+   {
+    "en": "He has a small <b>tattoo</b> on his wrist.",
+    "ko": "그는 손목에 작은 문신이 있다."
+   }
+  ],
+  "note": "get a tattoo로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "piercing",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "피어싱",
+  "meaning_en": "A hole in the body for jewelry.",
+  "examples": [
+   {
+    "en": "She has three ear <b>piercings</b>.",
+    "ko": "그녀는 귀에 피어싱이 세 개 있다."
+   }
+  ],
+  "note": "piercing eyes는 날카로운 눈빛이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "receding hairline",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "M자 탈모, 이마가 넓어짐",
+  "meaning_en": "Hair loss starting at the front.",
+  "examples": [
+   {
+    "en": "My dad has a <b>receding hairline</b>.",
+    "ko": "우리 아빠는 이마가 점점 넓어지셔."
+   }
+  ],
+  "note": "recede는 물러나다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bangs",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "앞머리",
+  "meaning_en": "Hair cut across the forehead.",
+  "examples": [
+   {
+    "en": "I'm thinking of getting <b>bangs</b>.",
+    "ko": "앞머리 자를까 생각 중이야."
+   }
+  ],
+  "note": "영국은 fringe예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dyed",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "염색한",
+  "meaning_en": "Colored with dye.",
+  "examples": [
+   {
+    "en": "Is your hair <b>dyed</b>?",
+    "ko": "너 머리 염색했어?"
+   }
+  ],
+  "note": "dye는 염색하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "highlights",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "부분 염색",
+  "meaning_en": "Lighter streaks dyed in hair.",
+  "examples": [
+   {
+    "en": "She got blonde <b>highlights</b>.",
+    "ko": "그녀는 금발로 부분 염색을 했다."
+   }
+  ],
+  "note": "하이라이트 영상이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stubble",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "까칠한 수염",
+  "meaning_en": "Short beard growth.",
+  "examples": [
+   {
+    "en": "He had two days of <b>stubble</b>.",
+    "ko": "그는 이틀 동안 수염을 안 깎았다."
+   }
+  ],
+  "note": "designer stubble은 일부러 기른 짧은 수염이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sideburns",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "구레나룻",
+  "meaning_en": "Hair growing down the sides of the face.",
+  "examples": [
+   {
+    "en": "He grew long <b>sideburns</b>.",
+    "ko": "그는 구레나룻을 길게 길렀다."
+   }
+  ],
+  "note": "복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gums",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "잇몸",
+  "meaning_en": "The flesh around your teeth.",
+  "examples": [
+   {
+    "en": "My <b>gums</b> bleed when I brush.",
+    "ko": "양치하면 잇몸에서 피가 나."
+   }
+  ],
+  "note": "껌(gum)과 같은 철자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shoulder blade",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "날개뼈, 견갑골",
+  "meaning_en": "Flat bone on the upper back.",
+  "examples": [
+   {
+    "en": "I have a pain under my <b>shoulder blade</b>.",
+    "ko": "날개뼈 밑이 아파."
+   }
+  ],
+  "note": "등 통증 설명에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "collarbone",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "쇄골",
+  "meaning_en": "The bone between the neck and shoulder.",
+  "examples": [
+   {
+    "en": "He broke his <b>collarbone</b> falling off a bike.",
+    "ko": "그는 자전거에서 떨어져 쇄골이 부러졌다."
+   }
+  ],
+  "note": "clavicle이 의학 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ribs",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "갈비뼈, 갈비",
+  "meaning_en": "Bones around your chest; a meat dish.",
+  "examples": [
+   {
+    "en": "I bruised my <b>ribs</b>.",
+    "ko": "갈비뼈에 멍이 들었어."
+   }
+  ],
+  "note": "BBQ ribs는 갈비 요리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thigh",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "허벅지",
+  "meaning_en": "The upper part of the leg.",
+  "examples": [
+   {
+    "en": "My <b>thighs</b> are sore from squats.",
+    "ko": "스쿼트 해서 허벅지가 땡겨."
+   }
+  ],
+  "note": "th 발음에 주의하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shin",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "정강이",
+  "meaning_en": "The front of the lower leg.",
+  "examples": [
+   {
+    "en": "I hit my <b>shin</b> on the table.",
+    "ko": "탁자에 정강이를 부딪쳤어."
+   }
+  ],
+  "note": "shin splints는 정강이 통증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "calf",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "종아리, 송아지",
+  "meaning_en": "Back of the lower leg; a young cow.",
+  "examples": [
+   {
+    "en": "I got a cramp in my <b>calf</b>.",
+    "ko": "종아리에 쥐가 났어."
+   }
+  ],
+  "note": "l은 묵음이에요(캐프)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toenail",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "발톱",
+  "meaning_en": "The nail on a toe.",
+  "examples": [
+   {
+    "en": "Cut your <b>toenails</b>.",
+    "ko": "발톱 좀 깎아."
+   }
+  ],
+  "note": "fingernail은 손톱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spine",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "척추",
+  "meaning_en": "The backbone.",
+  "examples": [
+   {
+    "en": "Sit straight to protect your <b>spine</b>.",
+    "ko": "척추 보호하려면 바르게 앉아."
+   }
+  ],
+  "note": "책등도 spine이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skull",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "두개골",
+  "meaning_en": "The bone of the head.",
+  "examples": [
+   {
+    "en": "The helmet protects your <b>skull</b>.",
+    "ko": "헬멧이 두개골을 보호한다."
+   }
+  ],
+  "note": "해골 그림도 skull이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ligament",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "인대",
+  "meaning_en": "Tissue connecting bones.",
+  "examples": [
+   {
+    "en": "She tore a <b>ligament</b> in her knee.",
+    "ko": "그녀는 무릎 인대가 끊어졌다."
+   }
+  ],
+  "note": "스포츠 부상 뉴스 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tendon",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "힘줄",
+  "meaning_en": "Tissue connecting muscle to bone.",
+  "examples": [
+   {
+    "en": "The Achilles <b>tendon</b> is above the heel.",
+    "ko": "아킬레스건은 발꿈치 위에 있다."
+   }
+  ],
+  "note": "ligament와 구별해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vein",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "정맥, 핏줄",
+  "meaning_en": "A blood vessel to the heart.",
+  "examples": [
+   {
+    "en": "The nurse couldn't find a <b>vein</b>.",
+    "ko": "간호사가 혈관을 못 찾았다."
+   }
+  ],
+  "note": "in the same vein은 같은 맥락으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "artery",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "동맥",
+  "meaning_en": "A blood vessel from the heart.",
+  "examples": [
+   {
+    "en": "Fat can block your <b>arteries</b>.",
+    "ko": "지방은 동맥을 막을 수 있다."
+   }
+  ],
+  "note": "주요 간선 도로에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intestine",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "장",
+  "meaning_en": "The long tube after the stomach.",
+  "examples": [
+   {
+    "en": "The small <b>intestine</b> absorbs nutrients.",
+    "ko": "소장은 영양분을 흡수한다."
+   }
+  ],
+  "note": "guts는 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bladder",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "방광",
+  "meaning_en": "The organ that holds urine.",
+  "examples": [
+   {
+    "en": "I have a weak <b>bladder</b>.",
+    "ko": "나 화장실을 자주 가."
+   }
+  ],
+  "note": "농담처럼도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "organ",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "장기, 오르간",
+  "meaning_en": "A body part like the heart; a musical instrument.",
+  "examples": [
+   {
+    "en": "He donated an <b>organ</b> to his brother.",
+    "ko": "그는 형에게 장기를 기증했다."
+   }
+  ],
+  "note": "organ donor는 장기 기증자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blood type",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "혈액형",
+  "meaning_en": "Category of blood like A or O.",
+  "examples": [
+   {
+    "en": "What's your <b>blood type</b>?",
+    "ko": "너 혈액형 뭐야?"
+   }
+  ],
+  "note": "서양에선 성격과 연결하지 않아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "build",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "체격",
+  "meaning_en": "The size and shape of a body.",
+  "examples": [
+   {
+    "en": "He has a strong <b>build</b>.",
+    "ko": "그는 체격이 건장하다."
+   }
+  ],
+  "note": "동사로는 짓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "physique",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "체격, 몸매",
+  "meaning_en": "The form of a person's body.",
+  "examples": [
+   {
+    "en": "Swimmers have a great <b>physique</b>.",
+    "ko": "수영 선수들은 몸매가 좋다."
+   }
+  ],
+  "note": "발음은 피지크예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slender",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "날씬한, 호리호리한",
+  "meaning_en": "Thin in an attractive way.",
+  "examples": [
+   {
+    "en": "She has <b>slender</b> fingers.",
+    "ko": "그녀는 손가락이 가늘다."
+   }
+  ],
+  "note": "skinny보다 긍정적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "petite",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "아담한",
+  "meaning_en": "Small and slim (of a woman).",
+  "examples": [
+   {
+    "en": "This brand makes clothes for <b>petite</b> women.",
+    "ko": "이 브랜드는 아담한 여성용 옷을 만든다."
+   }
+  ],
+  "note": "옷 사이즈 이름이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stocky",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "땅딸막한, 다부진",
+  "meaning_en": "Short and solidly built.",
+  "examples": [
+   {
+    "en": "The wrestler was short and <b>stocky</b>.",
+    "ko": "그 레슬러는 키가 작고 다부졌다."
+   }
+  ],
+  "note": "중립적인 묘사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plump",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "통통한",
+  "meaning_en": "Slightly fat in a pleasant way.",
+  "examples": [
+   {
+    "en": "The baby has <b>plump</b> cheeks.",
+    "ko": "아기 볼이 통통해."
+   }
+  ],
+  "note": "과일이 탐스러울 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "athletic",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "탄탄한, 운동 잘하는",
+  "meaning_en": "Strong and fit.",
+  "examples": [
+   {
+    "en": "He has an <b>athletic</b> body.",
+    "ko": "그는 운동선수 같은 몸을 가졌다."
+   }
+  ],
+  "note": "athlete는 운동선수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lanky",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "껑충한",
+  "meaning_en": "Tall and thin, often awkward.",
+  "examples": [
+   {
+    "en": "The <b>lanky</b> teenager kept bumping his head.",
+    "ko": "껑충한 10대가 계속 머리를 부딪쳤다."
+   }
+  ],
+  "note": "팔다리가 긴 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well-built",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "체격이 좋은",
+  "meaning_en": "Strong and muscular.",
+  "examples": [
+   {
+    "en": "The security guard was tall and <b>well-built</b>.",
+    "ko": "경비원은 키가 크고 체격이 좋았다."
+   }
+  ],
+  "note": "건물이 튼튼할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "striking",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "눈에 띄는, 인상적인",
+  "meaning_en": "Very noticeable or attractive.",
+  "examples": [
+   {
+    "en": "She has <b>striking</b> green eyes.",
+    "ko": "그녀는 눈에 띄는 초록 눈을 가졌다."
+   }
+  ],
+  "note": "strike는 치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clean-shaven",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "면도를 말끔히 한",
+  "meaning_en": "Without a beard.",
+  "examples": [
+   {
+    "en": "He looks younger <b>clean-shaven</b>.",
+    "ko": "그는 면도하니까 더 젊어 보여."
+   }
+  ],
+  "note": "shave는 면도하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tanned",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "햇볕에 탄",
+  "meaning_en": "Having darker skin from the sun.",
+  "examples": [
+   {
+    "en": "You look <b>tanned</b>! Were you on vacation?",
+    "ko": "얼굴 탔네! 휴가 다녀왔어?"
+   }
+  ],
+  "note": "tan은 선탠이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dark circles",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "다크서클",
+  "meaning_en": "Dark skin under the eyes.",
+  "examples": [
+   {
+    "en": "I have <b>dark circles</b> from no sleep.",
+    "ko": "잠을 못 자서 다크서클이 생겼어."
+   }
+  ],
+  "note": "주로 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "puffy eyes",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "부은 눈",
+  "meaning_en": "Swollen eyes.",
+  "examples": [
+   {
+    "en": "Salty food gives me <b>puffy eyes</b>.",
+    "ko": "짜게 먹으면 눈이 부어."
+   }
+  ],
+  "note": "puffy는 부어오른이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "double eyelid",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "쌍꺼풀",
+  "meaning_en": "An eyelid with a visible fold.",
+  "examples": [
+   {
+    "en": "She was born with <b>double eyelids</b>.",
+    "ko": "그녀는 원래 쌍꺼풀이 있다."
+   }
+  ],
+  "note": "monolid는 홑꺼풀이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "concealer",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "컨실러",
+  "meaning_en": "Makeup to hide spots.",
+  "examples": [
+   {
+    "en": "I use <b>concealer</b> to hide my dark circles.",
+    "ko": "다크서클 가리려고 컨실러를 써."
+   }
+  ],
+  "note": "conceal은 숨기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cologne",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "남성용 향수",
+  "meaning_en": "Perfume, usually for men.",
+  "examples": [
+   {
+    "en": "He's wearing too much <b>cologne</b>.",
+    "ko": "걔 향수를 너무 많이 뿌렸어."
+   }
+  ],
+  "note": "발음은 컬론이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cleanser",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "클렌저, 세안제",
+  "meaning_en": "A product for washing your face.",
+  "examples": [
+   {
+    "en": "Use a gentle <b>cleanser</b> at night.",
+    "ko": "밤엔 순한 세안제를 써."
+   }
+  ],
+  "note": "cleanse는 씻어 내다예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "straddle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "걸터앉다, 양쪽에 걸치다",
+  "meaning_en": "To sit with legs on each side; to span.",
+  "examples": [
+   {
+    "en": "The town <b>straddles</b> the border.",
+    "ko": "그 마을은 국경에 걸쳐 있다."
+   }
+  ],
+  "note": "양다리 입장에도 비유해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "undercut",
+  "type": "단어 · 동사",
+  "context": "쇼핑",
+  "meaning_ko": "더 싸게 팔다, 약화시키다",
+  "meaning_en": "To sell cheaper than; to weaken.",
+  "examples": [
+   {
+    "en": "Online stores <b>undercut</b> local shops.",
+    "ko": "온라인 상점이 동네 가게보다 싸게 판다."
+   }
+  ],
+  "note": "헤어스타일 언더컷도 같은 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unveil",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "공개하다",
+  "meaning_en": "To reveal publicly.",
+  "examples": [
+   {
+    "en": "Apple <b>unveiled</b> its new phone.",
+    "ko": "애플이 새 휴대폰을 공개했다."
+   }
+  ],
+  "note": "베일을 벗기다에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "waver",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "흔들리다, 망설이다",
+  "meaning_en": "To be unsure.",
+  "examples": [
+   {
+    "en": "Her support never <b>wavered</b>.",
+    "ko": "그녀의 지지는 한 번도 흔들리지 않았다."
+   }
+  ],
+  "note": "unwavering은 확고한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wrangle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "언쟁하다, 다루다",
+  "meaning_en": "To argue at length; to herd.",
+  "examples": [
+   {
+    "en": "They <b>wrangled</b> over the bill for an hour.",
+    "ko": "그들은 한 시간 동안 계산서를 두고 다퉜다."
+   }
+  ],
+  "note": "아이들을 챙기다로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "yearn",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "갈망하다",
+  "meaning_en": "To long for.",
+  "examples": [
+   {
+    "en": "She <b>yearns</b> for a quieter life.",
+    "ko": "그녀는 더 조용한 삶을 갈망한다."
+   }
+  ],
+  "note": "yearning은 갈망이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "acquiescent",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "순순히 따르는",
+  "meaning_en": "Ready to accept without protest.",
+  "examples": [
+   {
+    "en": "He was too <b>acquiescent</b> to complain.",
+    "ko": "그는 너무 순순해서 불평도 못 했다."
+   }
+  ],
+  "note": "acquiesce는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "apathetic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "무관심한",
+  "meaning_en": "Showing no interest.",
+  "examples": [
+   {
+    "en": "Young voters are often called <b>apathetic</b>.",
+    "ko": "젊은 유권자들은 흔히 무관심하다는 말을 듣는다."
+   }
+  ],
+  "note": "apathy는 무관심이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "apprehension",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "불안, 체포",
+  "meaning_en": "Anxiety about the future; arrest.",
+  "examples": [
+   {
+    "en": "She felt some <b>apprehension</b> before the trip.",
+    "ko": "그녀는 여행 전에 다소 불안했다."
+   }
+  ],
+  "note": "apprehensive는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "avaricious",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "탐욕스러운",
+  "meaning_en": "Extremely greedy.",
+  "examples": [
+   {
+    "en": "The <b>avaricious</b> landlord raised the rent again.",
+    "ko": "탐욕스러운 집주인이 또 월세를 올렸다."
+   }
+  ],
+  "note": "avarice는 탐욕이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "awe-inspiring",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "경외심을 불러일으키는",
+  "meaning_en": "Causing wonder.",
+  "examples": [
+   {
+    "en": "The view from the summit was <b>awe-inspiring</b>.",
+    "ko": "정상에서 본 경치는 경이로웠다."
+   }
+  ],
+  "note": "awesome의 진지한 버전이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bashful",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "수줍어하는",
+  "meaning_en": "Shy.",
+  "examples": [
+   {
+    "en": "Don't be <b>bashful</b>; come say hi.",
+    "ko": "부끄러워하지 말고 와서 인사해."
+   }
+  ],
+  "note": "shy보다 귀여운 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bedraggled",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "흠뻑 젖어 지저분한",
+  "meaning_en": "Wet and messy.",
+  "examples": [
+   {
+    "en": "We arrived <b>bedraggled</b> after the storm.",
+    "ko": "우리는 폭풍을 뚫고 꼴이 엉망으로 도착했다."
+   }
+  ],
+  "note": "disheveled와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bemused",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "어리둥절한",
+  "meaning_en": "Puzzled.",
+  "examples": [
+   {
+    "en": "She gave a <b>bemused</b> smile.",
+    "ko": "그녀는 어리둥절한 미소를 지었다."
+   }
+  ],
+  "note": "amused(즐거운)와 다르게 쓰여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "benevolence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자비심, 선의",
+  "meaning_en": "Kindness.",
+  "examples": [
+   {
+    "en": "The king was known for his <b>benevolence</b>.",
+    "ko": "그 왕은 자비로움으로 유명했다."
+   }
+  ],
+  "note": "benevolent는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bittersweet",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "씁쓸하면서도 달콤한",
+  "meaning_en": "Both happy and sad.",
+  "examples": [
+   {
+    "en": "Graduation is a <b>bittersweet</b> moment.",
+    "ko": "졸업은 시원섭섭한 순간이다."
+   }
+  ],
+  "note": "시원섭섭에 딱 맞는 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blasé",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "심드렁한",
+  "meaning_en": "Unimpressed from overfamiliarity.",
+  "examples": [
+   {
+    "en": "She's <b>blasé</b> about meeting celebrities.",
+    "ko": "그녀는 연예인을 만나도 심드렁하다."
+   }
+  ],
+  "note": "프랑스어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "boorish",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "무례하고 촌스러운",
+  "meaning_en": "Rough and bad-mannered.",
+  "examples": [
+   {
+    "en": "His <b>boorish</b> behavior embarrassed us.",
+    "ko": "그의 막돼먹은 행동이 우리를 창피하게 했다."
+   }
+  ],
+  "note": "boor는 무례한 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "buoyant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "활기찬, 잘 뜨는",
+  "meaning_en": "Cheerful; able to float.",
+  "examples": [
+   {
+    "en": "The market is <b>buoyant</b>.",
+    "ko": "시장이 활기차다."
+   }
+  ],
+  "note": "buoy는 부표예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cagey",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "말을 아끼는",
+  "meaning_en": "Unwilling to give information.",
+  "examples": [
+   {
+    "en": "He's being <b>cagey</b> about his new job.",
+    "ko": "그는 새 직장에 대해 말을 아낀다."
+   }
+  ],
+  "note": "evasive와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "candidly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "솔직하게",
+  "meaning_en": "Honestly and openly.",
+  "examples": [
+   {
+    "en": "<b>Candidly</b>, I don't think it'll work.",
+    "ko": "솔직히 말하면 안 될 것 같아."
+   }
+  ],
+  "note": "candid의 부사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chivalrous",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "기사도적인, 정중한",
+  "meaning_en": "Polite and kind, especially to women.",
+  "examples": [
+   {
+    "en": "It was <b>chivalrous</b> of him to give up his seat.",
+    "ko": "자리를 양보하다니 그는 신사적이었다."
+   }
+  ],
+  "note": "chivalry는 기사도예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clairvoyant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "투시력이 있는",
+  "meaning_en": "Able to see the future.",
+  "examples": [
+   {
+    "en": "I'm not <b>clairvoyant</b>; I can't know that.",
+    "ko": "나 점쟁이 아니야, 그걸 어떻게 알아."
+   }
+  ],
+  "note": "농담으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coy",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "수줍은 척하는, 말을 흐리는",
+  "meaning_en": "Pretending to be shy; evasive.",
+  "examples": [
+   {
+    "en": "She was <b>coy</b> about her age.",
+    "ko": "그녀는 나이를 밝히길 꺼렸다."
+   }
+  ],
+  "note": "play coy는 내숭 떨다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crestfallen",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "풀이 죽은",
+  "meaning_en": "Sad and disappointed.",
+  "examples": [
+   {
+    "en": "He looked <b>crestfallen</b> after the loss.",
+    "ko": "패배 후 그는 풀이 죽어 보였다."
+   }
+  ],
+  "note": "볏이 처진 닭 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cringeworthy",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "오글거리는",
+  "meaning_en": "Embarrassing to watch.",
+  "examples": [
+   {
+    "en": "His dance moves were <b>cringeworthy</b>.",
+    "ko": "그의 춤은 오글거렸다."
+   }
+  ],
+  "note": "cringe는 움찔하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "curmudgeon",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "심술쟁이 (노인)",
+  "meaning_en": "A bad-tempered person.",
+  "examples": [
+   {
+    "en": "Our neighbor is a lovable <b>curmudgeon</b>.",
+    "ko": "우리 이웃은 사랑스러운 투덜이다."
+   }
+  ],
+  "note": "grumpy old man 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dapper",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "말쑥한",
+  "meaning_en": "Neat and stylish (men).",
+  "examples": [
+   {
+    "en": "He looked <b>dapper</b> in his suit.",
+    "ko": "그는 정장 차림이 말쑥했다."
+   }
+  ],
+  "note": "남성에게 주로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debonair",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "세련되고 멋진",
+  "meaning_en": "Confident and charming (men).",
+  "examples": [
+   {
+    "en": "The <b>debonair</b> spy ordered a martini.",
+    "ko": "세련된 스파이가 마티니를 주문했다."
+   }
+  ],
+  "note": "프랑스어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deadpan",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "무표정한",
+  "meaning_en": "Showing no emotion when joking.",
+  "examples": [
+   {
+    "en": "His <b>deadpan</b> humor is hilarious.",
+    "ko": "그의 무표정 유머는 웃기다."
+   }
+  ],
+  "note": "정색 개그예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dejected",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "낙담한",
+  "meaning_en": "Sad and depressed.",
+  "examples": [
+   {
+    "en": "She felt <b>dejected</b> after the rejection.",
+    "ko": "거절당한 뒤 그녀는 낙담했다."
+   }
+  ],
+  "note": "downcast와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "despondency",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "낙담",
+  "meaning_en": "Low spirits from loss of hope.",
+  "examples": [
+   {
+    "en": "A sense of <b>despondency</b> filled the room.",
+    "ko": "낙담한 분위기가 방에 가득했다."
+   }
+  ],
+  "note": "despondent는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disconcerting",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "당황스러운, 불안하게 하는",
+  "meaning_en": "Unsettling.",
+  "examples": [
+   {
+    "en": "His stare was <b>disconcerting</b>.",
+    "ko": "그의 시선은 불편했다."
+   }
+  ],
+  "note": "unsettling과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disheveled",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "흐트러진",
+  "meaning_en": "Untidy in appearance.",
+  "examples": [
+   {
+    "en": "He showed up <b>disheveled</b> after the flight.",
+    "ko": "그는 비행 후 부스스한 모습으로 나타났다."
+   }
+  ],
+  "note": "머리, 옷 상태에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "doting",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "맹목적으로 사랑하는",
+  "meaning_en": "Excessively fond.",
+  "examples": [
+   {
+    "en": "She has a <b>doting</b> grandmother.",
+    "ko": "그녀에겐 손주 바보 할머니가 있다."
+   }
+  ],
+  "note": "dote on은 애지중지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dour",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "뚱한, 음울한",
+  "meaning_en": "Stern and gloomy.",
+  "examples": [
+   {
+    "en": "The <b>dour</b> clerk never smiled.",
+    "ko": "뚱한 점원은 한 번도 웃지 않았다."
+   }
+  ],
+  "note": "발음은 다우어/두어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "droll",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "익살스러운",
+  "meaning_en": "Amusing in an odd way.",
+  "examples": [
+   {
+    "en": "He has a <b>droll</b> sense of humor.",
+    "ko": "그는 익살맞은 유머 감각이 있다."
+   }
+  ],
+  "note": "dry humor와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ebullience",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "패기, 열정",
+  "meaning_en": "Cheerful energy.",
+  "examples": [
+   {
+    "en": "Her <b>ebullience</b> is contagious.",
+    "ko": "그녀의 넘치는 활기는 전염성이 있다."
+   }
+  ],
+  "note": "ebullient는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "elation",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "의기양양함, 큰 기쁨",
+  "meaning_en": "Great happiness.",
+  "examples": [
+   {
+    "en": "Fans erupted in <b>elation</b>.",
+    "ko": "팬들은 환희에 넘쳤다."
+   }
+  ],
+  "note": "elated는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emboldened",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "대담해진",
+  "meaning_en": "Made braver.",
+  "examples": [
+   {
+    "en": "<b>Emboldened</b> by the win, they aimed higher.",
+    "ko": "승리에 용기를 얻은 그들은 더 높은 목표를 세웠다."
+   }
+  ],
+  "note": "embolden은 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enamored",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "매혹된",
+  "meaning_en": "Charmed by.",
+  "examples": [
+   {
+    "en": "He's <b>enamored</b> with Italian food.",
+    "ko": "그는 이탈리아 음식에 푹 빠져 있다."
+   }
+  ],
+  "note": "be enamored of/with로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enraptured",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "황홀해하는",
+  "meaning_en": "Filled with delight.",
+  "examples": [
+   {
+    "en": "The audience was <b>enraptured</b>.",
+    "ko": "관객은 황홀해했다."
+   }
+  ],
+  "note": "rapture는 황홀이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exasperated",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "몹시 화가 난",
+  "meaning_en": "Intensely irritated.",
+  "examples": [
+   {
+    "en": "\"Not again!\" she said, <b>exasperated</b>.",
+    "ko": "\"또야!\" 그녀가 짜증스럽게 말했다."
+   }
+  ],
+  "note": "exasperate는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exhilarated",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "들뜬, 아주 신난",
+  "meaning_en": "Very happy and excited.",
+  "examples": [
+   {
+    "en": "I felt <b>exhilarated</b> after the roller coaster.",
+    "ko": "롤러코스터를 타고 나서 아주 신났다."
+   }
+  ],
+  "note": "exhilarating은 아주 신나는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fawning",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아첨하는",
+  "meaning_en": "Trying too hard to please.",
+  "examples": [
+   {
+    "en": "The <b>fawning</b> reviews seemed fake.",
+    "ko": "아첨 일색인 리뷰들은 가짜 같았다."
+   }
+  ],
+  "note": "fawn over는 알랑거리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "feisty",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "당찬, 기운 넘치는",
+  "meaning_en": "Lively and determined.",
+  "examples": [
+   {
+    "en": "My <b>feisty</b> grandma still goes hiking.",
+    "ko": "당찬 우리 할머니는 아직도 등산을 하신다."
+   }
+  ],
+  "note": "작지만 기세 좋은 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flabbergasted",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "아연실색한",
+  "meaning_en": "Extremely surprised.",
+  "examples": [
+   {
+    "en": "I was <b>flabbergasted</b> by the price.",
+    "ko": "가격에 기가 막혔다."
+   }
+  ],
+  "note": "shocked보다 구어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flustered",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "허둥지둥하는",
+  "meaning_en": "Nervous and confused.",
+  "examples": [
+   {
+    "en": "She got <b>flustered</b> when he complimented her.",
+    "ko": "그가 칭찬하자 그녀는 허둥댔다."
+   }
+  ],
+  "note": "fluster는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "frazzled",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "기진맥진한",
+  "meaning_en": "Exhausted and stressed.",
+  "examples": [
+   {
+    "en": "I'm totally <b>frazzled</b> after this week.",
+    "ko": "이번 주가 끝나니 완전히 지쳤다."
+   }
+  ],
+  "note": "frazzled nerves로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fretful",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "안달하는, 초조한",
+  "meaning_en": "Anxious and unhappy.",
+  "examples": [
+   {
+    "en": "The baby was <b>fretful</b> all night.",
+    "ko": "아기가 밤새 보챘다."
+   }
+  ],
+  "note": "fret은 안달하다예요."
+ }
+]

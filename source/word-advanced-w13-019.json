@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "algorithmic",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "알고리즘의",
+  "meaning_en": "Based on algorithms.",
+  "examples": [
+   {
+    "en": "Your feed is driven by <b>algorithmic</b> recommendations.",
+    "ko": "네 피드는 알고리즘 추천으로 움직인다."
+   }
+  ],
+  "note": "algorithm은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "latency",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "지연 시간",
+  "meaning_en": "Delay before data transfer.",
+  "examples": [
+   {
+    "en": "Low <b>latency</b> matters for online games.",
+    "ko": "온라인 게임엔 낮은 지연 시간이 중요하다."
+   }
+  ],
+  "note": "lag과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "firmware",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "펌웨어",
+  "meaning_en": "Software built into hardware.",
+  "examples": [
+   {
+    "en": "Update the router's <b>firmware</b>.",
+    "ko": "공유기 펌웨어를 업데이트해."
+   }
+  ],
+  "note": "software와 hardware 사이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "interoperability",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "상호 운용성",
+  "meaning_en": "Ability of systems to work together.",
+  "examples": [
+   {
+    "en": "<b>Interoperability</b> between apps is improving.",
+    "ko": "앱 간 상호 운용성이 개선되고 있다."
+   }
+  ],
+  "note": "IT 업계 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "open-source",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "오픈 소스의",
+  "meaning_en": "With freely available source code.",
+  "examples": [
+   {
+    "en": "Linux is <b>open-source</b> software.",
+    "ko": "리눅스는 오픈 소스 소프트웨어다."
+   }
+  ],
+  "note": "proprietary는 독점의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ransomware",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "랜섬웨어",
+  "meaning_en": "Malware that demands payment.",
+  "examples": [
+   {
+    "en": "The hospital was hit by <b>ransomware</b>.",
+    "ko": "그 병원은 랜섬웨어 공격을 받았다."
+   }
+  ],
+  "note": "ransom은 몸값이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deepfake",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "딥페이크",
+  "meaning_en": "AI-faked video or audio.",
+  "examples": [
+   {
+    "en": "The <b>deepfake</b> fooled millions.",
+    "ko": "그 딥페이크는 수백만 명을 속였다."
+   }
+  ],
+  "note": "deep learning + fake예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "misinformation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "잘못된 정보, 오보",
+  "meaning_en": "False information spread by mistake.",
+  "examples": [
+   {
+    "en": "<b>Misinformation</b> spreads fast online.",
+    "ko": "잘못된 정보는 온라인에서 빨리 퍼진다."
+   }
+  ],
+  "note": "고의면 disinformation이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disinformation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "허위 정보",
+  "meaning_en": "False information spread on purpose.",
+  "examples": [
+   {
+    "en": "It was a state-run <b>disinformation</b> campaign.",
+    "ko": "그건 국가 주도의 허위 정보 캠페인이었다."
+   }
+  ],
+  "note": "misinformation과 고의성이 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "echo chamber",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "반향실, 끼리끼리 의견만 듣는 환경",
+  "meaning_en": "A space where only similar views are heard.",
+  "examples": [
+   {
+    "en": "Social media can become an <b>echo chamber</b>.",
+    "ko": "소셜 미디어는 끼리끼리만 소통하는 공간이 될 수 있다."
+   }
+  ],
+  "note": "filter bubble과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "filter bubble",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "필터 버블",
+  "meaning_en": "Being shown only content you agree with.",
+  "examples": [
+   {
+    "en": "Algorithms trap us in a <b>filter bubble</b>.",
+    "ko": "알고리즘은 우리를 필터 버블에 가둔다."
+   }
+  ],
+  "note": "echo chamber와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clickbait",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "낚시성 콘텐츠",
+  "meaning_en": "Misleading content to get clicks.",
+  "examples": [
+   {
+    "en": "That headline is pure <b>clickbait</b>.",
+    "ko": "저 헤드라인은 순 낚시다."
+   }
+  ],
+  "note": "bait는 미끼예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "virality",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "확산력, 바이럴성",
+  "meaning_en": "How quickly content spreads.",
+  "examples": [
+   {
+    "en": "The ad's <b>virality</b> surprised everyone.",
+    "ko": "그 광고의 확산력에 모두 놀랐다."
+   }
+  ],
+  "note": "go viral은 입소문 나다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "monetize",
+  "type": "단어 · 동사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "수익화하다",
+  "meaning_en": "To earn money from.",
+  "examples": [
+   {
+    "en": "He <b>monetized</b> his YouTube channel.",
+    "ko": "그는 유튜브 채널을 수익화했다."
+   }
+  ],
+  "note": "monetization은 수익화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "data mining",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "데이터 마이닝",
+  "meaning_en": "Finding patterns in large data.",
+  "examples": [
+   {
+    "en": "Companies use <b>data mining</b> to target ads.",
+    "ko": "기업들은 광고 타깃팅에 데이터 마이닝을 쓴다."
+   }
+  ],
+  "note": "mine은 캐내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "obsolescence",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "노후화, 구식화",
+  "meaning_en": "Becoming outdated.",
+  "examples": [
+   {
+    "en": "Phones are built with planned <b>obsolescence</b>.",
+    "ko": "휴대폰은 계획적 노후화를 염두에 두고 만들어진다."
+   }
+  ],
+  "note": "obsolete는 구식의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disruption",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "혼란, (산업) 파괴적 혁신",
+  "meaning_en": "A disturbance; radical change.",
+  "examples": [
+   {
+    "en": "Strikes caused major travel <b>disruption</b>.",
+    "ko": "파업으로 교통에 큰 차질이 빚어졌다."
+   }
+  ],
+  "note": "disruptive innovation은 파괴적 혁신이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prototype",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "시제품",
+  "meaning_en": "A first model.",
+  "examples": [
+   {
+    "en": "They tested the <b>prototype</b> last week.",
+    "ko": "그들은 지난주 시제품을 시험했다."
+   }
+  ],
+  "note": "MVP와 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "iteration",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "반복, 버전",
+  "meaning_en": "A version; repetition.",
+  "examples": [
+   {
+    "en": "The next <b>iteration</b> will be faster.",
+    "ko": "다음 버전은 더 빠를 것이다."
+   }
+  ],
+  "note": "iterate는 반복하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "user interface",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "사용자 인터페이스",
+  "meaning_en": "How a user interacts with software.",
+  "examples": [
+   {
+    "en": "The <b>user interface</b> is clean and simple.",
+    "ko": "사용자 인터페이스가 깔끔하고 단순하다."
+   }
+  ],
+  "note": "UI로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "backend",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "백엔드",
+  "meaning_en": "The server side of software.",
+  "examples": [
+   {
+    "en": "He's a <b>backend</b> developer.",
+    "ko": "그는 백엔드 개발자다."
+   }
+  ],
+  "note": "frontend는 화면 쪽이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deployment",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "배포, 배치",
+  "meaning_en": "Releasing software; sending troops.",
+  "examples": [
+   {
+    "en": "The <b>deployment</b> broke the site.",
+    "ko": "배포 때문에 사이트가 다운됐다."
+   }
+  ],
+  "note": "군대 파병에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "migration",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이주, 이전",
+  "meaning_en": "Moving people or data.",
+  "examples": [
+   {
+    "en": "The data <b>migration</b> took all weekend.",
+    "ko": "데이터 이전에 주말 내내 걸렸다."
+   }
+  ],
+  "note": "철새 이동도 migration이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "redundancy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "중복, 정리 해고",
+  "meaning_en": "Repetition; job loss (UK).",
+  "examples": [
+   {
+    "en": "The system has built-in <b>redundancy</b>.",
+    "ko": "그 시스템엔 이중화 장치가 있다."
+   }
+  ],
+  "note": "영국에선 정리 해고예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cryptocurrency",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "암호화폐",
+  "meaning_en": "Digital currency using cryptography.",
+  "examples": [
+   {
+    "en": "He lost money on <b>cryptocurrency</b>.",
+    "ko": "그는 암호화폐로 돈을 잃었다."
+   }
+  ],
+  "note": "crypto로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quantum computing",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "양자 컴퓨팅",
+  "meaning_en": "Computing based on quantum physics.",
+  "examples": [
+   {
+    "en": "<b>Quantum computing</b> could break encryption.",
+    "ko": "양자 컴퓨팅은 암호를 깰 수 있다."
+   }
+  ],
+  "note": "qubit은 양자 비트예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "semiconductor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반도체",
+  "meaning_en": "Material used in chips.",
+  "examples": [
+   {
+    "en": "Korea is a <b>semiconductor</b> powerhouse.",
+    "ko": "한국은 반도체 강국이다."
+   }
+  ],
+  "note": "chip이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "microchip",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마이크로칩",
+  "meaning_en": "A tiny circuit.",
+  "examples": [
+   {
+    "en": "We had our dog <b>microchipped</b>.",
+    "ko": "우리 개에 마이크로칩을 심었다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "telecommunication",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "통신",
+  "meaning_en": "Long-distance communication by cable or signal.",
+  "examples": [
+   {
+    "en": "He works in <b>telecommunications</b>.",
+    "ko": "그는 통신 업계에서 일한다."
+   }
+  ],
+  "note": "telecom으로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "autonomous vehicle",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자율 주행차",
+  "meaning_en": "A self-driving car.",
+  "examples": [
+   {
+    "en": "<b>Autonomous vehicles</b> are being tested in Seoul.",
+    "ko": "서울에서 자율 주행차가 시험 운행 중이다."
+   }
+  ],
+  "note": "self-driving car와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carbon neutral",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "탄소 중립의",
+  "meaning_en": "Having net zero carbon emissions.",
+  "examples": [
+   {
+    "en": "The company aims to be <b>carbon neutral</b> by 2040.",
+    "ko": "그 회사는 2040년까지 탄소 중립을 목표로 한다."
+   }
+  ],
+  "note": "net zero와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "desertification",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사막화",
+  "meaning_en": "Land turning into desert.",
+  "examples": [
+   {
+    "en": "<b>Desertification</b> threatens farmland.",
+    "ko": "사막화가 농지를 위협한다."
+   }
+  ],
+  "note": "desert는 사막이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "biodegradable",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "생분해성의",
+  "meaning_en": "Able to break down naturally.",
+  "examples": [
+   {
+    "en": "Use <b>biodegradable</b> bags.",
+    "ko": "생분해성 봉투를 써."
+   }
+  ],
+  "note": "친환경 제품 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pollutant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "오염 물질",
+  "meaning_en": "A substance that pollutes.",
+  "examples": [
+   {
+    "en": "Factories release <b>pollutants</b> into the river.",
+    "ko": "공장이 강에 오염 물질을 배출한다."
+   }
+  ],
+  "note": "pollution은 오염이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contamination",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "오염",
+  "meaning_en": "Making something impure.",
+  "examples": [
+   {
+    "en": "The water showed signs of <b>contamination</b>.",
+    "ko": "그 물에서 오염 흔적이 나왔다."
+   }
+  ],
+  "note": "cross-contamination은 교차 오염이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "epicenter",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "진앙, 중심지",
+  "meaning_en": "The center of an earthquake; focal point.",
+  "examples": [
+   {
+    "en": "The city was the <b>epicenter</b> of the outbreak.",
+    "ko": "그 도시는 감염 확산의 중심지였다."
+   }
+  ],
+  "note": "비유적으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "relief effort",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "구호 활동",
+  "meaning_en": "Work to help disaster victims.",
+  "examples": [
+   {
+    "en": "Volunteers joined the <b>relief effort</b>.",
+    "ko": "자원봉사자들이 구호 활동에 합류했다."
+   }
+  ],
+  "note": "relief는 구호예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "refugee camp",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "난민 캠프",
+  "meaning_en": "A camp for displaced people.",
+  "examples": [
+   {
+    "en": "Thousands live in the <b>refugee camp</b>.",
+    "ko": "수천 명이 난민 캠프에서 산다."
+   }
+  ],
+  "note": "refugee는 난민이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "asylum seeker",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "망명 신청자",
+  "meaning_en": "Someone seeking protection in another country.",
+  "examples": [
+   {
+    "en": "The <b>asylum seekers</b> waited for months.",
+    "ko": "망명 신청자들은 몇 달을 기다렸다."
+   }
+  ],
+  "note": "asylum은 망명이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "displacement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이재, 강제 이주",
+  "meaning_en": "Being forced from home.",
+  "examples": [
+   {
+    "en": "The war caused mass <b>displacement</b>.",
+    "ko": "전쟁으로 대규모 피난민이 생겼다."
+   }
+  ],
+  "note": "displaced people은 이재민이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "xenophobia",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외국인 혐오",
+  "meaning_en": "Fear or hatred of foreigners.",
+  "examples": [
+   {
+    "en": "<b>Xenophobia</b> is on the rise.",
+    "ko": "외국인 혐오가 증가하고 있다."
+   }
+  ],
+  "note": "-phobia는 공포증이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inclusion",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "포용, 포함",
+  "meaning_en": "Being included.",
+  "examples": [
+   {
+    "en": "The company promotes diversity and <b>inclusion</b>.",
+    "ko": "그 회사는 다양성과 포용을 장려한다."
+   }
+  ],
+  "note": "D&I로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "affirmative action",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소수자 우대 정책",
+  "meaning_en": "Policies favoring disadvantaged groups.",
+  "examples": [
+   {
+    "en": "The court ruled on <b>affirmative action</b>.",
+    "ko": "법원은 소수자 우대 정책에 대해 판결했다."
+   }
+  ],
+  "note": "미국 대입 이슈예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "glass ceiling",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "유리천장",
+  "meaning_en": "An invisible barrier to promotion.",
+  "examples": [
+   {
+    "en": "She broke the <b>glass ceiling</b> in banking.",
+    "ko": "그녀는 금융계의 유리천장을 깼다."
+   }
+  ],
+  "note": "한국어와 같은 비유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gender gap",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "성별 격차",
+  "meaning_en": "Differences between men and women.",
+  "examples": [
+   {
+    "en": "The <b>gender gap</b> in voting is widening.",
+    "ko": "투표에서 성별 격차가 벌어지고 있다."
+   }
+  ],
+  "note": "pay gap은 임금 격차예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pay gap",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "임금 격차",
+  "meaning_en": "Difference in pay between groups.",
+  "examples": [
+   {
+    "en": "The <b>pay gap</b> remains large.",
+    "ko": "임금 격차가 여전히 크다."
+   }
+  ],
+  "note": "wage gap이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "harassment",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "괴롭힘",
+  "meaning_en": "Repeated unwanted behavior.",
+  "examples": [
+   {
+    "en": "She reported him for <b>harassment</b>.",
+    "ko": "그녀는 괴롭힘으로 그를 신고했다."
+   }
+  ],
+  "note": "sexual harassment는 성희롱이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "whistleblower",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "내부 고발자",
+  "meaning_en": "Someone who exposes wrongdoing.",
+  "examples": [
+   {
+    "en": "The <b>whistleblower</b> leaked documents.",
+    "ko": "내부 고발자가 문서를 유출했다."
+   }
+  ],
+  "note": "blow the whistle은 고발하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bureaucrat",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "관료",
+  "meaning_en": "An official in a bureaucracy.",
+  "examples": [
+   {
+    "en": "<b>Bureaucrats</b> delayed the project.",
+    "ko": "관료들이 사업을 지연시켰다."
+   }
+  ],
+  "note": "부정적 뉘앙스가 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lobbyist",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "로비스트",
+  "meaning_en": "Someone who influences lawmakers.",
+  "examples": [
+   {
+    "en": "<b>Lobbyists</b> pushed for tax breaks.",
+    "ko": "로비스트들이 세금 감면을 밀어붙였다."
+   }
+  ],
+  "note": "lobby는 로비하다예요."
+ }
+]

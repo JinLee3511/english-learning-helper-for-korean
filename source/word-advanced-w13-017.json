@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "frumpy",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "촌스러운",
+  "meaning_en": "Dowdy and unfashionable.",
+  "examples": [
+   {
+    "en": "I feel <b>frumpy</b> in this old sweater.",
+    "ko": "이 낡은 스웨터 입으니 촌스러운 기분이야."
+   }
+  ],
+  "note": "주로 여성 옷차림에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gallant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "용감한, 정중한",
+  "meaning_en": "Brave; polite to women.",
+  "examples": [
+   {
+    "en": "He made a <b>gallant</b> effort to win.",
+    "ko": "그는 이기기 위해 용감하게 노력했다."
+   }
+  ],
+  "note": "chivalrous와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gaunt",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "수척한",
+  "meaning_en": "Very thin and bony.",
+  "examples": [
+   {
+    "en": "He looked <b>gaunt</b> after the illness.",
+    "ko": "그는 병을 앓고 수척해 보였다."
+   }
+  ],
+  "note": "haggard와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "giddy",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "들뜬, 어지러운",
+  "meaning_en": "Excited and silly; dizzy.",
+  "examples": [
+   {
+    "en": "The kids were <b>giddy</b> on Christmas morning.",
+    "ko": "크리스마스 아침에 아이들은 들떠 있었다."
+   }
+  ],
+  "note": "giddy with excitement로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "glib",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "번드르르한",
+  "meaning_en": "Smooth but insincere.",
+  "examples": [
+   {
+    "en": "He gave a <b>glib</b> answer.",
+    "ko": "그는 번지르르한 대답을 했다."
+   }
+  ],
+  "note": "부정적 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grouchy",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "투덜거리는",
+  "meaning_en": "Bad-tempered.",
+  "examples": [
+   {
+    "en": "I'm <b>grouchy</b> before coffee.",
+    "ko": "나는 커피 마시기 전엔 까칠해."
+   }
+  ],
+  "note": "grouch는 투덜이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gruff",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "퉁명스러운, 걸걸한",
+  "meaning_en": "Rough in manner or voice.",
+  "examples": [
+   {
+    "en": "Despite his <b>gruff</b> voice, he's kind.",
+    "ko": "걸걸한 목소리와 달리 그는 친절하다."
+   }
+  ],
+  "note": "겉바속촉 캐릭터에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "haggard",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "초췌한",
+  "meaning_en": "Looking exhausted.",
+  "examples": [
+   {
+    "en": "She looked <b>haggard</b> after the night shift.",
+    "ko": "야간 근무 후 그녀는 초췌해 보였다."
+   }
+  ],
+  "note": "haggard face로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "headstrong",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "고집 센",
+  "meaning_en": "Stubborn and determined.",
+  "examples": [
+   {
+    "en": "Their <b>headstrong</b> daughter does what she wants.",
+    "ko": "고집 센 그 집 딸은 하고 싶은 대로 한다."
+   }
+  ],
+  "note": "willful과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heartfelt",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "진심 어린",
+  "meaning_en": "Sincere.",
+  "examples": [
+   {
+    "en": "Please accept my <b>heartfelt</b> thanks.",
+    "ko": "진심 어린 감사를 받아 주세요."
+   }
+  ],
+  "note": "heartfelt apology도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heartrending",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "가슴 아픈",
+  "meaning_en": "Causing great sadness.",
+  "examples": [
+   {
+    "en": "The film's ending is <b>heartrending</b>.",
+    "ko": "그 영화의 결말은 가슴이 미어진다."
+   }
+  ],
+  "note": "heartbreaking과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "high-strung",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "신경이 예민한",
+  "meaning_en": "Nervous and easily upset.",
+  "examples": [
+   {
+    "en": "Our <b>high-strung</b> dog barks at everything.",
+    "ko": "예민한 우리 개는 모든 것에 짖는다."
+   }
+  ],
+  "note": "highly strung(영국식)이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hot-headed",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "성급한, 욱하는",
+  "meaning_en": "Easily angered.",
+  "examples": [
+   {
+    "en": "His <b>hot-headed</b> reaction caused a fight.",
+    "ko": "그의 욱하는 반응이 싸움을 일으켰다."
+   }
+  ],
+  "note": "hothead는 다혈질인 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "humdrum",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "단조로운",
+  "meaning_en": "Boring and routine.",
+  "examples": [
+   {
+    "en": "I'm tired of my <b>humdrum</b> routine.",
+    "ko": "단조로운 일상이 지겹다."
+   }
+  ],
+  "note": "mundane과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impassioned",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "열정적인",
+  "meaning_en": "Filled with emotion.",
+  "examples": [
+   {
+    "en": "She gave an <b>impassioned</b> speech.",
+    "ko": "그녀는 열정적인 연설을 했다."
+   }
+  ],
+  "note": "passionate보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impish",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "장난기 어린",
+  "meaning_en": "Mischievous.",
+  "examples": [
+   {
+    "en": "He gave an <b>impish</b> grin.",
+    "ko": "그는 장난기 어린 미소를 지었다."
+   }
+  ],
+  "note": "imp는 꼬마 도깨비예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incensed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "격분한",
+  "meaning_en": "Very angry.",
+  "examples": [
+   {
+    "en": "Residents were <b>incensed</b> by the decision.",
+    "ko": "주민들은 그 결정에 격분했다."
+   }
+  ],
+  "note": "incense는 향이란 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "indomitable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "불굴의",
+  "meaning_en": "Impossible to defeat.",
+  "examples": [
+   {
+    "en": "She has an <b>indomitable</b> spirit.",
+    "ko": "그녀는 불굴의 정신을 지녔다."
+   }
+  ],
+  "note": "unbeatable의 문어체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inquisitive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "호기심 많은",
+  "meaning_en": "Eager to know.",
+  "examples": [
+   {
+    "en": "<b>Inquisitive</b> kids ask endless questions.",
+    "ko": "호기심 많은 아이들은 질문을 끝없이 한다."
+   }
+  ],
+  "note": "nosy보다 긍정적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insufferable",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "참을 수 없는",
+  "meaning_en": "Unbearable.",
+  "examples": [
+   {
+    "en": "He's <b>insufferable</b> when he wins.",
+    "ko": "그는 이기면 꼴불견이다."
+   }
+  ],
+  "note": "사람 성격에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "irate",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "격노한",
+  "meaning_en": "Very angry.",
+  "examples": [
+   {
+    "en": "An <b>irate</b> customer demanded a refund.",
+    "ko": "격노한 고객이 환불을 요구했다."
+   }
+  ],
+  "note": "angry의 강조형이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "jubilation",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "환희",
+  "meaning_en": "Great joy.",
+  "examples": [
+   {
+    "en": "There was <b>jubilation</b> in the streets.",
+    "ko": "거리에 환희가 넘쳤다."
+   }
+  ],
+  "note": "jubilant는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "killjoy",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "흥 깨는 사람",
+  "meaning_en": "Someone who spoils fun.",
+  "examples": [
+   {
+    "en": "Don't be such a <b>killjoy</b>.",
+    "ko": "그렇게 흥 깨지 마."
+   }
+  ],
+  "note": "party pooper와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lackadaisical",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "열의 없는, 대충 하는",
+  "meaning_en": "Lacking enthusiasm.",
+  "examples": [
+   {
+    "en": "His <b>lackadaisical</b> attitude cost him the job.",
+    "ko": "열의 없는 태도 때문에 그는 일자리를 잃었다."
+   }
+  ],
+  "note": "half-hearted와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lethargy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "무기력",
+  "meaning_en": "Lack of energy.",
+  "examples": [
+   {
+    "en": "Hot weather causes <b>lethargy</b>.",
+    "ko": "더운 날씨는 무기력을 부른다."
+   }
+  ],
+  "note": "lethargic은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "listless",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "기운 없는",
+  "meaning_en": "Lacking energy or interest.",
+  "examples": [
+   {
+    "en": "She felt <b>listless</b> all weekend.",
+    "ko": "그녀는 주말 내내 기운이 없었다."
+   }
+  ],
+  "note": "lethargic과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lovelorn",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "사랑에 번민하는",
+  "meaning_en": "Sad from unrequited love.",
+  "examples": [
+   {
+    "en": "He wrote <b>lovelorn</b> poems.",
+    "ko": "그는 짝사랑의 아픔을 담은 시를 썼다."
+   }
+  ],
+  "note": "문어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "magnanimity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관대함",
+  "meaning_en": "Generosity in forgiving.",
+  "examples": [
+   {
+    "en": "He showed <b>magnanimity</b> in defeat.",
+    "ko": "그는 패배를 대범하게 받아들였다."
+   }
+  ],
+  "note": "magnanimous는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mawkish",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "지나치게 감상적인",
+  "meaning_en": "Sentimental in a sickly way.",
+  "examples": [
+   {
+    "en": "The ending was a bit <b>mawkish</b>.",
+    "ko": "결말이 좀 신파였다."
+   }
+  ],
+  "note": "신파 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "meek",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "온순한",
+  "meaning_en": "Quiet and submissive.",
+  "examples": [
+   {
+    "en": "She's too <b>meek</b> to argue.",
+    "ko": "그녀는 너무 순해서 따지지 못한다."
+   }
+  ],
+  "note": "meek as a lamb은 양처럼 순한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "melodramatic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "과장된, 신파조의",
+  "meaning_en": "Exaggeratedly emotional.",
+  "examples": [
+   {
+    "en": "Stop being so <b>melodramatic</b>.",
+    "ko": "그렇게 오버하지 마."
+   }
+  ],
+  "note": "melodrama는 신파극이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "miffed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "약간 기분 상한",
+  "meaning_en": "Slightly annoyed.",
+  "examples": [
+   {
+    "en": "She was <b>miffed</b> that we left without her.",
+    "ko": "우리가 그녀 없이 떠나서 그녀는 좀 삐졌다."
+   }
+  ],
+  "note": "구어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mirthful",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "즐거운",
+  "meaning_en": "Full of laughter.",
+  "examples": [
+   {
+    "en": "The room was <b>mirthful</b> all evening.",
+    "ko": "저녁 내내 방에 웃음이 가득했다."
+   }
+  ],
+  "note": "mirth는 웃음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mischievous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "짓궂은",
+  "meaning_en": "Playfully troublesome.",
+  "examples": [
+   {
+    "en": "The <b>mischievous</b> boy hid my shoes.",
+    "ko": "짓궂은 아이가 내 신발을 숨겼다."
+   }
+  ],
+  "note": "발음은 미스치버스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "misanthrope",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인간 혐오자",
+  "meaning_en": "Someone who dislikes people.",
+  "examples": [
+   {
+    "en": "He's a bit of a <b>misanthrope</b>.",
+    "ko": "그는 좀 사람을 싫어하는 편이다."
+   }
+  ],
+  "note": "philanthropist의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mopey",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "울적한",
+  "meaning_en": "Sad and listless.",
+  "examples": [
+   {
+    "en": "Why are you so <b>mopey</b> today?",
+    "ko": "오늘 왜 그렇게 울적해?"
+   }
+  ],
+  "note": "mope는 울적해하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "morbid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "병적인, 섬뜩한",
+  "meaning_en": "Interested in death and gloom.",
+  "examples": [
+   {
+    "en": "He has a <b>morbid</b> sense of humor.",
+    "ko": "그는 섬뜩한 유머 감각을 가졌다."
+   }
+  ],
+  "note": "morbid curiosity는 병적 호기심이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mortified",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "몹시 창피한",
+  "meaning_en": "Deeply embarrassed.",
+  "examples": [
+   {
+    "en": "I was <b>mortified</b> when I tripped on stage.",
+    "ko": "무대에서 넘어져서 너무 창피했다."
+   }
+  ],
+  "note": "embarrassed의 강조형이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nonplussed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "어리둥절한",
+  "meaning_en": "Confused and unsure how to react.",
+  "examples": [
+   {
+    "en": "He looked <b>nonplussed</b> by the question.",
+    "ko": "그는 질문에 어리둥절해 보였다."
+   }
+  ],
+  "note": "미국에선 태연한으로도 써서 헷갈려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ornery",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "성질 고약한",
+  "meaning_en": "Bad-tempered.",
+  "examples": [
+   {
+    "en": "The <b>ornery</b> mule wouldn't move.",
+    "ko": "성질 고약한 노새가 꿈쩍도 안 했다."
+   }
+  ],
+  "note": "미국 구어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overbearing",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "고압적인",
+  "meaning_en": "Bossy and domineering.",
+  "examples": [
+   {
+    "en": "Her <b>overbearing</b> mother controls everything.",
+    "ko": "그녀의 고압적인 어머니가 모든 걸 통제한다."
+   }
+  ],
+  "note": "controlling과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peeved",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "짜증 난",
+  "meaning_en": "Annoyed.",
+  "examples": [
+   {
+    "en": "I'm a bit <b>peeved</b> about it.",
+    "ko": "그것 때문에 좀 짜증 나."
+   }
+  ],
+  "note": "pet peeve는 특히 싫어하는 것이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "발랄한",
+  "meaning_en": "Cheerful and lively.",
+  "examples": [
+   {
+    "en": "She's always so <b>perky</b> in the morning.",
+    "ko": "그녀는 아침마다 늘 발랄하다."
+   }
+  ],
+  "note": "bubbly와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "persnickety",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "까다로운",
+  "meaning_en": "Fussy about details.",
+  "examples": [
+   {
+    "en": "He's <b>persnickety</b> about his coffee.",
+    "ko": "그는 커피에 대해 까다롭다."
+   }
+  ],
+  "note": "picky의 미국 구어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "petrified",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "겁에 질린",
+  "meaning_en": "Extremely frightened.",
+  "examples": [
+   {
+    "en": "I'm <b>petrified</b> of spiders.",
+    "ko": "나는 거미가 너무 무서워."
+   }
+  ],
+  "note": "원래 돌처럼 굳은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plucky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "용기 있는",
+  "meaning_en": "Brave in a difficult situation.",
+  "examples": [
+   {
+    "en": "The <b>plucky</b> underdog won the match.",
+    "ko": "당찬 약체 팀이 경기에서 이겼다."
+   }
+  ],
+  "note": "spunky와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "poignancy",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "애절함, 가슴 저림",
+  "meaning_en": "A sharp sense of sadness.",
+  "examples": [
+   {
+    "en": "The song has a strange <b>poignancy</b>.",
+    "ko": "그 노래엔 묘한 애절함이 있다."
+   }
+  ],
+  "note": "poignant는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prickly",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "가시 돋친, 까칠한",
+  "meaning_en": "Easily irritated; thorny.",
+  "examples": [
+   {
+    "en": "He gets <b>prickly</b> about his age.",
+    "ko": "그는 나이 얘기에 까칠해진다."
+   }
+  ],
+  "note": "prickly heat는 땀띠예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prim",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "새침한, 깔끔 떠는",
+  "meaning_en": "Stiffly formal and proper.",
+  "examples": [
+   {
+    "en": "She's too <b>prim</b> to swear.",
+    "ko": "그녀는 너무 새침해서 욕을 안 한다."
+   }
+  ],
+  "note": "prim and proper로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quarrelsome",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "싸우기 좋아하는",
+  "meaning_en": "Likely to argue.",
+  "examples": [
+   {
+    "en": "The <b>quarrelsome</b> neighbors fight every night.",
+    "ko": "싸움 잘하는 이웃들이 매일 밤 다툰다."
+   }
+  ],
+  "note": "quarrel은 말다툼이에요."
+ }
+]

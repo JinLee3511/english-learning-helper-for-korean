@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "grassroots",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "풀뿌리의",
+  "meaning_en": "Driven by ordinary people.",
+  "examples": [
+   {
+    "en": "It started as a <b>grassroots</b> movement.",
+    "ko": "그것은 풀뿌리 운동으로 시작됐다."
+   }
+  ],
+  "note": "명사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "filibuster",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "필리버스터, 의사 진행 방해",
+  "meaning_en": "A long speech to delay a vote.",
+  "examples": [
+   {
+    "en": "The senator launched a <b>filibuster</b>.",
+    "ko": "그 상원 의원은 필리버스터를 시작했다."
+   }
+  ],
+  "note": "한국 국회에서도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gerrymandering",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "게리맨더링",
+  "meaning_en": "Redrawing districts for political gain.",
+  "examples": [
+   {
+    "en": "The map was a clear case of <b>gerrymandering</b>.",
+    "ko": "그 선거구 지도는 명백한 게리맨더링이었다."
+   }
+  ],
+  "note": "선거구 조작이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "caucus",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "당원 대회, 간부 회의",
+  "meaning_en": "A meeting of party members.",
+  "examples": [
+   {
+    "en": "The Iowa <b>caucus</b> kicks off the race.",
+    "ko": "아이오와 코커스가 경선의 시작을 알린다."
+   }
+  ],
+  "note": "미국 대선 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bipartisan",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "초당적인",
+  "meaning_en": "Supported by both parties.",
+  "examples": [
+   {
+    "en": "The bill passed with <b>bipartisan</b> support.",
+    "ko": "그 법안은 초당적 지지로 통과됐다."
+   }
+  ],
+  "note": "partisan은 당파적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "embargo",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수출입 금지, 보도 유예",
+  "meaning_en": "An official ban on trade; a ban on publishing.",
+  "examples": [
+   {
+    "en": "The US imposed an <b>embargo</b>.",
+    "ko": "미국이 금수 조치를 내렸다."
+   }
+  ],
+  "note": "press embargo는 엠바고예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insurgency",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반란, 폭동",
+  "meaning_en": "An armed rebellion.",
+  "examples": [
+   {
+    "en": "The army is fighting an <b>insurgency</b>.",
+    "ko": "군대가 반란 세력과 싸우고 있다."
+   }
+  ],
+  "note": "insurgent는 반군이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sovereignty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주권",
+  "meaning_en": "Supreme authority over a territory.",
+  "examples": [
+   {
+    "en": "The islands are a <b>sovereignty</b> dispute.",
+    "ko": "그 섬들은 주권 분쟁 대상이다."
+   }
+  ],
+  "note": "sovereign은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "annexation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "병합",
+  "meaning_en": "Adding territory by force.",
+  "examples": [
+   {
+    "en": "The <b>annexation</b> was condemned worldwide.",
+    "ko": "그 병합은 전 세계의 규탄을 받았다."
+   }
+  ],
+  "note": "annex는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "extradition",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "범죄인 인도",
+  "meaning_en": "Sending a suspect to another country for trial.",
+  "examples": [
+   {
+    "en": "He's fighting <b>extradition</b> to the US.",
+    "ko": "그는 미국으로의 송환에 맞서고 있다."
+   }
+  ],
+  "note": "extradite는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "espionage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "간첩 행위",
+  "meaning_en": "Spying.",
+  "examples": [
+   {
+    "en": "He was convicted of <b>espionage</b>.",
+    "ko": "그는 간첩죄로 유죄 판결을 받았다."
+   }
+  ],
+  "note": "industrial espionage는 산업 스파이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "defector",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "망명자, 탈주자",
+  "meaning_en": "Someone who leaves their country or side.",
+  "examples": [
+   {
+    "en": "The <b>defector</b> gave an interview.",
+    "ko": "그 망명자가 인터뷰를 했다."
+   }
+  ],
+  "note": "탈북자는 North Korean defector예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dissident",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반체제 인사",
+  "meaning_en": "Someone who opposes the government.",
+  "examples": [
+   {
+    "en": "The <b>dissident</b> was jailed.",
+    "ko": "그 반체제 인사는 투옥됐다."
+   }
+  ],
+  "note": "형용사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "autocracy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "독재 정치",
+  "meaning_en": "Rule by one person.",
+  "examples": [
+   {
+    "en": "The country slid into <b>autocracy</b>.",
+    "ko": "그 나라는 독재로 미끄러졌다."
+   }
+  ],
+  "note": "autocrat은 독재자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oligarchy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "과두 정치",
+  "meaning_en": "Rule by a small group.",
+  "examples": [
+   {
+    "en": "Critics call it an <b>oligarchy</b>.",
+    "ko": "비평가들은 그것을 과두 정치라 부른다."
+   }
+  ],
+  "note": "oligarch는 올리가르히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plutocracy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "금권 정치",
+  "meaning_en": "Rule by the wealthy.",
+  "examples": [
+   {
+    "en": "Some fear the country is becoming a <b>plutocracy</b>.",
+    "ko": "일부는 그 나라가 금권 정치화될까 우려한다."
+   }
+  ],
+  "note": "plutocrat은 부호 권력자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "populism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "포퓰리즘",
+  "meaning_en": "Politics appealing to ordinary people against elites.",
+  "examples": [
+   {
+    "en": "<b>Populism</b> is rising in Europe.",
+    "ko": "유럽에서 포퓰리즘이 부상하고 있다."
+   }
+  ],
+  "note": "populist는 형용사·명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nationalism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "민족주의, 국수주의",
+  "meaning_en": "Strong devotion to one's nation.",
+  "examples": [
+   {
+    "en": "Sports often fuel <b>nationalism</b>.",
+    "ko": "스포츠는 종종 민족주의를 부추긴다."
+   }
+  ],
+  "note": "nationalist는 민족주의자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "secularism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "세속주의",
+  "meaning_en": "Separation of religion from state.",
+  "examples": [
+   {
+    "en": "France is known for its strict <b>secularism</b>.",
+    "ko": "프랑스는 엄격한 세속주의로 알려져 있다."
+   }
+  ],
+  "note": "secular는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "liberalism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자유주의",
+  "meaning_en": "A belief in individual freedom and reform.",
+  "examples": [
+   {
+    "en": "Classical <b>liberalism</b> values free markets.",
+    "ko": "고전적 자유주의는 자유 시장을 중시한다."
+   }
+  ],
+  "note": "liberal은 진보적인(미국)이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conservatism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보수주의",
+  "meaning_en": "A preference for tradition.",
+  "examples": [
+   {
+    "en": "Fiscal <b>conservatism</b> means cutting spending.",
+    "ko": "재정 보수주의는 지출 삭감을 뜻한다."
+   }
+  ],
+  "note": "conservative는 보수적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ideology",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이념",
+  "meaning_en": "A system of beliefs.",
+  "examples": [
+   {
+    "en": "They clash over <b>ideology</b>.",
+    "ko": "그들은 이념을 두고 충돌한다."
+   }
+  ],
+  "note": "ideological은 이념적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "manifesto",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선언문, 공약",
+  "meaning_en": "A public declaration of policy.",
+  "examples": [
+   {
+    "en": "The party released its <b>manifesto</b>.",
+    "ko": "그 당이 공약집을 발표했다."
+   }
+  ],
+  "note": "영국 선거 공약을 가리켜요."
+ },
+ {
+  "level": "advanced",
+  "expression": "polemic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "격론, 논박",
+  "meaning_en": "A strong verbal attack.",
+  "examples": [
+   {
+    "en": "The book is a <b>polemic</b> against capitalism.",
+    "ko": "그 책은 자본주의를 맹렬히 비판한다."
+   }
+  ],
+  "note": "polemical은 논쟁적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "discourse",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "담론, 논의",
+  "meaning_en": "Serious discussion.",
+  "examples": [
+   {
+    "en": "Political <b>discourse</b> has become toxic.",
+    "ko": "정치 담론이 유해해졌다."
+   }
+  ],
+  "note": "public discourse로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "paradigm shift",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "패러다임 전환",
+  "meaning_en": "A fundamental change in approach.",
+  "examples": [
+   {
+    "en": "Smartphones caused a <b>paradigm shift</b>.",
+    "ko": "스마트폰은 패러다임 전환을 일으켰다."
+   }
+  ],
+  "note": "업계 유행어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "zeitgeist",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "시대정신",
+  "meaning_en": "The spirit of the times.",
+  "examples": [
+   {
+    "en": "The film captured the <b>zeitgeist</b>.",
+    "ko": "그 영화는 시대정신을 포착했다."
+   }
+  ],
+  "note": "독일어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "déjà vu",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기시감",
+  "meaning_en": "Feeling you've experienced something before.",
+  "examples": [
+   {
+    "en": "I'm getting <b>déjà vu</b>.",
+    "ko": "데자뷔가 느껴져."
+   }
+  ],
+  "note": "프랑스어로 이미 본이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cul-de-sac",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "막다른 길",
+  "meaning_en": "A dead-end street.",
+  "examples": [
+   {
+    "en": "They live on a quiet <b>cul-de-sac</b>.",
+    "ko": "그들은 조용한 막다른 골목에 산다."
+   }
+  ],
+  "note": "미국 교외 주택가에 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "laissez-faire",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "자유방임의",
+  "meaning_en": "Letting things take their course.",
+  "examples": [
+   {
+    "en": "He has a <b>laissez-faire</b> parenting style.",
+    "ko": "그는 자유방임형 양육 스타일이다."
+   }
+  ],
+  "note": "경제 정책 용어이기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coup d'état",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "쿠데타",
+  "meaning_en": "A sudden illegal seizure of power.",
+  "examples": [
+   {
+    "en": "The general led a <b>coup d'état</b>.",
+    "ko": "그 장군이 쿠데타를 이끌었다."
+   }
+  ],
+  "note": "줄여서 coup라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "juggernaut",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "거대한 세력",
+  "meaning_en": "A huge, unstoppable force.",
+  "examples": [
+   {
+    "en": "The franchise is a box-office <b>juggernaut</b>.",
+    "ko": "그 프랜차이즈는 흥행 공룡이다."
+   }
+  ],
+  "note": "힌두 신상 수레에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "linchpin",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "핵심 (인물)",
+  "meaning_en": "The most important part.",
+  "examples": [
+   {
+    "en": "She's the <b>linchpin</b> of the team.",
+    "ko": "그녀는 팀의 핵심이다."
+   }
+  ],
+  "note": "원래 바퀴 고정 핀이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "watershed",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "분수령, 전환점",
+  "meaning_en": "A turning point.",
+  "examples": [
+   {
+    "en": "The election was a <b>watershed</b> moment.",
+    "ko": "그 선거는 분수령이 된 순간이었다."
+   }
+  ],
+  "note": "watershed moment로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quagmire",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수렁, 곤경",
+  "meaning_en": "A difficult situation; a bog.",
+  "examples": [
+   {
+    "en": "The war became a <b>quagmire</b>.",
+    "ko": "그 전쟁은 수렁이 됐다."
+   }
+  ],
+  "note": "빠져나오기 힘든 상황이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "smokescreen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연막",
+  "meaning_en": "Something hiding the truth.",
+  "examples": [
+   {
+    "en": "The announcement was just a <b>smokescreen</b>.",
+    "ko": "그 발표는 연막일 뿐이었다."
+   }
+  ],
+  "note": "원래 군사 연막이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scaremongering",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공포 조장",
+  "meaning_en": "Spreading fear deliberately.",
+  "examples": [
+   {
+    "en": "Critics dismissed it as <b>scaremongering</b>.",
+    "ko": "비평가들은 그것을 공포 조장이라고 일축했다."
+   }
+  ],
+  "note": "fearmongering이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mudslinging",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "비방전",
+  "meaning_en": "Insulting attacks on opponents.",
+  "examples": [
+   {
+    "en": "The campaign descended into <b>mudslinging</b>.",
+    "ko": "선거 운동이 비방전으로 전락했다."
+   }
+  ],
+  "note": "진흙 던지기에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brinkmanship",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "벼랑 끝 전술",
+  "meaning_en": "Pushing a dangerous situation to the edge.",
+  "examples": [
+   {
+    "en": "Nuclear <b>brinkmanship</b> worries the world.",
+    "ko": "핵 벼랑 끝 전술이 세계를 걱정시킨다."
+   }
+  ],
+  "note": "brink는 벼랑 끝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "saber-rattling",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무력 과시",
+  "meaning_en": "Threatening military force.",
+  "examples": [
+   {
+    "en": "The <b>saber-rattling</b> raised tensions.",
+    "ko": "무력 과시가 긴장을 높였다."
+   }
+  ],
+  "note": "칼을 덜컹거리다에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clampdown",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "단속, 탄압",
+  "meaning_en": "A strict crackdown.",
+  "examples": [
+   {
+    "en": "There's a <b>clampdown</b> on illegal parking.",
+    "ko": "불법 주차 단속이 있다."
+   }
+  ],
+  "note": "crackdown과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "backpedal",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "말을 번복하다",
+  "meaning_en": "To retreat from a position.",
+  "examples": [
+   {
+    "en": "The minister <b>backpedaled</b> after the backlash.",
+    "ko": "장관은 반발 이후 말을 바꿨다."
+   }
+  ],
+  "note": "자전거 페달을 뒤로 돌리다에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flip-flop",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "입장을 바꾸다",
+  "meaning_en": "To change one's opinion suddenly.",
+  "examples": [
+   {
+    "en": "He <b>flip-flopped</b> on the issue.",
+    "ko": "그는 그 사안에 대해 입장을 바꿨다."
+   }
+  ],
+  "note": "조리 슬리퍼도 flip-flops예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spin doctor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "홍보 전문가, 여론 조작 전문가",
+  "meaning_en": "Someone who gives a favorable twist to news.",
+  "examples": [
+   {
+    "en": "The party's <b>spin doctors</b> went to work.",
+    "ko": "당의 홍보 전문가들이 나섰다."
+   }
+  ],
+  "note": "spin은 유리하게 해석하기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "soundbite",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "짧은 인용구",
+  "meaning_en": "A short catchy quote for media.",
+  "examples": [
+   {
+    "en": "He's great at <b>soundbites</b>.",
+    "ko": "그는 짧고 강렬한 말을 잘한다."
+   }
+  ],
+  "note": "뉴스 편집용 발언이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "talking point",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "논점, 말할 거리",
+  "meaning_en": "A key point in an argument.",
+  "examples": [
+   {
+    "en": "He kept repeating the same <b>talking points</b>.",
+    "ko": "그는 같은 논점만 반복했다."
+   }
+  ],
+  "note": "정치인의 준비된 메시지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dog whistle",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "특정 집단만 알아듣는 암시",
+  "meaning_en": "Coded political language.",
+  "examples": [
+   {
+    "en": "Critics called the remark a <b>dog whistle</b>.",
+    "ko": "비평가들은 그 발언을 은밀한 신호라고 비판했다."
+   }
+  ],
+  "note": "개 호루라기 비유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lame duck",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "레임덕",
+  "meaning_en": "An official near the end of their term.",
+  "examples": [
+   {
+    "en": "The <b>lame duck</b> president has little power.",
+    "ko": "레임덕 대통령은 힘이 거의 없다."
+   }
+  ],
+  "note": "한국 뉴스에서도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "landslide victory",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "압승",
+  "meaning_en": "An overwhelming election win.",
+  "examples": [
+   {
+    "en": "She won by a <b>landslide victory</b>.",
+    "ko": "그녀는 압승을 거뒀다."
+   }
+  ],
+  "note": "landslide 단독으로도 압승이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "figurehead",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "명목상의 대표",
+  "meaning_en": "A leader with no real power.",
+  "examples": [
+   {
+    "en": "The king is just a <b>figurehead</b>.",
+    "ko": "왕은 명목상의 대표일 뿐이다."
+   }
+  ],
+  "note": "원래 뱃머리 조각상이에요."
+ }
+]

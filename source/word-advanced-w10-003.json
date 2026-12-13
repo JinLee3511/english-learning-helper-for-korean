@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "hackneyed",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "진부한, 식상한",
+  "meaning_en": "Overused and unoriginal.",
+  "examples": [
+   {
+    "en": "The movie relies on <b>hackneyed</b> clichés.",
+    "ko": "그 영화는 식상한 클리셰에 기대."
+   }
+  ],
+  "note": "trite와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "haphazard",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "되는대로의, 무계획적인",
+  "meaning_en": "Without order or planning.",
+  "examples": [
+   {
+    "en": "The files were stored in a <b>haphazard</b> way.",
+    "ko": "파일들이 아무렇게나 저장돼 있었어."
+   }
+  ],
+  "note": "부사 haphazardly."
+ },
+ {
+  "level": "advanced",
+  "expression": "harbinger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전조, 조짐",
+  "meaning_en": "A sign that something is coming.",
+  "examples": [
+   {
+    "en": "The first robin is a <b>harbinger</b> of spring.",
+    "ko": "첫 울새는 봄의 전령이야."
+   }
+  ],
+  "note": "주로 harbinger of + 사건."
+ },
+ {
+  "level": "advanced",
+  "expression": "haughty",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "거만한",
+  "meaning_en": "Arrogantly superior.",
+  "examples": [
+   {
+    "en": "She gave him a <b>haughty</b> look.",
+    "ko": "그녀는 그에게 거만한 눈빛을 보냈어."
+   }
+  ],
+  "note": "arrogant의 문어체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hedonistic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "쾌락주의적인",
+  "meaning_en": "Devoted to pleasure.",
+  "examples": [
+   {
+    "en": "He lived a <b>hedonistic</b> lifestyle in his twenties.",
+    "ko": "그는 20대에 쾌락주의적인 삶을 살았어."
+   }
+  ],
+  "note": "명사 hedonism."
+ },
+ {
+  "level": "advanced",
+  "expression": "heinous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "극악무도한",
+  "meaning_en": "Extremely wicked.",
+  "examples": [
+   {
+    "en": "It was a <b>heinous</b> crime.",
+    "ko": "그건 극악무도한 범죄였어."
+   }
+  ],
+  "note": "발음은 '헤이너스'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hubris",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오만",
+  "meaning_en": "Excessive pride.",
+  "examples": [
+   {
+    "en": "His <b>hubris</b> led to his downfall.",
+    "ko": "그의 오만이 몰락을 불렀어."
+   }
+  ],
+  "note": "그리스 비극에서 온 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "idiosyncrasy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "특이한 버릇, 개성",
+  "meaning_en": "A peculiar habit.",
+  "examples": [
+   {
+    "en": "Everyone has their own <b>idiosyncrasies</b>.",
+    "ko": "누구나 자기만의 특이한 버릇이 있어."
+   }
+  ],
+  "note": "형용사 idiosyncratic."
+ },
+ {
+  "level": "advanced",
+  "expression": "impetuous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "충동적인",
+  "meaning_en": "Acting quickly without thinking.",
+  "examples": [
+   {
+    "en": "It was an <b>impetuous</b> decision.",
+    "ko": "그건 충동적인 결정이었어."
+   }
+  ],
+  "note": "impulsive와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incessant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "끊임없는",
+  "meaning_en": "Continuing without stopping.",
+  "examples": [
+   {
+    "en": "The <b>incessant</b> noise kept me awake.",
+    "ko": "끊임없는 소음 때문에 잠을 못 잤어."
+   }
+  ],
+  "note": "주로 짜증 나는 것에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incisive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "예리한, 날카로운",
+  "meaning_en": "Clear and sharp in thinking.",
+  "examples": [
+   {
+    "en": "She asked <b>incisive</b> questions.",
+    "ko": "그녀는 예리한 질문을 던졌어."
+   }
+  ],
+  "note": "분석·비평을 칭찬할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "indelible",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "지울 수 없는, 잊을 수 없는",
+  "meaning_en": "Impossible to remove or forget.",
+  "examples": [
+   {
+    "en": "The trip left an <b>indelible</b> impression.",
+    "ko": "그 여행은 잊을 수 없는 인상을 남겼어."
+   }
+  ],
+  "note": "indelible ink(지워지지 않는 잉크)."
+ },
+ {
+  "level": "advanced",
+  "expression": "indolent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "게으른",
+  "meaning_en": "Lazy.",
+  "examples": [
+   {
+    "en": "He's too <b>indolent</b> to look for work.",
+    "ko": "그는 너무 게을러서 일자리도 안 알아봐."
+   }
+  ],
+  "note": "lazy의 문어체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ineffable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "말로 표현할 수 없는",
+  "meaning_en": "Too great to be described in words.",
+  "examples": [
+   {
+    "en": "The view gave me an <b>ineffable</b> sense of peace.",
+    "ko": "그 풍경은 말로 표현할 수 없는 평온함을 줬어."
+   }
+  ],
+  "note": "문학적인 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inexorable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "거침없는, 막을 수 없는",
+  "meaning_en": "Impossible to stop.",
+  "examples": [
+   {
+    "en": "The <b>inexorable</b> rise of prices worries everyone.",
+    "ko": "멈추지 않는 물가 상승에 모두가 걱정해."
+   }
+  ],
+  "note": "부사 inexorably."
+ },
+ {
+  "level": "advanced",
+  "expression": "ingratiate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "환심을 사다",
+  "meaning_en": "To try to make someone like you.",
+  "examples": [
+   {
+    "en": "He tried to <b>ingratiate</b> himself with the boss.",
+    "ko": "그는 사장의 환심을 사려고 했어."
+   }
+  ],
+  "note": "ingratiate oneself with + 사람."
+ },
+ {
+  "level": "advanced",
+  "expression": "innate",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "타고난",
+  "meaning_en": "Present from birth.",
+  "examples": [
+   {
+    "en": "She has an <b>innate</b> talent for music.",
+    "ko": "그녀는 타고난 음악 재능이 있어."
+   }
+  ],
+  "note": "inborn과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "innocuous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무해한, 악의 없는",
+  "meaning_en": "Harmless.",
+  "examples": [
+   {
+    "en": "It was just an <b>innocuous</b> question.",
+    "ko": "그냥 악의 없는 질문이었어."
+   }
+  ],
+  "note": "harmless의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insidious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "서서히 퍼지는, 교활한",
+  "meaning_en": "Harmful in a gradual, hidden way.",
+  "examples": [
+   {
+    "en": "Debt can be <b>insidious</b>.",
+    "ko": "빚은 모르는 사이에 불어날 수 있어."
+   }
+  ],
+  "note": "질병·영향에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insipid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무미건조한, 맛없는",
+  "meaning_en": "Lacking flavor or interest.",
+  "examples": [
+   {
+    "en": "The soup was <b>insipid</b>.",
+    "ko": "수프가 밍밍했어."
+   }
+  ],
+  "note": "bland와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intransigent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "고집불통의",
+  "meaning_en": "Refusing to change your views.",
+  "examples": [
+   {
+    "en": "Both sides remain <b>intransigent</b>.",
+    "ko": "양측 모두 강경한 입장이야."
+   }
+  ],
+  "note": "협상 뉴스에서 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inundate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쇄도하다, 넘쳐 나게 하다",
+  "meaning_en": "To overwhelm with a large amount.",
+  "examples": [
+   {
+    "en": "We were <b>inundated</b> with applications.",
+    "ko": "지원서가 쇄도했어."
+   }
+  ],
+  "note": "be inundated with + 대상."
+ },
+ {
+  "level": "advanced",
+  "expression": "irascible",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "화를 잘 내는",
+  "meaning_en": "Easily angered.",
+  "examples": [
+   {
+    "en": "My <b>irascible</b> neighbor yells at kids.",
+    "ko": "성질 급한 이웃이 애들한테 소리 질러."
+   }
+  ],
+  "note": "grumpy의 문어체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "laconic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "말수가 적은, 간결한",
+  "meaning_en": "Using very few words.",
+  "examples": [
+   {
+    "en": "His <b>laconic</b> reply was just \"No.\"",
+    "ko": "그의 짧은 대답은 \"아니\"가 전부였어."
+   }
+  ],
+  "note": "terse와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "languish",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(나쁜 상태로) 머물다, 시들다",
+  "meaning_en": "To be stuck in an unpleasant situation.",
+  "examples": [
+   {
+    "en": "The project <b>languished</b> for years.",
+    "ko": "그 프로젝트는 몇 년간 방치됐어."
+   }
+  ],
+  "note": "languish in prison(감옥에서 썩다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "lament",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "애통해하다, 한탄하다",
+  "meaning_en": "To express sorrow or regret.",
+  "examples": [
+   {
+    "en": "Many <b>lament</b> the loss of local shops.",
+    "ko": "많은 사람이 동네 가게가 사라지는 걸 한탄해."
+   }
+  ],
+  "note": "명사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "laudable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "칭찬할 만한",
+  "meaning_en": "Deserving praise.",
+  "examples": [
+   {
+    "en": "Their effort is <b>laudable</b>.",
+    "ko": "그들의 노력은 칭찬할 만해."
+   }
+  ],
+  "note": "commendable과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lethargic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무기력한",
+  "meaning_en": "Sluggish and without energy.",
+  "examples": [
+   {
+    "en": "I feel <b>lethargic</b> after big meals.",
+    "ko": "많이 먹고 나면 무기력해져."
+   }
+  ],
+  "note": "명사 lethargy."
+ },
+ {
+  "level": "advanced",
+  "expression": "lucid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "명료한; 의식이 또렷한",
+  "meaning_en": "Clear and easy to understand.",
+  "examples": [
+   {
+    "en": "She gave a <b>lucid</b> explanation.",
+    "ko": "그녀는 명료한 설명을 했어."
+   }
+  ],
+  "note": "lucid dream(자각몽)."
+ },
+ {
+  "level": "advanced",
+  "expression": "lucrative",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "수익성 좋은",
+  "meaning_en": "Producing a lot of money.",
+  "examples": [
+   {
+    "en": "He left for a more <b>lucrative</b> job.",
+    "ko": "그는 더 돈 되는 일자리로 떠났어."
+   }
+  ],
+  "note": "profitable과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ludicrous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "터무니없는",
+  "meaning_en": "So foolish it's laughable.",
+  "examples": [
+   {
+    "en": "That's a <b>ludicrous</b> idea.",
+    "ko": "그건 터무니없는 생각이야."
+   }
+  ],
+  "note": "ridiculous보다 강해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lurid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "선정적인, 끔찍한",
+  "meaning_en": "Shocking in a sensational way.",
+  "examples": [
+   {
+    "en": "The tabloids printed <b>lurid</b> details.",
+    "ko": "타블로이드지가 선정적인 내용을 실었어."
+   }
+  ],
+  "note": "색깔이 야하다는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "magnanimous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "관대한, 아량 있는",
+  "meaning_en": "Generous, especially toward a rival.",
+  "examples": [
+   {
+    "en": "He was <b>magnanimous</b> in victory.",
+    "ko": "그는 이기고 나서도 아량을 베풀었어."
+   }
+  ],
+  "note": "패자를 존중하는 태도를 칭찬해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "malevolent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "악의적인",
+  "meaning_en": "Wishing harm to others.",
+  "examples": [
+   {
+    "en": "The villain had a <b>malevolent</b> grin.",
+    "ko": "악당은 악의 어린 미소를 지었어."
+   }
+  ],
+  "note": "반대는 benevolent."
+ },
+ {
+  "level": "advanced",
+  "expression": "malleable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잘 변하는, 유연한",
+  "meaning_en": "Easily influenced or shaped.",
+  "examples": [
+   {
+    "en": "Young minds are <b>malleable</b>.",
+    "ko": "어린 마음은 쉽게 영향받아."
+   }
+  ],
+  "note": "원래 금속의 '전성'을 뜻해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "meticulous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "꼼꼼한, 세심한",
+  "meaning_en": "Very careful about details.",
+  "examples": [
+   {
+    "en": "She keeps <b>meticulous</b> records.",
+    "ko": "그녀는 꼼꼼하게 기록해."
+   }
+  ],
+  "note": "칭찬으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mitigate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "완화하다",
+  "meaning_en": "To make less severe.",
+  "examples": [
+   {
+    "en": "We need to <b>mitigate</b> the risks.",
+    "ko": "위험을 줄여야 해."
+   }
+  ],
+  "note": "비즈니스·법률 문맥에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mollify",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "달래다, 진정시키다",
+  "meaning_en": "To calm someone's anger.",
+  "examples": [
+   {
+    "en": "The refund <b>mollified</b> the customer.",
+    "ko": "환불로 고객이 누그러졌어."
+   }
+  ],
+  "note": "appease와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "morose",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "시무룩한, 침울한",
+  "meaning_en": "Sullen and gloomy.",
+  "examples": [
+   {
+    "en": "He's been <b>morose</b> since the breakup.",
+    "ko": "이별 후 그는 계속 시무룩해."
+   }
+  ],
+  "note": "gloomy와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mundane",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "평범한, 일상적인",
+  "meaning_en": "Dull and ordinary.",
+  "examples": [
+   {
+    "en": "I spent the day doing <b>mundane</b> chores.",
+    "ko": "하루 종일 평범한 집안일을 했어."
+   }
+  ],
+  "note": "지루하다는 뉘앙스가 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "myriad",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무수한",
+  "meaning_en": "Countless.",
+  "examples": [
+   {
+    "en": "The city offers <b>myriad</b> options for dining.",
+    "ko": "그 도시에는 식당이 무수히 많아."
+   }
+  ],
+  "note": "a myriad of + 명사 형태로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nebulous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "모호한, 흐릿한",
+  "meaning_en": "Vague; unclear.",
+  "examples": [
+   {
+    "en": "His plans are still <b>nebulous</b>.",
+    "ko": "그의 계획은 아직 모호해."
+   }
+  ],
+  "note": "성운(nebula)에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nefarious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "사악한, 범죄의",
+  "meaning_en": "Wicked or criminal.",
+  "examples": [
+   {
+    "en": "They were involved in <b>nefarious</b> activities.",
+    "ko": "그들은 범죄 활동에 연루돼 있었어."
+   }
+  ],
+  "note": "농담조로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nonchalant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "태연한, 무심한",
+  "meaning_en": "Calm and casual.",
+  "examples": [
+   {
+    "en": "She was <b>nonchalant</b> about winning.",
+    "ko": "그녀는 우승에도 태연했어."
+   }
+  ],
+  "note": "부사 nonchalantly."
+ },
+ {
+  "level": "advanced",
+  "expression": "oblivious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "의식하지 못하는",
+  "meaning_en": "Not aware of what's happening.",
+  "examples": [
+   {
+    "en": "He was <b>oblivious</b> to the danger.",
+    "ko": "그는 위험을 전혀 의식하지 못했어."
+   }
+  ],
+  "note": "oblivious to/of + 대상."
+ },
+ {
+  "level": "advanced",
+  "expression": "obsequious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아첨하는, 비굴한",
+  "meaning_en": "Too eager to please.",
+  "examples": [
+   {
+    "en": "The waiter was almost <b>obsequious</b>.",
+    "ko": "웨이터가 거의 비굴할 정도로 굽신거렸어."
+   }
+  ],
+  "note": "suck up과 비슷한 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "obstinate",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "고집 센",
+  "meaning_en": "Stubborn.",
+  "examples": [
+   {
+    "en": "He's too <b>obstinate</b> to admit he's wrong.",
+    "ko": "그는 고집이 세서 잘못을 인정 안 해."
+   }
+  ],
+  "note": "stubborn의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ominous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "불길한",
+  "meaning_en": "Suggesting something bad will happen.",
+  "examples": [
+   {
+    "en": "There were <b>ominous</b> clouds on the horizon.",
+    "ko": "지평선에 불길한 구름이 있었어."
+   }
+  ],
+  "note": "omen(징조)에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "onerous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "부담스러운",
+  "meaning_en": "Involving heavy effort or difficulty.",
+  "examples": [
+   {
+    "en": "The new rules are <b>onerous</b> for small businesses.",
+    "ko": "새 규정은 소규모 사업체에 부담스러워."
+   }
+  ],
+  "note": "burdensome과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ostentatious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "과시하는, 허세 부리는",
+  "meaning_en": "Showy, designed to impress.",
+  "examples": [
+   {
+    "en": "Their wedding was a bit <b>ostentatious</b>.",
+    "ko": "그들 결혼식은 좀 과시적이었어."
+   }
+  ],
+  "note": "flashy의 격식체예요."
+ }
+]

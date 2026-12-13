@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "banal",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "진부한, 따분한",
+  "meaning_en": "So ordinary that it's boring.",
+  "examples": [
+   {
+    "en": "The dialogue in the film was <b>banal</b>.",
+    "ko": "그 영화 대사는 진부했어."
+   }
+  ],
+  "note": "trite, clichéd와 비슷해요. 평론에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "belie",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(실제와) 다르게 보이게 하다",
+  "meaning_en": "To give a false impression of something.",
+  "examples": [
+   {
+    "en": "His calm voice <b>belied</b> his anger.",
+    "ko": "그의 차분한 목소리 뒤엔 분노가 숨어 있었어."
+   }
+  ],
+  "note": "겉모습이 실제를 감춘다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "belligerent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "공격적인, 시비조의",
+  "meaning_en": "Hostile and ready to fight.",
+  "examples": [
+   {
+    "en": "He got <b>belligerent</b> after a few drinks.",
+    "ko": "그는 술 몇 잔 마시더니 시비를 걸기 시작했어."
+   }
+  ],
+  "note": "국가에는 '교전 중인'이라는 뜻으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "benevolent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "자비로운, 인정 많은",
+  "meaning_en": "Kind and generous.",
+  "examples": [
+   {
+    "en": "She's a <b>benevolent</b> boss who cares about her team.",
+    "ko": "그녀는 팀원을 아끼는 인자한 상사야."
+   }
+  ],
+  "note": "반대말은 malevolent(악의적인)."
+ },
+ {
+  "level": "advanced",
+  "expression": "benign",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "양성의; 무해한",
+  "meaning_en": "Not harmful; (of a tumor) not cancerous.",
+  "examples": [
+   {
+    "en": "The doctor said the lump was <b>benign</b>.",
+    "ko": "의사가 혹이 양성이라고 했어."
+   }
+  ],
+  "note": "의학에서는 malignant(악성)의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "berate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "호되게 꾸짖다",
+  "meaning_en": "To criticize someone angrily.",
+  "examples": [
+   {
+    "en": "The coach <b>berated</b> the players at halftime.",
+    "ko": "감독은 하프타임에 선수들을 호되게 질책했어."
+   }
+  ],
+  "note": "scold보다 강해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bequeath",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "유증하다, 물려주다",
+  "meaning_en": "To leave something to someone in a will.",
+  "examples": [
+   {
+    "en": "She <b>bequeathed</b> her house to her niece.",
+    "ko": "그녀는 조카에게 집을 유산으로 남겼어."
+   }
+  ],
+  "note": "유언장·법률 문서에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blatant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "노골적인, 뻔뻔한",
+  "meaning_en": "Very obvious and shameless.",
+  "examples": [
+   {
+    "en": "That's a <b>blatant</b> lie.",
+    "ko": "그건 뻔뻔한 거짓말이야."
+   }
+  ],
+  "note": "나쁜 일에만 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blithe",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "태평한, 무심한",
+  "meaning_en": "Carefree, often without enough concern.",
+  "examples": [
+   {
+    "en": "He showed a <b>blithe</b> disregard for the rules.",
+    "ko": "그는 규칙을 태평하게 무시했어."
+   }
+  ],
+  "note": "부사 blithely도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bolster",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "강화하다, 북돋우다",
+  "meaning_en": "To support or strengthen.",
+  "examples": [
+   {
+    "en": "The win <b>bolstered</b> the team's confidence.",
+    "ko": "그 승리가 팀의 자신감을 북돋웠어."
+   }
+  ],
+  "note": "원래 긴 베개라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bombastic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "과장된, 허풍 떠는",
+  "meaning_en": "Using pompous, inflated language.",
+  "examples": [
+   {
+    "en": "His <b>bombastic</b> speech impressed no one.",
+    "ko": "그의 과장된 연설은 아무도 감동시키지 못했어."
+   }
+  ],
+  "note": "정치인을 비판할 때 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "boon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "혜택, 요긴한 것",
+  "meaning_en": "Something very helpful.",
+  "examples": [
+   {
+    "en": "The new subway line is a <b>boon</b> for commuters.",
+    "ko": "새 지하철 노선은 통근자들에게 큰 혜택이야."
+   }
+  ],
+  "note": "a boon to/for + 대상."
+ },
+ {
+  "level": "advanced",
+  "expression": "brazen",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "뻔뻔한, 철면피의",
+  "meaning_en": "Bold and without shame.",
+  "examples": [
+   {
+    "en": "It was a <b>brazen</b> attempt to cheat.",
+    "ko": "그건 대놓고 부정을 저지르려는 시도였어."
+   }
+  ],
+  "note": "blatant와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brevity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "간결함",
+  "meaning_en": "The quality of being short.",
+  "examples": [
+   {
+    "en": "<b>Brevity</b> is key in a good email.",
+    "ko": "좋은 이메일은 간결함이 핵심이야."
+   }
+  ],
+  "note": "Brevity is the soul of wit(간결함은 재치의 정수)는 셰익스피어 명언이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "burgeon",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "급성장하다",
+  "meaning_en": "To grow quickly.",
+  "examples": [
+   {
+    "en": "The city's tech scene is <b>burgeoning</b>.",
+    "ko": "그 도시의 IT 업계가 급성장하고 있어."
+   }
+  ],
+  "note": "형용사 burgeoning(급성장하는)으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "buttress",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "뒷받침하다, 강화하다",
+  "meaning_en": "To support an argument or idea.",
+  "examples": [
+   {
+    "en": "The study <b>buttresses</b> her theory.",
+    "ko": "그 연구가 그녀의 이론을 뒷받침해."
+   }
+  ],
+  "note": "원래 건물의 버팀벽이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debacle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대실패, 완전한 낭패",
+  "meaning_en": "A complete and embarrassing failure.",
+  "examples": [
+   {
+    "en": "The product launch was a total <b>debacle</b>.",
+    "ko": "그 제품 출시는 완전 대참사였어."
+   }
+  ],
+  "note": "fiasco와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debilitating",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "몸을 쇠약하게 하는, 심각한",
+  "meaning_en": "Making someone very weak.",
+  "examples": [
+   {
+    "en": "She suffers from <b>debilitating</b> migraines.",
+    "ko": "그녀는 극심한 편두통에 시달려."
+   }
+  ],
+  "note": "질병·불안에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debunk",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(오해·통념을) 바로잡다, 폭로하다",
+  "meaning_en": "To show that a belief is false.",
+  "examples": [
+   {
+    "en": "The scientist <b>debunked</b> the popular myth.",
+    "ko": "그 과학자는 널리 퍼진 속설을 반박했어."
+   }
+  ],
+  "note": "fact-check 문맥에서 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "decorum",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "예의범절, 품위",
+  "meaning_en": "Polite and proper behavior.",
+  "examples": [
+   {
+    "en": "Please maintain <b>decorum</b> in the courtroom.",
+    "ko": "법정에서는 품위를 지켜 주세요."
+   }
+  ],
+  "note": "격식 있는 자리에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "decry",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "공공연히 비난하다",
+  "meaning_en": "To publicly criticize.",
+  "examples": [
+   {
+    "en": "Activists <b>decried</b> the new law.",
+    "ko": "활동가들이 새 법을 공개적으로 비난했어."
+   }
+  ],
+  "note": "뉴스에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deference",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "존중, 경의",
+  "meaning_en": "Polite respect.",
+  "examples": [
+   {
+    "en": "In <b>deference</b> to her wishes, we kept it private.",
+    "ko": "그녀의 뜻을 존중해 비공개로 했어."
+   }
+  ],
+  "note": "in deference to + 대상."
+ },
+ {
+  "level": "advanced",
+  "expression": "deft",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "능숙한, 솜씨 좋은",
+  "meaning_en": "Quick and skillful.",
+  "examples": [
+   {
+    "en": "With a few <b>deft</b> moves, he fixed the bike.",
+    "ko": "그는 능숙한 손놀림 몇 번으로 자전거를 고쳤어."
+   }
+  ],
+  "note": "부사 deftly."
+ },
+ {
+  "level": "advanced",
+  "expression": "deleterious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "해로운",
+  "meaning_en": "Harmful.",
+  "examples": [
+   {
+    "en": "Smoking has <b>deleterious</b> effects on health.",
+    "ko": "흡연은 건강에 해로운 영향을 줘."
+   }
+  ],
+  "note": "harmful의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "delineate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "명확히 설명하다, 묘사하다",
+  "meaning_en": "To describe or define something precisely.",
+  "examples": [
+   {
+    "en": "The contract <b>delineates</b> each person's duties.",
+    "ko": "계약서에 각자의 의무가 명확히 나와 있어."
+   }
+  ],
+  "note": "학술·법률 글에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "demagogue",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선동 정치가",
+  "meaning_en": "A leader who wins support by exploiting emotions.",
+  "examples": [
+   {
+    "en": "Critics called him a dangerous <b>demagogue</b>.",
+    "ko": "비평가들은 그를 위험한 선동가라고 불렀어."
+   }
+  ],
+  "note": "정치 기사에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "demeanor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "태도, 몸가짐",
+  "meaning_en": "A person's outward behavior.",
+  "examples": [
+   {
+    "en": "She has a calm, friendly <b>demeanor</b>.",
+    "ko": "그녀는 차분하고 친근한 태도를 지녔어."
+   }
+  ],
+  "note": "영국 철자는 demeanour."
+ },
+ {
+  "level": "advanced",
+  "expression": "demure",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "얌전한, 조신한",
+  "meaning_en": "Reserved, modest and shy.",
+  "examples": [
+   {
+    "en": "She gave a <b>demure</b> smile.",
+    "ko": "그녀는 얌전하게 미소 지었어."
+   }
+  ],
+  "note": "최근 SNS 밈으로 다시 유행했어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "denigrate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "폄하하다",
+  "meaning_en": "To criticize unfairly.",
+  "examples": [
+   {
+    "en": "Don't <b>denigrate</b> other people's work.",
+    "ko": "남의 작업을 깎아내리지 마."
+   }
+  ],
+  "note": "belittle과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deplore",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "개탄하다, 강하게 비난하다",
+  "meaning_en": "To strongly disapprove of.",
+  "examples": [
+   {
+    "en": "We <b>deplore</b> violence of any kind.",
+    "ko": "우리는 어떤 형태의 폭력도 개탄합니다."
+   }
+  ],
+  "note": "형용사 deplorable(개탄스러운)."
+ },
+ {
+  "level": "advanced",
+  "expression": "deride",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "조롱하다",
+  "meaning_en": "To mock.",
+  "examples": [
+   {
+    "en": "His ideas were <b>derided</b> at first.",
+    "ko": "그의 아이디어는 처음엔 조롱당했어."
+   }
+  ],
+  "note": "명사 derision(조롱)."
+ },
+ {
+  "level": "advanced",
+  "expression": "derivative",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "독창성 없는, 모방한",
+  "meaning_en": "Copied from others; unoriginal.",
+  "examples": [
+   {
+    "en": "The plot felt very <b>derivative</b>.",
+    "ko": "줄거리가 너무 베낀 느낌이었어."
+   }
+  ],
+  "note": "금융에서는 '파생 상품'이라는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "despondent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "낙담한",
+  "meaning_en": "Very sad and without hope.",
+  "examples": [
+   {
+    "en": "He grew <b>despondent</b> after the rejection.",
+    "ko": "거절당한 뒤 그는 낙담했어."
+   }
+  ],
+  "note": "depressed보다 문어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "destitute",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "극빈한",
+  "meaning_en": "Extremely poor.",
+  "examples": [
+   {
+    "en": "The war left thousands <b>destitute</b>.",
+    "ko": "전쟁으로 수천 명이 극빈층이 됐어."
+   }
+  ],
+  "note": "뉴스·문학에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deter",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "단념시키다, 막다",
+  "meaning_en": "To discourage someone from doing something.",
+  "examples": [
+   {
+    "en": "Cameras <b>deter</b> shoplifters.",
+    "ko": "카메라가 좀도둑을 막아."
+   }
+  ],
+  "note": "명사 deterrent(억지력)."
+ },
+ {
+  "level": "advanced",
+  "expression": "detrimental",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "해로운",
+  "meaning_en": "Causing harm.",
+  "examples": [
+   {
+    "en": "Stress is <b>detrimental</b> to your health.",
+    "ko": "스트레스는 건강에 해로워."
+   }
+  ],
+  "note": "detrimental to + 대상."
+ },
+ {
+  "level": "advanced",
+  "expression": "diatribe",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "맹비난, 혹평",
+  "meaning_en": "A bitter verbal attack.",
+  "examples": [
+   {
+    "en": "He launched into a <b>diatribe</b> against the media.",
+    "ko": "그는 언론을 향해 독설을 퍼부었어."
+   }
+  ],
+  "note": "tirade와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dichotomy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이분법, 양분",
+  "meaning_en": "A division into two opposing parts.",
+  "examples": [
+   {
+    "en": "There's a <b>dichotomy</b> between what he says and does.",
+    "ko": "그의 말과 행동 사이에는 괴리가 있어."
+   }
+  ],
+  "note": "false dichotomy(잘못된 이분법)도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diffident",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "자신 없는, 소심한",
+  "meaning_en": "Shy and lacking confidence.",
+  "examples": [
+   {
+    "en": "He's <b>diffident</b> about his singing.",
+    "ko": "그는 노래 실력에 자신이 없어."
+   }
+  ],
+  "note": "confident의 반대 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dilapidated",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "허물어져 가는",
+  "meaning_en": "Old and in bad condition.",
+  "examples": [
+   {
+    "en": "They bought a <b>dilapidated</b> farmhouse to renovate.",
+    "ko": "그들은 리모델링하려고 다 쓰러져 가는 농가를 샀어."
+   }
+  ],
+  "note": "건물에 주로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disparage",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "깎아내리다",
+  "meaning_en": "To speak badly of.",
+  "examples": [
+   {
+    "en": "He never <b>disparages</b> his rivals.",
+    "ko": "그는 경쟁자를 절대 깎아내리지 않아."
+   }
+  ],
+  "note": "형용사 disparaging(폄하하는)."
+ },
+ {
+  "level": "advanced",
+  "expression": "disparity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "격차, 불균형",
+  "meaning_en": "A large difference.",
+  "examples": [
+   {
+    "en": "The pay <b>disparity</b> between men and women persists.",
+    "ko": "남녀 임금 격차가 여전해."
+   }
+  ],
+  "note": "gap보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dissent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반대 의견",
+  "meaning_en": "Disagreement with an official opinion.",
+  "examples": [
+   {
+    "en": "There was no <b>dissent</b> in the vote.",
+    "ko": "투표에서 반대 의견이 없었어."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dissipate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "흩어지다, 사라지다",
+  "meaning_en": "To disappear gradually.",
+  "examples": [
+   {
+    "en": "The fog <b>dissipated</b> by noon.",
+    "ko": "정오쯤 안개가 걷혔어."
+   }
+  ],
+  "note": "감정·에너지에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "divulge",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(비밀을) 누설하다",
+  "meaning_en": "To reveal secret information.",
+  "examples": [
+   {
+    "en": "I can't <b>divulge</b> my sources.",
+    "ko": "제 정보원은 밝힐 수 없습니다."
+   }
+  ],
+  "note": "reveal의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dogmatic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "독단적인",
+  "meaning_en": "Insisting that your beliefs are right.",
+  "examples": [
+   {
+    "en": "He's very <b>dogmatic</b> about his diet.",
+    "ko": "그는 식단에 대해 아주 독단적이야."
+   }
+  ],
+  "note": "dogma(교리)에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dubious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "의심스러운, 수상한",
+  "meaning_en": "Doubtful or not trustworthy.",
+  "examples": [
+   {
+    "en": "That's a <b>dubious</b> claim.",
+    "ko": "그건 의심스러운 주장이야."
+   }
+  ],
+  "note": "I'm dubious(난 의심스러워)처럼 사람에게도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "duplicity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "표리부동, 이중성",
+  "meaning_en": "Deceitfulness.",
+  "examples": [
+   {
+    "en": "She was shocked by his <b>duplicity</b>.",
+    "ko": "그녀는 그의 이중성에 충격받았어."
+   }
+  ],
+  "note": "형용사 duplicitous."
+ },
+ {
+  "level": "advanced",
+  "expression": "dwindle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "줄어들다",
+  "meaning_en": "To become gradually smaller.",
+  "examples": [
+   {
+    "en": "Our savings have <b>dwindled</b>.",
+    "ko": "저축이 점점 줄었어."
+   }
+  ],
+  "note": "dwindling resources(줄어드는 자원)."
+ },
+ {
+  "level": "advanced",
+  "expression": "discern",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "알아차리다, 분별하다",
+  "meaning_en": "To notice or understand something not obvious.",
+  "examples": [
+   {
+    "en": "It's hard to <b>discern</b> his true feelings.",
+    "ko": "그의 진짜 감정을 알아채기 어려워."
+   }
+  ],
+  "note": "형용사 discerning(안목 있는)."
+ }
+]

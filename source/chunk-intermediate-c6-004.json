@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "I'm coming down with something",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "몸살 기운이 있어",
+  "meaning_en": "I think I'm getting sick.",
+  "examples": [
+   {
+    "en": "My throat hurts. <b>I'm coming down with something</b>.",
+    "ko": "목이 아파. 몸살 기운이 있어."
+   }
+  ],
+  "note": "병이 시작될 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm feeling under the weather",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "몸이 좀 안 좋아",
+  "meaning_en": "I feel a little sick.",
+  "examples": [
+   {
+    "en": "I'll skip dinner. <b>I'm feeling under the weather</b>.",
+    "ko": "저녁은 빠질게. 몸이 좀 안 좋아."
+   }
+  ],
+  "note": "sick보다 부드러운 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've got a splitting headache",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "머리가 깨질 것 같아",
+  "meaning_en": "I have a very bad headache.",
+  "examples": [
+   {
+    "en": "Turn the music down. <b>I've got a splitting headache</b>.",
+    "ko": "음악 좀 줄여. 머리가 깨질 것 같아."
+   }
+  ],
+  "note": "split은 쪼개지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm a bit off today",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "오늘 컨디션이 좀 별로야",
+  "meaning_en": "I don't feel quite normal today.",
+  "examples": [
+   {
+    "en": "Sorry for the mistakes. <b>I'm a bit off today</b>.",
+    "ko": "실수해서 미안. 오늘 컨디션이 좀 별로야."
+   }
+  ],
+  "note": "몸이나 기분이 평소 같지 않을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I didn't sleep a wink",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "한숨도 못 잤어",
+  "meaning_en": "I didn't sleep at all.",
+  "examples": [
+   {
+    "en": "The neighbors partied all night. <b>I didn't sleep a wink</b>.",
+    "ko": "이웃이 밤새 파티해서 한숨도 못 잤어."
+   }
+  ],
+  "note": "wink는 아주 짧은 잠이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "My flight got delayed",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "비행기가 지연됐어",
+  "meaning_en": "My plane is leaving late.",
+  "examples": [
+   {
+    "en": "<b>My flight got delayed</b> by three hours.",
+    "ko": "비행기가 세 시간 지연됐어."
+   }
+  ],
+  "note": "취소는 got canceled예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "They lost my luggage",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "제 짐이 분실됐어요",
+  "meaning_en": "The airline couldn't find my bags.",
+  "examples": [
+   {
+    "en": "<b>They lost my luggage</b>, so I have no clothes.",
+    "ko": "짐이 분실돼서 입을 옷이 없어."
+   }
+  ],
+  "note": "공항 분실물 센터에서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm a bit nervous about it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "좀 긴장돼",
+  "meaning_en": "I feel a little anxious about it.",
+  "examples": [
+   {
+    "en": "The test is tomorrow and <b>I'm a bit nervous about it</b>.",
+    "ko": "시험이 내일이라 좀 긴장돼."
+   }
+  ],
+  "note": "a bit으로 강도를 낮춰요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm over the moon",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너무 기뻐",
+  "meaning_en": "I'm extremely happy.",
+  "examples": [
+   {
+    "en": "I got the job! <b>I'm over the moon</b>!",
+    "ko": "나 합격했어! 너무 기뻐!"
+   }
+  ],
+  "note": "달을 넘을 만큼 기쁘다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm gutted",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너무 속상해",
+  "meaning_en": "I'm very disappointed.",
+  "examples": [
+   {
+    "en": "The concert got canceled. <b>I'm gutted</b>.",
+    "ko": "콘서트 취소됐어. 너무 속상해."
+   }
+  ],
+  "note": "영국식 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's a bummer",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "아쉽다",
+  "meaning_en": "That's disappointing.",
+  "examples": [
+   {
+    "en": "You can't come? <b>That's a bummer</b>.",
+    "ko": "못 와? 아쉽다."
+   }
+  ],
+  "note": "가벼운 실망을 나타내요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's rough",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "힘들었겠다",
+  "meaning_en": "That sounds difficult.",
+  "examples": [
+   {
+    "en": "You worked a double shift? <b>That's rough</b>.",
+    "ko": "연달아 근무했어? 힘들었겠다."
+   }
+  ],
+  "note": "짧게 공감할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm so sorry to hear that",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그 얘기 들으니 정말 안타깝다",
+  "meaning_en": "I feel sad about your news.",
+  "examples": [
+   {
+    "en": "Your dog passed away? <b>I'm so sorry to hear that</b>.",
+    "ko": "강아지가 떠났어? 정말 안타깝다."
+   }
+  ],
+  "note": "나쁜 소식에 쓰는 기본 위로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's huge",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "대박이다",
+  "meaning_en": "That's a big deal.",
+  "examples": [
+   {
+    "en": "You're getting promoted? <b>That's huge</b>!",
+    "ko": "승진한다고? 대박이다!"
+   }
+  ],
+  "note": "좋은 소식에 크게 반응해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm happy for you",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "잘됐다, 나도 기뻐",
+  "meaning_en": "I'm glad about your good news.",
+  "examples": [
+   {
+    "en": "You're engaged? <b>I'm happy for you</b>.",
+    "ko": "약혼했어? 잘됐다, 나도 기뻐."
+   }
+  ],
+  "note": "남의 좋은 일을 축하해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I doubt it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "글쎄, 아닐걸",
+  "meaning_en": "I don't think so.",
+  "examples": [
+   {
+    "en": "Will he be on time? — <b>I doubt it</b>.",
+    "ko": "걔 제시간에 올까? — 글쎄, 아닐걸."
+   }
+  ],
+  "note": "의심스럽다는 대답이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I suppose",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그런 것 같아",
+  "meaning_en": "I think so, but not strongly.",
+  "examples": [
+   {
+    "en": "Is it worth the price? — <b>I suppose</b>.",
+    "ko": "그 가격 할까? — 그런 것 같아."
+   }
+  ],
+  "note": "마지못해 동의하는 느낌이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "More or less",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "대충 그렇지",
+  "meaning_en": "Mostly; approximately.",
+  "examples": [
+   {
+    "en": "Are you done? — <b>More or less</b>.",
+    "ko": "다 했어? — 대충."
+   }
+  ],
+  "note": "완벽하진 않다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who knows?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "누가 알겠어?",
+  "meaning_en": "Nobody can be sure.",
+  "examples": [
+   {
+    "en": "Maybe we'll win. <b>Who knows?</b>",
+    "ko": "혹시 우리가 이길지도. 누가 알아?"
+   }
+  ],
+  "note": "가능성을 열어 둘 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Your call",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "네가 정해",
+  "meaning_en": "You decide.",
+  "examples": [
+   {
+    "en": "Thai or Italian? <b>Your call</b>.",
+    "ko": "태국 음식 아니면 이탈리아? 네가 정해."
+   }
+  ],
+  "note": "It's your call의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll leave it to you",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너한테 맡길게",
+  "meaning_en": "You can decide or handle it.",
+  "examples": [
+   {
+    "en": "Pick any restaurant. <b>I'll leave it to you</b>.",
+    "ko": "식당 아무 데나 골라. 너한테 맡길게."
+   }
+  ],
+  "note": "결정을 상대에게 넘겨요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What works for you?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "언제가 괜찮아?",
+  "meaning_en": "What time or option suits you?",
+  "examples": [
+   {
+    "en": "Let's meet next week. <b>What works for you?</b>",
+    "ko": "다음 주에 보자. 언제가 괜찮아?"
+   }
+  ],
+  "note": "일정을 잡을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's grab a bite",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "간단히 뭐 먹자",
+  "meaning_en": "Let's get something to eat.",
+  "examples": [
+   {
+    "en": "I'm starving. <b>Let's grab a bite</b>.",
+    "ko": "배고파 죽겠다. 간단히 뭐 먹자."
+   }
+  ],
+  "note": "grab은 빨리 가볍게 하는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's catch up soon",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "조만간 얘기 좀 하자",
+  "meaning_en": "Let's meet and talk soon.",
+  "examples": [
+   {
+    "en": "It was great seeing you. <b>Let's catch up soon</b>.",
+    "ko": "만나서 반가웠어. 조만간 또 얘기하자."
+   }
+  ],
+  "note": "catch up은 밀린 근황을 나눈다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Say hi to",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "~한테 안부 전해 줘",
+  "meaning_en": "Give my greetings to.",
+  "examples": [
+   {
+    "en": "<b>Say hi to</b> your mom for me.",
+    "ko": "어머님께 안부 전해 줘."
+   }
+  ],
+  "note": "친한 사이에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Give my best to",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "~께 안부 전해 주세요",
+  "meaning_en": "Send my good wishes to.",
+  "examples": [
+   {
+    "en": "<b>Give my best to</b> your parents.",
+    "ko": "부모님께 안부 전해 주세요."
+   }
+  ],
+  "note": "Say hi to보다 정중해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Drive safe",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "조심히 운전해",
+  "meaning_en": "Be careful on the road.",
+  "examples": [
+   {
+    "en": "It's icy out. <b>Drive safe</b>.",
+    "ko": "밖이 미끄러워. 조심히 운전해."
+   }
+  ],
+  "note": "헤어질 때 인사로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take care of yourself",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "몸 잘 챙겨",
+  "meaning_en": "Look after your health.",
+  "examples": [
+   {
+    "en": "You've been sick a lot. <b>Take care of yourself</b>.",
+    "ko": "요즘 자주 아프더라. 몸 잘 챙겨."
+   }
+  ],
+  "note": "Take care보다 진심이 더 담겨요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Don't work too hard",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너무 무리하지 마",
+  "meaning_en": "Don't overwork.",
+  "examples": [
+   {
+    "en": "See you Monday. <b>Don't work too hard</b>.",
+    "ko": "월요일에 봐. 너무 무리하지 마."
+   }
+  ],
+  "note": "가벼운 작별 인사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Enjoy your weekend",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "주말 잘 보내",
+  "meaning_en": "Have a nice weekend.",
+  "examples": [
+   {
+    "en": "<b>Enjoy your weekend</b>! See you Monday.",
+    "ko": "주말 잘 보내! 월요일에 봐."
+   }
+  ],
+  "note": "금요일 퇴근 인사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I appreciate it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "고마워",
+  "meaning_en": "Thank you; I value it.",
+  "examples": [
+   {
+    "en": "You drove me home? <b>I appreciate it</b>.",
+    "ko": "집까지 태워 줬네? 고마워."
+   }
+  ],
+  "note": "Thanks보다 진지한 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I owe you big time",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "크게 신세 졌어",
+  "meaning_en": "I owe you a big favor.",
+  "examples": [
+   {
+    "en": "You saved my project. <b>I owe you big time</b>.",
+    "ko": "네 덕에 프로젝트 살았어. 크게 신세 졌어."
+   }
+  ],
+  "note": "I owe you one보다 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's so sweet of you",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "정말 다정하다",
+  "meaning_en": "That's very kind of you.",
+  "examples": [
+   {
+    "en": "You brought me soup? <b>That's so sweet of you</b>.",
+    "ko": "수프 가져왔어? 정말 다정하다."
+   }
+  ],
+  "note": "작은 친절에 감동할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It was nothing",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "별거 아니었어",
+  "meaning_en": "It was no trouble.",
+  "examples": [
+   {
+    "en": "Thanks for helping! — <b>It was nothing</b>.",
+    "ko": "도와줘서 고마워! — 별거 아니었어."
+   }
+  ],
+  "note": "감사 인사에 겸손하게 대답해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've been meaning to",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "~하려고 계속 생각했어",
+  "meaning_en": "I've intended to for a while.",
+  "examples": [
+   {
+    "en": "<b>I've been meaning to</b> call you.",
+    "ko": "너한테 전화하려고 계속 생각하고 있었어."
+   }
+  ],
+  "note": "미뤘던 일을 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I meant to tell you",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "말하려고 했는데",
+  "meaning_en": "I wanted to tell you earlier.",
+  "examples": [
+   {
+    "en": "Oh, <b>I meant to tell you</b>, I'm moving.",
+    "ko": "아, 말하려고 했는데, 나 이사 가."
+   }
+  ],
+  "note": "깜빡했던 소식을 꺼내요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Guess what?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "있잖아, 맞혀 봐",
+  "meaning_en": "I have news for you.",
+  "examples": [
+   {
+    "en": "<b>Guess what?</b> I passed my driving test!",
+    "ko": "있잖아! 나 운전면허 붙었어!"
+   }
+  ],
+  "note": "소식을 꺼내는 신나는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You won't believe this",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "믿기지 않을걸",
+  "meaning_en": "This will surprise you.",
+  "examples": [
+   {
+    "en": "<b>You won't believe this</b>, but I met your old teacher.",
+    "ko": "믿기지 않겠지만 너희 옛날 선생님 만났어."
+   }
+  ],
+  "note": "놀라운 이야기 시작에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get this",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이것 좀 들어 봐",
+  "meaning_en": "Listen to this surprising part.",
+  "examples": [
+   {
+    "en": "And <b>get this</b>, he paid for everyone.",
+    "ko": "그리고 이것 좀 들어 봐, 걔가 다 쐈어."
+   }
+  ],
+  "note": "이야기 중 놀라운 부분을 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Called it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 말이 맞았지",
+  "meaning_en": "I predicted that.",
+  "examples": [
+   {
+    "en": "They broke up? <b>Called it</b>.",
+    "ko": "걔네 헤어졌어? 내가 그럴 줄 알았지."
+   }
+  ],
+  "note": "예측이 맞았을 때 자랑하듯 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Told you so",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그러게 내가 뭐랬어",
+  "meaning_en": "I warned you before.",
+  "examples": [
+   {
+    "en": "It rained? <b>Told you so</b>.",
+    "ko": "비 왔어? 그러게 내가 뭐랬어."
+   }
+  ],
+  "note": "얄밉게 들릴 수 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I didn't mean it like that",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그런 뜻이 아니었어",
+  "meaning_en": "You misunderstood my words.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I didn't mean it like that</b>.",
+    "ko": "미안, 그런 뜻으로 한 말 아니었어."
+   }
+  ],
+  "note": "오해를 풀 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll make it up to you",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 꼭 갚을게",
+  "meaning_en": "I'll do something to fix my mistake.",
+  "examples": [
+   {
+    "en": "Sorry I missed your party. <b>I'll make it up to you</b>.",
+    "ko": "파티 못 가서 미안. 꼭 보상할게."
+   }
+  ],
+  "note": "약속을 어겼을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can we start over?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "처음부터 다시 할까?",
+  "meaning_en": "Can we begin again?",
+  "examples": [
+   {
+    "en": "That went badly. <b>Can we start over?</b>",
+    "ko": "분위기가 안 좋았네. 처음부터 다시 할까?"
+   }
+  ],
+  "note": "관계나 대화를 되돌리고 싶을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm all over the place",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "정신이 하나도 없어",
+  "meaning_en": "I'm disorganized and distracted.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I'm all over the place</b> today.",
+    "ko": "미안, 오늘 정신이 하나도 없어."
+   }
+  ],
+  "note": "생각이 흩어진 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I can't wrap my head around it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "도저히 이해가 안 돼",
+  "meaning_en": "I can't understand it.",
+  "examples": [
+   {
+    "en": "He quit after one day? <b>I can't wrap my head around it</b>.",
+    "ko": "하루 만에 그만뒀다고? 도저히 이해가 안 돼."
+   }
+  ],
+  "note": "머리로 감싸지 못한다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm not complaining",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "불만은 없어",
+  "meaning_en": "I'm happy with it.",
+  "examples": [
+   {
+    "en": "Free upgrade? <b>I'm not complaining</b>.",
+    "ko": "무료 업그레이드? 불만 없지."
+   }
+  ],
+  "note": "좋은 상황을 가볍게 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Now we're talking",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이제야 말이 통하네",
+  "meaning_en": "That's a much better idea.",
+  "examples": [
+   {
+    "en": "Pizza and a movie? <b>Now we're talking</b>.",
+    "ko": "피자랑 영화? 이제야 말이 통하네."
+   }
+  ],
+  "note": "제안이 마음에 들 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You'll never guess",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "절대 못 맞힐걸",
+  "meaning_en": "You can't guess this.",
+  "examples": [
+   {
+    "en": "<b>You'll never guess</b> who I saw today.",
+    "ko": "오늘 내가 누구 봤는지 절대 못 맞힐걸."
+   }
+  ],
+  "note": "Guess what보다 궁금증을 키워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lucky me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 운 좋다",
+  "meaning_en": "I'm fortunate.",
+  "examples": [
+   {
+    "en": "Last ticket? <b>Lucky me</b>!",
+    "ko": "마지막 표? 나 운 좋다!"
+   }
+  ],
+  "note": "Lucky you의 반대 방향이에요."
+ }
+]

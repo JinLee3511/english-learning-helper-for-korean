@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "texture",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "식감, 질감",
+  "meaning_en": "How something feels to touch or eat.",
+  "examples": [
+   {
+    "en": "I love the chewy <b>texture</b> of rice cakes.",
+    "ko": "떡의 쫄깃한 식감이 좋아."
+   }
+  ],
+  "note": "음식·천 모두에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well-done",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "완전히 익힌",
+  "meaning_en": "Cooked thoroughly (meat).",
+  "examples": [
+   {
+    "en": "I'd like my steak <b>well-done</b>.",
+    "ko": "스테이크는 완전히 익혀 주세요."
+   }
+  ],
+  "note": "rare, medium과 함께 알아 두세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grilled",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "구운(그릴에)",
+  "meaning_en": "Cooked over direct heat.",
+  "examples": [
+   {
+    "en": "I'll have the <b>grilled</b> chicken.",
+    "ko": "그릴 치킨으로 할게요."
+   }
+  ],
+  "note": "석쇠 자국이 나는 구이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roasted",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "구운(오븐에)",
+  "meaning_en": "Cooked in an oven or over fire.",
+  "examples": [
+   {
+    "en": "<b>Roasted</b> vegetables taste sweet.",
+    "ko": "구운 채소는 달아."
+   }
+  ],
+  "note": "커피 원두를 볶은 것도 roasted예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "steamed",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "찐",
+  "meaning_en": "Cooked with steam.",
+  "examples": [
+   {
+    "en": "<b>Steamed</b> dumplings are healthier.",
+    "ko": "찐만두가 더 건강해."
+   }
+  ],
+  "note": "steam은 김·증기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boiled",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "삶은",
+  "meaning_en": "Cooked in boiling water.",
+  "examples": [
+   {
+    "en": "I eat two <b>boiled</b> eggs for breakfast.",
+    "ko": "아침에 삶은 달걀 두 개 먹어."
+   }
+  ],
+  "note": "boil은 끓이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fried",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "튀긴, 볶은",
+  "meaning_en": "Cooked in hot oil.",
+  "examples": [
+   {
+    "en": "<b>Fried</b> chicken and beer is a classic.",
+    "ko": "치킨에 맥주는 최고의 조합이지."
+   }
+  ],
+  "note": "fried rice는 볶음밥이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "baked",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "구운(빵·과자)",
+  "meaning_en": "Cooked in an oven with dry heat.",
+  "examples": [
+   {
+    "en": "I love <b>baked</b> potatoes with cheese.",
+    "ko": "치즈 올린 구운 감자 좋아해."
+   }
+  ],
+  "note": "baker는 제빵사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stir-fry",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "볶다",
+  "meaning_en": "To fry quickly while stirring.",
+  "examples": [
+   {
+    "en": "<b>Stir-fry</b> the vegetables for two minutes.",
+    "ko": "채소를 2분간 볶으세요."
+   }
+  ],
+  "note": "명사로 볶음 요리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "simmer",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "약불로 끓이다",
+  "meaning_en": "To cook gently just below boiling.",
+  "examples": [
+   {
+    "en": "Let the soup <b>simmer</b> for an hour.",
+    "ko": "수프를 한 시간 약불로 끓여."
+   }
+  ],
+  "note": "simmer down은 진정하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whisk",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "휘젓다, 거품 내다",
+  "meaning_en": "To beat quickly.",
+  "examples": [
+   {
+    "en": "<b>Whisk</b> the eggs and sugar together.",
+    "ko": "달걀과 설탕을 함께 휘저으세요."
+   }
+  ],
+  "note": "명사로 거품기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dice",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "깍둑썰기하다",
+  "meaning_en": "To cut into small cubes.",
+  "examples": [
+   {
+    "en": "<b>Dice</b> the onion finely.",
+    "ko": "양파를 잘게 깍둑썰기하세요."
+   }
+  ],
+  "note": "주사위도 dice예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "knead",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "반죽하다",
+  "meaning_en": "To press and fold dough.",
+  "examples": [
+   {
+    "en": "<b>Knead</b> the dough for ten minutes.",
+    "ko": "반죽을 10분간 치대세요."
+   }
+  ],
+  "note": "k는 묵음이에요(니드)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "season",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "간하다",
+  "meaning_en": "To add salt, pepper or spices.",
+  "examples": [
+   {
+    "en": "<b>Season</b> the meat with salt.",
+    "ko": "고기에 소금으로 간하세요."
+   }
+  ],
+  "note": "seasoning은 양념이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "garnish",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "고명을 얹다",
+  "meaning_en": "To decorate food.",
+  "examples": [
+   {
+    "en": "<b>Garnish</b> with fresh herbs.",
+    "ko": "신선한 허브로 장식하세요."
+   }
+  ],
+  "note": "명사로 고명이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "preheat",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "예열하다",
+  "meaning_en": "To heat an oven before use.",
+  "examples": [
+   {
+    "en": "<b>Preheat</b> the oven to 180 degrees.",
+    "ko": "오븐을 180도로 예열하세요."
+   }
+  ],
+  "note": "레시피 첫 줄 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leftovers",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "남은 음식",
+  "meaning_en": "Food not eaten at a meal.",
+  "examples": [
+   {
+    "en": "We had <b>leftovers</b> for lunch.",
+    "ko": "점심은 남은 음식으로 먹었어."
+   }
+  ],
+  "note": "복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "craving",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "갈망, 당김",
+  "meaning_en": "A strong desire for a food.",
+  "examples": [
+   {
+    "en": "I have a <b>craving</b> for something sweet.",
+    "ko": "단 게 엄청 당겨."
+   }
+  ],
+  "note": "have a craving for로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "processed food",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "가공식품",
+  "meaning_en": "Food changed by factories.",
+  "examples": [
+   {
+    "en": "Try to eat less <b>processed food</b>.",
+    "ko": "가공식품을 덜 먹도록 해."
+   }
+  ],
+  "note": "햄·라면 같은 것이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "junk food",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "정크푸드",
+  "meaning_en": "Unhealthy fast food and snacks.",
+  "examples": [
+   {
+    "en": "I'm trying to cut out <b>junk food</b>.",
+    "ko": "정크푸드를 끊으려고 해."
+   }
+  ],
+  "note": "junk는 쓰레기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gluten-free",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "글루텐이 없는",
+  "meaning_en": "Without gluten (wheat protein).",
+  "examples": [
+   {
+    "en": "Do you have any <b>gluten-free</b> options?",
+    "ko": "글루텐 프리 메뉴 있나요?"
+   }
+  ],
+  "note": "식당에서 자주 물어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lactose",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "유당",
+  "meaning_en": "The sugar in milk.",
+  "examples": [
+   {
+    "en": "I can't drink milk because of <b>lactose</b>.",
+    "ko": "유당 때문에 우유를 못 마셔."
+   }
+  ],
+  "note": "lactose intolerant는 유당 불내증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vegetarian",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "채식주의자",
+  "meaning_en": "A person who doesn't eat meat.",
+  "examples": [
+   {
+    "en": "Is there a menu for <b>vegetarians</b>?",
+    "ko": "채식주의자용 메뉴 있나요?"
+   }
+  ],
+  "note": "vegan은 유제품도 안 먹어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "utensil",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "주방 도구, 식기",
+  "meaning_en": "A tool for cooking or eating.",
+  "examples": [
+   {
+    "en": "Plastic <b>utensils</b> are in the drawer.",
+    "ko": "플라스틱 식기는 서랍에 있어."
+   }
+  ],
+  "note": "수저·포크 등을 통틀어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "colander",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "체, 소쿠리",
+  "meaning_en": "A bowl with holes for draining.",
+  "examples": [
+   {
+    "en": "Drain the pasta in a <b>colander</b>.",
+    "ko": "파스타를 체에 받쳐 물을 빼."
+   }
+  ],
+  "note": "sieve는 더 고운 체예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cutting board",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "도마",
+  "meaning_en": "A board for cutting food.",
+  "examples": [
+   {
+    "en": "Use a separate <b>cutting board</b> for meat.",
+    "ko": "고기용 도마는 따로 써."
+   }
+  ],
+  "note": "chopping board는 영국식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "saucepan",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "편수 냄비",
+  "meaning_en": "A deep pan with a handle.",
+  "examples": [
+   {
+    "en": "Heat the milk in a small <b>saucepan</b>.",
+    "ko": "작은 냄비에 우유를 데워."
+   }
+  ],
+  "note": "pot보다 손잡이가 길어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "oven mitt",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "오븐 장갑",
+  "meaning_en": "A thick glove for hot dishes.",
+  "examples": [
+   {
+    "en": "Use an <b>oven mitt</b>, it's hot!",
+    "ko": "오븐 장갑 껴, 뜨거워!"
+   }
+  ],
+  "note": "mitt은 벙어리장갑이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "countertop",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "조리대",
+  "meaning_en": "The flat surface in a kitchen.",
+  "examples": [
+   {
+    "en": "Wipe the <b>countertop</b> after cooking.",
+    "ko": "요리 후 조리대를 닦아."
+   }
+  ],
+  "note": "counter라고만 해도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "side dish",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "반찬, 곁들이 요리",
+  "meaning_en": "Food served with the main dish.",
+  "examples": [
+   {
+    "en": "Korean meals come with many <b>side dishes</b>.",
+    "ko": "한식에는 반찬이 많이 나온다."
+   }
+  ],
+  "note": "banchan 설명에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meal prep",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "식단 준비, 밀프렙",
+  "meaning_en": "Preparing meals in advance.",
+  "examples": [
+   {
+    "en": "I do <b>meal prep</b> every Sunday.",
+    "ko": "매주 일요일에 한 주 식단을 준비해."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "banquet",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "연회",
+  "meaning_en": "A large formal dinner.",
+  "examples": [
+   {
+    "en": "The wedding <b>banquet</b> lasted hours.",
+    "ko": "결혼 피로연은 몇 시간 동안 이어졌다."
+   }
+  ],
+  "note": "feast보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "broth",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "육수, 국물",
+  "meaning_en": "Liquid from boiled meat or vegetables.",
+  "examples": [
+   {
+    "en": "The secret is in the <b>broth</b>.",
+    "ko": "비법은 국물에 있어."
+   }
+  ],
+  "note": "stock과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "porridge",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "죽",
+  "meaning_en": "Grains cooked in water or milk.",
+  "examples": [
+   {
+    "en": "I eat rice <b>porridge</b> when I'm sick.",
+    "ko": "아플 때 쌀죽을 먹어."
+   }
+  ],
+  "note": "oatmeal도 일종의 porridge예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "batter",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "(튀김·빵) 반죽",
+  "meaning_en": "A thin mix of flour, eggs and milk.",
+  "examples": [
+   {
+    "en": "Dip the fish in <b>batter</b> and fry it.",
+    "ko": "생선을 튀김옷에 묻혀 튀겨."
+   }
+  ],
+  "note": "dough는 되직한 반죽이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vinegar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "식초",
+  "meaning_en": "A sour liquid used in cooking.",
+  "examples": [
+   {
+    "en": "Add a little <b>vinegar</b> to the sauce.",
+    "ko": "소스에 식초를 조금 넣어."
+   }
+  ],
+  "note": "발음은 비니거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scallion",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "파, 쪽파",
+  "meaning_en": "A young green onion.",
+  "examples": [
+   {
+    "en": "Top the soup with chopped <b>scallions</b>.",
+    "ko": "국 위에 다진 파를 올려."
+   }
+  ],
+  "note": "green onion과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lentil",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "렌틸콩",
+  "meaning_en": "A small flat bean.",
+  "examples": [
+   {
+    "en": "<b>Lentil</b> soup is cheap and filling.",
+    "ko": "렌틸콩 수프는 싸고 든든하다."
+   }
+  ],
+  "note": "단백질이 풍부해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "savory",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "짭짤한, 감칠맛 나는",
+  "meaning_en": "Salty or spicy, not sweet.",
+  "examples": [
+   {
+    "en": "I prefer <b>savory</b> snacks to sweet ones.",
+    "ko": "난 단 과자보다 짭짤한 게 좋아."
+   }
+  ],
+  "note": "영국식은 savoury예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tangy",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "새콤한, 톡 쏘는",
+  "meaning_en": "Sharp and slightly sour.",
+  "examples": [
+   {
+    "en": "This sauce is nice and <b>tangy</b>.",
+    "ko": "이 소스 새콤하니 좋다."
+   }
+  ],
+  "note": "레몬·요거트에 잘 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "zesty",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "상큼한, 맛이 강한",
+  "meaning_en": "Full of fresh, strong flavor.",
+  "examples": [
+   {
+    "en": "A <b>zesty</b> lemon dressing goes well with fish.",
+    "ko": "상큼한 레몬 드레싱은 생선과 잘 어울려."
+   }
+  ],
+  "note": "zest는 감귤 껍질이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "creamy",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "크림 같은, 부드러운",
+  "meaning_en": "Smooth and rich.",
+  "examples": [
+   {
+    "en": "This pasta sauce is so <b>creamy</b>.",
+    "ko": "이 파스타 소스 엄청 부드러워."
+   }
+  ],
+  "note": "질감 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "burnt",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "탄",
+  "meaning_en": "Damaged by too much heat.",
+  "examples": [
+   {
+    "en": "The toast is <b>burnt</b> again.",
+    "ko": "토스트가 또 탔어."
+   }
+  ],
+  "note": "burned로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "undercooked",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "덜 익은",
+  "meaning_en": "Not cooked enough.",
+  "examples": [
+   {
+    "en": "This chicken looks <b>undercooked</b>.",
+    "ko": "이 닭고기 덜 익은 것 같아."
+   }
+  ],
+  "note": "overcooked는 너무 익은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bite-sized",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "한 입 크기의",
+  "meaning_en": "Small enough to eat in one bite.",
+  "examples": [
+   {
+    "en": "Cut the fruit into <b>bite-sized</b> pieces.",
+    "ko": "과일을 한 입 크기로 잘라."
+   }
+  ],
+  "note": "파티 음식에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mouthwatering",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "군침 도는",
+  "meaning_en": "Looking or smelling delicious.",
+  "examples": [
+   {
+    "en": "What a <b>mouthwatering</b> smell!",
+    "ko": "군침 도는 냄새다!"
+   }
+  ],
+  "note": "입에 침이 고인다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "appetizing",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "먹음직스러운",
+  "meaning_en": "Making you want to eat.",
+  "examples": [
+   {
+    "en": "The photos look really <b>appetizing</b>.",
+    "ko": "사진이 진짜 먹음직스럽다."
+   }
+  ],
+  "note": "appetite는 식욕이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "expired",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "유통기한이 지난",
+  "meaning_en": "Past the use-by date.",
+  "examples": [
+   {
+    "en": "This milk is <b>expired</b>.",
+    "ko": "이 우유 유통기한 지났어."
+   }
+  ],
+  "note": "여권·카드 만료에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perishable",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "상하기 쉬운",
+  "meaning_en": "Likely to go bad quickly.",
+  "examples": [
+   {
+    "en": "Keep <b>perishable</b> foods in the fridge.",
+    "ko": "상하기 쉬운 음식은 냉장고에 넣어."
+   }
+  ],
+  "note": "택배 주의 문구로도 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seasonal",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "제철의, 계절의",
+  "meaning_en": "Available at a certain season.",
+  "examples": [
+   {
+    "en": "The menu uses <b>seasonal</b> vegetables.",
+    "ko": "메뉴에 제철 채소를 쓴다."
+   }
+  ],
+  "note": "seasonal allergies는 계절성 알레르기예요."
+ }
+]

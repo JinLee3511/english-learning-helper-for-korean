@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "recruiter",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "채용 담당자",
+  "meaning_en": "A person who finds people for jobs.",
+  "examples": [
+   {
+    "en": "A <b>recruiter</b> messaged me on LinkedIn.",
+    "ko": "채용 담당자가 링크드인으로 연락했어."
+   }
+  ],
+  "note": "recruit는 채용하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "headhunter",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "헤드헌터",
+  "meaning_en": "A person who finds top workers for companies.",
+  "examples": [
+   {
+    "en": "A <b>headhunter</b> offered me a better job.",
+    "ko": "헤드헌터가 더 좋은 자리를 제안했어."
+   }
+  ],
+  "note": "고급 인력 전문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interviewer",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "면접관",
+  "meaning_en": "A person who asks interview questions.",
+  "examples": [
+   {
+    "en": "The <b>interviewer</b> was very friendly.",
+    "ko": "면접관이 아주 친절했어."
+   }
+  ],
+  "note": "interviewee는 면접자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "internship",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "인턴십",
+  "meaning_en": "A short training job.",
+  "examples": [
+   {
+    "en": "I did a summer <b>internship</b> at a bank.",
+    "ko": "여름에 은행에서 인턴을 했어."
+   }
+  ],
+  "note": "intern은 인턴 사원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "personnel",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "인사, 직원들",
+  "meaning_en": "Employees; HR department.",
+  "examples": [
+   {
+    "en": "All <b>personnel</b> must wear badges.",
+    "ko": "모든 직원은 출입증을 착용해야 한다."
+   }
+  ],
+  "note": "personal(개인의)과 철자가 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "human resources",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "인사부",
+  "meaning_en": "The department that handles staff.",
+  "examples": [
+   {
+    "en": "Talk to <b>human resources</b> about your leave.",
+    "ko": "휴가는 인사부에 얘기해."
+   }
+  ],
+  "note": "HR로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "division",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부서, 사업부",
+  "meaning_en": "A large part of a company.",
+  "examples": [
+   {
+    "en": "She runs the Asia <b>division</b>.",
+    "ko": "그녀는 아시아 사업부를 이끈다."
+   }
+  ],
+  "note": "department보다 큰 단위예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subsidiary",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "자회사",
+  "meaning_en": "A company owned by another company.",
+  "examples": [
+   {
+    "en": "It's a <b>subsidiary</b> of a Japanese firm.",
+    "ko": "그건 일본 회사의 자회사야."
+   }
+  ],
+  "note": "parent company는 모회사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "startup",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스타트업, 신생 기업",
+  "meaning_en": "A new small company.",
+  "examples": [
+   {
+    "en": "He left his job to join a <b>startup</b>.",
+    "ko": "그는 회사를 그만두고 스타트업에 들어갔다."
+   }
+  ],
+  "note": "start-up으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "enterprise",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "기업, 사업",
+  "meaning_en": "A company or business project.",
+  "examples": [
+   {
+    "en": "Small <b>enterprises</b> need more support.",
+    "ko": "중소기업은 더 많은 지원이 필요하다."
+   }
+  ],
+  "note": "진취성이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "corporation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "대기업, 법인",
+  "meaning_en": "A large company.",
+  "examples": [
+   {
+    "en": "He works for a big <b>corporation</b>.",
+    "ko": "그는 대기업에 다닌다."
+   }
+  ],
+  "note": "Corp.로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "agency",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "대행사, 기관",
+  "meaning_en": "A business that provides a service; a government office.",
+  "examples": [
+   {
+    "en": "She works at an ad <b>agency</b>.",
+    "ko": "그녀는 광고 대행사에서 일한다."
+   }
+  ],
+  "note": "travel agency는 여행사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "supplier",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "공급업체",
+  "meaning_en": "A company that provides goods.",
+  "examples": [
+   {
+    "en": "We switched to a cheaper <b>supplier</b>.",
+    "ko": "더 싼 공급업체로 바꿨다."
+   }
+  ],
+  "note": "supply는 공급하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "contractor",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "도급업자, 계약자",
+  "meaning_en": "A person hired to do a job.",
+  "examples": [
+   {
+    "en": "The <b>contractor</b> fixed our roof.",
+    "ko": "시공업자가 지붕을 고쳤다."
+   }
+  ],
+  "note": "IT 계약직에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freelancer",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "프리랜서",
+  "meaning_en": "A self-employed worker.",
+  "examples": [
+   {
+    "en": "As a <b>freelancer</b>, I set my own hours.",
+    "ko": "프리랜서라서 일하는 시간을 내가 정해."
+   }
+  ],
+  "note": "freelance는 형용사·동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consultant",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "컨설턴트, 상담사",
+  "meaning_en": "An expert who gives advice.",
+  "examples": [
+   {
+    "en": "They hired a <b>consultant</b> to cut costs.",
+    "ko": "비용을 줄이려고 컨설턴트를 고용했다."
+   }
+  ],
+  "note": "consult는 상담하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "competitor",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "경쟁자, 경쟁사",
+  "meaning_en": "A rival company or person.",
+  "examples": [
+   {
+    "en": "Our <b>competitor</b> lowered its prices.",
+    "ko": "경쟁사가 가격을 내렸다."
+   }
+  ],
+  "note": "compete는 경쟁하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "market share",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "시장 점유율",
+  "meaning_en": "Percentage of a market a company has.",
+  "examples": [
+   {
+    "en": "We gained 5% <b>market share</b>.",
+    "ko": "시장 점유율이 5% 늘었다."
+   }
+  ],
+  "note": "비즈니스 뉴스 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shareholder",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "주주",
+  "meaning_en": "A person who owns company shares.",
+  "examples": [
+   {
+    "en": "<b>Shareholders</b> voted for the merger.",
+    "ko": "주주들이 합병에 찬성했다."
+   }
+  ],
+  "note": "stockholder와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "board of directors",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이사회",
+  "meaning_en": "Group that controls a company.",
+  "examples": [
+   {
+    "en": "The <b>board of directors</b> fired the CEO.",
+    "ko": "이사회가 CEO를 해임했다."
+   }
+  ],
+  "note": "the board로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subordinate",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부하 직원",
+  "meaning_en": "A person with a lower position.",
+  "examples": [
+   {
+    "en": "He treats his <b>subordinates</b> fairly.",
+    "ko": "그는 부하 직원들을 공정하게 대한다."
+   }
+  ],
+  "note": "형용사로 하위의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accountant",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회계사",
+  "meaning_en": "A person who manages financial records.",
+  "examples": [
+   {
+    "en": "Our <b>accountant</b> handles the taxes.",
+    "ko": "세금은 회계사가 처리해."
+   }
+  ],
+  "note": "account는 계좌·장부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "auditor",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "감사관",
+  "meaning_en": "A person who checks financial records.",
+  "examples": [
+   {
+    "en": "The <b>auditors</b> found some errors.",
+    "ko": "감사관들이 몇 가지 오류를 발견했다."
+   }
+  ],
+  "note": "audit은 감사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "analyst",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "분석가",
+  "meaning_en": "A person who studies data.",
+  "examples": [
+   {
+    "en": "She's a data <b>analyst</b>.",
+    "ko": "그녀는 데이터 분석가다."
+   }
+  ],
+  "note": "analyze는 분석하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "salesperson",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "영업 사원, 판매원",
+  "meaning_en": "A person who sells.",
+  "examples": [
+   {
+    "en": "The <b>salesperson</b> was very pushy.",
+    "ko": "판매원이 너무 강매했어."
+   }
+  ],
+  "note": "sales rep으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "demotion",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "강등",
+  "meaning_en": "Being moved to a lower position.",
+  "examples": [
+   {
+    "en": "He got a <b>demotion</b> after the mistake.",
+    "ko": "그는 실수 후 강등됐다."
+   }
+  ],
+  "note": "promotion의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "resignation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사직, 사표",
+  "meaning_en": "Officially leaving a job.",
+  "examples": [
+   {
+    "en": "She handed in her <b>resignation</b>.",
+    "ko": "그녀는 사표를 냈다."
+   }
+  ],
+  "note": "resign은 사임하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dismissal",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "해고",
+  "meaning_en": "Being fired.",
+  "examples": [
+   {
+    "en": "He's suing for unfair <b>dismissal</b>.",
+    "ko": "그는 부당 해고로 소송 중이다."
+   }
+  ],
+  "note": "dismiss는 해고하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "termination",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "종료, 해고",
+  "meaning_en": "Ending a contract or job.",
+  "examples": [
+   {
+    "en": "The letter confirmed his <b>termination</b>.",
+    "ko": "편지로 그의 해고가 확정됐다."
+   }
+  ],
+  "note": "계약 해지에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "probation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "수습 기간, 보호 관찰",
+  "meaning_en": "A trial period.",
+  "examples": [
+   {
+    "en": "New hires have three months of <b>probation</b>.",
+    "ko": "신입은 3개월 수습 기간이 있다."
+   }
+  ],
+  "note": "법적으론 보호 관찰이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "minutes",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회의록",
+  "meaning_en": "A written record of a meeting.",
+  "examples": [
+   {
+    "en": "Who's taking the <b>minutes</b>?",
+    "ko": "회의록 누가 써요?"
+   }
+  ],
+  "note": "분(minute)과 같은 철자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spreadsheet",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스프레드시트",
+  "meaning_en": "A table of data on a computer.",
+  "examples": [
+   {
+    "en": "Put the numbers in a <b>spreadsheet</b>.",
+    "ko": "숫자를 스프레드시트에 정리해."
+   }
+  ],
+  "note": "엑셀 같은 문서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "revision",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "수정, 복습",
+  "meaning_en": "A change to improve something; review for exams.",
+  "examples": [
+   {
+    "en": "Please send me the final <b>revision</b>.",
+    "ko": "최종 수정본 보내 주세요."
+   }
+  ],
+  "note": "영국에선 시험 복습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "approval",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "승인",
+  "meaning_en": "Official permission.",
+  "examples": [
+   {
+    "en": "We need the manager's <b>approval</b>.",
+    "ko": "팀장님 승인이 필요해요."
+   }
+  ],
+  "note": "approve는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "evaluation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "평가",
+  "meaning_en": "Judging how good something is.",
+  "examples": [
+   {
+    "en": "My yearly <b>evaluation</b> is next week.",
+    "ko": "연간 평가가 다음 주야."
+   }
+  ],
+  "note": "evaluate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "assessment",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "평가, 판단",
+  "meaning_en": "Careful judgment.",
+  "examples": [
+   {
+    "en": "What's your <b>assessment</b> of the risks?",
+    "ko": "위험에 대한 당신의 판단은 어때요?"
+   }
+  ],
+  "note": "assess는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "milestone",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "중요한 단계, 이정표",
+  "meaning_en": "An important point in progress.",
+  "examples": [
+   {
+    "en": "Reaching 1,000 users was a big <b>milestone</b>.",
+    "ko": "사용자 1,000명 달성은 큰 이정표였다."
+   }
+  ],
+  "note": "생일·기념일에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "workload",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "업무량",
+  "meaning_en": "The amount of work to do.",
+  "examples": [
+   {
+    "en": "My <b>workload</b> doubled this month.",
+    "ko": "이번 달 업무량이 두 배가 됐다."
+   }
+  ],
+  "note": "heavy workload로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "night shift",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "야간 근무",
+  "meaning_en": "Working at night.",
+  "examples": [
+   {
+    "en": "Nurses take turns on the <b>night shift</b>.",
+    "ko": "간호사들은 돌아가며 야간 근무를 한다."
+   }
+  ],
+  "note": "day shift는 주간 근무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sick leave",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "병가",
+  "meaning_en": "Time off work for illness.",
+  "examples": [
+   {
+    "en": "I'm on <b>sick leave</b> until Friday.",
+    "ko": "금요일까지 병가야."
+   }
+  ],
+  "note": "take sick leave로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "maternity leave",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "출산 휴가",
+  "meaning_en": "Time off for a new mother.",
+  "examples": [
+   {
+    "en": "She's on <b>maternity leave</b>.",
+    "ko": "그녀는 출산 휴가 중이다."
+   }
+  ],
+  "note": "paternity leave는 아빠 육아 휴가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paternity leave",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "아빠 출산 휴가",
+  "meaning_en": "Time off for a new father.",
+  "examples": [
+   {
+    "en": "He took two weeks of <b>paternity leave</b>.",
+    "ko": "그는 2주간 아빠 출산 휴가를 냈다."
+   }
+  ],
+  "note": "pater는 아버지라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "annual leave",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "연차 휴가",
+  "meaning_en": "Paid holidays each year.",
+  "examples": [
+   {
+    "en": "I have ten days of <b>annual leave</b> left.",
+    "ko": "연차가 열흘 남았어."
+   }
+  ],
+  "note": "영국식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "benefits",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "복리 후생",
+  "meaning_en": "Extras like insurance from your job.",
+  "examples": [
+   {
+    "en": "The pay is low, but the <b>benefits</b> are great.",
+    "ko": "월급은 적지만 복지가 좋아."
+   }
+  ],
+  "note": "혜택이라는 일반적 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perks",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "특전, 혜택",
+  "meaning_en": "Extra advantages of a job.",
+  "examples": [
+   {
+    "en": "Free lunch is one of the <b>perks</b>.",
+    "ko": "무료 점심은 혜택 중 하나야."
+   }
+  ],
+  "note": "benefits보다 가벼운 혜택이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "payroll",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "급여 대상자 명단, 급여",
+  "meaning_en": "List of employees and their pay.",
+  "examples": [
+   {
+    "en": "Talk to <b>payroll</b> about your missing check.",
+    "ko": "월급 누락은 급여 담당에 얘기해."
+   }
+  ],
+  "note": "on the payroll은 고용된 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "timesheet",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "근무 시간표",
+  "meaning_en": "A record of hours worked.",
+  "examples": [
+   {
+    "en": "Submit your <b>timesheet</b> every Friday.",
+    "ko": "매주 금요일에 근무 시간표를 내세요."
+   }
+  ],
+  "note": "시급제에서 중요해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remote work",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "원격 근무",
+  "meaning_en": "Working from outside the office.",
+  "examples": [
+   {
+    "en": "<b>Remote work</b> saves me two hours a day.",
+    "ko": "원격 근무로 하루 두 시간을 아껴."
+   }
+  ],
+  "note": "work from home과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cubicle",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "칸막이 자리",
+  "meaning_en": "A small partitioned desk area.",
+  "examples": [
+   {
+    "en": "I spend all day in my <b>cubicle</b>.",
+    "ko": "하루 종일 칸막이 자리에 있어."
+   }
+  ],
+  "note": "미국 사무실 문화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "break room",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "휴게실",
+  "meaning_en": "A room for breaks at work.",
+  "examples": [
+   {
+    "en": "There's free coffee in the <b>break room</b>.",
+    "ko": "휴게실에 무료 커피 있어."
+   }
+  ],
+  "note": "lounge라고도 해요."
+ }
+]

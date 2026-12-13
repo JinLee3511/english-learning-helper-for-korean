@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "treatment",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "치료, 대우",
+  "meaning_en": "Medical care; the way you treat someone.",
+  "examples": [
+   {
+    "en": "The <b>treatment</b> takes about six weeks.",
+    "ko": "치료는 6주쯤 걸린다."
+   }
+  ],
+  "note": "special treatment는 특별 대우예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "operation",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "수술, 작전",
+  "meaning_en": "Surgery; a planned activity.",
+  "examples": [
+   {
+    "en": "He needs an <b>operation</b> on his knee.",
+    "ko": "그는 무릎 수술이 필요하다."
+   }
+  ],
+  "note": "surgery와 같은 뜻으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "injection",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "주사",
+  "meaning_en": "Putting medicine in with a needle.",
+  "examples": [
+   {
+    "en": "The nurse gave me an <b>injection</b>.",
+    "ko": "간호사가 주사를 놔 줬다."
+   }
+  ],
+  "note": "shot이 더 구어적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overdose",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "과다 복용",
+  "meaning_en": "Taking too much of a drug.",
+  "examples": [
+   {
+    "en": "An <b>overdose</b> of this medicine can be dangerous.",
+    "ko": "이 약은 과다 복용하면 위험하다."
+   }
+  ],
+  "note": "OD로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "side effect",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "부작용",
+  "meaning_en": "An unwanted effect of a drug.",
+  "examples": [
+   {
+    "en": "Drowsiness is a common <b>side effect</b>.",
+    "ko": "졸음은 흔한 부작용이다."
+   }
+  ],
+  "note": "주로 복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "allergy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "알레르기",
+  "meaning_en": "A bad reaction to food, dust and so on.",
+  "examples": [
+   {
+    "en": "I have a peanut <b>allergy</b>.",
+    "ko": "나 땅콩 알레르기 있어."
+   }
+  ],
+  "note": "발음은 앨러지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "itch",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "가려움",
+  "meaning_en": "A feeling that makes you want to scratch.",
+  "examples": [
+   {
+    "en": "This mosquito bite gives me an <b>itch</b>.",
+    "ko": "모기 물린 데가 가려워."
+   }
+  ],
+  "note": "itchy는 가려운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fracture",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "골절",
+  "meaning_en": "A crack or break in a bone.",
+  "examples": [
+   {
+    "en": "The X-ray showed a small <b>fracture</b>.",
+    "ko": "엑스레이에서 작은 골절이 보였다."
+   }
+  ],
+  "note": "broken bone보다 의학적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inflammation",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "염증",
+  "meaning_en": "Red, swollen, painful part of the body.",
+  "examples": [
+   {
+    "en": "The cream reduces <b>inflammation</b>.",
+    "ko": "그 크림은 염증을 줄여 준다."
+   }
+  ],
+  "note": "inflamed는 염증이 생긴이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swelling",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "부기",
+  "meaning_en": "A part of the body that has gotten bigger.",
+  "examples": [
+   {
+    "en": "Put ice on it to bring down the <b>swelling</b>.",
+    "ko": "부기 빠지게 얼음 대."
+   }
+  ],
+  "note": "swollen은 부은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chills",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "오한",
+  "meaning_en": "Feeling cold and shaking when sick.",
+  "examples": [
+   {
+    "en": "I have a fever and <b>chills</b>.",
+    "ko": "열이 나고 오한이 들어."
+   }
+  ],
+  "note": "소름이라는 뜻도 있어요(give me chills)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sore throat",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "인후통, 목 아픔",
+  "meaning_en": "Pain in the throat.",
+  "examples": [
+   {
+    "en": "I have a <b>sore throat</b> from shouting.",
+    "ko": "소리 질렀더니 목이 아파."
+   }
+  ],
+  "note": "have a sore throat로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "runny nose",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "콧물",
+  "meaning_en": "A nose that keeps dripping.",
+  "examples": [
+   {
+    "en": "Kids always have a <b>runny nose</b> in winter.",
+    "ko": "겨울엔 애들이 늘 콧물을 흘려."
+   }
+  ],
+  "note": "stuffy nose는 코막힘이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "congestion",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "코막힘, 혼잡",
+  "meaning_en": "A blocked nose; crowded roads.",
+  "examples": [
+   {
+    "en": "This spray helps with nasal <b>congestion</b>.",
+    "ko": "이 스프레이가 코막힘에 좋아요."
+   }
+  ],
+  "note": "traffic congestion은 교통 혼잡이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nausea",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "메스꺼움",
+  "meaning_en": "Feeling like you'll throw up.",
+  "examples": [
+   {
+    "en": "The boat ride gave me <b>nausea</b>.",
+    "ko": "배를 탔더니 속이 메스꺼웠다."
+   }
+  ],
+  "note": "nauseous는 메스꺼운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dizziness",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "어지러움",
+  "meaning_en": "Feeling that things are spinning.",
+  "examples": [
+   {
+    "en": "Stand up slowly to avoid <b>dizziness</b>.",
+    "ko": "어지럽지 않게 천천히 일어나."
+   }
+  ],
+  "note": "dizzy는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fatigue",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "피로",
+  "meaning_en": "Extreme tiredness.",
+  "examples": [
+   {
+    "en": "<b>Fatigue</b> is a sign you need rest.",
+    "ko": "피로는 쉬어야 한다는 신호다."
+   }
+  ],
+  "note": "tiredness보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "indigestion",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "소화 불량",
+  "meaning_en": "Pain after eating.",
+  "examples": [
+   {
+    "en": "Spicy food gives me <b>indigestion</b>.",
+    "ko": "매운 음식 먹으면 체해."
+   }
+  ],
+  "note": "digest는 소화하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "constipation",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "변비",
+  "meaning_en": "Difficulty going to the toilet.",
+  "examples": [
+   {
+    "en": "Eat more fiber to prevent <b>constipation</b>.",
+    "ko": "변비 예방하려면 섬유질을 더 먹어."
+   }
+  ],
+  "note": "constipated는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blood pressure",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "혈압",
+  "meaning_en": "The force of blood in your body.",
+  "examples": [
+   {
+    "en": "The nurse checked my <b>blood pressure</b>.",
+    "ko": "간호사가 혈압을 쟀다."
+   }
+  ],
+  "note": "high blood pressure는 고혈압이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cholesterol",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "콜레스테롤",
+  "meaning_en": "A fat in the blood.",
+  "examples": [
+   {
+    "en": "My doctor says my <b>cholesterol</b> is high.",
+    "ko": "의사가 내 콜레스테롤이 높대."
+   }
+  ],
+  "note": "발음은 컬레스터롤이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "obesity",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "비만",
+  "meaning_en": "Being very overweight.",
+  "examples": [
+   {
+    "en": "Childhood <b>obesity</b> is rising.",
+    "ko": "소아 비만이 늘고 있다."
+   }
+  ],
+  "note": "obese는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carbohydrate",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "탄수화물",
+  "meaning_en": "Nutrient in bread, rice and so on.",
+  "examples": [
+   {
+    "en": "Rice is mostly <b>carbohydrate</b>.",
+    "ko": "쌀은 대부분 탄수화물이다."
+   }
+  ],
+  "note": "carbs로 줄여 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "metabolism",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "신진대사",
+  "meaning_en": "How your body uses energy.",
+  "examples": [
+   {
+    "en": "Exercise speeds up your <b>metabolism</b>.",
+    "ko": "운동은 신진대사를 빠르게 한다."
+   }
+  ],
+  "note": "다이어트 대화에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "immune system",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "면역 체계",
+  "meaning_en": "The body's defense against illness.",
+  "examples": [
+   {
+    "en": "Sleep strengthens your <b>immune system</b>.",
+    "ko": "잠은 면역력을 높인다."
+   }
+  ],
+  "note": "immune은 면역이 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "specialist",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "전문의, 전문가",
+  "meaning_en": "A doctor focused on one area.",
+  "examples": [
+   {
+    "en": "My doctor sent me to a <b>specialist</b>.",
+    "ko": "의사가 나를 전문의에게 보냈다."
+   }
+  ],
+  "note": "GP는 일반의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surgeon",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "외과 의사",
+  "meaning_en": "A doctor who performs operations.",
+  "examples": [
+   {
+    "en": "The <b>surgeon</b> said it went well.",
+    "ko": "외과 의사가 수술이 잘됐다고 했다."
+   }
+  ],
+  "note": "surgery는 수술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "physician",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "내과 의사, 의사",
+  "meaning_en": "A medical doctor.",
+  "examples": [
+   {
+    "en": "Ask your <b>physician</b> before taking this.",
+    "ko": "이걸 복용하기 전에 의사와 상담하세요."
+   }
+  ],
+  "note": "physicist(물리학자)와 헷갈리지 마세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emergency room",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "응급실",
+  "meaning_en": "Hospital area for urgent cases.",
+  "examples": [
+   {
+    "en": "We spent the night in the <b>emergency room</b>.",
+    "ko": "우리는 응급실에서 밤을 보냈다."
+   }
+  ],
+  "note": "ER로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crutches",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "목발",
+  "meaning_en": "Sticks to help you walk with a hurt leg.",
+  "examples": [
+   {
+    "en": "He's on <b>crutches</b> for a month.",
+    "ko": "그는 한 달 동안 목발을 짚는다."
+   }
+  ],
+  "note": "on crutches로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rehab",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "재활 (치료)",
+  "meaning_en": "Recovery treatment.",
+  "examples": [
+   {
+    "en": "She's in <b>rehab</b> after her knee surgery.",
+    "ko": "그녀는 무릎 수술 후 재활 중이다."
+   }
+  ],
+  "note": "중독 치료 시설에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "relapse",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "재발",
+  "meaning_en": "Getting sick again after improving.",
+  "examples": [
+   {
+    "en": "Rest well to avoid a <b>relapse</b>.",
+    "ko": "재발하지 않게 잘 쉬어."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cardio",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "유산소 운동",
+  "meaning_en": "Exercise for the heart, like running.",
+  "examples": [
+   {
+    "en": "I do thirty minutes of <b>cardio</b> daily.",
+    "ko": "매일 30분씩 유산소 운동을 해."
+   }
+  ],
+  "note": "weights(근력)와 대비돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feverish",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "열이 나는",
+  "meaning_en": "Having a fever.",
+  "examples": [
+   {
+    "en": "I feel a bit <b>feverish</b>.",
+    "ko": "좀 열이 나는 것 같아."
+   }
+  ],
+  "note": "정신없이 바쁜이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mental health",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "정신 건강",
+  "meaning_en": "Emotional and psychological well-being.",
+  "examples": [
+   {
+    "en": "Take care of your <b>mental health</b> too.",
+    "ko": "정신 건강도 챙겨."
+   }
+  ],
+  "note": "physical health와 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "therapist",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "치료사, 상담사",
+  "meaning_en": "A person who treats mental or physical problems.",
+  "examples": [
+   {
+    "en": "My <b>therapist</b> helps me with stress.",
+    "ko": "상담사가 스트레스 관리를 도와줘."
+   }
+  ],
+  "note": "physical therapist는 물리 치료사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "counseling",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "상담",
+  "meaning_en": "Professional advice for personal problems.",
+  "examples": [
+   {
+    "en": "The school offers free <b>counseling</b>.",
+    "ko": "학교에서 무료 상담을 제공한다."
+   }
+  ],
+  "note": "영국식은 counselling이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meditation",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "명상",
+  "meaning_en": "Quiet focus to calm the mind.",
+  "examples": [
+   {
+    "en": "I start my day with <b>meditation</b>.",
+    "ko": "나는 명상으로 하루를 시작해."
+   }
+  ],
+  "note": "meditate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mindfulness",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "마음 챙김",
+  "meaning_en": "Paying calm attention to the present.",
+  "examples": [
+   {
+    "en": "<b>Mindfulness</b> can reduce anxiety.",
+    "ko": "마음 챙김은 불안을 줄일 수 있다."
+   }
+  ],
+  "note": "요즘 웰빙 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well-being",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "행복, 안녕",
+  "meaning_en": "Health and happiness.",
+  "examples": [
+   {
+    "en": "Exercise is good for your <b>well-being</b>.",
+    "ko": "운동은 몸과 마음 건강에 좋다."
+   }
+  ],
+  "note": "wellbeing으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vaccinate",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "백신을 접종하다",
+  "meaning_en": "To give a vaccine.",
+  "examples": [
+   {
+    "en": "All children should be <b>vaccinated</b>.",
+    "ko": "모든 아이가 예방 접종을 받아야 한다."
+   }
+  ],
+  "note": "get vaccinated로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "diagnose",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "진단하다",
+  "meaning_en": "To identify an illness.",
+  "examples": [
+   {
+    "en": "She was <b>diagnosed</b> with asthma.",
+    "ko": "그녀는 천식 진단을 받았다."
+   }
+  ],
+  "note": "diagnosis는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inhale",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "숨을 들이쉬다",
+  "meaning_en": "To breathe in.",
+  "examples": [
+   {
+    "en": "<b>Inhale</b> slowly through your nose.",
+    "ko": "코로 천천히 숨을 들이쉬세요."
+   }
+  ],
+  "note": "exhale은 내쉬다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "throb",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "욱신거리다",
+  "meaning_en": "To pulse with pain.",
+  "examples": [
+   {
+    "en": "My head is <b>throbbing</b>.",
+    "ko": "머리가 욱신거려."
+   }
+  ],
+  "note": "throbbing headache로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dislocate",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "탈구시키다, 삐다",
+  "meaning_en": "To push a bone out of place.",
+  "examples": [
+   {
+    "en": "He <b>dislocated</b> his shoulder.",
+    "ko": "그는 어깨가 빠졌다."
+   }
+  ],
+  "note": "관절이 빠질 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sleep deprivation",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "수면 부족",
+  "meaning_en": "Not getting enough sleep.",
+  "examples": [
+   {
+    "en": "<b>Sleep deprivation</b> affects your memory.",
+    "ko": "수면 부족은 기억력에 영향을 준다."
+   }
+  ],
+  "note": "deprive는 빼앗다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hangover",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "숙취",
+  "meaning_en": "Feeling sick after drinking alcohol.",
+  "examples": [
+   {
+    "en": "I have a terrible <b>hangover</b>.",
+    "ko": "숙취가 너무 심해."
+   }
+  ],
+  "note": "hangover cure는 해장법이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "addiction",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "중독",
+  "meaning_en": "Not being able to stop using something.",
+  "examples": [
+   {
+    "en": "Phone <b>addiction</b> is common among teens.",
+    "ko": "10대 사이에 휴대폰 중독이 흔하다."
+   }
+  ],
+  "note": "addicted to + 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "withdrawal",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "금단 증상, 인출",
+  "meaning_en": "Symptoms after stopping a drug; taking money out.",
+  "examples": [
+   {
+    "en": "Caffeine <b>withdrawal</b> gives me headaches.",
+    "ko": "카페인 끊으면 금단 증상으로 머리가 아파."
+   }
+  ],
+  "note": "ATM 인출에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sober",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "술 취하지 않은",
+  "meaning_en": "Not drunk.",
+  "examples": [
+   {
+    "en": "I'll drive. I'm <b>sober</b>.",
+    "ko": "내가 운전할게. 나 안 취했어."
+   }
+  ],
+  "note": "금주 중이라는 뜻도 있어요."
+ }
+]

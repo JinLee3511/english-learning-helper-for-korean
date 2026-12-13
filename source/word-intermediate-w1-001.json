@@ -1,0 +1,752 @@
+[
+  {
+    "level": "intermediate",
+    "expression": "abandon",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "버리다, 포기하다",
+    "meaning_en": "To leave someone or something completely; to give up.",
+    "examples": [
+      {
+        "en": "They had to <b>abandon</b> the car in the snow.",
+        "ko": "그들은 눈 속에 차를 버리고 가야 했어."
+      }
+    ],
+    "note": "abandon a plan(계획을 접다)처럼 추상적인 것에도 써요. 형용사 abandoned는 '버려진, 폐허가 된'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "abrupt",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "갑작스러운; 퉁명스러운",
+    "meaning_en": "Sudden and unexpected; or rudely short.",
+    "examples": [
+      {
+        "en": "The meeting came to an <b>abrupt</b> end.",
+        "ko": "회의가 갑자기 끝나버렸어."
+      }
+    ],
+    "note": "사람 말투에 쓰면 '무뚝뚝하고 퉁명스러운'. 부사 abruptly도 자주 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "absurd",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "터무니없는, 말도 안 되는",
+    "meaning_en": "Completely unreasonable or silly.",
+    "examples": [
+      {
+        "en": "Paying fifty dollars for parking is <b>absurd</b>.",
+        "ko": "주차비로 50달러 내는 건 말도 안 돼."
+      }
+    ],
+    "note": "ridiculous와 비슷하지만 조금 더 지적인 느낌. 부조리극(theater of the absurd)의 그 absurd."
+  },
+  {
+    "level": "intermediate",
+    "expression": "abuse",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "학대; 남용",
+    "meaning_en": "Cruel treatment, or wrong use of something.",
+    "examples": [
+      {
+        "en": "The report revealed years of <b>abuse</b> at the facility.",
+        "ko": "보고서에서 그 시설의 수년간의 학대가 드러났어."
+      }
+    ],
+    "note": "drug abuse(약물 남용), abuse of power(권력 남용). 동사일 때는 발음 끝이 [z]로 바뀌어요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "accommodate",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "수용하다; 맞춰 주다",
+    "meaning_en": "To provide space for; or to adjust to someone's needs.",
+    "examples": [
+      {
+        "en": "The hall can <b>accommodate</b> 300 people.",
+        "ko": "그 홀은 300명을 수용할 수 있어요."
+      }
+    ],
+    "note": "We'll do our best to accommodate your request처럼 '요청을 들어주다'로 서비스업에서 자주 씀. 명사 accommodation은 '숙소'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "accomplish",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "해내다, 성취하다",
+    "meaning_en": "To succeed in doing something.",
+    "examples": [
+      {
+        "en": "I feel like I <b>accomplished</b> nothing today.",
+        "ko": "오늘 한 게 하나도 없는 느낌이야."
+      }
+    ],
+    "note": "achieve와 비슷하지만 '할 일을 끝내다'라는 느낌이 더 강해요. a sense of accomplishment는 '성취감'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "accountable",
+    "type": "단어 · 형용사",
+    "context": "직장",
+    "meaning_ko": "책임이 있는",
+    "meaning_en": "Responsible for your actions and expected to explain them.",
+    "examples": [
+      {
+        "en": "Leaders should be held <b>accountable</b> for their decisions.",
+        "ko": "리더는 자기 결정에 책임을 져야 해."
+      }
+    ],
+    "note": "hold someone accountable(책임을 묻다)이 가장 흔한 형태. 명사 accountability."
+  },
+  {
+    "level": "intermediate",
+    "expression": "accuse",
+    "type": "단어 · 동사",
+    "context": "관계",
+    "meaning_ko": "비난하다; 고발하다",
+    "meaning_en": "To say someone has done something wrong.",
+    "examples": [
+      {
+        "en": "Are you <b>accusing</b> me of lying?",
+        "ko": "지금 내가 거짓말한다고 몰아가는 거야?"
+      }
+    ],
+    "note": "accuse A of B 형태. 드라마 말다툼 단골. 법적 '기소'는 charge를 더 많이 써요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "acknowledge",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "인정하다; (받았음을) 알리다",
+    "meaning_en": "To accept that something is true, or to show you noticed it.",
+    "examples": [
+      {
+        "en": "She finally <b>acknowledged</b> that she'd made a mistake.",
+        "ko": "그녀는 결국 자기가 실수했다는 걸 인정했어."
+      }
+    ],
+    "note": "admit보다 격식 있음. 인사에 반응 없을 때 He didn't even acknowledge me(아는 척도 안 했어)처럼도 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "acquire",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "인수하다; 얻다, 습득하다",
+    "meaning_en": "To get or buy something, especially a company or skill.",
+    "examples": [
+      {
+        "en": "The tech giant <b>acquired</b> the startup for $2 billion.",
+        "ko": "그 대형 IT 기업이 스타트업을 20억 달러에 인수했어."
+      }
+    ],
+    "note": "경제 뉴스의 '인수'는 거의 acquire, 명사 acquisition. an acquired taste는 '자꾸 먹어야 좋아지는 맛'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "adamant",
+    "type": "단어 · 형용사",
+    "context": "관계",
+    "meaning_ko": "단호한, 요지부동인",
+    "meaning_en": "Refusing to change your opinion.",
+    "examples": [
+      {
+        "en": "He was <b>adamant</b> that he didn't need help.",
+        "ko": "그는 도움 필요 없다고 끝까지 우겼어."
+      }
+    ],
+    "note": "be adamant that ~ 형태로 많이 씀. stubborn보다 '확고한 입장'에 초점."
+  },
+  {
+    "level": "intermediate",
+    "expression": "adapt",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "적응하다; 각색하다",
+    "meaning_en": "To change to fit a new situation.",
+    "examples": [
+      {
+        "en": "Kids <b>adapt</b> to new schools pretty quickly.",
+        "ko": "애들은 새 학교에 꽤 빨리 적응해."
+      }
+    ],
+    "note": "adapt to ~. 소설을 영화로 '각색하다'도 adapt, 명사 adaptation. adopt(입양하다)와 헷갈리지 마세요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "addicted",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "중독된, 푹 빠진",
+    "meaning_en": "Unable to stop doing or using something.",
+    "examples": [
+      {
+        "en": "I'm totally <b>addicted</b> to this show.",
+        "ko": "나 이 드라마에 완전 중독됐어."
+      }
+    ],
+    "note": "일상에서는 '푹 빠졌다'는 가벼운 의미로 자주 씀. addictive는 '중독성 있는'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "adequate",
+    "type": "단어 · 형용사",
+    "context": "뉴스",
+    "meaning_ko": "충분한, 적당한",
+    "meaning_en": "Enough, or good enough for a purpose.",
+    "examples": [
+      {
+        "en": "Many workers don't get <b>adequate</b> rest.",
+        "ko": "많은 노동자들이 충분히 쉬지 못해."
+      }
+    ],
+    "note": "'훌륭하다'가 아니라 '그럭저럭 충분한' 정도라서, 칭찬으로 들리지 않을 수 있어요. 반대는 inadequate."
+  },
+  {
+    "level": "intermediate",
+    "expression": "admire",
+    "type": "단어 · 동사",
+    "context": "관계",
+    "meaning_ko": "존경하다, 감탄하다",
+    "meaning_en": "To respect and approve of someone or something.",
+    "examples": [
+      {
+        "en": "I really <b>admire</b> how calm she stays under pressure.",
+        "ko": "압박 속에서도 침착한 그녀가 정말 존경스러워."
+      }
+    ],
+    "note": "respect보다 감탄이 섞인 느낌. 경치를 admire the view(감상하다)처럼도 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "adore",
+    "type": "단어 · 동사",
+    "context": "감정",
+    "meaning_ko": "아주 좋아하다, 사랑하다",
+    "meaning_en": "To love someone or something very much.",
+    "examples": [
+      {
+        "en": "The kids absolutely <b>adore</b> their grandma.",
+        "ko": "애들이 할머니를 정말 좋아해."
+      }
+    ],
+    "note": "love보다 애정이 넘치는 느낌. 형용사 adorable은 '너무 사랑스러운, 귀여운'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "advocate",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "옹호자, 지지자",
+    "meaning_en": "A person who publicly supports a cause.",
+    "examples": [
+      {
+        "en": "She's a strong <b>advocate</b> for mental health awareness.",
+        "ko": "그녀는 정신 건강 인식 개선을 적극 지지하는 사람이야."
+      }
+    ],
+    "note": "동사로 '옹호하다'도 많이 씀(발음 끝이 [eit]). devil's advocate는 '일부러 반대 입장을 맡는 사람'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "affair",
+    "type": "단어 · 명사",
+    "context": "관계",
+    "meaning_ko": "불륜; 일, 사건",
+    "meaning_en": "A secret romantic relationship with someone who is not your partner.",
+    "examples": [
+      {
+        "en": "He had an <b>affair</b> with a coworker.",
+        "ko": "그는 직장 동료와 바람을 피웠어."
+      }
+    ],
+    "note": "드라마에서는 거의 '불륜'. 뉴스에서 foreign affairs는 '외교 문제', current affairs는 '시사'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "affection",
+    "type": "단어 · 명사",
+    "context": "감정",
+    "meaning_ko": "애정, 애착",
+    "meaning_en": "A feeling of liking or love.",
+    "examples": [
+      {
+        "en": "He doesn't show much <b>affection</b>, but he cares.",
+        "ko": "그는 애정 표현은 잘 안 하지만 마음은 깊어."
+      }
+    ],
+    "note": "형용사 affectionate는 '다정한, 스킨십 많은'. PDA(public display of affection)는 '공개 애정 행각'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "aftermath",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "여파, 후유증",
+    "meaning_en": "The period after a bad event and its effects.",
+    "examples": [
+      {
+        "en": "In the <b>aftermath</b> of the storm, thousands had no power.",
+        "ko": "폭풍 여파로 수천 명이 정전을 겪었어."
+      }
+    ],
+    "note": "전쟁·재난·사고처럼 부정적인 사건 뒤에 씀. in the aftermath of ~ 형태가 대부분."
+  },
+  {
+    "level": "intermediate",
+    "expression": "aggressive",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "공격적인; 적극적인",
+    "meaning_en": "Ready to attack or argue; also forceful and determined.",
+    "examples": [
+      {
+        "en": "That dog gets <b>aggressive</b> around strangers.",
+        "ko": "저 개는 낯선 사람 있으면 사나워져."
+      }
+    ],
+    "note": "비즈니스에서는 an aggressive strategy처럼 '공격적인, 적극적인'이라 긍정적일 때도 있어요. passive-aggressive는 '돌려서 꼬는'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "agony",
+    "type": "단어 · 명사",
+    "context": "감정",
+    "meaning_ko": "극심한 고통",
+    "meaning_en": "Extreme physical or mental pain.",
+    "examples": [
+      {
+        "en": "He was in <b>agony</b> after breaking his ankle.",
+        "ko": "발목 부러지고 나서 그는 엄청 고통스러워했어."
+      }
+    ],
+    "note": "be in agony 형태로 자주 씀. 기다림이 괴로울 때 The wait was agony처럼 과장해서도 써요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "alert",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "정신이 맑은, 경계하는",
+    "meaning_en": "Awake, watchful, and ready to react.",
+    "examples": [
+      {
+        "en": "Coffee helps me stay <b>alert</b> in the morning.",
+        "ko": "커피 마시면 아침에 정신이 좀 들어."
+      }
+    ],
+    "note": "명사로 '경보, 알림'(a news alert, push alert)도 매우 흔해요. spoiler alert는 '스포 주의'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "alibi",
+    "type": "단어 · 명사",
+    "context": "영화·드라마",
+    "meaning_ko": "알리바이",
+    "meaning_en": "Proof that you were somewhere else when a crime happened.",
+    "examples": [
+      {
+        "en": "His <b>alibi</b> checks out, so he's not our guy.",
+        "ko": "그의 알리바이가 확인됐으니 범인은 아니야."
+      }
+    ],
+    "note": "범죄 드라마 필수 단어. 일상에서 '변명거리'라는 뜻으로 가볍게 쓰기도 해요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "align",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "맞추다, 일치시키다",
+    "meaning_en": "To arrange things in a line or make them agree.",
+    "examples": [
+      {
+        "en": "We need to <b>align</b> our goals with the company's.",
+        "ko": "우리 목표를 회사 목표에 맞춰야 해."
+      }
+    ],
+    "note": "회사 영어 단골. be aligned on(의견이 일치하다), get aligned(입장을 맞추다). g는 발음 안 해요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "allegation",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "(증거 없는) 혐의, 주장",
+    "meaning_en": "A claim that someone did something wrong, not yet proven.",
+    "examples": [
+      {
+        "en": "The senator denied all the <b>allegations</b>.",
+        "ko": "그 상원의원은 모든 혐의를 부인했어."
+      }
+    ],
+    "note": "아직 입증되지 않았다는 게 핵심. 뉴스의 alleged(~라고 알려진, 혐의를 받는)도 같이 알아두세요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "alliance",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "동맹, 연합",
+    "meaning_en": "An agreement between countries or groups to work together.",
+    "examples": [
+      {
+        "en": "The two countries formed a military <b>alliance</b>.",
+        "ko": "두 나라가 군사 동맹을 맺었어."
+      }
+    ],
+    "note": "리얼리티 쇼에서 참가자끼리 '연합'을 맺을 때도 alliance라고 해요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "allocate",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "할당하다, 배분하다",
+    "meaning_en": "To give a share of something for a purpose.",
+    "examples": [
+      {
+        "en": "We <b>allocated</b> most of the budget to marketing.",
+        "ko": "예산 대부분을 마케팅에 배정했어."
+      }
+    ],
+    "note": "자원·예산·시간을 나눌 때. 명사 allocation."
+  },
+  {
+    "level": "intermediate",
+    "expression": "ally",
+    "type": "단어 · 명사",
+    "context": "관계",
+    "meaning_ko": "동맹국; 내 편",
+    "meaning_en": "A country or person that supports you.",
+    "examples": [
+      {
+        "en": "I thought you were my <b>ally</b> here!",
+        "ko": "난 네가 내 편인 줄 알았는데!"
+      }
+    ],
+    "note": "성소수자를 지지하는 사람도 ally라고 해요. 복수형 allies."
+  },
+  {
+    "level": "intermediate",
+    "expression": "alter",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "바꾸다, 고치다",
+    "meaning_en": "To change something, usually slightly.",
+    "examples": [
+      {
+        "en": "I had the dress <b>altered</b> to fit better.",
+        "ko": "드레스를 몸에 맞게 수선했어."
+      }
+    ],
+    "note": "옷 수선은 alteration. change보다 '부분적으로 고치다'는 느낌."
+  },
+  {
+    "level": "intermediate",
+    "expression": "amateur",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "아마추어; 서투른 사람",
+    "meaning_en": "Someone who does something for fun, not as a job; or someone unskilled.",
+    "examples": [
+      {
+        "en": "Leaving your password on a sticky note? Such an <b>amateur</b> move.",
+        "ko": "비밀번호를 포스트잇에 붙여 둬? 완전 초보 짓이네."
+      }
+    ],
+    "note": "형용사 amateurish는 '아마추어 같은, 엉성한'. 비꼬는 말로 자주 쓰여요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "ambiguous",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "애매한, 모호한",
+    "meaning_en": "Having more than one possible meaning.",
+    "examples": [
+      {
+        "en": "His text was kind of <b>ambiguous</b>. Is he mad or not?",
+        "ko": "걔 문자가 좀 애매해. 화난 거야 아니야?"
+      }
+    ],
+    "note": "해석이 두 가지 이상 가능할 때. 그냥 '흐릿한'은 vague. 명사 ambiguity."
+  },
+  {
+    "level": "intermediate",
+    "expression": "ambitious",
+    "type": "단어 · 형용사",
+    "context": "직장",
+    "meaning_ko": "야심 찬, 의욕적인",
+    "meaning_en": "Having a strong desire to succeed.",
+    "examples": [
+      {
+        "en": "That's a pretty <b>ambitious</b> plan for one week.",
+        "ko": "일주일 안에 하기엔 꽤 야심 찬 계획인데."
+      }
+    ],
+    "note": "사람에게는 칭찬, 계획에 쓰면 '좀 무리일 수도'라는 뉘앙스가 섞이기도 해요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "amend",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "(법·문서를) 수정하다",
+    "meaning_en": "To make changes to a law or document.",
+    "examples": [
+      {
+        "en": "The contract was <b>amended</b> to include a new clause.",
+        "ko": "계약서에 새 조항을 넣도록 수정됐어."
+      }
+    ],
+    "note": "명사 amendment는 미국 헌법 '수정 조항'(the First Amendment). make amends는 '보상하다, 사과로 만회하다'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "ancestor",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "조상",
+    "meaning_en": "A family member from long ago.",
+    "examples": [
+      {
+        "en": "My <b>ancestors</b> came from a small village in the south.",
+        "ko": "우리 조상은 남쪽의 작은 마을 출신이야."
+      }
+    ],
+    "note": "반대는 descendant(후손). 동물·기술의 '원조'를 말할 때도 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "anticipate",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "예상하다, 기대하다",
+    "meaning_en": "To expect something and prepare for it.",
+    "examples": [
+      {
+        "en": "We didn't <b>anticipate</b> so many customers.",
+        "ko": "손님이 이렇게 많을 줄은 예상 못 했어."
+      }
+    ],
+    "note": "expect보다 '미리 대비한다'는 느낌. highly anticipated는 '많은 기대를 모은'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "apparent",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "분명한; 겉보기의",
+    "meaning_en": "Clear or obvious; or seeming true.",
+    "examples": [
+      {
+        "en": "It soon became <b>apparent</b> that he was lying.",
+        "ko": "그가 거짓말한다는 게 곧 분명해졌어."
+      }
+    ],
+    "note": "it became apparent that ~ 형태가 흔함. for no apparent reason은 '딱히 이유도 없이'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "appeal",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "매력; 호소; 항소",
+    "meaning_en": "The quality that makes something attractive; or a request.",
+    "examples": [
+      {
+        "en": "I don't get the <b>appeal</b> of camping.",
+        "ko": "캠핑이 뭐가 좋은지 모르겠어."
+      }
+    ],
+    "note": "동사 appeal to는 '~의 마음을 끌다'. 법정에서는 '항소'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "appropriate",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "적절한, 알맞은",
+    "meaning_en": "Suitable for a situation.",
+    "examples": [
+      {
+        "en": "Jeans aren't really <b>appropriate</b> for a wedding.",
+        "ko": "청바지는 결혼식엔 좀 안 맞지."
+      }
+    ],
+    "note": "반대 inappropriate는 '부적절한'으로 성희롱·막말 등에 자주 쓰여요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "arbitrary",
+    "type": "단어 · 형용사",
+    "context": "뉴스",
+    "meaning_ko": "임의의, 제멋대로인",
+    "meaning_en": "Based on chance or personal whim, not reason.",
+    "examples": [
+      {
+        "en": "The rules seem completely <b>arbitrary</b>.",
+        "ko": "규칙이 완전 제멋대로인 것 같아."
+      }
+    ],
+    "note": "근거 없이 정한 기준을 비판할 때 자주 씀. 부사 arbitrarily."
+  },
+  {
+    "level": "intermediate",
+    "expression": "arrogant",
+    "type": "단어 · 형용사",
+    "context": "관계",
+    "meaning_ko": "거만한, 오만한",
+    "meaning_en": "Thinking you are better than others.",
+    "examples": [
+      {
+        "en": "He's smart, but he's so <b>arrogant</b>.",
+        "ko": "그는 똑똑하긴 한데 너무 거만해."
+      }
+    ],
+    "note": "cocky는 좀 더 구어적. confident(자신감 있는)와 선을 넘으면 arrogant."
+  },
+  {
+    "level": "intermediate",
+    "expression": "articulate",
+    "type": "단어 · 형용사",
+    "context": "직장",
+    "meaning_ko": "말을 조리 있게 잘하는",
+    "meaning_en": "Able to express ideas clearly.",
+    "examples": [
+      {
+        "en": "She's very <b>articulate</b> for her age.",
+        "ko": "그 애는 나이에 비해 말을 아주 조리 있게 해."
+      }
+    ],
+    "note": "동사로 '분명히 표현하다'도 씀(발음 끝 [eit]). 그냥 말이 많은 건 talkative."
+  },
+  {
+    "level": "intermediate",
+    "expression": "aside",
+    "type": "단어 · 부사",
+    "context": "일상",
+    "meaning_ko": "옆으로, 따로",
+    "meaning_en": "To one side; apart.",
+    "examples": [
+      {
+        "en": "Let's put our differences <b>aside</b> for now.",
+        "ko": "일단 우리 의견 차이는 접어 두자."
+      }
+    ],
+    "note": "aside from은 '~을 제외하고'. joking aside는 '농담은 그렇고'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "aspect",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "측면, 면",
+    "meaning_en": "One part or feature of something.",
+    "examples": [
+      {
+        "en": "The money is just one <b>aspect</b> of the problem.",
+        "ko": "돈은 그 문제의 한 측면일 뿐이야."
+      }
+    ],
+    "note": "every aspect of my life(내 삶의 모든 면)처럼 자주 쓰여요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "assault",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "폭행, 공격",
+    "meaning_en": "A violent physical attack.",
+    "examples": [
+      {
+        "en": "He was arrested for <b>assault</b>.",
+        "ko": "그는 폭행 혐의로 체포됐어."
+      }
+    ],
+    "note": "sexual assault(성폭행), assault rifle(돌격 소총). 동사로도 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "assert",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "주장하다, 단언하다",
+    "meaning_en": "To state something firmly.",
+    "examples": [
+      {
+        "en": "She <b>asserted</b> that she had done nothing wrong.",
+        "ko": "그녀는 자기가 잘못한 게 없다고 단언했어."
+      }
+    ],
+    "note": "assert yourself는 '자기주장을 확실히 하다'. 형용사 assertive는 '자기주장이 분명한'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "assess",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "평가하다, 가늠하다",
+    "meaning_en": "To judge the value or quality of something.",
+    "examples": [
+      {
+        "en": "Doctors are still <b>assessing</b> the damage.",
+        "ko": "의사들이 아직 피해 정도를 살펴보는 중이야."
+      }
+    ],
+    "note": "evaluate와 비슷. 명사 assessment는 '평가'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "asset",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "자산; 귀한 존재",
+    "meaning_en": "Something or someone valuable.",
+    "examples": [
+      {
+        "en": "You're a real <b>asset</b> to this team.",
+        "ko": "넌 이 팀의 진짜 보물이야."
+      }
+    ],
+    "note": "사람에게 쓰면 큰 칭찬. 재무에서는 '자산'(assets and liabilities)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "assign",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "맡기다, 배정하다",
+    "meaning_en": "To give someone a task or role.",
+    "examples": [
+      {
+        "en": "I was <b>assigned</b> to the new project.",
+        "ko": "나 새 프로젝트에 배정됐어."
+      }
+    ],
+    "note": "명사 assignment는 '과제, 임무'. g는 발음 안 해요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "assure",
+    "type": "단어 · 동사",
+    "context": "관계",
+    "meaning_ko": "장담하다, 안심시키다",
+    "meaning_en": "To tell someone confidently that something is true.",
+    "examples": [
+      {
+        "en": "I <b>assure</b> you, it won't happen again.",
+        "ko": "장담하는데, 다시는 이런 일 없을 거야."
+      }
+    ],
+    "note": "I assure you는 사과·약속할 때 단골. ensure(확실히 하다), insure(보험 들다)와 구별."
+  }
+]

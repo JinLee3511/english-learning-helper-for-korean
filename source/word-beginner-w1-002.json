@@ -1,0 +1,752 @@
+[
+  {
+    "level": "beginner",
+    "expression": "accent",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "억양, 말투",
+    "meaning_en": "A way of pronouncing words typical of a region or country.",
+    "examples": [
+      {
+        "en": "She has a slight British <b>accent</b>.",
+        "ko": "그녀는 영국식 억양이 살짝 있어."
+      }
+    ],
+    "note": "한국어 '악센트(강세)'보다 '지역 말투, 억양'이라는 뜻으로 훨씬 많이 씀. 강세는 stress."
+  },
+  {
+    "level": "beginner",
+    "expression": "ache",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "(지속적인) 통증, 쑤심",
+    "meaning_en": "A continuous dull pain.",
+    "examples": [
+      {
+        "en": "I've had a dull <b>ache</b> in my back all day.",
+        "ko": "하루 종일 허리가 묵직하게 쑤셔."
+      }
+    ],
+    "note": "headache, toothache, stomachache처럼 합성어로 많이 씀. 동사로 My legs ache(다리가 쑤셔)도 가능."
+  },
+  {
+    "level": "beginner",
+    "expression": "acne",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "여드름",
+    "meaning_en": "Red spots on the skin, common in teenagers.",
+    "examples": [
+      {
+        "en": "I had terrible <b>acne</b> in high school.",
+        "ko": "고등학생 때 여드름이 엄청 심했어."
+      }
+    ],
+    "note": "셀 수 없는 명사. 여드름 한 개는 a pimple, a zit."
+  },
+  {
+    "level": "beginner",
+    "expression": "ad",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "광고",
+    "meaning_en": "Short for advertisement.",
+    "examples": [
+      {
+        "en": "I keep seeing <b>ads</b> for that app everywhere.",
+        "ko": "그 앱 광고가 어딜 가나 계속 보여."
+      }
+    ],
+    "note": "advertisement보다 ad가 훨씬 흔해요. 영국에서는 advert라고도 함. CF는 콩글리시고 commercial이라고 해요."
+  },
+  {
+    "level": "beginner",
+    "expression": "adjust",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "조정하다; 적응하다",
+    "meaning_en": "To change something slightly; or to get used to something.",
+    "examples": [
+      {
+        "en": "It took me a while to <b>adjust</b> to the time difference.",
+        "ko": "시차 적응하는 데 시간이 좀 걸렸어."
+      }
+    ],
+    "note": "adjust to ~(~에 적응하다). 의자 높이·온도 등을 조절할 때도 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "adopt",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "입양하다; 채택하다",
+    "meaning_en": "To legally take a child or pet as your own; or to start using something.",
+    "examples": [
+      {
+        "en": "We <b>adopted</b> our dog from a shelter.",
+        "ko": "우리 강아지는 보호소에서 입양했어."
+      }
+    ],
+    "note": "회사가 새 정책을 adopt(채택)하기도 해요. adapt(적응하다)와 헷갈리지 마세요."
+  },
+  {
+    "level": "beginner",
+    "expression": "advantage",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "장점, 유리한 점",
+    "meaning_en": "Something that helps you be more successful.",
+    "examples": [
+      {
+        "en": "Speaking two languages is a huge <b>advantage</b>.",
+        "ko": "두 개 언어를 하는 건 큰 장점이야."
+      }
+    ],
+    "note": "take advantage of는 '활용하다' 또는 '(사람을) 이용해 먹다'. 문맥 주의."
+  },
+  {
+    "level": "beginner",
+    "expression": "affect",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "영향을 주다",
+    "meaning_en": "To cause a change in someone or something.",
+    "examples": [
+      {
+        "en": "Lack of sleep really <b>affects</b> my mood.",
+        "ko": "잠이 부족하면 기분에 진짜 영향이 가."
+      }
+    ],
+    "note": "동사 affect, 명사 effect가 기본 구분. affect 뒤에 on을 붙이지 않아요."
+  },
+  {
+    "level": "beginner",
+    "expression": "affordable",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "(가격이) 적당한, 저렴한",
+    "meaning_en": "Not too expensive.",
+    "examples": [
+      {
+        "en": "It's hard to find <b>affordable</b> housing in this city.",
+        "ko": "이 도시에선 적당한 가격의 집 구하기가 어려워."
+      }
+    ],
+    "note": "cheap은 '싸구려'라는 느낌이 날 수 있어서 affordable이 더 긍정적이고 무난해요."
+  },
+  {
+    "level": "beginner",
+    "expression": "afterward",
+    "type": "단어 · 부사",
+    "context": "일상",
+    "meaning_ko": "그 후에, 나중에",
+    "meaning_en": "At a later time; after something else.",
+    "examples": [
+      {
+        "en": "We had dinner and went for a walk <b>afterward</b>.",
+        "ko": "저녁 먹고 그다음에 산책했어."
+      }
+    ],
+    "note": "영국식은 afterwards. after는 뒤에 목적어가 필요하지만 afterward는 혼자 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "aisle",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "(마트·비행기의) 통로",
+    "meaning_en": "A passage between rows of seats or shelves.",
+    "examples": [
+      {
+        "en": "Can I get an <b>aisle</b> seat, please?",
+        "ko": "통로 쪽 좌석으로 주실 수 있나요?"
+      }
+    ],
+    "note": "s는 묵음이라 '아일'. 마트에서 It's in aisle 5(5번 통로에 있어요)처럼 자주 들어요. walk down the aisle은 '결혼하다'."
+  },
+  {
+    "level": "beginner",
+    "expression": "allergic",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "알레르기가 있는",
+    "meaning_en": "Having an allergy to something.",
+    "examples": [
+      {
+        "en": "I'm <b>allergic</b> to peanuts.",
+        "ko": "저 땅콩 알레르기 있어요."
+      }
+    ],
+    "note": "발음은 '얼러직'. 농담으로 I'm allergic to Mondays(월요일 알레르기 있어)처럼도 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "allowance",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "용돈; 허용량",
+    "meaning_en": "Money given regularly to a child; or an amount allowed.",
+    "examples": [
+      {
+        "en": "I got a weekly <b>allowance</b> of ten dollars as a kid.",
+        "ko": "어릴 때 일주일 용돈이 10달러였어."
+      }
+    ],
+    "note": "baggage allowance는 '수하물 허용량'. 영국에서는 용돈을 pocket money라고도 해요."
+  },
+  {
+    "level": "beginner",
+    "expression": "alley",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "골목",
+    "meaning_en": "A narrow street between buildings.",
+    "examples": [
+      {
+        "en": "There's a great little bar down this <b>alley</b>.",
+        "ko": "이 골목 안쪽에 괜찮은 작은 바가 있어."
+      }
+    ],
+    "note": "right up my alley는 '딱 내 취향/전문'이라는 관용 표현."
+  },
+  {
+    "level": "beginner",
+    "expression": "alternative",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "대안, 다른 방법",
+    "meaning_en": "Another option or choice.",
+    "examples": [
+      {
+        "en": "If the train's too expensive, the bus is a good <b>alternative</b>.",
+        "ko": "기차가 너무 비싸면 버스도 괜찮은 대안이야."
+      }
+    ],
+    "note": "형용사로 alternative music(얼터너티브 음악), alternative medicine(대체 의학)처럼도 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "ambulance",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "구급차",
+    "meaning_en": "A vehicle that takes sick or injured people to hospital.",
+    "examples": [
+      {
+        "en": "Somebody call an <b>ambulance</b>!",
+        "ko": "누가 구급차 좀 불러줘요!"
+      }
+    ],
+    "note": "미국에서는 911, 영국은 999로 불러요. 발음은 '앰뷸런스'로 앞에 강세."
+  },
+  {
+    "level": "beginner",
+    "expression": "amused",
+    "type": "단어 · 형용사",
+    "context": "감정",
+    "meaning_ko": "재미있어하는, 즐거워하는",
+    "meaning_en": "Finding something funny or entertaining.",
+    "examples": [
+      {
+        "en": "She didn't look very <b>amused</b> by my joke.",
+        "ko": "그녀는 내 농담이 별로 재밌지 않은 표정이었어."
+      }
+    ],
+    "note": "not amused는 '전혀 안 웃기다, 언짢다'는 뜻으로 자주 씀. amusing은 '재미있는(대상)'."
+  },
+  {
+    "level": "beginner",
+    "expression": "angle",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "각도; 관점",
+    "meaning_en": "The direction you look at something from; a point of view.",
+    "examples": [
+      {
+        "en": "Try taking the photo from a different <b>angle</b>.",
+        "ko": "다른 각도에서 사진 찍어 봐."
+      }
+    ],
+    "note": "What's your angle?은 '꿍꿍이가 뭐야?'라는 구어 표현."
+  },
+  {
+    "level": "beginner",
+    "expression": "ankle",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "발목",
+    "meaning_en": "The joint between your foot and leg.",
+    "examples": [
+      {
+        "en": "I twisted my <b>ankle</b> playing basketball.",
+        "ko": "농구하다가 발목을 삐었어."
+      }
+    ],
+    "note": "발목을 삐다는 twist/sprain my ankle. 손목은 wrist."
+  },
+  {
+    "level": "beginner",
+    "expression": "announce",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "발표하다, 알리다",
+    "meaning_en": "To tell people something officially.",
+    "examples": [
+      {
+        "en": "They <b>announced</b> their engagement on Instagram.",
+        "ko": "그들은 인스타그램에 약혼 소식을 알렸어."
+      }
+    ],
+    "note": "명사 announcement는 '발표, 안내 방송'."
+  },
+  {
+    "level": "beginner",
+    "expression": "annual",
+    "type": "단어 · 형용사",
+    "context": "직장",
+    "meaning_ko": "매년의, 연례의",
+    "meaning_en": "Happening once every year.",
+    "examples": [
+      {
+        "en": "Our <b>annual</b> company trip is next month.",
+        "ko": "연례 회사 워크숍이 다음 달이야."
+      }
+    ],
+    "note": "annual salary(연봉), annual leave(연차 휴가)처럼 직장 영어에 자주 나와요."
+  },
+  {
+    "level": "beginner",
+    "expression": "anxiety",
+    "type": "단어 · 명사",
+    "context": "감정",
+    "meaning_ko": "불안, 걱정",
+    "meaning_en": "A feeling of worry or nervousness.",
+    "examples": [
+      {
+        "en": "I've been dealing with a lot of <b>anxiety</b> lately.",
+        "ko": "요즘 불안감이 심해서 힘들어."
+      }
+    ],
+    "note": "불안 장애를 말할 때도 I have anxiety라고 해요. 형용사 anxious."
+  },
+  {
+    "level": "beginner",
+    "expression": "apparently",
+    "type": "단어 · 부사",
+    "context": "일상 · 대화",
+    "meaning_ko": "듣자 하니, 보아하니",
+    "meaning_en": "According to what you have heard or seen.",
+    "examples": [
+      {
+        "en": "<b>Apparently</b>, they broke up last week.",
+        "ko": "듣자 하니 걔네 지난주에 헤어졌대."
+      }
+    ],
+    "note": "'명백히'가 아니라 '~라더라, ~인가 봐'처럼 전해 들은 말에 가장 많이 써요. 한국인이 자주 오해하는 단어."
+  },
+  {
+    "level": "beginner",
+    "expression": "appetizer",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "전채 요리, 애피타이저",
+    "meaning_en": "A small dish served before the main meal.",
+    "examples": [
+      {
+        "en": "Should we order a couple of <b>appetizers</b> to share?",
+        "ko": "나눠 먹을 애피타이저 몇 개 시킬까?"
+      }
+    ],
+    "note": "영국에서는 starter라고 많이 해요."
+  },
+  {
+    "level": "beginner",
+    "expression": "appliance",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "가전제품",
+    "meaning_en": "A machine used in the home, like a fridge or washer.",
+    "examples": [
+      {
+        "en": "The apartment comes with all new <b>appliances</b>.",
+        "ko": "그 아파트에는 새 가전제품이 다 갖춰져 있어."
+      }
+    ],
+    "note": "집 구할 때 자주 나오는 단어. 전자기기 전반은 electronics, devices."
+  },
+  {
+    "level": "beginner",
+    "expression": "applicant",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "지원자",
+    "meaning_en": "A person who applies for a job or place.",
+    "examples": [
+      {
+        "en": "We had over 200 <b>applicants</b> for one position.",
+        "ko": "한 자리에 지원자가 200명 넘게 왔어."
+      }
+    ],
+    "note": "application(지원서), apply(지원하다)와 세트로."
+  },
+  {
+    "level": "beginner",
+    "expression": "approach",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "다가가다; (문제에) 접근하다",
+    "meaning_en": "To come near; or to deal with something in a certain way.",
+    "examples": [
+      {
+        "en": "A stranger <b>approached</b> me at the station.",
+        "ko": "역에서 낯선 사람이 나한테 다가왔어."
+      }
+    ],
+    "note": "approach to 로 쓰지 않고 approach me처럼 바로 목적어. 명사 approach는 '접근 방식'."
+  },
+  {
+    "level": "beginner",
+    "expression": "approve",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "승인하다; 찬성하다",
+    "meaning_en": "To officially agree to something; to think something is good.",
+    "examples": [
+      {
+        "en": "My manager finally <b>approved</b> my vacation.",
+        "ko": "팀장님이 드디어 내 휴가를 승인해 줬어."
+      }
+    ],
+    "note": "approve of ~는 '~을 좋게 보다'. My parents don't approve of him(부모님이 그 사람 탐탁지 않아 하셔)."
+  },
+  {
+    "level": "beginner",
+    "expression": "approximately",
+    "type": "단어 · 부사",
+    "context": "일상",
+    "meaning_ko": "대략, 약",
+    "meaning_en": "Close to an exact number, but not exact.",
+    "examples": [
+      {
+        "en": "The flight takes <b>approximately</b> two hours.",
+        "ko": "비행시간은 약 두 시간입니다."
+      }
+    ],
+    "note": "about보다 격식 있는 말. 안내 방송·문서에 자주 나와요."
+  },
+  {
+    "level": "beginner",
+    "expression": "argument",
+    "type": "단어 · 명사",
+    "context": "관계",
+    "meaning_ko": "말다툼; 논거",
+    "meaning_en": "An angry disagreement; or a reason given for an opinion.",
+    "examples": [
+      {
+        "en": "We got into an <b>argument</b> about money.",
+        "ko": "우리 돈 문제로 말다툼했어."
+      }
+    ],
+    "note": "get into an argument(말다툼하게 되다)가 흔한 표현. 토론에서는 '주장, 논거'."
+  },
+  {
+    "level": "beginner",
+    "expression": "armpit",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "겨드랑이",
+    "meaning_en": "The hollow under your arm.",
+    "examples": [
+      {
+        "en": "My shirt has sweat stains under the <b>armpits</b>.",
+        "ko": "셔츠 겨드랑이에 땀 자국이 생겼어."
+      }
+    ],
+    "note": "구어로 지저분한 곳을 the armpit of America처럼 비하하기도 해요."
+  },
+  {
+    "level": "beginner",
+    "expression": "arrest",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "체포하다",
+    "meaning_en": "To take someone to the police because they may have committed a crime.",
+    "examples": [
+      {
+        "en": "He was <b>arrested</b> for drunk driving.",
+        "ko": "그는 음주운전으로 체포됐어."
+      }
+    ],
+    "note": "You're under arrest(당신을 체포합니다)는 경찰 드라마 단골. cardiac arrest는 '심정지'."
+  },
+  {
+    "level": "beginner",
+    "expression": "article",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "기사, 글",
+    "meaning_en": "A piece of writing in a newspaper or website.",
+    "examples": [
+      {
+        "en": "Did you read that <b>article</b> I sent you?",
+        "ko": "내가 보낸 기사 읽어봤어?"
+      }
+    ],
+    "note": "문법 용어 '관사'도 article. an article of clothing은 '옷 한 벌'."
+  },
+  {
+    "level": "beginner",
+    "expression": "artificial",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "인공의, 인위적인",
+    "meaning_en": "Made by people, not natural.",
+    "examples": [
+      {
+        "en": "This juice is full of <b>artificial</b> sweeteners.",
+        "ko": "이 주스는 인공 감미료 범벅이야."
+      }
+    ],
+    "note": "artificial intelligence(AI). 사람의 미소가 artificial하면 '꾸민, 가식적인'."
+  },
+  {
+    "level": "beginner",
+    "expression": "assemble",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "조립하다; 모이다",
+    "meaning_en": "To put parts together; or to gather in one place.",
+    "examples": [
+      {
+        "en": "It took us three hours to <b>assemble</b> the bookshelf.",
+        "ko": "책장 조립하는 데 세 시간 걸렸어."
+      }
+    ],
+    "note": "가구 조립 설명서에 assembly required(조립 필요)라고 써 있어요."
+  },
+  {
+    "level": "beginner",
+    "expression": "assignment",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "과제, 임무",
+    "meaning_en": "A task given to someone, especially homework.",
+    "examples": [
+      {
+        "en": "I have three <b>assignments</b> due this week.",
+        "ko": "이번 주에 마감인 과제가 세 개야."
+      }
+    ],
+    "note": "homework보다 큰 '과제, 리포트' 느낌. 직장에서는 '업무, 파견'."
+  },
+  {
+    "level": "beginner",
+    "expression": "assistant",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "비서, 보조원",
+    "meaning_en": "A person who helps someone in their work.",
+    "examples": [
+      {
+        "en": "I'll ask my <b>assistant</b> to send you the details.",
+        "ko": "제 비서한테 자세한 내용 보내드리라고 할게요."
+      }
+    ],
+    "note": "teaching assistant(TA, 조교), shop assistant(점원)처럼 다양하게 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "asthma",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "천식",
+    "meaning_en": "A condition that makes breathing difficult.",
+    "examples": [
+      {
+        "en": "My son has <b>asthma</b>, so he carries an inhaler.",
+        "ko": "우리 아들이 천식이 있어서 흡입기를 갖고 다녀."
+      }
+    ],
+    "note": "th가 거의 묵음이라 '애즈마'처럼 발음해요."
+  },
+  {
+    "level": "beginner",
+    "expression": "athlete",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "운동선수",
+    "meaning_en": "A person who is good at sports.",
+    "examples": [
+      {
+        "en": "She was a college <b>athlete</b> before she got injured.",
+        "ko": "그녀는 부상 전엔 대학 운동선수였어."
+      }
+    ],
+    "note": "발음은 '애쓸릿'(2음절). athletic은 '탄탄한, 운동 잘하는'."
+  },
+  {
+    "level": "beginner",
+    "expression": "atmosphere",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "분위기; 대기",
+    "meaning_en": "The mood of a place.",
+    "examples": [
+      {
+        "en": "I love the cozy <b>atmosphere</b> in this café.",
+        "ko": "이 카페 아늑한 분위기 너무 좋아."
+      }
+    ],
+    "note": "구어로는 vibe도 많이 씀. 과학에서는 '대기'."
+  },
+  {
+    "level": "beginner",
+    "expression": "attach",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "첨부하다, 붙이다",
+    "meaning_en": "To fasten or join something to something else.",
+    "examples": [
+      {
+        "en": "I've <b>attached</b> the file to this email.",
+        "ko": "이 메일에 파일 첨부했습니다."
+      }
+    ],
+    "note": "be attached to ~는 '~에 애착이 있다'. 정이 들었다는 뜻으로도 자주 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "attempt",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "시도",
+    "meaning_en": "An effort to do something difficult.",
+    "examples": [
+      {
+        "en": "I passed the test on my second <b>attempt</b>.",
+        "ko": "두 번째 시도에 시험 붙었어."
+      }
+    ],
+    "note": "동사로도 씀. try보다 조금 격식 있음."
+  },
+  {
+    "level": "beginner",
+    "expression": "attic",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "다락방",
+    "meaning_en": "The space just below the roof of a house.",
+    "examples": [
+      {
+        "en": "All our old toys are in boxes in the <b>attic</b>.",
+        "ko": "옛날 장난감은 다 다락에 상자에 넣어 놨어."
+      }
+    ],
+    "note": "지하실은 basement. 공포 영화의 단골 장소."
+  },
+  {
+    "level": "beginner",
+    "expression": "attract",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "끌어들이다, 마음을 끌다",
+    "meaning_en": "To make people come to or like something.",
+    "examples": [
+      {
+        "en": "The festival <b>attracts</b> thousands of tourists every year.",
+        "ko": "그 축제는 매년 수천 명의 관광객을 끌어모아."
+      }
+    ],
+    "note": "be attracted to someone은 '~에게 끌리다(이성적으로)'."
+  },
+  {
+    "level": "beginner",
+    "expression": "attractive",
+    "type": "단어 · 형용사",
+    "context": "관계",
+    "meaning_ko": "매력적인",
+    "meaning_en": "Pleasant to look at; appealing.",
+    "examples": [
+      {
+        "en": "He's not just <b>attractive</b>, he's really funny too.",
+        "ko": "그 사람 잘생기기만 한 게 아니라 진짜 웃기기도 해."
+      }
+    ],
+    "note": "외모에 쓰면 good-looking보다 살짝 격식 있는 칭찬. attractive offer는 '솔깃한 제안'."
+  },
+  {
+    "level": "beginner",
+    "expression": "audience",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "관객, 청중",
+    "meaning_en": "The people watching or listening to something.",
+    "examples": [
+      {
+        "en": "The <b>audience</b> laughed at every joke.",
+        "ko": "관객들이 농담마다 웃었어."
+      }
+    ],
+    "note": "집합명사라 한 명은 an audience member. 유튜브 '시청자층'도 audience."
+  },
+  {
+    "level": "beginner",
+    "expression": "audition",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "오디션",
+    "meaning_en": "A short performance to show you're suitable for a role.",
+    "examples": [
+      {
+        "en": "I have an <b>audition</b> for the school musical tomorrow.",
+        "ko": "내일 학교 뮤지컬 오디션 있어."
+      }
+    ],
+    "note": "동사로 audition for ~(~ 오디션을 보다)."
+  },
+  {
+    "level": "beginner",
+    "expression": "autograph",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "(유명인의) 사인",
+    "meaning_en": "A famous person's signature.",
+    "examples": [
+      {
+        "en": "Can I get your <b>autograph</b>?",
+        "ko": "사인 좀 해주실 수 있나요?"
+      }
+    ],
+    "note": "연예인 사인은 autograph, 서류에 하는 서명은 signature. sign은 동사."
+  },
+  {
+    "level": "beginner",
+    "expression": "automatic",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "자동의",
+    "meaning_en": "Working by itself without human control.",
+    "examples": [
+      {
+        "en": "The doors are <b>automatic</b>, so just walk up to them.",
+        "ko": "문이 자동이라 그냥 다가가면 돼."
+      }
+    ],
+    "note": "부사 automatically는 '자동으로, 저절로'. 자동 변속 차는 an automatic."
+  },
+  {
+    "level": "beginner",
+    "expression": "award",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "상",
+    "meaning_en": "A prize given for an achievement.",
+    "examples": [
+      {
+        "en": "She won an <b>award</b> for her first novel.",
+        "ko": "그녀는 첫 소설로 상을 받았어."
+      }
+    ],
+    "note": "award-winning(수상 경력이 있는)도 자주 씀. reward는 '보상'."
+  }
+]

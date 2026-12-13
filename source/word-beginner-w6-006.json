@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "potluck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "각자 음식을 가져오는 파티",
+  "meaning_en": "A party where each guest brings a dish to share.",
+  "examples": [
+   {
+    "en": "We're having a <b>potluck</b> this Saturday. Bring a dish!",
+    "ko": "이번 토요일에 음식 하나씩 가져오는 파티 해. 하나 챙겨 와!"
+   }
+  ],
+  "note": "미국 교회·회사·동네 모임에서 흔한 문화예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pronounce",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "발음하다",
+  "meaning_en": "To say a word in a particular way.",
+  "examples": [
+   {
+    "en": "How do you <b>pronounce</b> your last name?",
+    "ko": "성을 어떻게 발음해요?"
+   }
+  ],
+  "note": "명사는 pronunciation인데 철자가 pronounciation이 아니라는 점이 함정이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "propose",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "청혼하다; 제안하다",
+  "meaning_en": "To ask someone to marry you; or to suggest a plan.",
+  "examples": [
+   {
+    "en": "He <b>proposed</b> to her on the beach.",
+    "ko": "그는 해변에서 그녀에게 청혼했어."
+   }
+  ],
+  "note": "propose to someone(~에게 청혼하다). 명사는 proposal(청혼, 제안서)."
+ },
+ {
+  "level": "beginner",
+  "expression": "protein",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단백질",
+  "meaning_en": "A nutrient found in meat, eggs, and beans that builds muscle.",
+  "examples": [
+   {
+    "en": "I'm trying to eat more <b>protein</b>.",
+    "ko": "단백질을 더 먹으려고 노력 중이야."
+   }
+  ],
+  "note": "protein shake(단백질 셰이크), protein bar처럼 헬스 얘기에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pub",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "술집, 펍",
+  "meaning_en": "A bar, especially in the UK, that serves drinks and food.",
+  "examples": [
+   {
+    "en": "Let's meet at the <b>pub</b> after work.",
+    "ko": "퇴근하고 펍에서 보자."
+   }
+  ],
+  "note": "public house의 줄임말이에요. 영국에선 동네 사랑방 같은 곳이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "publish",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "출판하다, 게시하다",
+  "meaning_en": "To make a book, article, or post available to the public.",
+  "examples": [
+   {
+    "en": "Her first novel was <b>published</b> last year.",
+    "ko": "그녀의 첫 소설이 작년에 출간됐어."
+   }
+  ],
+  "note": "블로그 글을 '발행하다'라고 할 때도 publish를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pump",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(펌프로) 넣다, 퍼내다",
+  "meaning_en": "To move air or liquid using a pump.",
+  "examples": [
+   {
+    "en": "I need to <b>pump</b> some air into my bike tires.",
+    "ko": "자전거 타이어에 바람 좀 넣어야 해."
+   }
+  ],
+  "note": "pumped는 구어로 '신난, 들뜬'이라는 뜻이에요: I'm so pumped for the concert!"
+ },
+ {
+  "level": "beginner",
+  "expression": "punctual",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "시간을 잘 지키는",
+  "meaning_en": "Arriving or doing things exactly on time.",
+  "examples": [
+   {
+    "en": "She's always <b>punctual</b>, so something must be wrong.",
+    "ko": "걔는 항상 시간 딱 맞춰 오는데, 무슨 일 있나 봐."
+   }
+  ],
+  "note": "on time과 같은 뜻의 형용사예요. 명사 punctuality(시간 엄수)."
+ },
+ {
+  "level": "beginner",
+  "expression": "pupil",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "학생; 눈동자",
+  "meaning_en": "A student, especially a young one; also the black center of the eye.",
+  "examples": [
+   {
+    "en": "Her <b>pupils</b> got bigger in the dark room.",
+    "ko": "어두운 방에서 그녀의 동공이 커졌어."
+   }
+  ],
+  "note": "학생이라는 뜻은 영국에서 주로 쓰고, 미국은 student를 더 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pursue",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "추구하다, 뒤쫓다",
+  "meaning_en": "To try to achieve something over a long time; to chase.",
+  "examples": [
+   {
+    "en": "She left her job to <b>pursue</b> her dream of acting.",
+    "ko": "그녀는 배우의 꿈을 좇으려고 회사를 그만뒀어."
+   }
+  ],
+  "note": "pursue a career/dream/degree가 단골 조합이에요. 명사 pursuit."
+ },
+ {
+  "level": "beginner",
+  "expression": "passion",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "열정",
+  "meaning_en": "A very strong feeling of liking or enthusiasm.",
+  "examples": [
+   {
+    "en": "Cooking is my real <b>passion</b>.",
+    "ko": "요리가 진짜 내 열정을 쏟는 일이야."
+   }
+  ],
+  "note": "형용사 passionate(열정적인). follow your passion(좋아하는 일을 하라)."
+ },
+ {
+  "level": "beginner",
+  "expression": "passionate",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "열정적인",
+  "meaning_en": "Having very strong feelings about something.",
+  "examples": [
+   {
+    "en": "He's really <b>passionate</b> about climate issues.",
+    "ko": "그는 기후 문제에 정말 열정적이야."
+   }
+  ],
+  "note": "passionate about + 대상. 연인 사이의 '뜨거운' 관계에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pat",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "토닥이다, 가볍게 두드리다",
+  "meaning_en": "To touch gently with a flat hand.",
+  "examples": [
+   {
+    "en": "He <b>patted</b> me on the back and said, \"Good job.\"",
+    "ko": "그가 내 등을 토닥이며 '잘했어'라고 했어."
+   }
+  ],
+  "note": "pat yourself on the back은 '스스로를 칭찬하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "patch",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부분, 조각; 패치",
+  "meaning_en": "A small area of something; or a piece of material covering a hole.",
+  "examples": [
+   {
+    "en": "We're going through a rough <b>patch</b>.",
+    "ko": "우리 요즘 힘든 시기를 지나고 있어."
+   }
+  ],
+  "note": "a rough patch는 '힘든 시기'로 연인·부부 관계에서 자주 써요. 소프트웨어 '업데이트 패치'도 patch."
+ },
+ {
+  "level": "beginner",
+  "expression": "pattern",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무늬; 패턴, 경향",
+  "meaning_en": "A design; or a regular way something happens.",
+  "examples": [
+   {
+    "en": "I'm starting to see a <b>pattern</b> in his excuses.",
+    "ko": "걔 핑계에서 일정한 패턴이 보이기 시작해."
+   }
+  ],
+  "note": "옷의 '무늬'에도 씁니다: a floral pattern(꽃무늬)."
+ },
+ {
+  "level": "beginner",
+  "expression": "pavement",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인도; 포장도로",
+  "meaning_en": "The paved path for walking (UK) or the road surface (US).",
+  "examples": [
+   {
+    "en": "Walk on the <b>pavement</b>, not in the road.",
+    "ko": "차도 말고 인도로 걸어."
+   }
+  ],
+  "note": "영국에선 '인도', 미국에선 인도를 sidewalk라고 하고 pavement는 '포장된 노면'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "또래, 동료",
+  "meaning_en": "A person of the same age or position.",
+  "examples": [
+   {
+    "en": "Teenagers care a lot about what their <b>peers</b> think.",
+    "ko": "십대들은 또래가 어떻게 생각하는지 엄청 신경 써."
+   }
+  ],
+  "note": "peer pressure는 '또래 압력'. 동사 peer는 '자세히 들여다보다'라는 다른 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "permit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "허가증",
+  "meaning_en": "An official document that allows you to do something.",
+  "examples": [
+   {
+    "en": "You need a <b>permit</b> to park here.",
+    "ko": "여기 주차하려면 허가증이 필요해."
+   }
+  ],
+  "note": "work permit(취업 허가증). 동사 permit은 '허락하다'로 강세가 뒤에 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pharmacist",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "약사",
+  "meaning_en": "A person whose job is to prepare and sell medicine.",
+  "examples": [
+   {
+    "en": "Ask the <b>pharmacist</b> if it's safe to take both.",
+    "ko": "둘 다 먹어도 괜찮은지 약사한테 물어봐."
+   }
+  ],
+  "note": "약국은 pharmacy. 미국에서는 chemist라는 말은 '화학자'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pierce",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "뚫다",
+  "meaning_en": "To make a hole through something.",
+  "examples": [
+   {
+    "en": "I got my ears <b>pierced</b> when I was ten.",
+    "ko": "열 살 때 귀를 뚫었어."
+   }
+  ],
+  "note": "get ~ pierced(~를 뚫다). 명사 piercing(피어싱). 비명이 '귀를 찢는' 것도 piercing scream."
+ },
+ {
+  "level": "beginner",
+  "expression": "pigeon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비둘기",
+  "meaning_en": "A gray bird common in cities.",
+  "examples": [
+   {
+    "en": "Don't feed the <b>pigeons</b>.",
+    "ko": "비둘기한테 먹이 주지 마세요."
+   }
+  ],
+  "note": "흰 비둘기(평화의 상징)는 dove라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pirate",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해적; 불법 복제자",
+  "meaning_en": "A person who attacks ships; or someone who copies things illegally.",
+  "examples": [
+   {
+    "en": "He was arrested for selling <b>pirated</b> movies.",
+    "ko": "그는 불법 복제 영화를 팔다가 체포됐어."
+   }
+  ],
+  "note": "pirated copy는 '해적판, 불법 복제본'. 동사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "platform",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "승강장; (온라인) 플랫폼",
+  "meaning_en": "The area where you get on a train; or a website or service.",
+  "examples": [
+   {
+    "en": "The train leaves from <b>platform</b> 3.",
+    "ko": "기차는 3번 승강장에서 출발해."
+   }
+  ],
+  "note": "SNS·앱 같은 서비스를 말하는 '플랫폼'도 같은 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "playful",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "장난기 많은, 놀기 좋아하는",
+  "meaning_en": "Full of fun and liking to joke.",
+  "examples": [
+   {
+    "en": "Our puppy is very <b>playful</b>.",
+    "ko": "우리 강아지는 장난기가 엄청 많아."
+   }
+  ],
+  "note": "사람에게 쓰면 '장난스러운, 애교 있는' 긍정적 뉘앙스예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pleased",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "기쁜, 만족한",
+  "meaning_en": "Happy or satisfied.",
+  "examples": [
+   {
+    "en": "I'm really <b>pleased</b> with how it turned out.",
+    "ko": "결과가 이렇게 나와서 정말 만족스러워."
+   }
+  ],
+  "note": "Pleased to meet you(만나서 반가워요). be pleased with(~에 만족하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "plot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "줄거리; 음모",
+  "meaning_en": "The story of a book or movie; or a secret plan.",
+  "examples": [
+   {
+    "en": "The <b>plot</b> was so confusing.",
+    "ko": "줄거리가 너무 헷갈렸어."
+   }
+  ],
+  "note": "plot twist는 '반전'. 동사로 plot(음모를 꾸미다)도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "poison",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "독, 독약",
+  "meaning_en": "A substance that can kill or harm you if you eat or drink it.",
+  "examples": [
+   {
+    "en": "Keep the <b>poison</b> away from the kids.",
+    "ko": "독극물은 애들 손에 안 닿게 둬."
+   }
+  ],
+  "note": "형용사 poisonous(독이 있는). food poisoning은 '식중독'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "policy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "정책, 방침",
+  "meaning_en": "A set of rules or plans an organization follows.",
+  "examples": [
+   {
+    "en": "What's your return <b>policy</b>?",
+    "ko": "환불 규정이 어떻게 돼요?"
+   }
+  ],
+  "note": "보험 '증서'도 insurance policy. 정치 '정책'도 같은 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "position",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "자리, 직책; 위치",
+  "meaning_en": "A job; or the place where someone or something is.",
+  "examples": [
+   {
+    "en": "I'm applying for a <b>position</b> in marketing.",
+    "ko": "마케팅 쪽 자리에 지원하고 있어."
+   }
+  ],
+  "note": "in a position to ~는 '~할 처지/입장이다'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "postcard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "엽서",
+  "meaning_en": "A card you send by mail without an envelope.",
+  "examples": [
+   {
+    "en": "I sent my grandma a <b>postcard</b> from Paris.",
+    "ko": "파리에서 할머니께 엽서를 보냈어."
+   }
+  ],
+  "note": "여행지에서 보내는 그림엽서를 주로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "posture",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자세",
+  "meaning_en": "The way you hold your body when sitting or standing.",
+  "examples": [
+   {
+    "en": "Sit up straight. Your <b>posture</b> is terrible.",
+    "ko": "똑바로 앉아. 자세 진짜 안 좋다."
+   }
+  ],
+  "note": "bad posture(나쁜 자세)가 자주 같이 쓰여요. '태도, 입장'이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pouch",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "파우치, 작은 주머니",
+  "meaning_en": "A small soft bag.",
+  "examples": [
+   {
+    "en": "I keep my makeup in a little <b>pouch</b>.",
+    "ko": "화장품은 작은 파우치에 넣고 다녀."
+   }
+  ],
+  "note": "캥거루의 '주머니'도 pouch라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "powder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가루, 분말",
+  "meaning_en": "A dry substance made of very small pieces.",
+  "examples": [
+   {
+    "en": "Add a spoonful of baking <b>powder</b>.",
+    "ko": "베이킹파우더 한 숟가락 넣어."
+   }
+  ],
+  "note": "powder room은 '(손님용) 화장실'이라는 완곡한 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "predict",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "예측하다",
+  "meaning_en": "To say what will happen in the future.",
+  "examples": [
+   {
+    "en": "Nobody could have <b>predicted</b> this.",
+    "ko": "이건 아무도 예상 못 했을 거야."
+   }
+  ],
+  "note": "명사 prediction. 형용사 predictable은 '뻔한, 예측 가능한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "presence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "존재, 있음; 존재감",
+  "meaning_en": "The fact of being in a place; or a strong personal quality.",
+  "examples": [
+   {
+    "en": "She has a strong stage <b>presence</b>.",
+    "ko": "그녀는 무대 장악력이 대단해."
+   }
+  ],
+  "note": "in the presence of(~가 있는 자리에서). presents(선물들)와 발음이 거의 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "presentation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "발표, 프레젠테이션",
+  "meaning_en": "A talk where you show information to a group.",
+  "examples": [
+   {
+    "en": "I'm so nervous about my <b>presentation</b> tomorrow.",
+    "ko": "내일 발표 때문에 너무 긴장돼."
+   }
+  ],
+  "note": "give/make a presentation(발표하다). 한국어처럼 'PT'라고 줄이지 않아요(PT는 운동 개인 지도)."
+ },
+ {
+  "level": "beginner",
+  "expression": "press",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "누르다",
+  "meaning_en": "To push something firmly.",
+  "examples": [
+   {
+    "en": "<b>Press</b> the button to start.",
+    "ko": "버튼을 눌러서 시작하세요."
+   }
+  ],
+  "note": "명사 the press는 '언론'. press charges는 '고소하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "pressure",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "압박, 스트레스",
+  "meaning_en": "The feeling of being pushed to do something; stress.",
+  "examples": [
+   {
+    "en": "I'm under a lot of <b>pressure</b> at work.",
+    "ko": "회사에서 압박을 엄청 받고 있어."
+   }
+  ],
+  "note": "under pressure(압박을 받는), peer pressure(또래 압력). blood pressure는 '혈압'."
+ },
+ {
+  "level": "beginner",
+  "expression": "prayer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기도",
+  "meaning_en": "Words said to God.",
+  "examples": [
+   {
+    "en": "Our <b>prayers</b> are with the victims.",
+    "ko": "희생자들을 위해 기도합니다."
+   }
+  ],
+  "note": "뉴스나 SNS 애도 메시지에 자주 나와요. 동사 pray."
+ },
+ {
+  "level": "beginner",
+  "expression": "primary",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "주된, 주요한; 초등의",
+  "meaning_en": "Main or most important; also for young children's school.",
+  "examples": [
+   {
+    "en": "Safety is our <b>primary</b> concern.",
+    "ko": "안전이 저희의 최우선 관심사입니다."
+   }
+  ],
+  "note": "primary school(초등학교, 영국). 미국 정치에서 명사 primary는 '예비 선거'."
+ },
+ {
+  "level": "beginner",
+  "expression": "principal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "교장",
+  "meaning_en": "The head of a school.",
+  "examples": [
+   {
+    "en": "I got sent to the <b>principal</b>'s office.",
+    "ko": "교장실에 불려 갔어."
+   }
+  ],
+  "note": "형용사로는 '주요한'. principle(원칙)과 발음이 같아 헷갈리기 쉬워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "prisoner",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "죄수, 포로",
+  "meaning_en": "A person kept in prison.",
+  "examples": [
+   {
+    "en": "The <b>prisoner</b> escaped last night.",
+    "ko": "그 죄수가 어젯밤 탈옥했어."
+   }
+  ],
+  "note": "prison은 '교도소'. 감옥은 jail이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "priority",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "우선순위, 우선 사항",
+  "meaning_en": "Something more important than other things.",
+  "examples": [
+   {
+    "en": "My health is my top <b>priority</b> right now.",
+    "ko": "지금은 건강이 최우선이야."
+   }
+  ],
+  "note": "top priority(최우선 순위). 동사 prioritize(우선순위를 정하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "process",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "과정, 절차",
+  "meaning_en": "A series of steps to get a result.",
+  "examples": [
+   {
+    "en": "The application <b>process</b> takes about a month.",
+    "ko": "지원 절차는 한 달 정도 걸려."
+   }
+  ],
+  "note": "동사 process(처리하다): process your order(주문을 처리하다). 감정을 '정리하다'에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "product",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "제품, 상품",
+  "meaning_en": "Something that is made to be sold.",
+  "examples": [
+   {
+    "en": "We're launching a new <b>product</b> next month.",
+    "ko": "다음 달에 신제품 출시해요."
+   }
+  ],
+  "note": "'결과물'이라는 뜻도 있어요: the product of hard work(노력의 결실)."
+ },
+ {
+  "level": "beginner",
+  "expression": "profit",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이익, 수익",
+  "meaning_en": "Money you make after paying costs.",
+  "examples": [
+   {
+    "en": "The company made a huge <b>profit</b> this year.",
+    "ko": "그 회사는 올해 엄청난 수익을 냈어."
+   }
+  ],
+  "note": "반대는 loss(손실). nonprofit은 '비영리 단체'."
+ },
+ {
+  "level": "beginner",
+  "expression": "prom",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "프롬, 졸업 무도회",
+  "meaning_en": "A formal dance for high school students in the US.",
+  "examples": [
+   {
+    "en": "Who are you taking to <b>prom</b>?",
+    "ko": "프롬에 누구랑 갈 거야?"
+   }
+  ],
+  "note": "미국 하이틴 영화 단골 행사예요. prom queen/king은 프롬 퀸/킹."
+ },
+ {
+  "level": "beginner",
+  "expression": "protest",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시위, 항의",
+  "meaning_en": "A public show of strong disagreement.",
+  "examples": [
+   {
+    "en": "Thousands of people joined the <b>protest</b>.",
+    "ko": "수천 명이 시위에 참여했어."
+   }
+  ],
+  "note": "동사 protest(항의하다)는 강세가 뒤로 가요. protester는 '시위자'."
+ },
+ {
+  "level": "beginner",
+  "expression": "psychology",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "심리학; 심리",
+  "meaning_en": "The study of the mind and behavior.",
+  "examples": [
+   {
+    "en": "I majored in <b>psychology</b> in college.",
+    "ko": "대학에서 심리학 전공했어."
+   }
+  ],
+  "note": "p는 묵음이라 '사이칼러지'로 발음해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pudding",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "푸딩; (영국) 디저트",
+  "meaning_en": "A soft sweet dessert; in the UK, any dessert.",
+  "examples": [
+   {
+    "en": "What's for <b>pudding</b>?",
+    "ko": "후식은 뭐야?"
+   }
+  ],
+  "note": "영국에선 디저트 전체를 pudding이라고 부르기도 해요."
+ }
+]

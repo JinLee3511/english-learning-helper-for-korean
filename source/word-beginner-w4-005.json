@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "flag",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "깃발, 국기",
+  "meaning_en": "A piece of cloth with a design that represents a country or group.",
+  "examples": [
+   {
+    "en": "They waved the <b>flag</b> as the team scored.",
+    "ko": "팀이 골을 넣자 그들은 깃발을 흔들었어."
+   }
+  ],
+  "note": "red flag는 '위험 신호', 연애에서 '이 사람 피해야 할 징조'라는 뜻으로 정말 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flash",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "섬광; 카메라 플래시",
+  "meaning_en": "A sudden bright light.",
+  "examples": [
+   {
+    "en": "Turn off the <b>flash</b>, it's a museum.",
+    "ko": "플래시 꺼, 여기 박물관이야."
+   }
+  ],
+  "note": "in a flash(순식간에). 동사 flash는 '번쩍이다, (신분증 등을) 휙 보여주다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "float",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(물에) 뜨다, 떠다니다",
+  "meaning_en": "To stay on the surface of water or move gently in the air.",
+  "examples": [
+   {
+    "en": "We just <b>floated</b> in the pool all afternoon.",
+    "ko": "우리 오후 내내 수영장에 그냥 둥둥 떠 있었어."
+   }
+  ],
+  "note": "반대는 sink. 아이디어를 '슬쩍 꺼내 보다'(float an idea)라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "false",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "틀린, 거짓의",
+  "meaning_en": "Not true or correct.",
+  "examples": [
+   {
+    "en": "That rumor is completely <b>false</b>.",
+    "ko": "그 소문은 완전히 거짓이야."
+   }
+  ],
+  "note": "true or false(OX 문제), false alarm(허위 경보, 괜한 소동)."
+ },
+ {
+  "level": "beginner",
+  "expression": "file",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "(서류를) 제출하다, 정리하다",
+  "meaning_en": "To officially submit a document, or to store papers in order.",
+  "examples": [
+   {
+    "en": "She <b>filed</b> a complaint with the manager.",
+    "ko": "그녀는 매니저에게 정식으로 항의를 넣었어."
+   }
+  ],
+  "note": "file a complaint/lawsuit/report가 뉴스 단골. 명사로는 '파일, 서류철'."
+ },
+ {
+  "level": "beginner",
+  "expression": "finally",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "드디어, 마침내",
+  "meaning_en": "After a long time; at last.",
+  "examples": [
+   {
+    "en": "We <b>finally</b> found a parking spot!",
+    "ko": "드디어 주차 자리 찾았다!"
+   }
+  ],
+  "note": "오래 기다린 끝에 하는 말. 나열의 '마지막으로'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "financial",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "재정의, 금융의",
+  "meaning_en": "Relating to money.",
+  "examples": [
+   {
+    "en": "They're having <b>financial</b> problems.",
+    "ko": "그 집 요즘 경제적으로 어려워."
+   }
+  ],
+  "note": "financial crisis(금융 위기), financial advisor(재무 설계사)."
+ },
+ {
+  "level": "beginner",
+  "expression": "firefighter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소방관",
+  "meaning_en": "A person whose job is to put out fires.",
+  "examples": [
+   {
+    "en": "The <b>firefighters</b> arrived within minutes.",
+    "ko": "소방관들이 몇 분 만에 도착했어."
+   }
+  ],
+  "note": "요즘은 fireman 대신 성별 중립적인 firefighter를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "follower",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "팔로워, 추종자",
+  "meaning_en": "A person who follows someone on social media or supports them.",
+  "examples": [
+   {
+    "en": "She has over a million <b>followers</b>.",
+    "ko": "그녀는 팔로워가 백만 명이 넘어."
+   }
+  ],
+  "note": "원래는 '추종자, 신도'. leader의 반대말로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "footprint",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발자국; (환경) 흔적",
+  "meaning_en": "A mark left by a foot; the effect something has on the environment.",
+  "examples": [
+   {
+    "en": "We saw bear <b>footprints</b> in the snow.",
+    "ko": "눈 위에서 곰 발자국을 봤어."
+   }
+  ],
+  "note": "carbon footprint(탄소 발자국)는 뉴스 단골 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "force",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "억지로 ~하게 하다",
+  "meaning_en": "To make someone do something they don't want to do.",
+  "examples": [
+   {
+    "en": "Nobody <b>forced</b> you to come.",
+    "ko": "아무도 너한테 오라고 강요 안 했어."
+   }
+  ],
+  "note": "be forced to(어쩔 수 없이 ~하다). 명사로 '힘, 무력', air force(공군)."
+ },
+ {
+  "level": "beginner",
+  "expression": "form",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(서류) 양식, 서식",
+  "meaning_en": "A document with spaces to fill in.",
+  "examples": [
+   {
+    "en": "Please fill out this <b>form</b>.",
+    "ko": "이 양식 좀 작성해 주세요."
+   }
+  ],
+  "note": "fill out/in a form이 필수 조합. '형태'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "frank",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "솔직한",
+  "meaning_en": "Honest and direct.",
+  "examples": [
+   {
+    "en": "Can I be <b>frank</b> with you?",
+    "ko": "솔직하게 말해도 될까?"
+   }
+  ],
+  "note": "부사 frankly. 불편한 말을 하기 전 쿠션어로 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "freezer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "냉동실, 냉동고",
+  "meaning_en": "A machine that keeps food frozen.",
+  "examples": [
+   {
+    "en": "There's ice cream in the <b>freezer</b>.",
+    "ko": "냉동실에 아이스크림 있어."
+   }
+  ],
+  "note": "냉장고는 fridge, 냉동실은 freezer."
+ },
+ {
+  "level": "beginner",
+  "expression": "frozen",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "냉동된, 꽁꽁 언",
+  "meaning_en": "Turned into ice; kept very cold.",
+  "examples": [
+   {
+    "en": "We had <b>frozen</b> pizza for dinner.",
+    "ko": "저녁으로 냉동 피자 먹었어."
+   }
+  ],
+  "note": "freeze의 과거분사. 몸이 '얼어붙은'(frozen with fear)에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fulfill",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(꿈·약속을) 이루다, 지키다",
+  "meaning_en": "To make something happen or keep a promise.",
+  "examples": [
+   {
+    "en": "She finally <b>fulfilled</b> her dream of opening a bakery.",
+    "ko": "그녀는 마침내 빵집을 차리겠다는 꿈을 이뤘어."
+   }
+  ],
+  "note": "fulfill a promise/dream/requirement. 형용사 fulfilling은 '보람 있는'. 영국식 fulfil."
+ },
+ {
+  "level": "beginner",
+  "expression": "fundraiser",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모금 행사",
+  "meaning_en": "An event to collect money for a cause.",
+  "examples": [
+   {
+    "en": "The school is holding a <b>fundraiser</b> for the library.",
+    "ko": "학교에서 도서관 기금 모금 행사를 열어."
+   }
+  ],
+  "note": "명사 fundraising(모금 활동). 미국 학교·교회 문화에서 정말 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fussy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "까다로운, 유난스러운",
+  "meaning_en": "Hard to please, especially about small details.",
+  "examples": [
+   {
+    "en": "My son is a <b>fussy</b> eater.",
+    "ko": "우리 아들은 입이 짧고 편식이 심해."
+   }
+  ],
+  "note": "picky와 비슷. fussy eater는 '편식쟁이'."
+ },
+ {
+  "level": "beginner",
+  "expression": "fairy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "요정",
+  "meaning_en": "A tiny magical creature with wings.",
+  "examples": [
+   {
+    "en": "My daughter wants to be a <b>fairy</b> for Halloween.",
+    "ko": "딸이 핼러윈에 요정 분장을 하고 싶대."
+   }
+  ],
+  "note": "fairy tale(동화), tooth fairy(이빨 요정)도 문화적으로 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "faithful",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "충실한, 변함없는",
+  "meaning_en": "Loyal; staying with someone and not cheating.",
+  "examples": [
+   {
+    "en": "He's been <b>faithful</b> to his wife for 40 years.",
+    "ko": "그는 40년 동안 아내에게 한결같았어."
+   }
+  ],
+  "note": "연인 사이에선 '바람 피우지 않는'. 반대 unfaithful(바람 피운)."
+ },
+ {
+  "level": "beginner",
+  "expression": "farewell",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "작별, 송별",
+  "meaning_en": "The act of saying goodbye.",
+  "examples": [
+   {
+    "en": "We're throwing him a <b>farewell</b> party.",
+    "ko": "우리 그 사람 송별회 열어 줄 거야."
+   }
+  ],
+  "note": "goodbye보다 격식 있어요. farewell speech(고별 연설)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fashionable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "유행하는, 세련된",
+  "meaning_en": "Popular at a particular time; stylish.",
+  "examples": [
+   {
+    "en": "That neighborhood has become very <b>fashionable</b>.",
+    "ko": "그 동네 요즘 엄청 핫해졌어."
+   }
+  ],
+  "note": "trendy와 비슷. 반대 old-fashioned(구식의)."
+ },
+ {
+  "level": "beginner",
+  "expression": "feather",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "깃털",
+  "meaning_en": "One of the light, soft parts covering a bird.",
+  "examples": [
+   {
+    "en": "This pillow is filled with <b>feathers</b>.",
+    "ko": "이 베개는 깃털로 채워져 있어."
+   }
+  ],
+  "note": "as light as a feather(깃털처럼 가벼운)."
+ },
+ {
+  "level": "beginner",
+  "expression": "filling",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(음식의) 소; (치아) 때운 것",
+  "meaning_en": "Food inside a pie or sandwich; material put in a tooth.",
+  "examples": [
+   {
+    "en": "I had to get a <b>filling</b> at the dentist.",
+    "ko": "치과에서 이 하나 때웠어."
+   }
+  ],
+  "note": "형용사 filling은 '배부르게 하는'(This soup is very filling)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fixed",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "고정된, 정해진",
+  "meaning_en": "Not changing; set.",
+  "examples": [
+   {
+    "en": "We're on a <b>fixed</b> income.",
+    "ko": "우리는 수입이 고정돼 있어."
+   }
+  ],
+  "note": "fixed price(정가). Is it fixed?는 '고쳐졌어?'로도 들리니 문맥을 보세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flame",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "불꽃, 불길",
+  "meaning_en": "The bright burning gas from a fire.",
+  "examples": [
+   {
+    "en": "Blow out the <b>flames</b> before you go to bed.",
+    "ko": "자기 전에 촛불 꺼."
+   }
+  ],
+  "note": "in flames(불길에 휩싸인). old flame은 '옛 애인'."
+ },
+ {
+  "level": "beginner",
+  "expression": "floss",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "치실질하다",
+  "meaning_en": "To clean between your teeth with thread.",
+  "examples": [
+   {
+    "en": "Do you <b>floss</b> every day?",
+    "ko": "매일 치실해?"
+   }
+  ],
+  "note": "명사로 dental floss(치실). 치과에서 꼭 듣는 질문."
+ },
+ {
+  "level": "beginner",
+  "expression": "foam",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "거품",
+  "meaning_en": "A mass of tiny bubbles.",
+  "examples": [
+   {
+    "en": "I love the <b>foam</b> on top of a cappuccino.",
+    "ko": "카푸치노 위 거품이 너무 좋아."
+   }
+  ],
+  "note": "비누 거품은 lather나 suds, 맥주 거품은 head라고도 해요. memory foam(메모리폼)."
+ },
+ {
+  "level": "beginner",
+  "expression": "folder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폴더, 서류철",
+  "meaning_en": "A cover for holding papers, or a group of files on a computer.",
+  "examples": [
+   {
+    "en": "Save it in the shared <b>folder</b>.",
+    "ko": "공유 폴더에 저장해."
+   }
+  ],
+  "note": "컴퓨터 폴더와 종이 서류철 모두 folder."
+ },
+ {
+  "level": "beginner",
+  "expression": "foolish",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "어리석은, 바보 같은",
+  "meaning_en": "Silly; not sensible.",
+  "examples": [
+   {
+    "en": "It was <b>foolish</b> of me to trust him.",
+    "ko": "그 사람을 믿은 내가 어리석었지."
+   }
+  ],
+  "note": "stupid보다 덜 공격적이에요. feel foolish(바보가 된 기분)."
+ },
+ {
+  "level": "beginner",
+  "expression": "furnished",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "가구가 딸린",
+  "meaning_en": "Having furniture (of an apartment or room).",
+  "examples": [
+   {
+    "en": "I'm looking for a <b>furnished</b> apartment near work.",
+    "ko": "회사 근처 가구 딸린 아파트를 찾고 있어."
+   }
+  ],
+  "note": "반대 unfurnished. 집 구할 때 꼭 확인하는 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "fuzzy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "보송보송한; 흐릿한",
+  "meaning_en": "Covered with soft hair; not clear.",
+  "examples": [
+   {
+    "en": "The photo came out <b>fuzzy</b>.",
+    "ko": "사진이 흐릿하게 나왔어."
+   }
+  ],
+  "note": "warm and fuzzy는 '마음이 따뜻하고 몽글몽글한'. 기억이 흐릿할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flea",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벼룩",
+  "meaning_en": "A tiny jumping insect that bites animals.",
+  "examples": [
+   {
+    "en": "Our dog brought home <b>fleas</b>.",
+    "ko": "우리 개가 벼룩을 옮겨 왔어."
+   }
+  ],
+  "note": "flea market(벼룩시장)으로 가장 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fiber",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "섬유질; 섬유",
+  "meaning_en": "Parts of plants that help digestion; a thread.",
+  "examples": [
+   {
+    "en": "Eat more vegetables, you need <b>fiber</b>.",
+    "ko": "채소 좀 더 먹어, 너 섬유질 필요해."
+   }
+  ],
+  "note": "fiber optic(광섬유). 영국식 철자 fibre."
+ },
+ {
+  "level": "beginner",
+  "expression": "fortnight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "2주(일)",
+  "meaning_en": "Two weeks (mostly British).",
+  "examples": [
+   {
+    "en": "I'm going on holiday for a <b>fortnight</b>.",
+    "ko": "2주 동안 휴가 가."
+   }
+  ],
+  "note": "fourteen nights에서 나온 말. 미국에선 잘 안 쓰고 two weeks라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fearless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "겁 없는, 대담한",
+  "meaning_en": "Not afraid of anything.",
+  "examples": [
+   {
+    "en": "She's <b>fearless</b> on a skateboard.",
+    "ko": "그녀는 스케이트보드 탈 때 겁이 없어."
+   }
+  ],
+  "note": "칭찬의 뉘앙스. brave와 비슷하지만 '두려움 자체가 없는' 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "festive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "축제 분위기의",
+  "meaning_en": "Happy and suitable for a celebration.",
+  "examples": [
+   {
+    "en": "The streets look so <b>festive</b> in December.",
+    "ko": "12월엔 거리가 축제 분위기야."
+   }
+  ],
+  "note": "특히 크리스마스 시즌을 festive season이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fine",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "괜찮은, 좋은",
+  "meaning_en": "Okay; acceptable; well.",
+  "examples": [
+   {
+    "en": "\"Is pizza okay?\" \"Yeah, that's <b>fine</b>.\"",
+    "ko": "\"피자 괜찮아?\" \"응, 괜찮아.\""
+   }
+  ],
+  "note": "말투에 따라 '됐어, 맘대로 해'처럼 시큰둥하게 들릴 수 있어요. 명사 fine은 '벌금'."
+ },
+ {
+  "level": "beginner",
+  "expression": "flyer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전단지",
+  "meaning_en": "A small printed notice handed out to advertise something.",
+  "examples": [
+   {
+    "en": "Someone left a pizza <b>flyer</b> under the door.",
+    "ko": "누가 문 밑에 피자 전단지 끼워 놨어."
+   }
+  ],
+  "note": "flier로도 써요. frequent flyer는 '비행기 자주 타는 사람'."
+ },
+ {
+  "level": "beginner",
+  "expression": "freshman",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(고교·대학) 1학년, 신입생",
+  "meaning_en": "A student in the first year of high school or college.",
+  "examples": [
+   {
+    "en": "I met my best friend in <b>freshman</b> year.",
+    "ko": "1학년 때 제일 친한 친구를 만났어."
+   }
+  ],
+  "note": "미국식. 2학년 sophomore, 3학년 junior, 4학년 senior."
+ },
+ {
+  "level": "beginner",
+  "expression": "fragrance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "향기, 향수",
+  "meaning_en": "A pleasant smell; perfume.",
+  "examples": [
+   {
+    "en": "I love the <b>fragrance</b> of this candle.",
+    "ko": "이 초 향이 너무 좋아."
+   }
+  ],
+  "note": "perfume보다 고급스럽거나 포괄적인 말. fragrance-free(무향)."
+ },
+ {
+  "level": "beginner",
+  "expression": "facial",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "얼굴 마사지, 피부 관리",
+  "meaning_en": "A beauty treatment for the face.",
+  "examples": [
+   {
+    "en": "I'm treating myself to a <b>facial</b> this weekend.",
+    "ko": "이번 주말에 나한테 피부 관리 선물하려고."
+   }
+  ],
+  "note": "형용사로 '얼굴의'(facial expression = 표정)."
+ },
+ {
+  "level": "beginner",
+  "expression": "ferry",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여객선, 페리",
+  "meaning_en": "A boat that carries people and cars across water.",
+  "examples": [
+   {
+    "en": "We took the <b>ferry</b> to the island.",
+    "ko": "우리는 배 타고 섬에 갔어."
+   }
+  ],
+  "note": "동사로 '실어 나르다'(ferry the kids to school)."
+ },
+ {
+  "level": "beginner",
+  "expression": "footwear",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신발류",
+  "meaning_en": "Shoes, boots, and sandals in general.",
+  "examples": [
+   {
+    "en": "Wear comfortable <b>footwear</b> for the tour.",
+    "ko": "투어엔 편한 신발 신고 오세요."
+   }
+  ],
+  "note": "셀 수 없는 명사. 매장 코너 이름으로 자주 보여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "frosting",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(케이크의) 크림, 아이싱",
+  "meaning_en": "A sweet topping spread on cakes.",
+  "examples": [
+   {
+    "en": "The kids licked all the <b>frosting</b> off the cupcakes.",
+    "ko": "애들이 컵케이크 위 크림만 다 핥아먹었어."
+   }
+  ],
+  "note": "미국은 frosting, 영국은 icing이라고 많이 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "furry",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "털이 북슬북슬한",
+  "meaning_en": "Covered with fur.",
+  "examples": [
+   {
+    "en": "We adopted a little <b>furry</b> friend.",
+    "ko": "우리 털북숭이 친구 하나 입양했어."
+   }
+  ],
+  "note": "furry friend는 반려동물을 귀엽게 부르는 말."
+ },
+ {
+  "level": "beginner",
+  "expression": "friendly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "친절한; ~에 좋은",
+  "meaning_en": "Kind and pleasant; (after a noun) good for or easy for.",
+  "examples": [
+   {
+    "en": "This café is very kid-<b>friendly</b>.",
+    "ko": "이 카페는 아이 데려오기 좋아."
+   }
+  ],
+  "note": "eco-friendly(친환경), user-friendly(쓰기 쉬운)처럼 뒤에 붙는 쓰임을 꼭 알아두세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선풍기; 팬",
+  "meaning_en": "A machine that moves air; a person who loves someone or something.",
+  "examples": [
+   {
+    "en": "Turn on the <b>fan</b>, it's so hot.",
+    "ko": "선풍기 좀 켜, 너무 덥다."
+   }
+  ],
+  "note": "I'm a big fan of ...(~ 엄청 좋아해)는 사람뿐 아니라 음식·물건에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "foodie",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미식가, 맛집 탐방가",
+  "meaning_en": "A person who loves food and trying new restaurants.",
+  "examples": [
+   {
+    "en": "As a <b>foodie</b>, she knows every good restaurant in town.",
+    "ko": "맛집 덕후라서 그녀는 동네 맛집을 다 알아."
+   }
+  ],
+  "note": "gourmet보다 가볍고 요즘 느낌의 말. SNS에서 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "foundation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기초, 토대; 재단",
+  "meaning_en": "The base something is built on; an organization that gives money.",
+  "examples": [
+   {
+    "en": "Trust is the <b>foundation</b> of any relationship.",
+    "ko": "신뢰는 모든 관계의 기본이야."
+   }
+  ],
+  "note": "화장품 '파운데이션'도 같은 단어. 건물의 '기초 공사'에도 써요."
+ }
+]

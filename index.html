@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0e10">
+<title>English Learning Helper for Korean</title>
+<meta name="description" content="영화와 일상에서 쓰는 영어 표현·단어를 하나씩 랜덤으로 보여주는 한국인용 영어 학습 사이트">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #0e0e10;
+    --card: #18181b;
+    --ink: #f4f4f5;
+    --muted: #a1a1aa;
+    --line: #2a2a2f;
+    --accent: #fbbf24;
+    --chip: #232327;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; height: 100vh; height: 100dvh; overflow: hidden; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));
+    word-break: keep-all; overflow-wrap: break-word;
+  }
+  .card {
+    width: 100%; max-width: 680px; background: var(--card);
+    border: 1px solid var(--line); border-radius: 28px;
+    padding: clamp(24px, 6vw, 48px);
+    flex: 0 1 auto; min-height: 0;
+    overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
+    animation: in .25s ease;
+  }
+  @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .meta { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 24px; }
+  .chip {
+    font-size: 15px; padding: 6px 14px; border-radius: 999px;
+    background: var(--chip); color: var(--muted);
+  }
+  .chip.type { color: var(--accent); font-weight: 700; }
+  .expr-row { display: flex; align-items: flex-start; gap: 14px; }
+  h1 {
+    flex: 1; font-size: clamp(40px, 10vw, 64px); line-height: 1.1;
+    margin: 0; letter-spacing: -0.02em; font-weight: 800;
+  }
+  .speak {
+    flex: none; margin-top: 4px; border: 1px solid var(--line); background: var(--chip); color: var(--ink);
+    width: 52px; height: 52px; border-radius: 50%; cursor: pointer; font-size: 22px;
+  }
+  .speak:hover { border-color: var(--accent); }
+  .ko { font-size: clamp(24px, 6vw, 30px); font-weight: 700; margin: 22px 0 8px; line-height: 1.35; }
+  .en { color: var(--muted); font-size: clamp(18px, 4.5vw, 21px); margin: 0; line-height: 1.5; }
+  .section { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .label { font-size: 15px; font-weight: 700; color: var(--muted); letter-spacing: .04em; margin-bottom: 14px; }
+  .ex { margin: 0 0 22px; }
+  .ex:last-child { margin-bottom: 0; }
+  .ex-en { font-size: clamp(20px, 5vw, 24px); line-height: 1.45; }
+  .ex-en b { color: var(--accent); font-weight: 700; }
+  .ex-ko { font-size: clamp(17px, 4.3vw, 19px); color: var(--muted); margin-top: 6px; line-height: 1.5; }
+  .note { font-size: clamp(18px, 4.5vw, 20px); line-height: 1.65; color: #d4d4d8; }
+  .actions {
+    flex: none; width: 100%; max-width: 680px; margin-top: 14px;
+    display: flex; justify-content: center;
+  }
+  .next {
+    width: 100%; max-width: 680px; border: 0; background: var(--accent); color: #1a1405;
+    font-size: 22px; font-weight: 800; padding: 20px; border-radius: 20px; cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .next:active { transform: scale(.98); }
+  @media (hover: none) { .hint { display: none; } }
+  .hint { position: fixed; top: 14px; right: 18px; font-size: 13px; color: #52525b; }
+  .levels {
+    width: 100%; max-width: 680px; display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 6px; padding: 6px; margin-bottom: 14px; flex: none;
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+  }
+  .levels button {
+    border: 0; background: transparent; color: var(--muted); cursor: pointer;
+    font: inherit; font-size: 18px; font-weight: 700; padding: 12px 0; border-radius: 13px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .levels button[aria-pressed="true"] { background: var(--chip); color: var(--accent); }
+</style>
+</head>
+<body>
+
+<nav class="levels" id="levels" aria-label="난이도 선택">
+  <button data-level="all">전체</button>
+  <button data-level="beginner">초급</button>
+  <button data-level="intermediate">중급</button>
+  <button data-level="advanced">고급</button>
+</nav>
+
+<main class="card" id="card" aria-live="polite"></main>
+
+<span class="hint">스페이스바 / → 로 다음</span>
+<div class="actions">
+  <button class="next" id="next">다음 표현 →</button>
+</div>
+
+<script>
+// 데이터 구조
+//   data/manifest.json                  난이도별 조각 수
+//   data/{beginner|intermediate|advanced}/{n}.json   표현 500개씩
+// 선택한 난이도의 조각 하나만 불러와서 섞어 보여주고, 거의 다 보면 다른 조각을 미리 불러옵니다.
+const LEVELS = { all: '전체', beginner: '초급', intermediate: '중급', advanced: '고급' };
+const card = document.getElementById('card');
+const levelNav = document.getElementById('levels');
+
+let manifest = null;
+let level = LEVELS[localStorage.getItem('level')] ? localStorage.getItem('level') : 'all';
+let queue = [];
+let last = null;
+let token = 0;          // 난이도를 바꾸면 증가: 이전 난이도의 늦은 응답을 무시하기 위함
+const chunkCache = new Map();
+const usedChunks = {};  // 난이도별로 이미 쓴 조각 번호
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+}
+
+// 예문은 <b>만 허용하고 나머지는 이스케이프
+function exampleHtml(s) {
+  return esc(s).replace(/&lt;(\/?)b&gt;/g, '<$1b>');
+}
+
+function speak(text) {
+  if (!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US'; u.rate = 0.9;
+  speechSynthesis.speak(u);
+}
+
+function pickChunk(lv) {
+  const total = manifest.levels[lv].chunks;
+  const used = usedChunks[lv] ||= new Set();
+  if (used.size >= total) used.clear();
+  const free = [];
+  for (let i = 0; i < total; i++) if (!used.has(i)) free.push(i);
+  const n = free[Math.floor(Math.random() * free.length)];
+  used.add(n);
+  return n;
+}
+
+function loadChunk(lv, n) {
+  const url = `data/${lv}/${n}.json`;
+  if (!chunkCache.has(url)) {
+    chunkCache.set(url, fetch(url)
+      .then(r => { if (!r.ok) throw new Error(url); return r.json(); })
+      .then(list => list.map(e => ({ ...e, level: LEVELS[lv] })))
+      .catch(err => { chunkCache.delete(url); throw err; }));
+  }
+  return chunkCache.get(url);
+}
+
+async function fetchBatch() {
+  const lvs = level === 'all' ? Object.keys(manifest.levels) : [level];
+  const lists = await Promise.all(lvs.map(lv => loadChunk(lv, pickChunk(lv))));
+  return shuffle(lists.flat());
+}
+
+// 진행 중인 불러오기가 있으면 그걸 같이 기다림 (빠르게 연타해도 빈 화면이 안 나오게)
+let refillPromise = null;
+function refill() {
+  if (refillPromise) return refillPromise;
+  const my = token;
+  const p = fetchBatch()
+    .then(batch => { if (my === token) queue.push(...batch); })
+    .finally(() => { if (refillPromise === p) refillPromise = null; });
+  refillPromise = p;
+  return p;
+}
+
+function render(e) {
+  card.style.animation = 'none'; card.offsetHeight; card.style.animation = '';
+  card.scrollTop = 0;
+  card.innerHTML = `
+    <div class="meta">
+      <span class="chip type">${esc(e.type)}</span>
+      <span class="chip">${esc(e.context)}</span>
+      <span class="chip">${esc(e.level)}</span>
+    </div>
+    <div class="expr-row">
+      <h1>${esc(e.expression)}</h1>
+      <button class="speak" title="발음 듣기" aria-label="발음 듣기">🔊</button>
+    </div>
+    <p class="ko">${esc(e.meaning_ko)}</p>
+    <p class="en">${esc(e.meaning_en)}</p>
+    <div class="section">
+      <div class="label">예문</div>
+      ${e.examples.map(x => `
+        <div class="ex">
+          <div class="ex-en">${exampleHtml(x.en)}</div>
+          <div class="ex-ko">${esc(x.ko)}</div>
+        </div>`).join('')}
+    </div>
+    <div class="section">
+      <div class="label">뉘앙스 · 팁</div>
+      <div class="note">${esc(e.note)}</div>
+    </div>`;
+  card.querySelector('.speak').onclick = () => speak(e.expression);
+}
+
+function showError() {
+  card.innerHTML = `<p class="ko">표현을 불러오지 못했어요</p>
+    <p class="en">인터넷 연결을 확인하고 다시 시도해 주세요.</p>`;
+}
+
+async function next() {
+  const my = token;
+  try {
+    if (!queue.length) await refill();
+    if (my !== token) return;
+    if (!queue.length) { showError(); return; }
+    let e = queue.shift();
+    // 조각이 바뀌는 경계에서 방금 본 표현이 또 나오지 않게
+    if (last && e.id === last.id && queue.length) { queue.push(e); e = queue.shift(); }
+    last = e;
+    render(e);
+    if (queue.length < 20) refill().catch(() => {});
+  } catch {
+    if (my === token) showError();
+  }
+}
+
+function setLevel(lv) {
+  level = lv;
+  localStorage.setItem('level', lv);
+  token++;
+  queue = [];
+  refillPromise = null;
+  levelNav.querySelectorAll('button').forEach(b => {
+    b.setAttribute('aria-pressed', b.dataset.level === lv);
+  });
+  next();
+}
+
+levelNav.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (b && b.dataset.level !== level) setLevel(b.dataset.level);
+});
+document.getElementById('next').onclick = next;
+document.addEventListener('keydown', ev => {
+  if (ev.target.closest('button') && ev.code === 'Space') return;
+  if (ev.code === 'Space' || ev.key === 'ArrowRight') { ev.preventDefault(); next(); }
+});
+
+// 모바일: 왼쪽으로 스와이프하면 다음
+let sx = null, sy = null;
+document.addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
+document.addEventListener('touchend', e => {
+  if (sx === null) return;
+  const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+  if (dx < -60 && Math.abs(dx) > Math.abs(dy) * 1.5) next();
+  sx = sy = null;
+}, { passive: true });
+
+fetch('data/manifest.json')
+  .then(r => r.json())
+  .then(m => { manifest = m; setLevel(level); })
+  .catch(showError);
+</script>
+</body>
+</html>

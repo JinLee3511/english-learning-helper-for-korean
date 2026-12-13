@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "fight",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "싸우다, 말다툼하다",
+  "meaning_en": "To argue angrily with someone; to use force against someone.",
+  "examples": [
+   {
+    "en": "My parents <b>fought</b> about money again.",
+    "ko": "부모님이 또 돈 때문에 싸우셨어."
+   }
+  ],
+  "note": "연인·가족 사이의 fight는 대부분 '말다툼'이에요. 주먹다짐은 physical fight라고 따로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fly",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "(바지) 지퍼",
+  "meaning_en": "The opening at the front of pants, closed with a zipper.",
+  "examples": [
+   {
+    "en": "Dude, your <b>fly</b> is down.",
+    "ko": "야, 너 지퍼 열렸어."
+   }
+  ],
+  "note": "바지 지퍼 열린 걸 알려 줄 때 꼭 쓰는 말. 원래 뜻은 '파리'."
+ },
+ {
+  "level": "beginner",
+  "expression": "finals",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기말고사; 결승전",
+  "meaning_en": "Final exams; the last round of a competition.",
+  "examples": [
+   {
+    "en": "I can't go out, <b>finals</b> start next week.",
+    "ko": "못 놀아, 다음 주부터 기말고사야."
+   }
+  ],
+  "note": "중간고사는 midterms. 스포츠에선 the finals(결승)."
+ },
+ {
+  "level": "beginner",
+  "expression": "grounded",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "외출 금지당한",
+  "meaning_en": "Not allowed to go out as a punishment (of a child).",
+  "examples": [
+   {
+    "en": "You're <b>grounded</b> for two weeks, young man!",
+    "ko": "너 2주 동안 외출 금지야!"
+   }
+  ],
+  "note": "미드 단골. 사람이 grounded면 '현실적이고 차분한'이라는 칭찬, 비행기는 '이륙 금지'."
+ },
+ {
+  "level": "beginner",
+  "expression": "gate",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(공항) 탑승구; 대문",
+  "meaning_en": "The place at an airport where you get on a plane; a door in a fence.",
+  "examples": [
+   {
+    "en": "Our flight leaves from <b>gate</b> 23.",
+    "ko": "우리 비행기 23번 게이트에서 출발해."
+   }
+  ],
+  "note": "~gate는 '~ 스캔들'(워터게이트에서 유래)이라는 뜻의 접미사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "head",
+  "type": "단어 · 동사",
+  "context": "일상 · 대화",
+  "meaning_ko": "~로 향하다, 가다",
+  "meaning_en": "To go in a particular direction.",
+  "examples": [
+   {
+    "en": "I'm <b>heading</b> home now.",
+    "ko": "나 지금 집에 가는 중이야."
+   }
+  ],
+  "note": "head out(나가다), Where are you headed?(어디 가?)처럼 go 대신 정말 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "heavy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "(양·정도가) 심한, 많은",
+  "meaning_en": "Large in amount or force.",
+  "examples": [
+   {
+    "en": "Sorry I'm late, <b>heavy</b> traffic.",
+    "ko": "늦어서 미안, 차가 엄청 막혔어."
+   }
+  ],
+  "note": "heavy rain(폭우), heavy drinker(술고래), heavy smoker. '무거운'만 아는 경우가 많아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "highlighter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "형광펜",
+  "meaning_en": "A pen with bright ink used to mark text.",
+  "examples": [
+   {
+    "en": "Can I borrow your yellow <b>highlighter</b>?",
+    "ko": "노란 형광펜 좀 빌려도 돼?"
+   }
+  ],
+  "note": "화장품 '하이라이터'도 같은 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "homeschool",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "홈스쿨링하다",
+  "meaning_en": "To teach your children at home instead of sending them to school.",
+  "examples": [
+   {
+    "en": "They <b>homeschool</b> all three of their kids.",
+    "ko": "그 집은 애 셋을 다 홈스쿨링해."
+   }
+  ],
+  "note": "미국에선 흔한 교육 방식이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "husky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "(목소리가) 허스키한, 쉰 듯한",
+  "meaning_en": "Deep and rough (of a voice).",
+  "examples": [
+   {
+    "en": "She has a low, <b>husky</b> voice.",
+    "ko": "그녀는 낮고 허스키한 목소리를 가졌어."
+   }
+  ],
+  "note": "매력적인 목소리 묘사에 써요. 개 품종 Husky도 같은 철자."
+ },
+ {
+  "level": "beginner",
+  "expression": "hydrate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "수분을 보충하다",
+  "meaning_en": "To drink water so your body has enough.",
+  "examples": [
+   {
+    "en": "Remember to <b>hydrate</b> during the hike.",
+    "ko": "등산하는 동안 물 챙겨 마셔."
+   }
+  ],
+  "note": "Stay hydrated!(물 많이 마셔!)는 운동·여름에 단골 인사. 반대 dehydrated(탈수된)."
+ },
+ {
+  "level": "beginner",
+  "expression": "foul",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(스포츠) 반칙",
+  "meaning_en": "An action that breaks the rules in a sport.",
+  "examples": [
+   {
+    "en": "The referee called a <b>foul</b>.",
+    "ko": "심판이 반칙을 선언했어."
+   }
+  ],
+  "note": "형용사로는 '악취 나는, 아주 불쾌한'(foul smell, foul mood)."
+ },
+ {
+  "level": "beginner",
+  "expression": "gig",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공연; (단기) 일거리",
+  "meaning_en": "A live music performance; a job, especially a temporary one.",
+  "examples": [
+   {
+    "en": "The band has a <b>gig</b> downtown tonight.",
+    "ko": "그 밴드 오늘 밤 시내에서 공연 있어."
+   }
+  ],
+  "note": "gig economy(긱 이코노미, 단기 계약 경제)는 뉴스 단골."
+ },
+ {
+  "level": "beginner",
+  "expression": "gut",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "직감; 배, 장",
+  "meaning_en": "Your instinct; your stomach.",
+  "examples": [
+   {
+    "en": "My <b>gut</b> tells me something's wrong.",
+    "ko": "직감적으로 뭔가 잘못된 것 같아."
+   }
+  ],
+  "note": "gut feeling(직감), guts(배짱). It takes guts는 '용기가 필요해'."
+ },
+ {
+  "level": "beginner",
+  "expression": "hush",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "쉿, 조용히",
+  "meaning_en": "Used to tell someone to be quiet.",
+  "examples": [
+   {
+    "en": "<b>Hush</b>, the baby's sleeping.",
+    "ko": "쉿, 아기 자고 있어."
+   }
+  ],
+  "note": "hush-hush(쉬쉬하는, 비밀의). 동사 hush up은 '덮다, 쉬쉬하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "haggle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "값을 깎다, 흥정하다",
+  "meaning_en": "To argue about the price of something.",
+  "examples": [
+   {
+    "en": "We <b>haggled</b> with the vendor for ten minutes.",
+    "ko": "우리 노점 주인이랑 10분 동안 흥정했어."
+   }
+  ],
+  "note": "haggle over the price. bargain과 비슷하지만 더 집요한 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "hitchhike",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "히치하이크하다",
+  "meaning_en": "To travel by getting free rides from passing cars.",
+  "examples": [
+   {
+    "en": "They <b>hitchhiked</b> across the country in college.",
+    "ko": "그들은 대학 때 히치하이크로 전국을 돌았어."
+   }
+  ],
+  "note": "줄여서 hitch a ride(얻어 타다)라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "glimpse",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "언뜻 봄, 일별",
+  "meaning_en": "A quick look at something.",
+  "examples": [
+   {
+    "en": "I caught a <b>glimpse</b> of the singer as she left.",
+    "ko": "가수가 나갈 때 얼핏 봤어."
+   }
+  ],
+  "note": "catch a glimpse of가 기본. glance는 '내가 흘끗 보는 행동', glimpse는 '잠깐 보이는 것'."
+ },
+ {
+  "level": "beginner",
+  "expression": "gasp",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "헉 하고 숨을 들이쉬다",
+  "meaning_en": "To breathe in suddenly because of surprise or pain.",
+  "examples": [
+   {
+    "en": "Everyone <b>gasped</b> when she walked in.",
+    "ko": "그녀가 들어오자 다들 헉했어."
+   }
+  ],
+  "note": "채팅에서 *gasp*라고 쓰기도 해요. gasp for air(숨을 헐떡이다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "groan",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "끙 하고 신음하다, 투덜대다",
+  "meaning_en": "To make a long low sound of pain or annoyance.",
+  "examples": [
+   {
+    "en": "The class <b>groaned</b> when the teacher announced a quiz.",
+    "ko": "선생님이 쪽지 시험 본다니까 반 전체가 으아 했어."
+   }
+  ],
+  "note": "아재 개그에 '으~' 하는 반응도 groan. moan과 비슷."
+ },
+ {
+  "level": "beginner",
+  "expression": "grumble",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "투덜거리다",
+  "meaning_en": "To complain in a quiet, annoyed way.",
+  "examples": [
+   {
+    "en": "He's always <b>grumbling</b> about his job.",
+    "ko": "그는 맨날 회사 일로 투덜거려."
+   }
+  ],
+  "note": "배가 '꼬르륵거리다'라는 뜻도 있어요(My stomach is grumbling)."
+ },
+ {
+  "level": "beginner",
+  "expression": "hesitant",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "망설이는, 주저하는",
+  "meaning_en": "Unsure or slow to act because you're worried.",
+  "examples": [
+   {
+    "en": "I was <b>hesitant</b> to ask for a raise.",
+    "ko": "연봉 올려 달라는 말을 꺼내기가 망설여졌어."
+   }
+  ],
+  "note": "hesitant to + 동사. 동사 hesitate."
+ },
+ {
+  "level": "beginner",
+  "expression": "hmm",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "흠, 음",
+  "meaning_en": "A sound you make when thinking or unsure.",
+  "examples": [
+   {
+    "en": "<b>Hmm</b>, let me think about it.",
+    "ko": "음, 생각 좀 해 볼게."
+   }
+  ],
+  "note": "채팅에서 끝을 늘이면(hmmm) 의심이나 망설임을 나타내요."
+ },
+ {
+  "level": "beginner",
+  "expression": "geez",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "아이고, 에휴",
+  "meaning_en": "Used to show surprise or annoyance.",
+  "examples": [
+   {
+    "en": "<b>Geez</b>, calm down, it's just a game.",
+    "ko": "에휴, 진정해, 그냥 게임이잖아."
+   }
+  ],
+  "note": "jeez로도 써요. Jesus를 순화한 말이라 아주 점잖은 자리에선 피해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fun",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "재미있는, 즐거운",
+  "meaning_en": "Enjoyable.",
+  "examples": [
+   {
+    "en": "The party was so much <b>fun</b>!",
+    "ko": "파티 진짜 재밌었어!"
+   }
+  ],
+  "note": "즐거웠다는 fun, 웃겼다는 funny. '여행 재밌었어'를 funny라고 하면 '웃겼다/이상했다'가 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "free",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "시간이 있는, 한가한",
+  "meaning_en": "Not busy; available.",
+  "examples": [
+   {
+    "en": "Are you <b>free</b> this Saturday?",
+    "ko": "이번 토요일에 시간 돼?"
+   }
+  ],
+  "note": "'무료의, 자유로운'만 생각하기 쉽지만 약속 잡을 때 정말 많이 써요. Feel free to ~(편하게 ~하세요)."
+ },
+ {
+  "level": "beginner",
+  "expression": "guess",
+  "type": "단어 · 동사",
+  "context": "일상 · 대화",
+  "meaning_ko": "(I guess) ~인 것 같아",
+  "meaning_en": "To think something is probably true; used to sound less certain.",
+  "examples": [
+   {
+    "en": "I <b>guess</b> I'll just stay home tonight.",
+    "ko": "오늘 밤엔 그냥 집에 있어야겠다."
+   }
+  ],
+  "note": "I guess so(그런가 봐), Guess what!(있잖아!) 등 대화 필수 표현. 단순히 '추측하다'보다 훨씬 넓게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gift",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재능, 타고난 소질",
+  "meaning_en": "A natural ability or talent.",
+  "examples": [
+   {
+    "en": "She has a <b>gift</b> for making people laugh.",
+    "ko": "그녀는 사람을 웃기는 재주를 타고났어."
+   }
+  ],
+  "note": "have a gift for ~. 형용사 gifted. '선물'보다 덜 알려진 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "filthy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아주 더러운",
+  "meaning_en": "Extremely dirty.",
+  "examples": [
+   {
+    "en": "The bathroom was absolutely <b>filthy</b>.",
+    "ko": "화장실이 진짜 더러웠어."
+   }
+  ],
+  "note": "filthy rich는 '엄청난 부자'. 말이 '음란한'이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flaky",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "(사람이) 약속을 잘 어기는, 믿음이 안 가는",
+  "meaning_en": "Unreliable; often canceling plans.",
+  "examples": [
+   {
+    "en": "Don't count on Jake, he's so <b>flaky</b>.",
+    "ko": "제이크는 믿지 마, 약속 맨날 펑크 내."
+   }
+  ],
+  "note": "동사 flake (on)은 '약속을 펑크 내다'. 원래 뜻은 페이스트리가 '바삭하게 부서지는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "gulp",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꿀꺽 삼키다",
+  "meaning_en": "To swallow quickly or in large amounts.",
+  "examples": [
+   {
+    "en": "He <b>gulped</b> down his coffee and ran out.",
+    "ko": "그는 커피를 꿀꺽 마시고 뛰어나갔어."
+   }
+  ],
+  "note": "긴장해서 침을 꼴깍 삼키는 것도 gulp."
+ },
+ {
+  "level": "beginner",
+  "expression": "hectic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "정신없이 바쁜",
+  "meaning_en": "Very busy and full of activity.",
+  "examples": [
+   {
+    "en": "It's been a <b>hectic</b> week at work.",
+    "ko": "이번 주 회사에서 정신없이 바빴어."
+   }
+  ],
+  "note": "busy보다 '정신없는' 느낌이 강해요. hectic schedule(빡빡한 일정)."
+ },
+ {
+  "level": "beginner",
+  "expression": "homey",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아늑한, 집 같은",
+  "meaning_en": "Comfortable and relaxing, like home.",
+  "examples": [
+   {
+    "en": "The café has a nice <b>homey</b> feel.",
+    "ko": "그 카페는 집처럼 아늑한 분위기야."
+   }
+  ],
+  "note": "영국은 homely라고 하지만 미국에서 homely는 '못생긴'이니 주의!"
+ },
+ {
+  "level": "beginner",
+  "expression": "hearty",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "(음식이) 푸짐한, 든든한; 진심 어린",
+  "meaning_en": "Large and filling; warm and sincere.",
+  "examples": [
+   {
+    "en": "We had a <b>hearty</b> breakfast before the hike.",
+    "ko": "등산 전에 든든하게 아침을 먹었어."
+   }
+  ],
+  "note": "hearty laugh(호탕한 웃음), hearty welcome(진심 어린 환영)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fizzy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "탄산이 든",
+  "meaning_en": "Having bubbles of gas (of a drink).",
+  "examples": [
+   {
+    "en": "I'm trying to cut down on <b>fizzy</b> drinks.",
+    "ko": "탄산음료를 줄이려고 하고 있어."
+   }
+  ],
+  "note": "미국은 carbonated, 구어로 soda. 탄산이 빠지면 flat."
+ },
+ {
+  "level": "beginner",
+  "expression": "hamper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "빨래 바구니",
+  "meaning_en": "A large basket for dirty clothes.",
+  "examples": [
+   {
+    "en": "Put your dirty socks in the <b>hamper</b>!",
+    "ko": "더러운 양말은 빨래 바구니에 넣어!"
+   }
+  ],
+  "note": "영국에선 '선물 바구니'(Christmas hamper). 동사 hamper는 '방해하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "foil",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "은박지, 포일",
+  "meaning_en": "Very thin sheets of metal used to wrap food.",
+  "examples": [
+   {
+    "en": "Wrap the leftovers in <b>foil</b>.",
+    "ko": "남은 음식은 포일로 싸 둬."
+   }
+  ],
+  "note": "aluminum foil(영국 aluminium foil). 동사 foil은 계획을 '좌절시키다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "fleece",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "플리스 (보온 원단)",
+  "meaning_en": "A soft, warm fabric, or a jacket made from it.",
+  "examples": [
+   {
+    "en": "Bring a <b>fleece</b>, it gets cold at night.",
+    "ko": "플리스 하나 챙겨, 밤엔 추워져."
+   }
+  ],
+  "note": "원래 '양털'. 동사로는 '바가지 씌우다'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "heartburn",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "속쓰림",
+  "meaning_en": "A burning feeling in your chest from indigestion.",
+  "examples": [
+   {
+    "en": "Spicy food gives me <b>heartburn</b>.",
+    "ko": "매운 거 먹으면 속이 쓰려."
+   }
+  ],
+  "note": "심장이 아니라 위산 역류 증상이에요. 셀 수 없는 명사."
+ },
+ {
+  "level": "beginner",
+  "expression": "hives",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "두드러기",
+  "meaning_en": "Red itchy bumps on the skin caused by an allergy.",
+  "examples": [
+   {
+    "en": "I broke out in <b>hives</b> after eating shrimp.",
+    "ko": "새우 먹고 두드러기가 났어."
+   }
+  ],
+  "note": "break out in hives가 기본 표현. 원래 hive는 '벌집'."
+ },
+ {
+  "level": "beginner",
+  "expression": "hoarse",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "(목이) 쉰",
+  "meaning_en": "Rough-sounding (of a voice), often from shouting or illness.",
+  "examples": [
+   {
+    "en": "My voice is <b>hoarse</b> from cheering all night.",
+    "ko": "밤새 응원했더니 목이 쉬었어."
+   }
+  ],
+  "note": "horse(말)와 발음이 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gaze",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "가만히 바라보다, 응시하다",
+  "meaning_en": "To look at something steadily for a long time.",
+  "examples": [
+   {
+    "en": "She <b>gazed</b> out the window, lost in thought.",
+    "ko": "그녀는 생각에 잠겨 창밖을 바라봤어."
+   }
+  ],
+  "note": "stare는 '빤히 쳐다보다'(무례할 수 있음), gaze는 '넋 놓고 바라보다'(감성적)."
+ },
+ {
+  "level": "beginner",
+  "expression": "glare",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "노려보다",
+  "meaning_en": "To look at someone angrily.",
+  "examples": [
+   {
+    "en": "She <b>glared</b> at me when I laughed.",
+    "ko": "내가 웃자 그녀가 날 노려봤어."
+   }
+  ],
+  "note": "명사로 '눈부신 빛'(the glare of the sun)이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "growl",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(개가) 으르렁거리다",
+  "meaning_en": "To make a low, angry sound in the throat.",
+  "examples": [
+   {
+    "en": "The dog <b>growled</b> at the mailman.",
+    "ko": "개가 집배원을 보고 으르렁거렸어."
+   }
+  ],
+  "note": "사람이 화나서 '으르렁대듯 말하다', 배가 '꼬르륵하다'에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hairdryer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "헤어드라이어",
+  "meaning_en": "A device that blows hot air to dry your hair.",
+  "examples": [
+   {
+    "en": "Does the hotel room have a <b>hairdryer</b>?",
+    "ko": "호텔 방에 드라이기 있어요?"
+   }
+  ],
+  "note": "hair dryer로 띄어 쓰기도 해요. 한국어 '드라이기'는 영어로 그냥 dryer라고 하면 건조기로 오해할 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "heap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "더미, 무더기",
+  "meaning_en": "A messy pile of things.",
+  "examples": [
+   {
+    "en": "His clothes were in a <b>heap</b> on the floor.",
+    "ko": "그의 옷이 바닥에 한 무더기로 쌓여 있었어."
+   }
+  ],
+  "note": "heaps of(엄청 많은)는 호주·영국 구어에서 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "homebody",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집순이, 집돌이",
+  "meaning_en": "A person who likes to stay at home.",
+  "examples": [
+   {
+    "en": "I'm a total <b>homebody</b> on weekends.",
+    "ko": "나 주말엔 완전 집순이야."
+   }
+  ],
+  "note": "한국어 '집순이/집돌이'에 딱 맞는 단어. 비슷하게 couch potato는 '소파에서 뒹구는 사람'."
+ },
+ {
+  "level": "beginner",
+  "expression": "fertile",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비옥한; 가임의",
+  "meaning_en": "Able to produce good crops or babies.",
+  "examples": [
+   {
+    "en": "The soil here is very <b>fertile</b>.",
+    "ko": "여기 땅이 아주 비옥해."
+   }
+  ],
+  "note": "반대는 infertile. fertile imagination(풍부한 상상력)."
+ },
+ {
+  "level": "beginner",
+  "expression": "frizzy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "(머리가) 부스스한, 곱슬곱슬 뜬",
+  "meaning_en": "Tightly curled and messy (of hair).",
+  "examples": [
+   {
+    "en": "Humid weather makes my hair so <b>frizzy</b>.",
+    "ko": "날씨가 습하면 머리가 완전 부스스해져."
+   }
+  ],
+  "note": "명사·동사 frizz. anti-frizz(부스스함 방지) 제품이 많아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fumble",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "더듬거리다, 허둥대다",
+  "meaning_en": "To use your hands awkwardly; to drop something.",
+  "examples": [
+   {
+    "en": "She <b>fumbled</b> for her keys in the dark.",
+    "ko": "그녀는 어둠 속에서 열쇠를 더듬어 찾았어."
+   }
+  ],
+  "note": "말을 더듬거릴 땐 fumble for words. 미식축구에선 공을 '놓치다'."
+ }
+]

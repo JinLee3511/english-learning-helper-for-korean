@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "calculated",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "계산된, 의도적인",
+  "meaning_en": "Carefully planned to have a particular effect.",
+  "examples": [
+   {
+    "en": "Quitting my job was a <b>calculated</b> risk.",
+    "ko": "회사를 그만둔 건 계산된 모험이었어."
+   }
+  ],
+  "note": "a calculated risk(승산을 따져 본 모험)가 대표 표현. calculating은 '타산적인'이라는 부정적 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cameo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "카메오 출연, 깜짝 출연",
+  "meaning_en": "A small part in a film or show played by a famous person.",
+  "examples": [
+   {
+    "en": "The director makes a <b>cameo</b> in every one of his movies.",
+    "ko": "그 감독은 자기 영화마다 카메오로 출연해."
+   }
+  ],
+  "note": "make a cameo (appearance)는 '깜짝 등장하다'. 파티에 잠깐 들른 것도 농담으로 cameo라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "camouflage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "위장, 보호색; 위장복",
+  "meaning_en": "Colors or clothing that make something hard to see against its background.",
+  "examples": [
+   {
+    "en": "The soldiers were dressed in <b>camouflage</b>.",
+    "ko": "군인들은 위장복을 입고 있었어."
+   }
+  ],
+  "note": "줄여서 camo라고도 해요(camo pants = 밀리터리 바지). 동사로 '숨기다, 감추다'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "candid",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "솔직한; (사진이) 자연스러운",
+  "meaning_en": "Honest and direct, even about uncomfortable things.",
+  "examples": [
+   {
+    "en": "To be <b>candid</b>, I don't think the plan will work.",
+    "ko": "솔직히 말하면 그 계획은 안 될 것 같아."
+   }
+  ],
+  "note": "honest보다 '거리낌 없이 털어놓는' 느낌. candid photo는 포즈 없이 자연스럽게 찍은 사진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "capitalize",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "(기회를) 활용하다; 대문자로 쓰다",
+  "meaning_en": "To use a situation to your advantage; to write with capital letters.",
+  "examples": [
+   {
+    "en": "We need to <b>capitalize</b> on this momentum.",
+    "ko": "이 기세를 잘 활용해야 해."
+   }
+  ],
+  "note": "capitalize on(~을 기회로 삼다)이 비즈니스 단골 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "captivating",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "매혹적인, 마음을 사로잡는",
+  "meaning_en": "Holding your attention because it is so interesting or beautiful.",
+  "examples": [
+   {
+    "en": "Her performance was absolutely <b>captivating</b>.",
+    "ko": "그녀의 공연은 정말 넋을 잃게 만들었어."
+   }
+  ],
+  "note": "동사 captivate. fascinating보다 '빠져들게 하는' 느낌이 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carefree",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "근심 걱정 없는, 태평한",
+  "meaning_en": "Without worries or responsibilities.",
+  "examples": [
+   {
+    "en": "I miss those <b>carefree</b> summers as a kid.",
+    "ko": "어릴 적 아무 걱정 없던 여름이 그리워."
+   }
+  ],
+  "note": "careless(부주의한)와 혼동 주의. carefree는 긍정적인 '걱정 없는'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "caregiver",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "간병인, 돌보는 사람",
+  "meaning_en": "A person who looks after a child, sick, or elderly person.",
+  "examples": [
+   {
+    "en": "She's the main <b>caregiver</b> for her mother.",
+    "ko": "그녀가 어머니를 주로 돌보고 있어."
+   }
+  ],
+  "note": "영국에서는 carer. 가족 간병인도 caregiver라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "casualty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사상자, 피해자",
+  "meaning_en": "A person killed or injured in an accident or war.",
+  "examples": [
+   {
+    "en": "There were no <b>casualties</b> in the fire.",
+    "ko": "그 화재로 인한 사상자는 없었어."
+   }
+  ],
+  "note": "비유적으로 '희생양'도 돼요: The project was a casualty of budget cuts."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catastrophe",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대재앙, 참사",
+  "meaning_en": "A sudden disaster causing great damage.",
+  "examples": [
+   {
+    "en": "The dinner party was a total <b>catastrophe</b>.",
+    "ko": "그 디너 파티는 완전 대참사였어."
+   }
+  ],
+  "note": "발음은 '커태스트러피'. 형용사 catastrophic. 일상에서는 과장해서도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catchy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "기억하기 쉬운, 귀에 쏙 들어오는",
+  "meaning_en": "Easy to remember and pleasant, especially a song or slogan.",
+  "examples": [
+   {
+    "en": "That song is so <b>catchy</b>. I can't get it out of my head.",
+    "ko": "그 노래 너무 중독성 있어. 머리에서 안 떠나."
+   }
+  ],
+  "note": "노래의 후크, 광고 문구에 딱 맞는 단어. earworm은 '귀에 맴도는 노래'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cater",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "(행사에) 음식을 제공하다; (요구에) 맞추다",
+  "meaning_en": "To provide food for an event; to provide what someone wants.",
+  "examples": [
+   {
+    "en": "Who's <b>catering</b> the wedding?",
+    "ko": "결혼식 음식은 어디서 맡아?"
+   }
+  ],
+  "note": "cater to는 '~의 입맛에 맞추다'(cater to tourists). 명사 catering(케이터링)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ceasefire",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "휴전",
+  "meaning_en": "An agreement to stop fighting for a time.",
+  "examples": [
+   {
+    "en": "Both sides agreed to a temporary <b>ceasefire</b>.",
+    "ko": "양측은 일시 휴전에 합의했어."
+   }
+  ],
+  "note": "truce와 비슷해요. cease-fire로 하이픈을 넣기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "censor",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "검열하다",
+  "meaning_en": "To remove parts of books, films, or news that are considered unacceptable.",
+  "examples": [
+   {
+    "en": "The swear words were <b>censored</b> on TV.",
+    "ko": "TV에서는 욕설이 삐 처리됐어."
+   }
+  ],
+  "note": "명사 censorship(검열). 비슷한 sensor(감지기)와 발음은 같고 뜻은 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chaperone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보호자, 인솔자",
+  "meaning_en": "An adult who goes with young people to make sure they behave.",
+  "examples": [
+   {
+    "en": "I went on the school trip as a <b>chaperone</b>.",
+    "ko": "학교 소풍에 인솔 학부모로 따라갔어."
+   }
+  ],
+  "note": "동사로도 써요. 연애 장면에서 '감시역'을 농담으로 chaperone이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chaotic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "혼란스러운, 정신없는",
+  "meaning_en": "In a state of complete confusion.",
+  "examples": [
+   {
+    "en": "Mornings are always <b>chaotic</b> with three kids.",
+    "ko": "애가 셋이라 아침은 늘 정신없어."
+   }
+  ],
+  "note": "명사 chaos. hectic(바쁘고 정신없는)과 비슷하지만 chaotic은 '무질서'가 강조돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "charismatic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "카리스마 있는, 매력으로 사람을 끄는",
+  "meaning_en": "Having a strong charm that attracts and influences people.",
+  "examples": [
+   {
+    "en": "He's a <b>charismatic</b> speaker.",
+    "ko": "그는 사람을 끄는 매력이 있는 연설가야."
+   }
+  ],
+  "note": "한국어 '카리스마'는 무섭고 강한 느낌이 있지만, 영어 charisma는 주로 '사람을 끄는 매력'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "complement",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "보완하다, 잘 어울리다",
+  "meaning_en": "To go well with something and make it better.",
+  "examples": [
+   {
+    "en": "The wine really <b>complements</b> the fish.",
+    "ko": "와인이 생선이랑 정말 잘 어울려."
+   }
+  ],
+  "note": "철자가 비슷한 compliment(칭찬)와 자주 헷갈려요. complement는 '서로 채워 주다'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cheeky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "건방진, 뻔뻔한 (귀엽게)",
+  "meaning_en": "Slightly rude but in a funny or charming way.",
+  "examples": [
+   {
+    "en": "He gave me a <b>cheeky</b> grin.",
+    "ko": "그는 나한테 능글맞게 씩 웃었어."
+   }
+  ],
+  "note": "영국에서 특히 흔해요. 무례하지만 밉지 않은 느낌. a cheeky drink는 '살짝 몰래 한 잔'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cherish",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "소중히 여기다, 간직하다",
+  "meaning_en": "To love and care about something or someone very much.",
+  "examples": [
+   {
+    "en": "I'll always <b>cherish</b> the time we spent together.",
+    "ko": "우리가 함께한 시간을 늘 소중히 간직할게."
+   }
+  ],
+  "note": "추억·관계에 자주 써요. 결혼 서약의 to love and to cherish(사랑하고 아끼며)로도 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chronic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "만성적인; 고질적인",
+  "meaning_en": "Lasting a long time or happening again and again.",
+  "examples": [
+   {
+    "en": "She suffers from <b>chronic</b> back pain.",
+    "ko": "그녀는 만성 허리 통증에 시달려."
+   }
+  ],
+  "note": "반대는 acute(급성). a chronic liar(상습적인 거짓말쟁이)처럼 사람에게도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chuckle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "킬킬 웃다, 빙그레 웃다",
+  "meaning_en": "To laugh quietly.",
+  "examples": [
+   {
+    "en": "He <b>chuckled</b> at his own joke.",
+    "ko": "그는 자기 농담에 혼자 킥킥 웃었어."
+   }
+  ],
+  "note": "laugh보다 작고 조용한 웃음. giggle은 아이처럼 키득대는 웃음."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chug",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "벌컥벌컥 마시다, 원샷하다",
+  "meaning_en": "To drink something quickly in large gulps.",
+  "examples": [
+   {
+    "en": "He <b>chugged</b> a whole bottle of water after the run.",
+    "ko": "그는 달리기 후에 물 한 병을 벌컥벌컥 다 마셨어."
+   }
+  ],
+  "note": "파티에서 Chug! Chug!는 '원샷!' 응원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chunky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "두툼한, 큼직한; 덩어리가 있는",
+  "meaning_en": "Thick and heavy; containing large pieces.",
+  "examples": [
+   {
+    "en": "I love <b>chunky</b> knit sweaters.",
+    "ko": "난 두툼한 니트 스웨터가 좋아."
+   }
+  ],
+  "note": "chunky shoes(굽 두꺼운 신발), chunky salsa(건더기 많은 살사). 사람에게 쓰면 '통통한'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "choppy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "(물결이) 거친; (영상·소리가) 끊기는",
+  "meaning_en": "Having many small waves; also not smooth, with breaks.",
+  "examples": [
+   {
+    "en": "Your video is really <b>choppy</b>. Can you hear me?",
+    "ko": "너 화면이 계속 끊겨. 내 말 들려?"
+   }
+  ],
+  "note": "화상 통화에서 아주 자주 써요. choppy sea는 '물결이 거친 바다'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "choosy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "까다로운, 가리는 게 많은",
+  "meaning_en": "Difficult to please; very careful about what you choose.",
+  "examples": [
+   {
+    "en": "My cat is really <b>choosy</b> about her food.",
+    "ko": "우리 고양이는 사료를 엄청 가려."
+   }
+  ],
+  "note": "picky와 거의 같은 뜻. picky eater는 '편식하는 사람'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chatterbox",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "수다쟁이",
+  "meaning_en": "A person who talks a lot.",
+  "examples": [
+   {
+    "en": "My niece is a little <b>chatterbox</b>.",
+    "ko": "우리 조카는 꼬마 수다쟁이야."
+   }
+  ],
+  "note": "주로 아이를 귀엽게 부를 때 써요. 어른에게는 talks a lot이 무난해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cite",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "인용하다, (예로) 들다",
+  "meaning_en": "To mention something as an example, reason, or source.",
+  "examples": [
+   {
+    "en": "The company <b>cited</b> rising costs as the reason for layoffs.",
+    "ko": "회사는 비용 상승을 해고 이유로 들었어."
+   }
+  ],
+  "note": "뉴스에서 cite reasons(이유를 들다)가 흔해요. 논문 인용은 citation. 미국 경찰의 '딱지'도 citation."
+ },
+ {
+  "level": "intermediate",
+  "expression": "claustrophobic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "폐소 공포증이 있는; 답답한",
+  "meaning_en": "Afraid of small spaces; also feeling uncomfortably closed in.",
+  "examples": [
+   {
+    "en": "This tiny elevator makes me feel <b>claustrophobic</b>.",
+    "ko": "이 좁은 엘리베이터 타면 숨 막혀."
+   }
+  ],
+  "note": "장소가 '답답한'에도 써요(a claustrophobic room). 공포증 자체는 claustrophobia."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clearance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재고 정리 (세일); 허가; (높이) 여유 공간",
+  "meaning_en": "Selling goods cheaply to clear stock; official permission; space to pass.",
+  "examples": [
+   {
+    "en": "I got these shoes on <b>clearance</b>.",
+    "ko": "이 신발 재고 정리 세일 때 샀어."
+   }
+  ],
+  "note": "clearance sale(창고 정리 세일), security clearance(보안 인가). 표지판 low clearance는 '높이 제한'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cliche",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "진부한 표현, 뻔한 것",
+  "meaning_en": "An idea or phrase used so often it has lost its meaning.",
+  "examples": [
+   {
+    "en": "It sounds like a <b>cliche</b>, but money can't buy happiness.",
+    "ko": "뻔한 말 같지만, 돈으로 행복은 못 사."
+   }
+  ],
+  "note": "원래 철자는 cliché. 형용사 clichéd(진부한). 영화의 '클리셰'도 같은 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cliffhanger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(드라마의) 긴장감 넘치는 결말, 절단신공",
+  "meaning_en": "An ending that leaves you in suspense, wanting to know what happens next.",
+  "examples": [
+   {
+    "en": "The season ended on a huge <b>cliffhanger</b>.",
+    "ko": "그 시즌은 엄청 궁금하게 끝났어."
+   }
+  ],
+  "note": "경기·선거가 끝까지 '손에 땀을 쥐게 하는 접전'일 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cling",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "매달리다, 달라붙다; 집착하다",
+  "meaning_en": "To hold on tightly; to refuse to give up something.",
+  "examples": [
+   {
+    "en": "She's still <b>clinging</b> to the hope that he'll come back.",
+    "ko": "그녀는 아직도 그가 돌아올 거라는 희망을 붙잡고 있어."
+   }
+  ],
+  "note": "과거형은 clung. cling wrap은 '랩(비닐 랩)'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clingy",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "집착하는, 달라붙는",
+  "meaning_en": "Too emotionally dependent on someone; wanting to be with them all the time.",
+  "examples": [
+   {
+    "en": "My ex was super <b>clingy</b>. He texted me every five minutes.",
+    "ko": "전 남친이 엄청 집착했어. 5분마다 문자 보냈다니까."
+   }
+  ],
+  "note": "연애에서 부정적으로 쓰는 단골 단어. 옷이 '몸에 달라붙는'이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clique",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "파벌, (배타적인) 끼리끼리 무리",
+  "meaning_en": "A small group of people who stay together and don't let others join.",
+  "examples": [
+   {
+    "en": "High school was full of <b>cliques</b>.",
+    "ko": "고등학교는 끼리끼리 무리 천지였어."
+   }
+  ],
+  "note": "발음은 '클릭' 또는 '클리크'. 학교·회사의 '무리 짓기'를 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clog",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "막히다, 막다",
+  "meaning_en": "To block something so things can't pass through.",
+  "examples": [
+   {
+    "en": "The sink is <b>clogged</b> again.",
+    "ko": "싱크대가 또 막혔어."
+   }
+  ],
+  "note": "막힌 코는 a stuffy nose 또는 clogged sinuses. 명사 clogs는 '나막신'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "closure",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "(감정적) 마무리, 매듭; 폐쇄",
+  "meaning_en": "A feeling that something has ended and you can move on; also the closing of something.",
+  "examples": [
+   {
+    "en": "I just need some <b>closure</b> so I can move on.",
+    "ko": "그냥 정리를 하고 털어내고 싶어."
+   }
+  ],
+  "note": "이별·상실 후의 '마음 정리'라는 뜻으로 드라마에 정말 자주 나와요. 도로·가게의 '폐쇄'도 closure."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clueless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아무것도 모르는, 눈치 없는",
+  "meaning_en": "Having no idea about something; not understanding a situation.",
+  "examples": [
+   {
+    "en": "I was totally <b>clueless</b> about cooking when I moved out.",
+    "ko": "자취 시작했을 때 요리에 대해 아무것도 몰랐어."
+   }
+  ],
+  "note": "사람에게 쓰면 '눈치 없는, 감 없는'이라는 살짝 놀리는 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clutch",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "결정적인 순간에 해내는",
+  "meaning_en": "Performing well in an important, high-pressure moment.",
+  "examples": [
+   {
+    "en": "That last-second shot was so <b>clutch</b>.",
+    "ko": "마지막 1초 슛 진짜 결정적이었어."
+   }
+  ],
+  "note": "동사 clutch는 '꽉 움켜쥐다', 명사로는 '클러치 백'. 스포츠에서 clutch player는 '해결사'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cocky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "건방진, 자신만만한",
+  "meaning_en": "Too confident in a way that annoys people.",
+  "examples": [
+   {
+    "en": "Don't get too <b>cocky</b>. You haven't won yet.",
+    "ko": "너무 자만하지 마. 아직 이긴 거 아니야."
+   }
+  ],
+  "note": "arrogant보다 가볍고 구어적. confident가 지나치면 cocky가 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coexist",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "공존하다",
+  "meaning_en": "To exist together peacefully.",
+  "examples": [
+   {
+    "en": "Can cats and dogs really <b>coexist</b>?",
+    "ko": "고양이랑 개가 정말 같이 살 수 있을까?"
+   }
+  ],
+  "note": "명사 coexistence(공존). peaceful coexistence(평화적 공존)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coincide",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "동시에 일어나다; 일치하다",
+  "meaning_en": "To happen at the same time.",
+  "examples": [
+   {
+    "en": "My trip <b>coincides</b> with the festival.",
+    "ko": "내 여행이 축제 기간이랑 겹쳐."
+   }
+  ],
+  "note": "명사 coincidence(우연의 일치). coincide with(~와 시기가 겹치다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "collaborate",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "협업하다, 공동 작업하다",
+  "meaning_en": "To work together with someone to create something.",
+  "examples": [
+   {
+    "en": "The two artists <b>collaborated</b> on a new album.",
+    "ko": "두 아티스트가 새 앨범을 함께 작업했어."
+   }
+  ],
+  "note": "명사 collaboration(협업, 콜라보). '콜라보'는 영어로 collab이라고도 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "collide",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "충돌하다, 부딪치다",
+  "meaning_en": "To crash into each other.",
+  "examples": [
+   {
+    "en": "Two cars <b>collided</b> at the intersection.",
+    "ko": "교차로에서 차 두 대가 충돌했어."
+   }
+  ],
+  "note": "명사 collision. when worlds collide는 '전혀 다른 두 세계가 만날 때'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "comeback",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "복귀, 재기; 재치 있는 응수",
+  "meaning_en": "A return to success after failure; also a quick, clever reply.",
+  "examples": [
+   {
+    "en": "The team made an amazing <b>comeback</b> in the second half.",
+    "ko": "그 팀은 후반전에 놀라운 역전극을 펼쳤어."
+   }
+  ],
+  "note": "K팝 '컴백'과 같은 단어. 말싸움의 '받아치기'도 comeback이에요(I couldn't think of a good comeback)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "commotion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소동, 소란",
+  "meaning_en": "A sudden noisy and confused situation.",
+  "examples": [
+   {
+    "en": "What's all the <b>commotion</b> outside?",
+    "ko": "밖에 무슨 소란이야?"
+   }
+  ],
+  "note": "fuss, uproar와 비슷해요. cause a commotion(소란을 일으키다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compassion",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "연민, 동정심",
+  "meaning_en": "A strong feeling of sympathy and wanting to help.",
+  "examples": [
+   {
+    "en": "She treats her patients with real <b>compassion</b>.",
+    "ko": "그녀는 진심 어린 연민으로 환자들을 대해."
+   }
+  ],
+  "note": "형용사 compassionate. pity는 내려다보는 '동정', compassion은 함께 아파하는 마음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compatible",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "잘 맞는, 호환되는",
+  "meaning_en": "Able to exist or work well together.",
+  "examples": [
+   {
+    "en": "We're just not <b>compatible</b> as a couple.",
+    "ko": "우리는 커플로선 그냥 안 맞아."
+   }
+  ],
+  "note": "기기의 '호환되는'(compatible with iPhone)과 사람의 '잘 맞는' 둘 다 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compelling",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "설득력 있는; 눈을 뗄 수 없는",
+  "meaning_en": "Very convincing, or so interesting you must pay attention.",
+  "examples": [
+   {
+    "en": "He made a <b>compelling</b> argument.",
+    "ko": "그는 설득력 있는 주장을 펼쳤어."
+   }
+  ],
+  "note": "compelling story(빠져드는 이야기), compelling evidence(설득력 있는 증거)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "competent",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "유능한, 능숙한",
+  "meaning_en": "Having enough skill to do something well.",
+  "examples": [
+   {
+    "en": "She's a very <b>competent</b> manager.",
+    "ko": "그녀는 아주 유능한 관리자야."
+   }
+  ],
+  "note": "'탁월한'보다는 '제 몫을 확실히 하는' 느낌. 반대는 incompetent(무능한)."
+ }
+]

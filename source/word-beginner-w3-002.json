@@ -1,0 +1,772 @@
+[
+ {
+  "level": "beginner",
+  "expression": "dead",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "죽은, (기계가) 꺼진, 완전히",
+  "meaning_en": "Not alive; (of a device) out of power; completely.",
+  "examples": [
+   {
+    "en": "My phone's <b>dead</b>. Can I borrow your charger?",
+    "ko": "폰 배터리 나갔어. 충전기 좀 빌려줄래?"
+   },
+   {
+    "en": "I'm <b>dead</b> serious. This isn't a joke.",
+    "ko": "나 완전 진지해. 농담 아니야."
+   }
+  ],
+  "note": "My phone is dead(폰 배터리 나갔어)는 매일 쓰는 표현. dead tired(완전 지친), dead serious(진지 그 자체)처럼 강조로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "deadly",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "치명적인",
+  "meaning_en": "Able to cause death.",
+  "examples": [
+   {
+    "en": "The <b>deadly</b> storm killed at least twenty people.",
+    "ko": "그 치명적인 폭풍으로 최소 스무 명이 숨졌다."
+   }
+  ],
+  "note": "뉴스에서 deadly crash(사망 사고), deadly virus(치명적인 바이러스)처럼 자주 등장해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dear",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "소중한, 친애하는",
+  "meaning_en": "Loved or important to you; used to begin a letter.",
+  "examples": [
+   {
+    "en": "This ring is very <b>dear</b> to me. It was my grandmother's.",
+    "ko": "이 반지는 나한테 정말 소중해. 할머니 거였거든."
+   }
+  ],
+  "note": "편지 첫머리 Dear ~ 외에, Oh dear!는 '어머, 이런'이라는 감탄. 부모님이 자식을 dear라고 부르기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "declare",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "선언하다, (세관에) 신고하다",
+  "meaning_en": "To state something officially; to tell customs about goods you bring in.",
+  "examples": [
+   {
+    "en": "Do you have anything to <b>declare</b>?",
+    "ko": "신고하실 물품 있으세요?"
+   },
+   {
+    "en": "The government <b>declared</b> a state of emergency.",
+    "ko": "정부가 비상사태를 선포했다."
+   }
+  ],
+  "note": "공항에서 Anything to declare?(신고할 물건 있어요?)라는 질문을 들을 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "decrease",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "줄다, 줄이다",
+  "meaning_en": "To become or make something smaller in number or amount.",
+  "examples": [
+   {
+    "en": "The number of tourists has <b>decreased</b> this year.",
+    "ko": "올해 관광객 수가 줄었어."
+   }
+  ],
+  "note": "반대말은 increase. 명사로 쓸 때는 앞에 강세(DE-crease)."
+ },
+ {
+  "level": "beginner",
+  "expression": "deep",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "깊은, (생각·감정이) 진지한",
+  "meaning_en": "Going far down; serious or intense.",
+  "examples": [
+   {
+    "en": "Take a <b>deep</b> breath and calm down.",
+    "ko": "심호흡하고 진정해."
+   },
+   {
+    "en": "We had a really <b>deep</b> conversation last night.",
+    "ko": "어젯밤에 진짜 진지한 대화를 나눴어."
+   }
+  ],
+  "note": "take a deep breath(심호흡하다), deep conversation(진지한 대화). 사람이 '생각이 깊다'고 할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "delighted",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "아주 기쁜",
+  "meaning_en": "Very pleased and happy.",
+  "examples": [
+   {
+    "en": "We're <b>delighted</b> to hear about your new job.",
+    "ko": "새 직장 소식 들어서 정말 기뻐요."
+   }
+  ],
+  "note": "happy보다 격식 있고 강한 기쁨. I'd be delighted to(기꺼이 할게요)는 정중한 수락 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "delicate",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "섬세한, 연약한, 민감한",
+  "meaning_en": "Easily broken or damaged; needing careful handling.",
+  "examples": [
+   {
+    "en": "This is a <b>delicate</b> topic, so be careful what you say.",
+    "ko": "민감한 주제니까 말 조심해."
+   }
+  ],
+  "note": "물건이 깨지기 쉬울 때, 주제가 조심스러울 때(a delicate issue) 둘 다 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "demand",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "요구하다",
+  "meaning_en": "To ask for something strongly, as if you have a right to it.",
+  "examples": [
+   {
+    "en": "The customer <b>demanded</b> a full refund.",
+    "ko": "그 손님은 전액 환불을 요구했어."
+   }
+  ],
+  "note": "ask보다 훨씬 강한 요구. 명사로 '수요'라는 뜻도 있어요: high demand(수요가 많음)."
+ },
+ {
+  "level": "beginner",
+  "expression": "department",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부서, 과",
+  "meaning_en": "A section of a company, store, school, or government.",
+  "examples": [
+   {
+    "en": "She works in the marketing <b>department</b>.",
+    "ko": "그녀는 마케팅 부서에서 일해."
+   }
+  ],
+  "note": "department store(백화점)도 여기서 나왔어요. 회사에서 What department are you in?(어느 부서세요?)"
+ },
+ {
+  "level": "beginner",
+  "expression": "departure",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "출발",
+  "meaning_en": "The act of leaving, especially on a trip.",
+  "examples": [
+   {
+    "en": "Please arrive two hours before <b>departure</b>.",
+    "ko": "출발 두 시간 전까지 와 주세요."
+   }
+  ],
+  "note": "공항의 Departures(출발)와 Arrivals(도착) 표지판으로 익숙하죠. 동사는 depart."
+ },
+ {
+  "level": "beginner",
+  "expression": "deposit",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "보증금, 예금",
+  "meaning_en": "Money paid first as a guarantee; money put into a bank.",
+  "examples": [
+   {
+    "en": "We paid a <b>deposit</b> of one month's rent.",
+    "ko": "보증금으로 한 달 치 월세를 냈어."
+   }
+  ],
+  "note": "월세 보증금도 deposit. 동사로 '입금하다'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "depressed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "우울한",
+  "meaning_en": "Very sad and without hope, sometimes as an illness.",
+  "examples": [
+   {
+    "en": "He's been <b>depressed</b> since he lost his job.",
+    "ko": "걔 실직한 뒤로 계속 우울해해."
+   }
+  ],
+  "note": "가벼운 기분엔 down이나 a bit low를 쓰고, depressed는 꽤 심한 우울을 뜻해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "describe",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "묘사하다, 설명하다",
+  "meaning_en": "To say what something or someone is like.",
+  "examples": [
+   {
+    "en": "Can you <b>describe</b> the man you saw?",
+    "ko": "본 남자를 좀 묘사해 줄래요?"
+   }
+  ],
+  "note": "describe about은 틀린 표현. describe + 대상을 바로 써요. 명사는 description."
+ },
+ {
+  "level": "beginner",
+  "expression": "desert",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "사막",
+  "meaning_en": "A large dry area with very little rain.",
+  "examples": [
+   {
+    "en": "It hardly ever rains in the <b>desert</b>.",
+    "ko": "사막에선 비가 거의 안 와."
+   }
+  ],
+  "note": "디저트 dessert(s가 두 개)와 철자 헷갈리기 쉬워요. 동사 desert(디저트처럼 발음)는 '버리고 떠나다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "dairy",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "유제품",
+  "meaning_en": "Milk and foods made from milk, like cheese and butter.",
+  "examples": [
+   {
+    "en": "I'm trying to cut out <b>dairy</b> for a while.",
+    "ko": "당분간 유제품을 끊어 보려고."
+   },
+   {
+    "en": "Is this cake <b>dairy</b>-free?",
+    "ko": "이 케이크 유제품 안 들어갔어요?"
+   }
+  ],
+  "note": "dairy-free(유제품 없는), dairy products(유제품)로 많이 써요. diary(일기)와 철자가 헷갈리기 쉬워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "destination",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "목적지, 여행지",
+  "meaning_en": "The place someone is going to.",
+  "examples": [
+   {
+    "en": "Bali is a popular honeymoon <b>destination</b>.",
+    "ko": "발리는 인기 신혼여행지야."
+   }
+  ],
+  "note": "popular tourist destination(인기 여행지)처럼 여행 기사에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "destroy",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "파괴하다, 망가뜨리다",
+  "meaning_en": "To damage something so badly that it cannot be used.",
+  "examples": [
+   {
+    "en": "The fire <b>destroyed</b> the whole building.",
+    "ko": "불이 건물 전체를 태워 버렸어."
+   }
+  ],
+  "note": "물건뿐 아니라 마음·평판을 망칠 때도 써요. 경기에서 '박살 내다'라는 구어 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "detour",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "우회로, 돌아가는 길",
+  "meaning_en": "A longer route taken to avoid something or to visit somewhere.",
+  "examples": [
+   {
+    "en": "We took a <b>detour</b> because of the road work.",
+    "ko": "도로 공사 때문에 돌아서 갔어."
+   }
+  ],
+  "note": "take a detour(돌아가다). 공사 표지판에서도 자주 봐요."
+ },
+ {
+  "level": "beginner",
+  "expression": "develop",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "개발하다, 발전시키다, 생기다",
+  "meaning_en": "To create or grow something; to start to have something.",
+  "examples": [
+   {
+    "en": "She <b>developed</b> a habit of checking her phone every five minutes.",
+    "ko": "그녀는 5분마다 폰을 확인하는 버릇이 생겼어."
+   }
+  ],
+  "note": "develop a habit(습관이 생기다), develop a cold(감기에 걸리다)처럼 '생기다'의 뜻도 중요해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dial",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(전화번호를) 누르다",
+  "meaning_en": "To press the numbers to make a phone call.",
+  "examples": [
+   {
+    "en": "I think I <b>dialed</b> the wrong number.",
+    "ko": "번호를 잘못 누른 것 같아."
+   }
+  ],
+  "note": "옛날 다이얼 전화에서 온 말이지만 지금도 '번호를 누르다'로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dim",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "어둑한, 희미한",
+  "meaning_en": "Not bright.",
+  "examples": [
+   {
+    "en": "The restaurant was too <b>dim</b> to read the menu.",
+    "ko": "식당이 너무 어두워서 메뉴를 못 읽겠더라."
+   }
+  ],
+  "note": "동사로 dim the lights(조명을 낮추다)도 자주 써요. 사람에게 쓰면 '좀 둔한'이라는 뜻."
+ },
+ {
+  "level": "beginner",
+  "expression": "dine",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "식사하다",
+  "meaning_en": "To eat dinner, especially in a formal way.",
+  "examples": [
+   {
+    "en": "Do you want to <b>dine</b> in or take it to go?",
+    "ko": "드시고 가세요, 포장하세요?"
+   }
+  ],
+  "note": "dine out(외식하다), dine-in(매장 식사)처럼 써요. eat보다 격식 있는 말."
+ },
+ {
+  "level": "beginner",
+  "expression": "dip",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "(소스 등에) 찍다, 살짝 담그다",
+  "meaning_en": "To put something into a liquid quickly and take it out.",
+  "examples": [
+   {
+    "en": "<b>Dip</b> the fries in the sauce.",
+    "ko": "감자튀김을 소스에 찍어 먹어."
+   }
+  ],
+  "note": "명사 dip은 '찍어 먹는 소스'. go for a dip은 '잠깐 수영하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "direction",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방향, 길 안내",
+  "meaning_en": "The way something is going; instructions on how to get somewhere.",
+  "examples": [
+   {
+    "en": "I think we're going in the wrong <b>direction</b>.",
+    "ko": "우리 반대 방향으로 가고 있는 것 같아."
+   }
+  ],
+  "note": "길을 물을 때 Can you give me directions?처럼 복수형으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "directly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "직접, 곧장",
+  "meaning_en": "Without anything or anyone in between.",
+  "examples": [
+   {
+    "en": "You should talk to your boss <b>directly</b>.",
+    "ko": "상사한테 직접 말하는 게 좋겠어."
+   }
+  ],
+  "note": "I'll talk to him directly(그 사람한테 직접 말할게). go directly to ~(바로 ~로 가다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "dirt",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "흙, 먼지, 때",
+  "meaning_en": "Soil or anything that makes things unclean.",
+  "examples": [
+   {
+    "en": "The kids came home covered in <b>dirt</b>.",
+    "ko": "애들이 흙투성이가 돼서 집에 왔어."
+   }
+  ],
+  "note": "dirt cheap은 '엄청 싼'이라는 회화 표현. 형용사 dirty와 연결해 기억하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "disabled",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "장애가 있는, (기능이) 꺼진",
+  "meaning_en": "Having a physical or mental condition that limits activity; turned off.",
+  "examples": [
+   {
+    "en": "This entrance is accessible for <b>disabled</b> visitors.",
+    "ko": "이 입구는 장애인 방문객도 이용할 수 있어요."
+   }
+  ],
+  "note": "요즘은 people with disabilities를 더 선호하기도 해요. 앱 설정에서 '비활성화됨'도 disabled."
+ },
+ {
+  "level": "beginner",
+  "expression": "disagree",
+  "type": "단어 · 동사",
+  "context": "일상 · 대화",
+  "meaning_ko": "동의하지 않다, 의견이 다르다",
+  "meaning_en": "To have a different opinion.",
+  "examples": [
+   {
+    "en": "I respectfully <b>disagree</b> with you on that.",
+    "ko": "그 부분은 죄송하지만 생각이 좀 달라요."
+   }
+  ],
+  "note": "I disagree는 꽤 직설적이라, 부드럽게는 I'm not sure I agree를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "disappear",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "사라지다",
+  "meaning_en": "To go where no one can see or find you.",
+  "examples": [
+   {
+    "en": "My keys just <b>disappeared</b>. I can't find them anywhere.",
+    "ko": "열쇠가 감쪽같이 사라졌어. 어디에도 없어."
+   }
+  ],
+  "note": "disappear into thin air(감쪽같이 사라지다). s 하나, p 두 개 철자 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "discover",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "발견하다, 알게 되다",
+  "meaning_en": "To find something or learn something for the first time.",
+  "examples": [
+   {
+    "en": "I <b>discovered</b> a great little café near my office.",
+    "ko": "회사 근처에 괜찮은 작은 카페를 발견했어."
+   }
+  ],
+  "note": "find out보다 약간 격식 있는 말. 새로운 곳·사실을 '알게 되다'에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "discuss",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "논의하다, 의논하다",
+  "meaning_en": "To talk about something with other people.",
+  "examples": [
+   {
+    "en": "Let's <b>discuss</b> this at the meeting tomorrow.",
+    "ko": "이건 내일 회의에서 논의하자."
+   }
+  ],
+  "note": "discuss about은 틀린 표현이에요. discuss + 주제를 바로 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "disease",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "병, 질병",
+  "meaning_en": "An illness affecting people, animals, or plants.",
+  "examples": [
+   {
+    "en": "Heart <b>disease</b> runs in my family.",
+    "ko": "우리 집안에 심장병 내력이 있어."
+   }
+  ],
+  "note": "illness보다 의학적·구체적인 병. heart disease(심장병)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dislike",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "싫어하다",
+  "meaning_en": "To not like someone or something.",
+  "examples": [
+   {
+    "en": "I <b>dislike</b> people who are rude to waiters.",
+    "ko": "직원한테 무례한 사람 정말 별로야."
+   }
+  ],
+  "note": "hate보다 약한 '별로 안 좋아하다'. 명사로 likes and dislikes(좋아하는 것과 싫어하는 것)."
+ },
+ {
+  "level": "beginner",
+  "expression": "display",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "진열, 전시, 화면",
+  "meaning_en": "Things arranged for people to see; a screen.",
+  "examples": [
+   {
+    "en": "The cakes on <b>display</b> all look delicious.",
+    "ko": "진열된 케이크가 다 맛있어 보여."
+   }
+  ],
+  "note": "on display(전시 중인). 동사로 '드러내다, 보여 주다'도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dive",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "다이빙하다, 뛰어들다",
+  "meaning_en": "To jump into water head first; to start something eagerly.",
+  "examples": [
+   {
+    "en": "He <b>dove</b> into the pool without checking how deep it was.",
+    "ko": "걔는 깊이도 안 보고 수영장에 뛰어들었어."
+   }
+  ],
+  "note": "dive into는 '~에 뛰어들다, 몰두하다'. 과거형은 dived 또는 미국에선 dove."
+ },
+ {
+  "level": "beginner",
+  "expression": "divide",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "나누다",
+  "meaning_en": "To separate something into parts.",
+  "examples": [
+   {
+    "en": "Let's <b>divide</b> the bill between the four of us.",
+    "ko": "계산서 넷이서 나눠 내자."
+   }
+  ],
+  "note": "divide A into B(A를 B로 나누다). 나눗셈도 divide예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dorm",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "기숙사",
+  "meaning_en": "A building where students live; short for dormitory.",
+  "examples": [
+   {
+    "en": "I lived in a <b>dorm</b> my first year of college.",
+    "ko": "대학교 1학년 때는 기숙사에서 살았어."
+   }
+  ],
+  "note": "대학생들은 거의 dorm이라고 줄여 말해요. roommate와 같이 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "점",
+  "meaning_en": "A small round mark.",
+  "examples": [
+   {
+    "en": "The meeting starts at nine on the <b>dot</b>.",
+    "ko": "회의는 9시 정각에 시작해."
+   }
+  ],
+  "note": "이메일·웹 주소의 '.'은 dot이라고 읽어요. on the dot은 '정각에'."
+ },
+ {
+  "level": "beginner",
+  "expression": "double",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "두 배의, 2인용의",
+  "meaning_en": "Twice as much; made for two.",
+  "examples": [
+   {
+    "en": "I'd like a <b>double</b> room for two nights.",
+    "ko": "2인실로 이틀 밤 묵고 싶어요."
+   },
+   {
+    "en": "Can you <b>double</b>-check the address?",
+    "ko": "주소 한 번 더 확인해 줄래?"
+   }
+  ],
+  "note": "double room(2인실), double-check(재확인하다)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "downtown",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "시내에(서), 도심으로",
+  "meaning_en": "In or to the center of a city.",
+  "examples": [
+   {
+    "en": "Let's go <b>downtown</b> and grab dinner.",
+    "ko": "시내 가서 저녁 먹자."
+   }
+  ],
+  "note": "미국에서 '시내, 번화가'라는 뜻. go downtown(시내에 가다), 앞에 to를 붙이지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "draft",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "초안, 초고",
+  "meaning_en": "An early version of a piece of writing.",
+  "examples": [
+   {
+    "en": "Can you look over my first <b>draft</b>?",
+    "ko": "내 초안 좀 봐 줄래?"
+   }
+  ],
+  "note": "first draft(초안). 영국 철자는 draught. 동사로 '징병하다'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배수구, 하수구",
+  "meaning_en": "A pipe or hole that takes away dirty water.",
+  "examples": [
+   {
+    "en": "Hair is clogging the shower <b>drain</b> again.",
+    "ko": "또 머리카락 때문에 샤워실 배수구가 막혔어."
+   }
+  ],
+  "note": "go down the drain은 '물거품이 되다'. 동사 drain은 '물을 빼다, 진을 빼다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "dress",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "옷을 입다",
+  "meaning_en": "To put clothes on.",
+  "examples": [
+   {
+    "en": "Hurry up and get <b>dressed</b>. We're late!",
+    "ko": "빨리 옷 입어. 우리 늦었어!"
+   }
+  ],
+  "note": "get dressed(옷 입다), dress up(차려입다), dressed in black(검은 옷 입은)으로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drowsy",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "졸린, 나른한",
+  "meaning_en": "Feeling sleepy and not fully awake.",
+  "examples": [
+   {
+    "en": "This medicine makes me <b>drowsy</b>.",
+    "ko": "이 약 먹으면 졸려."
+   }
+  ],
+  "note": "약 설명서에 may cause drowsiness(졸음이 올 수 있음)가 자주 나와요. sleepy보다 약간 무거운 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "drugstore",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "약국, 드러그스토어",
+  "meaning_en": "A store that sells medicine and everyday items.",
+  "examples": [
+   {
+    "en": "I'm going to the <b>drugstore</b> to get some cold medicine.",
+    "ko": "감기약 사러 약국 갈 거야."
+   }
+  ],
+  "note": "미국식 표현. 영국은 chemist's, 약사가 조제하는 곳은 pharmacy."
+ },
+ {
+  "level": "beginner",
+  "expression": "dryer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "건조기, 드라이기",
+  "meaning_en": "A machine for drying clothes or hair.",
+  "examples": [
+   {
+    "en": "Can you take the clothes out of the <b>dryer</b>?",
+    "ko": "건조기에서 빨래 좀 꺼내 줄래?"
+   }
+  ],
+  "note": "hair dryer(헤어드라이어). 세탁기는 washer, 건조기는 dryer."
+ },
+ {
+  "level": "beginner",
+  "expression": "dusk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해 질 녘, 황혼",
+  "meaning_en": "The time just before night when it gets dark.",
+  "examples": [
+   {
+    "en": "The park closes at <b>dusk</b>.",
+    "ko": "공원은 해 질 녘에 문을 닫아."
+   }
+  ],
+  "note": "from dawn to dusk(새벽부터 해 질 녘까지)라는 짝꿍 표현으로 기억하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dye",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "염색하다",
+  "meaning_en": "To change the color of something, like hair or cloth.",
+  "examples": [
+   {
+    "en": "I <b>dyed</b> my hair blue last summer.",
+    "ko": "작년 여름에 머리를 파란색으로 염색했어."
+   }
+  ],
+  "note": "die(죽다)와 발음이 같아요. dyed hair(염색한 머리)."
+ },
+ {
+  "level": "beginner",
+  "expression": "daydream",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "공상하다, 멍때리며 딴생각하다",
+  "meaning_en": "To think about pleasant things instead of what you should be doing.",
+  "examples": [
+   {
+    "en": "Stop <b>daydreaming</b> and finish your homework.",
+    "ko": "딴생각 그만하고 숙제 끝내."
+   }
+  ],
+  "note": "명사로도 써요. 수업 시간에 딴생각할 때 딱 맞는 단어예요."
+ }
+]

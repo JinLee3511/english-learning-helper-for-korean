@@ -1,0 +1,752 @@
+[
+  {
+    "level": "intermediate",
+    "expression": "authority",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "권한; 당국; 권위자",
+    "meaning_en": "The power to make decisions; or officials in charge.",
+    "examples": [
+      {
+        "en": "The local <b>authorities</b> closed the beach.",
+        "ko": "지역 당국이 해변을 폐쇄했어."
+      }
+    ],
+    "note": "the authorities(당국)는 복수형. an authority on ~는 '~의 권위자'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "autonomy",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "자율성, 자치권",
+    "meaning_en": "The freedom to make your own decisions.",
+    "examples": [
+      {
+        "en": "I like that this job gives me a lot of <b>autonomy</b>.",
+        "ko": "이 일은 자율성이 많아서 좋아."
+      }
+    ],
+    "note": "형용사 autonomous(자율의) — autonomous vehicle은 자율주행차."
+  },
+  {
+    "level": "intermediate",
+    "expression": "autopsy",
+    "type": "단어 · 명사",
+    "context": "영화·드라마",
+    "meaning_ko": "부검",
+    "meaning_en": "An examination of a dead body to find the cause of death.",
+    "examples": [
+      {
+        "en": "The <b>autopsy</b> showed he was poisoned.",
+        "ko": "부검 결과 그는 독살당한 걸로 나왔어."
+      }
+    ],
+    "note": "범죄 드라마 필수. 영국에서는 post-mortem이라고도 해요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "avenge",
+    "type": "단어 · 동사",
+    "context": "영화·드라마",
+    "meaning_ko": "복수하다",
+    "meaning_en": "To punish someone for harm done to you or someone you love.",
+    "examples": [
+      {
+        "en": "He swore to <b>avenge</b> his brother's death.",
+        "ko": "그는 형의 죽음을 복수하겠다고 맹세했어."
+      }
+    ],
+    "note": "avenge는 정의로운 복수 느낌, revenge는 명사로 주로 씀. 영화 Avengers가 이 단어."
+  },
+  {
+    "level": "intermediate",
+    "expression": "avid",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "열렬한, 열성적인",
+    "meaning_en": "Very enthusiastic about something.",
+    "examples": [
+      {
+        "en": "My dad is an <b>avid</b> golfer.",
+        "ko": "우리 아빠는 골프광이야."
+      }
+    ],
+    "note": "avid reader(엄청난 독서가), avid fan처럼 취미 앞에 자주 붙어요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "awe",
+    "type": "단어 · 명사",
+    "context": "감정",
+    "meaning_ko": "경외감",
+    "meaning_en": "A feeling of great respect mixed with wonder.",
+    "examples": [
+      {
+        "en": "We stood in <b>awe</b> of the Grand Canyon.",
+        "ko": "그랜드캐니언 앞에서 우리는 넋을 잃고 서 있었어."
+      }
+    ],
+    "note": "in awe of ~. awesome, awful도 원래 이 단어에서 나왔어요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "abort",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "(계획을) 중단하다, 취소하다",
+    "meaning_en": "To stop a plan or process before it is finished.",
+    "examples": [
+      {
+        "en": "We had to <b>abort</b> the mission because of the weather.",
+        "ko": "날씨 때문에 작전을 중단해야 했어."
+      }
+    ],
+    "note": "일상·IT에서 '중단하다'로 많이 씀. 명사 abortion은 '낙태'라서 민감한 단어예요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "absorb",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "흡수하다; 몰두시키다",
+    "meaning_en": "To take in liquid or information; or to hold someone's attention completely.",
+    "examples": [
+      {
+        "en": "I was so <b>absorbed</b> in the book that I missed my stop.",
+        "ko": "책에 너무 빠져서 내릴 역을 지나쳤어."
+      }
+    ],
+    "note": "be absorbed in ~(~에 몰두하다). self-absorbed는 '자기밖에 모르는'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "abusive",
+    "type": "단어 · 형용사",
+    "context": "관계",
+    "meaning_ko": "학대하는, 폭력적인; 욕설을 하는",
+    "meaning_en": "Treating someone cruelly, physically or verbally.",
+    "examples": [
+      {
+        "en": "She finally left her <b>abusive</b> husband.",
+        "ko": "그녀는 마침내 폭력적인 남편을 떠났어."
+      }
+    ],
+    "note": "abusive relationship(학대 관계), abusive language(욕설)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "accessible",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "접근하기 쉬운, 이용 가능한",
+    "meaning_en": "Easy to reach, use, or understand.",
+    "examples": [
+      {
+        "en": "The building is fully wheelchair <b>accessible</b>.",
+        "ko": "그 건물은 휠체어로 완전히 이용 가능해."
+      }
+    ],
+    "note": "책·강의가 accessible하면 '이해하기 쉬운'. 명사 accessibility(접근성)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "accessory",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "액세서리; 부속품; 공범",
+    "meaning_en": "An extra item, like jewelry or a bag, or a part added to something.",
+    "examples": [
+      {
+        "en": "She never leaves home without a few <b>accessories</b>.",
+        "ko": "그녀는 액세서리 몇 개 없이는 절대 외출 안 해."
+      }
+    ],
+    "note": "가방·벨트·모자까지 포함하는 넓은 말. 법률에서 accessory to murder는 '살인 방조범'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "accusation",
+    "type": "단어 · 명사",
+    "context": "관계",
+    "meaning_ko": "비난, 고발",
+    "meaning_en": "A claim that someone has done something wrong.",
+    "examples": [
+      {
+        "en": "That's a serious <b>accusation</b>.",
+        "ko": "그건 심각한 비난이야."
+      }
+    ],
+    "note": "make an accusation, deny an accusation. 동사 accuse."
+  },
+  {
+    "level": "intermediate",
+    "expression": "addictive",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "중독성 있는",
+    "meaning_en": "Making you want more and more.",
+    "examples": [
+      {
+        "en": "This game is seriously <b>addictive</b>.",
+        "ko": "이 게임 진짜 중독성 있어."
+      }
+    ],
+    "note": "addictive는 중독시키는 '대상', addicted는 중독된 '사람'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "administration",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "행정부; 관리, 행정",
+    "meaning_en": "The government of a country, especially the US; or the work of managing.",
+    "examples": [
+      {
+        "en": "The new <b>administration</b> promised tax cuts.",
+        "ko": "새 행정부는 감세를 약속했어."
+      }
+    ],
+    "note": "the Biden administration처럼 미국 정권을 말할 때 씀. 줄여서 admin(관리 업무, 관리자)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "adorable",
+    "type": "단어 · 형용사",
+    "context": "감정",
+    "meaning_ko": "너무 사랑스러운, 귀여운",
+    "meaning_en": "Very cute and lovable.",
+    "examples": [
+      {
+        "en": "Your baby is <b>adorable</b>!",
+        "ko": "아기 너무 귀여워요!"
+      }
+    ],
+    "note": "cute보다 한층 강한 감탄. 아기·동물·커플에 자주 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "affectionate",
+    "type": "단어 · 형용사",
+    "context": "관계",
+    "meaning_ko": "다정한, 애정 표현이 많은",
+    "meaning_en": "Showing love and care.",
+    "examples": [
+      {
+        "en": "Our cat is really <b>affectionate</b>. She follows me everywhere.",
+        "ko": "우리 고양이는 진짜 애교가 많아. 어디든 따라다녀."
+      }
+    ],
+    "note": "스킨십·애정 표현을 잘하는 사람이나 동물에 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "affiliate",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "계열사, 제휴사",
+    "meaning_en": "A company or organization connected to a larger one.",
+    "examples": [
+      {
+        "en": "The station is a local <b>affiliate</b> of NBC.",
+        "ko": "그 방송국은 NBC의 지역 계열사야."
+      }
+    ],
+    "note": "affiliate marketing(제휴 마케팅), be affiliated with ~(~와 관련된/소속된)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "agreeable",
+    "type": "단어 · 형용사",
+    "context": "관계",
+    "meaning_ko": "기분 좋은; 기꺼이 동의하는",
+    "meaning_en": "Pleasant; or willing to agree.",
+    "examples": [
+      {
+        "en": "He seemed <b>agreeable</b> to the idea.",
+        "ko": "그는 그 아이디어에 흔쾌히 동의하는 것 같았어."
+      }
+    ],
+    "note": "성격 5요인(Big Five)의 '친화성'이 agreeableness."
+  },
+  {
+    "level": "intermediate",
+    "expression": "ailment",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "(가벼운) 병, 질환",
+    "meaning_en": "A minor illness.",
+    "examples": [
+      {
+        "en": "Grandpa has all sorts of little <b>ailments</b>.",
+        "ko": "할아버지는 자잘한 병치레가 많으셔."
+      }
+    ],
+    "note": "disease보다 가볍고 흔한 증상에 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "aimless",
+    "type": "단어 · 형용사",
+    "context": "감정",
+    "meaning_ko": "목적 없는, 방황하는",
+    "meaning_en": "Without a purpose or direction.",
+    "examples": [
+      {
+        "en": "I spent my twenties feeling kind of <b>aimless</b>.",
+        "ko": "20대엔 좀 목표 없이 방황하는 기분이었어."
+      }
+    ],
+    "note": "aimlessly wander(정처 없이 떠돌다)처럼 부사로도 자주."
+  },
+  {
+    "level": "intermediate",
+    "expression": "alcoholic",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "알코올 중독자",
+    "meaning_en": "A person who is addicted to alcohol.",
+    "examples": [
+      {
+        "en": "His father was an <b>alcoholic</b>.",
+        "ko": "그의 아버지는 알코올 중독자였어."
+      }
+    ],
+    "note": "형용사로 alcoholic drinks(알코올 음료)도 씀. -holic은 workaholic 같은 말의 원조."
+  },
+  {
+    "level": "intermediate",
+    "expression": "algorithm",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "알고리즘",
+    "meaning_en": "A set of rules a computer follows, like those that decide what you see online.",
+    "examples": [
+      {
+        "en": "The <b>algorithm</b> keeps showing me cat videos.",
+        "ko": "알고리즘이 계속 고양이 영상만 보여줘."
+      }
+    ],
+    "note": "SNS·유튜브 추천 맥락에서 일상어가 됨. the algorithm blessed me(알고리즘의 선택을 받았다)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "ambassador",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "대사; 홍보대사",
+    "meaning_en": "An official who represents their country abroad; or a brand representative.",
+    "examples": [
+      {
+        "en": "She was named a brand <b>ambassador</b> for the company.",
+        "ko": "그녀는 그 회사의 브랜드 홍보대사로 선정됐어."
+      }
+    ],
+    "note": "대사관은 embassy."
+  },
+  {
+    "level": "intermediate",
+    "expression": "ammunition",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "탄약; 공격 거리",
+    "meaning_en": "Bullets and shells; or information used against someone.",
+    "examples": [
+      {
+        "en": "Don't give them any more <b>ammunition</b>.",
+        "ko": "그쪽에 더 이상 공격 거리를 주지 마."
+      }
+    ],
+    "note": "줄여서 ammo. 논쟁에서 상대가 쓸 '약점'이라는 비유로 자주 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "amplify",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "증폭하다, 키우다",
+    "meaning_en": "To make something louder or stronger.",
+    "examples": [
+      {
+        "en": "Social media tends to <b>amplify</b> outrage.",
+        "ko": "SNS는 분노를 키우는 경향이 있어."
+      }
+    ],
+    "note": "앰프(amplifier)가 이 단어. amplify voices(목소리를 키워 주다)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "angst",
+    "type": "단어 · 명사",
+    "context": "감정",
+    "meaning_ko": "(막연한) 불안, 고뇌",
+    "meaning_en": "A feeling of anxiety, especially about life.",
+    "examples": [
+      {
+        "en": "The album is full of teenage <b>angst</b>.",
+        "ko": "그 앨범은 십 대의 불안으로 가득해."
+      }
+    ],
+    "note": "teenage angst(사춘기 고뇌)가 대표 짝. 독일어에서 온 말."
+  },
+  {
+    "level": "intermediate",
+    "expression": "animated",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "활기찬; 애니메이션의",
+    "meaning_en": "Full of energy and excitement; also made as a cartoon.",
+    "examples": [
+      {
+        "en": "She gets really <b>animated</b> when she talks about music.",
+        "ko": "그녀는 음악 얘기만 하면 엄청 신나서 말해."
+      }
+    ],
+    "note": "an animated movie(애니메이션 영화). 대화가 animated하면 '열띤'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "antique",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "골동품",
+    "meaning_en": "An old and valuable object.",
+    "examples": [
+      {
+        "en": "This clock is an <b>antique</b> from my grandmother.",
+        "ko": "이 시계는 할머니한테 물려받은 골동품이야."
+      }
+    ],
+    "note": "antique shop(골동품 가게). 오래돼서 가치가 있는 것, 그냥 낡은 건 old."
+  },
+  {
+    "level": "intermediate",
+    "expression": "apparel",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "의류",
+    "meaning_en": "Clothing, especially in stores.",
+    "examples": [
+      {
+        "en": "The store sells athletic <b>apparel</b>.",
+        "ko": "그 매장은 운동복을 팔아요."
+      }
+    ],
+    "note": "clothing의 상업적 표현. 매장 안내·브랜드 설명에 자주 나와요."
+  },
+  {
+    "level": "intermediate",
+    "expression": "applicable",
+    "type": "단어 · 형용사",
+    "context": "직장",
+    "meaning_ko": "해당되는, 적용 가능한",
+    "meaning_en": "Relevant or able to be used in a situation.",
+    "examples": [
+      {
+        "en": "Fill in the boxes that are <b>applicable</b> to you.",
+        "ko": "해당되는 칸만 작성하세요."
+      }
+    ],
+    "note": "서류에 N/A는 not applicable(해당 없음)의 약자."
+  },
+  {
+    "level": "intermediate",
+    "expression": "appraisal",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "평가, 감정",
+    "meaning_en": "An assessment of the value or quality of something.",
+    "examples": [
+      {
+        "en": "My annual performance <b>appraisal</b> is next week.",
+        "ko": "다음 주에 연례 인사 평가가 있어."
+      }
+    ],
+    "note": "부동산·보석 '감정'도 appraisal. 동사 appraise."
+  },
+  {
+    "level": "intermediate",
+    "expression": "arbitration",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "중재",
+    "meaning_en": "Settling a dispute by having a neutral person decide.",
+    "examples": [
+      {
+        "en": "The dispute went to <b>arbitration</b>.",
+        "ko": "그 분쟁은 중재로 넘어갔어."
+      }
+    ],
+    "note": "노사·스포츠 계약 분쟁 기사에 자주 나와요. 중재인 arbitrator."
+  },
+  {
+    "level": "intermediate",
+    "expression": "archive",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "기록 보관소, 아카이브",
+    "meaning_en": "A collection of old records or documents.",
+    "examples": [
+      {
+        "en": "I found the old photos in the newspaper's <b>archive</b>.",
+        "ko": "신문사 아카이브에서 옛날 사진을 찾았어."
+      }
+    ],
+    "note": "동사로 이메일을 archive(보관함으로 이동)하다도 일상적."
+  },
+  {
+    "level": "intermediate",
+    "expression": "aroma",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "(좋은) 향기",
+    "meaning_en": "A pleasant smell, especially of food or drink.",
+    "examples": [
+      {
+        "en": "I love the <b>aroma</b> of fresh coffee.",
+        "ko": "갓 내린 커피 향이 너무 좋아."
+      }
+    ],
+    "note": "smell보다 긍정적이고 음식에 주로 씀. aromatherapy(향기 요법)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "array",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "다양한 것들, 배열",
+    "meaning_en": "A large group of things.",
+    "examples": [
+      {
+        "en": "The menu has a wide <b>array</b> of options.",
+        "ko": "메뉴에 선택지가 정말 다양해."
+      }
+    ],
+    "note": "a wide array of ~ 형태가 거의 굳어 있음. 프로그래밍의 '배열'도 array."
+  },
+  {
+    "level": "intermediate",
+    "expression": "artisan",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "장인",
+    "meaning_en": "A skilled worker who makes things by hand.",
+    "examples": [
+      {
+        "en": "They sell <b>artisan</b> bread and cheese.",
+        "ko": "거기서 수제 빵이랑 치즈를 팔아."
+      }
+    ],
+    "note": "형용사처럼 artisan coffee(수제 커피)로 많이 씀. 형용사 artisanal."
+  },
+  {
+    "level": "intermediate",
+    "expression": "aspiring",
+    "type": "단어 · 형용사",
+    "context": "직장",
+    "meaning_ko": "~ 지망생인",
+    "meaning_en": "Wanting to become a particular thing.",
+    "examples": [
+      {
+        "en": "He's an <b>aspiring</b> actor working as a waiter.",
+        "ko": "그는 웨이터로 일하는 배우 지망생이야."
+      }
+    ],
+    "note": "aspiring writer/singer처럼 직업 앞에 붙여 '~ 지망생'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "assumption",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "추측, 가정",
+    "meaning_en": "Something you think is true without proof.",
+    "examples": [
+      {
+        "en": "You're making a lot of <b>assumptions</b> about me.",
+        "ko": "너 나에 대해 넘겨짚는 게 너무 많아."
+      }
+    ],
+    "note": "make an assumption(추측하다). 동사 assume."
+  },
+  {
+    "level": "intermediate",
+    "expression": "astounding",
+    "type": "단어 · 형용사",
+    "context": "감정",
+    "meaning_ko": "믿기 힘든, 경이로운",
+    "meaning_en": "Extremely surprising.",
+    "examples": [
+      {
+        "en": "The results were <b>astounding</b>.",
+        "ko": "결과가 믿기 힘들 정도였어."
+      }
+    ],
+    "note": "astonishing과 비슷한 강도. 보통 긍정적인 놀라움."
+  },
+  {
+    "level": "intermediate",
+    "expression": "astray",
+    "type": "단어 · 부사",
+    "context": "일상",
+    "meaning_ko": "길을 잃고, 빗나가서",
+    "meaning_en": "Away from the right path.",
+    "examples": [
+      {
+        "en": "My package must have gone <b>astray</b>.",
+        "ko": "내 택배가 어디로 잘못 간 게 분명해."
+      }
+    ],
+    "note": "go astray(분실되다, 빗나가다), lead someone astray(나쁜 길로 꾀다)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "attain",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "이루다, 달성하다",
+    "meaning_en": "To achieve something after effort.",
+    "examples": [
+      {
+        "en": "Few people ever <b>attain</b> that level of success.",
+        "ko": "그 정도 성공을 이루는 사람은 극소수야."
+      }
+    ],
+    "note": "achieve의 격식 버전. attainable goals(달성 가능한 목표)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "attendance",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "출석; 참석자 수",
+    "meaning_en": "Being present at an event; or the number of people present.",
+    "examples": [
+      {
+        "en": "<b>Attendance</b> at the game was lower than expected.",
+        "ko": "경기 관중 수가 예상보다 적었어."
+      }
+    ],
+    "note": "take attendance(출석을 부르다). attendant는 '안내원, 승무원'."
+  },
+  {
+    "level": "intermediate",
+    "expression": "attire",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "복장",
+    "meaning_en": "Clothes, especially formal ones.",
+    "examples": [
+      {
+        "en": "Business <b>attire</b> is required.",
+        "ko": "비즈니스 정장 차림 필수입니다."
+      }
+    ],
+    "note": "초대장의 드레스 코드 표기에 자주 나와요. casual attire(평상복)."
+  },
+  {
+    "level": "intermediate",
+    "expression": "attribute",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "~의 덕분으로 보다",
+    "meaning_en": "To say something is caused by something.",
+    "examples": [
+      {
+        "en": "He <b>attributes</b> his long life to daily walks.",
+        "ko": "그는 장수 비결이 매일 걷기라고 생각해."
+      }
+    ],
+    "note": "attribute A to B. 명사 attribute(속성, 특징)는 앞에 강세."
+  },
+  {
+    "level": "intermediate",
+    "expression": "authorize",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "권한을 주다, 승인하다",
+    "meaning_en": "To give official permission.",
+    "examples": [
+      {
+        "en": "Only managers can <b>authorize</b> refunds.",
+        "ko": "환불은 매니저만 승인할 수 있어요."
+      }
+    ],
+    "note": "unauthorized access(무단 접근). 명사 authorization."
+  },
+  {
+    "level": "intermediate",
+    "expression": "avalanche",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "눈사태; 쇄도",
+    "meaning_en": "A large mass of snow falling down a mountain; or a sudden huge amount.",
+    "examples": [
+      {
+        "en": "We got an <b>avalanche</b> of complaints after the update.",
+        "ko": "업데이트 후에 불만이 쏟아졌어."
+      }
+    ],
+    "note": "비유적 '폭주, 쇄도'로 자주 씀."
+  },
+  {
+    "level": "intermediate",
+    "expression": "aviation",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "항공(업)",
+    "meaning_en": "The business or activity of flying aircraft.",
+    "examples": [
+      {
+        "en": "He works in the <b>aviation</b> industry.",
+        "ko": "그는 항공 업계에서 일해."
+      }
+    ],
+    "note": "civil aviation(민간 항공). 조종사 aviator."
+  },
+  {
+    "level": "intermediate",
+    "expression": "awareness",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "인식, 의식",
+    "meaning_en": "Knowledge or understanding of something.",
+    "examples": [
+      {
+        "en": "The campaign aims to raise <b>awareness</b> about mental health.",
+        "ko": "그 캠페인은 정신 건강에 대한 인식을 높이는 게 목표야."
+      }
+    ],
+    "note": "raise awareness(인식을 높이다)가 공식 같은 짝."
+  },
+  {
+    "level": "intermediate",
+    "expression": "axis",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "축",
+    "meaning_en": "An imaginary line around which something turns.",
+    "examples": [
+      {
+        "en": "The Earth rotates on its <b>axis</b>.",
+        "ko": "지구는 자전축을 따라 돌아."
+      }
+    ],
+    "note": "그래프의 x축, y축. 복수형 axes."
+  },
+  {
+    "level": "intermediate",
+    "expression": "absentminded",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "건망증이 있는, 딴생각하는",
+    "meaning_en": "Often forgetting things because you're thinking of something else.",
+    "examples": [
+      {
+        "en": "My dad is so <b>absentminded</b>. He lost his glasses on his head.",
+        "ko": "우리 아빠 진짜 깜빡깜빡해. 안경 머리에 얹어 놓고 찾으셨어."
+      }
+    ],
+    "note": "absent-minded로 하이픈 넣어 쓰기도 해요. absentminded professor(덜렁대는 교수) 캐릭터가 유명."
+  }
+]

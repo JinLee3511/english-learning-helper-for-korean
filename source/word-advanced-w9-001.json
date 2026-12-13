@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "taciturn",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "과묵한, 말수 적은",
+  "meaning_en": "Saying very little; not talkative.",
+  "examples": [
+   {
+    "en": "Her father was a <b>taciturn</b> man who rarely showed emotion.",
+    "ko": "그녀의 아버지는 감정을 거의 드러내지 않는 과묵한 사람이었다."
+   }
+  ],
+  "note": "quiet보다 문어적이고, 무뚝뚝하다는 느낌이 담겨 있어요. 소설 인물 묘사에 자주 나옵니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "tacit",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "암묵적인, 무언의",
+  "meaning_en": "Understood without being said directly.",
+  "examples": [
+   {
+    "en": "There was a <b>tacit</b> agreement not to talk about politics at dinner.",
+    "ko": "저녁 식사 때 정치 얘기는 하지 않는다는 암묵적인 합의가 있었다."
+   }
+  ],
+  "note": "tacit approval(묵인), tacit understanding(암묵적 이해)처럼 짝지어 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "tangible",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "실체가 있는, 구체적인",
+  "meaning_en": "Real and able to be shown or measured.",
+  "examples": [
+   {
+    "en": "We need to see <b>tangible</b> results by the end of the quarter.",
+    "ko": "분기 말까지 눈에 보이는 성과가 나와야 해."
+   }
+  ],
+  "note": "원래 '만질 수 있는'. 반대는 intangible(무형의), 직장·경제 기사에 단골."
+ },
+ {
+  "level": "advanced",
+  "expression": "tantamount",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "~나 다름없는, ~와 마찬가지인",
+  "meaning_en": "Equivalent in seriousness to something.",
+  "examples": [
+   {
+    "en": "Refusing to answer would be <b>tantamount</b> to admitting guilt.",
+    "ko": "대답을 거부하는 건 죄를 인정하는 거나 다름없다."
+   }
+  ],
+  "note": "항상 tantamount to 형태. 부정적인 것과 같다고 할 때 주로 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "tarnish",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "(명성을) 더럽히다, 손상시키다",
+  "meaning_en": "To damage someone's reputation.",
+  "examples": [
+   {
+    "en": "The scandal <b>tarnished</b> his reputation forever.",
+    "ko": "그 스캔들로 그의 명성은 영원히 얼룩졌다."
+   }
+  ],
+  "note": "원래 금속이 '변색되다'. reputation, image, legacy와 자주 어울려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tawdry",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "싸구려의, 저속한",
+  "meaning_en": "Cheap, showy, and of poor quality, or morally unpleasant.",
+  "examples": [
+   {
+    "en": "The tabloids loved every <b>tawdry</b> detail of the affair.",
+    "ko": "타블로이드는 그 불륜의 시시콜콜하고 저속한 내용을 신나게 다뤘다."
+   }
+  ],
+  "note": "tacky보다 문어적이고, 추문의 '지저분한 디테일'에 자주 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "temerity",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "무모함, 뻔뻔함",
+  "meaning_en": "Excessive confidence or boldness; nerve.",
+  "examples": [
+   {
+    "en": "He had the <b>temerity</b> to criticize my work after showing up late.",
+    "ko": "그는 지각해 놓고 뻔뻔하게 내 일을 비판했다."
+   }
+  ],
+  "note": "have the temerity to ~ 형태로 '감히 ~하다'. 구어의 have the nerve to와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tenacious",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "끈질긴, 집요한",
+  "meaning_en": "Determined and not giving up easily.",
+  "examples": [
+   {
+    "en": "She's a <b>tenacious</b> reporter who never drops a story.",
+    "ko": "그녀는 한번 잡은 기사는 절대 놓지 않는 집요한 기자다."
+   }
+  ],
+  "note": "명사 tenacity. persistent와 비슷한 칭찬 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tenuous",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "빈약한, 미약한",
+  "meaning_en": "Very weak or slight.",
+  "examples": [
+   {
+    "en": "The link between the two cases is <b>tenuous</b> at best.",
+    "ko": "두 사건의 연관성은 좋게 봐도 빈약하다."
+   }
+  ],
+  "note": "tenuous connection/link/grip 형태로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "untenable",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "유지할 수 없는, 옹호할 수 없는",
+  "meaning_en": "Impossible to defend or continue.",
+  "examples": [
+   {
+    "en": "After the leak, his position as CEO became <b>untenable</b>.",
+    "ko": "유출 사태 이후 그는 CEO 자리를 더는 버틸 수 없게 됐다."
+   }
+  ],
+  "note": "주장·입장이 '방어 불가능한'. 사임 기사에 자주 등장합니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "terse",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "간결한, 퉁명스러운",
+  "meaning_en": "Using very few words, often in an unfriendly way.",
+  "examples": [
+   {
+    "en": "I got a <b>terse</b> email from my boss: \"See me now.\"",
+    "ko": "상사한테 퉁명스러운 메일이 왔어. \"지금 나 좀 봐.\""
+   }
+  ],
+  "note": "concise는 긍정적 간결함, terse는 차갑고 짧은 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "testament",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "증거, 증명",
+  "meaning_en": "Something that shows clearly that something else is true.",
+  "examples": [
+   {
+    "en": "The packed theater is a <b>testament</b> to her popularity.",
+    "ko": "꽉 찬 객석이 그녀의 인기를 증명한다."
+   }
+  ],
+  "note": "be a testament to 형태가 대부분. 성경의 '구약·신약'도 Testament."
+ },
+ {
+  "level": "advanced",
+  "expression": "thwart",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "좌절시키다, 저지하다",
+  "meaning_en": "To prevent someone from succeeding.",
+  "examples": [
+   {
+    "en": "Police <b>thwarted</b> the robbery before anyone got hurt.",
+    "ko": "경찰이 다치는 사람 없이 강도 계획을 저지했다."
+   }
+  ],
+  "note": "plans, attempts와 잘 어울려요. 뉴스 헤드라인 단골."
+ },
+ {
+  "level": "advanced",
+  "expression": "tirade",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "장황한 비난, 열변",
+  "meaning_en": "A long, angry speech criticizing something.",
+  "examples": [
+   {
+    "en": "He went on a <b>tirade</b> about the referees after the game.",
+    "ko": "그는 경기 후 심판들에 대해 길게 열을 올리며 비난했다."
+   }
+  ],
+  "note": "rant와 비슷하지만 더 격식 있는 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tout",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "(장점을) 내세우다, 홍보하다",
+  "meaning_en": "To praise something in order to promote it.",
+  "examples": [
+   {
+    "en": "The drug was <b>touted</b> as a miracle cure.",
+    "ko": "그 약은 기적의 치료제라고 대대적으로 홍보됐다."
+   }
+  ],
+  "note": "과장 홍보라는 뉘앙스가 담길 때가 많아요. 영국에서 tout은 '암표상'."
+ },
+ {
+  "level": "advanced",
+  "expression": "intractable",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "다루기 힘든, 고질적인",
+  "meaning_en": "Very difficult to solve or control.",
+  "examples": [
+   {
+    "en": "Homelessness has become an <b>intractable</b> problem in the city.",
+    "ko": "노숙 문제는 그 도시의 고질적인 문제가 됐다."
+   }
+  ],
+  "note": "tractable(다루기 쉬운)보다 부정형이 훨씬 자주 쓰여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "transcend",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "초월하다, 뛰어넘다",
+  "meaning_en": "To go beyond the normal limits of something.",
+  "examples": [
+   {
+    "en": "Great music <b>transcends</b> language and culture.",
+    "ko": "위대한 음악은 언어와 문화를 초월한다."
+   }
+  ],
+  "note": "형용사 transcendent(초월적인). 평론·에세이에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "transient",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "일시적인, 덧없는",
+  "meaning_en": "Lasting only a short time.",
+  "examples": [
+   {
+    "en": "Fame can be very <b>transient</b>.",
+    "ko": "명성은 아주 덧없을 수 있다."
+   }
+  ],
+  "note": "temporary보다 문어적. 명사로는 '떠돌이, 단기 체류자'."
+ },
+ {
+  "level": "advanced",
+  "expression": "travesty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "엉터리, 졸렬한 흉내",
+  "meaning_en": "Something so bad it is a shocking imitation of what it should be.",
+  "examples": [
+   {
+    "en": "The trial was a <b>travesty</b> of justice.",
+    "ko": "그 재판은 정의를 우롱한 엉터리였다."
+   }
+  ],
+  "note": "a travesty of justice가 고정 표현처럼 쓰여요. 경기 판정에 분노할 때도 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "treacherous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "위험한; 배신하는",
+  "meaning_en": "Very dangerous, or likely to betray someone.",
+  "examples": [
+   {
+    "en": "The roads are <b>treacherous</b> after the ice storm.",
+    "ko": "빙판 폭풍 이후 도로가 아주 위험하다."
+   }
+  ],
+  "note": "날씨·길 상황에 정말 많이 씁니다. treachery는 '배신'."
+ },
+ {
+  "level": "advanced",
+  "expression": "trepidation",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "불안, 두려움",
+  "meaning_en": "Fear or worry about something that will happen.",
+  "examples": [
+   {
+    "en": "I opened the letter with some <b>trepidation</b>.",
+    "ko": "나는 조금 떨리는 마음으로 편지를 열었다."
+   }
+  ],
+  "note": "with trepidation 형태가 흔해요. anxiety보다 문어적입니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "trite",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "진부한, 뻔한",
+  "meaning_en": "Used so often that it is no longer interesting.",
+  "examples": [
+   {
+    "en": "It sounds <b>trite</b>, but everything happens for a reason.",
+    "ko": "진부하게 들리겠지만, 모든 일엔 다 이유가 있어."
+   }
+  ],
+  "note": "cliché, hackneyed와 비슷해요. 글쓰기 비평에 자주 등장합니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "truncated",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잘린, 단축된",
+  "meaning_en": "Shortened by having a part cut off.",
+  "examples": [
+   {
+    "en": "The broadcast was <b>truncated</b> due to the breaking news.",
+    "ko": "속보 때문에 방송이 중간에 잘렸다."
+   }
+  ],
+  "note": "동사 truncate. IT에서 '텍스트가 잘리다'라는 뜻으로 많이 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tumultuous",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "격동의, 떠들썩한",
+  "meaning_en": "Full of confusion, change, or noise.",
+  "examples": [
+   {
+    "en": "They had a <b>tumultuous</b> relationship full of fights and makeups.",
+    "ko": "그 둘은 싸웠다 화해했다를 반복하는 격동의 관계였다."
+   }
+  ],
+  "note": "tumultuous year/period/applause처럼 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "turbulent",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "격변하는, (기류가) 난기류의",
+  "meaning_en": "Full of sudden change or violent movement.",
+  "examples": [
+   {
+    "en": "The country went through a <b>turbulent</b> decade.",
+    "ko": "그 나라는 격변의 10년을 겪었다."
+   }
+  ],
+  "note": "명사 turbulence는 비행기의 '난기류'로 익숙하죠."
+ },
+ {
+  "level": "advanced",
+  "expression": "tyranny",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "폭정, 독재",
+  "meaning_en": "Cruel and unfair use of power.",
+  "examples": [
+   {
+    "en": "The people finally rose up against <b>tyranny</b>.",
+    "ko": "민중은 마침내 폭정에 맞서 일어섰다."
+   }
+  ],
+  "note": "tyrant는 '폭군'. 비유적으로 the tyranny of the clock(시간의 횡포)처럼도 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "tangential",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "곁가지의, 본론에서 벗어난",
+  "meaning_en": "Only slightly related to the main subject.",
+  "examples": [
+   {
+    "en": "Let's not get into <b>tangential</b> issues right now.",
+    "ko": "지금은 본론에서 벗어난 얘기는 하지 말자."
+   }
+  ],
+  "note": "go off on a tangent는 '말이 옆길로 새다'."
+ },
+ {
+  "level": "advanced",
+  "expression": "tantalizing",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "감질나는, 애태우는",
+  "meaning_en": "Exciting desire for something you can't easily have.",
+  "examples": [
+   {
+    "en": "The <b>tantalizing</b> smell of bread drifted out of the bakery.",
+    "ko": "빵집에서 군침 도는 빵 냄새가 흘러나왔다."
+   }
+  ],
+  "note": "그리스 신화 탄탈로스에서 온 말. 미리보기·떡밥에도 잘 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "teeming",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "~로 바글바글한, 넘쳐나는",
+  "meaning_en": "Full of people or animals.",
+  "examples": [
+   {
+    "en": "The streets were <b>teeming</b> with tourists.",
+    "ko": "거리는 관광객들로 바글바글했다."
+   }
+  ],
+  "note": "teeming with 형태로 씁니다. 바다·숲이 생물로 넘칠 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tenet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "교리, 신조, 원칙",
+  "meaning_en": "A main principle of a belief system.",
+  "examples": [
+   {
+    "en": "Freedom of speech is a basic <b>tenet</b> of democracy.",
+    "ko": "표현의 자유는 민주주의의 기본 원칙이다."
+   }
+  ],
+  "note": "principle보다 격식 있는 단어로 종교·철학·정치에서 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "tepid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "미지근한, 시큰둥한",
+  "meaning_en": "Slightly warm; not enthusiastic.",
+  "examples": [
+   {
+    "en": "The new album got a <b>tepid</b> response from critics.",
+    "ko": "새 앨범은 평론가들에게 시큰둥한 반응을 얻었다."
+   }
+  ],
+  "note": "물이 미지근할 때(lukewarm)도 쓰지만 '열의 없는 반응'에 더 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "threshold",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문턱, 한계점, 기준치",
+  "meaning_en": "The level at which something starts to happen.",
+  "examples": [
+   {
+    "en": "I have a very low pain <b>threshold</b>.",
+    "ko": "난 통증을 잘 못 참아."
+   }
+  ],
+  "note": "원래 '문지방'. on the threshold of는 '~의 문턱에서'."
+ },
+ {
+  "level": "advanced",
+  "expression": "throes",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "격렬한 고통, 한창 (힘든 때)",
+  "meaning_en": "A period of intense struggle.",
+  "examples": [
+   {
+    "en": "We're in the <b>throes</b> of moving house, so everything's chaos.",
+    "ko": "지금 이사하느라 한창 정신없어서 엉망이야."
+   }
+  ],
+  "note": "in the throes of 형태로 거의 씁니다. death throes는 '단말마'."
+ },
+ {
+  "level": "advanced",
+  "expression": "tinge",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "기미, 약간의 기색",
+  "meaning_en": "A small amount of a color or feeling.",
+  "examples": [
+   {
+    "en": "There was a <b>tinge</b> of sadness in her voice.",
+    "ko": "그녀의 목소리에는 슬픈 기색이 살짝 묻어 있었다."
+   }
+  ],
+  "note": "tinged with ~는 '~이 살짝 섞인'. hint와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "topple",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "쓰러뜨리다, 전복시키다",
+  "meaning_en": "To make something or someone fall, especially from power.",
+  "examples": [
+   {
+    "en": "The protests eventually <b>toppled</b> the government.",
+    "ko": "시위는 결국 정부를 무너뜨렸다."
+   }
+  ],
+  "note": "물건이 넘어질 때도, 정권·챔피언이 무너질 때도 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "torrent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "급류, 빗발침",
+  "meaning_en": "A large amount of something coming suddenly.",
+  "examples": [
+   {
+    "en": "She faced a <b>torrent</b> of criticism online.",
+    "ko": "그녀는 온라인에서 비난 세례를 받았다."
+   }
+  ],
+  "note": "a torrent of abuse/rain/emails. 파일 공유 '토렌트'도 같은 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trajectory",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "궤적, (발전) 방향",
+  "meaning_en": "The path or direction of progress over time.",
+  "examples": [
+   {
+    "en": "Her career has been on an upward <b>trajectory</b>.",
+    "ko": "그녀의 커리어는 계속 상승세를 타 왔다."
+   }
+  ],
+  "note": "원래 물리의 '탄도'. 경력·성장 추세를 말할 때 자주 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "transformative",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "변화를 가져오는, 인생을 바꾸는",
+  "meaning_en": "Causing a major change.",
+  "examples": [
+   {
+    "en": "Studying abroad was a <b>transformative</b> experience for me.",
+    "ko": "유학은 나를 완전히 바꿔 놓은 경험이었어."
+   }
+  ],
+  "note": "life-changing과 비슷한 격식 있는 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trenchant",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "신랄한, 날카로운",
+  "meaning_en": "Expressed strongly and clearly, often critically.",
+  "examples": [
+   {
+    "en": "She's known for her <b>trenchant</b> criticism of the government.",
+    "ko": "그녀는 정부에 대한 신랄한 비판으로 유명하다."
+   }
+  ],
+  "note": "비평·논평에 쓰는 문어. incisive와 비슷합니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "tribulation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시련, 고난",
+  "meaning_en": "Great trouble or suffering.",
+  "examples": [
+   {
+    "en": "The book follows the trials and <b>tribulations</b> of a young chef.",
+    "ko": "그 책은 한 젊은 요리사가 겪는 온갖 고난을 그린다."
+   }
+  ],
+  "note": "trials and tribulations가 거의 고정 표현이에요. 가볍게 농담으로도 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "trope",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(작품 속) 클리셰, 단골 설정",
+  "meaning_en": "A common theme or device used in stories.",
+  "examples": [
+   {
+    "en": "The enemies-to-lovers <b>trope</b> never gets old.",
+    "ko": "원수에서 연인이 되는 설정은 질리지가 않아."
+   }
+  ],
+  "note": "팬덤·리뷰에서 아주 자주 쓰여요. cliché보다 중립적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "truism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "뻔한 진리, 자명한 말",
+  "meaning_en": "A statement that is obviously true and adds little.",
+  "examples": [
+   {
+    "en": "It's a <b>truism</b> that money can't buy happiness.",
+    "ko": "돈으로 행복을 살 수 없다는 건 너무 뻔한 말이지."
+   }
+  ],
+  "note": "trite와 함께 글쓰기 비평에 자주 등장합니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "tutelage",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "지도, 가르침",
+  "meaning_en": "Teaching and guidance from someone.",
+  "examples": [
+   {
+    "en": "Under her <b>tutelage</b>, the team won three titles.",
+    "ko": "그녀의 지도 아래 팀은 세 번 우승했다."
+   }
+  ],
+  "note": "under the tutelage of 형태로 씁니다. mentorship의 격식체."
+ },
+ {
+  "level": "advanced",
+  "expression": "taxing",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "힘든, 부담이 큰",
+  "meaning_en": "Physically or mentally demanding.",
+  "examples": [
+   {
+    "en": "Caring for a newborn is incredibly <b>taxing</b>.",
+    "ko": "신생아를 돌보는 건 엄청나게 진 빠지는 일이다."
+   }
+  ],
+  "note": "tax(세금)에서 '부담을 지우다'라는 뜻이 나왔어요. demanding과 비슷합니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "telling",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "의미심장한, 많은 걸 드러내는",
+  "meaning_en": "Revealing something important.",
+  "examples": [
+   {
+    "en": "It's <b>telling</b> that nobody defended him.",
+    "ko": "아무도 그를 변호하지 않았다는 게 많은 걸 말해 준다."
+   }
+  ],
+  "note": "It's telling that ~ 형태로 많이 씁니다. tellingly는 '의미심장하게도'."
+ },
+ {
+  "level": "advanced",
+  "expression": "thereby",
+  "type": "단어 · 부사",
+  "context": "뉴스",
+  "meaning_ko": "그렇게 함으로써, 그 결과",
+  "meaning_en": "As a result of this action.",
+  "examples": [
+   {
+    "en": "The city cut bus fares, <b>thereby</b> encouraging more people to ride.",
+    "ko": "시는 버스 요금을 내려 더 많은 사람이 이용하도록 유도했다."
+   }
+  ],
+  "note": "글에서 결과를 연결할 때 쓰는 격식 표현. 말로는 so that을 더 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "triage",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "(응급) 환자 분류, 우선순위 정하기",
+  "meaning_en": "Deciding the order in which to deal with problems by urgency.",
+  "examples": [
+   {
+    "en": "I spent the morning doing email <b>triage</b>.",
+    "ko": "아침 내내 급한 메일부터 추려서 처리했어."
+   }
+  ],
+  "note": "원래 응급실 용어인데, 업무 우선순위를 정한다는 뜻으로 넓게 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trivialize",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "하찮게 여기다, 경시하다",
+  "meaning_en": "To make something seem less important than it is.",
+  "examples": [
+   {
+    "en": "Please don't <b>trivialize</b> her feelings.",
+    "ko": "그녀의 감정을 별것 아닌 걸로 치부하지 마."
+   }
+  ],
+  "note": "downplay와 비슷해요. 정신건강·사회 문제 논의에서 자주 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "truant",
+  "type": "단어 · 명사",
+  "context": "일상 · 학교",
+  "meaning_ko": "무단결석생",
+  "meaning_en": "A student who stays away from school without permission.",
+  "examples": [
+   {
+    "en": "The school has a strict policy on <b>truants</b>.",
+    "ko": "그 학교는 무단결석생에 대해 엄격하다."
+   }
+  ],
+  "note": "play truant은 '학교를 땡땡이치다'(영국). 미국 구어로는 skip school, play hooky."
+ },
+ {
+  "level": "advanced",
+  "expression": "turncoat",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "변절자, 배신자",
+  "meaning_en": "Someone who leaves their group to join the opposing side.",
+  "examples": [
+   {
+    "en": "Fans called him a <b>turncoat</b> when he joined their rival team.",
+    "ko": "그가 라이벌 팀으로 이적하자 팬들은 그를 변절자라고 불렀다."
+   }
+  ],
+  "note": "traitor와 비슷하지만 '편을 바꾼'에 초점이 있어요. 정치 기사에 자주 나옵니다."
+ }
+]

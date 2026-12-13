@@ -1,0 +1,756 @@
+[
+ {
+  "level": "beginner",
+  "expression": "exclude",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "제외하다, 빼다",
+  "meaning_en": "To leave someone or something out.",
+  "examples": [
+   {
+    "en": "I felt <b>excluded</b> when they all spoke Spanish.",
+    "ko": "다들 스페인어로 얘기해서 소외감을 느꼈어."
+   },
+   {
+    "en": "The price is $50, <b>excluding</b> tax.",
+    "ko": "가격은 세금 별도로 50달러예요."
+   }
+  ],
+  "note": "feel excluded(소외감을 느끼다). 가격표의 excluding tax(세금 별도)도 자주 봐요."
+ },
+ {
+  "level": "beginner",
+  "expression": "excursion",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "소풍, 짧은 여행",
+  "meaning_en": "A short trip, often organized for a group.",
+  "examples": [
+   {
+    "en": "The cruise offers a day <b>excursion</b> to the island.",
+    "ko": "크루즈에서 그 섬으로 가는 하루짜리 관광을 제공해."
+   }
+  ],
+  "note": "크루즈나 패키지여행의 '선택 관광'을 excursion이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "experienced",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "경험 많은, 노련한",
+  "meaning_en": "Having a lot of skill or knowledge from doing something.",
+  "examples": [
+   {
+    "en": "We're looking for an <b>experienced</b> web designer.",
+    "ko": "경력 있는 웹 디자이너를 찾고 있어요."
+   }
+  ],
+  "note": "experienced in ~(~에 경험이 많은). 구인 광고 단골 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "explanation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "설명, 해명",
+  "meaning_en": "A reason or description that makes something clear.",
+  "examples": [
+   {
+    "en": "I think you owe me an <b>explanation</b>.",
+    "ko": "나한테 해명 좀 해야 할 것 같은데."
+   }
+  ],
+  "note": "I owe you an explanation(너한테 해명할 게 있어)은 드라마 단골 대사."
+ },
+ {
+  "level": "beginner",
+  "expression": "explosion",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "폭발",
+  "meaning_en": "A loud, violent burst.",
+  "examples": [
+   {
+    "en": "Neighbors heard a loud <b>explosion</b> around midnight.",
+    "ko": "이웃들은 자정 무렵 큰 폭발음을 들었다."
+   }
+  ],
+  "note": "비유로 '급증'도 돼요: population explosion(인구 폭발)."
+ },
+ {
+  "level": "beginner",
+  "expression": "extrovert",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "외향적인 사람",
+  "meaning_en": "A person who is outgoing and gets energy from being with others.",
+  "examples": [
+   {
+    "en": "I'm a total <b>extrovert</b>. I love meeting new people.",
+    "ko": "나 완전 외향인이야. 새로운 사람 만나는 거 너무 좋아."
+   }
+  ],
+  "note": "반대는 introvert(내향인). MBTI 대화에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "eyewitness",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "목격자",
+  "meaning_en": "A person who saw something happen, especially a crime.",
+  "examples": [
+   {
+    "en": "An <b>eyewitness</b> said the car was speeding.",
+    "ko": "한 목격자는 그 차가 과속하고 있었다고 말했다."
+   }
+  ],
+  "note": "그냥 witness라고도 해요. eyewitness account(목격자 진술)."
+ },
+ {
+  "level": "beginner",
+  "expression": "earplug",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "귀마개",
+  "meaning_en": "A small piece of soft material put in the ear to block noise.",
+  "examples": [
+   {
+    "en": "I can't sleep without <b>earplugs</b>. My roommate snores.",
+    "ko": "귀마개 없인 못 자. 룸메이트가 코를 골거든."
+   }
+  ],
+  "note": "보통 복수 earplugs. 비행기·기숙사 필수템."
+ },
+ {
+  "level": "beginner",
+  "expression": "earbuds",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(이어폰) 이어버드",
+  "meaning_en": "Small headphones that fit inside your ears.",
+  "examples": [
+   {
+    "en": "I left my <b>earbuds</b> at the gym.",
+    "ko": "헬스장에 이어폰 두고 왔어."
+   }
+  ],
+  "note": "요즘 무선 이어폰을 보통 earbuds라고 해요. earphones라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "embrace",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "껴안다, 받아들이다",
+  "meaning_en": "To hug someone; to accept something willingly.",
+  "examples": [
+   {
+    "en": "You have to <b>embrace</b> who you are.",
+    "ko": "있는 그대로의 너를 받아들여야 해."
+   }
+  ],
+  "note": "embrace change(변화를 받아들이다)처럼 비유로 더 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "employer",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "고용주, 회사",
+  "meaning_en": "A person or company that pays people to work.",
+  "examples": [
+   {
+    "en": "My <b>employer</b> pays for my health insurance.",
+    "ko": "우리 회사가 내 건강보험료를 내 줘."
+   }
+  ],
+  "note": "employee(직원)와 반대. 이력서에 current employer(현 직장)."
+ },
+ {
+  "level": "beginner",
+  "expression": "enable",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "가능하게 하다, (기능을) 켜다",
+  "meaning_en": "To make something possible; to turn on a feature.",
+  "examples": [
+   {
+    "en": "Make sure location services are <b>enabled</b>.",
+    "ko": "위치 서비스가 켜져 있는지 확인해."
+   }
+  ],
+  "note": "앱 설정의 Enable notifications(알림 켜기). 반대는 disable."
+ },
+ {
+  "level": "beginner",
+  "expression": "entertainment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오락, 연예",
+  "meaning_en": "Shows, movies, music, and other things that amuse people.",
+  "examples": [
+   {
+    "en": "What do you do for <b>entertainment</b> around here?",
+    "ko": "여기선 뭐 하고 놀아?"
+   }
+  ],
+  "note": "entertainment industry(연예계). 비행기 in-flight entertainment(기내 엔터테인먼트)."
+ },
+ {
+  "level": "beginner",
+  "expression": "equality",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "평등",
+  "meaning_en": "The state of being equal, especially in rights.",
+  "examples": [
+   {
+    "en": "She has spent her life fighting for <b>equality</b>.",
+    "ko": "그녀는 평생 평등을 위해 싸워 왔어."
+   }
+  ],
+  "note": "gender equality(성평등). 형용사는 equal."
+ },
+ {
+  "level": "beginner",
+  "expression": "era",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시대",
+  "meaning_en": "A period of time with a particular quality.",
+  "examples": [
+   {
+    "en": "That song takes me back to my high school <b>era</b>.",
+    "ko": "그 노래 들으면 고등학교 시절로 돌아가는 것 같아."
+   }
+  ],
+  "note": "요즘 SNS에서 I'm in my reading era(요즘 독서에 빠진 시기야)처럼 '시기'라는 뜻으로 유행해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ethnic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "민족의, 소수 민족의",
+  "meaning_en": "Relating to a group with a shared culture or origin.",
+  "examples": [
+   {
+    "en": "This neighborhood has lots of great <b>ethnic</b> restaurants.",
+    "ko": "이 동네엔 다양한 나라 음식점이 많아."
+   }
+  ],
+  "note": "ethnic food(외국 음식, 특히 이국 음식), ethnic minority(소수 민족)."
+ },
+ {
+  "level": "beginner",
+  "expression": "evenly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "고르게, 균등하게",
+  "meaning_en": "In an equal or smooth way.",
+  "examples": [
+   {
+    "en": "Spread the sauce <b>evenly</b> over the dough.",
+    "ko": "반죽 위에 소스를 고르게 펴 발라."
+   }
+  ],
+  "note": "spread evenly(고르게 펴 바르다), split evenly(똑같이 나누다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "evident",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "분명한, 명백한",
+  "meaning_en": "Clear and easy to see.",
+  "examples": [
+   {
+    "en": "It was <b>evident</b> that she'd been crying.",
+    "ko": "그녀가 울었다는 게 분명히 보였어."
+   }
+  ],
+  "note": "It was evident that ~(~라는 게 분명했다). obvious와 비슷한데 약간 격식."
+ },
+ {
+  "level": "beginner",
+  "expression": "exhale",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "숨을 내쉬다",
+  "meaning_en": "To breathe out.",
+  "examples": [
+   {
+    "en": "Inhale through your nose and <b>exhale</b> slowly.",
+    "ko": "코로 들이쉬고 천천히 내쉬세요."
+   }
+  ],
+  "note": "요가·운동 수업 필수 단어. 들이쉬다는 inhale."
+ },
+ {
+  "level": "beginner",
+  "expression": "exhibit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전시품, 전시회, 증거물",
+  "meaning_en": "An object shown in a museum; evidence in court.",
+  "examples": [
+   {
+    "en": "Don't touch the <b>exhibits</b>.",
+    "ko": "전시품을 만지지 마세요."
+   }
+  ],
+  "note": "미국에선 전시회를 exhibit이라고도 많이 해요. 법정 드라마의 Exhibit A(증거물 1호)."
+ },
+ {
+  "level": "beginner",
+  "expression": "existence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "존재",
+  "meaning_en": "The fact of being real or alive.",
+  "examples": [
+   {
+    "en": "I didn't even know about the <b>existence</b> of this café.",
+    "ko": "이 카페가 있는 줄도 몰랐어."
+   }
+  ],
+  "note": "I didn't know of its existence(그런 게 있는 줄도 몰랐어)."
+ },
+ {
+  "level": "beginner",
+  "expression": "expedition",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "탐험, 원정",
+  "meaning_en": "A long trip with a special purpose, like exploring.",
+  "examples": [
+   {
+    "en": "Getting the kids ready for school is a daily <b>expedition</b>.",
+    "ko": "애들 학교 보낼 준비는 매일이 대장정이야."
+   }
+  ],
+  "note": "농담으로 '장보기 대원정' 같은 과장에도 써요: a shopping expedition."
+ },
+ {
+  "level": "beginner",
+  "expression": "expression",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "표현, 표정",
+  "meaning_en": "A word or phrase; the look on someone's face.",
+  "examples": [
+   {
+    "en": "You should have seen the <b>expression</b> on his face!",
+    "ko": "걔 표정을 봤어야 했는데!"
+   }
+  ],
+  "note": "facial expression(얼굴 표정). 이 사이트의 '표현'도 expression이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "exterior",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "외부, 겉모습",
+  "meaning_en": "The outside of something.",
+  "examples": [
+   {
+    "en": "Under that tough <b>exterior</b>, he's really sweet.",
+    "ko": "겉으론 센 척해도 속은 정말 다정한 사람이야."
+   }
+  ],
+  "note": "반대는 interior. 사람의 '겉모습' 이야기에도 써요: tough exterior(강해 보이는 겉모습)."
+ },
+ {
+  "level": "beginner",
+  "expression": "external",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "외부의",
+  "meaning_en": "On or from the outside.",
+  "examples": [
+   {
+    "en": "I back up my files on an <b>external</b> hard drive.",
+    "ko": "파일은 외장 하드에 백업해 둬."
+   }
+  ],
+  "note": "external hard drive(외장 하드). 반대는 internal."
+ },
+ {
+  "level": "beginner",
+  "expression": "extraordinary",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비범한, 놀라운",
+  "meaning_en": "Very unusual or special.",
+  "examples": [
+   {
+    "en": "She has an <b>extraordinary</b> memory for faces.",
+    "ko": "그녀는 얼굴 기억력이 비상해."
+   }
+  ],
+  "note": "extra+ordinary지만 발음은 '익스트로-디너리'처럼 줄어들어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "eye-opening",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "눈이 번쩍 뜨이는, 깨달음을 주는",
+  "meaning_en": "Making you learn something surprising.",
+  "examples": [
+   {
+    "en": "Living abroad was a real <b>eye-opening</b> experience.",
+    "ko": "해외 생활은 정말 시야를 넓혀 준 경험이었어."
+   }
+  ],
+  "note": "여행·다큐·경험이 '시야를 넓혀 주었다'고 할 때 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "elsewhere",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "다른 곳에서",
+  "meaning_en": "In or to another place.",
+  "examples": [
+   {
+    "en": "If they won't help, we'll go <b>elsewhere</b>.",
+    "ko": "여기서 안 도와주면 다른 데로 가자."
+   }
+  ],
+  "note": "go elsewhere(다른 데로 가다). 가게 불만에 I'll take my business elsewhere(다른 데서 살게요)."
+ },
+ {
+  "level": "beginner",
+  "expression": "electronics",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "전자 제품, 전자 공학",
+  "meaning_en": "Devices like TVs and phones; the technology of these.",
+  "examples": [
+   {
+    "en": "The <b>electronics</b> section is on the second floor.",
+    "ko": "전자 제품 코너는 2층에 있어요."
+   }
+  ],
+  "note": "consumer electronics(가전제품), electronics store(전자 제품 매장)."
+ },
+ {
+  "level": "beginner",
+  "expression": "extracurricular",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "교과 외의, 방과 후의",
+  "meaning_en": "Done at school but not part of normal classes.",
+  "examples": [
+   {
+    "en": "Colleges look at your <b>extracurricular</b> activities too.",
+    "ko": "대학은 교과 외 활동도 봐."
+   }
+  ],
+  "note": "extracurricular activities(동아리·과외 활동)는 미국 대학 입시에서 중요한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "elect",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "(투표로) 선출하다",
+  "meaning_en": "To choose someone by voting.",
+  "examples": [
+   {
+    "en": "She was <b>elected</b> mayor last year.",
+    "ko": "그녀는 작년에 시장으로 선출됐어."
+   }
+  ],
+  "note": "명사는 election. president-elect는 '대통령 당선인'."
+ },
+ {
+  "level": "beginner",
+  "expression": "edition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(출판물의) 판, 에디션",
+  "meaning_en": "A particular version of a book or product.",
+  "examples": [
+   {
+    "en": "I bought the limited <b>edition</b> sneakers.",
+    "ko": "그 한정판 운동화 샀어."
+   }
+  ],
+  "note": "limited edition(한정판), special edition(특별판)."
+ },
+ {
+  "level": "beginner",
+  "expression": "enthusiasm",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "열정, 열의",
+  "meaning_en": "Strong excitement and interest.",
+  "examples": [
+   {
+    "en": "I love your <b>enthusiasm</b>, but let's slow down a bit.",
+    "ko": "열정은 좋은데 조금만 천천히 하자."
+   }
+  ],
+  "note": "show enthusiasm(열의를 보이다). 형용사 enthusiastic."
+ },
+ {
+  "level": "beginner",
+  "expression": "entrepreneur",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "기업가, 창업가",
+  "meaning_en": "A person who starts their own business.",
+  "examples": [
+   {
+    "en": "She became an <b>entrepreneur</b> at twenty-five.",
+    "ko": "그녀는 스물다섯에 창업을 했어."
+   }
+  ],
+  "note": "발음은 '안트러프러너'. 명사 entrepreneurship(기업가 정신)."
+ },
+ {
+  "level": "beginner",
+  "expression": "equip",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "(장비를) 갖추다",
+  "meaning_en": "To provide the tools or things needed.",
+  "examples": [
+   {
+    "en": "The kitchen is fully <b>equipped</b>.",
+    "ko": "주방에 필요한 게 다 갖춰져 있어요."
+   }
+  ],
+  "note": "be equipped with(~을 갖추고 있다). 명사는 equipment."
+ },
+ {
+  "level": "beginner",
+  "expression": "escort",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "호위하다, 바래다주다",
+  "meaning_en": "To go with someone to protect or guide them.",
+  "examples": [
+   {
+    "en": "Security <b>escorted</b> him out of the building.",
+    "ko": "경비원이 그를 건물 밖으로 데리고 나갔어."
+   }
+  ],
+  "note": "be escorted out(끌려 나가다)은 소란 피운 손님에 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ethical",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "윤리적인",
+  "meaning_en": "Morally right.",
+  "examples": [
+   {
+    "en": "Is it <b>ethical</b> to read someone's messages?",
+    "ko": "남의 메시지를 읽는 게 윤리적으로 괜찮아?"
+   }
+  ],
+  "note": "ethical issues(윤리적 문제). 반대는 unethical(비윤리적인)."
+ },
+ {
+  "level": "beginner",
+  "expression": "eve",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(축일·행사의) 전날",
+  "meaning_en": "The day or evening before a special day.",
+  "examples": [
+   {
+    "en": "What are you doing on New Year's <b>Eve</b>?",
+    "ko": "12월 31일에 뭐 해?"
+   }
+  ],
+  "note": "Christmas Eve(크리스마스이브), New Year's Eve(12월 31일)."
+ },
+ {
+  "level": "beginner",
+  "expression": "extinguish",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(불을) 끄다",
+  "meaning_en": "To make a fire stop burning.",
+  "examples": [
+   {
+    "en": "Please <b>extinguish</b> all cigarettes before entering.",
+    "ko": "입장 전 담뱃불은 꼭 꺼 주세요."
+   }
+  ],
+  "note": "fire extinguisher(소화기). put out보다 격식."
+ },
+ {
+  "level": "beginner",
+  "expression": "eyeball",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "눈알, 안구",
+  "meaning_en": "The round ball of the eye.",
+  "examples": [
+   {
+    "en": "I'm up to my <b>eyeballs</b> in work this week.",
+    "ko": "이번 주는 일에 완전히 파묻혀 있어."
+   }
+  ],
+  "note": "up to my eyeballs in(~에 완전히 파묻힌)이라는 구어 표현도 있어요. 동사로 '눈대중하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "diner",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "(미국식) 간이식당, 식사하는 사람",
+  "meaning_en": "A small, casual American restaurant; a person eating.",
+  "examples": [
+   {
+    "en": "We had pancakes at a 24-hour <b>diner</b>.",
+    "ko": "24시간 하는 간이식당에서 팬케이크를 먹었어."
+   }
+  ],
+  "note": "미국 영화에 나오는 팬케이크·버거 파는 24시간 식당이 diner예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "documentary",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다큐멘터리",
+  "meaning_en": "A film or TV show about real events.",
+  "examples": [
+   {
+    "en": "I watched a <b>documentary</b> about sharks last night.",
+    "ko": "어젯밤에 상어 다큐를 봤어."
+   }
+  ],
+  "note": "줄여서 doc이라고도 해요. 형용사로 documentary evidence(서류 증거)."
+ },
+ {
+  "level": "beginner",
+  "expression": "denial",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "부정, 현실 부정",
+  "meaning_en": "Refusing to accept that something bad is true.",
+  "examples": [
+   {
+    "en": "He's still in <b>denial</b> about the breakup.",
+    "ko": "걔 아직 헤어진 걸 인정 못 하고 있어."
+   }
+  ],
+  "note": "be in denial(현실을 인정하지 않다)은 드라마 단골 표현. 동사는 deny."
+ },
+ {
+  "level": "beginner",
+  "expression": "dictator",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "독재자",
+  "meaning_en": "A ruler with total power who is not elected.",
+  "examples": [
+   {
+    "en": "My old boss was a total <b>dictator</b>.",
+    "ko": "예전 상사는 완전 독재자였어."
+   }
+  ],
+  "note": "회사·집에서 너무 독단적인 사람을 비꼴 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "diplomat",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외교관",
+  "meaning_en": "A person who represents their country abroad.",
+  "examples": [
+   {
+    "en": "Her father was a <b>diplomat</b>, so she grew up in five countries.",
+    "ko": "아버지가 외교관이라 그녀는 다섯 나라에서 자랐어."
+   }
+  ],
+  "note": "형용사 diplomatic은 '외교적인, 말을 잘 돌려 하는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "disguise",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "변장, 위장",
+  "meaning_en": "Clothes or makeup used to hide who you are.",
+  "examples": [
+   {
+    "en": "He wore sunglasses and a hat as a <b>disguise</b>.",
+    "ko": "그는 변장하려고 선글라스와 모자를 썼어."
+   }
+  ],
+  "note": "in disguise(변장한). a blessing in disguise(전화위복)는 유명한 관용구예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dispenser",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "디스펜서, 자동 공급기",
+  "meaning_en": "A machine or container that gives out a fixed amount of something.",
+  "examples": [
+   {
+    "en": "The soap <b>dispenser</b> in the bathroom is empty.",
+    "ko": "화장실 비누 디스펜서가 비었어."
+   }
+  ],
+  "note": "soap dispenser(비누 디스펜서), water dispenser(정수기)."
+ },
+ {
+  "level": "beginner",
+  "expression": "decor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "실내 장식, 인테리어",
+  "meaning_en": "The style of furniture and decoration in a room.",
+  "examples": [
+   {
+    "en": "I love the <b>decor</b> in this café.",
+    "ko": "이 카페 인테리어 너무 좋다."
+   }
+  ],
+  "note": "'인테리어'를 영어로는 decor나 interior design이라고 해요. 프랑스어에서 와서 '데이코어'로 발음."
+ },
+ {
+  "level": "beginner",
+  "expression": "deluxe",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "고급의, 디럭스",
+  "meaning_en": "Of better quality and more expensive than usual.",
+  "examples": [
+   {
+    "en": "We upgraded to a <b>deluxe</b> room with a sea view.",
+    "ko": "바다 보이는 디럭스룸으로 업그레이드했어."
+   }
+  ],
+  "note": "호텔 방 등급, 제품 고급판에 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "debit",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "(계좌) 출금, 직불",
+  "meaning_en": "Money taken out of a bank account.",
+  "examples": [
+   {
+    "en": "Do you take <b>debit</b> cards?",
+    "ko": "체크카드 되나요?"
+   }
+  ],
+  "note": "debit card(체크카드). 한국의 체크카드는 영어로 debit card예요."
+ }
+]

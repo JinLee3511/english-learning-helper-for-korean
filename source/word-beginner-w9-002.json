@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "talkative",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "말이 많은, 수다스러운",
+  "meaning_en": "Liking to talk a lot.",
+  "examples": [
+   {
+    "en": "She's not very <b>talkative</b> in the morning.",
+    "ko": "그녀는 아침엔 말이 별로 없어."
+   }
+  ],
+  "note": "chatty와 비슷해요. 부정적으로 '말이 너무 많다'고 할 땐 a big talker라고도 합니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "taste",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "취향, 안목",
+  "meaning_en": "The ability to judge what is good or stylish.",
+  "examples": [
+   {
+    "en": "You have great <b>taste</b> in music.",
+    "ko": "너 음악 취향 진짜 좋다."
+   }
+  ],
+  "note": "'맛'뿐 아니라 '취향'으로 정말 많이 써요. in bad taste는 '저급한, 무례한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "teammate",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "팀 동료",
+  "meaning_en": "A member of the same team.",
+  "examples": [
+   {
+    "en": "My <b>teammates</b> covered for me while I was sick.",
+    "ko": "내가 아플 때 팀 동료들이 내 일을 대신 해 줬어."
+   }
+  ],
+  "note": "직장에서 coworker보다 '같은 팀 사람'을 강조할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tear",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "눈물",
+  "meaning_en": "A drop of water from your eye when you cry.",
+  "examples": [
+   {
+    "en": "She was in <b>tears</b> after the phone call.",
+    "ko": "그 전화 받고 그녀는 울고 있었어."
+   }
+  ],
+  "note": "발음 '티어'. 동사 tear('테어')는 '찢다'로 발음과 뜻이 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "temporary",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "임시의, 일시적인",
+  "meaning_en": "Lasting for a limited time.",
+  "examples": [
+   {
+    "en": "This is just a <b>temporary</b> job until I find something better.",
+    "ko": "더 좋은 데 찾을 때까지 하는 임시직일 뿐이야."
+   }
+  ],
+  "note": "반대말 permanent. temp는 '임시직 직원'."
+ },
+ {
+  "level": "beginner",
+  "expression": "terrible",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "끔찍한, 형편없는",
+  "meaning_en": "Very bad.",
+  "examples": [
+   {
+    "en": "I'm <b>terrible</b> at remembering names.",
+    "ko": "나 이름 기억하는 거 진짜 못해."
+   }
+  ],
+  "note": "be terrible at ~는 '~를 정말 못하다'. I feel terrible은 '너무 미안해/속상해'."
+ },
+ {
+  "level": "beginner",
+  "expression": "thick",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "두꺼운, 짙은, (억양이) 강한",
+  "meaning_en": "Wide from one side to the other; also strong (accent).",
+  "examples": [
+   {
+    "en": "He has a really <b>thick</b> Scottish accent.",
+    "ko": "그 사람 스코틀랜드 억양이 엄청 강해."
+   }
+  ],
+  "note": "thick hair(숱 많은 머리), thick fog(짙은 안개). 영국 구어로는 '멍청한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "thrilling",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "짜릿한, 스릴 넘치는",
+  "meaning_en": "Very exciting.",
+  "examples": [
+   {
+    "en": "The final match was absolutely <b>thrilling</b>.",
+    "ko": "결승전 진짜 손에 땀을 쥐게 했어."
+   }
+  ],
+  "note": "thrilled는 사람이 '신난', thrilling은 사물이 '짜릿한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "throat",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "목구멍, 목",
+  "meaning_en": "The inside of the front of your neck.",
+  "examples": [
+   {
+    "en": "I have a sore <b>throat</b>.",
+    "ko": "목이 아파."
+   }
+  ],
+  "note": "목 바깥쪽은 neck, 안쪽 목구멍은 throat. 감기 걸렸을 때 꼭 쓰는 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ticket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(교통 위반) 딱지",
+  "meaning_en": "A notice that you must pay a fine for breaking a traffic law.",
+  "examples": [
+   {
+    "en": "I got a speeding <b>ticket</b> on the way here.",
+    "ko": "여기 오다가 과속 딱지 끊었어."
+   }
+  ],
+  "note": "'표'뿐 아니라 '딱지'로 많이 써요. parking ticket은 주차 위반 딱지."
+ },
+ {
+  "level": "beginner",
+  "expression": "toast",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "건배, 축배",
+  "meaning_en": "A short speech and raising of glasses before drinking.",
+  "examples": [
+   {
+    "en": "I'd like to make a <b>toast</b> to the happy couple.",
+    "ko": "행복한 두 사람을 위해 건배 제의를 하고 싶습니다."
+   }
+  ],
+  "note": "빵 '토스트'와 같은 철자. 동사로 '건배하다'. You're toast는 '넌 이제 끝장이야'."
+ },
+ {
+  "level": "beginner",
+  "expression": "topic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주제, 화제",
+  "meaning_en": "A subject that people talk or write about.",
+  "examples": [
+   {
+    "en": "Let's change the <b>topic</b>. This is getting awkward.",
+    "ko": "화제 좀 바꾸자. 분위기 어색해진다."
+   }
+  ],
+  "note": "subject와 비슷하지만 대화 화제엔 topic을 더 많이 써요. off-topic은 '주제에서 벗어난'."
+ },
+ {
+  "level": "beginner",
+  "expression": "tour",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관광, 견학, 투어",
+  "meaning_en": "A visit around a place to see it.",
+  "examples": [
+   {
+    "en": "They gave us a <b>tour</b> of the new office.",
+    "ko": "새 사무실 구경을 시켜 줬어."
+   }
+  ],
+  "note": "집이나 회사 '구경시켜 주다'는 give someone a tour. 가수의 '순회공연'도 tour."
+ },
+ {
+  "level": "beginner",
+  "expression": "trade",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "교환하다, 맞바꾸다",
+  "meaning_en": "To exchange one thing for another.",
+  "examples": [
+   {
+    "en": "Want to <b>trade</b> seats with me?",
+    "ko": "나랑 자리 바꿀래?"
+   }
+  ],
+  "note": "'무역'뿐 아니라 일상에서 '바꾸다'로 자주 써요. I wouldn't trade it for anything은 '무엇과도 안 바꿔'."
+ },
+ {
+  "level": "beginner",
+  "expression": "transfer",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "옮기다, 이체하다, 환승하다",
+  "meaning_en": "To move someone or something from one place to another.",
+  "examples": [
+   {
+    "en": "I'll <b>transfer</b> the money to you tonight.",
+    "ko": "오늘 밤에 돈 보내 줄게."
+   }
+  ],
+  "note": "계좌이체, 전학·전근, 환승 모두 transfer예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "translate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "번역하다, 통역하다",
+  "meaning_en": "To change words into another language.",
+  "examples": [
+   {
+    "en": "Can you <b>translate</b> this menu for me?",
+    "ko": "이 메뉴 좀 번역해 줄래?"
+   }
+  ],
+  "note": "translate into Korean처럼 into를 써요. 통역사는 interpreter."
+ },
+ {
+  "level": "beginner",
+  "expression": "trouble",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문제, 곤란, 애먹음",
+  "meaning_en": "Problems or difficulties.",
+  "examples": [
+   {
+    "en": "I'm having <b>trouble</b> sleeping lately.",
+    "ko": "요즘 잠을 잘 못 자."
+   }
+  ],
+  "note": "have trouble -ing는 '~하는 데 애먹다'. be in trouble은 '혼나게 생겼다, 곤경에 처하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "tuck",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(옷 끝을) 집어넣다, 이불을 덮어 주다",
+  "meaning_en": "To push the edge of something into a place to make it neat.",
+  "examples": [
+   {
+    "en": "<b>Tuck</b> your shirt in before the meeting.",
+    "ko": "회의 전에 셔츠 넣어 입어."
+   }
+  ],
+  "note": "tuck someone in은 '아이에게 이불을 덮어 재우다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "ultimate",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "궁극의, 최고의, 끝판왕",
+  "meaning_en": "The best or most extreme of its kind.",
+  "examples": [
+   {
+    "en": "This is the <b>ultimate</b> guide to Seoul's street food.",
+    "ko": "서울 길거리 음식 완벽 가이드야."
+   }
+  ],
+  "note": "광고·제목에 '끝판왕' 느낌으로 많이 써요. ultimately는 '결국'."
+ },
+ {
+  "level": "beginner",
+  "expression": "ultimately",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "결국, 궁극적으로",
+  "meaning_en": "In the end; finally.",
+  "examples": [
+   {
+    "en": "<b>Ultimately</b>, it's your decision.",
+    "ko": "결국엔 네가 결정할 일이야."
+   }
+  ],
+  "note": "대화에서 결론을 낼 때 자주 씁니다. in the end와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "unbelievable",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "믿을 수 없는, 말도 안 되는",
+  "meaning_en": "Very surprising, good or bad.",
+  "examples": [
+   {
+    "en": "The view from the top was <b>unbelievable</b>.",
+    "ko": "꼭대기에서 본 경치는 말도 안 되게 멋졌어."
+   }
+  ],
+  "note": "좋은 뜻으로도 나쁜 뜻으로도 쓰여요. 화날 때 Unbelievable!은 '어이없네!'."
+ },
+ {
+  "level": "beginner",
+  "expression": "uncomfortable",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "불편한, 거북한",
+  "meaning_en": "Not feeling relaxed, physically or emotionally.",
+  "examples": [
+   {
+    "en": "His jokes made everyone <b>uncomfortable</b>.",
+    "ko": "그 사람 농담 때문에 다들 불편해했어."
+   }
+  ],
+  "note": "의자가 불편할 때도, 분위기가 거북할 때도 써요. awkward와 비슷합니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "unfair",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "불공평한, 부당한",
+  "meaning_en": "Not right or fair.",
+  "examples": [
+   {
+    "en": "It's <b>unfair</b> that he gets paid more for the same work.",
+    "ko": "같은 일 하는데 걔가 돈을 더 받는 건 불공평해."
+   }
+  ],
+  "note": "That's not fair!는 아이들이 가장 많이 하는 말 중 하나예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "unfortunately",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "안타깝게도, 아쉽게도",
+  "meaning_en": "Used to say something is sad or disappointing.",
+  "examples": [
+   {
+    "en": "<b>Unfortunately</b>, the tickets are sold out.",
+    "ko": "아쉽게도 표가 매진됐어요."
+   }
+  ],
+  "note": "나쁜 소식을 부드럽게 전할 때 문장 앞에 써요. 반대 fortunately."
+ },
+ {
+  "level": "beginner",
+  "expression": "unique",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "독특한, 유일한",
+  "meaning_en": "Being the only one of its kind; unusual.",
+  "examples": [
+   {
+    "en": "Her style is really <b>unique</b>.",
+    "ko": "그녀 스타일은 정말 독특해."
+   }
+  ],
+  "note": "한국어 '유니크하다'와 비슷하지만 원래 '유일무이한'이라 very unique는 문법적으로 꺼리는 사람도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "unlikely",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "~할 것 같지 않은",
+  "meaning_en": "Not likely to happen.",
+  "examples": [
+   {
+    "en": "It's <b>unlikely</b> to rain today.",
+    "ko": "오늘 비 올 것 같진 않아."
+   }
+  ],
+  "note": "in the unlikely event that ~는 '혹시라도 ~하면'(안내문 단골)."
+ },
+ {
+  "level": "beginner",
+  "expression": "unpack",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(짐을) 풀다",
+  "meaning_en": "To take things out of a bag or box.",
+  "examples": [
+   {
+    "en": "I still haven't <b>unpacked</b> since I moved.",
+    "ko": "이사 온 뒤로 아직 짐을 다 안 풀었어."
+   }
+  ],
+  "note": "비유적으로 '(생각·문제를) 하나하나 풀어 보다'라는 뜻으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "upcoming",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "다가오는, 곧 있을",
+  "meaning_en": "Happening soon.",
+  "examples": [
+   {
+    "en": "Are you ready for the <b>upcoming</b> exam?",
+    "ko": "곧 있을 시험 준비됐어?"
+   }
+  ],
+  "note": "coming보다 조금 더 정돈된 느낌. 일정 안내에 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "update",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "최신 소식, 업데이트",
+  "meaning_en": "New information about something.",
+  "examples": [
+   {
+    "en": "Any <b>updates</b> on the project?",
+    "ko": "프로젝트 관련해서 새 소식 있어?"
+   }
+  ],
+  "note": "동사로 '알려 주다'(Keep me updated: 계속 알려 줘)로 많이 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "upgrade",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "업그레이드하다, 등급을 올리다",
+  "meaning_en": "To improve something or change to a better version.",
+  "examples": [
+   {
+    "en": "They <b>upgraded</b> us to business class!",
+    "ko": "우리 비즈니스석으로 업그레이드해 줬어!"
+   }
+  ],
+  "note": "좌석·객실 업그레이드에 자주 써요. 반대는 downgrade."
+ },
+ {
+  "level": "beginner",
+  "expression": "upset",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "속상한, 기분 상한",
+  "meaning_en": "Unhappy, worried or angry about something.",
+  "examples": [
+   {
+    "en": "She was really <b>upset</b> that you didn't call.",
+    "ko": "네가 전화 안 해서 걔 많이 속상해했어."
+   }
+  ],
+  "note": "화남과 슬픔 사이의 '속상함'에 딱 맞는 단어. upset stomach는 '배탈'."
+ },
+ {
+  "level": "beginner",
+  "expression": "upside",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "좋은 점, 장점",
+  "meaning_en": "The positive side of a situation.",
+  "examples": [
+   {
+    "en": "The <b>upside</b> is that we'll have more free time.",
+    "ko": "좋은 점은 자유 시간이 더 생긴다는 거야."
+   }
+  ],
+  "note": "반대 downside(단점). upside down은 '거꾸로'."
+ },
+ {
+  "level": "beginner",
+  "expression": "upstairs",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "위층에, 위층으로",
+  "meaning_en": "On or to a higher floor.",
+  "examples": [
+   {
+    "en": "The bathroom is <b>upstairs</b>, on the left.",
+    "ko": "화장실은 위층 왼쪽에 있어요."
+   }
+  ],
+  "note": "부사라 to를 안 써요(go upstairs). 반대 downstairs."
+ },
+ {
+  "level": "beginner",
+  "expression": "urgent",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "긴급한, 급한",
+  "meaning_en": "Needing attention immediately.",
+  "examples": [
+   {
+    "en": "Sorry to bother you, but it's <b>urgent</b>.",
+    "ko": "귀찮게 해서 미안한데 급한 일이야."
+   }
+  ],
+  "note": "명사 urgency. 이메일 제목의 URGENT는 '긴급'."
+ },
+ {
+  "level": "beginner",
+  "expression": "useless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "쓸모없는, 소용없는",
+  "meaning_en": "Not useful or effective.",
+  "examples": [
+   {
+    "en": "This umbrella is <b>useless</b> in this wind.",
+    "ko": "이 바람엔 우산이 아무 소용없어."
+   }
+  ],
+  "note": "사람에게 쓰면 '쓸모없는 사람'이라 꽤 모욕적이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "usual",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "평소의, 늘 하던",
+  "meaning_en": "Normal; happening most of the time.",
+  "examples": [
+   {
+    "en": "\"What can I get you?\" \"The <b>usual</b>, please.\"",
+    "ko": "\"뭐 드릴까요?\" \"늘 먹던 걸로요.\""
+   }
+  ],
+  "note": "as usual은 '평소처럼, 여전히'. the usual은 단골 가게에서 쓰는 말."
+ },
+ {
+  "level": "beginner",
+  "expression": "twist",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(예상 밖의) 반전",
+  "meaning_en": "An unexpected change in a story or situation.",
+  "examples": [
+   {
+    "en": "I didn't see that <b>twist</b> coming!",
+    "ko": "그 반전은 진짜 예상 못 했어!"
+   }
+  ],
+  "note": "plot twist는 '반전'. 동사로 '비틀다, 삐다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "tight-knit",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "끈끈한, 단단히 결속된",
+  "meaning_en": "Closely connected by friendship or family.",
+  "examples": [
+   {
+    "en": "We're a <b>tight-knit</b> group of friends.",
+    "ko": "우리는 엄청 끈끈한 친구 사이야."
+   }
+  ],
+  "note": "close-knit와 같은 뜻. 가족·마을·팀에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "turnaround",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "처리 시간; 호전",
+  "meaning_en": "The time needed to finish something, or a sudden improvement.",
+  "examples": [
+   {
+    "en": "What's the <b>turnaround</b> time on this order?",
+    "ko": "이 주문 처리하는 데 얼마나 걸려요?"
+   }
+  ],
+  "note": "업무에서 '소요 시간', 기업 뉴스에서 '실적 반등'."
+ },
+ {
+  "level": "beginner",
+  "expression": "typing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "타자, 입력",
+  "meaning_en": "Writing using a keyboard.",
+  "examples": [
+   {
+    "en": "Sorry, I'm still <b>typing</b>. One sec.",
+    "ko": "미안, 아직 치는 중이야. 잠깐만."
+   }
+  ],
+  "note": "채팅의 '입력 중…' 표시가 typing… 예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "underwear",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "속옷",
+  "meaning_en": "Clothes worn next to the skin under other clothes.",
+  "examples": [
+   {
+    "en": "Don't forget to pack enough <b>underwear</b>.",
+    "ko": "속옷 충분히 챙기는 거 잊지 마."
+   }
+  ],
+  "note": "셀 수 없는 명사예요. 한 벌은 a pair of underwear."
+ },
+ {
+  "level": "beginner",
+  "expression": "undo",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "되돌리다, 취소하다",
+  "meaning_en": "To reverse the effect of something.",
+  "examples": [
+   {
+    "en": "How do I <b>undo</b> that? I deleted the wrong file.",
+    "ko": "이거 어떻게 되돌려? 파일 잘못 지웠어."
+   }
+  ],
+  "note": "컴퓨터 '실행 취소'. 단추·매듭을 '풀다'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "uniform",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "교복, 제복, 유니폼",
+  "meaning_en": "Special clothes worn by members of a group.",
+  "examples": [
+   {
+    "en": "Do students in Korea still wear <b>uniforms</b>?",
+    "ko": "한국 학생들은 아직도 교복 입어?"
+   }
+  ],
+  "note": "형용사로 '균일한'(uniform size)도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "unload",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(짐을) 내리다",
+  "meaning_en": "To remove things from a vehicle or container.",
+  "examples": [
+   {
+    "en": "Can you help me <b>unload</b> the groceries?",
+    "ko": "장 본 거 내리는 것 좀 도와줄래?"
+   }
+  ],
+  "note": "unload the dishwasher는 '식기세척기에서 그릇을 꺼내다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "trial",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "체험판, 시험 사용; 재판",
+  "meaning_en": "A short period of testing something; also a court case.",
+  "examples": [
+   {
+    "en": "I signed up for a free <b>trial</b>, but I forgot to cancel.",
+    "ko": "무료 체험 신청했는데 해지하는 걸 깜빡했어."
+   }
+  ],
+  "note": "free trial(무료 체험)이 가장 흔한 쓰임. 뉴스에선 '재판'(on trial: 재판 중)."
+ },
+ {
+  "level": "beginner",
+  "expression": "tow",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "견인하다",
+  "meaning_en": "To pull a car or boat with a rope or chain.",
+  "examples": [
+   {
+    "en": "My car got <b>towed</b> because I parked in the wrong spot.",
+    "ko": "주차 잘못해서 차가 견인됐어."
+   }
+  ],
+  "note": "tow truck은 견인차, tow-away zone은 견인 지역."
+ },
+ {
+  "level": "beginner",
+  "expression": "toss",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "가볍게 던지다, 버리다",
+  "meaning_en": "To throw something lightly or carelessly.",
+  "examples": [
+   {
+    "en": "Can you <b>toss</b> me the remote?",
+    "ko": "리모컨 좀 던져 줄래?"
+   }
+  ],
+  "note": "toss it은 '버려'. 동전 던지기는 coin toss."
+ },
+ {
+  "level": "beginner",
+  "expression": "thumbs-up",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "좋다는 표시, 승인",
+  "meaning_en": "A sign of approval made by raising the thumb.",
+  "examples": [
+   {
+    "en": "The boss gave us a <b>thumbs-up</b> on the plan.",
+    "ko": "상사가 우리 계획에 오케이했어."
+   }
+  ],
+  "note": "give someone the thumbs-up은 '허락·찬성하다'. 반대는 thumbs-down."
+ },
+ {
+  "level": "beginner",
+  "expression": "unlock",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(잠금을) 풀다, 해제하다",
+  "meaning_en": "To open something that was locked.",
+  "examples": [
+   {
+    "en": "I can't <b>unlock</b> my phone. I forgot the password.",
+    "ko": "폰 잠금을 못 풀겠어. 비밀번호 까먹었어."
+   }
+  ],
+  "note": "게임의 '해금하다', 잠재력을 '끌어내다'(unlock your potential)로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "unwrap",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(포장을) 풀다, 뜯다",
+  "meaning_en": "To remove the paper or cover from something.",
+  "examples": [
+   {
+    "en": "The kids couldn't wait to <b>unwrap</b> their presents.",
+    "ko": "애들이 선물 뜯어 보고 싶어서 안달이었어."
+   }
+  ],
+  "note": "wrap(포장하다)의 반대. 비유적으로 '공개하다'라는 뜻으로도 써요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "overthink",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "지나치게 생각하다, 생각이 너무 많다",
+  "meaning_en": "To think about something too much, often making it worse.",
+  "examples": [
+   {
+    "en": "Don't <b>overthink</b> it. Just send the text.",
+    "ko": "너무 깊게 생각하지 마. 그냥 문자 보내."
+   }
+  ],
+  "note": "overthinker는 '생각이 너무 많은 사람'. 요즘 SNS나 대화에서 아주 많이 쓰는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overwhelmed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "벅찬, 압도된, 정신없는",
+  "meaning_en": "Feeling like there is too much to deal with.",
+  "examples": [
+   {
+    "en": "I'm totally <b>overwhelmed</b> with work right now.",
+    "ko": "요즘 일이 너무 많아서 정신이 하나도 없어."
+   }
+  ],
+  "note": "일이 많아 '감당이 안 되는' 상황에도, 감동으로 '벅찬' 감정에도 씁니다: overwhelmed with joy(기쁨에 벅찬)."
+ },
+ {
+  "level": "beginner",
+  "expression": "obey",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(명령·규칙에) 따르다, 복종하다",
+  "meaning_en": "To do what a person, law, or rule tells you to do.",
+  "examples": [
+   {
+    "en": "Everyone has to <b>obey</b> the speed limit.",
+    "ko": "누구나 제한 속도는 지켜야 해."
+   }
+  ],
+  "note": "follow보다 '권위에 복종한다'는 느낌이 강합니다. 반대는 disobey."
+ },
+ {
+  "level": "beginner",
+  "expression": "object",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "반대하다, 이의를 제기하다",
+  "meaning_en": "To say that you disagree with or don't like something.",
+  "examples": [
+   {
+    "en": "Does anyone <b>object</b> to moving the meeting to Monday?",
+    "ko": "회의를 월요일로 옮기는 데 반대하시는 분 있나요?"
+   }
+  ],
+  "note": "object to + 명사/-ing 형태로 씁니다. 명사 object(물건)와 발음 강세가 달라서 동사는 뒤에 강세가 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "obvious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "뻔한, 명백한",
+  "meaning_en": "Easy to see or understand.",
+  "examples": [
+   {
+    "en": "It was <b>obvious</b> that she was lying.",
+    "ko": "걔가 거짓말하는 게 뻔히 보였어."
+   }
+  ],
+  "note": "Isn't it obvious?(뻔하잖아?)처럼 자주 씁니다. 너무 뻔한 말을 하는 사람에게 Captain Obvious라고 놀리기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "obviously",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "당연히, 분명히",
+  "meaning_en": "In a way that is easy to see; of course.",
+  "examples": [
+   {
+    "en": "<b>Obviously</b>, I'm not going to tell her.",
+    "ko": "당연히 걔한텐 말 안 하지."
+   }
+  ],
+  "note": "대화에서 '말할 것도 없이, 당연하지'의 느낌으로 아주 자주 씁니다. 너무 자주 쓰면 상대를 무시하는 느낌이 날 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "occasion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(특별한) 때, 행사",
+  "meaning_en": "A particular time or a special event.",
+  "examples": [
+   {
+    "en": "I'm saving this wine for a special <b>occasion</b>.",
+    "ko": "이 와인은 특별한 날을 위해 아껴 두고 있어."
+   }
+  ],
+  "note": "on occasion은 '가끔'이라는 뜻입니다. 철자는 c가 두 개, s는 하나예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "occasionally",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "가끔, 이따금",
+  "meaning_en": "Sometimes, but not often.",
+  "examples": [
+   {
+    "en": "I <b>occasionally</b> work from home on Fridays.",
+    "ko": "금요일엔 가끔 재택근무해."
+   }
+  ],
+  "note": "sometimes보다 빈도가 더 낮은 느낌입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "occupied",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "사용 중인; 바쁜",
+  "meaning_en": "Being used by someone; also busy.",
+  "examples": [
+   {
+    "en": "Sorry, this seat is <b>occupied</b>.",
+    "ko": "죄송하지만 여기 자리 있어요."
+   }
+  ],
+  "note": "화장실 문에 Occupied라고 쓰여 있으면 '사용 중'. keep the kids occupied는 '애들이 심심하지 않게 뭔가 하게 하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "occur",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "일어나다, 생기다; (생각이) 떠오르다",
+  "meaning_en": "To happen; or to come into your mind.",
+  "examples": [
+   {
+    "en": "It never <b>occurred</b> to me that she might be upset.",
+    "ko": "걔가 속상할 수도 있다는 생각은 전혀 못 했어."
+   }
+  ],
+  "note": "It occurred to me that ~(문득 ~라는 생각이 들었다)이 회화에서 아주 유용한 패턴입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "odd",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "이상한, 특이한",
+  "meaning_en": "Strange or unusual.",
+  "examples": [
+   {
+    "en": "It's a little <b>odd</b> that he hasn't called back.",
+    "ko": "걔가 아직 연락이 없는 게 좀 이상하네."
+   }
+  ],
+  "note": "weird보다 살짝 점잖은 말입니다. odd number는 '홀수', odd jobs는 '잡일'."
+ },
+ {
+  "level": "beginner",
+  "expression": "offend",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "기분 상하게 하다",
+  "meaning_en": "To make someone upset or hurt by what you say or do.",
+  "examples": [
+   {
+    "en": "I didn't mean to <b>offend</b> you.",
+    "ko": "기분 상하게 하려던 건 아니었어."
+   }
+  ],
+  "note": "수동형 be offended(기분 상하다)도 자주 씁니다. No offense는 '기분 나쁘게 듣지 마'."
+ },
+ {
+  "level": "beginner",
+  "expression": "offer",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "제안하다, 권하다",
+  "meaning_en": "To ask if someone wants something, or to say you will do something.",
+  "examples": [
+   {
+    "en": "He <b>offered</b> to drive me home.",
+    "ko": "그가 집까지 태워 주겠다고 했어."
+   }
+  ],
+  "note": "offer to do(~해 주겠다고 하다)가 핵심 패턴. 명사로 job offer는 '채용 제안'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "oily",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "기름진, 번들거리는",
+  "meaning_en": "Covered with or containing a lot of oil.",
+  "examples": [
+   {
+    "en": "This food is way too <b>oily</b> for me.",
+    "ko": "이 음식은 나한텐 너무 기름져."
+   }
+  ],
+  "note": "피부 타입 oily skin은 '지성 피부'. 음식엔 greasy도 많이 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "online",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "온라인으로",
+  "meaning_en": "Using the internet.",
+  "examples": [
+   {
+    "en": "I bought these shoes <b>online</b>.",
+    "ko": "이 신발 온라인으로 샀어."
+   }
+  ],
+  "note": "부사라서 buy online처럼 전치사 없이 씁니다. on online이라고 하지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "opinion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의견, 생각",
+  "meaning_en": "What you think about something.",
+  "examples": [
+   {
+    "en": "In my <b>opinion</b>, the first movie was better.",
+    "ko": "내 생각엔 1편이 더 나았어."
+   }
+  ],
+  "note": "in my opinion은 '제 생각엔'. 채팅에서는 IMO로 줄여 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "opportunity",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "기회",
+  "meaning_en": "A chance to do something good.",
+  "examples": [
+   {
+    "en": "This job is a great <b>opportunity</b> for you.",
+    "ko": "이 일은 너한테 좋은 기회야."
+   }
+  ],
+  "note": "chance보다 '좋은 결과로 이어질 기회'라는 느낌이 강합니다. take the opportunity to ~(이 기회를 빌려 ~하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "opposite",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "반대의, 맞은편의",
+  "meaning_en": "Completely different; or on the other side.",
+  "examples": [
+   {
+    "en": "She lives on the <b>opposite</b> side of town.",
+    "ko": "걔는 시내 반대편에 살아."
+   }
+  ],
+  "note": "명사로 the opposite(정반대)도 많이 써요. Opposites attract는 '서로 정반대인 사람끼리 끌린다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "option",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선택지, 옵션",
+  "meaning_en": "A choice you can make.",
+  "examples": [
+   {
+    "en": "We don't have many <b>options</b> at this point.",
+    "ko": "지금으로선 선택지가 별로 없어."
+   }
+  ],
+  "note": "optional은 '선택 사항인'. That's not an option은 '그건 안 돼'라는 단호한 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ordinary",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "평범한, 보통의",
+  "meaning_en": "Normal and not special.",
+  "examples": [
+   {
+    "en": "It was just an <b>ordinary</b> Tuesday until the phone rang.",
+    "ko": "전화가 오기 전까진 그냥 평범한 화요일이었어."
+   }
+  ],
+  "note": "out of the ordinary는 '평소와 다른, 특이한'이라는 뜻입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "organize",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "정리하다; (행사를) 준비하다",
+  "meaning_en": "To arrange things neatly, or to plan an event.",
+  "examples": [
+   {
+    "en": "I need to <b>organize</b> my closet this weekend.",
+    "ko": "이번 주말엔 옷장 정리를 해야 해."
+   }
+  ],
+  "note": "파티나 모임을 '주최하다, 준비하다'라는 뜻으로도 많이 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "organized",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "정리된, 체계적인",
+  "meaning_en": "Neat, and good at planning things.",
+  "examples": [
+   {
+    "en": "She's the most <b>organized</b> person I know.",
+    "ko": "걔는 내가 아는 사람 중에 제일 꼼꼼하고 체계적이야."
+   }
+  ],
+  "note": "사람에게 쓰면 '계획적이고 정리를 잘하는'이라는 칭찬입니다. organized crime은 '조직 범죄'."
+ },
+ {
+  "level": "beginner",
+  "expression": "original",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "원래의; 독창적인",
+  "meaning_en": "First or earliest; also new and creative.",
+  "examples": [
+   {
+    "en": "The <b>original</b> plan was to leave at six.",
+    "ko": "원래 계획은 6시에 출발하는 거였어."
+   }
+  ],
+  "note": "명사로 the original은 '원작'. 영화 리메이크보다 원작이 낫다고 할 때 The original is better라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "otherwise",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "그렇지 않으면; 그 외에는",
+  "meaning_en": "If not; or apart from that.",
+  "examples": [
+   {
+    "en": "Hurry up, <b>otherwise</b> we'll be late.",
+    "ko": "서둘러, 안 그러면 늦어."
+   }
+  ],
+  "note": "'그 점만 빼면'이라는 뜻도 있어요: The food was cold, but otherwise it was great."
+ },
+ {
+  "level": "beginner",
+  "expression": "outdoor",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "야외의",
+  "meaning_en": "Happening or used outside.",
+  "examples": [
+   {
+    "en": "We love <b>outdoor</b> activities like hiking.",
+    "ko": "우리는 등산 같은 야외 활동을 좋아해."
+   }
+  ],
+  "note": "형용사는 outdoor, 부사는 outdoors(밖에서)입니다. play outdoors처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outfit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "옷차림, 코디",
+  "meaning_en": "A set of clothes worn together.",
+  "examples": [
+   {
+    "en": "I love your <b>outfit</b>! Where'd you get it?",
+    "ko": "옷 진짜 예쁘다! 어디서 샀어?"
+   }
+  ],
+  "note": "오늘의 코디는 OOTD(outfit of the day). 한국어 '코디'에 해당하는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outgoing",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "외향적인, 사교적인",
+  "meaning_en": "Friendly and enjoys meeting people.",
+  "examples": [
+   {
+    "en": "He's really <b>outgoing</b>, so he makes friends easily.",
+    "ko": "걔는 진짜 사교적이라 친구를 금방 사귀어."
+   }
+  ],
+  "note": "extroverted보다 일상적인 말입니다. 반대는 shy, reserved."
+ },
+ {
+  "level": "beginner",
+  "expression": "outlet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "콘센트; 아웃렛 매장",
+  "meaning_en": "A place in a wall to plug things in; also a discount store.",
+  "examples": [
+   {
+    "en": "Is there an <b>outlet</b> near this table? My phone's dying.",
+    "ko": "이 테이블 근처에 콘센트 있어요? 폰 배터리가 다 됐어요."
+   }
+  ],
+  "note": "'콘센트'는 콩글리시라 미국에선 outlet, 영국에선 socket이라고 해요. 감정의 '배출구'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overall",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "전반적으로, 대체로",
+  "meaning_en": "Considering everything; in general.",
+  "examples": [
+   {
+    "en": "<b>Overall</b>, I'd say the trip went well.",
+    "ko": "전체적으로 보면 여행은 잘 다녀온 것 같아."
+   }
+  ],
+  "note": "형용사로 the overall cost(총비용)처럼도 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "overcome",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "극복하다",
+  "meaning_en": "To successfully deal with a problem or feeling.",
+  "examples": [
+   {
+    "en": "She <b>overcame</b> her fear of flying.",
+    "ko": "그녀는 비행 공포증을 극복했어."
+   }
+  ],
+  "note": "be overcome with emotion은 '감정에 압도되다'. 과거형 overcame, 과거분사 overcome."
+ },
+ {
+  "level": "beginner",
+  "expression": "overdue",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "기한이 지난, 진작 했어야 할",
+  "meaning_en": "Late; not done by the expected time.",
+  "examples": [
+   {
+    "en": "This library book is two weeks <b>overdue</b>.",
+    "ko": "이 도서관 책 반납 기한이 2주 지났어."
+   }
+  ],
+  "note": "long overdue는 '진작 했어야 할'이라는 뜻: A vacation is long overdue(휴가가 진작 필요했어)."
+ },
+ {
+  "level": "beginner",
+  "expression": "overnight",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "밤새; 하룻밤 사이에",
+  "meaning_en": "During the night; or very suddenly.",
+  "examples": [
+   {
+    "en": "She became famous <b>overnight</b>.",
+    "ko": "그녀는 하룻밤 사이에 유명해졌어."
+   }
+  ],
+  "note": "형용사로 an overnight trip(1박 여행), overnight shipping(익일 배송)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overseas",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "해외로, 해외에서",
+  "meaning_en": "In or to a foreign country across the sea.",
+  "examples": [
+   {
+    "en": "My brother works <b>overseas</b>.",
+    "ko": "우리 형은 해외에서 일해."
+   }
+  ],
+  "note": "abroad와 비슷한데 overseas는 '바다 건너'라는 느낌. 부사라서 go overseas처럼 전치사 없이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "oversleep",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "늦잠 자다",
+  "meaning_en": "To sleep longer than you planned.",
+  "examples": [
+   {
+    "en": "Sorry I'm late, I <b>overslept</b>.",
+    "ko": "늦어서 미안, 늦잠 잤어."
+   }
+  ],
+  "note": "과거형은 overslept. sleep in은 일부러 늦게까지 자는 것, oversleep은 실수로 늦잠 잔 것이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overtime",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "야근, 초과 근무",
+  "meaning_en": "Extra time worked beyond normal hours.",
+  "examples": [
+   {
+    "en": "I've been working a lot of <b>overtime</b> this month.",
+    "ko": "이번 달에 야근을 엄청 많이 했어."
+   }
+  ],
+  "note": "work overtime(야근하다), overtime pay(초과 근무 수당). 스포츠의 '연장전'도 overtime이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overweight",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "과체중의; (짐이) 중량 초과인",
+  "meaning_en": "Heavier than is healthy or allowed.",
+  "examples": [
+   {
+    "en": "My suitcase was <b>overweight</b>, so I had to pay extra.",
+    "ko": "캐리어 무게가 초과돼서 추가 요금을 냈어."
+   }
+  ],
+  "note": "fat보다 정중한 표현입니다. 공항에서 짐 무게 초과 얘기할 때도 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "owe",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "빚지다, 신세 지다",
+  "meaning_en": "To need to pay or give back something to someone.",
+  "examples": [
+   {
+    "en": "I <b>owe</b> you one for helping me move.",
+    "ko": "이사 도와줘서 신세 졌다."
+   }
+  ],
+  "note": "I owe you one(하나 빚졌어)은 고마움을 표현할 때 아주 흔합니다. How much do I owe you?는 '얼마 드리면 돼요?'"
+ },
+ {
+  "level": "beginner",
+  "expression": "own",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "소유하다",
+  "meaning_en": "To have something that belongs to you.",
+  "examples": [
+   {
+    "en": "Do you <b>own</b> this place or rent it?",
+    "ko": "여기 자가야, 아니면 월세야?"
+   }
+  ],
+  "note": "형용사로 my own(나만의)도 자주 씁니다. owner는 '주인'."
+ },
+ {
+  "level": "beginner",
+  "expression": "onion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "양파",
+  "meaning_en": "A round vegetable with a strong smell and many layers.",
+  "examples": [
+   {
+    "en": "Cutting <b>onions</b> always makes me cry.",
+    "ko": "양파 썰 때마다 눈물이 나."
+   }
+  ],
+  "note": "green onion은 '파', spring onion도 '쪽파·대파'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "oven",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오븐",
+  "meaning_en": "A box-shaped appliance for baking or roasting food.",
+  "examples": [
+   {
+    "en": "Preheat the <b>oven</b> to 180 degrees.",
+    "ko": "오븐을 180도로 예열해 주세요."
+   }
+  ],
+  "note": "발음은 '오븐'이 아니라 '어븐'에 가깝습니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "oatmeal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오트밀, 귀리죽",
+  "meaning_en": "A soft food made from oats cooked in milk or water.",
+  "examples": [
+   {
+    "en": "I eat <b>oatmeal</b> for breakfast most days.",
+    "ko": "난 아침으로 거의 오트밀을 먹어."
+   }
+  ],
+  "note": "영국에서는 porridge라고 부르는 경우가 많아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "orphan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고아",
+  "meaning_en": "A child whose parents have died.",
+  "examples": [
+   {
+    "en": "The story is about an <b>orphan</b> who finds a new family.",
+    "ko": "그건 새 가족을 찾는 고아에 관한 이야기야."
+   }
+  ],
+  "note": "orphanage는 '고아원'입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "offline",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "오프라인으로, 접속이 끊긴",
+  "meaning_en": "Not connected to the internet.",
+  "examples": [
+   {
+    "en": "The website went <b>offline</b> for a few hours.",
+    "ko": "웹사이트가 몇 시간 동안 접속이 안 됐어."
+   }
+  ],
+  "note": "직장에서 Let's take this offline은 '이건 회의 끝나고 따로 얘기하죠'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "operate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "작동시키다; 수술하다",
+  "meaning_en": "To make a machine work; or to do surgery.",
+  "examples": [
+   {
+    "en": "Do you know how to <b>operate</b> this machine?",
+    "ko": "이 기계 어떻게 작동하는지 알아?"
+   }
+  ],
+  "note": "operate on someone은 '~를 수술하다'. 명사 operation은 '수술, 운영'."
+ },
+ {
+  "level": "beginner",
+  "expression": "orientation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "오리엔테이션, 예비 교육",
+  "meaning_en": "A session that introduces new people to a place or job.",
+  "examples": [
+   {
+    "en": "New employees have <b>orientation</b> on Monday.",
+    "ko": "신입 사원은 월요일에 오리엔테이션이 있어."
+   }
+  ],
+  "note": "sexual orientation은 '성적 지향'이라는 뜻으로도 쓰여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ought",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "~해야 한다",
+  "meaning_en": "Should; used to say what is right or expected.",
+  "examples": [
+   {
+    "en": "You <b>ought</b> to call your mom more often.",
+    "ko": "엄마한테 좀 더 자주 전화해야지."
+   }
+  ],
+  "note": "ought to + 동사원형으로 씁니다. should와 거의 같지만 조금 더 격식 있는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outside",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "겉, 바깥쪽",
+  "meaning_en": "The outer part or side of something.",
+  "examples": [
+   {
+    "en": "The <b>outside</b> of the house needs painting.",
+    "ko": "집 바깥쪽에 페인트칠을 새로 해야 해."
+   }
+  ],
+  "note": "on the outside는 '겉으로는': He seems calm on the outside(겉으론 침착해 보여)."
+ },
+ {
+  "level": "beginner",
+  "expression": "overcharge",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(요금을) 바가지 씌우다, 더 받다",
+  "meaning_en": "To charge someone too much money.",
+  "examples": [
+   {
+    "en": "I think the taxi driver <b>overcharged</b> us.",
+    "ko": "택시 기사가 우리한테 바가지 씌운 것 같아."
+   }
+  ],
+  "note": "'바가지'를 말할 때 rip off(구어)도 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "overpriced",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "너무 비싼, 바가지인",
+  "meaning_en": "Costing more than it is worth.",
+  "examples": [
+   {
+    "en": "The food was good but way <b>overpriced</b>.",
+    "ko": "음식은 맛있었는데 가격이 너무 비쌌어."
+   }
+  ],
+  "note": "단순히 expensive가 아니라 '값어치에 비해 비싸다'는 불만이 담겨 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overeat",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "과식하다",
+  "meaning_en": "To eat too much.",
+  "examples": [
+   {
+    "en": "I always <b>overeat</b> during the holidays.",
+    "ko": "명절엔 맨날 과식해."
+   }
+  ],
+  "note": "과거형 overate. 비슷한 구어로 stuff yourself(배 터지게 먹다)가 있어요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "pedestrian",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보행자",
+  "meaning_en": "A person walking, not in a car.",
+  "examples": [
+   {
+    "en": "Drivers must stop for <b>pedestrians</b>.",
+    "ko": "운전자는 보행자를 위해 멈춰야 해."
+   }
+  ],
+  "note": "형용사로 쓰면 '평범한, 재미없는'이라는 고급 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "obsessed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "푹 빠진, 집착하는",
+  "meaning_en": "Thinking about something all the time; extremely into it.",
+  "examples": [
+   {
+    "en": "I'm <b>obsessed</b> with this song right now.",
+    "ko": "나 요즘 이 노래에 완전 꽂혔어."
+   }
+  ],
+  "note": "be obsessed with ~. 요즘 구어에선 '완전 좋아한다'는 긍정적 의미로 아주 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overreact",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "과민 반응하다",
+  "meaning_en": "To react too strongly to something.",
+  "examples": [
+   {
+    "en": "Calm down, you're <b>overreacting</b>.",
+    "ko": "진정해, 너 너무 과민 반응한다."
+   }
+  ],
+  "note": "Am I overreacting?(내가 오버하는 거야?)처럼 자주 씁니다. 한국어 '오버하다'에 가장 가까운 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overhear",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "우연히 듣다, 엿듣게 되다",
+  "meaning_en": "To hear what others are saying without them knowing.",
+  "examples": [
+   {
+    "en": "I <b>overheard</b> them talking about the party.",
+    "ko": "걔네가 파티 얘기하는 걸 우연히 들었어."
+   }
+  ],
+  "note": "일부러 엿듣는 건 eavesdrop. overhear는 '어쩌다 듣게 된' 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overdo",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "지나치게 하다, 무리하다",
+  "meaning_en": "To do something too much.",
+  "examples": [
+   {
+    "en": "Don't <b>overdo</b> it at the gym on your first day.",
+    "ko": "첫날부터 헬스장에서 무리하지 마."
+   }
+  ],
+  "note": "overdo it(무리하다)이 관용적으로 자주 쓰여요. 음식을 너무 익히면 overdone."
+ },
+ {
+  "level": "beginner",
+  "expression": "overload",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "과부하, 너무 많음",
+  "meaning_en": "Too much of something.",
+  "examples": [
+   {
+    "en": "It's information <b>overload</b> in this class.",
+    "ko": "이 수업은 정보가 너무 많아서 머리가 터질 것 같아."
+   }
+  ],
+  "note": "동사로 overload(과부하를 주다)도 됩니다. sensory overload(감각 과부하)."
+ },
+ {
+  "level": "beginner",
+  "expression": "oversized",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "오버사이즈의, 특대형의",
+  "meaning_en": "Bigger than the usual size.",
+  "examples": [
+   {
+    "en": "She was wearing an <b>oversized</b> sweater.",
+    "ko": "그녀는 오버사이즈 스웨터를 입고 있었어."
+   }
+  ],
+  "note": "옷에선 '일부러 크게 나온' 스타일이고, 짐에선 '규격 초과'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overwork",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "과로하다, 혹사시키다",
+  "meaning_en": "To work too hard or make someone work too hard.",
+  "examples": [
+   {
+    "en": "You look exhausted. Are they <b>overworking</b> you?",
+    "ko": "너 완전 지쳐 보여. 회사가 너 너무 부려 먹는 거 아냐?"
+   }
+  ],
+  "note": "형용사 overworked(과로한)도 자주 써요: overworked and underpaid(일은 많고 월급은 적은)."
+ },
+ {
+  "level": "beginner",
+  "expression": "officially",
+  "type": "단어 · 부사",
+  "context": "뉴스",
+  "meaning_ko": "공식적으로, 정식으로",
+  "meaning_en": "In an official way; formally.",
+  "examples": [
+   {
+    "en": "It's <b>officially</b> summer!",
+    "ko": "이제 공식적으로 여름이다!"
+   }
+  ],
+  "note": "회화에선 '드디어, 이제 확실히'라는 느낌으로 장난스럽게도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "officer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경찰관; 장교, 임원",
+  "meaning_en": "A police officer; also someone with authority.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>officer</b>, I think I'm lost.",
+    "ko": "저기요 경찰관님, 길을 잃은 것 같아요."
+   }
+  ],
+  "note": "경찰을 부를 때 Officer라고 합니다. 회사에선 CEO처럼 '최고 책임자'에 들어가요."
+ },
+ {
+  "level": "beginner",
+  "expression": "odor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(불쾌한) 냄새, 악취",
+  "meaning_en": "A smell, usually an unpleasant one.",
+  "examples": [
+   {
+    "en": "There's a strange <b>odor</b> coming from the fridge.",
+    "ko": "냉장고에서 이상한 냄새가 나."
+   }
+  ],
+  "note": "body odor는 '체취, 암내'로 줄여서 BO라고도 해요. 영국 철자 odour."
+ },
+ {
+  "level": "beginner",
+  "expression": "ointment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연고",
+  "meaning_en": "A cream you put on your skin to heal it.",
+  "examples": [
+   {
+    "en": "Put some <b>ointment</b> on that cut.",
+    "ko": "베인 데에 연고 좀 발라."
+   }
+  ],
+  "note": "'바르다'는 put on이나 apply를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "old-fashioned",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "구식의, 고리타분한",
+  "meaning_en": "Not modern; from an earlier time.",
+  "examples": [
+   {
+    "en": "My dad is pretty <b>old-fashioned</b> about dating.",
+    "ko": "우리 아빠는 연애에 대해 꽤 보수적이야."
+   }
+  ],
+  "note": "'옛날 감성의'라는 좋은 뜻으로도 씁니다: good old-fashioned home cooking."
+ },
+ {
+  "level": "beginner",
+  "expression": "open-minded",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "열린 마음의, 편견 없는",
+  "meaning_en": "Willing to accept new ideas.",
+  "examples": [
+   {
+    "en": "My grandma is surprisingly <b>open-minded</b>.",
+    "ko": "우리 할머니는 의외로 마인드가 열려 있으셔."
+   }
+  ],
+  "note": "반대는 narrow-minded(속 좁은, 편협한)."
+ },
+ {
+  "level": "beginner",
+  "expression": "opener",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "병따개, 오프너",
+  "meaning_en": "A tool for opening bottles or cans.",
+  "examples": [
+   {
+    "en": "Do you have a bottle <b>opener</b>?",
+    "ko": "병따개 있어?"
+   }
+  ],
+  "note": "공연의 '오프닝 무대'나 대화의 '첫마디'도 opener라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "order",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "주문하다; 명령하다",
+  "meaning_en": "To ask for food or goods; to tell someone to do something.",
+  "examples": [
+   {
+    "en": "Are you ready to <b>order</b>?",
+    "ko": "주문하시겠어요?"
+   }
+  ],
+  "note": "식당에서 Can I order?보다 I'd like to order ~가 자연스러워요. out of order는 '고장 난'."
+ },
+ {
+  "level": "beginner",
+  "expression": "organic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "유기농의",
+  "meaning_en": "Grown without chemicals.",
+  "examples": [
+   {
+    "en": "I try to buy <b>organic</b> vegetables.",
+    "ko": "채소는 유기농으로 사려고 해."
+   }
+  ],
+  "note": "'자연스럽게 생긴'이라는 뜻도 있어요: organic growth(자연적 성장)."
+ },
+ {
+  "level": "beginner",
+  "expression": "outing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나들이, 소풍",
+  "meaning_en": "A short trip for fun.",
+  "examples": [
+   {
+    "en": "We went on a family <b>outing</b> to the zoo.",
+    "ko": "가족끼리 동물원으로 나들이 갔어."
+   }
+  ],
+  "note": "회사 야유회는 company outing. 성 정체성을 폭로하는 것도 outing이라 문맥을 보세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outline",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개요, 윤곽",
+  "meaning_en": "A short description of the main points; or the shape of something.",
+  "examples": [
+   {
+    "en": "Write a quick <b>outline</b> before you start the essay.",
+    "ko": "에세이 쓰기 전에 개요부터 간단히 짜."
+   }
+  ],
+  "note": "동사로 outline the plan(계획을 간략히 설명하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "outsider",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "외부인, 아웃사이더",
+  "meaning_en": "Someone who doesn't belong to a group.",
+  "examples": [
+   {
+    "en": "I always felt like an <b>outsider</b> at that school.",
+    "ko": "그 학교에선 늘 겉도는 느낌이었어."
+   }
+  ],
+  "note": "한국어 '아싸'와 비슷하지만 영어는 '외부인'이라는 중립적인 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "oyster",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "굴",
+  "meaning_en": "A shellfish you can eat, sometimes containing a pearl.",
+  "examples": [
+   {
+    "en": "Have you ever tried raw <b>oysters</b>?",
+    "ko": "생굴 먹어 본 적 있어?"
+   }
+  ],
+  "note": "The world is your oyster는 '세상이 네 것이다, 뭐든 할 수 있다'라는 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "occupation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직업",
+  "meaning_en": "A person's job.",
+  "examples": [
+   {
+    "en": "Please write your name and <b>occupation</b> on the form.",
+    "ko": "양식에 이름과 직업을 적어 주세요."
+   }
+  ],
+  "note": "서류에 자주 나오는 격식 있는 말. 대화에선 What do you do?로 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "official",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "공식적인",
+  "meaning_en": "Approved by people in authority; formal.",
+  "examples": [
+   {
+    "en": "It's not <b>official</b> yet, but I got the job.",
+    "ko": "아직 공식 발표는 아닌데 나 붙었어."
+   }
+  ],
+  "note": "명사로 '공무원, 관리'도 됩니다: government officials. 연인 관계 공개는 make it official."
+ },
+ {
+  "level": "beginner",
+  "expression": "opponent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상대, 적수",
+  "meaning_en": "A person you play or fight against.",
+  "examples": [
+   {
+    "en": "He respected his <b>opponent</b> after the match.",
+    "ko": "그는 경기가 끝난 뒤 상대 선수를 존중했어."
+   }
+  ],
+  "note": "선거·토론에서 '반대파'에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overheat",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "과열되다",
+  "meaning_en": "To become too hot.",
+  "examples": [
+   {
+    "en": "My laptop keeps <b>overheating</b>.",
+    "ko": "노트북이 자꾸 과열돼."
+   }
+  ],
+  "note": "경제가 과열될 때도 overheating economy라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pet",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쓰다듬다",
+  "meaning_en": "To touch an animal gently with your hand.",
+  "examples": [
+   {
+    "en": "Can I <b>pet</b> your dog?",
+    "ko": "강아지 만져 봐도 돼요?"
+   }
+  ],
+  "note": "미국에선 남의 개를 만지기 전에 이렇게 묻는 게 예의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "poke",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쿡 찌르다",
+  "meaning_en": "To push someone or something with your finger or a pointed object.",
+  "examples": [
+   {
+    "en": "Stop <b>poking</b> me!",
+    "ko": "그만 찔러!"
+   }
+  ],
+  "note": "poke fun at은 '놀리다'. SNS에서 '콕 찌르기'도 poke예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pop",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "터지다; 잠깐 들르다",
+  "meaning_en": "To burst with a short sound; or to go somewhere quickly.",
+  "examples": [
+   {
+    "en": "I'll <b>pop</b> into the store on the way home.",
+    "ko": "집에 가는 길에 가게 잠깐 들를게."
+   }
+  ],
+  "note": "pop by, pop in(잠깐 들르다)은 영국에서 특히 흔해요. 미국 일부에선 탄산음료도 pop이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pout",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "입을 삐죽 내밀다, 뾰로통하다",
+  "meaning_en": "To push your lips out to show you're upset.",
+  "examples": [
+   {
+    "en": "She <b>pouted</b> when we said no.",
+    "ko": "안 된다고 하니까 걔가 입을 삐죽 내밀었어."
+   }
+  ],
+  "note": "아이처럼 토라진 모습을 표현할 때 써요. 셀카에서 입술 내미는 포즈도 pout."
+ },
+ {
+  "level": "beginner",
+  "expression": "prank",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장난, 몰래카메라식 장난",
+  "meaning_en": "A trick played on someone to make them look silly.",
+  "examples": [
+   {
+    "en": "It was just a <b>prank</b>, relax!",
+    "ko": "그냥 장난이었어, 진정해!"
+   }
+  ],
+  "note": "prank call은 '장난 전화'. 동사로 prank someone(장난치다)도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pricey",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "비싼",
+  "meaning_en": "Expensive.",
+  "examples": [
+   {
+    "en": "That place is good but a bit <b>pricey</b>.",
+    "ko": "거기 맛있는데 좀 비싸."
+   }
+  ],
+  "note": "expensive보다 가볍고 구어적인 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "puddle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "웅덩이",
+  "meaning_en": "A small pool of water on the ground.",
+  "examples": [
+   {
+    "en": "The kids love jumping in <b>puddles</b>.",
+    "ko": "애들은 물웅덩이에서 첨벙거리는 걸 좋아해."
+   }
+  ],
+  "note": "비 온 뒤 길에 생기는 작은 물웅덩이예요. 더 크면 pond."
+ },
+ {
+  "level": "beginner",
+  "expression": "pickle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "피클, 오이절임",
+  "meaning_en": "A cucumber kept in vinegar or salt water.",
+  "examples": [
+   {
+    "en": "Can I get extra <b>pickles</b> on my burger?",
+    "ko": "버거에 피클 추가해 주실 수 있어요?"
+   }
+  ],
+  "note": "in a pickle은 '곤경에 처한'이라는 관용 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pinky",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "새끼손가락",
+  "meaning_en": "The smallest finger on your hand.",
+  "examples": [
+   {
+    "en": "<b>Pinky</b> promise you won't tell?",
+    "ko": "말 안 한다고 새끼손가락 걸고 약속해?"
+   }
+  ],
+  "note": "pinky promise/swear는 '새끼손가락 걸고 약속'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "physical",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "건강 검진",
+  "meaning_en": "A medical exam to check your health.",
+  "examples": [
+   {
+    "en": "I have my annual <b>physical</b> next week.",
+    "ko": "다음 주에 연례 건강 검진 있어."
+   }
+  ],
+  "note": "형용사로 '신체의, 물리적인'이 기본 뜻이지만 미국에선 명사로 '건강 검진'을 말해요. checkup이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pill",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "알약",
+  "meaning_en": "A small piece of medicine you swallow.",
+  "examples": [
+   {
+    "en": "Take two <b>pills</b> after each meal.",
+    "ko": "매 식후에 두 알씩 드세요."
+   }
+  ],
+  "note": "the pill은 '피임약'을 뜻해요. a bitter pill to swallow는 '받아들이기 힘든 사실'."
+ },
+ {
+  "level": "beginner",
+  "expression": "paramedic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "구급대원",
+  "meaning_en": "A person trained to give emergency medical care.",
+  "examples": [
+   {
+    "en": "The <b>paramedics</b> arrived within minutes.",
+    "ko": "구급대원들이 몇 분 만에 도착했어."
+   }
+  ],
+  "note": "구급차는 ambulance. 미국 드라마에서 자주 나오는 직업이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "parcel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소포",
+  "meaning_en": "A wrapped package sent by post.",
+  "examples": [
+   {
+    "en": "I need to send this <b>parcel</b> to Canada.",
+    "ko": "이 소포 캐나다로 보내야 해."
+   }
+  ],
+  "note": "영국에서 주로 쓰고 미국에선 package가 흔해요. part and parcel은 '필수 요소'."
+ },
+ {
+  "level": "beginner",
+  "expression": "paycheck",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "급여, 월급",
+  "meaning_en": "The money you get paid for your work.",
+  "examples": [
+   {
+    "en": "We're living <b>paycheck</b> to paycheck.",
+    "ko": "우린 월급으로 근근이 먹고살아."
+   }
+  ],
+  "note": "living paycheck to paycheck은 '월급 받아 겨우 버티는 생활'. 영국 철자 pay cheque."
+ },
+ {
+  "level": "beginner",
+  "expression": "peek",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "살짝 엿보다",
+  "meaning_en": "To look quickly or secretly.",
+  "examples": [
+   {
+    "en": "No <b>peeking</b>! Close your eyes.",
+    "ko": "훔쳐보기 없기! 눈 감아."
+   }
+  ],
+  "note": "명사로 sneak peek(미리 보기, 맛보기)도 아주 흔해요. peak(정점)와 발음이 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pension",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "연금",
+  "meaning_en": "Money paid regularly to someone after they retire.",
+  "examples": [
+   {
+    "en": "My grandpa lives on his <b>pension</b>.",
+    "ko": "우리 할아버지는 연금으로 생활하셔."
+   }
+  ],
+  "note": "한국의 '펜션'(숙소)은 영어로 pension이 아니라 guesthouse나 cabin이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "perfectly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "완벽하게; 전적으로",
+  "meaning_en": "Completely; in a perfect way.",
+  "examples": [
+   {
+    "en": "I'm <b>perfectly</b> fine, thanks.",
+    "ko": "난 정말 괜찮아, 고마워."
+   }
+  ],
+  "note": "perfectly fine/normal/clear처럼 '완전히'를 강조할 때 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "personally",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "개인적으로는; 직접",
+  "meaning_en": "In my own opinion; or in person.",
+  "examples": [
+   {
+    "en": "<b>Personally</b>, I didn't like the ending.",
+    "ko": "개인적으로 난 결말이 별로였어."
+   }
+  ],
+  "note": "Don't take it personally는 '너를 겨냥한 거 아니니 기분 나빠하지 마'."
+ },
+ {
+  "level": "beginner",
+  "expression": "pest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해충; 귀찮은 사람",
+  "meaning_en": "A harmful insect or animal; or an annoying person.",
+  "examples": [
+   {
+    "en": "My little brother is such a <b>pest</b>.",
+    "ko": "내 남동생은 진짜 귀찮게 굴어."
+   }
+  ],
+  "note": "pest control은 '해충 방제'. 사람에게 쓰면 장난스럽게 '귀찮은 녀석'."
+ },
+ {
+  "level": "beginner",
+  "expression": "phase",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단계, 시기",
+  "meaning_en": "A stage in a process or in someone's life.",
+  "examples": [
+   {
+    "en": "Don't worry, it's just a <b>phase</b>.",
+    "ko": "걱정 마, 그냥 한때야."
+   }
+  ],
+  "note": "It's just a phase(한때 그러는 거야)는 부모가 자녀를 두고 자주 하는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pleasant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "쾌적한, 기분 좋은; 상냥한",
+  "meaning_en": "Nice and enjoyable; friendly.",
+  "examples": [
+   {
+    "en": "We had a very <b>pleasant</b> evening.",
+    "ko": "정말 즐거운 저녁이었어요."
+   }
+  ],
+  "note": "nice보다 조금 격식 있고 차분한 칭찬이에요. 사람에게 쓰면 '상냥한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "pleasure",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "기쁨; 천만에요",
+  "meaning_en": "A feeling of happiness; also used to reply to thanks.",
+  "examples": [
+   {
+    "en": "\"Thanks for your help.\" \"My <b>pleasure</b>.\"",
+    "ko": "\"도와줘서 고마워요.\" \"제가 좋아서 한 건데요.\""
+   }
+  ],
+  "note": "My pleasure는 You're welcome보다 더 정중하고 따뜻한 대답이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plus",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장점, 이점",
+  "meaning_en": "An advantage.",
+  "examples": [
+   {
+    "en": "The hotel is close to the beach, which is a big <b>plus</b>.",
+    "ko": "호텔이 해변에서 가까운 게 큰 장점이야."
+   }
+  ],
+  "note": "접속사처럼 Plus, it's cheap(게다가 싸).처럼도 회화에서 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "polish",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "광내다, 다듬다",
+  "meaning_en": "To rub something to make it shiny; to improve it.",
+  "examples": [
+   {
+    "en": "I need to <b>polish</b> my presentation before Friday.",
+    "ko": "금요일 전에 발표 자료 좀 다듬어야 해."
+   }
+  ],
+  "note": "nail polish는 '매니큐어'. 형용사 polished는 '세련된, 다듬어진'."
+ },
+ {
+  "level": "beginner",
+  "expression": "pot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "냄비; 화분",
+  "meaning_en": "A deep round container for cooking or plants.",
+  "examples": [
+   {
+    "en": "Put the pasta in a big <b>pot</b> of boiling water.",
+    "ko": "큰 냄비에 끓는 물을 붓고 파스타 넣어."
+   }
+  ],
+  "note": "속어로 '대마초'라는 뜻도 있어요. pot belly는 '올챙이배'."
+ }
+]

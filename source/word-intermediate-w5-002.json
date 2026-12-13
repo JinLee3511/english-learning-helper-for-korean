@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "impair",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "손상시키다, 약화시키다",
+  "meaning_en": "To damage something or make it worse.",
+  "examples": [
+   {
+    "en": "Alcohol <b>impairs</b> your judgment.",
+    "ko": "술은 판단력을 흐려."
+   }
+  ],
+  "note": "impaired driving(음주·약물 운전), hearing-impaired(청각 장애가 있는)처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impersonal",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "비인간적인, 사무적인",
+  "meaning_en": "Not friendly or not showing personal feelings.",
+  "examples": [
+   {
+    "en": "The hospital felt cold and <b>impersonal</b>.",
+    "ko": "그 병원은 차갑고 사무적인 느낌이었어."
+   }
+  ],
+  "note": "'개인적이지 않은'보다 '정 없는, 기계적인'이라는 부정적 뉘앙스가 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impersonate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "흉내 내다; ~인 척 사칭하다",
+  "meaning_en": "To copy someone's voice and manner; or to pretend to be someone.",
+  "examples": [
+   {
+    "en": "He was arrested for <b>impersonating</b> a police officer.",
+    "ko": "그는 경찰을 사칭한 혐의로 체포됐어."
+   }
+  ],
+  "note": "연예인 성대모사도 impersonate. 명사 impersonation, 성대모사 하는 사람은 impersonator."
+ },
+ {
+  "level": "intermediate",
+  "expression": "implement",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "실행하다, 시행하다",
+  "meaning_en": "To put a plan or system into action.",
+  "examples": [
+   {
+    "en": "The new policy will be <b>implemented</b> next month.",
+    "ko": "새 정책은 다음 달부터 시행됩니다."
+   }
+  ],
+  "note": "회사·정부 문서 단골. 명사 implementation. 명사 implement는 '도구'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "implication",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "영향, 함의; 암시",
+  "meaning_en": "A possible effect; or something suggested but not said.",
+  "examples": [
+   {
+    "en": "Have you thought about the <b>implications</b> of quitting?",
+    "ko": "그만두면 어떤 결과가 생길지 생각해 봤어?"
+   }
+  ],
+  "note": "동사 imply(암시하다). 보통 복수형 implications로 '파장, 여파'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "imposing",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "위압적인, 당당한",
+  "meaning_en": "Large and impressive.",
+  "examples": [
+   {
+    "en": "The building looks <b>imposing</b> from the street.",
+    "ko": "그 건물은 길에서 보면 위압감이 있어."
+   }
+  ],
+  "note": "impose(강요하다)에서 왔지만 '웅장한, 위풍당당한'이라는 뜻."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impostor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사기꾼, 사칭자",
+  "meaning_en": "A person who pretends to be someone else.",
+  "examples": [
+   {
+    "en": "I sometimes feel like an <b>impostor</b> at work.",
+    "ko": "가끔 회사에서 내가 사기꾼 같다는 기분이 들어."
+   }
+  ],
+  "note": "impostor syndrome(가면 증후군: 내 성공이 운일 뿐이라는 불안)이 아주 흔히 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impractical",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비현실적인, 실용적이지 않은",
+  "meaning_en": "Not sensible or useful in real situations.",
+  "examples": [
+   {
+    "en": "White sofas are so <b>impractical</b> with kids.",
+    "ko": "애들 있으면 흰색 소파는 진짜 비실용적이야."
+   }
+  ],
+  "note": "반대 practical. 사람에 쓰면 '현실 감각이 없는'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impressionable",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "영향을 잘 받는, 순진한",
+  "meaning_en": "Easily influenced by others, especially because you're young.",
+  "examples": [
+   {
+    "en": "Kids at that age are very <b>impressionable</b>.",
+    "ko": "그 나이 애들은 영향을 엄청 잘 받아."
+   }
+  ],
+  "note": "at an impressionable age(감수성 예민한 나이에)가 단골 표현."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impromptu",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "즉흥적인, 즉석의",
+  "meaning_en": "Done without planning.",
+  "examples": [
+   {
+    "en": "We had an <b>impromptu</b> party when the power went out.",
+    "ko": "정전돼서 즉석 파티를 했어."
+   }
+  ],
+  "note": "spontaneous와 비슷. impromptu speech(즉석 연설)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inadequate",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "부족한, 불충분한",
+  "meaning_en": "Not good enough or not enough.",
+  "examples": [
+   {
+    "en": "The safety measures were completely <b>inadequate</b>.",
+    "ko": "안전 조치가 완전히 부실했어."
+   }
+  ],
+  "note": "feel inadequate는 '내가 부족하게 느껴지다'(자존감). 반대 adequate."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inappropriate",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "부적절한",
+  "meaning_en": "Not suitable for a situation.",
+  "examples": [
+   {
+    "en": "His joke was totally <b>inappropriate</b> for a funeral.",
+    "ko": "걔 농담은 장례식에서 완전 부적절했어."
+   }
+  ],
+  "note": "성희롱 같은 행동을 완곡하게 말할 때도 inappropriate behavior라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inaccurate",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "부정확한",
+  "meaning_en": "Not correct or exact.",
+  "examples": [
+   {
+    "en": "The weather forecast is always <b>inaccurate</b>.",
+    "ko": "일기 예보는 맨날 틀려."
+   }
+  ],
+  "note": "wrong보다 부드럽고 객관적인 표현. 반대 accurate."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incentive",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "인센티브, 동기 부여(책)",
+  "meaning_en": "Something that encourages you to do something.",
+  "examples": [
+   {
+    "en": "There's no <b>incentive</b> to work harder here.",
+    "ko": "여기선 더 열심히 할 동기가 없어."
+   }
+  ],
+  "note": "성과급 '인센티브'뿐 아니라 '~할 유인'의 뜻으로 넓게 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incoherent",
+  "type": "단어 · 형용사",
+  "context": "대화",
+  "meaning_ko": "앞뒤가 안 맞는, 횡설수설하는",
+  "meaning_en": "Not clear or easy to understand.",
+  "examples": [
+   {
+    "en": "He was so drunk he was <b>incoherent</b>.",
+    "ko": "걔 너무 취해서 횡설수설했어."
+   }
+  ],
+  "note": "반대 coherent(논리 정연한)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incompatible",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "양립할 수 없는, 안 맞는",
+  "meaning_en": "Not able to exist or work together.",
+  "examples": [
+   {
+    "en": "We broke up because we were just <b>incompatible</b>.",
+    "ko": "우린 그냥 너무 안 맞아서 헤어졌어."
+   }
+  ],
+  "note": "기기·소프트웨어 '호환되지 않는'도 incompatible."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incorporate",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "포함하다, 통합하다",
+  "meaning_en": "To include something as part of something bigger.",
+  "examples": [
+   {
+    "en": "We <b>incorporated</b> your feedback into the new design.",
+    "ko": "새 디자인에 네 피드백을 반영했어."
+   }
+  ],
+  "note": "기업명 뒤 Inc.는 incorporated(법인화된)의 약자."
+ },
+ {
+  "level": "intermediate",
+  "expression": "indebted",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "빚진; 은혜를 입은",
+  "meaning_en": "Owing money; or very grateful for someone's help.",
+  "examples": [
+   {
+    "en": "I'm forever <b>indebted</b> to you.",
+    "ko": "이 은혜 평생 못 잊을게."
+   }
+  ],
+  "note": "돈보다 '신세를 졌다'는 감사 표현으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "indefinitely",
+  "type": "단어 · 부사",
+  "context": "뉴스",
+  "meaning_ko": "무기한으로",
+  "meaning_en": "For a period with no fixed end.",
+  "examples": [
+   {
+    "en": "The concert has been postponed <b>indefinitely</b>.",
+    "ko": "콘서트가 무기한 연기됐어."
+   }
+  ],
+  "note": "'한정되지 않게'에서 '언제까지인지 모르게'. 형용사 indefinite."
+ },
+ {
+  "level": "intermediate",
+  "expression": "indulgent",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "너그러운, 오냐오냐하는",
+  "meaning_en": "Allowing someone to have whatever they want.",
+  "examples": [
+   {
+    "en": "Her grandparents are way too <b>indulgent</b>.",
+    "ko": "걔 조부모님이 너무 오냐오냐하셔."
+   }
+  ],
+  "note": "self-indulgent는 '방종한, 자기만족적인'(영화·작품 비평에서 자주)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "infatuated",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "홀딱 반한",
+  "meaning_en": "Having a strong but usually short-lived love for someone.",
+  "examples": [
+   {
+    "en": "He's completely <b>infatuated</b> with his new coworker.",
+    "ko": "걔 새로 온 동료한테 완전히 빠졌어."
+   }
+  ],
+  "note": "진지한 사랑이 아니라 '일시적으로 콩깍지 씐' 느낌. 명사 infatuation."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inflate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "부풀리다",
+  "meaning_en": "To fill with air; or to make something seem bigger than it is.",
+  "examples": [
+   {
+    "en": "They <b>inflated</b> the numbers to impress investors.",
+    "ko": "투자자들한테 잘 보이려고 숫자를 부풀렸어."
+   }
+  ],
+  "note": "inflated ego(부풀려진 자아), 명사 inflation."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inflict",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "(고통·피해를) 가하다",
+  "meaning_en": "To make someone suffer something unpleasant.",
+  "examples": [
+   {
+    "en": "The storm <b>inflicted</b> serious damage on the town.",
+    "ko": "폭풍이 그 마을에 큰 피해를 입혔어."
+   }
+  ],
+  "note": "self-inflicted는 '자초한, 스스로 만든'(a self-inflicted wound)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "influencer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인플루언서",
+  "meaning_en": "A person who influences followers on social media.",
+  "examples": [
+   {
+    "en": "She quit her job to become a full-time <b>influencer</b>.",
+    "ko": "그녀는 회사 그만두고 전업 인플루언서가 됐어."
+   }
+  ],
+  "note": "SNS 시대 신조어였지만 이제 표준어. 약간 비꼬는 뉘앙스로도 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "injustice",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "불의, 부당함",
+  "meaning_en": "A situation in which people are treated unfairly.",
+  "examples": [
+   {
+    "en": "She has spent her life fighting <b>injustice</b>.",
+    "ko": "그녀는 평생 불의와 싸워 왔다."
+   }
+  ],
+  "note": "do someone an injustice는 '~를 부당하게 평가하다'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inmate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수감자",
+  "meaning_en": "A person kept in a prison or hospital.",
+  "examples": [
+   {
+    "en": "Two <b>inmates</b> escaped overnight.",
+    "ko": "밤사이 수감자 두 명이 탈옥했다."
+   }
+  ],
+  "note": "prisoner와 비슷하지만 뉴스·공식 용어로 더 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inquire",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "문의하다",
+  "meaning_en": "To ask for information.",
+  "examples": [
+   {
+    "en": "I'm calling to <b>inquire</b> about the apartment.",
+    "ko": "그 아파트 문의하려고 전화드렸어요."
+   }
+  ],
+  "note": "ask의 격식체. 명사 inquiry(문의; 조사). 영국 철자 enquire."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insistent",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "우기는, 끈질긴",
+  "meaning_en": "Demanding something firmly and repeatedly.",
+  "examples": [
+   {
+    "en": "She was very <b>insistent</b> that we stay for dinner.",
+    "ko": "그녀가 저녁 먹고 가라고 엄청 붙잡았어."
+   }
+  ],
+  "note": "동사 insist. 반복해서 울리는 소리(insistent ringing)에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intensify",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "강화되다, 격화되다",
+  "meaning_en": "To become or make something stronger.",
+  "examples": [
+   {
+    "en": "The storm is expected to <b>intensify</b> overnight.",
+    "ko": "폭풍은 밤사이 더 강해질 것으로 보입니다."
+   }
+  ],
+  "note": "뉴스에서 갈등·경쟁·수색이 '격화되다'에 단골."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intensive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "집중적인",
+  "meaning_en": "Involving a lot of work in a short time.",
+  "examples": [
+   {
+    "en": "I took an <b>intensive</b> Spanish course this summer.",
+    "ko": "이번 여름에 스페인어 집중 과정 들었어."
+   }
+  ],
+  "note": "intensive care unit(ICU, 중환자실). labor-intensive(노동 집약적인)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "invasive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "침해하는; 침습적인; 외래 침입종의",
+  "meaning_en": "Spreading harmfully; or involving cutting into the body; or too personal.",
+  "examples": [
+   {
+    "en": "Those questions felt a little <b>invasive</b>.",
+    "ko": "그 질문들은 좀 사생활 침해 같았어."
+   }
+  ],
+  "note": "invasive species(외래 침입종), invasive surgery(침습적 수술)처럼 분야마다 뜻이 다양해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inventory",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "재고, 재고 목록",
+  "meaning_en": "A list or the stock of goods a business has.",
+  "examples": [
+   {
+    "en": "We're doing <b>inventory</b> tonight, so I'll be late.",
+    "ko": "오늘 밤 재고 조사라 늦을 거야."
+   }
+  ],
+  "note": "take inventory는 '재고 조사하다; (상황을) 점검하다'. 게임의 '인벤토리'도 같은 말."
+ },
+ {
+  "level": "intermediate",
+  "expression": "irreversible",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "되돌릴 수 없는",
+  "meaning_en": "Impossible to change back.",
+  "examples": [
+   {
+    "en": "The damage to the reef may be <b>irreversible</b>.",
+    "ko": "산호초 피해는 되돌릴 수 없을지도 몰라요."
+   }
+  ],
+  "note": "반대 reversible(뒤집어 입을 수 있는 옷에도 씀)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "irritable",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "짜증을 잘 내는, 예민한",
+  "meaning_en": "Easily annoyed.",
+  "examples": [
+   {
+    "en": "I get <b>irritable</b> when I'm hungry.",
+    "ko": "난 배고프면 예민해져."
+   }
+  ],
+  "note": "hangry(배고파서 화난)와 같은 상황. irritated는 '지금 짜증 난', irritable은 '짜증 내기 쉬운 상태'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intentionally",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "일부러, 고의로",
+  "meaning_en": "On purpose.",
+  "examples": [
+   {
+    "en": "I didn't <b>intentionally</b> leave you out.",
+    "ko": "일부러 너 뺀 거 아니야."
+   }
+  ],
+  "note": "on purpose가 더 구어적. 반대 unintentionally, accidentally."
+ },
+ {
+  "level": "intermediate",
+  "expression": "illiterate",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "문맹의; ~를 전혀 모르는",
+  "meaning_en": "Unable to read or write; or knowing nothing about a subject.",
+  "examples": [
+   {
+    "en": "I'm completely tech-<b>illiterate</b>.",
+    "ko": "난 기계치야."
+   }
+  ],
+  "note": "computer illiterate, financially illiterate처럼 '~맹'으로 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jaded",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "싫증 난, 냉소적인",
+  "meaning_en": "Tired and no longer excited, usually from having too much experience.",
+  "examples": [
+   {
+    "en": "After ten years in the industry, he's pretty <b>jaded</b>.",
+    "ko": "그 업계에서 10년 지내더니 걔 꽤 시니컬해졌어."
+   }
+  ],
+  "note": "연애·업계에 지쳐 '설렘이 사라진' 느낌. a jaded palate는 '무뎌진 입맛'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jargon",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "전문 용어, 은어",
+  "meaning_en": "Special words used by a particular group that are hard for others to understand.",
+  "examples": [
+   {
+    "en": "Can you explain that without the legal <b>jargon</b>?",
+    "ko": "법률 용어 빼고 설명해 줄 수 있어?"
+   }
+  ],
+  "note": "부정적 뉘앙스로 '알아듣기 힘든 업계 용어'를 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jeopardize",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "위태롭게 하다",
+  "meaning_en": "To put something at risk.",
+  "examples": [
+   {
+    "en": "One mistake could <b>jeopardize</b> your whole career.",
+    "ko": "실수 한 번이 네 경력 전체를 망칠 수 있어."
+   }
+  ],
+  "note": "명사 jeopardy(위험). 퀴즈쇼 'Jeopardy!'도 같은 단어."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jitters",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "초조함, 긴장",
+  "meaning_en": "Nervous feelings before an important event.",
+  "examples": [
+   {
+    "en": "I always get the <b>jitters</b> before a presentation.",
+    "ko": "발표 전엔 항상 긴장돼."
+   }
+  ],
+  "note": "pre-wedding jitters(결혼 전 초조함). 형용사 jittery."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jittery",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "초조한, 안절부절못하는",
+  "meaning_en": "Nervous and shaky.",
+  "examples": [
+   {
+    "en": "Too much coffee makes me <b>jittery</b>.",
+    "ko": "커피 많이 마시면 손이 떨리고 초조해져."
+   }
+  ],
+  "note": "시장이 '불안한'(jittery markets)이라는 뉴스 표현도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jolt",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "덜컹거림; 충격",
+  "meaning_en": "A sudden rough movement; or a sudden shock.",
+  "examples": [
+   {
+    "en": "The bus stopped with a <b>jolt</b>.",
+    "ko": "버스가 덜컹하며 멈췄어."
+   }
+  ],
+  "note": "동사로 jolt awake(화들짝 깨다). a jolt of caffeine(카페인 한 방)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jot",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "간단히 적다",
+  "meaning_en": "To write something quickly.",
+  "examples": [
+   {
+    "en": "Let me <b>jot</b> that down before I forget.",
+    "ko": "까먹기 전에 적어 둘게."
+   }
+  ],
+  "note": "주로 jot down 형태로 써요. 명사 not a jot(조금도 ~않다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "judgmental",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "남을 쉽게 판단하는, 비판적인",
+  "meaning_en": "Too quick to criticize other people.",
+  "examples": [
+   {
+    "en": "I can tell you anything — you're never <b>judgmental</b>.",
+    "ko": "너한텐 뭐든 말할 수 있어. 넌 절대 판단하지 않잖아."
+   }
+  ],
+  "note": "non-judgmental(편견 없이 들어 주는)은 좋은 친구·상담사의 칭찬."
+ },
+ {
+  "level": "intermediate",
+  "expression": "juvenile",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "유치한; 청소년의",
+  "meaning_en": "Childish; or relating to young people.",
+  "examples": [
+   {
+    "en": "His sense of humor is a bit <b>juvenile</b>.",
+    "ko": "걔 유머 감각은 좀 유치해."
+   }
+  ],
+  "note": "juvenile detention(소년원)처럼 법률 용어로도 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "justify",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "정당화하다, 변명하다",
+  "meaning_en": "To give a good reason for something.",
+  "examples": [
+   {
+    "en": "How can you <b>justify</b> spending that much on shoes?",
+    "ko": "신발에 그렇게 돈 쓴 걸 어떻게 정당화할래?"
+   }
+  ],
+  "note": "명사 justification. 텍스트 '양쪽 정렬'도 justify."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jeer",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "야유하다, 조롱하다",
+  "meaning_en": "To shout insults at someone.",
+  "examples": [
+   {
+    "en": "Fans <b>jeered</b> the referee after the call.",
+    "ko": "그 판정 후 팬들이 심판에게 야유를 퍼부었어."
+   }
+  ],
+  "note": "boo와 비슷. 반대로 응원은 cheer."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kudos",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "칭찬, 찬사",
+  "meaning_en": "Praise and respect for an achievement.",
+  "examples": [
+   {
+    "en": "<b>Kudos</b> to the team for finishing early!",
+    "ko": "일찍 끝낸 팀에게 박수를!"
+   }
+  ],
+  "note": "Kudos to~(~에게 박수를)가 가장 흔한 형태. 단수·복수 구분 없이 kudos 그대로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "karma",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "업보, 인과응보",
+  "meaning_en": "The idea that your actions bring good or bad results back to you.",
+  "examples": [
+   {
+    "en": "He cheated and then got dumped. That's <b>karma</b>.",
+    "ko": "바람피우더니 차였대. 그게 업보지."
+   }
+  ],
+  "note": "구어로 '자업자득'의 뜻. karma's a bitch(인과응보는 확실하다)는 비속어가 섞인 표현."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keepsake",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기념품, 추억의 물건",
+  "meaning_en": "A small thing you keep to remember someone or something.",
+  "examples": [
+   {
+    "en": "I kept the ticket as a <b>keepsake</b>.",
+    "ko": "그 티켓은 기념으로 간직했어."
+   }
+  ],
+  "note": "souvenir는 여행 기념품, keepsake는 개인적 추억이 담긴 물건."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "tamper",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "함부로 손대다, 조작하다",
+  "meaning_en": "To touch or change something without permission, often to damage it.",
+  "examples": [
+   {
+    "en": "Someone had <b>tampered</b> with the brakes.",
+    "ko": "누군가 브레이크에 손을 댔던 거야."
+   }
+  ],
+  "note": "tamper with 형태로 씁니다. tamper-proof는 '훼손 방지'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tangle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "엉킴, 뒤엉킨 것",
+  "meaning_en": "A messy knot of hair, wires or string.",
+  "examples": [
+   {
+    "en": "My earphones are always in a <b>tangle</b>.",
+    "ko": "내 이어폰은 맨날 엉켜 있어."
+   }
+  ],
+  "note": "tangled는 '엉킨', 비유적으로 '복잡하게 얽힌' 상황에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thug",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "폭력배, 깡패",
+  "meaning_en": "A violent person, especially a criminal.",
+  "examples": [
+   {
+    "en": "A group of <b>thugs</b> attacked him outside the bar.",
+    "ko": "술집 밖에서 깡패 무리가 그를 공격했다."
+   }
+  ],
+  "note": "뉴스에서 자주 쓰이지만 인종적 편견이 담긴 표현으로 비판받기도 하니 조심해서 쓰세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tickled",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "아주 즐거운, 재밌어하는",
+  "meaning_en": "Pleased and amused.",
+  "examples": [
+   {
+    "en": "Grandma was <b>tickled</b> to get a card from you.",
+    "ko": "할머니가 네 카드 받고 엄청 좋아하셨어."
+   }
+  ],
+  "note": "tickled pink는 '무척 기쁜'. 원래 tickle은 '간지럽히다'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tinker",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "이리저리 손보다, 만지작거리다",
+  "meaning_en": "To make small changes to fix or improve something.",
+  "examples": [
+   {
+    "en": "He loves <b>tinkering</b> with old radios.",
+    "ko": "그는 오래된 라디오를 이리저리 만지작거리며 고치는 걸 좋아해."
+   }
+  ],
+  "note": "tinker with 형태로 써요. 전문가가 아닌 취미로 손보는 느낌."
+ },
+ {
+  "level": "intermediate",
+  "expression": "torment",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "괴롭히다, 고통을 주다",
+  "meaning_en": "To make someone suffer, physically or mentally.",
+  "examples": [
+   {
+    "en": "The guilt <b>tormented</b> him for years.",
+    "ko": "그는 죄책감에 몇 년 동안 시달렸다."
+   }
+  ],
+  "note": "torture보다 정신적 괴로움에 자주 씁니다. 명사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trek",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "긴 여정, 트레킹",
+  "meaning_en": "A long, hard walk or journey.",
+  "examples": [
+   {
+    "en": "It's a bit of a <b>trek</b> to the nearest grocery store.",
+    "ko": "제일 가까운 마트까지 가려면 좀 멀어."
+   }
+  ],
+  "note": "산행뿐 아니라 '가기 좀 먼 길'을 과장해서 말할 때 일상적으로 씁니다."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trendsetter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유행을 선도하는 사람",
+  "meaning_en": "A person who starts new fashions.",
+  "examples": [
+   {
+    "en": "She was a <b>trendsetter</b> long before influencers existed.",
+    "ko": "그녀는 인플루언서라는 말이 생기기 훨씬 전부터 유행을 이끌었어."
+   }
+  ],
+  "note": "set the trend(유행을 만들다)에서 나온 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tribute",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "헌사, 추모, 경의",
+  "meaning_en": "Something done to show respect or admiration.",
+  "examples": [
+   {
+    "en": "The concert was a <b>tribute</b> to the late singer.",
+    "ko": "그 콘서트는 고인이 된 가수를 기리는 무대였다."
+   }
+  ],
+  "note": "pay tribute to는 '~에게 경의를 표하다'. tribute band는 특정 밴드 커버 밴드."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trickle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "똑똑 떨어지다, 조금씩 들어오다",
+  "meaning_en": "To flow or arrive slowly in small amounts.",
+  "examples": [
+   {
+    "en": "Guests started <b>trickling</b> in around eight.",
+    "ko": "8시쯤부터 손님들이 하나둘 들어오기 시작했어."
+   }
+  ],
+  "note": "trickle-down economics는 '낙수 효과 경제'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "truce",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "휴전, 화해",
+  "meaning_en": "An agreement to stop fighting for a while.",
+  "examples": [
+   {
+    "en": "My sister and I called a <b>truce</b> for the holidays.",
+    "ko": "언니랑 나는 명절 동안 휴전하기로 했어."
+   }
+  ],
+  "note": "전쟁뿐 아니라 가족·연인 다툼에도 농담처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tumble",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "굴러 넘어지다, 폭락하다",
+  "meaning_en": "To fall suddenly, or (of prices) to drop quickly.",
+  "examples": [
+   {
+    "en": "Stock prices <b>tumbled</b> after the announcement.",
+    "ko": "발표 후 주가가 폭락했다."
+   }
+  ],
+  "note": "tumble dryer는 영국의 '건조기'. 넘어질 때도 주가에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turf",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영역, 구역; 잔디",
+  "meaning_en": "An area someone considers their own.",
+  "examples": [
+   {
+    "en": "He doesn't like people messing with his <b>turf</b>.",
+    "ko": "그는 자기 영역을 건드리는 걸 싫어해."
+   }
+  ],
+  "note": "turf war는 '영역 다툼, 밥그릇 싸움'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turnover",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이직률; 매출액",
+  "meaning_en": "The rate at which employees leave a company; also total sales.",
+  "examples": [
+   {
+    "en": "The company has a really high <b>turnover</b>.",
+    "ko": "그 회사는 이직률이 엄청 높아."
+   }
+  ],
+  "note": "staff turnover(이직률)로 많이 씁니다. 디저트 apple turnover도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tutorial",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사용법 안내, 튜토리얼",
+  "meaning_en": "A lesson that teaches you how to do something.",
+  "examples": [
+   {
+    "en": "I learned how to fix it from a YouTube <b>tutorial</b>.",
+    "ko": "유튜브 영상 보고 고치는 법 배웠어."
+   }
+  ],
+  "note": "게임·앱 튜토리얼처럼 한국어와 똑같이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "twinge",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "(갑작스러운) 쿡쿡 쑤심, 가책",
+  "meaning_en": "A sudden short pain or feeling.",
+  "examples": [
+   {
+    "en": "I felt a <b>twinge</b> of guilt when I saw her face.",
+    "ko": "그녀 얼굴을 보니 양심이 살짝 찔렸어."
+   }
+  ],
+  "note": "a twinge of guilt/jealousy/regret처럼 감정에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "twitch",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "씰룩거리다, 경련하다",
+  "meaning_en": "To make a small sudden movement you can't control.",
+  "examples": [
+   {
+    "en": "My eye keeps <b>twitching</b>. I need more sleep.",
+    "ko": "눈 밑이 계속 떨려. 잠 좀 더 자야겠다."
+   }
+  ],
+  "note": "트위치(스트리밍 사이트)와 같은 철자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "testimony",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "증언",
+  "meaning_en": "A statement given in court.",
+  "examples": [
+   {
+    "en": "Her <b>testimony</b> changed the course of the trial.",
+    "ko": "그녀의 증언이 재판의 흐름을 바꿨다."
+   }
+  ],
+  "note": "동사 testify(증언하다). 비유적으로 '증거'라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "throwback",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "추억 소환, 과거를 떠올리게 하는 것",
+  "meaning_en": "Something that reminds you of the past.",
+  "examples": [
+   {
+    "en": "This song is such a <b>throwback</b>.",
+    "ko": "이 노래 완전 추억 소환이다."
+   }
+  ],
+  "note": "SNS의 #ThrowbackThursday(TBT)는 '목요일 옛날 사진 올리기'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tiff",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "사소한 말다툼",
+  "meaning_en": "A small argument between friends or partners.",
+  "examples": [
+   {
+    "en": "They had a little <b>tiff</b>, but they're fine now.",
+    "ko": "걔네 좀 투닥거렸는데 지금은 괜찮아."
+   }
+  ],
+  "note": "fight보다 훨씬 가벼운 다툼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "timeless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "시대를 초월한, 유행 안 타는",
+  "meaning_en": "Not affected by changes in fashion or time.",
+  "examples": [
+   {
+    "en": "A white shirt is a <b>timeless</b> piece.",
+    "ko": "흰 셔츠는 유행을 안 타는 아이템이야."
+   }
+  ],
+  "note": "classic과 비슷해요. 패션·음악·영화 리뷰 단골."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tingle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "따끔거리다, 저릿하다",
+  "meaning_en": "To feel a slight stinging sensation.",
+  "examples": [
+   {
+    "en": "My fingers are <b>tingling</b> from the cold.",
+    "ko": "추워서 손가락이 저릿저릿해."
+   }
+  ],
+  "note": "감정적 전율에도 써요(a tingle of excitement)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tirelessly",
+  "type": "단어 · 부사",
+  "context": "직장",
+  "meaning_ko": "지칠 줄 모르고, 끊임없이",
+  "meaning_en": "Working hard without stopping.",
+  "examples": [
+   {
+    "en": "The volunteers worked <b>tirelessly</b> to help the victims.",
+    "ko": "자원봉사자들은 피해자들을 돕기 위해 쉬지 않고 일했다."
+   }
+  ],
+  "note": "칭찬하는 표현. 연설·기사에서 자주 들어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tone-deaf",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "음치인; 분위기 파악 못 하는",
+  "meaning_en": "Unable to hear differences in musical notes; insensitive to a situation.",
+  "examples": [
+   {
+    "en": "The company's ad was completely <b>tone-deaf</b>.",
+    "ko": "그 회사 광고는 완전 분위기 파악을 못 했더라."
+   }
+  ],
+  "note": "요즘은 '눈치 없는, 시대착오적인' 발언·광고 비판에 더 자주 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tremble",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "떨다, 떨리다",
+  "meaning_en": "To shake slightly because of fear, cold or emotion.",
+  "examples": [
+   {
+    "en": "Her hands were <b>trembling</b> as she opened the envelope.",
+    "ko": "봉투를 열 때 그녀의 손이 떨리고 있었어."
+   }
+  ],
+  "note": "shiver는 추워서, tremble은 무섭거나 긴장해서 떠는 느낌이 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "truthful",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "정직한, 진실한",
+  "meaning_en": "Telling the truth.",
+  "examples": [
+   {
+    "en": "I need you to be <b>truthful</b> with me.",
+    "ko": "나한테 솔직하게 말해 줘."
+   }
+  ],
+  "note": "honest와 비슷하지만 '사실대로 말하는'에 더 초점이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tyrant",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "폭군, 독재자",
+  "meaning_en": "A cruel and unfair ruler or boss.",
+  "examples": [
+   {
+    "en": "My old boss was a total <b>tyrant</b>.",
+    "ko": "예전 상사는 완전 폭군이었어."
+   }
+  ],
+  "note": "가정·직장의 '독재자 같은 사람'을 과장해서 말할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unanimous",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "만장일치의",
+  "meaning_en": "Agreed by everyone.",
+  "examples": [
+   {
+    "en": "The decision was <b>unanimous</b>.",
+    "ko": "결정은 만장일치였다."
+   }
+  ],
+  "note": "발음 '유내니머스'. unanimously(만장일치로)도 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unbearable",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "견딜 수 없는",
+  "meaning_en": "Too painful or unpleasant to deal with.",
+  "examples": [
+   {
+    "en": "The heat this summer is <b>unbearable</b>.",
+    "ko": "올여름 더위는 정말 못 견디겠어."
+   }
+  ],
+  "note": "bear(참다)에서 왔어요. 사람에게 쓰면 '같이 있기 힘든'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "uncanny",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "묘한, 섬뜩할 정도로 신기한",
+  "meaning_en": "Strange in a way that is hard to explain.",
+  "examples": [
+   {
+    "en": "You look <b>uncanny</b> like your mother.",
+    "ko": "너 엄마랑 소름 돋게 닮았다."
+   }
+  ],
+  "note": "uncanny resemblance(묘하게 닮음)가 흔해요. uncanny valley(불쾌한 골짜기)도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unconditional",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "무조건적인",
+  "meaning_en": "Not limited by any conditions.",
+  "examples": [
+   {
+    "en": "A parent's love should be <b>unconditional</b>.",
+    "ko": "부모의 사랑은 무조건적이어야 해."
+   }
+  ],
+  "note": "unconditional love가 대표적인 짝. 협상의 '무조건 항복'에도 씁니다."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underestimate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "과소평가하다, 얕보다",
+  "meaning_en": "To think something is smaller or weaker than it really is.",
+  "examples": [
+   {
+    "en": "Don't <b>underestimate</b> her. She's smarter than she looks.",
+    "ko": "그녀를 얕보지 마. 보기보다 똑똑해."
+   }
+  ],
+  "note": "반대말 overestimate. Never underestimate ~는 단골 경고 표현."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underrated",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "과소평가된, 저평가된",
+  "meaning_en": "Better than people generally think.",
+  "examples": [
+   {
+    "en": "Honestly, this is the most <b>underrated</b> movie of the year.",
+    "ko": "솔직히 이게 올해 제일 저평가된 영화야."
+   }
+  ],
+  "note": "반대 overrated(과대평가된). 리뷰·추천할 때 정말 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "undermine",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "약화시키다, (몰래) 흔들다",
+  "meaning_en": "To gradually weaken someone or something.",
+  "examples": [
+   {
+    "en": "Stop <b>undermining</b> me in front of the team.",
+    "ko": "팀원들 앞에서 내 권위 깎아내리지 마."
+   }
+  ],
+  "note": "confidence, authority, efforts와 자주 짝지어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "understated",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "절제된, 은은한",
+  "meaning_en": "Simple and elegant, not showy.",
+  "examples": [
+   {
+    "en": "I love her <b>understated</b> style.",
+    "ko": "그녀의 절제된 스타일이 좋아."
+   }
+  ],
+  "note": "패션·인테리어에서 칭찬. understatement는 '절제된 표현, 과소 표현'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underwhelming",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "기대 이하의, 실망스러운",
+  "meaning_en": "Not as good or impressive as expected.",
+  "examples": [
+   {
+    "en": "The finale was pretty <b>underwhelming</b>.",
+    "ko": "마지막 회는 좀 기대 이하였어."
+   }
+  ],
+  "note": "overwhelming을 비튼 말. disappointing보다 가볍고 캐주얼해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "undeniable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "부인할 수 없는",
+  "meaning_en": "Clearly true.",
+  "examples": [
+   {
+    "en": "There's an <b>undeniable</b> chemistry between them.",
+    "ko": "그 둘 사이엔 부인할 수 없는 케미가 있어."
+   }
+  ],
+  "note": "undeniably(누가 봐도)도 자주 씁니다."
+ },
+ {
+  "level": "intermediate",
+  "expression": "uneasy",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "불안한, 마음이 편치 않은",
+  "meaning_en": "Worried or slightly uncomfortable.",
+  "examples": [
+   {
+    "en": "I have an <b>uneasy</b> feeling about this.",
+    "ko": "이거 왠지 불안한 느낌이 들어."
+   }
+  ],
+  "note": "easy의 반대가 아니라 '마음이 불편한'이라는 뜻이니 주의."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unemployed",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "실직한, 무직의",
+  "meaning_en": "Without a paid job.",
+  "examples": [
+   {
+    "en": "He's been <b>unemployed</b> for six months.",
+    "ko": "그는 여섯 달째 실직 상태야."
+   }
+  ],
+  "note": "명사 unemployment(실업). jobless와 비슷합니다."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unfazed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "동요하지 않는, 태연한",
+  "meaning_en": "Not worried or surprised by something.",
+  "examples": [
+   {
+    "en": "She seemed totally <b>unfazed</b> by the criticism.",
+    "ko": "그녀는 비판에도 전혀 흔들리지 않는 것 같았어."
+   }
+  ],
+  "note": "faze(당황하게 하다)는 부정형으로 더 많이 써요. Nothing fazes him(걘 뭐에도 안 흔들려)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unflattering",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "안 어울리는, 실물보다 못한",
+  "meaning_en": "Making someone look worse than they really are.",
+  "examples": [
+   {
+    "en": "That photo is so <b>unflattering</b>. Please delete it.",
+    "ko": "그 사진 너무 못 나왔다. 제발 지워 줘."
+   }
+  ],
+  "note": "flattering(돋보이게 하는)의 반대. 옷·사진·조명에 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unforgettable",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "잊지 못할",
+  "meaning_en": "Impossible to forget because it is so special.",
+  "examples": [
+   {
+    "en": "Our trip to Iceland was <b>unforgettable</b>.",
+    "ko": "아이슬란드 여행은 잊을 수 없는 경험이었어."
+   }
+  ],
+  "note": "여행 후기, 광고 문구의 단골 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unhinged",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "제정신이 아닌, 정신 나간",
+  "meaning_en": "Mentally unbalanced or wildly out of control.",
+  "examples": [
+   {
+    "en": "His late-night posts are getting more and more <b>unhinged</b>.",
+    "ko": "그 사람 새벽 게시물이 갈수록 제정신이 아니야."
+   }
+  ],
+  "note": "요즘은 '똘끼 넘치는, 막 나가는'이라는 가벼운 뜻으로 SNS에서도 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unprecedented",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "전례 없는",
+  "meaning_en": "Never having happened before.",
+  "examples": [
+   {
+    "en": "We're living in <b>unprecedented</b> times.",
+    "ko": "우리는 전례 없는 시대를 살고 있다."
+   }
+  ],
+  "note": "팬데믹 시기 뉴스에서 엄청 많이 들린 단어. precedent는 '선례'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unravel",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "풀다, 풀리다, 무너지다",
+  "meaning_en": "To come apart, or to solve something complicated.",
+  "examples": [
+   {
+    "en": "Their plan started to <b>unravel</b> when the police showed up.",
+    "ko": "경찰이 나타나자 그들의 계획이 무너지기 시작했어."
+   }
+  ],
+  "note": "미스터리를 '풀다', 관계·계획이 '틀어지다' 양쪽으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unruly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "제멋대로인, 다루기 힘든",
+  "meaning_en": "Difficult to control.",
+  "examples": [
+   {
+    "en": "An <b>unruly</b> passenger had to be removed from the plane.",
+    "ko": "난동 승객을 비행기에서 내리게 해야 했다."
+   }
+  ],
+  "note": "unruly hair(정리 안 되는 머리)처럼 머리카락에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unsettling",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "불안하게 하는, 찜찜한",
+  "meaning_en": "Making you feel worried or uncomfortable.",
+  "examples": [
+   {
+    "en": "There was something <b>unsettling</b> about the way he smiled.",
+    "ko": "그 사람이 웃는 모습엔 뭔가 찜찜한 데가 있었어."
+   }
+  ],
+  "note": "creepy보다 점잖고, 공포·스릴러 리뷰에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unwind",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "긴장을 풀다, 쉬다",
+  "meaning_en": "To relax after a period of stress.",
+  "examples": [
+   {
+    "en": "I like to <b>unwind</b> with a bath after work.",
+    "ko": "퇴근 후엔 목욕하면서 쉬는 게 좋아."
+   }
+  ],
+  "note": "원래 '감긴 것을 풀다'. relax보다 조금 더 생생한 말."
+ },
+ {
+  "level": "intermediate",
+  "expression": "upbeat",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "긍정적인, 경쾌한",
+  "meaning_en": "Cheerful and optimistic.",
+  "examples": [
+   {
+    "en": "Despite everything, she stayed <b>upbeat</b>.",
+    "ko": "그 모든 일에도 그녀는 밝음을 잃지 않았어."
+   }
+  ],
+  "note": "음악에서는 '경쾌한 곡'. positive와 비슷합니다."
+ },
+ {
+  "level": "intermediate",
+  "expression": "upbringing",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "양육, 가정 교육, 자란 환경",
+  "meaning_en": "The way a child is raised.",
+  "examples": [
+   {
+    "en": "She had a very strict <b>upbringing</b>.",
+    "ko": "그녀는 아주 엄하게 자랐어."
+   }
+  ],
+  "note": "bring up(기르다)에서 나온 명사예요."
+ }
+]

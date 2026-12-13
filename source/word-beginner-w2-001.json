@@ -1,0 +1,764 @@
+[
+ {
+  "level": "beginner",
+  "expression": "cabin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오두막, 통나무집; (비행기·배의) 객실",
+  "meaning_en": "A small wooden house, or the passenger area of a plane or ship.",
+  "examples": [
+   {
+    "en": "We rented a <b>cabin</b> by the lake for the weekend.",
+    "ko": "주말 동안 호숫가 통나무집을 빌렸어."
+   }
+  ],
+  "note": "비행기에서 cabin crew는 '승무원', cabin baggage는 '기내 수하물'. 숲속 별장 느낌의 '오두막'으로도 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "cabinet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수납장, 찬장; (정부의) 내각",
+  "meaning_en": "A cupboard with shelves or drawers; also the group of top government ministers.",
+  "examples": [
+   {
+    "en": "The plates are in the <b>cabinet</b> above the sink.",
+    "ko": "접시는 싱크대 위 수납장에 있어."
+   }
+  ],
+  "note": "부엌의 kitchen cabinet, 서류 넣는 filing cabinet처럼 '장·함'을 넓게 가리킵니다. 뉴스에서는 '내각'이라는 뜻으로 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cafeteria",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "구내식당, 셀프서비스 식당",
+  "meaning_en": "A restaurant where you pick up your own food, often in a school or office.",
+  "examples": [
+   {
+    "en": "Let's grab lunch at the <b>cafeteria</b> before the meeting.",
+    "ko": "회의 전에 구내식당에서 점심 먹자."
+   }
+  ],
+  "note": "'카페'가 아니라 학교·회사·병원의 셀프식 식당을 말합니다. 학교 급식실도 보통 cafeteria라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "calm",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "차분한, 침착한; 잔잔한",
+  "meaning_en": "Not nervous, angry, or excited; peaceful.",
+  "examples": [
+   {
+    "en": "Stay <b>calm</b> and tell me exactly what happened.",
+    "ko": "진정하고 무슨 일이 있었는지 정확히 말해 봐."
+   },
+   {
+    "en": "Just <b>calm</b> down, okay? It's not a big deal.",
+    "ko": "좀 진정해, 응? 별일 아니야."
+   }
+  ],
+  "note": "동사로 calm down(진정하다)이 아주 흔해요. 다만 화난 사람에게 Calm down!이라고 하면 오히려 더 화나게 할 수 있으니 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "calorie",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "칼로리, 열량",
+  "meaning_en": "A unit that measures how much energy food gives you.",
+  "examples": [
+   {
+    "en": "This salad has way more <b>calories</b> than I thought.",
+    "ko": "이 샐러드 생각보다 칼로리가 훨씬 높네."
+   }
+  ],
+  "note": "발음은 '캘러리'에 가깝습니다. low-calorie(저칼로리), burn calories(칼로리를 태우다)가 자주 쓰이는 짝꿍."
+ },
+ {
+  "level": "beginner",
+  "expression": "campus",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(대학) 캠퍼스, 교정; 회사 부지",
+  "meaning_en": "The grounds and buildings of a university or large company.",
+  "examples": [
+   {
+    "en": "Do you live on <b>campus</b> or off <b>campus</b>?",
+    "ko": "기숙사 살아, 아니면 학교 밖에서 살아?"
+   }
+  ],
+  "note": "live on campus는 '학교 기숙사에 살다', off campus는 '학교 밖에서 자취하다'라는 뜻으로 자주 씁니다. 구글 같은 큰 회사 부지도 campus라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cancel",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "취소하다",
+  "meaning_en": "To decide that a planned event or order will not happen.",
+  "examples": [
+   {
+    "en": "Our flight got <b>canceled</b> because of the snow.",
+    "ko": "눈 때문에 우리 비행기가 결항됐어."
+   }
+  ],
+  "note": "미국식은 canceled, 영국식은 cancelled. 약속을 '취소하다'는 cancel on someone(누구와의 약속을 펑크 내다)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "candidate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "후보자; 지원자",
+  "meaning_en": "A person who is running in an election or applying for a job.",
+  "examples": [
+   {
+    "en": "We interviewed five <b>candidates</b>, but none of them felt right.",
+    "ko": "지원자 다섯 명을 면접 봤는데 딱 맞는 사람이 없었어."
+   }
+  ],
+  "note": "선거 후보뿐 아니라 채용 '지원자'에도 많이 씁니다. a strong candidate는 '유력한 후보, 유력한 지원자'."
+ },
+ {
+  "level": "beginner",
+  "expression": "capable",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "~할 능력이 있는, 유능한",
+  "meaning_en": "Having the skill or ability to do something well.",
+  "examples": [
+   {
+    "en": "She's more than <b>capable</b> of handling this project on her own.",
+    "ko": "그 사람이면 이 프로젝트 혼자서도 충분히 해낼 수 있어."
+   }
+  ],
+  "note": "'be capable of + -ing' 형태로 씁니다(capable to 아님). 반대말은 incapable, 명사는 capability."
+ },
+ {
+  "level": "beginner",
+  "expression": "career",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "경력, 직업 인생",
+  "meaning_en": "The series of jobs someone has during their working life.",
+  "examples": [
+   {
+    "en": "He gave up a <b>career</b> in law to become a chef.",
+    "ko": "그는 법조인의 길을 포기하고 요리사가 됐어."
+   }
+  ],
+  "note": "한국어 '커리어'처럼 한 분야에서 쌓아 가는 직업 인생 전체를 뜻해요. 발음은 '커리어'가 아니라 '커리어r'로 강세가 뒤(-reer)에 옵니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "careless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "부주의한, 덤벙대는",
+  "meaning_en": "Not paying enough attention, so you make mistakes.",
+  "examples": [
+   {
+    "en": "That was a <b>careless</b> mistake. I should've double-checked.",
+    "ko": "실수였어, 한 번 더 확인했어야 했는데."
+   }
+  ],
+  "note": "careless mistake(부주의한 실수)가 단골 표현. '근심 없는'은 carefree라서 헷갈리지 않도록 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "carry",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "들고 다니다, 나르다; (가게에서) 팔다",
+  "meaning_en": "To hold something while moving; for a store, to sell a product.",
+  "examples": [
+   {
+    "en": "Do you <b>carry</b> this in a smaller size?",
+    "ko": "이거 더 작은 사이즈도 있어요?"
+   }
+  ],
+  "note": "가게에서 Do you carry ...?는 '그 물건 취급하세요?'라는 뜻으로 아주 자주 씁니다. 교과서의 '나르다'만 알면 놓치기 쉬워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cart",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(쇼핑) 카트, 수레; (온라인) 장바구니",
+  "meaning_en": "A wheeled basket for shopping; also an online shopping basket.",
+  "examples": [
+   {
+    "en": "I put everything in my <b>cart</b> but never checked out.",
+    "ko": "장바구니에 다 담아 놓고 결제는 안 했어."
+   }
+  ],
+  "note": "미국에서는 shopping cart, 영국에서는 trolley라고 해요. 온라인 쇼핑의 '장바구니'도 cart입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "carve",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "조각하다, 깎다; (고기를) 썰다",
+  "meaning_en": "To cut wood, stone, or meat into a shape or slices.",
+  "examples": [
+   {
+    "en": "Dad always <b>carves</b> the turkey on Thanksgiving.",
+    "ko": "추수감사절엔 항상 아빠가 칠면조를 썰어."
+   }
+  ],
+  "note": "carve out time(시간을 따로 내다), carve out a career(경력을 개척하다)처럼 비유적으로도 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "cash",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현금",
+  "meaning_en": "Money in coins or paper bills.",
+  "examples": [
+   {
+    "en": "Do you take cards, or is it <b>cash</b> only?",
+    "ko": "카드 돼요, 아니면 현금만 받아요?"
+   }
+  ],
+  "note": "cash in on은 '~로 한몫 챙기다', cash out은 '현금화하다'. Cash or card?는 계산대에서 늘 듣는 질문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cashier",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "계산원",
+  "meaning_en": "A person whose job is to take payments in a store.",
+  "examples": [
+   {
+    "en": "The <b>cashier</b> gave me the wrong change.",
+    "ko": "계산원이 거스름돈을 잘못 줬어."
+   }
+  ],
+  "note": "계산대는 checkout 또는 register라고 해요. '캐셔'보다 '캐시어r'에 가깝게, 강세는 뒤에 둡니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "casual",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "평상시의, 편한; 대수롭지 않은",
+  "meaning_en": "Relaxed and informal; not planned or serious.",
+  "examples": [
+   {
+    "en": "It's just a <b>casual</b> dinner, so don't dress up.",
+    "ko": "그냥 편한 저녁 자리니까 차려입지 마."
+   }
+  ],
+  "note": "casual clothes(평상복), casual relationship(가벼운 관계), act casual(아무렇지 않은 척해)처럼 폭넓게 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "catch",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "잡다; (말을) 알아듣다; (병에) 걸리다",
+  "meaning_en": "To grab something; to hear or understand; to get an illness.",
+  "examples": [
+   {
+    "en": "Sorry, I didn't <b>catch</b> your name.",
+    "ko": "죄송한데, 성함을 못 들었어요."
+   },
+   {
+    "en": "I think I'm <b>catching</b> a cold.",
+    "ko": "나 감기 걸리려나 봐."
+   }
+  ],
+  "note": "명사 catch는 '숨은 함정'이라는 뜻도 있어요. What's the catch?는 '뭔가 꿍꿍이가 있는 거 아냐?'"
+ },
+ {
+  "level": "beginner",
+  "expression": "cause",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원인; (지지하는) 대의, 목적",
+  "meaning_en": "The reason something happens; also a goal people support.",
+  "examples": [
+   {
+    "en": "Police are still looking into the <b>cause</b> of the fire.",
+    "ko": "경찰이 아직 화재 원인을 조사 중이야."
+   }
+  ],
+  "note": "동사로 '일으키다'도 흔해요(cause trouble). for a good cause는 '좋은 일에 쓰이는(기부 등)'."
+ },
+ {
+  "level": "beginner",
+  "expression": "caution",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조심, 주의; 경고",
+  "meaning_en": "Care taken to avoid danger or mistakes.",
+  "examples": [
+   {
+    "en": "Please use <b>caution</b> when driving in icy conditions.",
+    "ko": "빙판길 운전 시 주의하세요."
+   }
+  ],
+  "note": "표지판의 CAUTION은 '주의'. err on the side of caution은 '안전하게 조심하는 쪽을 택하다'라는 자주 쓰는 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "cautious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "조심스러운, 신중한",
+  "meaning_en": "Careful to avoid risks.",
+  "examples": [
+   {
+    "en": "She's very <b>cautious</b> about who she trusts.",
+    "ko": "그녀는 누구를 믿을지에 대해 아주 신중해."
+   }
+  ],
+  "note": "careful과 비슷하지만 cautious는 '위험을 피하려고 몸을 사리는' 느낌이 더 강해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "celebrate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "축하하다, 기념하다",
+  "meaning_en": "To do something fun for a special occasion.",
+  "examples": [
+   {
+    "en": "We went out for dinner to <b>celebrate</b> her promotion.",
+    "ko": "그녀의 승진을 축하하려고 저녁 먹으러 나갔어."
+   }
+  ],
+  "note": "사람을 직접 '축하하다'는 congratulate, 일이나 날을 '기념하다'는 celebrate. celebrate you는 '너를 축하해'가 아니라 어색할 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "celebrity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유명인, 연예인",
+  "meaning_en": "A famous person, especially in entertainment.",
+  "examples": [
+   {
+    "en": "A local <b>celebrity</b> opened the new mall.",
+    "ko": "지역 유명인이 새 쇼핑몰 개장식을 했어."
+   }
+  ],
+  "note": "줄여서 celeb이라고도 해요. 한국어 '셀럽'의 원래 단어입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "cell",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "휴대폰; 세포; (감옥의) 감방",
+  "meaning_en": "A mobile phone (short for cell phone); also a tiny unit of life or a prison room.",
+  "examples": [
+   {
+    "en": "Call me on my <b>cell</b> if you get lost.",
+    "ko": "길 잃으면 내 휴대폰으로 전화해."
+   }
+  ],
+  "note": "미국은 cell phone, 영국은 mobile. '핸드폰(handphone)'은 콩글리시라 원어민은 못 알아들어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cemetery",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공동묘지",
+  "meaning_en": "A place where dead people are buried.",
+  "examples": [
+   {
+    "en": "My grandparents are buried in the <b>cemetery</b> near our church.",
+    "ko": "조부모님은 교회 근처 묘지에 모셔져 있어."
+   }
+  ],
+  "note": "graveyard는 보통 교회에 딸린 작은 묘지, cemetery는 더 큰 공동묘지 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "ceremony",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "식, 의식",
+  "meaning_en": "A formal event held for a special occasion.",
+  "examples": [
+   {
+    "en": "The wedding <b>ceremony</b> was short, but the party went on all night.",
+    "ko": "결혼식은 짧았는데 파티는 밤새 이어졌어."
+   }
+  ],
+  "note": "graduation ceremony(졸업식), opening ceremony(개막식). without ceremony는 '격식 없이, 대충'."
+ },
+ {
+  "level": "beginner",
+  "expression": "certain",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "확실한; 어떤, 특정한",
+  "meaning_en": "Sure and confident; also a particular one not named.",
+  "examples": [
+   {
+    "en": "Are you <b>certain</b> you locked the door?",
+    "ko": "문 잠근 거 확실해?"
+   }
+  ],
+  "note": "명사 앞에서는 '어떤'이라는 뜻(a certain person = 어떤 사람). 위치에 따라 뜻이 달라지는 대표 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "certainly",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "물론이죠, 확실히",
+  "meaning_en": "Without doubt; used as a polite way to say yes.",
+  "examples": [
+   {
+    "en": "Could you help me with this? — <b>Certainly</b>.",
+    "ko": "이것 좀 도와주실래요? — 물론이죠."
+   }
+  ],
+  "note": "Sure보다 정중한 '네, 그럼요'. 서비스 직원이 손님에게 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "certificate",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "증명서, 자격증",
+  "meaning_en": "An official document showing a fact or that you completed training.",
+  "examples": [
+   {
+    "en": "You'll get a <b>certificate</b> once you finish the course.",
+    "ko": "과정을 마치면 수료증을 받게 돼."
+   }
+  ],
+  "note": "birth certificate(출생증명서), gift certificate(상품권). '자격증'은 certification이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "체인점; 사슬",
+  "meaning_en": "A group of stores owned by one company; also a series of metal rings.",
+  "examples": [
+   {
+    "en": "It's just a <b>chain</b> restaurant, but the food is decent.",
+    "ko": "그냥 체인 식당인데 음식은 괜찮아."
+   }
+  ],
+  "note": "chain reaction(연쇄 반응), chain smoker(줄담배 피우는 사람)도 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "challenge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어려운 과제, 도전",
+  "meaning_en": "A difficult task that tests your ability.",
+  "examples": [
+   {
+    "en": "Raising twins alone was a real <b>challenge</b>.",
+    "ko": "혼자 쌍둥이를 키우는 건 정말 힘든 일이었어."
+   }
+  ],
+  "note": "한국어 '챌린지'와 달리 '어려움, 난관'의 뜻이 강해요. 동사로 challenge someone은 '이의를 제기하다'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "champion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우승자, 챔피언; 옹호자",
+  "meaning_en": "The winner of a competition; also someone who fights for a cause.",
+  "examples": [
+   {
+    "en": "She's been a <b>champion</b> of animal rights for years.",
+    "ko": "그녀는 수년간 동물 권리를 앞장서 지켜 왔어."
+   }
+  ],
+  "note": "동사로 champion a cause는 '대의를 옹호하다'. 줄여서 champ(챔프)라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기회; 가능성",
+  "meaning_en": "An opportunity, or the possibility that something will happen.",
+  "examples": [
+   {
+    "en": "Is there any <b>chance</b> you could pick me up later?",
+    "ko": "혹시 이따 나 좀 태우러 올 수 있어?"
+   }
+  ],
+  "note": "Any chance ...?는 부탁을 부드럽게 하는 표현. by any chance는 '혹시'. 가능성의 뜻도 흔해요(There's a good chance it'll rain)."
+ },
+ {
+  "level": "beginner",
+  "expression": "change",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "거스름돈, 잔돈; 변화",
+  "meaning_en": "Coins or the money returned when you pay too much; also a difference.",
+  "examples": [
+   {
+    "en": "Keep the <b>change</b>.",
+    "ko": "잔돈은 됐어요."
+   }
+  ],
+  "note": "'변화'만 알면 계산대에서 당황해요. Do you have change for a twenty?는 '20달러짜리 잔돈으로 바꿔 줄 수 있어요?'"
+ },
+ {
+  "level": "beginner",
+  "expression": "channel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "채널; (소통) 경로",
+  "meaning_en": "A TV station or online video channel; also a way of communicating.",
+  "examples": [
+   {
+    "en": "Can you change the <b>channel</b>? This show is boring.",
+    "ko": "채널 좀 돌려 줄래? 이 프로 지루해."
+   }
+  ],
+  "note": "동사 channel은 '(에너지·감정을) 쏟다'. channel your anger into something은 '분노를 ~에 쏟다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "chaos",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "혼돈, 아수라장",
+  "meaning_en": "Complete confusion and disorder.",
+  "examples": [
+   {
+    "en": "The kitchen was total <b>chaos</b> after the party.",
+    "ko": "파티 끝나고 부엌이 완전 난장판이었어."
+   }
+  ],
+  "note": "발음은 '케이아스'. 형용사는 chaotic(정신없는)."
+ },
+ {
+  "level": "beginner",
+  "expression": "chapter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(책의) 장; 인생의 한 시기",
+  "meaning_en": "A section of a book; also a period of someone's life.",
+  "examples": [
+   {
+    "en": "Moving abroad was the start of a new <b>chapter</b> in my life.",
+    "ko": "해외로 이사한 건 내 인생의 새로운 장의 시작이었어."
+   }
+  ],
+  "note": "a new chapter(새로운 시작)는 졸업·이직·결혼 같은 순간에 자주 쓰는 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "character",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "성격, 인품; 등장인물; 특이한 사람",
+  "meaning_en": "A person's nature; a person in a story; also an unusual, interesting person.",
+  "examples": [
+   {
+    "en": "Her grandpa is a real <b>character</b>.",
+    "ko": "그녀 할아버지는 정말 개성 넘치는 분이셔."
+   }
+  ],
+  "note": "He's a character는 '특이하고 재미있는 사람'이라는 뜻이에요. '캐릭터 상품'의 캐릭터와는 다른 쓰임."
+ },
+ {
+  "level": "beginner",
+  "expression": "charge",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(요금을) 청구하다; 충전하다",
+  "meaning_en": "To ask for money as a price; to put electricity into a battery.",
+  "examples": [
+   {
+    "en": "They <b>charged</b> me twenty bucks just for delivery.",
+    "ko": "배달비로만 20달러를 받더라."
+   }
+  ],
+  "note": "명사로 free of charge(무료), in charge of(~을 담당하는)가 아주 흔해요. Who's in charge here?는 '여기 책임자 누구예요?'"
+ },
+ {
+  "level": "beginner",
+  "expression": "charger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "충전기",
+  "meaning_en": "A device for charging a battery.",
+  "examples": [
+   {
+    "en": "Can I borrow your phone <b>charger</b>? Mine's dead.",
+    "ko": "폰 충전기 좀 빌려줄래? 내 거 배터리 나갔어."
+   }
+  ],
+  "note": "휴대폰 배터리가 '나갔다'는 My phone is dead라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "charity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자선 단체; 자선, 기부",
+  "meaning_en": "An organization that helps people in need; also giving help to others.",
+  "examples": [
+   {
+    "en": "All the money from the bake sale goes to <b>charity</b>.",
+    "ko": "빵 판매 수익금은 전부 기부돼."
+   }
+  ],
+  "note": "I don't need your charity는 '동정 따위 필요 없어'라는 자존심 섞인 말로 드라마에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "charm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "매력; 부적",
+  "meaning_en": "A quality that makes people like you; also a small lucky object.",
+  "examples": [
+   {
+    "en": "The old town has a lot of <b>charm</b>.",
+    "ko": "그 구시가지는 매력이 넘쳐."
+   }
+  ],
+  "note": "work like a charm은 '효과 만점이다'. 동사로 charm someone은 '매료시키다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "charming",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "매력적인, 멋진",
+  "meaning_en": "Very pleasant and attractive.",
+  "examples": [
+   {
+    "en": "What a <b>charming</b> little café!",
+    "ko": "정말 아기자기하고 예쁜 카페다!"
+   }
+  ],
+  "note": "사람뿐 아니라 장소·물건에도 써요. 비꼬아서 Oh, charming!은 '참 잘~한다'라는 뜻이 되기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chase",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쫓다, 뒤쫓다",
+  "meaning_en": "To run after someone or something to catch them.",
+  "examples": [
+   {
+    "en": "The dog <b>chased</b> the cat up a tree.",
+    "ko": "개가 고양이를 쫓아서 나무 위로 몰아붙였어."
+   }
+  ],
+  "note": "chase your dreams(꿈을 좇다), cut to the chase(본론으로 들어가다)도 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "chat",
+  "type": "단어 · 동사",
+  "context": "일상 · 대화",
+  "meaning_ko": "수다 떨다, 이야기를 나누다",
+  "meaning_en": "To talk in a friendly, informal way.",
+  "examples": [
+   {
+    "en": "We <b>chatted</b> for hours over coffee.",
+    "ko": "커피 마시면서 몇 시간이나 수다 떨었어."
+   }
+  ],
+  "note": "명사로 have a chat(잠깐 이야기하다). We need to have a chat은 '할 얘기가 있어'로 살짝 심각한 뉘앙스일 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cheap",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "싼; 싸구려의; 인색한",
+  "meaning_en": "Low in price; also low quality, or unwilling to spend money.",
+  "examples": [
+   {
+    "en": "Don't be so <b>cheap</b>. Just leave a decent tip.",
+    "ko": "너무 쩨쩨하게 굴지 말고 팁 좀 제대로 줘."
+   }
+  ],
+  "note": "사람에게 cheap은 '구두쇠, 쩨쩨한'이라는 부정적 의미. '저렴한'을 좋게 말하려면 affordable을 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cheat",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "부정행위를 하다; 바람피우다",
+  "meaning_en": "To act dishonestly to win; to be unfaithful to a partner.",
+  "examples": [
+   {
+    "en": "He got caught <b>cheating</b> on the final exam.",
+    "ko": "걔 기말시험에서 커닝하다 걸렸어."
+   },
+   {
+    "en": "She found out he was <b>cheating</b> on her.",
+    "ko": "그녀는 남자친구가 바람피우는 걸 알게 됐어."
+   }
+  ],
+  "note": "시험 '커닝'은 cheating이에요(cunning은 '교활한'). cheat on someone은 '바람피우다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "check",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "계산서; 수표; 확인",
+  "meaning_en": "A restaurant bill; a written order to pay money; also an inspection.",
+  "examples": [
+   {
+    "en": "Can we get the <b>check</b>, please?",
+    "ko": "계산서 좀 주시겠어요?"
+   }
+  ],
+  "note": "식당 계산서는 미국은 check, 영국은 bill. 동사 check는 '확인하다'로 이미 익숙하죠."
+ },
+ {
+  "level": "beginner",
+  "expression": "checkup",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "건강 검진",
+  "meaning_en": "A routine medical examination.",
+  "examples": [
+   {
+    "en": "I'm going in for my annual <b>checkup</b> next week.",
+    "ko": "다음 주에 연례 건강검진 받으러 가."
+   }
+  ],
+  "note": "치과 정기검진에도 써요. check-up으로 하이픈을 넣어 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cheer",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "환호하다, 응원하다",
+  "meaning_en": "To shout to show support or happiness.",
+  "examples": [
+   {
+    "en": "The whole stadium <b>cheered</b> when she scored.",
+    "ko": "그녀가 골을 넣자 경기장 전체가 환호했어."
+   }
+  ],
+  "note": "cheer up은 '기운 내, 기운 나게 하다', cheer someone on은 '~을 응원하다'. 응원단은 cheerleaders."
+ }
+]

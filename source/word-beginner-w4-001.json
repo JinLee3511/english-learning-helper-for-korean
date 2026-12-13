@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "fake",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "가짜의, 진짜가 아닌",
+  "meaning_en": "Not real; made to look real.",
+  "examples": [
+   {
+    "en": "That bag is totally <b>fake</b>, look at the logo.",
+    "ko": "그 가방 완전 짝퉁이야, 로고 좀 봐."
+   }
+  ],
+  "note": "동사로 쓰면 '~인 척하다'(fake a smile, fake being sick). fake news, fake ID처럼 명사 앞에 자주 붙어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fancy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "고급스러운, 화려한",
+  "meaning_en": "Expensive-looking, elaborate, or high-end.",
+  "examples": [
+   {
+    "en": "Let's not go anywhere too <b>fancy</b>, I'm wearing jeans.",
+    "ko": "너무 고급스러운 데는 가지 말자, 나 청바지 입었어."
+   }
+  ],
+  "note": "한국어 '팬시하다'(귀엽다)와 달리 '비싸고 격식 있는' 느낌. 동사 Fancy a drink?(영국)는 '~할래?'라는 뜻."
+ },
+ {
+  "level": "beginner",
+  "expression": "fault",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "잘못, 책임",
+  "meaning_en": "Responsibility for a mistake or problem.",
+  "examples": [
+   {
+    "en": "It's not your <b>fault</b> the train was late.",
+    "ko": "기차 늦은 게 네 잘못은 아니잖아."
+   }
+  ],
+  "note": "It's my fault(내 탓이야)가 가장 흔한 형태. 기계의 '결함'이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fair",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "공정한, 공평한",
+  "meaning_en": "Treating people equally or reasonably.",
+  "examples": [
+   {
+    "en": "You got two slices and I got one? That's not <b>fair</b>!",
+    "ko": "넌 두 조각 먹고 난 한 조각이야? 이건 불공평하지!"
+   }
+  ],
+  "note": "That's fair(그건 일리 있네), fair enough(뭐, 그럴 만하네)도 대화에서 아주 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fairly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "꽤, 상당히",
+  "meaning_en": "To a moderate degree; quite.",
+  "examples": [
+   {
+    "en": "The test was <b>fairly</b> easy, actually.",
+    "ko": "시험 사실 꽤 쉬웠어."
+   }
+  ],
+  "note": "very보다 약하고 '그럭저럭 꽤' 정도의 느낌. '공정하게'라는 뜻도 있지만 대화에선 '꽤'가 훨씬 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "familiar",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "익숙한, 낯익은",
+  "meaning_en": "Known to you from before.",
+  "examples": [
+   {
+    "en": "Your face looks <b>familiar</b>. Have we met?",
+    "ko": "얼굴이 낯익은데요. 우리 만난 적 있나요?"
+   }
+  ],
+  "note": "be familiar with(~을 잘 알다)도 필수. I'm not familiar with this software는 '이 프로그램은 잘 몰라요'."
+ },
+ {
+  "level": "beginner",
+  "expression": "fare",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(교통) 요금",
+  "meaning_en": "The money you pay for a bus, train, taxi, or plane ride.",
+  "examples": [
+   {
+    "en": "The bus <b>fare</b> went up again this year.",
+    "ko": "올해 버스 요금이 또 올랐어."
+   }
+  ],
+  "note": "입장료는 fee나 admission, 교통 요금은 fare로 구분해요. 발음이 fair와 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fasten",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "매다, 단단히 고정하다",
+  "meaning_en": "To close or attach something securely.",
+  "examples": [
+   {
+    "en": "Please <b>fasten</b> your seatbelt before we take off.",
+    "ko": "이륙 전에 안전벨트를 매 주세요."
+   }
+  ],
+  "note": "t는 발음하지 않아 '패슨'. 기내 방송 단골 문장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fee",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수수료, 요금, 비용",
+  "meaning_en": "Money paid for a service or to join something.",
+  "examples": [
+   {
+    "en": "There's a small <b>fee</b> if you cancel late.",
+    "ko": "늦게 취소하면 수수료가 조금 붙어요."
+   }
+  ],
+  "note": "은행·학교·전문 서비스 비용은 fee, 교통 요금은 fare, 상품 가격은 price."
+ },
+ {
+  "level": "beginner",
+  "expression": "feed",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "먹이를 주다, 밥을 먹이다",
+  "meaning_en": "To give food to a person or animal.",
+  "examples": [
+   {
+    "en": "Can you <b>feed</b> the cat while I'm away?",
+    "ko": "나 없는 동안 고양이 밥 좀 줄래?"
+   }
+  ],
+  "note": "과거형은 fed. I'm fed up(질렸어)의 fed가 바로 이 단어에서 왔어요. SNS 피드도 같은 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "feedback",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "피드백, 의견",
+  "meaning_en": "Comments about how well someone did something.",
+  "examples": [
+   {
+    "en": "Thanks for the <b>feedback</b>, I'll fix those parts.",
+    "ko": "의견 감사해요, 그 부분들 고칠게요."
+   }
+  ],
+  "note": "셀 수 없는 명사라 a feedback, feedbacks는 틀려요. some feedback, a piece of feedback으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fellow",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "같은 처지의, 동료의",
+  "meaning_en": "Belonging to the same group or situation as you.",
+  "examples": [
+   {
+    "en": "She helped a <b>fellow</b> passenger with his bags.",
+    "ko": "그녀는 같이 탄 승객이 짐 드는 걸 도와줬어."
+   }
+  ],
+  "note": "fellow students, fellow Koreans처럼 명사 앞에 붙여 '같은 ~'. 명사로는 '녀석, 친구'(a nice fellow)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fever",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "열, 발열",
+  "meaning_en": "A body temperature that is higher than normal.",
+  "examples": [
+   {
+    "en": "He stayed home because he had a <b>fever</b>.",
+    "ko": "걔 열이 나서 집에 있었어."
+   }
+  ],
+  "note": "have a fever처럼 a를 붙여요. 비유적으로 '열광'(World Cup fever)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "figure",
+  "type": "단어 · 동사",
+  "context": "일상 · 대화",
+  "meaning_ko": "~라고 생각하다, 짐작하다",
+  "meaning_en": "To think or guess that something is true.",
+  "examples": [
+   {
+    "en": "I <b>figured</b> you'd be hungry, so I made extra.",
+    "ko": "너 배고플 것 같아서 넉넉히 만들었어."
+   }
+  ],
+  "note": "대화에서 think 대신 아주 많이 써요. figure out(알아내다)도 필수, 명사로는 '수치, 인물, 몸매'."
+ },
+ {
+  "level": "beginner",
+  "expression": "firm",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회사(주로 전문 서비스)",
+  "meaning_en": "A business, especially one offering professional services.",
+  "examples": [
+   {
+    "en": "She works at a law <b>firm</b> downtown.",
+    "ko": "그녀는 시내에 있는 로펌에서 일해."
+   }
+  ],
+  "note": "law firm, accounting firm처럼 자주 써요. 형용사로는 '단단한, 확고한'(a firm answer)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fit",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(크기·모양이) 맞다",
+  "meaning_en": "To be the right size or shape for someone or something.",
+  "examples": [
+   {
+    "en": "These jeans don't <b>fit</b> me anymore.",
+    "ko": "이 청바지 이제 안 맞아."
+   }
+  ],
+  "note": "크기는 fit, 어울림은 suit. This color suits you(이 색 잘 어울려)와 구분하세요. 형용사로는 '건강한, 탄탄한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "fix",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "고치다, 수리하다",
+  "meaning_en": "To repair something or solve a problem.",
+  "examples": [
+   {
+    "en": "Can you <b>fix</b> my bike this weekend?",
+    "ko": "이번 주말에 내 자전거 좀 고쳐줄래?"
+   }
+  ],
+  "note": "미국에선 '음식을 만들다'(fix dinner)라는 뜻도 있어요. a quick fix는 '임시방편'."
+ },
+ {
+  "level": "beginner",
+  "expression": "flat",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "바람 빠진, 평평한",
+  "meaning_en": "Having no air inside (a tire); level and smooth.",
+  "examples": [
+   {
+    "en": "We got a <b>flat</b> tire on the way home.",
+    "ko": "집에 오는 길에 타이어가 펑크 났어."
+   }
+  ],
+  "note": "영국 영어 명사 flat은 '아파트'. 탄산 빠진 음료도 flat이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flavor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "맛, 풍미",
+  "meaning_en": "The particular taste of food or drink.",
+  "examples": [
+   {
+    "en": "Which ice cream <b>flavor</b> do you want?",
+    "ko": "아이스크림 무슨 맛으로 할래?"
+   }
+  ],
+  "note": "taste는 혀로 느끼는 맛 전반, flavor는 '딸기 맛, 바닐라 맛' 같은 종류. 영국식 철자는 flavour."
+ },
+ {
+  "level": "beginner",
+  "expression": "flexible",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "유연한, 융통성 있는",
+  "meaning_en": "Able to change easily; not fixed.",
+  "examples": [
+   {
+    "en": "My job has <b>flexible</b> hours, so I can pick up my kids.",
+    "ko": "우리 회사는 근무 시간이 유연해서 애들 데리러 갈 수 있어."
+   }
+  ],
+  "note": "사람에게 쓰면 '융통성 있는'. I'm flexible은 약속 잡을 때 '아무 때나 괜찮아'."
+ },
+ {
+  "level": "beginner",
+  "expression": "flu",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "독감",
+  "meaning_en": "A common illness like a bad cold, with fever and aches.",
+  "examples": [
+   {
+    "en": "Half the office is out with the <b>flu</b>.",
+    "ko": "사무실 사람 절반이 독감으로 못 나왔어."
+   }
+  ],
+  "note": "보통 the flu로 써요. cold(감기)보다 심한 것. 독감 예방주사는 flu shot."
+ },
+ {
+  "level": "beginner",
+  "expression": "fluent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "(언어가) 유창한",
+  "meaning_en": "Able to speak a language easily and well.",
+  "examples": [
+   {
+    "en": "She's <b>fluent</b> in Japanese and Spanish.",
+    "ko": "그녀는 일본어랑 스페인어를 유창하게 해."
+   }
+  ],
+  "note": "fluent in + 언어. 명사 fluency, 부사 fluently."
+ },
+ {
+  "level": "beginner",
+  "expression": "focus",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "집중하다",
+  "meaning_en": "To give all your attention to one thing.",
+  "examples": [
+   {
+    "en": "I can't <b>focus</b> with all this noise.",
+    "ko": "이렇게 시끄러우니까 집중이 안 돼."
+   }
+  ],
+  "note": "focus on + 대상. 명사로도 써서 lose focus(집중력을 잃다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fold",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "접다, 개다",
+  "meaning_en": "To bend something so one part lies on another.",
+  "examples": [
+   {
+    "en": "Could you help me <b>fold</b> the laundry?",
+    "ko": "빨래 개는 것 좀 도와줄래?"
+   }
+  ],
+  "note": "포커에서 '포기하다', 사업이 '망하다'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "folks",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "여러분, 사람들; 부모님",
+  "meaning_en": "People in general; (my folks) your parents.",
+  "examples": [
+   {
+    "en": "I'm visiting my <b>folks</b> this weekend.",
+    "ko": "이번 주말에 부모님 댁에 가."
+   }
+  ],
+  "note": "친근한 말투. That's all, folks!(여러분, 여기까지!)처럼 사람들을 부를 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fond",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "좋아하는, 애정 어린",
+  "meaning_en": "Having affection for someone or something.",
+  "examples": [
+   {
+    "en": "I have <b>fond</b> memories of that summer.",
+    "ko": "그 여름은 좋은 추억으로 남아 있어."
+   }
+  ],
+  "note": "be fond of(~을 좋아하다)는 like보다 따뜻하고 오래된 애정 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "forecast",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "(날씨 등의) 예보, 예측",
+  "meaning_en": "A statement about what is likely to happen, especially the weather.",
+  "examples": [
+   {
+    "en": "The <b>forecast</b> says it'll rain all weekend.",
+    "ko": "일기예보에서 주말 내내 비 온대."
+   }
+  ],
+  "note": "weather forecast가 기본. 경제 전망(sales forecast)에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "forgive",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "용서하다",
+  "meaning_en": "To stop being angry with someone for what they did.",
+  "examples": [
+   {
+    "en": "I'll never <b>forgive</b> him for lying to me.",
+    "ko": "나한테 거짓말한 거 절대 용서 못 해."
+   }
+  ],
+  "note": "Forgive me, but...은 '실례지만...' 하고 반대 의견을 낼 때 쓰는 공손한 말투."
+ },
+ {
+  "level": "beginner",
+  "expression": "former",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "전(前)의, 예전의",
+  "meaning_en": "Having been something in the past.",
+  "examples": [
+   {
+    "en": "The <b>former</b> president gave a speech today.",
+    "ko": "오늘 전직 대통령이 연설을 했어."
+   }
+  ],
+  "note": "ex-보다 공식적. the former ... the latter는 '전자… 후자'."
+ },
+ {
+  "level": "beginner",
+  "expression": "frankly",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "솔직히 말해서",
+  "meaning_en": "Honestly; used before saying what you really think.",
+  "examples": [
+   {
+    "en": "<b>Frankly</b>, I don't think it's worth the money.",
+    "ko": "솔직히 그만한 돈 쓸 가치는 없는 것 같아."
+   }
+  ],
+  "note": "honestly와 비슷하지만 좀 더 직설적이고 단호한 느낌. Frankly speaking도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "frequent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잦은, 빈번한",
+  "meaning_en": "Happening often.",
+  "examples": [
+   {
+    "en": "She's a <b>frequent</b> visitor to this café.",
+    "ko": "그녀는 이 카페 단골이야."
+   }
+  ],
+  "note": "frequent flyer(항공 마일리지 회원)로 익숙해요. 부사 frequently."
+ },
+ {
+  "level": "beginner",
+  "expression": "fridge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "냉장고",
+  "meaning_en": "A refrigerator.",
+  "examples": [
+   {
+    "en": "There's leftover pizza in the <b>fridge</b>.",
+    "ko": "냉장고에 남은 피자 있어."
+   }
+  ],
+  "note": "refrigerator보다 대화에서 훨씬 많이 써요. 냉동실은 freezer."
+ },
+ {
+  "level": "beginner",
+  "expression": "frown",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "얼굴을 찡그리다, 눈살을 찌푸리다",
+  "meaning_en": "To bring your eyebrows together because you're unhappy or thinking.",
+  "examples": [
+   {
+    "en": "Why are you <b>frowning</b>? Is something wrong?",
+    "ko": "왜 인상 쓰고 있어? 무슨 일 있어?"
+   }
+  ],
+  "note": "frown on/upon은 '~을 탐탁지 않게 여기다'. 반대는 smile."
+ },
+ {
+  "level": "beginner",
+  "expression": "frustrated",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "답답한, 짜증 난, 좌절한",
+  "meaning_en": "Annoyed because you can't do or get what you want.",
+  "examples": [
+   {
+    "en": "I get so <b>frustrated</b> when my computer freezes.",
+    "ko": "컴퓨터 멈출 때마다 진짜 답답해."
+   }
+  ],
+  "note": "한국어 '좌절'보다 가벼워서 일상의 짜증에도 써요. 원인은 frustrating(It's frustrating!)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fuel",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "연료",
+  "meaning_en": "Material like gasoline that is burned for energy.",
+  "examples": [
+   {
+    "en": "<b>Fuel</b> prices are hitting record highs.",
+    "ko": "연료 가격이 사상 최고치를 찍고 있어."
+   }
+  ],
+  "note": "동사로 '부추기다'(fuel rumors, fuel anger)라는 뜻도 뉴스에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "function",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기능, 역할",
+  "meaning_en": "The purpose or job something has.",
+  "examples": [
+   {
+    "en": "This button has no <b>function</b> at all.",
+    "ko": "이 버튼은 아무 기능이 없어."
+   }
+  ],
+  "note": "동사로 '작동하다'(The app isn't functioning). 격식 있는 '행사, 연회'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fund",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기금, 자금",
+  "meaning_en": "Money saved or collected for a purpose.",
+  "examples": [
+   {
+    "en": "They set up a <b>fund</b> for the victims.",
+    "ko": "피해자들을 위한 기금이 마련됐어."
+   }
+  ],
+  "note": "복수 funds는 '돈, 자금'(low on funds = 돈이 없는). 동사 fund는 '자금을 대다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "funeral",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장례식",
+  "meaning_en": "A ceremony held after someone dies.",
+  "examples": [
+   {
+    "en": "The whole town came to his <b>funeral</b>.",
+    "ko": "마을 사람 전부가 그의 장례식에 왔어."
+   }
+  ],
+  "note": "go to a funeral, attend a funeral. It's your funeral(네가 책임져)은 관용 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "furious",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "몹시 화난, 격분한",
+  "meaning_en": "Extremely angry.",
+  "examples": [
+   {
+    "en": "Mom was <b>furious</b> when she saw the mess.",
+    "ko": "엄마가 엉망인 걸 보고 완전 화가 났어."
+   }
+  ],
+  "note": "angry보다 훨씬 강해요. 명사 fury."
+ },
+ {
+  "level": "beginner",
+  "expression": "furniture",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가구",
+  "meaning_en": "Things like tables, chairs, and beds in a room.",
+  "examples": [
+   {
+    "en": "We need new <b>furniture</b> for the living room.",
+    "ko": "거실에 새 가구가 필요해."
+   }
+  ],
+  "note": "셀 수 없는 명사라 furnitures는 틀려요. 하나는 a piece of furniture."
+ },
+ {
+  "level": "beginner",
+  "expression": "fuss",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "호들갑, 야단법석",
+  "meaning_en": "Unnecessary excitement or worry about something small.",
+  "examples": [
+   {
+    "en": "It's just a scratch, don't make a <b>fuss</b>.",
+    "ko": "그냥 긁힌 거야, 호들갑 떨지 마."
+   }
+  ],
+  "note": "make a fuss (about)가 기본. What's all the fuss about?은 '왜 다들 난리야?'."
+ },
+ {
+  "level": "beginner",
+  "expression": "fabulous",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "기막히게 멋진",
+  "meaning_en": "Extremely good or impressive.",
+  "examples": [
+   {
+    "en": "You look <b>fabulous</b> in that dress!",
+    "ko": "그 드레스 입으니까 완전 멋지다!"
+   }
+  ],
+  "note": "줄여서 fab라고도 해요. 과장된 감탄 느낌이 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fade",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(색·소리·기억이) 바래다, 희미해지다",
+  "meaning_en": "To slowly become less bright, strong, or clear.",
+  "examples": [
+   {
+    "en": "The colors <b>faded</b> after a few washes.",
+    "ko": "몇 번 빨았더니 색이 바랬어."
+   }
+  ],
+  "note": "fade away, fade out으로도 써요. 기억(memories fade)이나 인기에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "faint",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "기절하다",
+  "meaning_en": "To suddenly become unconscious for a short time.",
+  "examples": [
+   {
+    "en": "He almost <b>fainted</b> when he saw the bill.",
+    "ko": "계산서 보고 그 사람 거의 기절할 뻔했어."
+   }
+  ],
+  "note": "pass out과 비슷. 형용사로는 '희미한'(a faint smell)."
+ },
+ {
+  "level": "beginner",
+  "expression": "faith",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "믿음, 신뢰; 신앙",
+  "meaning_en": "Strong trust or belief in someone or something.",
+  "examples": [
+   {
+    "en": "I have <b>faith</b> in you. You'll do great.",
+    "ko": "난 너 믿어. 잘할 거야."
+   }
+  ],
+  "note": "have faith in ~(~을 믿다). trust보다 감정적이고 근거 없이 믿는 느낌. 종교적 신앙도 faith."
+ },
+ {
+  "level": "beginner",
+  "expression": "fascinating",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "매우 흥미로운, 매혹적인",
+  "meaning_en": "Extremely interesting.",
+  "examples": [
+   {
+    "en": "The documentary was absolutely <b>fascinating</b>.",
+    "ko": "그 다큐 진짜 흥미진진했어."
+   }
+  ],
+  "note": "interesting의 강한 버전. 사람이 '매료된' 건 fascinated."
+ },
+ {
+  "level": "beginner",
+  "expression": "feature",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "특징, 기능",
+  "meaning_en": "An important or interesting part of something.",
+  "examples": [
+   {
+    "en": "The new phone has some cool <b>features</b>.",
+    "ko": "새 폰에 멋진 기능들이 좀 있어."
+   }
+  ],
+  "note": "동사로는 '특별히 포함하다, 출연시키다'(The film features ...). 음악 피처링도 같은 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "fierce",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "사나운, 치열한",
+  "meaning_en": "Very strong, aggressive, or intense.",
+  "examples": [
+   {
+    "en": "There's <b>fierce</b> competition for these jobs.",
+    "ko": "이 일자리들은 경쟁이 엄청 치열해."
+   }
+  ],
+  "note": "fierce competition/debate가 흔한 조합. 패션·SNS에선 '당당하고 멋진'이라는 칭찬으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "filter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "필터, 거르는 장치",
+  "meaning_en": "Something that removes unwanted things, or changes how a photo looks.",
+  "examples": [
+   {
+    "en": "She always uses a <b>filter</b> on her selfies.",
+    "ko": "그녀는 셀카에 항상 필터를 써."
+   }
+  ],
+  "note": "동사로도 써요(filter calls). no filter는 '보정 없음' 또는 '말을 거르지 않는 사람'."
+ },
+ {
+  "level": "beginner",
+  "expression": "flight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비행, 항공편",
+  "meaning_en": "A trip on a plane, or a particular plane trip.",
+  "examples": [
+   {
+    "en": "My <b>flight</b> got delayed by three hours.",
+    "ko": "비행기가 세 시간 지연됐어."
+   }
+  ],
+  "note": "flight attendant(승무원), connecting flight(환승편). '계단 한 층'(a flight of stairs)이라는 뜻도 있어요."
+ }
+]

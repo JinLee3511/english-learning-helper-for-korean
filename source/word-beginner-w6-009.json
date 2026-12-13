@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "obstacle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장애물, 걸림돌",
+  "meaning_en": "Something that blocks you or makes progress difficult.",
+  "examples": [
+   {
+    "en": "Money is the biggest <b>obstacle</b> to studying abroad.",
+    "ko": "유학 가는 데 제일 큰 걸림돌은 돈이야."
+   }
+  ],
+  "note": "obstacle course는 '장애물 코스'. 비유적으로 목표를 막는 문제에 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "obtain",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "얻다, 획득하다",
+  "meaning_en": "To get something, especially through effort.",
+  "examples": [
+   {
+    "en": "You need to <b>obtain</b> a visa before you travel.",
+    "ko": "여행 전에 비자를 받아야 해."
+   }
+  ],
+  "note": "get의 격식체예요. 서류·허가·정보를 받을 때 공문에서 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "odds",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가능성, 확률",
+  "meaning_en": "The chance that something will happen.",
+  "examples": [
+   {
+    "en": "The <b>odds</b> of winning the lottery are tiny.",
+    "ko": "복권 당첨 확률은 극히 낮아."
+   }
+  ],
+  "note": "against all odds(온갖 역경을 딛고), be at odds with(~와 사이가 안 좋다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "offensive",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "불쾌한, 모욕적인",
+  "meaning_en": "Rude or insulting in a way that upsets people.",
+  "examples": [
+   {
+    "en": "That joke was really <b>offensive</b>.",
+    "ko": "그 농담 진짜 불쾌했어."
+   }
+  ],
+  "note": "스포츠에선 '공격의'라는 뜻: offensive line. 반대는 defensive."
+ },
+ {
+  "level": "beginner",
+  "expression": "omit",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "빼다, 생략하다",
+  "meaning_en": "To leave something out.",
+  "examples": [
+   {
+    "en": "Please don't <b>omit</b> any details.",
+    "ko": "세부 사항 하나도 빠뜨리지 마세요."
+   }
+  ],
+  "note": "명사 omission(누락). 회화에선 leave out을 더 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "optimistic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "낙관적인",
+  "meaning_en": "Hopeful that good things will happen.",
+  "examples": [
+   {
+    "en": "I'm <b>optimistic</b> about the interview.",
+    "ko": "면접 잘될 것 같아."
+   }
+  ],
+  "note": "optimist는 '낙관주의자'. 반대는 pessimistic."
+ },
+ {
+  "level": "beginner",
+  "expression": "pessimistic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "비관적인",
+  "meaning_en": "Expecting bad things to happen.",
+  "examples": [
+   {
+    "en": "Don't be so <b>pessimistic</b>. It might work out.",
+    "ko": "너무 비관적으로 생각하지 마. 잘될 수도 있잖아."
+   }
+  ],
+  "note": "pessimist는 '비관주의자'. 회화에선 negative도 비슷하게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "origin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기원, 출신",
+  "meaning_en": "The place or point where something begins.",
+  "examples": [
+   {
+    "en": "What's the <b>origin</b> of this word?",
+    "ko": "이 단어의 어원이 뭐야?"
+   }
+  ],
+  "note": "country of origin(원산지). 형용사 original."
+ },
+ {
+  "level": "beginner",
+  "expression": "originally",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "원래, 본래",
+  "meaning_en": "At first; before something changed.",
+  "examples": [
+   {
+    "en": "I'm <b>originally</b> from Busan, but I live in Seoul now.",
+    "ko": "원래 부산 출신인데 지금은 서울 살아."
+   }
+  ],
+  "note": "출신을 말할 때 I'm originally from ~이 아주 자연스러운 패턴이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outer",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "바깥쪽의, 외부의",
+  "meaning_en": "On the outside.",
+  "examples": [
+   {
+    "en": "Remove the <b>outer</b> layer of the onion.",
+    "ko": "양파 겉껍질을 벗겨 내."
+   }
+  ],
+  "note": "outer space(우주 공간). 한국어 '아우터'는 영어로 outerwear나 jacket이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outlook",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전망; 사고방식",
+  "meaning_en": "What is expected to happen; or your general attitude.",
+  "examples": [
+   {
+    "en": "She has a positive <b>outlook</b> on life.",
+    "ko": "그녀는 인생을 긍정적으로 바라봐."
+   }
+  ],
+  "note": "경제 뉴스 the economic outlook(경제 전망)으로도 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overjoyed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "매우 기쁜",
+  "meaning_en": "Extremely happy.",
+  "examples": [
+   {
+    "en": "We were <b>overjoyed</b> to hear the news.",
+    "ko": "그 소식 듣고 너무너무 기뻤어."
+   }
+  ],
+  "note": "very happy보다 훨씬 강한 기쁨을 나타내요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overcrowded",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "너무 붐비는, 과밀한",
+  "meaning_en": "Containing too many people.",
+  "examples": [
+   {
+    "en": "The trains are always <b>overcrowded</b> at rush hour.",
+    "ko": "출퇴근 시간 기차는 항상 미어터져."
+   }
+  ],
+  "note": "overcrowded classrooms(과밀 학급)처럼 뉴스에서도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overestimate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "과대평가하다",
+  "meaning_en": "To think something is bigger or better than it is.",
+  "examples": [
+   {
+    "en": "I <b>overestimated</b> how much food we needed.",
+    "ko": "음식이 얼마나 필요한지 너무 많이 잡았어."
+   }
+  ],
+  "note": "반대는 underestimate. Don't overestimate yourself(너무 자신하지 마)."
+ },
+ {
+  "level": "beginner",
+  "expression": "overtake",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "추월하다, 앞지르다",
+  "meaning_en": "To go past something moving in the same direction.",
+  "examples": [
+   {
+    "en": "A truck <b>overtook</b> us on the highway.",
+    "ko": "고속도로에서 트럭이 우리를 추월했어."
+   }
+  ],
+  "note": "미국에선 pass를 더 많이 써요. 비유적으로 '앞지르다, 압도하다'에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ownership",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "소유(권); 주인 의식",
+  "meaning_en": "Owning something; or taking responsibility for it.",
+  "examples": [
+   {
+    "en": "Take <b>ownership</b> of your mistakes.",
+    "ko": "자기 실수는 스스로 책임져."
+   }
+  ],
+  "note": "직장에서 take ownership은 '주인 의식을 갖고 책임지다'라는 뜻으로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "둥지; 보금자리",
+  "meaning_en": "A home that birds build.",
+  "examples": [
+   {
+    "en": "There's a bird's <b>nest</b> in our tree.",
+    "ko": "우리 집 나무에 새 둥지가 있어."
+   }
+  ],
+  "note": "empty nest는 자녀가 독립해 떠난 집. 동사 nest는 '포개 넣다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "newsletter",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "소식지, 뉴스레터",
+  "meaning_en": "A regular email or paper with news from a group or company.",
+  "examples": [
+   {
+    "en": "Sign up for our <b>newsletter</b> for weekly deals.",
+    "ko": "뉴스레터 구독하시면 매주 할인 정보를 받아 보실 수 있어요."
+   }
+  ],
+  "note": "subscribe to a newsletter(뉴스레터를 구독하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "nationwide",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "전국적인",
+  "meaning_en": "Happening across the whole country.",
+  "examples": [
+   {
+    "en": "There was a <b>nationwide</b> blackout last night.",
+    "ko": "어젯밤 전국적으로 정전이 있었어."
+   }
+  ],
+  "note": "부사로 도 써요: The movie opens nationwide on Friday."
+ },
+ {
+  "level": "beginner",
+  "expression": "navigate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "길을 찾다, 다루다",
+  "meaning_en": "To find your way; or to deal with a difficult situation.",
+  "examples": [
+   {
+    "en": "Can you <b>navigate</b> while I drive?",
+    "ko": "내가 운전하는 동안 길 좀 봐 줄래?"
+   }
+  ],
+  "note": "navigate a website(사이트를 이리저리 둘러보다), navigate a crisis(위기를 헤쳐 나가다)처럼도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "needy",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "관심을 갈구하는; 가난한",
+  "meaning_en": "Wanting too much attention; or poor.",
+  "examples": [
+   {
+    "en": "My cat gets really <b>needy</b> when I come home.",
+    "ko": "우리 고양이는 내가 집에 오면 엄청 치대."
+   }
+  ],
+  "note": "연애에서 needy는 '집착하고 관심을 갈구하는'이라는 부정적인 말이에요. the needy는 '어려운 사람들'."
+ },
+ {
+  "level": "beginner",
+  "expression": "noon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정오, 낮 12시",
+  "meaning_en": "Twelve o'clock in the middle of the day.",
+  "examples": [
+   {
+    "en": "Let's meet at <b>noon</b>.",
+    "ko": "12시에 만나자."
+   }
+  ],
+  "note": "at noon처럼 at을 써요. midnight은 '자정'."
+ },
+ {
+  "level": "beginner",
+  "expression": "noodle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "국수, 면",
+  "meaning_en": "A long thin strip of pasta-like food.",
+  "examples": [
+   {
+    "en": "I could really go for some <b>noodles</b> right now.",
+    "ko": "지금 국수 진짜 당긴다."
+   }
+  ],
+  "note": "보통 복수형으로 써요. 구어로 noodle은 '머리'라는 뜻도 있어요: use your noodle."
+ },
+ {
+  "level": "beginner",
+  "expression": "pastor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "목사",
+  "meaning_en": "A Christian church leader.",
+  "examples": [
+   {
+    "en": "Our <b>pastor</b> gave a great sermon today.",
+    "ko": "오늘 목사님 설교 좋았어."
+   }
+  ],
+  "note": "가톨릭 신부는 priest예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "patience",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "인내심, 참을성",
+  "meaning_en": "The ability to wait or stay calm without getting upset.",
+  "examples": [
+   {
+    "en": "I'm running out of <b>patience</b>.",
+    "ko": "나 인내심 바닥나고 있어."
+   }
+  ],
+  "note": "형용사 patient. patients(환자들)와 발음이 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "patrol",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "순찰",
+  "meaning_en": "Moving around an area to check for trouble.",
+  "examples": [
+   {
+    "en": "Police are on <b>patrol</b> near the school.",
+    "ko": "학교 근처에서 경찰이 순찰 중이야."
+   }
+  ],
+  "note": "patrol car(순찰차). 동사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pedal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "페달",
+  "meaning_en": "A part you push with your foot.",
+  "examples": [
+   {
+    "en": "Push the brake <b>pedal</b> slowly.",
+    "ko": "브레이크 페달을 천천히 밟아."
+   }
+  ],
+  "note": "동사로 pedal(페달을 밟다)도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "penny",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "1센트, 페니",
+  "meaning_en": "A coin worth one cent.",
+  "examples": [
+   {
+    "en": "It cost me every <b>penny</b> I had.",
+    "ko": "가진 돈을 탈탈 털었어."
+   }
+  ],
+  "note": "every penny는 '돈 한 푼까지'. 영국은 pence가 복수형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "perfection",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "완벽",
+  "meaning_en": "The state of being perfect.",
+  "examples": [
+   {
+    "en": "The steak was cooked to <b>perfection</b>.",
+    "ko": "스테이크가 완벽하게 구워졌어."
+   }
+  ],
+  "note": "perfectionist는 '완벽주의자'."
+ },
+ {
+  "level": "beginner",
+  "expression": "permanently",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "영원히, 영구적으로",
+  "meaning_en": "Forever.",
+  "examples": [
+   {
+    "en": "They moved to Canada <b>permanently</b>.",
+    "ko": "그 사람들 캐나다로 아예 이민 갔어."
+   }
+  ],
+  "note": "반대는 temporarily(일시적으로)."
+ },
+ {
+  "level": "beginner",
+  "expression": "philosophy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "철학; 인생관",
+  "meaning_en": "The study of ideas about life; or a personal set of beliefs.",
+  "examples": [
+   {
+    "en": "My <b>philosophy</b> is to never borrow money.",
+    "ko": "돈은 절대 안 빌린다는 게 내 신조야."
+   }
+  ],
+  "note": "학문뿐 아니라 개인의 '신조, 원칙'으로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pickpocket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소매치기",
+  "meaning_en": "A thief who steals from people's pockets.",
+  "examples": [
+   {
+    "en": "Watch out for <b>pickpockets</b> on the subway.",
+    "ko": "지하철에서 소매치기 조심해."
+   }
+  ],
+  "note": "여행지 안내문에 자주 나오는 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "piggyback",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "업기, 어부바",
+  "meaning_en": "A ride on someone's back.",
+  "examples": [
+   {
+    "en": "Dad gave me a <b>piggyback</b> ride.",
+    "ko": "아빠가 나를 업어 줬어."
+   }
+  ],
+  "note": "piggyback ride가 '어부바'. 비유적으로 '편승하다'라는 동사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "핀; 비밀번호",
+  "meaning_en": "A small sharp piece of metal; also a PIN code.",
+  "examples": [
+   {
+    "en": "Enter your <b>PIN</b> and press OK.",
+    "ko": "비밀번호 입력하고 확인 누르세요."
+   }
+  ],
+  "note": "카드 비밀번호는 PIN(personal identification number). 지도 앱의 '핀 찍기'도 drop a pin."
+ },
+ {
+  "level": "beginner",
+  "expression": "pitch",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "홍보, 투자 설명; 음높이",
+  "meaning_en": "A talk to persuade someone to buy or support something.",
+  "examples": [
+   {
+    "en": "Our startup's <b>pitch</b> went really well.",
+    "ko": "우리 스타트업 피칭 진짜 잘됐어."
+   }
+  ],
+  "note": "sales pitch(판매용 설명). 영국에선 축구 '경기장'도 pitch예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plant",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "심다",
+  "meaning_en": "To put seeds or plants in the ground.",
+  "examples": [
+   {
+    "en": "We <b>planted</b> tomatoes in the backyard.",
+    "ko": "뒷마당에 토마토를 심었어."
+   }
+  ],
+  "note": "명사 plant는 '식물'뿐 아니라 '공장'이라는 뜻도 있어요: a power plant(발전소)."
+ },
+ {
+  "level": "beginner",
+  "expression": "playlist",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "플레이리스트, 재생 목록",
+  "meaning_en": "A list of songs you can play.",
+  "examples": [
+   {
+    "en": "I made a road trip <b>playlist</b>.",
+    "ko": "드라이브용 플레이리스트 만들었어."
+   }
+  ],
+  "note": "한국어 '플리'와 같은 말. 줄여서 쓰지는 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plumbing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배관 (시설)",
+  "meaning_en": "The system of pipes in a building.",
+  "examples": [
+   {
+    "en": "The <b>plumbing</b> in this old house is terrible.",
+    "ko": "이 오래된 집은 배관이 엉망이야."
+   }
+  ],
+  "note": "b는 묵음. plumber는 '배관공'."
+ },
+ {
+  "level": "beginner",
+  "expression": "portable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "휴대용의",
+  "meaning_en": "Easy to carry.",
+  "examples": [
+   {
+    "en": "I bought a <b>portable</b> charger for the trip.",
+    "ko": "여행 가려고 보조 배터리 샀어."
+   }
+  ],
+  "note": "'보조 배터리'는 portable charger 또는 power bank예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pottery",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도자기 (공예)",
+  "meaning_en": "Pots and dishes made from clay; or the skill of making them.",
+  "examples": [
+   {
+    "en": "I'm taking a <b>pottery</b> class on weekends.",
+    "ko": "주말마다 도자기 공예 수업 들어."
+   }
+  ],
+  "note": "요즘 취미로 많이 하는 '도예'를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "premiere",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "초연, 첫 방송",
+  "meaning_en": "The first public showing of a movie, play, or TV show.",
+  "examples": [
+   {
+    "en": "The season <b>premiere</b> is tonight!",
+    "ko": "오늘 밤 시즌 첫 회 방송이야!"
+   }
+  ],
+  "note": "발음은 '프리미어'. premier(총리)와 철자가 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "preparation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "준비",
+  "meaning_en": "The work of getting ready.",
+  "examples": [
+   {
+    "en": "The wedding took months of <b>preparation</b>.",
+    "ko": "결혼식 준비에 몇 달이 걸렸어."
+   }
+  ],
+  "note": "in preparation for(~에 대비해). 줄여서 prep이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "prevention",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "예방",
+  "meaning_en": "Stopping something bad from happening.",
+  "examples": [
+   {
+    "en": "<b>Prevention</b> is better than cure.",
+    "ko": "예방이 치료보다 낫다."
+   }
+  ],
+  "note": "형용사 preventive(예방의). 동사 prevent."
+ },
+ {
+  "level": "beginner",
+  "expression": "printer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "프린터",
+  "meaning_en": "A machine that prints documents.",
+  "examples": [
+   {
+    "en": "The <b>printer</b> is jammed again.",
+    "ko": "프린터에 또 종이 걸렸어."
+   }
+  ],
+  "note": "종이가 걸리는 건 jammed. 잉크가 떨어지면 out of ink."
+ },
+ {
+  "level": "beginner",
+  "expression": "productive",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "생산적인, 알찬",
+  "meaning_en": "Getting a lot done.",
+  "examples": [
+   {
+    "en": "I had a really <b>productive</b> day.",
+    "ko": "오늘 하루 진짜 알차게 보냈어."
+   }
+  ],
+  "note": "반대 unproductive. 명사 productivity(생산성)."
+ },
+ {
+  "level": "beginner",
+  "expression": "projector",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "프로젝터, 영사기",
+  "meaning_en": "A machine that shows images on a screen.",
+  "examples": [
+   {
+    "en": "The <b>projector</b> isn't connecting to my laptop.",
+    "ko": "프로젝터가 노트북에 연결이 안 돼."
+   }
+  ],
+  "note": "'빔 프로젝터'는 콩글리시고 그냥 projector라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "prompt",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "즉각적인, 신속한",
+  "meaning_en": "Done quickly without delay.",
+  "examples": [
+   {
+    "en": "Thanks for your <b>prompt</b> reply.",
+    "ko": "빠른 답장 감사합니다."
+   }
+  ],
+  "note": "부사 promptly(즉시, 정각에). 이메일 인사말 단골이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "proverb",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "속담",
+  "meaning_en": "A short well-known saying that gives advice.",
+  "examples": [
+   {
+    "en": "There's an old <b>proverb</b>: \"Look before you leap.\"",
+    "ko": "\"돌다리도 두들겨 보고 건너라\"라는 옛 속담이 있잖아."
+   }
+  ],
+  "note": "saying이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "publicly",
+  "type": "단어 · 부사",
+  "context": "뉴스",
+  "meaning_ko": "공개적으로",
+  "meaning_en": "In front of other people; openly.",
+  "examples": [
+   {
+    "en": "He <b>publicly</b> apologized for his comments.",
+    "ko": "그는 자기 발언에 대해 공개적으로 사과했어."
+   }
+  ],
+  "note": "철자가 publically가 아니라 publicly인 점 주의하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "purely",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "순전히",
+  "meaning_en": "Only; completely.",
+  "examples": [
+   {
+    "en": "We met <b>purely</b> by chance.",
+    "ko": "우린 순전히 우연히 만났어."
+   }
+  ],
+  "note": "purely for fun(순전히 재미로)처럼 써요."
+ }
+]

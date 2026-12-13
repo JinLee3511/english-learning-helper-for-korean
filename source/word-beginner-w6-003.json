@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "pack",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(짐을) 싸다, 챙기다",
+  "meaning_en": "To put things into a bag or box for a trip or move.",
+  "examples": [
+   {
+    "en": "Have you <b>packed</b> for the trip yet?",
+    "ko": "여행 짐 다 쌌어?"
+   }
+  ],
+  "note": "pack a lunch(도시락을 싸다)처럼도 써요. 명사 a pack of gum은 '껌 한 통'."
+ },
+ {
+  "level": "beginner",
+  "expression": "package",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소포, 택배",
+  "meaning_en": "A box or parcel sent by mail.",
+  "examples": [
+   {
+    "en": "A <b>package</b> came for you this morning.",
+    "ko": "오늘 아침에 너한테 택배 왔어."
+   }
+  ],
+  "note": "미국에선 package, 영국에선 parcel이 더 흔합니다. package deal은 '묶음 상품, 패키지'."
+ },
+ {
+  "level": "beginner",
+  "expression": "packed",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "꽉 찬, 붐비는",
+  "meaning_en": "Very full of people.",
+  "examples": [
+   {
+    "en": "The subway was <b>packed</b> this morning.",
+    "ko": "오늘 아침 지하철 완전 꽉 찼어."
+   }
+  ],
+  "note": "crowded보다 더 '빈틈없이 꽉 찬' 느낌. 짐을 다 쌌다는 I'm all packed도 같은 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "painful",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "아픈, 고통스러운; 괴로운",
+  "meaning_en": "Causing physical pain, or very unpleasant to experience.",
+  "examples": [
+   {
+    "en": "Watching him try to sing was <b>painful</b>.",
+    "ko": "걔가 노래하려고 애쓰는 거 보는 게 진짜 괴로웠어."
+   }
+  ],
+  "note": "몸이 아플 때뿐 아니라 '보기 괴로운, 민망한' 상황에도 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "painkiller",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "진통제",
+  "meaning_en": "A medicine that reduces pain.",
+  "examples": [
+   {
+    "en": "I took a <b>painkiller</b> for my headache.",
+    "ko": "두통 때문에 진통제 하나 먹었어."
+   }
+  ],
+  "note": "'약을 먹다'는 eat이 아니라 take를 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "pale",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "창백한; (색이) 연한",
+  "meaning_en": "Having less color than usual.",
+  "examples": [
+   {
+    "en": "You look <b>pale</b>. Are you feeling okay?",
+    "ko": "얼굴이 창백해 보여. 괜찮아?"
+   }
+  ],
+  "note": "색깔에는 pale blue(연한 파랑)처럼 씁니다. 비슷한 말 light blue."
+ },
+ {
+  "level": "beginner",
+  "expression": "panic",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "당황하다, 허둥대다",
+  "meaning_en": "To suddenly feel so scared or worried that you can't think clearly.",
+  "examples": [
+   {
+    "en": "Don't <b>panic</b>, we still have time.",
+    "ko": "당황하지 마, 아직 시간 있어."
+   }
+  ],
+  "note": "과거형은 panicked(k 추가). 명사로 panic attack은 '공황 발작'."
+ },
+ {
+  "level": "beginner",
+  "expression": "pants",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바지",
+  "meaning_en": "Clothing that covers each leg separately.",
+  "examples": [
+   {
+    "en": "These <b>pants</b> are too long for me.",
+    "ko": "이 바지 나한테 너무 길어."
+   }
+  ],
+  "note": "미국에선 '바지', 영국에선 '팬티'예요. 영국에서 바지는 trousers라고 합니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "paperwork",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "서류 작업, 서류",
+  "meaning_en": "Documents and the work of dealing with them.",
+  "examples": [
+   {
+    "en": "I spent all day doing <b>paperwork</b>.",
+    "ko": "하루 종일 서류 작업만 했어."
+   }
+  ],
+  "note": "셀 수 없는 명사입니다. 지겨운 행정 서류 일을 말할 때 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pardon",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "네? 뭐라고요?",
+  "meaning_en": "Used to politely ask someone to repeat what they said.",
+  "examples": [
+   {
+    "en": "<b>Pardon</b>? I didn't catch that.",
+    "ko": "네? 잘 못 들었어요."
+   }
+  ],
+  "note": "Pardon me?라고도 합니다. 동사로는 '사면하다'라는 뉴스 용어이기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "parking",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주차, 주차 공간",
+  "meaning_en": "The act of parking a car, or a place to park.",
+  "examples": [
+   {
+    "en": "Is there free <b>parking</b> here?",
+    "ko": "여기 무료 주차 돼요?"
+   }
+  ],
+  "note": "주차장은 미국에선 parking lot, 영국에선 car park입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "participate",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "참여하다, 참가하다",
+  "meaning_en": "To take part in an activity or event.",
+  "examples": [
+   {
+    "en": "Everyone is encouraged to <b>participate</b> in the discussion.",
+    "ko": "모두 토론에 적극 참여해 주세요."
+   }
+  ],
+  "note": "participate in으로 씁니다. 회화에서는 take part in이나 join을 더 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "partner",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "애인, 배우자; 동업자",
+  "meaning_en": "The person you're in a relationship with; also a business partner.",
+  "examples": [
+   {
+    "en": "Are you bringing your <b>partner</b> to the wedding?",
+    "ko": "결혼식에 애인 데려와?"
+   }
+  ],
+  "note": "요즘 영어에서는 결혼 여부·성별 상관없이 애인이나 배우자를 partner라고 많이 부릅니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "part-time",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "아르바이트의, 시간제의",
+  "meaning_en": "Working only some of the usual hours.",
+  "examples": [
+   {
+    "en": "I have a <b>part-time</b> job at a café.",
+    "ko": "카페에서 아르바이트해."
+   }
+  ],
+  "note": "한국어 '아르바이트'는 독일어에서 온 말이라 영어로는 part-time job이라고 해야 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pass",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "건네다; 통과하다; 지나가다",
+  "meaning_en": "To hand something to someone; to succeed in a test; to go by.",
+  "examples": [
+   {
+    "en": "Could you <b>pass</b> the salt, please?",
+    "ko": "소금 좀 건네줄래?"
+   }
+  ],
+  "note": "I'll pass는 '난 됐어, 사양할게'라는 회화 표현. pass away는 '돌아가시다'의 완곡한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "passenger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "승객",
+  "meaning_en": "A person traveling in a vehicle who isn't driving.",
+  "examples": [
+   {
+    "en": "I fell asleep in the <b>passenger</b> seat.",
+    "ko": "조수석에서 잠들었어."
+   }
+  ],
+  "note": "조수석은 passenger seat. 미국 구어로 shotgun이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "password",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비밀번호",
+  "meaning_en": "A secret word or code used to get into an account.",
+  "examples": [
+   {
+    "en": "I forgot my <b>password</b> again.",
+    "ko": "비밀번호 또 까먹었어."
+   }
+  ],
+  "note": "와이파이 비번 물어볼 때 What's the Wi-Fi password?라고 하면 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pastry",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "페이스트리, 빵 과자",
+  "meaning_en": "A sweet baked food made with dough, like a croissant.",
+  "examples": [
+   {
+    "en": "This bakery has the best <b>pastries</b> in town.",
+    "ko": "이 빵집 페이스트리가 동네 최고야."
+   }
+  ],
+  "note": "케이크·크루아상 같은 '빵 과자류'를 통틀어 부르는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "patient",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "참을성 있는, 끈기 있는",
+  "meaning_en": "Able to wait calmly without getting angry.",
+  "examples": [
+   {
+    "en": "Thanks for being so <b>patient</b> with me.",
+    "ko": "나한테 이렇게 참을성 있게 대해 줘서 고마워."
+   }
+  ],
+  "note": "명사 patient는 '환자'. Be patient!는 '좀 참아!'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pause",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "잠깐 멈추다, 일시 정지하다",
+  "meaning_en": "To stop for a short time.",
+  "examples": [
+   {
+    "en": "Can you <b>pause</b> the movie? I need a snack.",
+    "ko": "영화 잠깐 멈춰 줄래? 간식 좀 가져올게."
+   }
+  ],
+  "note": "stop은 아예 멈추는 것, pause는 '잠깐 멈췄다 다시 이어 가는' 것이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "payday",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "월급날",
+  "meaning_en": "The day when you get paid.",
+  "examples": [
+   {
+    "en": "I can't wait for <b>payday</b>.",
+    "ko": "월급날만 기다리고 있어."
+   }
+  ],
+  "note": "월급 자체는 paycheck(미국) 또는 salary라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peaceful",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "평화로운, 고요한",
+  "meaning_en": "Calm and quiet.",
+  "examples": [
+   {
+    "en": "It's so <b>peaceful</b> out here in the countryside.",
+    "ko": "여기 시골은 정말 고요하다."
+   }
+  ],
+  "note": "명사 peace. Rest in peace(고이 잠드소서)는 RIP로 줄여 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peak",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "절정, 최고조",
+  "meaning_en": "The highest or busiest point.",
+  "examples": [
+   {
+    "en": "Avoid driving at <b>peak</b> hours.",
+    "ko": "출퇴근 시간에는 운전 피해."
+   }
+  ],
+  "note": "peak season(성수기), peak hours(혼잡 시간). 산의 '봉우리'라는 원래 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peel",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "껍질을 벗기다; (껍질이) 벗겨지다",
+  "meaning_en": "To remove the skin from fruit or vegetables.",
+  "examples": [
+   {
+    "en": "Could you <b>peel</b> the potatoes for me?",
+    "ko": "감자 껍질 좀 까 줄래?"
+   }
+  ],
+  "note": "햇볕에 타서 피부가 벗겨질 때도 My skin is peeling이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "penalty",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벌금, 벌칙; 페널티킥",
+  "meaning_en": "A punishment for breaking a rule.",
+  "examples": [
+   {
+    "en": "There's a <b>penalty</b> for late payment.",
+    "ko": "연체하면 벌금이 있어."
+   }
+  ],
+  "note": "축구 '페널티킥'도 penalty라고만 해도 통합니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "perfume",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "향수",
+  "meaning_en": "A liquid that you put on your body to smell nice.",
+  "examples": [
+   {
+    "en": "What <b>perfume</b> are you wearing? It smells amazing.",
+    "ko": "무슨 향수 뿌렸어? 냄새 진짜 좋다."
+   }
+  ],
+  "note": "향수는 '뿌리다'가 아니라 wear(착용하다)를 쓰는 게 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "period",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기간; 생리; 마침표",
+  "meaning_en": "A length of time; also a woman's monthly bleeding.",
+  "examples": [
+   {
+    "en": "I'm on my <b>period</b>, so I'm not feeling great.",
+    "ko": "생리 중이라 컨디션이 별로야."
+   }
+  ],
+  "note": "말 끝에 Period!를 붙이면 '끝, 더 말할 것도 없어'라는 강조 표현이 돼요. 영국에선 마침표를 full stop이라 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "permanent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "영구적인, 영원한",
+  "meaning_en": "Lasting forever or for a very long time.",
+  "examples": [
+   {
+    "en": "Is this a <b>permanent</b> job or just temporary?",
+    "ko": "이거 정규직이야, 아니면 임시직이야?"
+   }
+  ],
+  "note": "미용실 '파마'는 perm인데 permanent wave의 줄임말이에요. 반대는 temporary."
+ },
+ {
+  "level": "beginner",
+  "expression": "permission",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "허락, 허가",
+  "meaning_en": "The right to do something, given by someone in charge.",
+  "examples": [
+   {
+    "en": "You need your parents' <b>permission</b> to go on the trip.",
+    "ko": "그 여행에 가려면 부모님 허락이 필요해."
+   }
+  ],
+  "note": "ask for permission(허락을 구하다). 동사는 permit."
+ },
+ {
+  "level": "beginner",
+  "expression": "personal",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "개인적인, 사적인",
+  "meaning_en": "Relating to your private life.",
+  "examples": [
+   {
+    "en": "Can I ask you a <b>personal</b> question?",
+    "ko": "사적인 질문 하나 해도 돼?"
+   }
+  ],
+  "note": "Don't take it personally는 '개인적으로 받아들이지 마, 너 때문이 아니야'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "personality",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "성격, 개성",
+  "meaning_en": "The kind of person someone is.",
+  "examples": [
+   {
+    "en": "She has such a fun <b>personality</b>.",
+    "ko": "걔 성격 진짜 재밌어."
+   }
+  ],
+  "note": "character는 '도덕적 인격', personality는 '사람과 어울리는 성향'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "persuade",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "설득하다",
+  "meaning_en": "To make someone agree to do or believe something.",
+  "examples": [
+   {
+    "en": "I finally <b>persuaded</b> my dad to buy a new phone.",
+    "ko": "드디어 아빠를 설득해서 새 폰을 사게 했어."
+   }
+  ],
+  "note": "persuade someone to do 형태. convince는 '믿게 하다', persuade는 '행동하게 하다'에 더 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pharmacy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "약국",
+  "meaning_en": "A store where medicine is sold.",
+  "examples": [
+   {
+    "en": "Is the <b>pharmacy</b> still open?",
+    "ko": "약국 아직 열었어?"
+   }
+  ],
+  "note": "미국에선 drugstore, 영국에선 chemist라고도 해요. 약사는 pharmacist."
+ },
+ {
+  "level": "beginner",
+  "expression": "photographer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사진작가, 사진사",
+  "meaning_en": "A person who takes photos, often as a job.",
+  "examples": [
+   {
+    "en": "We hired a <b>photographer</b> for the wedding.",
+    "ko": "결혼식 사진사를 고용했어."
+   }
+  ],
+  "note": "강세가 두 번째 음절(to)에 있어서 '포토그래퍼'가 아니라 '퍼타-그러퍼'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pick",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "고르다; 따다",
+  "meaning_en": "To choose something; or to take a fruit or flower from a plant.",
+  "examples": [
+   {
+    "en": "<b>Pick</b> any card you like.",
+    "ko": "아무 카드나 마음에 드는 걸로 골라."
+   }
+  ],
+  "note": "pick up(데리러 가다, 줍다)처럼 구동사도 많아요. pick your nose는 '코를 파다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "picky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "까다로운, 편식하는",
+  "meaning_en": "Hard to please, especially about food.",
+  "examples": [
+   {
+    "en": "My son is a really <b>picky</b> eater.",
+    "ko": "우리 아들은 편식이 진짜 심해."
+   }
+  ],
+  "note": "picky eater는 '편식하는 사람'. 비슷한 말 fussy(영국)도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pile",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "더미, 산더미",
+  "meaning_en": "A lot of things on top of each other.",
+  "examples": [
+   {
+    "en": "There's a <b>pile</b> of laundry on my bed.",
+    "ko": "침대 위에 빨래가 산더미야."
+   }
+  ],
+  "note": "piles of work(일이 산더미)처럼 '많은 양'을 과장할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pillow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "베개",
+  "meaning_en": "A soft thing you rest your head on in bed.",
+  "examples": [
+   {
+    "en": "I can't sleep without my own <b>pillow</b>.",
+    "ko": "내 베개 없으면 잠을 못 자."
+   }
+  ],
+  "note": "pillow talk는 '연인끼리 잠자리에서 나누는 대화'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pimple",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여드름, 뾰루지",
+  "meaning_en": "A small red spot on the skin.",
+  "examples": [
+   {
+    "en": "I got a huge <b>pimple</b> right before my date.",
+    "ko": "데이트 직전에 커다란 뾰루지가 났어."
+   }
+  ],
+  "note": "zit(구어)도 많이 쓰고, 여드름 피부 상태 전체는 acne라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pinch",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꼬집다",
+  "meaning_en": "To press someone's skin tightly between your fingers.",
+  "examples": [
+   {
+    "en": "<b>Pinch</b> me, I think I'm dreaming.",
+    "ko": "나 좀 꼬집어 봐, 꿈인 것 같아."
+   }
+  ],
+  "note": "명사 a pinch of salt는 '소금 한 꼬집'. in a pinch는 '급할 때는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "pity",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "연민; 안타까운 일",
+  "meaning_en": "Sadness for someone else's trouble; or a shame.",
+  "examples": [
+   {
+    "en": "It's a <b>pity</b> you can't come to the party.",
+    "ko": "파티에 못 온다니 아쉽다."
+   }
+  ],
+  "note": "What a pity!는 '아쉽다!'. feel pity for보다 feel sorry for가 더 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plain",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "평범한, 무늬 없는, 꾸밈없는",
+  "meaning_en": "Simple, without decoration or extra things.",
+  "examples": [
+   {
+    "en": "I'll just have a <b>plain</b> bagel, please.",
+    "ko": "그냥 아무것도 안 들어간 베이글로 주세요."
+   }
+  ],
+  "note": "plain water는 '맹물', plain English는 '쉬운 영어'. 외모에 쓰면 '수수한, 별로인'이라는 뜻이니 조심하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plenty",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "충분함, 많음",
+  "meaning_en": "More than enough.",
+  "examples": [
+   {
+    "en": "Don't worry, we have <b>plenty</b> of time.",
+    "ko": "걱정 마, 시간 충분해."
+   }
+  ],
+  "note": "plenty of + 명사로 씁니다. a lot of보다 '넉넉하다'는 느낌이 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plug",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(플러그를) 꽂다",
+  "meaning_en": "To connect something to a power supply.",
+  "examples": [
+   {
+    "en": "Can you <b>plug</b> in my phone charger?",
+    "ko": "내 폰 충전기 좀 꽂아 줄래?"
+   }
+  ],
+  "note": "plug in으로 많이 씁니다. 명사 plug는 '플러그', 남을 '홍보하다'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plumber",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배관공",
+  "meaning_en": "A person whose job is to fix pipes and toilets.",
+  "examples": [
+   {
+    "en": "We need to call a <b>plumber</b>. The sink is leaking.",
+    "ko": "배관공 불러야겠어. 싱크대가 새."
+   }
+  ],
+  "note": "b는 묵음이라 '플러머'로 발음해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "polite",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "예의 바른, 공손한",
+  "meaning_en": "Having good manners.",
+  "examples": [
+   {
+    "en": "It's <b>polite</b> to say thank you.",
+    "ko": "고맙다고 말하는 게 예의야."
+   }
+  ],
+  "note": "반대는 rude 또는 impolite. 형식적인 '예의상 하는' 말은 just being polite라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pollution",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "오염, 공해",
+  "meaning_en": "Damage to air, water, or land from harmful things.",
+  "examples": [
+   {
+    "en": "Air <b>pollution</b> is really bad today.",
+    "ko": "오늘 미세먼지 진짜 심하다."
+   }
+  ],
+  "note": "'미세먼지'는 fine dust라고도 하지만 일상에선 air pollution이 더 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "poop",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "똥",
+  "meaning_en": "A casual, childish word for solid waste from the body.",
+  "examples": [
+   {
+    "en": "Watch out, there's dog <b>poop</b> on the sidewalk.",
+    "ko": "조심해, 인도에 개똥 있어."
+   }
+  ],
+  "note": "아이들도 쓰는 귀여운 말이에요. 동사로 poop(똥 싸다)도 돼요. pooped는 '녹초가 된'."
+ },
+ {
+  "level": "beginner",
+  "expression": "popular",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "인기 있는",
+  "meaning_en": "Liked by many people.",
+  "examples": [
+   {
+    "en": "This restaurant is really <b>popular</b> with locals.",
+    "ko": "이 식당은 동네 사람들한테 진짜 인기 많아."
+   }
+  ],
+  "note": "popular with/among + 사람. 명사 popularity(인기)."
+ },
+ {
+  "level": "beginner",
+  "expression": "portion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(음식의) 1인분, 양",
+  "meaning_en": "An amount of food for one person.",
+  "examples": [
+   {
+    "en": "The <b>portions</b> here are huge.",
+    "ko": "여기 양이 엄청 많아."
+   }
+  ],
+  "note": "식당 양을 말할 때 자주 씁니다. 비슷한 말 serving."
+ }
+]

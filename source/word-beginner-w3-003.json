@@ -1,0 +1,764 @@
+[
+ {
+  "level": "beginner",
+  "expression": "defend",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "방어하다, 편들다, 변호하다",
+  "meaning_en": "To protect someone or something from attack or criticism.",
+  "examples": [
+   {
+    "en": "Why are you always <b>defending</b> him?",
+    "ko": "넌 왜 맨날 걔 편만 들어?"
+   }
+  ],
+  "note": "누가 욕먹을 때 '편들어 주다'라는 뜻으로 회화에서 자주 써요. 명사는 defense."
+ },
+ {
+  "level": "beginner",
+  "expression": "desire",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "욕구, 갈망",
+  "meaning_en": "A strong feeling of wanting something.",
+  "examples": [
+   {
+    "en": "I have no <b>desire</b> to go back to that place.",
+    "ko": "거기 다시 갈 생각은 전혀 없어."
+   }
+  ],
+  "note": "want보다 무겁고 격식 있는 말. have no desire to ~(~할 생각이 전혀 없다)로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "detective",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "형사, 탐정",
+  "meaning_en": "A person whose job is to find out who committed a crime.",
+  "examples": [
+   {
+    "en": "The <b>detective</b> asked me where I was that night.",
+    "ko": "형사가 그날 밤 내가 어디 있었는지 물었어."
+   }
+  ],
+  "note": "추리물·범죄 드라마 단골. 직함처럼 Detective Kim(김 형사)이라고 불러요."
+ },
+ {
+  "level": "beginner",
+  "expression": "diaper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기저귀",
+  "meaning_en": "Cloth or paper worn by a baby to catch waste.",
+  "examples": [
+   {
+    "en": "It's your turn to change the baby's <b>diaper</b>.",
+    "ko": "이번엔 네가 애 기저귀 갈 차례야."
+   }
+  ],
+  "note": "미국식. 영국에선 nappy. change a diaper(기저귀를 갈다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "dishwasher",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "식기세척기",
+  "meaning_en": "A machine that washes dishes.",
+  "examples": [
+   {
+    "en": "Can you empty the <b>dishwasher</b>?",
+    "ko": "식기세척기 좀 비워 줄래?"
+   }
+  ],
+  "note": "load/unload the dishwasher(식세기에 넣다/빼다)가 집안일 대화 단골. 설거지하는 사람도 dishwasher."
+ },
+ {
+  "level": "beginner",
+  "expression": "distant",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "먼, 거리감 있는",
+  "meaning_en": "Far away; not friendly or close.",
+  "examples": [
+   {
+    "en": "He's been kind of <b>distant</b> lately. Is something wrong?",
+    "ko": "걔 요즘 좀 거리감 있게 굴던데. 무슨 일 있나?"
+   }
+  ],
+  "note": "사람에게 쓰면 '데면데면한, 마음이 먼'이라는 뜻이에요. distant relative(먼 친척)."
+ },
+ {
+  "level": "beginner",
+  "expression": "district",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지구, 구역",
+  "meaning_en": "An area of a city or country.",
+  "examples": [
+   {
+    "en": "We live in a quiet residential <b>district</b>.",
+    "ko": "우리는 조용한 주택가에 살아."
+   }
+  ],
+  "note": "school district(학군), business district(상업 지구)처럼 써요. 한국의 '구'도 district."
+ },
+ {
+  "level": "beginner",
+  "expression": "document",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "문서, 서류",
+  "meaning_en": "A piece of writing or a computer file with information.",
+  "examples": [
+   {
+    "en": "Please sign this <b>document</b> and send it back.",
+    "ko": "이 서류에 서명해서 다시 보내 주세요."
+   }
+  ],
+  "note": "동사로는 '기록하다'. Please bring your documents(서류 지참하세요)."
+ },
+ {
+  "level": "beginner",
+  "expression": "domestic",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "국내의, 가정의",
+  "meaning_en": "Inside one country; related to the home.",
+  "examples": [
+   {
+    "en": "Our <b>domestic</b> flight leaves from Terminal 2.",
+    "ko": "우리 국내선은 2터미널에서 출발해."
+   }
+  ],
+  "note": "domestic flight(국내선), domestic violence(가정 폭력). 반대는 international."
+ },
+ {
+  "level": "beginner",
+  "expression": "drama",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "드라마, 갈등·소동",
+  "meaning_en": "A play or TV show; exciting or unnecessary conflict.",
+  "examples": [
+   {
+    "en": "There's always so much <b>drama</b> in that friend group.",
+    "ko": "그 친구 무리는 맨날 시끄러운 일이 끊이질 않아."
+   }
+  ],
+  "note": "회화에선 '쓸데없는 감정 싸움, 소동'이라는 뜻으로 많이 써요. I don't want any drama = 골치 아픈 일 만들기 싫어."
+ },
+ {
+  "level": "beginner",
+  "expression": "dramatic",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "극적인, 오버하는",
+  "meaning_en": "Sudden and impressive; acting too emotional.",
+  "examples": [
+   {
+    "en": "It's just a paper cut. Don't be so <b>dramatic</b>.",
+    "ko": "종이에 좀 베인 거잖아. 오버하지 마."
+   },
+   {
+    "en": "There's been a <b>dramatic</b> rise in prices.",
+    "ko": "물가가 급격히 올랐어."
+   }
+  ],
+  "note": "Don't be so dramatic(오버하지 마)처럼 사람의 과한 반응을 지적할 때 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dreadful",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "끔찍한, 지독한",
+  "meaning_en": "Very bad or unpleasant.",
+  "examples": [
+   {
+    "en": "The weather was <b>dreadful</b> the whole trip.",
+    "ko": "여행 내내 날씨가 최악이었어."
+   }
+  ],
+  "note": "terrible과 비슷한데 약간 영국식·격식 있는 느낌. 날씨나 음식 불평에 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drill",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "훈련, 드릴",
+  "meaning_en": "A practice of what to do in an emergency; a tool for making holes.",
+  "examples": [
+   {
+    "en": "We had a fire <b>drill</b> at school today.",
+    "ko": "오늘 학교에서 소방 훈련을 했어."
+   }
+  ],
+  "note": "fire drill(소방 훈련). You know the drill은 '어떻게 하는지 알지?'라는 회화 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "driveway",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(집 앞) 진입로, 차고 앞 공간",
+  "meaning_en": "A short private road leading from the street to a house.",
+  "examples": [
+   {
+    "en": "You can park in our <b>driveway</b>.",
+    "ko": "우리 집 앞 진입로에 차 대도 돼."
+   }
+  ],
+  "note": "미국 주택 앞 차 세우는 공간. Park in the driveway(진입로에 대)."
+ },
+ {
+  "level": "beginner",
+  "expression": "dumpster",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대형 쓰레기 수거함",
+  "meaning_en": "A large metal container for trash.",
+  "examples": [
+   {
+    "en": "Someone threw a perfectly good couch in the <b>dumpster</b>.",
+    "ko": "누가 멀쩡한 소파를 쓰레기 수거함에 버렸어."
+   }
+  ],
+  "note": "미국 영화에서 골목에 있는 큰 쓰레기통. dumpster fire는 '완전 엉망진창'이라는 구어 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "dumpling",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "만두",
+  "meaning_en": "A small piece of dough, often filled with meat or vegetables.",
+  "examples": [
+   {
+    "en": "My mom makes the best <b>dumplings</b>.",
+    "ko": "우리 엄마 만두가 세상에서 제일 맛있어."
+   }
+  ],
+  "note": "한국 만두를 영어로 소개할 때 dumpling이 가장 무난해요. 그냥 mandu라고 하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "deck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(카드) 한 벌, 데크, 갑판",
+  "meaning_en": "A set of playing cards; a wooden floor outside a house; the floor of a ship.",
+  "examples": [
+   {
+    "en": "We had breakfast out on the <b>deck</b>.",
+    "ko": "데크에 나가서 아침을 먹었어."
+   }
+  ],
+  "note": "deck of cards(카드 한 벌). 집 뒤 나무 테라스도 deck이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dash",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "급히 가다, 서두르다",
+  "meaning_en": "To go somewhere very quickly.",
+  "examples": [
+   {
+    "en": "Sorry, I have to <b>dash</b>. I'm late for work.",
+    "ko": "미안, 얼른 가야 해. 회사 늦었어."
+   }
+  ],
+  "note": "I have to dash(얼른 가 봐야 해)는 급히 떠날 때 쓰는 말. 명사로 '줄표(-)'도 dash."
+ },
+ {
+  "level": "beginner",
+  "expression": "date",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "사귀다, 데이트하다",
+  "meaning_en": "To have a romantic relationship with someone.",
+  "examples": [
+   {
+    "en": "How long have you two been <b>dating</b>?",
+    "ko": "너희 둘 사귄 지 얼마나 됐어?"
+   }
+  ],
+  "note": "be dating은 '사귀는 중'. 날짜라는 명사 뜻은 다 알지만 동사 뜻이 회화에서 정말 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "debate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "토론, 논쟁",
+  "meaning_en": "A discussion where people express different opinions.",
+  "examples": [
+   {
+    "en": "Whether pineapple belongs on pizza is still up for <b>debate</b>.",
+    "ko": "피자에 파인애플을 올리느냐는 아직도 논쟁거리야."
+   }
+  ],
+  "note": "presidential debate(대선 토론). up for debate는 '아직 논란의 여지가 있는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "defeat",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "이기다, 패배시키다",
+  "meaning_en": "To win against someone in a fight, game, or election.",
+  "examples": [
+   {
+    "en": "Korea <b>defeated</b> Japan 2–1 last night.",
+    "ko": "어젯밤 한국이 일본을 2대 1로 이겼다."
+   }
+  ],
+  "note": "명사로는 '패배': admit defeat(패배를 인정하다). beat보다 격식 있는 말."
+ },
+ {
+  "level": "beginner",
+  "expression": "depth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "깊이",
+  "meaning_en": "How deep something is.",
+  "examples": [
+   {
+    "en": "We need to discuss this in more <b>depth</b>.",
+    "ko": "이건 좀 더 깊이 있게 이야기해야 해."
+   }
+  ],
+  "note": "in depth(깊이 있게, 자세히). 형용사 deep의 명사형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dishonest",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "정직하지 못한",
+  "meaning_en": "Not telling the truth; likely to lie or cheat.",
+  "examples": [
+   {
+    "en": "It would be <b>dishonest</b> to pretend I like it.",
+    "ko": "좋아하는 척하면 거짓말하는 거지."
+   }
+  ],
+  "note": "liar보다 덜 직접적으로 '부정직하다'고 말할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "disrespect",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "무례, 무시",
+  "meaning_en": "A lack of respect.",
+  "examples": [
+   {
+    "en": "No <b>disrespect</b>, but I think you're wrong.",
+    "ko": "기분 나쁘게 듣진 말고, 네가 틀린 것 같아."
+   }
+  ],
+  "note": "No disrespect, but…(기분 나쁘게 듣진 말고…)는 반대 의견 앞에 붙이는 말. 동사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "distract",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "주의를 흐트러뜨리다, 딴 데 신경 쓰게 하다",
+  "meaning_en": "To take someone's attention away from what they are doing.",
+  "examples": [
+   {
+    "en": "Don't <b>distract</b> me while I'm driving.",
+    "ko": "운전할 때 정신 사납게 하지 마."
+   },
+   {
+    "en": "I got <b>distracted</b> and burned the toast.",
+    "ko": "딴생각하다가 토스트를 태웠어."
+   }
+  ],
+  "note": "get distracted(딴 데 정신 팔리다). 명사 distraction(방해 요소)."
+ },
+ {
+  "level": "beginner",
+  "expression": "doable",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "할 만한, 할 수 있는",
+  "meaning_en": "Possible to do.",
+  "examples": [
+   {
+    "en": "Finishing by Friday is tight, but it's <b>doable</b>.",
+    "ko": "금요일까지 끝내는 건 빠듯하지만 할 만해."
+   }
+  ],
+  "note": "It's doable(해 볼 만해)처럼 구어에서 아주 자주 써요. 약간 빡빡하지만 가능하다는 뉘앙스."
+ },
+ {
+  "level": "beginner",
+  "expression": "dose",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "(약의) 1회 복용량",
+  "meaning_en": "An amount of medicine taken at one time.",
+  "examples": [
+   {
+    "en": "Don't take more than one <b>dose</b> every six hours.",
+    "ko": "6시간에 한 번 이상 복용하지 마세요."
+   }
+  ],
+  "note": "a dose of reality(현실을 깨닫게 하는 경험)처럼 비유로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drizzle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이슬비, 가랑비",
+  "meaning_en": "Light rain with very small drops.",
+  "examples": [
+   {
+    "en": "It's just a <b>drizzle</b>. You don't need an umbrella.",
+    "ko": "그냥 가랑비야. 우산 필요 없어."
+   }
+  ],
+  "note": "동사로 It's drizzling(이슬비 와). 요리에선 '소스를 살짝 뿌리다'도 drizzle."
+ },
+ {
+  "level": "beginner",
+  "expression": "drought",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가뭄",
+  "meaning_en": "A long time with little or no rain.",
+  "examples": [
+   {
+    "en": "The <b>drought</b> has hurt farmers across the region.",
+    "ko": "가뭄 때문에 그 지역 농민들이 큰 피해를 입었다."
+   }
+  ],
+  "note": "발음은 '드라웃'. 비유로 '~ 부족'을 뜻하기도 해요: a goal drought(골 가뭄)."
+ },
+ {
+  "level": "beginner",
+  "expression": "durable",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "튼튼한, 오래가는",
+  "meaning_en": "Able to last a long time without breaking.",
+  "examples": [
+   {
+    "en": "These boots are expensive but really <b>durable</b>.",
+    "ko": "이 부츠 비싸지만 진짜 튼튼해."
+   }
+  ],
+  "note": "제품 리뷰에서 자주 보는 말. 명사 durability(내구성)."
+ },
+ {
+  "level": "beginner",
+  "expression": "dusty",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "먼지투성이의",
+  "meaning_en": "Covered with dust.",
+  "examples": [
+   {
+    "en": "I found my old guitar in the <b>dusty</b> attic.",
+    "ko": "먼지 쌓인 다락방에서 옛날 기타를 찾았어."
+   }
+  ],
+  "note": "오래 안 쓴 물건, 시골길 등에 써요. dust(먼지)의 형용사형."
+ },
+ {
+  "level": "beginner",
+  "expression": "dense",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "빽빽한, 짙은, 둔한",
+  "meaning_en": "Packed closely together; thick; slow to understand.",
+  "examples": [
+   {
+    "en": "The fog was so <b>dense</b> we couldn't see the road.",
+    "ko": "안개가 너무 짙어서 길이 안 보였어."
+   },
+   {
+    "en": "Am I being <b>dense</b>? I still don't get it.",
+    "ko": "내가 둔한 건가? 아직도 이해가 안 돼."
+   }
+  ],
+  "note": "dense fog(짙은 안개). 사람에게 쓰면 '눈치 없고 둔한'이라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "deodorant",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "데오드란트, 땀 냄새 제거제",
+  "meaning_en": "A product you put under your arms to stop bad smells.",
+  "examples": [
+   {
+    "en": "I forgot to put on <b>deodorant</b> this morning.",
+    "ko": "오늘 아침에 데오드란트 바르는 걸 깜빡했어."
+   }
+  ],
+  "note": "미국에선 매일 바르는 사람이 많아요. 땀 자체를 막는 건 antiperspirant."
+ },
+ {
+  "level": "beginner",
+  "expression": "detergent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세제",
+  "meaning_en": "A liquid or powder used for washing clothes or dishes.",
+  "examples": [
+   {
+    "en": "We're out of laundry <b>detergent</b>.",
+    "ko": "세탁 세제 다 떨어졌어."
+   }
+  ],
+  "note": "laundry detergent(세탁 세제), dish detergent(주방 세제)."
+ },
+ {
+  "level": "beginner",
+  "expression": "decaf",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "디카페인 커피",
+  "meaning_en": "Coffee with the caffeine removed.",
+  "examples": [
+   {
+    "en": "I'll have a <b>decaf</b> latte, please.",
+    "ko": "디카페인 라떼 한 잔 주세요."
+   }
+  ],
+  "note": "decaffeinated의 줄임말. 카페에서 Can I get that decaf?(디카페인으로 주세요)라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "deli",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "델리, 조리 식품 판매점",
+  "meaning_en": "A shop or counter selling sandwiches, meats, and cheeses.",
+  "examples": [
+   {
+    "en": "Let's grab sandwiches from the <b>deli</b> on the corner.",
+    "ko": "모퉁이 델리에서 샌드위치 사 먹자."
+   }
+  ],
+  "note": "delicatessen의 줄임말. 미국 동네 샌드위치 가게를 흔히 deli라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "diploma",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "졸업장, 수료증",
+  "meaning_en": "A document showing you finished a course of study.",
+  "examples": [
+   {
+    "en": "He finally got his high school <b>diploma</b> at thirty.",
+    "ko": "그는 서른 살에 드디어 고등학교 졸업장을 받았어."
+   }
+  ],
+  "note": "high school diploma(고등학교 졸업장). 대학 학위는 보통 degree."
+ },
+ {
+  "level": "beginner",
+  "expression": "disinfect",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "소독하다",
+  "meaning_en": "To clean something with chemicals to kill germs.",
+  "examples": [
+   {
+    "en": "Make sure you <b>disinfect</b> the cut.",
+    "ko": "상처 꼭 소독해."
+   }
+  ],
+  "note": "명사는 disinfectant(소독제). 팬데믹 이후 자주 쓰는 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "disposable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "일회용의",
+  "meaning_en": "Made to be thrown away after use.",
+  "examples": [
+   {
+    "en": "We're trying to use fewer <b>disposable</b> cups.",
+    "ko": "일회용 컵을 덜 쓰려고 노력 중이야."
+   }
+  ],
+  "note": "disposable cups(일회용 컵). disposable income은 '가처분 소득'."
+ },
+ {
+  "level": "beginner",
+  "expression": "doze",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꾸벅꾸벅 졸다, 깜빡 잠들다",
+  "meaning_en": "To sleep lightly for a short time.",
+  "examples": [
+   {
+    "en": "I <b>dozed</b> off during the movie.",
+    "ko": "영화 보다가 깜빡 잠들었어."
+   }
+  ],
+  "note": "doze off(깜빡 잠들다)로 가장 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "downside",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단점, 안 좋은 점",
+  "meaning_en": "The negative part of something.",
+  "examples": [
+   {
+    "en": "The only <b>downside</b> is the long commute.",
+    "ko": "유일한 단점은 출퇴근이 길다는 거야."
+   }
+  ],
+  "note": "The downside is ~(단점은 ~야)로 장단점 이야기할 때 딱. 반대는 upside."
+ },
+ {
+  "level": "beginner",
+  "expression": "drawback",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "결점, 문제점",
+  "meaning_en": "A disadvantage or problem.",
+  "examples": [
+   {
+    "en": "The main <b>drawback</b> of this plan is the cost.",
+    "ko": "이 계획의 가장 큰 문제점은 비용이야."
+   }
+  ],
+  "note": "downside와 거의 같은 뜻인데 약간 더 격식 있는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dropout",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "중퇴자",
+  "meaning_en": "A person who leaves school before finishing.",
+  "examples": [
+   {
+    "en": "He's a college <b>dropout</b> who started his own company.",
+    "ko": "그는 대학을 중퇴하고 회사를 차린 사람이야."
+   }
+  ],
+  "note": "college dropout(대학 중퇴자). 동사구는 drop out of school."
+ },
+ {
+  "level": "beginner",
+  "expression": "dandruff",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "비듬",
+  "meaning_en": "Small white flakes of dead skin from the scalp.",
+  "examples": [
+   {
+    "en": "This shampoo is good for <b>dandruff</b>.",
+    "ko": "이 샴푸 비듬에 좋아."
+   }
+  ],
+  "note": "anti-dandruff shampoo(비듬 샴푸)로 자주 봐요."
+ },
+ {
+  "level": "beginner",
+  "expression": "daring",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "대담한, 과감한",
+  "meaning_en": "Brave and willing to take risks.",
+  "examples": [
+   {
+    "en": "That's a pretty <b>daring</b> outfit for a job interview.",
+    "ko": "면접에 입고 가기엔 꽤 과감한 옷인데."
+   }
+  ],
+  "note": "패션이나 디자인이 '과감하다'고 할 때도 써요. dare의 형용사형."
+ },
+ {
+  "level": "beginner",
+  "expression": "discomfort",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "불편함, 통증",
+  "meaning_en": "A feeling of being uncomfortable or in slight pain.",
+  "examples": [
+   {
+    "en": "You might feel some <b>discomfort</b> after the shot.",
+    "ko": "주사 맞고 나서 좀 불편할 수 있어요."
+   }
+  ],
+  "note": "병원에서 '약간 불편하실 거예요'를 You may feel some discomfort라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "digit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(숫자) 자릿수, 숫자 하나",
+  "meaning_en": "Any of the numbers 0 to 9.",
+  "examples": [
+   {
+    "en": "Enter the six-<b>digit</b> code we sent you.",
+    "ko": "보내 드린 여섯 자리 코드를 입력하세요."
+   }
+  ],
+  "note": "four-digit PIN(네 자리 비밀번호), double digits(두 자릿수)."
+ },
+ {
+  "level": "beginner",
+  "expression": "dent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "찌그러진 곳, 움푹 팬 곳",
+  "meaning_en": "A small hollow in a surface made by hitting it.",
+  "examples": [
+   {
+    "en": "Someone left a <b>dent</b> in my car door.",
+    "ko": "누가 내 차 문을 찌그러뜨려 놨어."
+   }
+  ],
+  "note": "차 문콕 자국이 dent. make a dent in은 '조금이나마 줄이다'라는 비유."
+ },
+ {
+  "level": "beginner",
+  "expression": "downpour",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폭우, 억수 같은 비",
+  "meaning_en": "A sudden very heavy rain.",
+  "examples": [
+   {
+    "en": "We got caught in a <b>downpour</b> on the way home.",
+    "ko": "집에 오는 길에 폭우를 만났어."
+   }
+  ],
+  "note": "We got caught in a downpour(소나기를 쫄딱 맞았어)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "disapprove",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "못마땅해하다, 반대하다",
+  "meaning_en": "To think that someone or something is bad or wrong.",
+  "examples": [
+   {
+    "en": "My parents <b>disapprove</b> of my boyfriend.",
+    "ko": "우리 부모님은 내 남자친구를 못마땅해하셔."
+   }
+  ],
+  "note": "disapprove of ~ 형태로 써요. 부모님이 연애를 반대할 때 자주 나와요."
+ }
+]

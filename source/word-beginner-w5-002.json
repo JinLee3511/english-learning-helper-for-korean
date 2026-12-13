@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "inspect",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "점검하다, 꼼꼼히 살피다",
+  "meaning_en": "To look at something carefully to check it.",
+  "examples": [
+   {
+    "en": "They <b>inspect</b> the elevators every month.",
+    "ko": "엘리베이터는 매달 점검해요."
+   }
+  ],
+  "note": "명사 inspection, 사람은 inspector(검사관, 형사)."
+ },
+ {
+  "level": "beginner",
+  "expression": "initial",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "처음의, 초기의",
+  "meaning_en": "Happening at the beginning.",
+  "examples": [
+   {
+    "en": "My <b>initial</b> reaction was panic, honestly.",
+    "ko": "솔직히 처음엔 패닉이었어."
+   }
+  ],
+  "note": "명사로는 '이니셜(이름 첫 글자)'. 부사 initially(처음에는)도 자주 씀."
+ },
+ {
+  "level": "beginner",
+  "expression": "jealous",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "질투하는, 부러워하는",
+  "meaning_en": "Unhappy because someone has something you want, or worried about losing someone's love.",
+  "examples": [
+   {
+    "en": "I'm so <b>jealous</b> — I wish I could go to Hawaii too.",
+    "ko": "완전 부럽다. 나도 하와이 가고 싶어."
+   }
+  ],
+  "note": "친구 자랑에 \"I'm so jealous!\"는 가볍게 '부럽다~'라는 뜻이에요. 연인 사이에선 진짜 '질투'. 명사 jealousy."
+ },
+ {
+  "level": "beginner",
+  "expression": "jerk",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "재수 없는 놈, 못된 사람",
+  "meaning_en": "A rude, mean or selfish person.",
+  "examples": [
+   {
+    "en": "Sorry I was such a <b>jerk</b> yesterday.",
+    "ko": "어제 내가 너무 못되게 굴었지, 미안해."
+   }
+  ],
+  "note": "가벼운 욕에 가까운 말이지만 TV에서도 흔히 나와요. 동사 jerk는 '홱 잡아당기다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "jog",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "조깅하다, 천천히 달리다",
+  "meaning_en": "To run slowly and steadily for exercise.",
+  "examples": [
+   {
+    "en": "I try to <b>jog</b> around the park every morning.",
+    "ko": "매일 아침 공원 한 바퀴 뛰려고 해."
+   }
+  ],
+  "note": "jog someone's memory는 '기억을 되살려 주다'라는 관용 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "judge",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "판단하다, (함부로) 평가하다",
+  "meaning_en": "To form an opinion about someone, often unfairly.",
+  "examples": [
+   {
+    "en": "Don't <b>judge</b> me, but I ate the whole pizza.",
+    "ko": "흉보지 마, 나 피자 한 판 다 먹었어."
+   }
+  ],
+  "note": "\"Don't judge me\"는 민망한 고백 앞에 붙이는 단골 멘트. 형용사 judgmental은 '남을 쉽게 평가하는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "juicy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "즙이 많은; (이야기가) 흥미진진한",
+  "meaning_en": "Full of juice; or interesting because it's shocking or private.",
+  "examples": [
+   {
+    "en": "Ooh, tell me everything. This sounds <b>juicy</b>.",
+    "ko": "오, 다 말해 봐. 뭔가 꿀잼 썰 같은데."
+   }
+  ],
+  "note": "고기·과일엔 '육즙/과즙 가득한', 소문엔 '자극적이고 재밌는'(juicy gossip) 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "junk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잡동사니, 쓰레기",
+  "meaning_en": "Old or useless things.",
+  "examples": [
+   {
+    "en": "The garage is full of <b>junk</b> we never use.",
+    "ko": "차고에 안 쓰는 잡동사니가 가득해."
+   }
+  ],
+  "note": "junk food(정크 푸드), junk mail(스팸 우편)처럼 '쓸모없는 것' 앞에 붙어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "jam",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(기계가) 걸리다, 꽉 끼다",
+  "meaning_en": "To get stuck and stop working, or to push something tightly into a space.",
+  "examples": [
+   {
+    "en": "The printer <b>jammed</b> again right before the meeting.",
+    "ko": "회의 직전에 프린터에 또 종이가 걸렸어."
+   }
+  ],
+  "note": "명사로는 '잼', '교통 체증(traffic jam)'. 슬랭 This song is my jam은 '최애곡'."
+ },
+ {
+  "level": "beginner",
+  "expression": "jar",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "병, 단지",
+  "meaning_en": "A glass container with a wide opening and a lid.",
+  "examples": [
+   {
+    "en": "Can you open this <b>jar</b>? The lid's stuck.",
+    "ko": "이 병 좀 열어 줄래? 뚜껑이 안 열려."
+   }
+  ],
+  "note": "bottle은 목이 좁은 병, jar는 잼·피클처럼 입구가 넓은 병이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "journal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "일기; 학술지",
+  "meaning_en": "A diary where you write your thoughts; or a serious magazine.",
+  "examples": [
+   {
+    "en": "I started keeping a <b>journal</b> to deal with stress.",
+    "ko": "스트레스 해소하려고 일기 쓰기 시작했어."
+   }
+  ],
+  "note": "diary보다 생각·감정을 적는 기록 느낌. 동사 journal(일기를 쓰다)도 요즘 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "jumpy",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "신경이 곤두선, 잘 놀라는",
+  "meaning_en": "Nervous and easily frightened.",
+  "examples": [
+   {
+    "en": "I've been <b>jumpy</b> ever since I watched that horror movie.",
+    "ko": "그 공포 영화 본 뒤로 계속 깜짝깜짝 놀라."
+   }
+  ],
+  "note": "비슷한 말 on edge, jittery. 커피 많이 마셔서 초조할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kid",
+  "type": "단어 · 동사",
+  "context": "대화",
+  "meaning_ko": "농담하다, 놀리다",
+  "meaning_en": "To joke or tease someone.",
+  "examples": [
+   {
+    "en": "Relax, I'm just <b>kidding</b>!",
+    "ko": "진정해, 그냥 농담이야!"
+   }
+  ],
+  "note": "\"Are you kidding me?\"는 '장난해? 말이 돼?', \"No kidding\"은 '그러게 말이야/진짜?'. 명사 kid(아이)와 같은 철자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kindly",
+  "type": "단어 · 부사",
+  "context": "직장",
+  "meaning_ko": "친절하게; 부디 (~해 주세요)",
+  "meaning_en": "In a kind way; or used to make a polite or firm request.",
+  "examples": [
+   {
+    "en": "Would you <b>kindly</b> lower your voice?",
+    "ko": "목소리 좀 낮춰 주시겠어요?"
+   }
+  ],
+  "note": "요청할 때 kindly는 공손해 보이지만 말투에 따라 '좀 해 주시죠'라는 짜증이 담길 수도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "knock",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "두드리다, 노크하다",
+  "meaning_en": "To hit a door to get attention; or to hit something.",
+  "examples": [
+   {
+    "en": "Please <b>knock</b> before you come in.",
+    "ko": "들어오기 전에 노크해 줘."
+   }
+  ],
+  "note": "knock it off는 '그만해', knock on wood는 '부정 타지 않게'라는 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "knot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "매듭",
+  "meaning_en": "A tie made by twisting string or rope together.",
+  "examples": [
+   {
+    "en": "My headphone cord is always in a <b>knot</b>.",
+    "ko": "이어폰 줄은 맨날 엉켜 있어."
+   }
+  ],
+  "note": "tie the knot은 '결혼하다'. 긴장해서 속이 뭉칠 땐 'my stomach is in knots'."
+ },
+ {
+  "level": "beginner",
+  "expression": "knob",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손잡이, 조절 버튼",
+  "meaning_en": "A round handle on a door or a round control on a machine.",
+  "examples": [
+   {
+    "en": "The door <b>knob</b> came off in my hand.",
+    "ko": "문손잡이가 손에 쥔 채로 빠졌어."
+   }
+  ],
+  "note": "doorknob을 한 단어로도 써요. 오븐·라디오의 둥근 다이얼도 knob."
+ },
+ {
+  "level": "beginner",
+  "expression": "kettle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주전자",
+  "meaning_en": "A container for boiling water.",
+  "examples": [
+   {
+    "en": "I'll put the <b>kettle</b> on — tea or coffee?",
+    "ko": "물 올릴게. 차 마실래, 커피 마실래?"
+   }
+  ],
+  "note": "put the kettle on은 '차 마시려고 물 끓이다'라는 영국식 단골 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kneel",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "무릎을 꿇다",
+  "meaning_en": "To go down onto your knees.",
+  "examples": [
+   {
+    "en": "He <b>knelt</b> down and pulled out a ring.",
+    "ko": "그가 무릎을 꿇고 반지를 꺼냈어."
+   }
+  ],
+  "note": "과거형은 knelt 또는 kneeled. 기도·청혼 장면에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "knit",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "뜨개질하다",
+  "meaning_en": "To make clothes from yarn using two long needles.",
+  "examples": [
+   {
+    "en": "My grandma <b>knitted</b> this scarf for me.",
+    "ko": "할머니가 이 목도리 떠 주셨어."
+   }
+  ],
+  "note": "형용사 tight-knit은 '끈끈한, 똘똘 뭉친'(a tight-knit family)."
+ },
+ {
+  "level": "beginner",
+  "expression": "kit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도구 세트, 용품 상자",
+  "meaning_en": "A set of tools or things for a particular purpose.",
+  "examples": [
+   {
+    "en": "Where's the first-aid <b>kit</b>?",
+    "ko": "구급상자 어디 있어?"
+   }
+  ],
+  "note": "first-aid kit, sewing kit(반짇고리)처럼 써요. 축구 유니폼도 영국에선 kit."
+ },
+ {
+  "level": "beginner",
+  "expression": "kidnap",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "납치하다",
+  "meaning_en": "To take someone away illegally by force.",
+  "examples": [
+   {
+    "en": "The movie is about a girl who gets <b>kidnapped</b> in Paris.",
+    "ko": "그 영화는 파리에서 납치당한 여자아이 이야기야."
+   }
+  ],
+  "note": "장난으로 \"I'm kidnapping you for lunch\"(점심 먹으러 너 데려간다)라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "label",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라벨, 상표; 꼬리표",
+  "meaning_en": "A piece of paper with information on a product; or a word used to describe someone.",
+  "examples": [
+   {
+    "en": "Check the <b>label</b> before you put it in the dryer.",
+    "ko": "건조기에 넣기 전에 라벨 확인해."
+   }
+  ],
+  "note": "동사 label은 '딱지를 붙이다'. 사람을 고정관념으로 규정할 때도 써요(I don't like labels)."
+ },
+ {
+  "level": "beginner",
+  "expression": "lack",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부족, 결핍",
+  "meaning_en": "The state of not having enough of something.",
+  "examples": [
+   {
+    "en": "I'm cranky from <b>lack</b> of sleep.",
+    "ko": "잠이 부족해서 예민해."
+   }
+  ],
+  "note": "동사로도 써서 He lacks confidence(자신감이 부족해). lack 뒤에 of를 붙이지 않는 게 포인트."
+ },
+ {
+  "level": "beginner",
+  "expression": "landlord",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집주인, 건물주",
+  "meaning_en": "A person who rents a house or room to someone.",
+  "examples": [
+   {
+    "en": "I texted my <b>landlord</b> about the broken heater.",
+    "ko": "난방기 고장 난 거 집주인한테 문자 보냈어."
+   }
+  ],
+  "note": "여성형은 landlady. 세입자는 tenant."
+ },
+ {
+  "level": "beginner",
+  "expression": "laundry",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "빨래, 세탁물",
+  "meaning_en": "Clothes that need to be washed or have been washed.",
+  "examples": [
+   {
+    "en": "I have a mountain of <b>laundry</b> to do.",
+    "ko": "빨래가 산더미야."
+   }
+  ],
+  "note": "do the laundry(빨래하다)가 정석. 셀프 빨래방은 laundromat."
+ },
+ {
+  "level": "beginner",
+  "expression": "layover",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경유, 환승 대기",
+  "meaning_en": "A short stop between flights.",
+  "examples": [
+   {
+    "en": "We have a five-hour <b>layover</b> in Tokyo.",
+    "ko": "도쿄에서 5시간 경유 대기가 있어."
+   }
+  ],
+  "note": "영국에선 stopover도 자주 써요. 24시간 넘게 머물면 보통 stopover."
+ },
+ {
+  "level": "beginner",
+  "expression": "leak",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "새다; (정보를) 유출하다",
+  "meaning_en": "To let liquid or gas escape through a hole; or to give secret information.",
+  "examples": [
+   {
+    "en": "The roof is <b>leaking</b> again.",
+    "ko": "지붕이 또 새."
+   }
+  ],
+  "note": "명사도 leak. 뉴스에선 '기밀 유출'(leaked documents)로 아주 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lean",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "기대다; 기울다",
+  "meaning_en": "To rest against something or bend your body in a direction.",
+  "examples": [
+   {
+    "en": "Don't <b>lean</b> on the door — it opens.",
+    "ko": "문에 기대지 마, 열려."
+   }
+  ],
+  "note": "형용사 lean은 '마른, 기름기 없는'(lean meat). lean on someone은 '~에게 의지하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lease",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "임대차 계약",
+  "meaning_en": "A legal agreement to rent a house, car, etc.",
+  "examples": [
+   {
+    "en": "My <b>lease</b> is up in March.",
+    "ko": "내 임대 계약 3월에 끝나."
+   }
+  ],
+  "note": "sign a lease(임대 계약하다), break a lease(중도 해지하다). 동사로 '임대하다'도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "leash",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(개) 목줄",
+  "meaning_en": "A strap used to hold and control a dog.",
+  "examples": [
+   {
+    "en": "Dogs must be on a <b>leash</b> in the park.",
+    "ko": "공원에선 개에게 목줄을 채워야 합니다."
+   }
+  ],
+  "note": "keep someone on a short leash는 '~을 단단히 통제하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lecture",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "잔소리하다, 훈계하다",
+  "meaning_en": "To talk to someone seriously about their behavior.",
+  "examples": [
+   {
+    "en": "Please don't <b>lecture</b> me — I know I messed up.",
+    "ko": "잔소리 좀 하지 마. 내가 잘못한 거 알아."
+   }
+  ],
+  "note": "명사로는 '강의'. 대화에선 '설교, 잔소리'라는 뜻으로 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "leftover",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "남은 음식",
+  "meaning_en": "Food left after a meal.",
+  "examples": [
+   {
+    "en": "We're having <b>leftovers</b> tonight.",
+    "ko": "오늘 저녁은 남은 음식 먹자."
+   }
+  ],
+  "note": "보통 복수형 leftovers. 형용사로 leftover pizza(먹다 남은 피자)도 됨."
+ },
+ {
+  "level": "beginner",
+  "expression": "lend",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "빌려주다",
+  "meaning_en": "To give something to someone for a short time.",
+  "examples": [
+   {
+    "en": "Can you <b>lend</b> me your charger?",
+    "ko": "충전기 좀 빌려줄래?"
+   }
+  ],
+  "note": "lend는 '빌려주다', borrow는 '빌리다'. 헷갈리기 쉬운 대표 쌍. lend a hand는 '도와주다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lid",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "뚜껑",
+  "meaning_en": "A cover on top of a container.",
+  "examples": [
+   {
+    "en": "Put the <b>lid</b> on the pot so it boils faster.",
+    "ko": "빨리 끓게 냄비 뚜껑 덮어."
+   }
+  ],
+  "note": "keep a lid on it은 '비밀로 하다, 억누르다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lie",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "거짓말",
+  "meaning_en": "Something you say that you know is not true.",
+  "examples": [
+   {
+    "en": "That's a <b>lie</b> and you know it.",
+    "ko": "그거 거짓말인 거 너도 알잖아."
+   }
+  ],
+  "note": "동사 lie(거짓말하다)는 lied, '눕다'의 lie는 lay-lain으로 활용이 달라요. white lie는 '선의의 거짓말'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lift",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "들어 올리다",
+  "meaning_en": "To raise something to a higher position.",
+  "examples": [
+   {
+    "en": "Can you help me <b>lift</b> this box?",
+    "ko": "이 상자 드는 것 좀 도와줄래?"
+   }
+  ],
+  "note": "명사로 give someone a lift는 '차로 태워 주다'. 영국에선 엘리베이터도 lift."
+ },
+ {
+  "level": "beginner",
+  "expression": "likely",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "~할 것 같은, 가능성 있는",
+  "meaning_en": "Probably going to happen or be true.",
+  "examples": [
+   {
+    "en": "It's <b>likely</b> to rain this afternoon.",
+    "ko": "오후에 비 올 것 같아."
+   }
+  ],
+  "note": "be likely to(~할 가능성이 높다)가 핵심 구조. \"Not likely!\"는 '그럴 리가'."
+ },
+ {
+  "level": "beginner",
+  "expression": "limit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "한계, 제한",
+  "meaning_en": "The greatest amount that is allowed or possible.",
+  "examples": [
+   {
+    "en": "What's the speed <b>limit</b> here?",
+    "ko": "여기 제한 속도가 몇이야?"
+   }
+  ],
+  "note": "동사로 '제한하다'. That's the limit!은 '더는 못 참아'. 형용사 limited(한정된)."
+ },
+ {
+  "level": "beginner",
+  "expression": "loan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대출, 빌려줌",
+  "meaning_en": "Money that you borrow and must pay back.",
+  "examples": [
+   {
+    "en": "She's still paying off her student <b>loans</b>.",
+    "ko": "걔는 아직 학자금 대출 갚고 있어."
+   }
+  ],
+  "note": "take out a loan(대출을 받다), pay off a loan(다 갚다). 동사 loan도 '빌려주다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "local",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "지역의, 동네의",
+  "meaning_en": "Belonging to a nearby area.",
+  "examples": [
+   {
+    "en": "We always get coffee at a <b>local</b> café.",
+    "ko": "우리는 늘 동네 카페에서 커피 사."
+   }
+  ],
+  "note": "명사 local은 '현지인, 동네 사람'. 한국어 '로컬'과 거의 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "loose",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "헐렁한, 느슨한",
+  "meaning_en": "Not tight or not firmly fixed.",
+  "examples": [
+   {
+    "en": "These pants are a little <b>loose</b> around the waist.",
+    "ko": "이 바지 허리가 좀 헐렁해."
+   }
+  ],
+  "note": "lose(잃다)와 철자·발음이 헷갈려요. loose는 '루스', lose는 '루즈'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lousy",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "형편없는, 엉망인",
+  "meaning_en": "Very bad or of poor quality.",
+  "examples": [
+   {
+    "en": "I feel <b>lousy</b> — I think I'm getting a cold.",
+    "ko": "컨디션 엉망이야. 감기 걸리려나 봐."
+   }
+  ],
+  "note": "terrible의 구어체 버전. a lousy tip(쥐꼬리만 한 팁)처럼도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "loyal",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "충성스러운, 의리 있는",
+  "meaning_en": "Always supporting a person, group or brand.",
+  "examples": [
+   {
+    "en": "He's the most <b>loyal</b> friend I've ever had.",
+    "ko": "걔만큼 의리 있는 친구는 없었어."
+   }
+  ],
+  "note": "명사 loyalty. 고객 포인트 프로그램도 loyalty program이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "luggage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "짐, 수하물",
+  "meaning_en": "The bags you take when you travel.",
+  "examples": [
+   {
+    "en": "My <b>luggage</b> didn't make it to Paris.",
+    "ko": "내 짐이 파리로 안 왔어."
+   }
+  ],
+  "note": "셀 수 없는 명사라 a luggage가 아니라 a piece of luggage. 미국에선 baggage도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "luxury",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사치, 호사",
+  "meaning_en": "Something expensive or pleasant that you don't really need.",
+  "examples": [
+   {
+    "en": "A long hot bath is my one <b>luxury</b>.",
+    "ko": "뜨거운 물에 오래 목욕하는 게 나의 유일한 사치야."
+   }
+  ],
+  "note": "형용사는 luxurious(호화로운). 한국어 '럭셔리'처럼 luxury car, luxury brand로도 씀."
+ },
+ {
+  "level": "beginner",
+  "expression": "mad",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "화난; 미친",
+  "meaning_en": "Angry; or (British) crazy.",
+  "examples": [
+   {
+    "en": "Are you still <b>mad</b> at me?",
+    "ko": "너 아직 나한테 화났어?"
+   }
+  ],
+  "note": "미국 회화에선 '화난'(angry)의 뜻이 가장 흔해요. 영국에선 '미친'의 뜻이 더 흔하고요."
+ },
+ {
+  "level": "beginner",
+  "expression": "major",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "주요한, 큰",
+  "meaning_en": "Very important or large.",
+  "examples": [
+   {
+    "en": "There's been a <b>major</b> change of plans.",
+    "ko": "계획에 큰 변화가 생겼어."
+   }
+  ],
+  "note": "명사·동사로 '전공(하다)'(I majored in history). 반대말 minor."
+ },
+ {
+  "level": "beginner",
+  "expression": "manage",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "해내다, 그럭저럭 하다; 관리하다",
+  "meaning_en": "To succeed in doing something difficult; or to be in charge of something.",
+  "examples": [
+   {
+    "en": "I somehow <b>managed</b> to catch the last train.",
+    "ko": "어떻게든 막차를 탔어."
+   }
+  ],
+  "note": "manage to do는 '(힘들게) 겨우 해내다'. \"I'll manage\"는 '어떻게든 해 볼게'."
+ },
+ {
+  "level": "beginner",
+  "expression": "manners",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "예의, 매너",
+  "meaning_en": "Polite ways of behaving.",
+  "examples": [
+   {
+    "en": "Where are your <b>manners</b>? Say thank you.",
+    "ko": "예의는 어디 갔니? 고맙다고 해야지."
+   }
+  ],
+  "note": "예의 뜻일 땐 항상 복수 manners. 단수 manner는 '방식, 태도'."
+ }
+]

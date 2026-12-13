@@ -1,0 +1,752 @@
+[
+  {
+    "level": "beginner",
+    "expression": "awhile",
+    "type": "단어 · 부사",
+    "context": "일상",
+    "meaning_ko": "잠시, 한동안",
+    "meaning_en": "For a short or fairly long time.",
+    "examples": [
+      {
+        "en": "I haven't seen him in <b>awhile</b>.",
+        "ko": "그 사람 한동안 못 봤어."
+      }
+    ],
+    "note": "명사구로는 a while을 띄어 쓰는 게 원칙이지만 구어 글에서는 섞여 쓰여요. It's been a while(오랜만이야)."
+  },
+  {
+    "level": "beginner",
+    "expression": "aw",
+    "type": "단어 · 감탄사",
+    "context": "일상 · 대화",
+    "meaning_ko": "아이고, 어머 (귀엽거나 안타까울 때)",
+    "meaning_en": "Used to show sympathy, disappointment, or that something is cute.",
+    "examples": [
+      {
+        "en": "<b>Aw</b>, look at that puppy!",
+        "ko": "어머, 저 강아지 좀 봐!"
+      }
+    ],
+    "note": "귀여운 걸 보면 Aww~ 하고 길게 늘여요. 아쉬울 때 Aw, man(아 진짜…)도 자주 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "aha",
+    "type": "단어 · 감탄사",
+    "context": "일상 · 대화",
+    "meaning_ko": "아하 (알았다)",
+    "meaning_en": "Used when you suddenly understand or discover something.",
+    "examples": [
+      {
+        "en": "<b>Aha</b>! I knew I left my keys somewhere here.",
+        "ko": "아하! 열쇠 여기 어딘가 뒀다니까."
+      }
+    ],
+    "note": "an aha moment는 '깨달음의 순간'."
+  },
+  {
+    "level": "beginner",
+    "expression": "babysit",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "아이를 봐주다",
+    "meaning_en": "To look after children while their parents are out.",
+    "examples": [
+      {
+        "en": "Can you <b>babysit</b> on Saturday night?",
+        "ko": "토요일 밤에 애 좀 봐줄 수 있어?"
+      }
+    ],
+    "note": "명사 babysitter. 비유적으로 '다 큰 사람을 일일이 챙기다'는 불만에도 써요(I'm not here to babysit you)."
+  },
+  {
+    "level": "beginner",
+    "expression": "background",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "배경; 경력, 출신",
+    "meaning_en": "What is behind something; or a person's past experience.",
+    "examples": [
+      {
+        "en": "She has a <b>background</b> in nursing.",
+        "ko": "그녀는 간호 쪽 경력이 있어."
+      }
+    ],
+    "note": "background check(신원 조회)도 자주 씀. 사진의 '배경'도 background."
+  },
+  {
+    "level": "beginner",
+    "expression": "backpack",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "배낭, 백팩",
+    "meaning_en": "A bag carried on your back.",
+    "examples": [
+      {
+        "en": "Don't forget your <b>backpack</b>!",
+        "ko": "가방 잊지 마!"
+      }
+    ],
+    "note": "동사로 backpack through Europe(유럽 배낭여행하다)도 가능."
+  },
+  {
+    "level": "beginner",
+    "expression": "backup",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "예비; 지원; 백업",
+    "meaning_en": "Something or someone available to help or replace if needed.",
+    "examples": [
+      {
+        "en": "Always have a <b>backup</b> plan.",
+        "ko": "항상 플랜 B를 준비해 둬."
+      }
+    ],
+    "note": "경찰 드라마 We need backup!(지원 요청!)으로 유명. 동사는 back up 두 단어."
+  },
+  {
+    "level": "beginner",
+    "expression": "backward",
+    "type": "단어 · 부사",
+    "context": "일상",
+    "meaning_ko": "뒤로, 거꾸로",
+    "meaning_en": "Toward the back; in reverse order.",
+    "examples": [
+      {
+        "en": "You're wearing your shirt <b>backward</b>.",
+        "ko": "너 셔츠 앞뒤 거꾸로 입었어."
+      }
+    ],
+    "note": "영국식은 backwards. 뒤집어 입은 건 inside out."
+  },
+  {
+    "level": "beginner",
+    "expression": "bake",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "(오븐에) 굽다",
+    "meaning_en": "To cook food in an oven.",
+    "examples": [
+      {
+        "en": "I <b>baked</b> cookies for the party.",
+        "ko": "파티에 가져가려고 쿠키 구웠어."
+      }
+    ],
+    "note": "오븐에 굽는 건 bake, 고기를 굽는 건 grill이나 roast. 날씨가 찌는 듯할 때 I'm baking도 써요."
+  },
+  {
+    "level": "beginner",
+    "expression": "balance",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "균형; 잔액",
+    "meaning_en": "A state where things are equal; or the money left in an account.",
+    "examples": [
+      {
+        "en": "It's hard to find a good work-life <b>balance</b>.",
+        "ko": "일과 삶의 균형 맞추기가 어려워."
+      }
+    ],
+    "note": "은행 잔액도 balance. lose your balance(균형을 잃다)."
+  },
+  {
+    "level": "beginner",
+    "expression": "bald",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "대머리의",
+    "meaning_en": "Having little or no hair on your head.",
+    "examples": [
+      {
+        "en": "My dad started going <b>bald</b> in his thirties.",
+        "ko": "우리 아빠는 30대에 머리가 빠지기 시작했어."
+      }
+    ],
+    "note": "go bald(대머리가 되다). 타이어가 닳은 것도 bald tires."
+  },
+  {
+    "level": "beginner",
+    "expression": "ban",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "금지하다",
+    "meaning_en": "To officially say something is not allowed.",
+    "examples": [
+      {
+        "en": "Smoking is <b>banned</b> in all restaurants.",
+        "ko": "모든 식당에서 흡연이 금지돼 있어."
+      }
+    ],
+    "note": "명사로도 씀(a ban on ~). 게임·SNS에서 '밴 당하다'의 그 ban."
+  },
+  {
+    "level": "beginner",
+    "expression": "bandage",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "붕대, 반창고",
+    "meaning_en": "A strip of material used to cover a wound.",
+    "examples": [
+      {
+        "en": "You should put a <b>bandage</b> on that cut.",
+        "ko": "그 베인 데 반창고 붙여야겠다."
+      }
+    ],
+    "note": "작은 반창고는 미국에서 상표명인 Band-Aid라고 많이 불러요."
+  },
+  {
+    "level": "beginner",
+    "expression": "bargain",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "싸게 산 물건, 득템",
+    "meaning_en": "Something bought for less than its usual price.",
+    "examples": [
+      {
+        "en": "This jacket was a real <b>bargain</b>.",
+        "ko": "이 재킷 진짜 싸게 득템했어."
+      }
+    ],
+    "note": "동사로는 '흥정하다'. That's a bargain!은 '완전 싸다!'."
+  },
+  {
+    "level": "beginner",
+    "expression": "barely",
+    "type": "단어 · 부사",
+    "context": "일상",
+    "meaning_ko": "간신히; 거의 ~않다",
+    "meaning_en": "Only just; almost not.",
+    "examples": [
+      {
+        "en": "I <b>barely</b> slept last night.",
+        "ko": "어젯밤에 거의 못 잤어."
+      }
+    ],
+    "note": "'거의 안 ~했다'는 부정의 뜻이 있어서 not과 같이 쓰지 않아요. I barely made it(간신히 해냈어)."
+  },
+  {
+    "level": "beginner",
+    "expression": "bark",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "(개가) 짖다",
+    "meaning_en": "To make the loud sound a dog makes.",
+    "examples": [
+      {
+        "en": "The neighbor's dog <b>barks</b> all night.",
+        "ko": "옆집 개가 밤새 짖어."
+      }
+    ],
+    "note": "사람이 bark orders는 '고함치며 명령하다'. 명사 bark는 '나무껍질'."
+  },
+  {
+    "level": "beginner",
+    "expression": "basement",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "지하실, 지하층",
+    "meaning_en": "A room or floor below ground level.",
+    "examples": [
+      {
+        "en": "We turned the <b>basement</b> into a home gym.",
+        "ko": "지하실을 홈짐으로 바꿨어."
+      }
+    ],
+    "note": "미국 주택의 지하 공간. 건물 지하층 표시는 B1 같은 식."
+  },
+  {
+    "level": "beginner",
+    "expression": "basically",
+    "type": "단어 · 부사",
+    "context": "일상 · 대화",
+    "meaning_ko": "기본적으로, 그러니까 요약하면",
+    "meaning_en": "Used to summarize or simplify.",
+    "examples": [
+      {
+        "en": "<b>Basically</b>, we have to start over.",
+        "ko": "그러니까 요약하면 처음부터 다시 해야 돼."
+      }
+    ],
+    "note": "대화에서 '결국 말하자면'처럼 습관적으로 많이 써요."
+  },
+  {
+    "level": "beginner",
+    "expression": "beard",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "턱수염",
+    "meaning_en": "Hair growing on a man's chin and cheeks.",
+    "examples": [
+      {
+        "en": "He's growing a <b>beard</b> for winter.",
+        "ko": "그는 겨울 대비로 수염을 기르고 있어."
+      }
+    ],
+    "note": "콧수염은 mustache. stubble은 '까칠한 수염'."
+  },
+  {
+    "level": "beginner",
+    "expression": "beat",
+    "type": "단어 · 형용사",
+    "context": "일상 · 대화",
+    "meaning_ko": "지친, 녹초가 된",
+    "meaning_en": "Very tired.",
+    "examples": [
+      {
+        "en": "I'm <b>beat</b>. I'm going to bed.",
+        "ko": "완전 녹초야. 잘래."
+      }
+    ],
+    "note": "동사 beat(이기다, 때리다)와 별개로 구어에서 '피곤한'. Beats me는 '나도 몰라'."
+  },
+  {
+    "level": "beginner",
+    "expression": "beg",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "애원하다, 구걸하다",
+    "meaning_en": "To ask for something in a desperate way.",
+    "examples": [
+      {
+        "en": "He <b>begged</b> me not to tell anyone.",
+        "ko": "그는 아무한테도 말하지 말라고 나한테 애원했어."
+      }
+    ],
+    "note": "I beg your pardon?은 '뭐라고요?'라는 정중한 되묻기. 개의 '손 주세요'류 묘기도 beg."
+  },
+  {
+    "level": "beginner",
+    "expression": "behave",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "(바르게) 행동하다",
+    "meaning_en": "To act in a particular way, especially well.",
+    "examples": [
+      {
+        "en": "<b>Behave</b> yourself at Grandma's house.",
+        "ko": "할머니 댁에서 얌전히 굴어."
+      }
+    ],
+    "note": "목적어 없이 Behave!만 해도 '얌전히 굴어!'. 명사 behavior."
+  },
+  {
+    "level": "beginner",
+    "expression": "belly",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "배",
+    "meaning_en": "The stomach area.",
+    "examples": [
+      {
+        "en": "My <b>belly</b> is full.",
+        "ko": "배불러."
+      }
+    ],
+    "note": "stomach보다 구어적이고 귀여운 느낌. belly button은 '배꼽'."
+  },
+  {
+    "level": "beginner",
+    "expression": "belong",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "~의 것이다; 소속감을 느끼다",
+    "meaning_en": "To be owned by someone; or to feel you fit in.",
+    "examples": [
+      {
+        "en": "Does this bag <b>belong</b> to you?",
+        "ko": "이 가방 당신 거예요?"
+      }
+    ],
+    "note": "I don't feel like I belong here(여기 내 자리가 아닌 것 같아). 명사 belongings는 '소지품'."
+  },
+  {
+    "level": "beginner",
+    "expression": "benefit",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "혜택, 이점; 복리 후생",
+    "meaning_en": "An advantage or helpful effect; also extras from a job.",
+    "examples": [
+      {
+        "en": "The job has great <b>benefits</b>.",
+        "ko": "그 회사는 복지가 좋아."
+      }
+    ],
+    "note": "직장에서 benefits는 보험·연금 등 '복리 후생'. give someone the benefit of the doubt는 '일단 믿어주다'."
+  },
+  {
+    "level": "beginner",
+    "expression": "besides",
+    "type": "단어 · 부사",
+    "context": "일상 · 대화",
+    "meaning_ko": "게다가; ~ 외에",
+    "meaning_en": "In addition; also.",
+    "examples": [
+      {
+        "en": "I don't want to go. <b>Besides</b>, it's raining.",
+        "ko": "가기 싫어. 게다가 비도 오잖아."
+      }
+    ],
+    "note": "이유를 하나 더 댈 때 자주 씀. beside(~ 옆에)와 구분."
+  },
+  {
+    "level": "beginner",
+    "expression": "bet",
+    "type": "단어 · 동사",
+    "context": "일상 · 대화",
+    "meaning_ko": "장담하다; 내기하다",
+    "meaning_en": "To be sure something will happen; to risk money on a result.",
+    "examples": [
+      {
+        "en": "I <b>bet</b> she's going to be late again.",
+        "ko": "장담하는데 걔 또 늦을걸."
+      }
+    ],
+    "note": "You bet!은 '물론이지!', I bet은 '그렇겠지(가벼운 공감/비꼼)'."
+  },
+  {
+    "level": "beginner",
+    "expression": "betray",
+    "type": "단어 · 동사",
+    "context": "관계",
+    "meaning_ko": "배신하다",
+    "meaning_en": "To be disloyal to someone who trusts you.",
+    "examples": [
+      {
+        "en": "I can't believe he <b>betrayed</b> me like that.",
+        "ko": "그가 나를 그렇게 배신하다니 믿을 수가 없어."
+      }
+    ],
+    "note": "명사 betrayal. 표정이 감정을 '드러내다'라는 뜻도 있어요."
+  },
+  {
+    "level": "beginner",
+    "expression": "beverage",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "음료",
+    "meaning_en": "A drink, other than water.",
+    "examples": [
+      {
+        "en": "Food and <b>beverages</b> are not allowed inside.",
+        "ko": "내부에는 음식물 반입이 금지돼 있습니다."
+      }
+    ],
+    "note": "drink의 격식 표현이라 메뉴판·안내문에 많이 나와요."
+  },
+  {
+    "level": "beginner",
+    "expression": "bill",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "계산서; 고지서; 지폐",
+    "meaning_en": "A statement of money owed; also paper money.",
+    "examples": [
+      {
+        "en": "Can we get the <b>bill</b>, please?",
+        "ko": "계산서 좀 주시겠어요?"
+      }
+    ],
+    "note": "미국 식당에서는 check도 많이 씀. pay the bills(먹고살다), a twenty-dollar bill(20달러 지폐). 의회 '법안'도 bill."
+  },
+  {
+    "level": "beginner",
+    "expression": "bite",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "한 입; 물린 자국",
+    "meaning_en": "A small amount of food; or a wound from teeth.",
+    "examples": [
+      {
+        "en": "Can I have a <b>bite</b> of your sandwich?",
+        "ko": "샌드위치 한 입만 먹어도 돼?"
+      }
+    ],
+    "note": "grab a bite는 '간단히 뭐 좀 먹다'. mosquito bite(모기 물린 데)."
+  },
+  {
+    "level": "beginner",
+    "expression": "bitter",
+    "type": "단어 · 형용사",
+    "context": "감정",
+    "meaning_ko": "쓴; 억울하고 씁쓸한",
+    "meaning_en": "Having a sharp taste; or angry about unfair treatment.",
+    "examples": [
+      {
+        "en": "He's still <b>bitter</b> about the breakup.",
+        "ko": "그는 아직도 이별 때문에 앙금이 남아 있어."
+      }
+    ],
+    "note": "사람에게 쓰면 '뒤끝 있는, 억울해하는'. bittersweet는 '시원섭섭한'."
+  },
+  {
+    "level": "beginner",
+    "expression": "blame",
+    "type": "단어 · 동사",
+    "context": "관계",
+    "meaning_ko": "탓하다, 비난하다",
+    "meaning_en": "To say someone is responsible for something bad.",
+    "examples": [
+      {
+        "en": "Don't <b>blame</b> me. It wasn't my idea.",
+        "ko": "나 탓하지 마. 내 아이디어 아니었어."
+      }
+    ],
+    "note": "I don't blame you는 '네가 그럴 만도 해'라는 공감 표현."
+  },
+  {
+    "level": "beginner",
+    "expression": "bland",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "싱거운, 밋밋한",
+    "meaning_en": "Without much flavor or interest.",
+    "examples": [
+      {
+        "en": "The soup is a little <b>bland</b>. Pass the salt?",
+        "ko": "수프가 좀 싱겁네. 소금 좀 줄래?"
+      }
+    ],
+    "note": "사람·디자인이 '무난하고 개성 없는'에도 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "blank",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "빈, 텅 빈",
+    "meaning_en": "Empty, with nothing written or shown.",
+    "examples": [
+      {
+        "en": "Leave this line <b>blank</b>.",
+        "ko": "이 줄은 비워 두세요."
+      }
+    ],
+    "note": "My mind went blank는 '머리가 하얘졌어'. 무표정은 a blank stare."
+  },
+  {
+    "level": "beginner",
+    "expression": "blanket",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "담요, 이불",
+    "meaning_en": "A warm cover for a bed.",
+    "examples": [
+      {
+        "en": "Can I get an extra <b>blanket</b>?",
+        "ko": "담요 하나 더 받을 수 있을까요?"
+      }
+    ],
+    "note": "a blanket of snow(온통 덮인 눈), blanket ban(전면 금지)처럼 '전체를 덮는'이란 뜻으로도 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "bleed",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "피가 나다",
+    "meaning_en": "To lose blood.",
+    "examples": [
+      {
+        "en": "Your nose is <b>bleeding</b>!",
+        "ko": "너 코피 나!"
+      }
+    ],
+    "note": "과거형 bled. 코피는 nosebleed."
+  },
+  {
+    "level": "beginner",
+    "expression": "blend",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "섞다; 어우러지다",
+    "meaning_en": "To mix things together smoothly.",
+    "examples": [
+      {
+        "en": "<b>Blend</b> the fruit with some yogurt.",
+        "ko": "과일이랑 요거트를 같이 갈아 줘."
+      }
+    ],
+    "note": "blend in은 '튀지 않고 섞이다'. 믹서기는 blender."
+  },
+  {
+    "level": "beginner",
+    "expression": "blink",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "눈을 깜빡이다",
+    "meaning_en": "To close and open your eyes quickly.",
+    "examples": [
+      {
+        "en": "He didn't even <b>blink</b> when he heard the price.",
+        "ko": "그는 가격 듣고도 눈 하나 깜짝 안 했어."
+      }
+    ],
+    "note": "in the blink of an eye는 '눈 깜짝할 사이에'. 윙크는 wink."
+  },
+  {
+    "level": "beginner",
+    "expression": "blister",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "물집",
+    "meaning_en": "A small swelling on the skin filled with liquid.",
+    "examples": [
+      {
+        "en": "These new shoes gave me <b>blisters</b>.",
+        "ko": "새 신발 때문에 물집 잡혔어."
+      }
+    ],
+    "note": "땀띠·화상·신발에 쓸려 생기는 물집 모두 blister."
+  },
+  {
+    "level": "beginner",
+    "expression": "block",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "구역, 블록",
+    "meaning_en": "The distance along a street between two cross streets.",
+    "examples": [
+      {
+        "en": "The bank is two <b>blocks</b> from here.",
+        "ko": "은행은 여기서 두 블록 가면 있어."
+      }
+    ],
+    "note": "길 안내 필수 단어. 동사로 '막다, 차단하다'(SNS 차단도 block)."
+  },
+  {
+    "level": "beginner",
+    "expression": "blow",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "(바람이) 불다; 망치다",
+    "meaning_en": "To move air; informally, to ruin a chance.",
+    "examples": [
+      {
+        "en": "I had one chance and I <b>blew</b> it.",
+        "ko": "기회가 한 번 있었는데 날려 버렸어."
+      }
+    ],
+    "note": "blow it(망치다), blow out candles(촛불을 끄다), blow your nose(코를 풀다)."
+  },
+  {
+    "level": "beginner",
+    "expression": "blush",
+    "type": "단어 · 동사",
+    "context": "감정",
+    "meaning_ko": "얼굴이 빨개지다",
+    "meaning_en": "To go red in the face from embarrassment.",
+    "examples": [
+      {
+        "en": "She <b>blushed</b> when he complimented her.",
+        "ko": "그가 칭찬하자 그녀 얼굴이 빨개졌어."
+      }
+    ],
+    "note": "화장품 '블러셔'도 blush. You're making me blush(부끄럽게 왜 그래)도 자주 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "boast",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "자랑하다",
+    "meaning_en": "To talk too proudly about yourself.",
+    "examples": [
+      {
+        "en": "He's always <b>boasting</b> about his car.",
+        "ko": "그는 맨날 자기 차 자랑만 해."
+      }
+    ],
+    "note": "brag보다 약간 격식. 장소가 boasts a pool은 '수영장을 갖추고 있다'는 광고 표현."
+  },
+  {
+    "level": "beginner",
+    "expression": "boil",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "끓다, 끓이다; 삶다",
+    "meaning_en": "To heat liquid until it bubbles.",
+    "examples": [
+      {
+        "en": "<b>Boil</b> the eggs for eight minutes.",
+        "ko": "달걀을 8분 동안 삶아."
+      }
+    ],
+    "note": "boiled egg(삶은 달걀). 화가 나서 My blood is boiling(피가 끓어)도 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "bold",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "대담한; (글씨가) 굵은",
+    "meaning_en": "Brave and confident; also thick text.",
+    "examples": [
+      {
+        "en": "That's a <b>bold</b> move.",
+        "ko": "그거 꽤 과감한 결정이다."
+      }
+    ],
+    "note": "bold color(강렬한 색). 글자 굵게는 bold, 기울임은 italic."
+  },
+  {
+    "level": "beginner",
+    "expression": "booth",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "부스, 칸막이 자리",
+    "meaning_en": "A small enclosed area, or a table with bench seats in a restaurant.",
+    "examples": [
+      {
+        "en": "Can we sit in a <b>booth</b>?",
+        "ko": "칸막이 자리에 앉을 수 있을까요?"
+      }
+    ],
+    "note": "photo booth(즉석 사진관), ticket booth(매표소)."
+  },
+  {
+    "level": "beginner",
+    "expression": "bored",
+    "type": "단어 · 형용사",
+    "context": "감정",
+    "meaning_ko": "지루한, 심심한",
+    "meaning_en": "Feeling tired because nothing interesting is happening.",
+    "examples": [
+      {
+        "en": "I'm so <b>bored</b>. Let's do something.",
+        "ko": "너무 심심해. 뭐라도 하자."
+      }
+    ],
+    "note": "bored는 지루함을 '느끼는' 사람, boring은 지루하게 '만드는' 것. I'm boring이라고 하면 '나는 재미없는 사람이야'."
+  },
+  {
+    "level": "beginner",
+    "expression": "borrow",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "빌리다",
+    "meaning_en": "To take something you will give back.",
+    "examples": [
+      {
+        "en": "Can I <b>borrow</b> your pen?",
+        "ko": "펜 좀 빌려도 돼?"
+      }
+    ],
+    "note": "borrow는 빌려 '오는' 것, lend는 빌려 '주는' 것. 헷갈리기 쉬운 짝."
+  },
+  {
+    "level": "beginner",
+    "expression": "bother",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "귀찮게 하다; 신경 쓰이게 하다",
+    "meaning_en": "To annoy or worry someone; or to make an effort.",
+    "examples": [
+      {
+        "en": "Sorry to <b>bother</b> you, but do you have a minute?",
+        "ko": "귀찮게 해서 죄송한데, 잠깐 시간 되세요?"
+      }
+    ],
+    "note": "Don't bother는 '굳이 그럴 필요 없어'. It doesn't bother me는 '난 신경 안 써'."
+  }
+]

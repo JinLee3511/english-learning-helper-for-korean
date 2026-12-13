@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "lick",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "핥다",
+  "meaning_en": "To move your tongue across something.",
+  "examples": [
+   {
+    "en": "The dog keeps <b>licking</b> my face.",
+    "ko": "강아지가 자꾸 내 얼굴을 핥아."
+   }
+  ],
+  "note": "finger-licking good은 '손가락까지 빨아 먹을 만큼 맛있는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lifestyle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "생활 방식, 라이프스타일",
+  "meaning_en": "The way a person lives.",
+  "examples": [
+   {
+    "en": "Moving to the countryside changed my whole <b>lifestyle</b>.",
+    "ko": "시골로 이사 오고 생활 방식이 완전히 바뀌었어."
+   }
+  ],
+  "note": "a healthy lifestyle, a sedentary lifestyle(앉아서 지내는 생활) 같은 표현이 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "likewise",
+  "type": "단어 · 부사",
+  "context": "대화",
+  "meaning_ko": "마찬가지로; 저도요",
+  "meaning_en": "In the same way; also used to return a greeting.",
+  "examples": [
+   {
+    "en": "\"Nice to meet you.\" \"<b>Likewise</b>.\"",
+    "ko": "\"만나서 반가워요.\" \"저도요.\""
+   }
+  ],
+  "note": "인사에 Same here, You too 대신 써요. 약간 격식 있고 깔끔한 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "last",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "지속되다, 오래가다",
+  "meaning_en": "To continue for a period of time; or to stay in good condition.",
+  "examples": [
+   {
+    "en": "How long does the battery <b>last</b>?",
+    "ko": "배터리 얼마나 가?"
+   }
+  ],
+  "note": "형용사 '마지막의'만 알면 놓치기 쉬운 동사 뜻. lasting(오래가는), It won't last(오래 못 갈걸)."
+ },
+ {
+  "level": "beginner",
+  "expression": "lately",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "최근에, 요즘",
+  "meaning_en": "Recently; in the last few days or weeks.",
+  "examples": [
+   {
+    "en": "I've been so tired <b>lately</b>.",
+    "ko": "요즘 너무 피곤해."
+   }
+  ],
+  "note": "late(늦게)의 부사가 아니라 '최근에'라는 뜻이에요. 보통 현재완료와 함께 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "lap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무릎 위; (트랙) 한 바퀴",
+  "meaning_en": "The flat area on top of your legs when you sit; or one circuit of a track.",
+  "examples": [
+   {
+    "en": "The cat fell asleep on my <b>lap</b>.",
+    "ko": "고양이가 내 무릎 위에서 잠들었어."
+   }
+  ],
+  "note": "knee는 관절인 '무릎', lap은 앉았을 때 생기는 '무릎 위 평평한 부분'. laptop의 lap이 이거예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lay",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "놓다, 눕히다",
+  "meaning_en": "To put something down carefully in a flat position.",
+  "examples": [
+   {
+    "en": "<b>Lay</b> the towel on the sand and sit down.",
+    "ko": "모래 위에 수건 깔고 앉아."
+   }
+  ],
+  "note": "lie(눕다)와 헷갈리는 대표 단어. lay는 목적어가 필요하고 과거형이 laid예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "legal",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "합법적인; 법률의",
+  "meaning_en": "Allowed by law; or relating to the law.",
+  "examples": [
+   {
+    "en": "Is it <b>legal</b> to fly a drone here?",
+    "ko": "여기서 드론 날려도 합법이야?"
+   }
+  ],
+  "note": "legal advice(법률 자문), legal age(법적 성인 연령). 반대는 illegal."
+ },
+ {
+  "level": "beginner",
+  "expression": "lifetime",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "일생, 평생",
+  "meaning_en": "The length of time someone lives or something exists.",
+  "examples": [
+   {
+    "en": "This is a once-in-a-<b>lifetime</b> chance.",
+    "ko": "이건 평생 한 번 올까 말까 한 기회야."
+   }
+  ],
+  "note": "once-in-a-lifetime(일생일대의)이 대표 표현. lifetime warranty는 '평생 보증'."
+ },
+ {
+  "level": "beginner",
+  "expression": "light",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "가벼운; 연한",
+  "meaning_en": "Not heavy; or pale in color.",
+  "examples": [
+   {
+    "en": "I just want something <b>light</b> for lunch.",
+    "ko": "점심은 그냥 가볍게 먹고 싶어."
+   }
+  ],
+  "note": "light blue(연파랑), light sleeper(잠귀가 밝은 사람)처럼 여러 뜻이 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "line",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "줄; (영화) 대사",
+  "meaning_en": "A row of people waiting; or words an actor says.",
+  "examples": [
+   {
+    "en": "I forgot my <b>lines</b> in the middle of the play.",
+    "ko": "연극 중간에 대사를 까먹었어."
+   }
+  ],
+  "note": "미국에선 '줄'(wait in line), 배우에겐 '대사'. pickup line은 '작업 멘트'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lost",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "길을 잃은; 이해 못 하는",
+  "meaning_en": "Unable to find your way; or confused.",
+  "examples": [
+   {
+    "en": "Sorry, I'm <b>lost</b>. Can you explain that again?",
+    "ko": "죄송한데, 이해가 안 돼서요. 다시 설명해 주시겠어요?"
+   }
+  ],
+  "note": "길 잃었을 때뿐 아니라 대화를 못 따라갈 때도 I'm lost라고 해요. Get lost!는 '꺼져!'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lower",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "낮추다, 내리다",
+  "meaning_en": "To move something down or reduce it.",
+  "examples": [
+   {
+    "en": "Can you <b>lower</b> the volume a bit?",
+    "ko": "볼륨 좀 낮춰 줄래?"
+   }
+  ],
+  "note": "lower your voice(목소리 낮춰), lower prices(가격 인하). 형용사로 '더 낮은'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lung",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폐, 허파",
+  "meaning_en": "One of two organs in your chest used for breathing.",
+  "examples": [
+   {
+    "en": "Smoking really damaged his <b>lungs</b>.",
+    "ko": "담배 때문에 그 사람 폐가 많이 상했어."
+   }
+  ],
+  "note": "at the top of your lungs는 '목청껏'(sing at the top of my lungs)."
+ },
+ {
+  "level": "beginner",
+  "expression": "link",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "링크; 연결 고리",
+  "meaning_en": "A connection; or a web address you click.",
+  "examples": [
+   {
+    "en": "Can you send me the <b>link</b>?",
+    "ko": "링크 좀 보내 줄래?"
+   }
+  ],
+  "note": "동사로 '연결하다, 관련짓다'(be linked to). the missing link는 '빠진 연결 고리'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lively",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "활기찬, 생기 넘치는",
+  "meaning_en": "Full of energy and activity.",
+  "examples": [
+   {
+    "en": "The market gets really <b>lively</b> at night.",
+    "ko": "그 시장은 밤이 되면 엄청 활기차져."
+   }
+  ],
+  "note": "-ly로 끝나지만 형용사예요. live(살다)와는 발음도 '라이블리'로 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "load",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "짐; 많은 양",
+  "meaning_en": "Something carried; or a large amount.",
+  "examples": [
+   {
+    "en": "I've got <b>loads</b> of work to do this weekend.",
+    "ko": "이번 주말에 할 일이 산더미야."
+   }
+  ],
+  "note": "loads of(엄청 많은)는 a lot of의 구어. 빨래 한 번 돌리는 양도 a load of laundry."
+ },
+ {
+  "level": "beginner",
+  "expression": "lobby",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "로비; 로비 활동",
+  "meaning_en": "An entrance hall; or a group trying to influence politicians.",
+  "examples": [
+   {
+    "en": "I'll meet you in the hotel <b>lobby</b>.",
+    "ko": "호텔 로비에서 만나."
+   }
+  ],
+  "note": "동사 lobby는 '로비하다, 압력을 넣다'. 뉴스에선 이익 단체를 the gun lobby처럼 불러요."
+ },
+ {
+  "level": "beginner",
+  "expression": "locker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사물함, 보관함",
+  "meaning_en": "A small cupboard that you can lock, at school, the gym, etc.",
+  "examples": [
+   {
+    "en": "I left my phone in my <b>locker</b>.",
+    "ko": "폰을 사물함에 두고 왔어."
+   }
+  ],
+  "note": "locker room(탈의실)은 '남자들끼리 하는 음담패설'(locker room talk)의 배경이기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lottery",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "복권",
+  "meaning_en": "A game where you buy tickets and winners are chosen by chance.",
+  "examples": [
+   {
+    "en": "If I win the <b>lottery</b>, I'm quitting my job.",
+    "ko": "복권 당첨되면 회사 그만둘 거야."
+   }
+  ],
+  "note": "win the lottery(복권에 당첨되다). 비유적으로 '순전히 운'이라는 뜻(genetic lottery)."
+ },
+ {
+  "level": "beginner",
+  "expression": "lounge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라운지, 휴게실",
+  "meaning_en": "A room where people can sit and relax.",
+  "examples": [
+   {
+    "en": "We waited in the airport <b>lounge</b>.",
+    "ko": "공항 라운지에서 기다렸어."
+   }
+  ],
+  "note": "동사 lounge는 '느긋하게 늘어져 있다'(lounge around)."
+ },
+ {
+  "level": "beginner",
+  "expression": "lump",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "덩어리; 혹",
+  "meaning_en": "A small, solid piece of something; or a swelling.",
+  "examples": [
+   {
+    "en": "There's a <b>lump</b> on my head where I hit it.",
+    "ko": "부딪힌 데 혹이 났어."
+   }
+  ],
+  "note": "a lump in my throat은 '목이 메다'. lump sum은 '일시불'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lyrics",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가사",
+  "meaning_en": "The words of a song.",
+  "examples": [
+   {
+    "en": "I know the melody but not the <b>lyrics</b>.",
+    "ko": "멜로디는 아는데 가사는 몰라."
+   }
+  ],
+  "note": "노래 가사는 보통 복수형 lyrics. 작사가는 lyricist."
+ },
+ {
+  "level": "beginner",
+  "expression": "landmark",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "랜드마크, 명소",
+  "meaning_en": "A famous building or place that is easy to recognize.",
+  "examples": [
+   {
+    "en": "The tower is the city's most famous <b>landmark</b>.",
+    "ko": "그 탑이 그 도시의 가장 유명한 명소야."
+   }
+  ],
+  "note": "형용사적으로 a landmark decision은 '획기적인 판결'."
+ },
+ {
+  "level": "beginner",
+  "expression": "latest",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "최신의",
+  "meaning_en": "The newest or most recent.",
+  "examples": [
+   {
+    "en": "Have you seen the <b>latest</b> episode?",
+    "ko": "최신 에피소드 봤어?"
+   }
+  ],
+  "note": "at the latest는 '늦어도'(by Friday at the latest)."
+ },
+ {
+  "level": "beginner",
+  "expression": "launch",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "출시하다, 시작하다; 발사하다",
+  "meaning_en": "To start or introduce something new; or to send a rocket into the air.",
+  "examples": [
+   {
+    "en": "The company is <b>launching</b> a new app next month.",
+    "ko": "그 회사가 다음 달에 새 앱을 출시해."
+   }
+  ],
+  "note": "명사 launch(출시, 런칭)도 많이 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "leap",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "뛰어오르다, 도약하다",
+  "meaning_en": "To jump high or a long way.",
+  "examples": [
+   {
+    "en": "My heart <b>leapt</b> when I saw the results.",
+    "ko": "결과 보고 심장이 쿵 뛰었어."
+   }
+  ],
+  "note": "leap year(윤년), a leap of faith(믿고 뛰어드는 모험)가 유명한 짝."
+ },
+ {
+  "level": "beginner",
+  "expression": "legend",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전설; 레전드",
+  "meaning_en": "A very old story; or a very famous, admired person.",
+  "examples": [
+   {
+    "en": "You fixed it in five minutes? You're a <b>legend</b>.",
+    "ko": "5분 만에 고쳤다고? 너 레전드다."
+   }
+  ],
+  "note": "회화에선 '대단한 사람'이라는 칭찬. 형용사 legendary(전설적인)."
+ },
+ {
+  "level": "beginner",
+  "expression": "leisure",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여가",
+  "meaning_en": "Free time when you're not working.",
+  "examples": [
+   {
+    "en": "What do you do in your <b>leisure</b> time?",
+    "ko": "여가 시간엔 뭐 해?"
+   }
+  ],
+  "note": "at your leisure는 '편할 때 천천히'. 발음은 미국 '리저', 영국 '레저'."
+ },
+ {
+  "level": "beginner",
+  "expression": "liar",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "거짓말쟁이",
+  "meaning_en": "A person who tells lies.",
+  "examples": [
+   {
+    "en": "You're such a <b>liar</b>! You said you'd be here at six.",
+    "ko": "거짓말쟁이! 6시에 온다며."
+   }
+  ],
+  "note": "친구끼리 장난으로 \"Liar!\"는 '에이 거짓말~' 정도. 철자는 -ar."
+ },
+ {
+  "level": "beginner",
+  "expression": "lightning",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "번개",
+  "meaning_en": "A bright flash of light in the sky during a storm.",
+  "examples": [
+   {
+    "en": "We saw <b>lightning</b> and then heard thunder.",
+    "ko": "번개가 번쩍하더니 천둥이 쳤어."
+   }
+  ],
+  "note": "천둥은 thunder. at lightning speed는 '번개처럼 빠르게'. lightening(가볍게 함)과 철자 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "litter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(길에 버린) 쓰레기",
+  "meaning_en": "Rubbish left lying in a public place.",
+  "examples": [
+   {
+    "en": "There's so much <b>litter</b> on the beach.",
+    "ko": "해변에 쓰레기가 너무 많아."
+   }
+  ],
+  "note": "동사 litter는 '쓰레기를 버리다'(No littering). 고양이 모래는 cat litter."
+ },
+ {
+  "level": "beginner",
+  "expression": "locate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "위치를 찾아내다; (~에) 위치하다",
+  "meaning_en": "To find where something is; or to be in a place.",
+  "examples": [
+   {
+    "en": "The hotel is <b>located</b> right by the station.",
+    "ko": "그 호텔은 역 바로 옆에 있어요."
+   }
+  ],
+  "note": "be located in/at(~에 위치하다)이 가장 흔한 형태. 명사 location."
+ },
+ {
+  "level": "beginner",
+  "expression": "logical",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "논리적인, 당연한",
+  "meaning_en": "Reasonable and sensible.",
+  "examples": [
+   {
+    "en": "That's the most <b>logical</b> explanation.",
+    "ko": "그게 제일 말이 되는 설명이야."
+   }
+  ],
+  "note": "\"It's only logical\"은 '당연한 거지'. 반대는 illogical."
+ },
+ {
+  "level": "beginner",
+  "expression": "loss",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "상실; 손실",
+  "meaning_en": "Losing something or someone; or money lost.",
+  "examples": [
+   {
+    "en": "I'm so sorry for your <b>loss</b>.",
+    "ko": "삼가 고인의 명복을 빕니다."
+   }
+  ],
+  "note": "\"Sorry for your loss\"는 조문할 때 쓰는 정해진 위로 표현. 회사엔 '적자, 손실'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lovely",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "사랑스러운, 아주 좋은",
+  "meaning_en": "Very nice, attractive or enjoyable.",
+  "examples": [
+   {
+    "en": "We had a <b>lovely</b> time, thank you.",
+    "ko": "정말 즐거웠어요, 고마워요."
+   }
+  ],
+  "note": "영국식 감사·맞장구로 \"Lovely!\"를 자주 써요. '사랑스러운'보다 '참 좋은' 정도로 가볍게 쓰는 말."
+ },
+ {
+  "level": "beginner",
+  "expression": "magnet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자석",
+  "meaning_en": "A piece of metal that attracts iron.",
+  "examples": [
+   {
+    "en": "Our fridge is covered in <b>magnets</b> from trips.",
+    "ko": "우리 냉장고는 여행 기념 자석으로 뒤덮여 있어."
+   }
+  ],
+  "note": "사람에게 a magnet for trouble은 '사고를 몰고 다니는 사람'. 형용사 magnetic(매력적인)."
+ },
+ {
+  "level": "beginner",
+  "expression": "mark",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "표시하다; (날을) 기념하다",
+  "meaning_en": "To put a sign on something; or to celebrate an event.",
+  "examples": [
+   {
+    "en": "I've <b>marked</b> your birthday on the calendar.",
+    "ko": "달력에 네 생일 표시해 놨어."
+   }
+  ],
+  "note": "영국에선 '채점하다'도 mark. 명사 mark는 '자국, 점수'."
+ },
+ {
+  "level": "beginner",
+  "expression": "massive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "거대한, 엄청난",
+  "meaning_en": "Very large or serious.",
+  "examples": [
+   {
+    "en": "I've got a <b>massive</b> headache.",
+    "ko": "머리가 깨질 것 같아."
+   }
+  ],
+  "note": "huge와 비슷한 구어 강조어. a massive fan(왕팬)처럼 사람에게도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "match",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "어울리다, 맞다",
+  "meaning_en": "To look good together or be the same.",
+  "examples": [
+   {
+    "en": "Your shoes don't <b>match</b> your outfit.",
+    "ko": "신발이 옷이랑 안 어울려."
+   }
+  ],
+  "note": "명사 match는 '경기; 성냥; 잘 맞는 상대'(a perfect match)."
+ },
+ {
+  "level": "beginner",
+  "expression": "material",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재료, 소재, 자료",
+  "meaning_en": "A substance or fabric; or information used for a purpose.",
+  "examples": [
+   {
+    "en": "What <b>material</b> is this shirt made of?",
+    "ko": "이 셔츠는 소재가 뭐야?"
+   }
+  ],
+  "note": "형용사 materialistic(물질만능주의의). wife material은 '아내감'이라는 구어."
+ },
+ {
+  "level": "beginner",
+  "expression": "matter",
+  "type": "단어 · 동사",
+  "context": "대화",
+  "meaning_ko": "중요하다",
+  "meaning_en": "To be important.",
+  "examples": [
+   {
+    "en": "It doesn't <b>matter</b> what other people think.",
+    "ko": "남들이 어떻게 생각하든 상관없어."
+   }
+  ],
+  "note": "\"It doesn't matter\"(상관없어), \"What's the matter?\"(무슨 일이야?) 둘 다 필수 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "mechanic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정비사",
+  "meaning_en": "A person who repairs cars and machines.",
+  "examples": [
+   {
+    "en": "My <b>mechanic</b> says the brakes need replacing.",
+    "ko": "정비사가 브레이크 갈아야 한대."
+   }
+  ],
+  "note": "형용사 mechanical(기계의), 명사 mechanism(구조, 작동 원리)."
+ },
+ {
+  "level": "beginner",
+  "expression": "medication",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "약, 약물",
+  "meaning_en": "Medicine, especially taken regularly.",
+  "examples": [
+   {
+    "en": "Are you on any <b>medication</b>?",
+    "ko": "복용 중인 약 있으세요?"
+   }
+  ],
+  "note": "병원 단골 질문. be on medication(약을 복용 중이다)처럼 on을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "minimum",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "최소",
+  "meaning_en": "The smallest amount possible or allowed.",
+  "examples": [
+   {
+    "en": "You need a <b>minimum</b> of eight hours of sleep.",
+    "ko": "최소 8시간은 자야 해."
+   }
+  ],
+  "note": "minimum wage(최저 임금). 반대말 maximum, 형용사 minimal."
+ },
+ {
+  "level": "beginner",
+  "expression": "minute",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아주 작은, 세세한",
+  "meaning_en": "Extremely small.",
+  "examples": [
+   {
+    "en": "She noticed every <b>minute</b> detail.",
+    "ko": "그녀는 아주 사소한 디테일까지 다 알아챘어."
+   }
+  ],
+  "note": "시간 '분'과 철자가 같지만 발음이 '마이뉴트'예요. 시험에 잘 나오는 함정."
+ },
+ {
+  "level": "beginner",
+  "expression": "missing",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "없어진, 실종된",
+  "meaning_en": "Lost or not in the expected place.",
+  "examples": [
+   {
+    "en": "There's a page <b>missing</b> from this book.",
+    "ko": "이 책에 한 장이 빠져 있어."
+   }
+  ],
+  "note": "missing person(실종자). You're missing out!은 '너만 손해야!'."
+ },
+ {
+  "level": "beginner",
+  "expression": "misunderstand",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "오해하다",
+  "meaning_en": "To understand something wrongly.",
+  "examples": [
+   {
+    "en": "Don't <b>misunderstand</b> me — I like your idea.",
+    "ko": "오해하지 마, 네 아이디어 좋아."
+   }
+  ],
+  "note": "명사 misunderstanding. \"There's been a misunderstanding\"은 '오해가 있었네요'."
+ },
+ {
+  "level": "beginner",
+  "expression": "modest",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "겸손한; 적당한",
+  "meaning_en": "Not talking much about your abilities; or not large.",
+  "examples": [
+   {
+    "en": "Stop being so <b>modest</b> — you were amazing.",
+    "ko": "너무 겸손 떨지 마, 너 진짜 잘했어."
+   }
+  ],
+  "note": "a modest salary(많지 않은 월급)처럼 '크지 않은'의 뜻도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "monthly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "매달의, 월간의",
+  "meaning_en": "Happening once a month.",
+  "examples": [
+   {
+    "en": "What's your <b>monthly</b> rent?",
+    "ko": "월세 얼마야?"
+   }
+  ],
+  "note": "부사로도 써요(I pay monthly). weekly, yearly도 같은 패턴."
+ }
+]

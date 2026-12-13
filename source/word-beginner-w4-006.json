@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "gas",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(미) 휘발유, 기름; 가스",
+  "meaning_en": "Fuel for cars (US); a substance like air.",
+  "examples": [
+   {
+    "en": "We need to stop for <b>gas</b> before the highway.",
+    "ko": "고속도로 타기 전에 기름 넣어야 해."
+   }
+  ],
+  "note": "미국에서 gas는 주유소 기름(gasoline)이에요. 주유소는 gas station, 영국은 petrol."
+ },
+ {
+  "level": "beginner",
+  "expression": "goodness",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "세상에, 어머나",
+  "meaning_en": "Used to express surprise or shock.",
+  "examples": [
+   {
+    "en": "My <b>goodness</b>, you've grown so tall!",
+    "ko": "어머나, 너 키 엄청 컸구나!"
+   }
+  ],
+  "note": "Oh my God을 부드럽게 바꾼 말. Thank goodness!(다행이다!)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gosh",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "이런, 세상에",
+  "meaning_en": "A mild word showing surprise.",
+  "examples": [
+   {
+    "en": "<b>Gosh</b>, I didn't expect so many people.",
+    "ko": "와, 이렇게 사람이 많을 줄은 몰랐네."
+   }
+  ],
+  "note": "God을 피하려고 쓰는 순한 감탄사. Oh my gosh(OMG)도 같은 쓰임."
+ },
+ {
+  "level": "beginner",
+  "expression": "glamorous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "화려하고 매력적인",
+  "meaning_en": "Attractive in an exciting, rich, or special way.",
+  "examples": [
+   {
+    "en": "Being an actor isn't as <b>glamorous</b> as it looks.",
+    "ko": "배우라는 직업이 보이는 것만큼 화려하진 않아."
+   }
+  ],
+  "note": "명사 glamour(영국) / glamor(미국). 줄여서 glam."
+ },
+ {
+  "level": "beginner",
+  "expression": "grave",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무덤, 묘",
+  "meaning_en": "A place in the ground where a dead person is buried.",
+  "examples": [
+   {
+    "en": "We visit my grandfather's <b>grave</b> every year.",
+    "ko": "우리는 매년 할아버지 산소에 가."
+   }
+  ],
+  "note": "형용사로는 '심각한'(grave danger). turn in one's grave는 '지하에서 통탄하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "gravy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "그레이비 소스",
+  "meaning_en": "A sauce made from meat juices.",
+  "examples": [
+   {
+    "en": "Can you pass the <b>gravy</b>?",
+    "ko": "그레이비 좀 건네줄래?"
+   }
+  ],
+  "note": "추수감사절 식탁 단골. gravy train은 '쉽게 돈 버는 일'."
+ },
+ {
+  "level": "beginner",
+  "expression": "guardian",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보호자, 후견인",
+  "meaning_en": "A person legally responsible for a child.",
+  "examples": [
+   {
+    "en": "A parent or <b>guardian</b> must sign this form.",
+    "ko": "부모나 보호자가 이 서류에 서명해야 해요."
+   }
+  ],
+  "note": "학교 서류에 parent/guardian이 늘 나와요. guardian angel은 '수호천사'."
+ },
+ {
+  "level": "beginner",
+  "expression": "graffiti",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "낙서, 그라피티",
+  "meaning_en": "Writing or pictures drawn on walls in public places.",
+  "examples": [
+   {
+    "en": "The wall was covered in <b>graffiti</b>.",
+    "ko": "벽이 온통 낙서로 덮여 있었어."
+   }
+  ],
+  "note": "원래 이탈리아어 복수형이지만 보통 셀 수 없는 명사로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "greenhouse",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "온실",
+  "meaning_en": "A glass building for growing plants.",
+  "examples": [
+   {
+    "en": "We grow tomatoes in a small <b>greenhouse</b>.",
+    "ko": "우리는 작은 온실에서 토마토를 키워."
+   }
+  ],
+  "note": "greenhouse gases(온실가스)는 뉴스 단골 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "gentleman",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신사; (정중하게) 남성분",
+  "meaning_en": "A polite man; a polite way to say 'man'.",
+  "examples": [
+   {
+    "en": "Ladies and <b>gentlemen</b>, welcome!",
+    "ko": "신사 숙녀 여러분, 환영합니다!"
+   }
+  ],
+  "note": "This gentleman is waiting처럼 '이분'을 정중하게 가리킬 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "glitter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반짝이",
+  "meaning_en": "Tiny shiny pieces used for decoration.",
+  "examples": [
+   {
+    "en": "There's <b>glitter</b> all over the floor after the party.",
+    "ko": "파티 끝나고 바닥에 반짝이가 잔뜩이야."
+   }
+  ],
+  "note": "동사로 '반짝반짝 빛나다'. All that glitters is not gold(빛난다고 다 금은 아니다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "grain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "곡물; 알갱이",
+  "meaning_en": "Seeds of plants like rice and wheat; a tiny piece.",
+  "examples": [
+   {
+    "en": "Try eating more whole <b>grains</b>.",
+    "ko": "통곡물을 좀 더 먹어 봐."
+   }
+  ],
+  "note": "a grain of sand(모래 한 알). take it with a grain of salt는 '걸러서 듣다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "handful",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "한 줌, 몇 안 되는 수",
+  "meaning_en": "An amount you can hold in one hand; a small number.",
+  "examples": [
+   {
+    "en": "Only a <b>handful</b> of people showed up.",
+    "ko": "몇 명 안 왔어."
+   }
+  ],
+  "note": "아이가 a handful이면 '감당하기 힘든 말썽꾸러기'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "handmade",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "수제의, 손으로 만든",
+  "meaning_en": "Made by hand, not by machine.",
+  "examples": [
+   {
+    "en": "She sells <b>handmade</b> jewelry online.",
+    "ko": "그녀는 온라인에서 수제 액세서리를 팔아."
+   }
+  ],
+  "note": "homemade는 '집에서 만든'(음식), handmade는 '손으로 만든'(물건)."
+ },
+ {
+  "level": "beginner",
+  "expression": "handout",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유인물; 동냥",
+  "meaning_en": "A printed sheet given to people in a class or meeting.",
+  "examples": [
+   {
+    "en": "Please take a <b>handout</b> and pass the rest.",
+    "ko": "유인물 한 장씩 가져가고 나머지는 넘겨 주세요."
+   }
+  ],
+  "note": "정부 '보조금'을 비판적으로 말할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "handshake",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "악수",
+  "meaning_en": "The act of shaking someone's hand.",
+  "examples": [
+   {
+    "en": "He has a really firm <b>handshake</b>.",
+    "ko": "그 사람 악수할 때 손을 꽉 잡더라."
+   }
+  ],
+  "note": "영어권에선 악수가 단단해야 자신감 있다고 여겨요."
+ },
+ {
+  "level": "beginner",
+  "expression": "handwriting",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손글씨, 필체",
+  "meaning_en": "The way someone writes by hand.",
+  "examples": [
+   {
+    "en": "I can't read your <b>handwriting</b>.",
+    "ko": "네 글씨 못 알아보겠어."
+   }
+  ],
+  "note": "셀 수 없는 명사. messy handwriting(악필)."
+ },
+ {
+  "level": "beginner",
+  "expression": "harmless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무해한, 악의 없는",
+  "meaning_en": "Not able or likely to cause harm.",
+  "examples": [
+   {
+    "en": "Don't worry, the spider is <b>harmless</b>.",
+    "ko": "걱정 마, 그 거미 해 없어."
+   }
+  ],
+  "note": "harmless fun(악의 없는 장난)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hashtag",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해시태그",
+  "meaning_en": "A word with the # symbol used on social media.",
+  "examples": [
+   {
+    "en": "What <b>hashtag</b> should we use for the event?",
+    "ko": "이벤트에 무슨 해시태그 쓸까?"
+   }
+  ],
+  "note": "동사로도 써요. # 기호 자체는 영어로 hash, pound sign이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "heartbeat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "심장 박동",
+  "meaning_en": "The sound or movement of your heart.",
+  "examples": [
+   {
+    "en": "The doctor checked the baby's <b>heartbeat</b>.",
+    "ko": "의사가 아기 심장 박동을 확인했어."
+   }
+  ],
+  "note": "in a heartbeat는 '바로, 망설임 없이'(I'd do it in a heartbeat)."
+ },
+ {
+  "level": "beginner",
+  "expression": "heartwarming",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "훈훈한, 가슴 따뜻한",
+  "meaning_en": "Making you feel happy and emotional.",
+  "examples": [
+   {
+    "en": "It was such a <b>heartwarming</b> story.",
+    "ko": "정말 훈훈한 이야기였어."
+   }
+  ],
+  "note": "뉴스·영화 소개에서 자주 보여요. 반대 느낌은 heartbreaking."
+ },
+ {
+  "level": "beginner",
+  "expression": "heel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "뒤꿈치; 하이힐",
+  "meaning_en": "The back of the foot; the raised part under a shoe.",
+  "examples": [
+   {
+    "en": "She can't walk in high <b>heels</b>.",
+    "ko": "그녀는 하이힐 신고 못 걸어."
+   }
+  ],
+  "note": "보통 heels라고만 해도 하이힐. Achilles' heel(약점)."
+ },
+ {
+  "level": "beginner",
+  "expression": "helpless",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "무력한, 어쩔 수 없는",
+  "meaning_en": "Unable to help yourself or do anything.",
+  "examples": [
+   {
+    "en": "I felt so <b>helpless</b> watching him suffer.",
+    "ko": "그가 고통스러워하는 걸 보며 너무 무력하게 느껴졌어."
+   }
+  ],
+  "note": "helpful(도움이 되는)과 혼동 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "herb",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "허브, 향초",
+  "meaning_en": "A plant used to add flavor to food or as medicine.",
+  "examples": [
+   {
+    "en": "Add some fresh <b>herbs</b> at the end.",
+    "ko": "마지막에 신선한 허브 좀 넣어."
+   }
+  ],
+  "note": "미국은 h를 발음 안 해서 '어브', 영국은 '허브'."
+ },
+ {
+  "level": "beginner",
+  "expression": "hidden",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "숨겨진",
+  "meaning_en": "Kept out of sight; secret.",
+  "examples": [
+   {
+    "en": "This café is a real <b>hidden</b> gem.",
+    "ko": "이 카페 진짜 숨은 보석이야."
+   }
+  ],
+  "note": "hidden gem(숨은 명소), hidden fees(숨은 수수료). hide의 과거분사."
+ },
+ {
+  "level": "beginner",
+  "expression": "highly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "매우, 높이",
+  "meaning_en": "Very; to a high degree.",
+  "examples": [
+   {
+    "en": "I <b>highly</b> recommend this book.",
+    "ko": "이 책 강력 추천해."
+   }
+  ],
+  "note": "'높게'는 high, '매우'는 highly. highly likely, highly skilled처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hilarious",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "너무 웃긴",
+  "meaning_en": "Extremely funny.",
+  "examples": [
+   {
+    "en": "That video was absolutely <b>hilarious</b>.",
+    "ko": "그 영상 완전 빵 터졌어."
+   }
+  ],
+  "note": "very funny보다 훨씬 자주 써요. 발음은 '힐레어리어스'."
+ },
+ {
+  "level": "beginner",
+  "expression": "historic",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "역사적으로 중요한",
+  "meaning_en": "Important in history.",
+  "examples": [
+   {
+    "en": "Today is a <b>historic</b> day for our country.",
+    "ko": "오늘은 우리나라에 역사적인 날이에요."
+   }
+  ],
+  "note": "historical은 '역사에 관한'(historical drama 사극). 둘을 구분하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "homeless",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "노숙자의, 집 없는",
+  "meaning_en": "Having no home.",
+  "examples": [
+   {
+    "en": "She volunteers at a <b>homeless</b> shelter.",
+    "ko": "그녀는 노숙자 쉼터에서 봉사해."
+   }
+  ],
+  "note": "the homeless(노숙자들). 요즘은 people experiencing homelessness라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "homemade",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "집에서 만든",
+  "meaning_en": "Made at home, not bought in a store.",
+  "examples": [
+   {
+    "en": "Nothing beats <b>homemade</b> cookies.",
+    "ko": "집에서 구운 쿠키를 이길 순 없지."
+   }
+  ],
+  "note": "식당 메뉴에 '수제'라는 의미로도 자주 붙어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hometown",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고향",
+  "meaning_en": "The town where you were born or grew up.",
+  "examples": [
+   {
+    "en": "I'm going back to my <b>hometown</b> for the holidays.",
+    "ko": "연휴에 고향 내려가."
+   }
+  ],
+  "note": "한국어 '고향'처럼 자연스럽게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "honeymoon",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "신혼여행",
+  "meaning_en": "A vacation taken by a couple right after their wedding.",
+  "examples": [
+   {
+    "en": "They went to Bali for their <b>honeymoon</b>.",
+    "ko": "그 부부는 신혼여행으로 발리에 갔어."
+   }
+  ],
+  "note": "honeymoon period(초기의 좋은 시기)는 새 직장·정부에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hood",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(옷의) 모자, 후드",
+  "meaning_en": "The part of a jacket that covers your head.",
+  "examples": [
+   {
+    "en": "Put your <b>hood</b> up, it's raining.",
+    "ko": "후드 써, 비 와."
+   }
+  ],
+  "note": "미국에선 자동차 '보닛'도 hood. 구어 'hood는 '동네'(neighborhood)."
+ },
+ {
+  "level": "beginner",
+  "expression": "hopeless",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "가망 없는; 형편없는",
+  "meaning_en": "Without hope; very bad at something.",
+  "examples": [
+   {
+    "en": "I'm <b>hopeless</b> at math.",
+    "ko": "나 수학은 완전 젬병이야."
+   }
+  ],
+  "note": "hopeless at ~(~에 영 소질 없는), hopeless romantic(구제불능 낭만주의자)."
+ },
+ {
+  "level": "beginner",
+  "expression": "horizon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수평선, 지평선",
+  "meaning_en": "The line where the earth or sea seems to meet the sky.",
+  "examples": [
+   {
+    "en": "The sun disappeared below the <b>horizon</b>.",
+    "ko": "해가 수평선 아래로 사라졌어."
+   }
+  ],
+  "note": "on the horizon(곧 다가오는), broaden your horizons(시야를 넓히다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "horn",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(자동차) 경적; 뿔",
+  "meaning_en": "A device that makes a loud noise in a car; a hard pointed part on an animal's head.",
+  "examples": [
+   {
+    "en": "The driver behind us kept honking his <b>horn</b>.",
+    "ko": "뒤차 운전자가 계속 경적을 울렸어."
+   }
+  ],
+  "note": "경적은 클랙슨(klaxon)이 아니라 horn. honk the horn이 기본."
+ },
+ {
+  "level": "beginner",
+  "expression": "horror",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공포; 공포물",
+  "meaning_en": "Great fear or shock; a type of scary film.",
+  "examples": [
+   {
+    "en": "I can't watch <b>horror</b> movies alone.",
+    "ko": "나 공포 영화 혼자 못 봐."
+   }
+  ],
+  "note": "to my horror(놀랍게도, 끔찍하게도). 형용사 horrible, horrific."
+ },
+ {
+  "level": "beginner",
+  "expression": "housewarming",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집들이",
+  "meaning_en": "A party to celebrate moving into a new home.",
+  "examples": [
+   {
+    "en": "We're having a <b>housewarming</b> party next Saturday.",
+    "ko": "다음 주 토요일에 집들이 해."
+   }
+  ],
+  "note": "housewarming gift(집들이 선물). 한국 집들이와 거의 같은 개념."
+ },
+ {
+  "level": "beginner",
+  "expression": "housework",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집안일",
+  "meaning_en": "Work like cleaning and laundry done in a home.",
+  "examples": [
+   {
+    "en": "We split the <b>housework</b> fifty-fifty.",
+    "ko": "우리는 집안일을 반반 나눠서 해."
+   }
+  ],
+  "note": "셀 수 없는 명사. chores도 같이 알아두세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hum",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "콧노래를 부르다; 웅웅거리다",
+  "meaning_en": "To sing with your lips closed; to make a low continuous sound.",
+  "examples": [
+   {
+    "en": "She <b>hums</b> while she cooks.",
+    "ko": "그녀는 요리하면서 콧노래를 불러."
+   }
+  ],
+  "note": "가사가 생각 안 날 때 Can you hum it?(흥얼거려 볼래?)"
+ },
+ {
+  "level": "beginner",
+  "expression": "humor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유머, 웃음 감각",
+  "meaning_en": "The quality of being funny.",
+  "examples": [
+   {
+    "en": "He has a great sense of <b>humor</b>.",
+    "ko": "그 사람 유머 감각이 대단해."
+   }
+  ],
+  "note": "영국식 humour. 형용사 humorous. sense of humor는 이상형 조건 단골."
+ },
+ {
+  "level": "beginner",
+  "expression": "hunt",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "사냥하다; 찾아다니다",
+  "meaning_en": "To chase animals to kill them; to search for something.",
+  "examples": [
+   {
+    "en": "I've been <b>hunting</b> for a new apartment.",
+    "ko": "새 집 알아보러 다니는 중이야."
+   }
+  ],
+  "note": "job hunting(구직), house hunting(집 구하기)처럼 '찾아다니기'로 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hurricane",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "허리케인",
+  "meaning_en": "A violent storm with strong winds, especially in the Atlantic.",
+  "examples": [
+   {
+    "en": "The <b>hurricane</b> hit the coast last night.",
+    "ko": "어젯밤 허리케인이 해안을 덮쳤어."
+   }
+  ],
+  "note": "대서양은 hurricane, 태평양 서쪽은 typhoon(태풍)."
+ },
+ {
+  "level": "beginner",
+  "expression": "holiday",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(영) 휴가; 공휴일",
+  "meaning_en": "A day off from work; (British) a vacation.",
+  "examples": [
+   {
+    "en": "We're going on <b>holiday</b> to Spain.",
+    "ko": "우리 스페인으로 휴가 가."
+   }
+  ],
+  "note": "영국은 holiday, 미국은 vacation. 미국에서 the holidays는 연말 시즌을 뜻해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "honk",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "경적을 울리다",
+  "meaning_en": "To make a car horn sound.",
+  "examples": [
+   {
+    "en": "Stop <b>honking</b>, the light's still red!",
+    "ko": "빵빵거리지 좀 마, 아직 빨간불이잖아!"
+   }
+  ],
+  "note": "거위가 꽥꽥 우는 소리도 honk."
+ },
+ {
+  "level": "beginner",
+  "expression": "hop",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "깡충 뛰다; 잠깐 타다",
+  "meaning_en": "To jump on one foot; to get in or on quickly.",
+  "examples": [
+   {
+    "en": "<b>Hop</b> in, I'll give you a ride.",
+    "ko": "타, 태워다 줄게."
+   }
+  ],
+  "note": "hop on/in(올라타다), bar hopping(술집 순례)."
+ },
+ {
+  "level": "beginner",
+  "expression": "hopeful",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "희망에 찬, 기대하는",
+  "meaning_en": "Feeling that what you want will happen.",
+  "examples": [
+   {
+    "en": "We're <b>hopeful</b> that she'll recover.",
+    "ko": "그녀가 회복할 거라고 기대하고 있어."
+   }
+  ],
+  "note": "명사로 '유망주'(Olympic hopefuls)라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hostel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "호스텔",
+  "meaning_en": "A cheap place to stay, often with shared rooms.",
+  "examples": [
+   {
+    "en": "We stayed in a <b>hostel</b> to save money.",
+    "ko": "돈 아끼려고 호스텔에서 묵었어."
+   }
+  ],
+  "note": "hotel과 헷갈리지 마세요. 배낭여행자 숙소."
+ },
+ {
+  "level": "beginner",
+  "expression": "housing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주택, 주거",
+  "meaning_en": "Houses and apartments people live in.",
+  "examples": [
+   {
+    "en": "<b>Housing</b> prices keep going up.",
+    "ko": "집값이 계속 오르고 있어."
+   }
+  ],
+  "note": "housing market(주택 시장), affordable housing(서민 주택)."
+ },
+ {
+  "level": "beginner",
+  "expression": "hub",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "중심지, 허브",
+  "meaning_en": "The central or most important part of a place or activity.",
+  "examples": [
+   {
+    "en": "The city is a major tech <b>hub</b>.",
+    "ko": "그 도시는 주요 기술 중심지야."
+   }
+  ],
+  "note": "transport hub(교통 요충지). 바퀴의 '중심축'에서 나온 말."
+ }
+]

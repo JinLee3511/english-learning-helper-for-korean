@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "idle",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "한가한, 놀고 있는; 공회전하는",
+  "meaning_en": "Not working or doing anything.",
+  "examples": [
+   {
+    "en": "I hate sitting <b>idle</b> while everyone else is busy.",
+    "ko": "다들 바쁜데 나만 멀뚱히 있는 거 싫어."
+   }
+  ],
+  "note": "idle threat은 '빈말 협박', idle gossip은 '쓸데없는 수다'. 차가 공회전하는 것도 idle."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ignorant",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "무지한, 무식한",
+  "meaning_en": "Not knowing things you should know, sometimes in an offensive way.",
+  "examples": [
+   {
+    "en": "That comment was really <b>ignorant</b>.",
+    "ko": "그 말 진짜 무식했어."
+   }
+  ],
+  "note": "ignore(무시하다)와 연결해서 '무시하는'으로 착각하기 쉬워요. 편견에서 나온 무례한 발언을 비판할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "illusion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "환상, 착각",
+  "meaning_en": "A false idea or belief.",
+  "examples": [
+   {
+    "en": "I'm under no <b>illusion</b> that this will be easy.",
+    "ko": "이게 쉬울 거라는 착각은 안 해."
+   }
+  ],
+  "note": "be under no illusion(s)(~라고 착각하지 않다)가 대표 표현. optical illusion은 '착시'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "imply",
+  "type": "단어 · 동사",
+  "context": "대화",
+  "meaning_ko": "암시하다, 넌지시 말하다",
+  "meaning_en": "To suggest something without saying it directly.",
+  "examples": [
+   {
+    "en": "Are you <b>implying</b> that I'm lazy?",
+    "ko": "지금 나 게으르다는 거야?"
+   }
+  ],
+  "note": "\"Are you implying~?\"은 말에 뼈가 있을 때 따지는 단골 문장. 명사 implication."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impose",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "강요하다, 부과하다; 폐를 끼치다",
+  "meaning_en": "To force a rule or tax on people; or to cause trouble by asking for too much.",
+  "examples": [
+   {
+    "en": "I don't want to <b>impose</b>, but could I stay one more night?",
+    "ko": "폐 끼치기 싫은데, 하룻밤만 더 묵어도 될까?"
+   }
+  ],
+  "note": "I don't want to impose는 부탁할 때 쓰는 공손한 쿠션어. 뉴스에선 impose sanctions(제재를 가하다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "improvise",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "즉흥으로 하다, 임기응변하다",
+  "meaning_en": "To do something without preparing, using what is available.",
+  "examples": [
+   {
+    "en": "I forgot my notes, so I had to <b>improvise</b>.",
+    "ko": "메모를 두고 와서 즉석에서 때웠어."
+   }
+  ],
+  "note": "줄여서 improv는 '즉흥 연기 코미디'. 형용사 improvised(즉석에서 만든)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impulsive",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "충동적인",
+  "meaning_en": "Doing things suddenly without thinking carefully.",
+  "examples": [
+   {
+    "en": "I made an <b>impulsive</b> purchase and regret it.",
+    "ko": "충동구매 했는데 후회돼."
+   }
+  ],
+  "note": "명사 impulse(충동). impulse buy(충동구매)도 아주 흔한 표현."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inclined",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "~하는 경향이 있는, ~하고 싶은",
+  "meaning_en": "Wanting to do something or likely to do it.",
+  "examples": [
+   {
+    "en": "I'm <b>inclined</b> to agree with you.",
+    "ko": "네 말에 동의하는 쪽이야."
+   }
+  ],
+  "note": "I'm inclined to~는 의견을 부드럽게 말할 때 좋아요. artistically inclined(예술적 소질이 있는)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incompetent",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "무능한",
+  "meaning_en": "Not having the skill to do something properly.",
+  "examples": [
+   {
+    "en": "The manager was completely <b>incompetent</b>.",
+    "ko": "그 매니저는 완전 무능했어."
+   }
+  ],
+  "note": "직장 드라마 단골 비판. 반대 competent(유능한). 명사 incompetence."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inconsistent",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "일관성 없는, 들쭉날쭉한",
+  "meaning_en": "Not staying the same; changing in quality or behavior.",
+  "examples": [
+   {
+    "en": "His work is really <b>inconsistent</b> — great one day, sloppy the next.",
+    "ko": "걔 일 처리는 들쭉날쭉해. 하루는 잘하고 다음 날은 엉망이야."
+   }
+  ],
+  "note": "진술이 '앞뒤가 안 맞는'에도 써요. 반대 consistent."
+ },
+ {
+  "level": "intermediate",
+  "expression": "indifferent",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "무관심한, 시큰둥한",
+  "meaning_en": "Not interested or not caring.",
+  "examples": [
+   {
+    "en": "He seemed totally <b>indifferent</b> to the news.",
+    "ko": "그는 그 소식에 완전 무덤덤해 보였어."
+   }
+  ],
+  "note": "'다르지 않은'이 아니라 '관심 없는'이에요. 명사 indifference."
+ },
+ {
+  "level": "intermediate",
+  "expression": "indulge",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(마음껏) 즐기다, 탐닉하다",
+  "meaning_en": "To allow yourself to have something you enjoy.",
+  "examples": [
+   {
+    "en": "I <b>indulged</b> in a huge slice of cake.",
+    "ko": "케이크 큰 조각 하나 맘껏 먹었어."
+   }
+  ],
+  "note": "indulge yourself(자신에게 상 주다). guilty indulgence(죄책감 드는 즐거움)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inevitable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "불가피한, 피할 수 없는",
+  "meaning_en": "Certain to happen; impossible to avoid.",
+  "examples": [
+   {
+    "en": "Delays were <b>inevitable</b> with this weather.",
+    "ko": "이 날씨면 지연은 피할 수 없었지."
+   }
+  ],
+  "note": "the inevitable(피할 수 없는 일)처럼 명사로도. 부사 inevitably(어쩔 수 없이, 결국)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "infamous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "악명 높은",
+  "meaning_en": "Well known for something bad.",
+  "examples": [
+   {
+    "en": "We finally tried the <b>infamous</b> spicy noodle challenge.",
+    "ko": "그 악명 높은 매운 라면 챌린지를 드디어 해 봤어."
+   }
+  ],
+  "note": "famous의 반대가 아니라 '나쁜 쪽으로 유명한'이에요. 농담조로도 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "infuriating",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "몹시 화나게 하는",
+  "meaning_en": "Making you extremely angry.",
+  "examples": [
+   {
+    "en": "It's <b>infuriating</b> when people don't reply.",
+    "ko": "사람들이 답장 안 하면 열받아 미치겠어."
+   }
+  ],
+  "note": "annoying보다 훨씬 강한 말. 동사 infuriate, 형용사 infuriated(격분한)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inferior",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "열등한, 질이 낮은",
+  "meaning_en": "Worse in quality or lower in rank.",
+  "examples": [
+   {
+    "en": "The copy is clearly <b>inferior</b> to the original.",
+    "ko": "복사본은 확실히 원본보다 질이 떨어져."
+   }
+  ],
+  "note": "inferiority complex(열등감). than이 아니라 to를 써요. 반대 superior."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ingenious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "기발한, 독창적인",
+  "meaning_en": "Very clever and original.",
+  "examples": [
+   {
+    "en": "What an <b>ingenious</b> way to store shoes!",
+    "ko": "신발 보관하는 방법 진짜 기발하다!"
+   }
+  ],
+  "note": "ingenuous(순진한)와 철자가 비슷하니 주의. 명사 ingenuity."
+ },
+ {
+  "level": "intermediate",
+  "expression": "initiative",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "주도성, 진취성; 계획",
+  "meaning_en": "The ability to act without being told; or a new plan.",
+  "examples": [
+   {
+    "en": "She took the <b>initiative</b> and booked the venue herself.",
+    "ko": "그녀가 먼저 나서서 장소를 직접 예약했어."
+   }
+  ],
+  "note": "take the initiative(주도적으로 나서다), show initiative(적극성을 보이다). 이력서 단골 단어."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inkling",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어렴풋한 짐작, 낌새",
+  "meaning_en": "A slight idea or suspicion.",
+  "examples": [
+   {
+    "en": "I had no <b>inkling</b> that they were dating.",
+    "ko": "걔네가 사귀는 줄 전혀 눈치 못 챘어."
+   }
+  ],
+  "note": "주로 have an inkling / have no inkling 형태로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "innovative",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "혁신적인",
+  "meaning_en": "Using new methods or ideas.",
+  "examples": [
+   {
+    "en": "They're known for their <b>innovative</b> designs.",
+    "ko": "그 회사는 혁신적인 디자인으로 유명해."
+   }
+  ],
+  "note": "명사 innovation. 회사 소개·광고에 남발되는 단어이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insensitive",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "무신경한, 배려 없는",
+  "meaning_en": "Not noticing or caring about other people's feelings.",
+  "examples": [
+   {
+    "en": "Sorry, that was really <b>insensitive</b> of me.",
+    "ko": "미안, 내가 너무 무신경했다."
+   }
+  ],
+  "note": "민감하지 않다(둔하다)보다 '남 기분을 배려하지 않는'에 초점. 반대 sensitive."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "통찰(력), 깊은 이해",
+  "meaning_en": "A deep understanding of something.",
+  "examples": [
+   {
+    "en": "Thanks — that's a really useful <b>insight</b>.",
+    "ko": "고마워. 그거 정말 도움 되는 통찰이다."
+   }
+  ],
+  "note": "형용사 insightful(통찰력 있는). 회의에서 칭찬할 때 That's insightful!"
+ },
+ {
+  "level": "intermediate",
+  "expression": "insignificant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "하찮은, 사소한",
+  "meaning_en": "Not important or too small to matter.",
+  "examples": [
+   {
+    "en": "Looking at the stars makes me feel so <b>insignificant</b>.",
+    "ko": "별을 보면 내가 너무 하찮게 느껴져."
+   }
+  ],
+  "note": "statistically insignificant(통계적으로 유의미하지 않은)처럼 연구에도 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insomnia",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "불면증",
+  "meaning_en": "The condition of being unable to sleep.",
+  "examples": [
+   {
+    "en": "I've had <b>insomnia</b> since I started this job.",
+    "ko": "이 일 시작하고 나서 불면증이 생겼어."
+   }
+  ],
+  "note": "불면증 있는 사람은 insomniac."
+ },
+ {
+  "level": "intermediate",
+  "expression": "instinct",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "본능, 직감",
+  "meaning_en": "A natural feeling that makes you act without thinking.",
+  "examples": [
+   {
+    "en": "My first <b>instinct</b> was to run.",
+    "ko": "본능적으로 제일 먼저 도망치고 싶었어."
+   }
+  ],
+  "note": "trust your instincts(직감을 믿어). 부사 instinctively."
+ },
+ {
+  "level": "intermediate",
+  "expression": "integrity",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "정직함, 진실성",
+  "meaning_en": "The quality of being honest and having strong moral principles.",
+  "examples": [
+   {
+    "en": "She's a woman of real <b>integrity</b>.",
+    "ko": "그녀는 정말 원칙을 지키는 사람이야."
+   }
+  ],
+  "note": "한국어 '정직, 소신, 청렴'을 아우르는 말. 건물·데이터의 '온전함'이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intimate",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "친밀한, 사적인; 아늑한",
+  "meaning_en": "Very close and personal; or small and cozy.",
+  "examples": [
+   {
+    "en": "It was a small, <b>intimate</b> wedding.",
+    "ko": "작고 아늑한 결혼식이었어."
+   }
+  ],
+  "note": "사람 관계에 쓰면 성적인 뉘앙스가 있을 수 있으니 '친한 친구'는 close friend가 안전해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intimidate",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "겁주다, 위축시키다",
+  "meaning_en": "To make someone feel frightened or less confident.",
+  "examples": [
+   {
+    "en": "Don't let him <b>intimidate</b> you.",
+    "ko": "걔한테 기죽지 마."
+   }
+  ],
+  "note": "형용사 intimidating(위압적인, 기죽게 하는), intimidated(주눅 든)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intriguing",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "흥미로운, 궁금증을 자아내는",
+  "meaning_en": "Very interesting because it's unusual or mysterious.",
+  "examples": [
+   {
+    "en": "That's an <b>intriguing</b> idea. Tell me more.",
+    "ko": "흥미로운 생각이네. 더 얘기해 봐."
+   }
+  ],
+  "note": "interesting보다 '호기심이 확 당기는' 느낌. 동사 intrigue(호기심을 자극하다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "introvert",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "내향적인 사람",
+  "meaning_en": "A quiet person who prefers being alone or with a few people.",
+  "examples": [
+   {
+    "en": "As an <b>introvert</b>, I need a day to recover after parties.",
+    "ko": "내향인이라 파티 다녀오면 하루는 쉬어야 해."
+   }
+  ],
+  "note": "형용사 introverted. MBTI 'I'가 바로 이것. 반대 extrovert."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intrusive",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "거슬리는, 사생활을 침해하는",
+  "meaning_en": "Getting too involved in someone's private life.",
+  "examples": [
+   {
+    "en": "Sorry if that's an <b>intrusive</b> question.",
+    "ko": "너무 사적인 질문이었다면 미안해."
+   }
+  ],
+  "note": "intrusive thoughts는 '자꾸 떠오르는 원치 않는 생각'. 동사 intrude."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intuition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "직감, 직관",
+  "meaning_en": "The ability to know something without proof.",
+  "examples": [
+   {
+    "en": "My <b>intuition</b> told me something was wrong.",
+    "ko": "뭔가 잘못됐다는 직감이 들었어."
+   }
+  ],
+  "note": "gut feeling이 더 구어적. 형용사 intuitive(직관적인; 앱 등이 쓰기 쉬운)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "invaluable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "매우 귀중한",
+  "meaning_en": "Extremely useful or valuable.",
+  "examples": [
+   {
+    "en": "Your advice has been <b>invaluable</b>.",
+    "ko": "네 조언이 정말 큰 도움이 됐어."
+   }
+  ],
+  "note": "in-이 붙었지만 '가치 없는'이 아니라 '값을 매길 수 없을 만큼 귀한'. '가치 없는'은 valueless/worthless."
+ },
+ {
+  "level": "intermediate",
+  "expression": "irrational",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "비이성적인, 터무니없는",
+  "meaning_en": "Not based on reason or clear thinking.",
+  "examples": [
+   {
+    "en": "I know it's <b>irrational</b>, but I'm scared of butterflies.",
+    "ko": "말도 안 되는 거 아는데, 난 나비가 무서워."
+   }
+  ],
+  "note": "irrational fear(이유 없는 공포)가 대표 짝."
+ },
+ {
+  "level": "intermediate",
+  "expression": "irrelevant",
+  "type": "단어 · 형용사",
+  "context": "대화",
+  "meaning_ko": "관련 없는, 상관없는",
+  "meaning_en": "Not connected with the subject.",
+  "examples": [
+   {
+    "en": "Whether he's rich is <b>irrelevant</b>.",
+    "ko": "그 사람이 부자인지는 상관없어."
+   }
+  ],
+  "note": "토론할 때 That's irrelevant(그건 논점과 상관없어). 반대 relevant."
+ },
+ {
+  "level": "intermediate",
+  "expression": "irresistible",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "거부할 수 없는, 너무 매력적인",
+  "meaning_en": "Too attractive or tempting to refuse.",
+  "examples": [
+   {
+    "en": "The smell of fresh bread is <b>irresistible</b>.",
+    "ko": "갓 구운 빵 냄새는 도저히 못 참겠어."
+   }
+  ],
+  "note": "음식·사람·제안 모두에 써요. 동사 resist(저항하다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ironic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아이러니한, 역설적인",
+  "meaning_en": "Strange or funny because it's the opposite of what you expect.",
+  "examples": [
+   {
+    "en": "It's <b>ironic</b> that the fire station burned down.",
+    "ko": "소방서가 불에 탔다니 참 아이러니하네."
+   }
+  ],
+  "note": "단순한 '우연'이나 '불운'에 쓰는 건 잘못된 용법이라는 지적도 많아요. 명사 irony."
+ },
+ {
+  "level": "intermediate",
+  "expression": "itinerary",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여행 일정(표)",
+  "meaning_en": "A detailed plan for a trip.",
+  "examples": [
+   {
+    "en": "I'll email you our <b>itinerary</b>.",
+    "ko": "여행 일정표 이메일로 보내 줄게."
+   }
+  ],
+  "note": "발음 '아이티너레리'. schedule보다 '여정, 루트'에 초점."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intact",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "온전한, 손상되지 않은",
+  "meaning_en": "Not damaged or broken.",
+  "examples": [
+   {
+    "en": "Somehow the vase arrived <b>intact</b>.",
+    "ko": "어떻게 된 건지 꽃병이 멀쩡하게 도착했어."
+   }
+  ],
+  "note": "주로 remain/stay intact 형태. 마음·명성에도 써요(her reputation intact)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intake",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "섭취량, 흡입량",
+  "meaning_en": "The amount of food, drink etc. you take in.",
+  "examples": [
+   {
+    "en": "I'm trying to cut down my sugar <b>intake</b>.",
+    "ko": "설탕 섭취를 줄이려고 하는 중이야."
+   }
+  ],
+  "note": "caffeine intake, calorie intake처럼 건강 얘기에 단골."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interfere",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "간섭하다, 방해하다",
+  "meaning_en": "To get involved in something that is not your business; or to stop something from working well.",
+  "examples": [
+   {
+    "en": "Please don't <b>interfere</b> in our relationship.",
+    "ko": "우리 관계에 간섭하지 마."
+   }
+  ],
+  "note": "interfere with는 '~을 방해하다'(Screens interfere with sleep). 명사 interference."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intervene",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "개입하다, 중재하다",
+  "meaning_en": "To get involved to stop or change something.",
+  "examples": [
+   {
+    "en": "A teacher <b>intervened</b> before the fight got worse.",
+    "ko": "싸움이 커지기 전에 선생님이 끼어들었어."
+   }
+  ],
+  "note": "명사 intervention은 '(중독자 등을 위한) 가족 개입'이라는 뜻으로 드라마에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interpret",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "해석하다; 통역하다",
+  "meaning_en": "To explain or understand the meaning of something.",
+  "examples": [
+   {
+    "en": "How should I <b>interpret</b> his silence?",
+    "ko": "걔가 아무 말 안 하는 걸 어떻게 받아들여야 할까?"
+   }
+  ],
+  "note": "명사 interpretation(해석). It's open to interpretation은 '해석하기 나름'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "invincible",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "무적의",
+  "meaning_en": "Too strong to be defeated.",
+  "examples": [
+   {
+    "en": "At nineteen, I thought I was <b>invincible</b>.",
+    "ko": "열아홉 땐 내가 무적인 줄 알았어."
+   }
+  ],
+  "note": "젊은 시절의 객기를 말할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intoxicated",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "취한",
+  "meaning_en": "Drunk, or affected by drugs.",
+  "examples": [
+   {
+    "en": "The driver was <b>intoxicated</b> at the time of the crash.",
+    "ko": "운전자는 사고 당시 음주 상태였다."
+   }
+  ],
+  "note": "뉴스·경찰 용어. 회화에선 drunk. 비유적으로 '도취된'."
+ },
+ {
+  "level": "intermediate",
+  "expression": "iconic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "상징적인, 전설적인",
+  "meaning_en": "Very famous and recognized as representing something.",
+  "examples": [
+   {
+    "en": "That red dress is <b>iconic</b>.",
+    "ko": "그 빨간 드레스는 진짜 전설이지."
+   }
+  ],
+  "note": "SNS에서 '레전드, 상징적'이라는 뜻으로 아주 자주 써요. 명사 icon."
+ },
+ {
+  "level": "intermediate",
+  "expression": "identity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정체성, 신원",
+  "meaning_en": "Who someone is.",
+  "examples": [
+   {
+    "en": "Someone stole my <b>identity</b> and opened a credit card.",
+    "ko": "누가 내 신분을 도용해서 신용카드를 만들었어."
+   }
+  ],
+  "note": "identity theft(신분 도용), identity crisis(정체성 혼란)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "immerse",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "몰두하게 하다, 담그다",
+  "meaning_en": "To become completely involved in something; or to put something in liquid.",
+  "examples": [
+   {
+    "en": "I <b>immersed</b> myself in work after the breakup.",
+    "ko": "헤어지고 나서 일에만 파묻혀 지냈어."
+   }
+  ],
+  "note": "immersive(몰입감 있는) 게임·전시, immersion(몰입 교육)도 자주 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "immense",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "엄청난, 막대한",
+  "meaning_en": "Extremely large or great.",
+  "examples": [
+   {
+    "en": "It gave me <b>immense</b> satisfaction.",
+    "ko": "엄청난 만족감을 느꼈어."
+   }
+  ],
+  "note": "huge의 격식 있는 말. 부사 immensely(대단히)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "immune",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "면역이 있는; 영향받지 않는",
+  "meaning_en": "Protected from a disease; or not affected by something.",
+  "examples": [
+   {
+    "en": "After ten years here, I'm <b>immune</b> to the noise.",
+    "ko": "여기서 10년 살았더니 소음엔 면역이 됐어."
+   }
+  ],
+  "note": "immune system(면역 체계), 명사 immunity. be immune to criticism(비판에 끄떡없다)."
+ }
+]

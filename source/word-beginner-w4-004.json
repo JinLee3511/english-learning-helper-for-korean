@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "habit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "습관, 버릇",
+  "meaning_en": "Something you do regularly, often without thinking.",
+  "examples": [
+   {
+    "en": "Biting your nails is a bad <b>habit</b>.",
+    "ko": "손톱 물어뜯는 건 나쁜 버릇이야."
+   }
+  ],
+  "note": "break a habit(버릇을 고치다), out of habit(습관적으로). custom은 사회의 관습이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "haircut",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이발, 머리 자르기",
+  "meaning_en": "The act of cutting hair, or the style it is cut in.",
+  "examples": [
+   {
+    "en": "Did you get a <b>haircut</b>? It looks great!",
+    "ko": "머리 잘랐어? 잘 어울린다!"
+   }
+  ],
+  "note": "get a haircut이 기본. I cut my hair라고 하면 직접 잘랐다는 뜻이 될 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hallway",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "복도",
+  "meaning_en": "A long passage inside a building with doors to rooms.",
+  "examples": [
+   {
+    "en": "I'll wait for you in the <b>hallway</b>.",
+    "ko": "복도에서 기다릴게."
+   }
+  ],
+  "note": "hall이라고도 해요. 학교 복도 장면에서 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "handle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "처리하다, 감당하다",
+  "meaning_en": "To deal with a situation or problem.",
+  "examples": [
+   {
+    "en": "Don't worry, I'll <b>handle</b> it.",
+    "ko": "걱정 마, 내가 알아서 할게."
+   }
+  ],
+  "note": "I can't handle it(감당 못 하겠어)도 흔해요. 명사로는 '손잡이'."
+ },
+ {
+  "level": "beginner",
+  "expression": "handy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "편리한, 유용한; 손재주 있는",
+  "meaning_en": "Useful and easy to use; good at fixing things.",
+  "examples": [
+   {
+    "en": "This little knife is really <b>handy</b>.",
+    "ko": "이 작은 칼 진짜 유용해."
+   }
+  ],
+  "note": "come in handy(쓸모 있다)가 자주 쓰는 표현. 한국어 '핸드폰'의 handy는 독일식 영어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hang",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "걸다, 매달다",
+  "meaning_en": "To attach something so it hangs down from above.",
+  "examples": [
+   {
+    "en": "<b>Hang</b> your coat by the door.",
+    "ko": "코트는 문 옆에 걸어."
+   }
+  ],
+  "note": "hang out(놀다), Hang on(잠깐만)도 필수. '교수형'의 과거형만 hanged, 나머지는 hung."
+ },
+ {
+  "level": "beginner",
+  "expression": "hardly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "거의 ~않다",
+  "meaning_en": "Almost not.",
+  "examples": [
+   {
+    "en": "I can <b>hardly</b> hear you, the music's too loud.",
+    "ko": "음악이 너무 커서 네 말이 거의 안 들려."
+   }
+  ],
+  "note": "'열심히'가 아니에요! 열심히는 hard. 이 자체로 부정이라 not과 같이 쓰지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "harm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해, 피해",
+  "meaning_en": "Physical or mental damage.",
+  "examples": [
+   {
+    "en": "There's no <b>harm</b> in asking.",
+    "ko": "물어봐서 손해 볼 건 없잖아."
+   }
+  ],
+  "note": "No harm done(괜찮아, 별일 없었어)도 자주 써요. 형용사 harmful, harmless."
+ },
+ {
+  "level": "beginner",
+  "expression": "harsh",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "가혹한, 거친",
+  "meaning_en": "Too strong, severe, or unkind.",
+  "examples": [
+   {
+    "en": "That's a bit <b>harsh</b>, don't you think?",
+    "ko": "그건 좀 심하지 않아?"
+   }
+  ],
+  "note": "말·비판·날씨·빛에 다 써요. harsh words(심한 말)."
+ },
+ {
+  "level": "beginner",
+  "expression": "harvest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수확, 추수",
+  "meaning_en": "The time when crops are gathered, or the crops themselves.",
+  "examples": [
+   {
+    "en": "It was a good <b>harvest</b> this year.",
+    "ko": "올해는 수확이 좋았어."
+   }
+  ],
+  "note": "동사로도 써요. 추석을 영어로 설명할 때 harvest festival이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hassle",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "귀찮은 일, 번거로움",
+  "meaning_en": "Something annoying that takes time and effort.",
+  "examples": [
+   {
+    "en": "Renewing my passport was such a <b>hassle</b>.",
+    "ko": "여권 갱신하는 거 진짜 번거로웠어."
+   }
+  ],
+  "note": "It's no hassle(전혀 귀찮지 않아)도 흔해요. 동사 hassle은 '들볶다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "haunted",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "귀신 나오는, 유령이 사는",
+  "meaning_en": "Visited by ghosts.",
+  "examples": [
+   {
+    "en": "People say that old house is <b>haunted</b>.",
+    "ko": "사람들이 그 낡은 집에 귀신 나온대."
+   }
+  ],
+  "note": "haunted house는 '흉가' 또는 놀이공원 '귀신의 집'. 동사 haunt는 기억이 '계속 괴롭히다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "headache",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "두통; 골칫거리",
+  "meaning_en": "A pain in your head; a problem that annoys you.",
+  "examples": [
+   {
+    "en": "I have a terrible <b>headache</b>.",
+    "ko": "머리가 너무 아파."
+   }
+  ],
+  "note": "have a headache(a 필수). 비유적으로 '골칫거리'(This project is a real headache)."
+ },
+ {
+  "level": "beginner",
+  "expression": "headline",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "(기사) 헤드라인, 주요 뉴스",
+  "meaning_en": "The title of a news story in large letters.",
+  "examples": [
+   {
+    "en": "The story made <b>headlines</b> around the world.",
+    "ko": "그 소식은 전 세계 뉴스 헤드라인을 장식했어."
+   }
+  ],
+  "note": "make headlines(화제가 되다)가 단골 표현. 동사로는 공연의 '메인 무대에 서다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "heal",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "낫다, 치유되다",
+  "meaning_en": "To become healthy again after an injury.",
+  "examples": [
+   {
+    "en": "The cut <b>healed</b> in a few days.",
+    "ko": "베인 상처가 며칠 만에 나았어."
+   }
+  ],
+  "note": "상처·마음에 다 써요. 명사 healing(힐링)은 한국어처럼 '휴식'보단 '치유'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "heat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "더위, 열",
+  "meaning_en": "High temperature; hot weather.",
+  "examples": [
+   {
+    "en": "I can't stand this <b>heat</b>!",
+    "ko": "이 더위 못 참겠어!"
+   }
+  ],
+  "note": "heat wave(폭염). 동사 heat up은 '데우다'. in the heat of the moment(순간 욱해서)."
+ },
+ {
+  "level": "beginner",
+  "expression": "heaven",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "천국",
+  "meaning_en": "The place where God lives; a wonderful place or feeling.",
+  "examples": [
+   {
+    "en": "This chocolate cake is <b>heaven</b>.",
+    "ko": "이 초콜릿 케이크 천국의 맛이야."
+   }
+  ],
+  "note": "For heaven's sake!(제발 좀!), Thank heavens!(다행이다!)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "height",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "키, 높이",
+  "meaning_en": "How tall someone or something is.",
+  "examples": [
+   {
+    "en": "What's your <b>height</b>?",
+    "ko": "키가 몇이에요?"
+   }
+  ],
+  "note": "발음 주의: '하이트'(weight와 헷갈리지 않게). 영어권에선 How tall are you?가 더 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "helpful",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "도움이 되는",
+  "meaning_en": "Useful; willing to help.",
+  "examples": [
+   {
+    "en": "Thanks, that was really <b>helpful</b>.",
+    "ko": "고마워, 정말 도움 됐어."
+   }
+  ],
+  "note": "사람에게 쓰면 '친절히 잘 도와주는'. 반대는 unhelpful."
+ },
+ {
+  "level": "beginner",
+  "expression": "hesitate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "망설이다, 주저하다",
+  "meaning_en": "To pause before doing or saying something because you're unsure.",
+  "examples": [
+   {
+    "en": "Don't <b>hesitate</b> to call me if you need anything.",
+    "ko": "필요한 거 있으면 주저 말고 전화해."
+   }
+  ],
+  "note": "이메일 끝 단골 문장 Please don't hesitate to contact me. 명사 hesitation."
+ },
+ {
+  "level": "beginner",
+  "expression": "hike",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "하이킹, 도보 여행",
+  "meaning_en": "A long walk in the countryside or mountains.",
+  "examples": [
+   {
+    "en": "We went on a <b>hike</b> up the mountain.",
+    "ko": "우리 산에 하이킹 갔어."
+   }
+  ],
+  "note": "뉴스에선 '대폭 인상'(price hike, rate hike)이라는 뜻으로 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hint",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "힌트, 암시",
+  "meaning_en": "A small clue or suggestion.",
+  "examples": [
+   {
+    "en": "Can you give me a <b>hint</b>?",
+    "ko": "힌트 좀 줄래?"
+   }
+  ],
+  "note": "take a hint(눈치채다), drop a hint(넌지시 알리다). 맛의 '약간'(a hint of lemon)."
+ },
+ {
+  "level": "beginner",
+  "expression": "hire",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "고용하다, 채용하다",
+  "meaning_en": "To employ someone; to pay to use something for a while.",
+  "examples": [
+   {
+    "en": "We're <b>hiring</b> two new designers.",
+    "ko": "디자이너 두 명 새로 채용하고 있어요."
+   }
+  ],
+  "note": "반대는 fire(해고하다). 영국에선 '빌리다'(hire a car)라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hollow",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "속이 빈; 공허한",
+  "meaning_en": "Empty inside; without real meaning.",
+  "examples": [
+   {
+    "en": "The tree trunk was <b>hollow</b>.",
+    "ko": "나무 몸통 속이 텅 비어 있었어."
+   }
+  ],
+  "note": "hollow promise(빈말), hollow victory(공허한 승리)처럼 비유로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "homesick",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "향수병에 걸린, 집이 그리운",
+  "meaning_en": "Missing your home and family while you're away.",
+  "examples": [
+   {
+    "en": "I got really <b>homesick</b> during my first month abroad.",
+    "ko": "외국 나간 첫 달에 집이 엄청 그리웠어."
+   }
+  ],
+  "note": "feel homesick, get homesick. 명사 homesickness."
+ },
+ {
+  "level": "beginner",
+  "expression": "honest",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "정직한, 솔직한",
+  "meaning_en": "Truthful; not lying or cheating.",
+  "examples": [
+   {
+    "en": "To be <b>honest</b>, I didn't like the movie.",
+    "ko": "솔직히 그 영화 별로였어."
+   }
+  ],
+  "note": "h는 묵음이라 an honest man. To be honest는 줄여서 TBH."
+ },
+ {
+  "level": "beginner",
+  "expression": "honestly",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "솔직히; 정말이지",
+  "meaning_en": "Truly; used to stress what you're saying or to show annoyance.",
+  "examples": [
+   {
+    "en": "<b>Honestly</b>, I have no idea what he's talking about.",
+    "ko": "솔직히 쟤가 무슨 말 하는지 하나도 모르겠어."
+   }
+  ],
+  "note": "짜증 섞인 '아 진짜!'(Oh, honestly!)로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "honor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영광, 명예",
+  "meaning_en": "Great respect; a privilege.",
+  "examples": [
+   {
+    "en": "It's an <b>honor</b> to meet you.",
+    "ko": "만나 뵙게 되어 영광입니다."
+   }
+  ],
+  "note": "in honor of(~을 기념하여). 영국식 철자 honour, h 묵음이라 an honor."
+ },
+ {
+  "level": "beginner",
+  "expression": "hook",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고리, 갈고리",
+  "meaning_en": "A curved piece of metal for hanging things or catching fish.",
+  "examples": [
+   {
+    "en": "Hang your keys on the <b>hook</b>.",
+    "ko": "열쇠는 고리에 걸어 둬."
+   }
+  ],
+  "note": "off the hook은 '곤경에서 벗어난', 노래의 hook은 '귀에 꽂히는 부분'."
+ },
+ {
+  "level": "beginner",
+  "expression": "hopefully",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "바라건대, ~하면 좋겠다",
+  "meaning_en": "Used to say what you hope will happen.",
+  "examples": [
+   {
+    "en": "<b>Hopefully</b>, the rain will stop by noon.",
+    "ko": "정오쯤엔 비가 그치면 좋겠다."
+   }
+  ],
+  "note": "대화에서 I hope 대신 문장 앞에 아주 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "horrible",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "끔찍한, 지독한",
+  "meaning_en": "Very bad or unpleasant.",
+  "examples": [
+   {
+    "en": "The weather was <b>horrible</b> all week.",
+    "ko": "일주일 내내 날씨가 최악이었어."
+   }
+  ],
+  "note": "terrible과 비슷. 사람에게 쓰면 '못된'(He was horrible to me)."
+ },
+ {
+  "level": "beginner",
+  "expression": "host",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "주최하다, 진행하다",
+  "meaning_en": "To organize an event or present a show.",
+  "examples": [
+   {
+    "en": "We're <b>hosting</b> a party on Saturday.",
+    "ko": "우리 토요일에 파티 열어."
+   }
+  ],
+  "note": "명사로 '주인, 진행자'. 여성형 hostess는 요즘 잘 안 쓰는 추세예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "household",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가정, 가구(家口)",
+  "meaning_en": "All the people living together in one house.",
+  "examples": [
+   {
+    "en": "Most <b>households</b> have at least one car.",
+    "ko": "대부분의 가정에 차가 최소 한 대는 있어."
+   }
+  ],
+  "note": "household chores(집안일), household name(누구나 아는 이름)."
+ },
+ {
+  "level": "beginner",
+  "expression": "hug",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "껴안다, 포옹하다",
+  "meaning_en": "To put your arms around someone.",
+  "examples": [
+   {
+    "en": "She <b>hugged</b> me tightly at the airport.",
+    "ko": "공항에서 그녀가 나를 꽉 안아줬어."
+   }
+  ],
+  "note": "명사로 give someone a hug. 영어권에선 인사로도 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "huge",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "거대한, 엄청난",
+  "meaning_en": "Extremely big.",
+  "examples": [
+   {
+    "en": "That's a <b>huge</b> relief.",
+    "ko": "진짜 다행이다."
+   }
+  ],
+  "note": "big의 강한 버전. a huge fan(열성 팬)처럼 정도를 말할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "humble",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "겸손한; 소박한",
+  "meaning_en": "Not proud; simple and not expensive.",
+  "examples": [
+   {
+    "en": "Despite his success, he's still very <b>humble</b>.",
+    "ko": "그렇게 성공했는데도 그 사람은 여전히 겸손해."
+   }
+  ],
+  "note": "in my humble opinion(제 소견으론), humble beginnings(미천한 출발)."
+ },
+ {
+  "level": "beginner",
+  "expression": "humid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "습한, 눅눅한",
+  "meaning_en": "Hot and wet (of air or weather).",
+  "examples": [
+   {
+    "en": "Seoul summers are so hot and <b>humid</b>.",
+    "ko": "서울 여름은 진짜 덥고 습해."
+   }
+  ],
+  "note": "명사 humidity. 끈적한 더위는 muggy라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "humidifier",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가습기",
+  "meaning_en": "A machine that adds moisture to dry air.",
+  "examples": [
+   {
+    "en": "I sleep with a <b>humidifier</b> on in the winter.",
+    "ko": "겨울엔 가습기 틀어 놓고 자."
+   }
+  ],
+  "note": "반대로 습기를 없애는 제습기는 dehumidifier. 형용사 humid(습한)에서 나왔어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hurry",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "서두르다",
+  "meaning_en": "To move or do things quickly.",
+  "examples": [
+   {
+    "en": "<b>Hurry</b> up, we're going to miss the bus!",
+    "ko": "서둘러, 버스 놓치겠어!"
+   }
+  ],
+  "note": "I'm in a hurry(나 급해), No hurry(천천히 해)도 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hurt",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "아프다; 다치게 하다",
+  "meaning_en": "To feel pain; to cause pain or injury.",
+  "examples": [
+   {
+    "en": "My back <b>hurts</b> from sitting all day.",
+    "ko": "하루 종일 앉아 있었더니 허리가 아파."
+   }
+  ],
+  "note": "과거형도 hurt. 마음을 상하게 할 때도(You hurt my feelings)."
+ },
+ {
+  "level": "beginner",
+  "expression": "hairdresser",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미용사",
+  "meaning_en": "A person who cuts and styles hair.",
+  "examples": [
+   {
+    "en": "My <b>hairdresser</b> talked me into bangs.",
+    "ko": "미용사가 앞머리 자르라고 설득했어."
+   }
+  ],
+  "note": "남성 이발사는 barber. 미용실은 hair salon."
+ },
+ {
+  "level": "beginner",
+  "expression": "harbor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "항구",
+  "meaning_en": "A sheltered area of water where ships stay.",
+  "examples": [
+   {
+    "en": "We had dinner overlooking the <b>harbor</b>.",
+    "ko": "우리는 항구가 내려다보이는 곳에서 저녁을 먹었어."
+   }
+  ],
+  "note": "동사로 감정을 '품다'(harbor a grudge). 영국식 철자 harbour."
+ },
+ {
+  "level": "beginner",
+  "expression": "hardworking",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "근면한, 열심히 일하는",
+  "meaning_en": "Putting a lot of effort into work.",
+  "examples": [
+   {
+    "en": "She's the most <b>hardworking</b> person on the team.",
+    "ko": "그녀는 팀에서 제일 성실한 사람이야."
+   }
+  ],
+  "note": "hard-working으로도 써요. 칭찬할 때 diligent보다 훨씬 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "harmful",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "해로운",
+  "meaning_en": "Causing damage or injury.",
+  "examples": [
+   {
+    "en": "Smoking is <b>harmful</b> to your health.",
+    "ko": "흡연은 건강에 해로워."
+   }
+  ],
+  "note": "harmful to + 대상. 반대는 harmless(무해한)."
+ },
+ {
+  "level": "beginner",
+  "expression": "headquarters",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "본사, 본부",
+  "meaning_en": "The main office of a company or organization.",
+  "examples": [
+   {
+    "en": "The company's <b>headquarters</b> is in London.",
+    "ko": "그 회사 본사는 런던에 있어."
+   }
+  ],
+  "note": "줄여서 HQ. 단수·복수 같은 형태로 s를 빼지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "heartbroken",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "비통한, 가슴이 찢어지는",
+  "meaning_en": "Extremely sad.",
+  "examples": [
+   {
+    "en": "She was <b>heartbroken</b> when her dog died.",
+    "ko": "강아지가 죽었을 때 그녀는 너무 슬퍼했어."
+   }
+  ],
+  "note": "실연뿐 아니라 큰 슬픔에 두루 써요. 명사 heartbreak."
+ },
+ {
+  "level": "beginner",
+  "expression": "heater",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "난방기, 히터",
+  "meaning_en": "A machine that warms a room or water.",
+  "examples": [
+   {
+    "en": "Can you turn on the <b>heater</b>? It's cold.",
+    "ko": "히터 좀 켜줄래? 추워."
+   }
+  ],
+  "note": "중앙난방은 heating. 온수기는 water heater."
+ },
+ {
+  "level": "beginner",
+  "expression": "helmet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "헬멧, 안전모",
+  "meaning_en": "A hard hat that protects your head.",
+  "examples": [
+   {
+    "en": "Always wear a <b>helmet</b> when you ride.",
+    "ko": "자전거 탈 땐 항상 헬멧 써."
+   }
+  ],
+  "note": "발음은 '헬밋'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hiccup",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "딸꾹질; 작은 문제",
+  "meaning_en": "A sudden noise from your throat; a small problem or delay.",
+  "examples": [
+   {
+    "en": "There was a small <b>hiccup</b> with the booking.",
+    "ko": "예약에 작은 문제가 하나 있었어."
+   }
+  ],
+  "note": "have the hiccups(딸꾹질하다). 비유적으로 '사소한 차질'에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "highlight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "하이라이트, 가장 좋은 부분",
+  "meaning_en": "The best or most exciting part of something.",
+  "examples": [
+   {
+    "en": "The <b>highlight</b> of the trip was the boat tour.",
+    "ko": "여행의 백미는 보트 투어였어."
+   }
+  ],
+  "note": "동사로 '강조하다, 형광펜 칠하다'. 머리 '부분 염색'도 highlights."
+ }
+]

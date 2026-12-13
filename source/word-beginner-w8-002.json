@@ -1,0 +1,804 @@
+[
+ {
+  "level": "beginner",
+  "expression": "sibling",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "형제자매",
+  "meaning_en": "A brother or sister.",
+  "examples": [
+   {
+    "en": "Do you have any <b>siblings</b>?",
+    "ko": "형제자매 있어?"
+   }
+  ],
+  "note": "성별 구분 없이 형제·자매·남매를 모두 가리켜서 편리해요. sibling rivalry는 '형제간 경쟁'."
+ },
+ {
+  "level": "beginner",
+  "expression": "sidewalk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인도, 보도",
+  "meaning_en": "A paved path for walking beside a street.",
+  "examples": [
+   {
+    "en": "Someone parked right on the <b>sidewalk</b>.",
+    "ko": "누가 인도 위에 떡하니 주차했어."
+   }
+  ],
+  "note": "미국식이고, 영국에서는 pavement라고 해요. 횡단보도는 crosswalk."
+ },
+ {
+  "level": "beginner",
+  "expression": "sigh",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "한숨 쉬다",
+  "meaning_en": "To breathe out loudly because you are tired, sad or relieved.",
+  "examples": [
+   {
+    "en": "She <b>sighed</b> and said, Fine, I'll do it.",
+    "ko": "걔가 한숨 쉬더니 '알았어, 내가 할게' 하더라."
+   }
+  ],
+  "note": "명사로 a sigh of relief는 '안도의 한숨'. 문자에서는 그냥 *sigh*라고 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sightseeing",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "관광, 구경",
+  "meaning_en": "Visiting famous or interesting places as a tourist.",
+  "examples": [
+   {
+    "en": "We spent the whole day <b>sightseeing</b> in Rome.",
+    "ko": "로마에서 하루 종일 관광했어."
+   }
+  ],
+  "note": "go sightseeing(관광하러 가다)이 기본 틀이에요. 명소는 sights, 관광 명소는 tourist attractions."
+ },
+ {
+  "level": "beginner",
+  "expression": "signature",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "서명; 대표하는 (것)",
+  "meaning_en": "Your name written in your own way; also, something a person or place is known for.",
+  "examples": [
+   {
+    "en": "I need your <b>signature</b> at the bottom.",
+    "ko": "맨 아래에 서명 부탁드려요."
+   },
+   {
+    "en": "Try the pasta. It's their <b>signature</b> dish.",
+    "ko": "파스타 먹어 봐. 여기 대표 메뉴야."
+   }
+  ],
+  "note": "연예인 '사인'은 autograph예요. sign은 동사(서명하다)이고, 명사로 쓰면 '표지판'이 됩니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "silly",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "바보 같은, 유치한, 엉뚱한",
+  "meaning_en": "Not serious or sensible, often in a harmless or funny way.",
+  "examples": [
+   {
+    "en": "It's a <b>silly</b> question, but where's the bathroom?",
+    "ko": "바보 같은 질문인데, 화장실 어디야?"
+   },
+   {
+    "en": "Stop being <b>silly</b> and eat your dinner.",
+    "ko": "장난 그만 치고 밥 먹어."
+   }
+  ],
+  "note": "stupid보다 훨씬 부드럽고 귀여운 느낌이라 친구나 아이에게 편하게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sincerely",
+  "type": "단어 · 부사",
+  "context": "직장",
+  "meaning_ko": "진심으로",
+  "meaning_en": "In an honest and genuine way.",
+  "examples": [
+   {
+    "en": "I <b>sincerely</b> apologize for the delay.",
+    "ko": "지연된 점 진심으로 사과드립니다."
+   }
+  ],
+  "note": "이메일·편지 맺음말 Sincerely,는 '드림, 올림' 정도의 격식 표현이에요. 형용사는 sincere."
+ },
+ {
+  "level": "beginner",
+  "expression": "single",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "미혼의, 애인이 없는; 단 하나의",
+  "meaning_en": "Not married or in a relationship; also, only one.",
+  "examples": [
+   {
+    "en": "Is your brother still <b>single</b>?",
+    "ko": "너희 오빠 아직 솔로야?"
+   },
+   {
+    "en": "I didn't sleep a <b>single</b> minute last night.",
+    "ko": "어젯밤에 단 1분도 못 잤어."
+   }
+  ],
+  "note": "'솔로'는 영어로 single이 자연스러워요. not a single ~은 '단 하나도 ~없는'이라는 강조 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "sink",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "싱크대, 세면대",
+  "meaning_en": "A basin with a tap for washing dishes or hands.",
+  "examples": [
+   {
+    "en": "Just leave the dishes in the <b>sink</b>.",
+    "ko": "설거지거리는 그냥 싱크대에 둬."
+   }
+  ],
+  "note": "동사로는 '가라앉다'(sink-sank-sunk). It hasn't sunk in yet은 '아직 실감이 안 나'라는 자주 쓰는 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sip",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "홀짝이다, 조금씩 마시다",
+  "meaning_en": "To drink something slowly in small amounts.",
+  "examples": [
+   {
+    "en": "She <b>sipped</b> her coffee and stared out the window.",
+    "ko": "걔는 커피를 홀짝이면서 창밖을 바라봤어."
+   }
+  ],
+  "note": "명사로 take a sip(한 모금 마시다). Can I have a sip?은 '한 입만'의 음료 버전이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sitcom",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시트콤",
+  "meaning_en": "A funny TV series about the same characters in everyday situations.",
+  "examples": [
+   {
+    "en": "I learned a lot of English from watching <b>sitcoms</b>.",
+    "ko": "시트콤 보면서 영어 많이 배웠어."
+   }
+  ],
+  "note": "situation comedy의 줄임말. 드라마는 보통 TV show, series라고 하고 drama는 '진지한 장르'를 가리켜요."
+ },
+ {
+  "level": "beginner",
+  "expression": "skilled",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "숙련된, 능숙한",
+  "meaning_en": "Having the ability and training to do something well.",
+  "examples": [
+   {
+    "en": "We need someone <b>skilled</b> at video editing.",
+    "ko": "영상 편집 잘하는 사람이 필요해."
+   }
+  ],
+  "note": "skilled at/in ~ 형태로 써요. skillful은 '솜씨 좋은'으로 비슷하고, skilled worker는 '숙련공'."
+ },
+ {
+  "level": "beginner",
+  "expression": "skincare",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "피부 관리, 스킨케어",
+  "meaning_en": "Products and routines used to keep your skin healthy.",
+  "examples": [
+   {
+    "en": "My <b>skincare</b> routine is just washing my face.",
+    "ko": "내 피부 관리 루틴은 그냥 세수하는 거야."
+   }
+  ],
+  "note": "한국에서 '스킨'이라 부르는 토너는 영어로 toner예요. skin은 그냥 '피부'라서 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "skinny",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "깡마른, 비쩍 마른",
+  "meaning_en": "Very thin, often too thin.",
+  "examples": [
+   {
+    "en": "He was so <b>skinny</b> in high school.",
+    "ko": "걔 고등학교 땐 엄청 말랐었어."
+   }
+  ],
+  "note": "slim은 칭찬, skinny는 약간 부정적일 수 있어요. skinny jeans처럼 옷에는 '딱 붙는'이란 뜻."
+ },
+ {
+  "level": "beginner",
+  "expression": "skip",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "건너뛰다, 빼먹다",
+  "meaning_en": "To not do or attend something you usually do.",
+  "examples": [
+   {
+    "en": "I <b>skipped</b> breakfast and now I'm starving.",
+    "ko": "아침 걸렀더니 지금 배고파 죽겠어."
+   },
+   {
+    "en": "Let's <b>skip</b> the small talk.",
+    "ko": "인사치레는 건너뛰자."
+   }
+  ],
+  "note": "skip class(수업 빼먹다), skip a song(곡 넘기다). 광고의 '건너뛰기' 버튼도 skip."
+ },
+ {
+  "level": "beginner",
+  "expression": "slang",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "속어, 은어",
+  "meaning_en": "Very informal words used in casual speech.",
+  "examples": [
+   {
+    "en": "I don't get half the <b>slang</b> my students use.",
+    "ko": "학생들이 쓰는 속어 절반은 못 알아듣겠어."
+   }
+  ],
+  "note": "셀 수 없는 명사로 주로 써요. a slang word / slang term처럼 개별 단어를 가리킬 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slap",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "찰싹 때리다, 손바닥으로 치다",
+  "meaning_en": "To hit someone or something with an open hand.",
+  "examples": [
+   {
+    "en": "She <b>slapped</b> his hand away from her fries.",
+    "ko": "걔가 자기 감자튀김에 손 대는 남자 손을 찰싹 쳐냈어."
+   }
+  ],
+  "note": "a slap on the wrist는 '솜방망이 처벌'. 슬랭으로 This song slaps는 '이 노래 끝내준다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sleepover",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "친구 집에서 자고 오기, 파자마 파티",
+  "meaning_en": "A party where kids stay overnight at a friend's house.",
+  "examples": [
+   {
+    "en": "Can I have a <b>sleepover</b> at Mina's on Friday?",
+    "ko": "금요일에 미나네서 자고 와도 돼?"
+   }
+  ],
+  "note": "주로 아이들 사이 이야기예요. 어른이 하룻밤 묵는 건 stay over, crash at ~'s place."
+ },
+ {
+  "level": "beginner",
+  "expression": "sleepy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "졸린; 한적한",
+  "meaning_en": "Feeling ready to sleep; also, quiet with little activity.",
+  "examples": [
+   {
+    "en": "I always get <b>sleepy</b> after lunch.",
+    "ko": "점심 먹고 나면 항상 졸려."
+   },
+   {
+    "en": "It's a <b>sleepy</b> little town by the lake.",
+    "ko": "호숫가에 있는 한적한 작은 마을이야."
+   }
+  ],
+  "note": "tired는 '피곤한', sleepy는 '잠이 오는'. 장소에 쓰면 '조용하고 활기 없는'이라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sleeve",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "소매",
+  "meaning_en": "The part of a piece of clothing that covers your arm.",
+  "examples": [
+   {
+    "en": "The <b>sleeves</b> are too long. Do you have a smaller size?",
+    "ko": "소매가 너무 길어요. 더 작은 사이즈 있어요?"
+   }
+  ],
+  "note": "short-sleeved(반팔), sleeveless(민소매). have something up your sleeve는 '비장의 카드가 있다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "slice",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "(얇게 썬) 한 조각",
+  "meaning_en": "A thin flat piece cut from something.",
+  "examples": [
+   {
+    "en": "Can I have another <b>slice</b> of pizza?",
+    "ko": "피자 한 조각 더 먹어도 돼?"
+   }
+  ],
+  "note": "동사로 '얇게 썰다'. a slice of life는 '일상의 한 단면'이라는 장르 이름이기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slightly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "약간, 조금",
+  "meaning_en": "A little.",
+  "examples": [
+   {
+    "en": "I'm <b>slightly</b> annoyed, but I'll get over it.",
+    "ko": "살짝 짜증 나긴 하는데 금방 괜찮아질 거야."
+   }
+  ],
+  "note": "a little보다 살짝 격식 있고 완곡한 느낌이에요. 불만을 부드럽게 말할 때 유용해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slim",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "날씬한; (가능성이) 희박한",
+  "meaning_en": "Thin in an attractive way; also, very small.",
+  "examples": [
+   {
+    "en": "The chances of getting a refund are pretty <b>slim</b>.",
+    "ko": "환불받을 가능성은 꽤 희박해."
+   }
+  ],
+  "note": "slim chance는 '희박한 가능성'. 몸매에 쓰면 skinny와 달리 긍정적인 '날씬한'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slip",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "미끄러지다; 무심코 나오다",
+  "meaning_en": "To slide and lose your balance; also, to come out by accident.",
+  "examples": [
+   {
+    "en": "I <b>slipped</b> on the ice and hurt my wrist.",
+    "ko": "얼음에서 미끄러져서 손목 다쳤어."
+   },
+   {
+    "en": "Sorry, it just <b>slipped</b> out.",
+    "ko": "미안, 나도 모르게 말이 튀어나왔어."
+   }
+  ],
+  "note": "It slipped my mind는 '깜빡했어'라는 아주 흔한 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slipper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "실내화",
+  "meaning_en": "A soft shoe you wear inside the house.",
+  "examples": [
+   {
+    "en": "Take your shoes off and grab a pair of <b>slippers</b>.",
+    "ko": "신발 벗고 실내화 하나 신어."
+   }
+  ],
+  "note": "한국의 '슬리퍼(쪼리, 삼선)'는 영어로 flip-flops, slides예요. slippers는 집 안에서 신는 실내화입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "slippery",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "미끄러운",
+  "meaning_en": "Smooth or wet and hard to stand on or hold.",
+  "examples": [
+   {
+    "en": "Careful, the floor is <b>slippery</b>.",
+    "ko": "조심해, 바닥 미끄러워."
+   }
+  ],
+  "note": "a slippery slope는 '한번 시작하면 걷잡을 수 없는 일'이라는 뜻으로 토론에서 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slogan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "구호, 광고 문구",
+  "meaning_en": "A short, memorable phrase used in ads or campaigns.",
+  "examples": [
+   {
+    "en": "Their new <b>slogan</b> is catchy but kind of cheesy.",
+    "ko": "새 광고 문구가 귀에 쏙 들어오긴 하는데 좀 오글거려."
+   }
+  ],
+  "note": "광고 문구는 tagline이라고도 해요. catchy slogan(입에 붙는 슬로건)이 단골 짝꿍."
+ },
+ {
+  "level": "beginner",
+  "expression": "smelly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "냄새나는, 고약한 냄새가 나는",
+  "meaning_en": "Having a bad smell.",
+  "examples": [
+   {
+    "en": "Your gym bag is so <b>smelly</b>.",
+    "ko": "네 운동 가방 냄새 진짜 심하다."
+   }
+  ],
+  "note": "stinky도 같은 뜻이에요. 좋은 냄새에는 쓰지 않아요(좋은 향은 smells nice)."
+ },
+ {
+  "level": "beginner",
+  "expression": "smooth",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "매끄러운, 순조로운",
+  "meaning_en": "Even and without bumps; also, happening without problems.",
+  "examples": [
+   {
+    "en": "The flight was really <b>smooth</b>.",
+    "ko": "비행이 정말 순탄했어."
+   },
+   {
+    "en": "<b>Smooth</b> move, dude.",
+    "ko": "잘~한다, 진짜. (비꼬는 말)"
+   }
+  ],
+  "note": "Smooth move는 칭찬이지만 반어적으로 '잘~한다'라고 놀릴 때도 써요. smooth talker는 '말 잘하는(번지르르한) 사람'."
+ },
+ {
+  "level": "beginner",
+  "expression": "snack",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "간식",
+  "meaning_en": "A small amount of food eaten between meals.",
+  "examples": [
+   {
+    "en": "I'm going to grab a quick <b>snack</b> before the movie.",
+    "ko": "영화 보기 전에 간단히 간식 좀 먹을게."
+   }
+  ],
+  "note": "동사로 snack on ~(~를 간식으로 먹다). 과자 종류 전체는 snacks, 감자칩은 chips예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sneakers",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "운동화",
+  "meaning_en": "Comfortable shoes with rubber soles, used for sports or casual wear.",
+  "examples": [
+   {
+    "en": "I'm wearing <b>sneakers</b>, so I'm fine walking.",
+    "ko": "운동화 신어서 걸어도 괜찮아."
+   }
+  ],
+  "note": "미국식이에요. 영국에서는 trainers. 한 짝은 a sneaker, 한 켤레는 a pair of sneakers."
+ },
+ {
+  "level": "beginner",
+  "expression": "sneeze",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "재채기하다",
+  "meaning_en": "To suddenly blow air out of your nose and mouth.",
+  "examples": [
+   {
+    "en": "I can't stop <b>sneezing</b>. I think it's allergies.",
+    "ko": "재채기가 안 멈춰. 알레르기인가 봐."
+   }
+  ],
+  "note": "누가 재채기하면 Bless you라고 해 주는 게 예의예요. not to be sneezed at은 '무시 못 할'."
+ },
+ {
+  "level": "beginner",
+  "expression": "sniff",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "킁킁 냄새 맡다; 훌쩍이다",
+  "meaning_en": "To breathe in through your nose to smell something, or because you are crying.",
+  "examples": [
+   {
+    "en": "The dog <b>sniffed</b> my bag and started barking.",
+    "ko": "개가 내 가방 냄새를 킁킁 맡더니 짖기 시작했어."
+   }
+  ],
+  "note": "sniff out은 '냄새로 찾아내다, 알아채다'. 콧물 때문에 훌쩍이는 것도 sniff, sniffle이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "snooze",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "알람을 미루다; 잠깐 자다",
+  "meaning_en": "To sleep for a short time, or to delay an alarm for a few minutes.",
+  "examples": [
+   {
+    "en": "I hit <b>snooze</b> four times this morning.",
+    "ko": "오늘 아침에 알람 미루기 네 번 눌렀어."
+   }
+  ],
+  "note": "You snooze, you lose는 '꾸물대면 기회 놓친다'는 말장난 속담이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "snore",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "코를 골다",
+  "meaning_en": "To make a loud noise through your nose while sleeping.",
+  "examples": [
+   {
+    "en": "My roommate <b>snores</b> like a chainsaw.",
+    "ko": "룸메이트가 전기톱처럼 코를 골아."
+   }
+  ],
+  "note": "명사도 snore. 지루하다는 의미로 문자에 snore라고만 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "soak",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "담가 두다, 흠뻑 적시다",
+  "meaning_en": "To leave something in liquid, or to make something completely wet.",
+  "examples": [
+   {
+    "en": "<b>Soak</b> the beans overnight before you cook them.",
+    "ko": "콩은 요리하기 전에 하룻밤 물에 불려."
+   }
+  ],
+  "note": "soak up은 '흡수하다, (분위기를) 만끽하다'. soak up the sun(햇볕을 즐기다)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "soaked",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "흠뻑 젖은",
+  "meaning_en": "Completely wet.",
+  "examples": [
+   {
+    "en": "I forgot my umbrella and got completely <b>soaked</b>.",
+    "ko": "우산 깜빡해서 완전히 쫄딱 젖었어."
+   }
+  ],
+  "note": "soaking wet, drenched도 같은 뜻. 땀에 젖었으면 soaked in sweat."
+ },
+ {
+  "level": "beginner",
+  "expression": "sociable",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "사교적인, 사람 만나기 좋아하는",
+  "meaning_en": "Friendly and enjoying being with other people.",
+  "examples": [
+   {
+    "en": "I'm not very <b>sociable</b> before my morning coffee.",
+    "ko": "아침 커피 마시기 전엔 사람 상대할 기분이 아니야."
+   }
+  ],
+  "note": "social은 '사회의', sociable은 사람 성격에 쓰는 '사교적인'. outgoing도 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "solid",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "탄탄한, 괜찮은, 믿을 만한",
+  "meaning_en": "Strong, reliable or good.",
+  "examples": [
+   {
+    "en": "That's a <b>solid</b> plan. Let's go with it.",
+    "ko": "계획 탄탄하네. 그걸로 가자."
+   },
+   {
+    "en": "I slept for ten <b>solid</b> hours.",
+    "ko": "꼬박 열 시간 잤어."
+   }
+  ],
+  "note": "원래 '고체의, 단단한'이지만 회화에선 '꽤 괜찮은'이라는 칭찬으로 많이 써요. 시간 앞에서는 '꼬박'."
+ },
+ {
+  "level": "beginner",
+  "expression": "somehow",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "어떻게든; 왠지",
+  "meaning_en": "In some way not known; for some reason.",
+  "examples": [
+   {
+    "en": "We'll figure it out <b>somehow</b>.",
+    "ko": "어떻게든 해결하겠지."
+   },
+   {
+    "en": "<b>Somehow</b> I lost my keys again.",
+    "ko": "어쩌다 보니 또 열쇠를 잃어버렸어."
+   }
+  ],
+  "note": "'어떻게든'과 '어쩐지, 어쩌다 보니' 두 느낌이 있어요. somehow or other는 강조형."
+ },
+ {
+  "level": "beginner",
+  "expression": "sore",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "쑤시는, 따가운, 아픈",
+  "meaning_en": "Painful, especially from use or infection.",
+  "examples": [
+   {
+    "en": "My legs are so <b>sore</b> from yesterday's hike.",
+    "ko": "어제 등산해서 다리가 너무 쑤셔."
+   },
+   {
+    "en": "I have a <b>sore</b> throat.",
+    "ko": "목이 따끔따끔 아파."
+   }
+  ],
+  "note": "근육통이나 목 통증에 특히 많이 써요. 구어로 sore loser는 '지면 삐지는 사람'."
+ },
+ {
+  "level": "beginner",
+  "expression": "sort",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "종류, 유형",
+  "meaning_en": "A type or kind.",
+  "examples": [
+   {
+    "en": "What <b>sort</b> of music are you into?",
+    "ko": "어떤 음악 좋아해?"
+   },
+   {
+    "en": "I <b>sort</b> of like him, but I'm not sure.",
+    "ko": "걔가 좀 좋은 것 같기도 한데, 잘 모르겠어."
+   }
+  ],
+  "note": "sort of는 '약간, 좀'이라는 얼버무림 표현으로 회화에 정말 많이 나와요. 동사로는 '분류하다, 정리하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "soulmate",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "영혼의 단짝, 천생연분",
+  "meaning_en": "A person you have a deep, natural connection with.",
+  "examples": [
+   {
+    "en": "I don't believe in <b>soulmates</b>, but they're pretty perfect together.",
+    "ko": "천생연분 같은 건 안 믿지만 둘은 진짜 잘 어울려."
+   }
+  ],
+  "note": "연인뿐 아니라 마음 잘 맞는 친구에게도 써요. soul mate로 띄어 쓰기도 합니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "sour",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "신; (관계가) 틀어진",
+  "meaning_en": "Having a sharp, acidic taste; also, unfriendly or bad.",
+  "examples": [
+   {
+    "en": "This milk smells <b>sour</b>.",
+    "ko": "이 우유 쉰내 나."
+   },
+   {
+    "en": "Things went <b>sour</b> between them after the trip.",
+    "ko": "여행 다녀오고 나서 둘 사이가 틀어졌어."
+   }
+  ],
+  "note": "go sour는 '틀어지다, 상하다'. sour grapes는 '여우와 신 포도'처럼 못 가진 걸 깎아내리는 태도."
+ },
+ {
+  "level": "beginner",
+  "expression": "souvenir",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "기념품",
+  "meaning_en": "Something you buy or keep to remember a place or event.",
+  "examples": [
+   {
+    "en": "I got you a little <b>souvenir</b> from Japan.",
+    "ko": "일본에서 너 주려고 작은 기념품 샀어."
+   }
+  ],
+  "note": "souvenir shop(기념품 가게). 남에게 주는 '여행 선물'도 영어에선 souvenir나 gift라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spacious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "넓은, 널찍한",
+  "meaning_en": "Having a lot of space.",
+  "examples": [
+   {
+    "en": "The apartment is small but feels <b>spacious</b>.",
+    "ko": "집은 작은데 널찍하게 느껴져."
+   }
+  ],
+  "note": "부동산·호텔 광고 단골 단어예요. roomy도 같은 뜻의 구어 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "spam",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스팸 메일, 광고 메시지",
+  "meaning_en": "Unwanted messages, usually ads, sent to many people.",
+  "examples": [
+   {
+    "en": "Check your <b>spam</b> folder. The email might be there.",
+    "ko": "스팸 함 확인해 봐. 메일이 거기 있을 수도 있어."
+   }
+  ],
+  "note": "동사로 '도배하다'도 돼요: Stop spamming the group chat(단톡방 도배 그만해)."
+ },
+ {
+  "level": "beginner",
+  "expression": "spare",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "여분의, 남는",
+  "meaning_en": "Extra; not being used.",
+  "examples": [
+   {
+    "en": "Do you have a <b>spare</b> charger?",
+    "ko": "여분 충전기 있어?"
+   },
+   {
+    "en": "Can you <b>spare</b> a minute?",
+    "ko": "잠깐 시간 좀 낼 수 있어?"
+   }
+  ],
+  "note": "spare time(여가 시간), spare key(보조 열쇠). 동사 spare는 '내어 주다, 할애하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "specific",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "구체적인, 특정한",
+  "meaning_en": "Clear and exact; relating to one particular thing.",
+  "examples": [
+   {
+    "en": "Can you be more <b>specific</b>? What exactly went wrong?",
+    "ko": "좀 더 구체적으로 말해 줄래? 정확히 뭐가 잘못됐어?"
+   }
+  ],
+  "note": "Be more specific은 회의·대화에서 자주 써요. specifically는 '특히, 구체적으로'."
+ },
+ {
+  "level": "beginner",
+  "expression": "speeding",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "과속",
+  "meaning_en": "Driving faster than the legal limit.",
+  "examples": [
+   {
+    "en": "He got a ticket for <b>speeding</b> again.",
+    "ko": "걔 또 과속으로 딱지 끊었어."
+   }
+  ],
+  "note": "speeding ticket은 '과속 딱지'. 과속 방지턱은 speed bump."
+ }
+]

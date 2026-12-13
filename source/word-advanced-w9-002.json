@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "ubiquitous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "어디에나 있는, 흔한",
+  "meaning_en": "Found everywhere.",
+  "examples": [
+   {
+    "en": "Smartphones have become <b>ubiquitous</b>.",
+    "ko": "스마트폰은 이제 어디에나 있다."
+   }
+  ],
+  "note": "everywhere를 격식 있게 말할 때 씁니다. 명사 ubiquity."
+ },
+ {
+  "level": "advanced",
+  "expression": "ulterior",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "숨은, 속셈이 있는",
+  "meaning_en": "Hidden and kept secret.",
+  "examples": [
+   {
+    "en": "I'm sure he has an <b>ulterior</b> motive for being so nice.",
+    "ko": "그가 그렇게 친절한 데엔 분명 꿍꿍이가 있을 거야."
+   }
+  ],
+  "note": "ulterior motive(숨은 의도)로 거의 고정해서 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "umbrage",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "불쾌감, 기분 상함",
+  "meaning_en": "Offense or annoyance.",
+  "examples": [
+   {
+    "en": "She took <b>umbrage</b> at his comment about her age.",
+    "ko": "그녀는 나이에 대한 그의 말에 불쾌해했다."
+   }
+  ],
+  "note": "take umbrage at 형태로 씁니다. be offended의 격식체."
+ },
+ {
+  "level": "advanced",
+  "expression": "unabashed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "거리낌 없는, 당당한",
+  "meaning_en": "Not embarrassed or ashamed.",
+  "examples": [
+   {
+    "en": "He's an <b>unabashed</b> fan of cheesy pop music.",
+    "ko": "그는 유치한 팝 음악을 대놓고 좋아한다."
+   }
+  ],
+  "note": "unabashedly도 자주 써요. 부끄러워하지 않는 당당함."
+ },
+ {
+  "level": "advanced",
+  "expression": "unassuming",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "겸손한, 나서지 않는",
+  "meaning_en": "Modest and not wanting attention.",
+  "examples": [
+   {
+    "en": "For a famous chef, he's surprisingly <b>unassuming</b>.",
+    "ko": "유명 셰프치고 그는 놀랄 만큼 겸손하다."
+   }
+  ],
+  "note": "칭찬하는 단어. humble, modest와 비슷합니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "unbridled",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "억제되지 않은, 걷잡을 수 없는",
+  "meaning_en": "Not controlled or limited.",
+  "examples": [
+   {
+    "en": "The kids ran to the beach with <b>unbridled</b> joy.",
+    "ko": "아이들은 주체할 수 없이 신나서 해변으로 달려갔다."
+   }
+  ],
+  "note": "bridle(말 굴레)이 없는 상태. unbridled enthusiasm/greed처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "uncouth",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "무례한, 상스러운",
+  "meaning_en": "Rude and lacking good manners.",
+  "examples": [
+   {
+    "en": "His <b>uncouth</b> jokes embarrassed everyone at dinner.",
+    "ko": "그의 상스러운 농담에 저녁 자리 모두가 민망해했다."
+   }
+  ],
+  "note": "rude, crude보다 문어적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "undercurrent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "저류, 숨은 분위기",
+  "meaning_en": "A hidden feeling or tendency.",
+  "examples": [
+   {
+    "en": "There was an <b>undercurrent</b> of tension in the room.",
+    "ko": "방 안에는 묘한 긴장감이 흐르고 있었다."
+   }
+  ],
+  "note": "원래 바다의 '저류'. undercurrent of anger/resentment처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "underpin",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "뒷받침하다, 근거가 되다",
+  "meaning_en": "To support or form the basis of something.",
+  "examples": [
+   {
+    "en": "Trust <b>underpins</b> every good relationship.",
+    "ko": "모든 좋은 관계는 신뢰를 바탕으로 한다."
+   }
+  ],
+  "note": "명사 underpinning(토대). 논문·보고서에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "underscore",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "강조하다, 부각시키다",
+  "meaning_en": "To emphasize something.",
+  "examples": [
+   {
+    "en": "The accident <b>underscores</b> the need for better safety rules.",
+    "ko": "그 사고는 더 나은 안전 규정의 필요성을 부각시킨다."
+   }
+  ],
+  "note": "underline과 같은 뜻. 문자의 밑줄 기호(_)도 underscore예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "undue",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "과도한, 부당한",
+  "meaning_en": "More than is necessary or reasonable.",
+  "examples": [
+   {
+    "en": "I don't want to put <b>undue</b> pressure on you.",
+    "ko": "너한테 지나친 부담을 주고 싶지는 않아."
+   }
+  ],
+  "note": "undue stress/influence/burden. unduly는 '지나치게'."
+ },
+ {
+  "level": "advanced",
+  "expression": "unequivocal",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "명백한, 분명한",
+  "meaning_en": "Completely clear and leaving no doubt.",
+  "examples": [
+   {
+    "en": "Her answer was an <b>unequivocal</b> no.",
+    "ko": "그녀의 대답은 단호한 거절이었다."
+   }
+  ],
+  "note": "unequivocally(분명히)도 정치인 발언에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unfathomable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "헤아릴 수 없는, 이해할 수 없는",
+  "meaning_en": "Impossible to understand.",
+  "examples": [
+   {
+    "en": "The scale of the loss is <b>unfathomable</b>.",
+    "ko": "그 손실의 규모는 가늠조차 할 수 없다."
+   }
+  ],
+  "note": "fathom(이해하다)은 I can't fathom why ~ 처럼 부정형으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unflappable",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "침착한, 흔들림 없는",
+  "meaning_en": "Staying calm in difficult situations.",
+  "examples": [
+   {
+    "en": "Our <b>unflappable</b> pilot made the emergency landing look easy.",
+    "ko": "침착한 조종사 덕분에 비상착륙이 쉬워 보일 정도였다."
+   }
+  ],
+  "note": "flap(허둥대기)이 없는. 리더·운동선수 칭찬에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unilateral",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "일방적인",
+  "meaning_en": "Done by one side without agreement from others.",
+  "examples": [
+   {
+    "en": "The country announced a <b>unilateral</b> ceasefire.",
+    "ko": "그 나라는 일방적인 휴전을 선언했다."
+   }
+  ],
+  "note": "반대 bilateral(양자의), multilateral(다자의). 외교 뉴스 단골."
+ },
+ {
+  "level": "advanced",
+  "expression": "unkempt",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "단정치 못한, 헝클어진",
+  "meaning_en": "Messy and not looked after.",
+  "examples": [
+   {
+    "en": "He showed up with <b>unkempt</b> hair and a wrinkled shirt.",
+    "ko": "그는 머리는 헝클어지고 셔츠는 구겨진 채 나타났다."
+   }
+  ],
+  "note": "머리·외모·정원에 써요. messy의 문어 버전."
+ },
+ {
+  "level": "advanced",
+  "expression": "unscathed",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "다치지 않은, 무사한",
+  "meaning_en": "Not hurt or damaged.",
+  "examples": [
+   {
+    "en": "Amazingly, the driver walked away <b>unscathed</b>.",
+    "ko": "놀랍게도 운전자는 털끝 하나 안 다치고 빠져나왔다."
+   }
+  ],
+  "note": "escape/emerge unscathed 형태로 많이 써요. 비유적으로 스캔들에서 '무사한'."
+ },
+ {
+  "level": "advanced",
+  "expression": "unscrupulous",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "부도덕한, 파렴치한",
+  "meaning_en": "Willing to act dishonestly to get what you want.",
+  "examples": [
+   {
+    "en": "<b>Unscrupulous</b> landlords take advantage of students.",
+    "ko": "파렴치한 집주인들이 학생들을 등쳐 먹는다."
+   }
+  ],
+  "note": "scruple(양심의 가책)이 없는. dealers, landlords 등과 짝지어 쓰여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unseemly",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "볼썽사나운, 부적절한",
+  "meaning_en": "Not polite or appropriate.",
+  "examples": [
+   {
+    "en": "There was an <b>unseemly</b> fight over the will.",
+    "ko": "유언장을 두고 볼썽사나운 다툼이 벌어졌다."
+   }
+  ],
+  "note": "inappropriate의 격식 있는 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unsolicited",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "청하지 않은, 원치 않는",
+  "meaning_en": "Not asked for.",
+  "examples": [
+   {
+    "en": "I'm tired of getting <b>unsolicited</b> advice about my wedding.",
+    "ko": "결혼식에 대해 묻지도 않은 조언 듣는 거 지쳤어."
+   }
+  ],
+  "note": "unsolicited advice/emails(스팸)가 대표적인 쓰임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unwarranted",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "부당한, 근거 없는",
+  "meaning_en": "Not justified or necessary.",
+  "examples": [
+   {
+    "en": "Your criticism was completely <b>unwarranted</b>.",
+    "ko": "네 비판은 전혀 근거가 없었어."
+   }
+  ],
+  "note": "uncalled-for와 비슷하지만 더 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unwieldy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "다루기 힘든, 거추장스러운",
+  "meaning_en": "Difficult to carry or manage because of size or complexity.",
+  "examples": [
+   {
+    "en": "The old system was slow and <b>unwieldy</b>.",
+    "ko": "예전 시스템은 느리고 복잡해서 다루기 힘들었다."
+   }
+  ],
+  "note": "큰 짐, 복잡한 조직·시스템 둘 다에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unwitting",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "자기도 모르는, 무의식적인",
+  "meaning_en": "Not aware of what is happening.",
+  "examples": [
+   {
+    "en": "She became an <b>unwitting</b> part of the scam.",
+    "ko": "그녀는 자기도 모르게 사기의 일부가 됐다."
+   }
+  ],
+  "note": "부사 unwittingly(본의 아니게)도 자주 쓰여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "upend",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "뒤엎다, 완전히 바꿔 놓다",
+  "meaning_en": "To change something completely, often suddenly.",
+  "examples": [
+   {
+    "en": "The pandemic <b>upended</b> our plans.",
+    "ko": "팬데믹이 우리 계획을 완전히 뒤엎었다."
+   }
+  ],
+  "note": "disrupt와 비슷해요. 원래 '거꾸로 세우다'."
+ },
+ {
+  "level": "advanced",
+  "expression": "urbane",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "세련되고 점잖은",
+  "meaning_en": "Elegant, polite, and confident in social situations.",
+  "examples": [
+   {
+    "en": "The host was <b>urbane</b> and charming.",
+    "ko": "진행자는 세련되고 매력적이었다."
+   }
+  ],
+  "note": "urban(도시의)에서 나온 말이지만 뜻은 '교양 있고 세련된'."
+ },
+ {
+  "level": "advanced",
+  "expression": "usurp",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "(권력·지위를) 빼앗다, 찬탈하다",
+  "meaning_en": "To take someone's power or position without the right.",
+  "examples": [
+   {
+    "en": "He tried to <b>usurp</b> the throne.",
+    "ko": "그는 왕위를 찬탈하려 했다."
+   }
+  ],
+  "note": "사극·판타지 단골. 직장에서 남의 역할을 '가로채다'에도 씁니다."
+ },
+ {
+  "level": "advanced",
+  "expression": "utilitarian",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "실용적인, 실용 위주의",
+  "meaning_en": "Designed to be useful rather than attractive.",
+  "examples": [
+   {
+    "en": "The office furniture is plain and <b>utilitarian</b>.",
+    "ko": "사무실 가구는 수수하고 실용적이다."
+   }
+  ],
+  "note": "철학의 '공리주의'도 utilitarianism이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "utopian",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "이상적인, 유토피아적인",
+  "meaning_en": "Aiming for a perfect world, often unrealistically.",
+  "examples": [
+   {
+    "en": "His plan sounds nice, but it's a bit <b>utopian</b>.",
+    "ko": "그 사람 계획은 좋게 들리는데 좀 비현실적이야."
+   }
+  ],
+  "note": "비현실적이라는 비판의 뉘앙스가 자주 담겨요. 반대 dystopian."
+ },
+ {
+  "level": "advanced",
+  "expression": "unassailable",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "난공불락의, 확고한",
+  "meaning_en": "Impossible to defeat or question.",
+  "examples": [
+   {
+    "en": "The team has built an <b>unassailable</b> lead.",
+    "ko": "그 팀은 아무도 따라잡을 수 없는 격차로 앞서 있다."
+   }
+  ],
+  "note": "unassailable lead/position/argument."
+ },
+ {
+  "level": "advanced",
+  "expression": "uncharted",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "미지의, 가 본 적 없는",
+  "meaning_en": "Not explored or experienced before.",
+  "examples": [
+   {
+    "en": "Raising twins is <b>uncharted</b> territory for us.",
+    "ko": "쌍둥이 키우는 건 우리한텐 완전 미지의 영역이야."
+   }
+  ],
+  "note": "uncharted territory/waters가 거의 고정 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unconscionable",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "비양심적인, 터무니없는",
+  "meaning_en": "So unfair or wrong that it can't be accepted.",
+  "examples": [
+   {
+    "en": "Charging that much for medicine is <b>unconscionable</b>.",
+    "ko": "약값을 그렇게 받는 건 비양심적이다."
+   }
+  ],
+  "note": "도덕적 분노를 담은 격식 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "undaunted",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "굴하지 않는",
+  "meaning_en": "Not discouraged by difficulty.",
+  "examples": [
+   {
+    "en": "<b>Undaunted</b> by the rejection, she applied again.",
+    "ko": "거절에도 굴하지 않고 그녀는 다시 지원했다."
+   }
+  ],
+  "note": "daunting(벅찬)과 짝으로 외우세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unbecoming",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "어울리지 않는, 품위 없는",
+  "meaning_en": "Not appropriate for a person's position.",
+  "examples": [
+   {
+    "en": "That behavior is <b>unbecoming</b> of a teacher.",
+    "ko": "그런 행동은 교사로서 품위가 없다."
+   }
+  ],
+  "note": "conduct unbecoming(품위 손상 행위)은 군대·조직 징계 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unfettered",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "구속받지 않는, 무제한의",
+  "meaning_en": "Not restricted or controlled.",
+  "examples": [
+   {
+    "en": "They want <b>unfettered</b> access to the data.",
+    "ko": "그들은 그 데이터에 아무 제한 없이 접근하길 원한다."
+   }
+  ],
+  "note": "fetter(족쇄)가 없는. unfettered capitalism/access."
+ },
+ {
+  "level": "advanced",
+  "expression": "unforeseen",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "예기치 못한",
+  "meaning_en": "Not expected or predicted.",
+  "examples": [
+   {
+    "en": "Due to <b>unforeseen</b> circumstances, the event has been canceled.",
+    "ko": "예기치 못한 사정으로 행사가 취소되었습니다."
+   }
+  ],
+  "note": "공지문 단골 문구 due to unforeseen circumstances."
+ },
+ {
+  "level": "advanced",
+  "expression": "unpalatable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "받아들이기 힘든, 맛없는",
+  "meaning_en": "Unpleasant and hard to accept.",
+  "examples": [
+   {
+    "en": "The <b>unpalatable</b> truth is that we can't afford it.",
+    "ko": "받아들이기 싫겠지만 사실 우린 그걸 감당할 돈이 없어."
+   }
+  ],
+  "note": "음식보다 '불편한 진실·선택'에 더 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unparalleled",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비할 데 없는, 전례 없는",
+  "meaning_en": "Better or greater than anything else.",
+  "examples": [
+   {
+    "en": "The hotel offers <b>unparalleled</b> views of the ocean.",
+    "ko": "그 호텔은 비할 데 없는 바다 전망을 자랑한다."
+   }
+  ],
+  "note": "광고에서 최상급 대신 자주 써요. unrivaled와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unrequited",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "짝사랑의, 보답받지 못한",
+  "meaning_en": "Not returned by the other person.",
+  "examples": [
+   {
+    "en": "The novel is about <b>unrequited</b> love.",
+    "ko": "그 소설은 짝사랑에 관한 이야기다."
+   }
+  ],
+  "note": "unrequited love(짝사랑)가 대표 쓰임이에요. 구어로는 have a crush on."
+ },
+ {
+  "level": "advanced",
+  "expression": "untoward",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "이상한, 불미스러운",
+  "meaning_en": "Unexpected and inappropriate or unwanted.",
+  "examples": [
+   {
+    "en": "The security guard didn't notice anything <b>untoward</b>.",
+    "ko": "경비원은 별다른 이상한 점을 눈치채지 못했다."
+   }
+  ],
+  "note": "nothing untoward(별일 없었다)처럼 부정문에서 자주 쓰여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unyielding",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "굽히지 않는, 완고한",
+  "meaning_en": "Not giving way to pressure.",
+  "examples": [
+   {
+    "en": "She was <b>unyielding</b> in her demands.",
+    "ko": "그녀는 자기 요구를 조금도 굽히지 않았다."
+   }
+  ],
+  "note": "긍정적으로는 '꿋꿋한', 부정적으로는 '고집불통의'."
+ },
+ {
+  "level": "advanced",
+  "expression": "upheaval",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "격변, 대변동",
+  "meaning_en": "A big change that causes a lot of disruption.",
+  "examples": [
+   {
+    "en": "Moving abroad was a huge <b>upheaval</b> for the kids.",
+    "ko": "해외 이사는 아이들에게 엄청난 변화였다."
+   }
+  ],
+  "note": "social/political upheaval. 개인 생활의 큰 변화에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "uptick",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소폭 상승, 증가",
+  "meaning_en": "A small increase.",
+  "examples": [
+   {
+    "en": "There's been an <b>uptick</b> in flu cases this month.",
+    "ko": "이번 달 독감 환자가 조금 늘었다."
+   }
+  ],
+  "note": "경제·통계 뉴스 단골. 반대 downtick."
+ },
+ {
+  "level": "advanced",
+  "expression": "ultimatum",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "최후통첩",
+  "meaning_en": "A final demand with a threat if it is not met.",
+  "examples": [
+   {
+    "en": "She gave him an <b>ultimatum</b>: quit smoking or she's leaving.",
+    "ko": "그녀는 그에게 최후통첩을 했다. 담배를 끊든지 아니면 떠나겠다고."
+   }
+  ],
+  "note": "give/issue an ultimatum. 드라마의 연애 갈등 장면에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unbeknownst",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "(~가) 모르는 사이에",
+  "meaning_en": "Without someone knowing.",
+  "examples": [
+   {
+    "en": "<b>Unbeknownst</b> to her, the whole office was planning a surprise party.",
+    "ko": "그녀 몰래 사무실 전체가 깜짝 파티를 준비하고 있었다."
+   }
+  ],
+  "note": "unbeknownst to ~ 형태로 써요. 이야기체 문장에 잘 어울려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "uncompromising",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "타협하지 않는, 단호한",
+  "meaning_en": "Unwilling to change your opinions or standards.",
+  "examples": [
+   {
+    "en": "He's known for his <b>uncompromising</b> standards in the kitchen.",
+    "ko": "그는 주방에서 타협 없는 기준으로 유명하다."
+   }
+  ],
+  "note": "좋게는 '원칙적인', 나쁘게는 '융통성 없는'."
+ },
+ {
+  "level": "advanced",
+  "expression": "undeterred",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "단념하지 않는",
+  "meaning_en": "Not discouraged from doing something.",
+  "examples": [
+   {
+    "en": "<b>Undeterred</b> by the rain, thousands came to the concert.",
+    "ko": "비에도 아랑곳없이 수천 명이 콘서트에 왔다."
+   }
+  ],
+  "note": "deter(단념시키다)의 부정형. undaunted와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unflinching",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "움찔하지 않는, 꿋꿋한",
+  "meaning_en": "Not showing fear or hesitation.",
+  "examples": [
+   {
+    "en": "The film is an <b>unflinching</b> look at addiction.",
+    "ko": "그 영화는 중독을 가감 없이 정면으로 다룬다."
+   }
+  ],
+  "note": "작품 평에서 '외면하지 않고 직시하는'이라는 뜻으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "untapped",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "아직 활용되지 않은",
+  "meaning_en": "Not yet used or exploited.",
+  "examples": [
+   {
+    "en": "There's a huge <b>untapped</b> market in rural areas.",
+    "ko": "시골 지역에는 아직 개척되지 않은 거대한 시장이 있다."
+   }
+  ],
+  "note": "untapped potential/resources. tap(꼭지를 따다)에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "untold",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "말할 수 없이 많은; 알려지지 않은",
+  "meaning_en": "Too great to be counted; not told before.",
+  "examples": [
+   {
+    "en": "The storm caused <b>untold</b> damage.",
+    "ko": "폭풍은 헤아릴 수 없는 피해를 입혔다."
+   }
+  ],
+  "note": "the untold story는 '알려지지 않은 이야기'. 두 뜻 다 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "upshot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "결론, 결과",
+  "meaning_en": "The final result of something.",
+  "examples": [
+   {
+    "en": "The <b>upshot</b> is that we need to start over.",
+    "ko": "결론은 처음부터 다시 해야 한다는 거야."
+   }
+  ],
+  "note": "the upshot is ~ 형태로 요점을 정리할 때 써요."
+ }
+]

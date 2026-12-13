@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "phrase",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "구절, 표현",
+  "meaning_en": "A small group of words.",
+  "examples": [
+   {
+    "en": "What does this <b>phrase</b> mean?",
+    "ko": "이 표현 무슨 뜻이야?"
+   }
+  ],
+  "note": "동사로 phrase it carefully(말을 신중하게 표현하다)도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plastic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "플라스틱, 비닐",
+  "meaning_en": "A light material made from chemicals, used for bags, bottles, etc.",
+  "examples": [
+   {
+    "en": "Do you need a <b>plastic</b> bag?",
+    "ko": "비닐봉지 필요하세요?"
+   }
+  ],
+  "note": "한국어 '비닐봉지'는 영어로 plastic bag이에요. vinyl은 레코드판이나 바닥재를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pocket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주머니",
+  "meaning_en": "A small bag sewn into clothes.",
+  "examples": [
+   {
+    "en": "I always keep my keys in my <b>pocket</b>.",
+    "ko": "열쇠는 항상 주머니에 넣고 다녀."
+   }
+  ],
+  "note": "pocket money는 '용돈', out of pocket은 '자기 돈으로, 손해 본'."
+ },
+ {
+  "level": "beginner",
+  "expression": "pointless",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "무의미한, 소용없는",
+  "meaning_en": "Having no purpose or use.",
+  "examples": [
+   {
+    "en": "It's <b>pointless</b> arguing with him.",
+    "ko": "걔랑 말싸움해 봤자 소용없어."
+   }
+  ],
+  "note": "There's no point in -ing(~해 봤자 소용없다)도 같은 뜻으로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "poisonous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "독이 있는",
+  "meaning_en": "Containing poison.",
+  "examples": [
+   {
+    "en": "Are these mushrooms <b>poisonous</b>?",
+    "ko": "이 버섯 독 있어?"
+   }
+  ],
+  "note": "뱀처럼 '물어서' 독을 넣는 건 venomous라고 구분하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "poll",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "여론 조사; 투표",
+  "meaning_en": "A survey of people's opinions.",
+  "examples": [
+   {
+    "en": "The latest <b>poll</b> shows a close race.",
+    "ko": "최근 여론 조사에선 접전이야."
+   }
+  ],
+  "note": "the polls는 '투표소, 선거'. SNS의 '투표 기능'도 poll이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pond",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연못",
+  "meaning_en": "A small area of still water.",
+  "examples": [
+   {
+    "en": "There are ducks in the <b>pond</b>.",
+    "ko": "연못에 오리들이 있어."
+   }
+  ],
+  "note": "across the pond는 '대서양 건너'로, 미국과 영국이 서로를 말할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "poorly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "형편없이, 서투르게",
+  "meaning_en": "Badly.",
+  "examples": [
+   {
+    "en": "The event was <b>poorly</b> organized.",
+    "ko": "행사가 엉망으로 준비됐더라."
+   }
+  ],
+  "note": "영국에선 형용사로 '몸이 안 좋은'이라는 뜻도 있어요: I'm feeling poorly."
+ },
+ {
+  "level": "beginner",
+  "expression": "portrait",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "초상화, 인물 사진",
+  "meaning_en": "A painting or photo of a person.",
+  "examples": [
+   {
+    "en": "She painted a <b>portrait</b> of her grandmother.",
+    "ko": "그녀는 할머니 초상화를 그렸어."
+   }
+  ],
+  "note": "휴대폰 '세로 모드'도 portrait mode, 가로는 landscape예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "possession",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소유물, 소지품",
+  "meaning_en": "Something you own.",
+  "examples": [
+   {
+    "en": "He lost all his <b>possessions</b> in the fire.",
+    "ko": "그는 화재로 가진 걸 다 잃었어."
+   }
+  ],
+  "note": "in possession of(~을 소지한). 동사 possess."
+ },
+ {
+  "level": "beginner",
+  "expression": "poster",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "포스터; 게시자",
+  "meaning_en": "A large printed picture for a wall.",
+  "examples": [
+   {
+    "en": "I had a <b>poster</b> of that band in my room.",
+    "ko": "내 방에 그 밴드 포스터가 붙어 있었어."
+   }
+  ],
+  "note": "poster child는 '대표적인 예, 상징적 인물'이라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "potential",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "잠재력, 가능성",
+  "meaning_en": "The ability to develop and succeed in the future.",
+  "examples": [
+   {
+    "en": "She has a lot of <b>potential</b> as a singer.",
+    "ko": "그녀는 가수로서 잠재력이 커."
+   }
+  ],
+  "note": "형용사로 potential customers(잠재 고객)처럼도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "poverty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가난, 빈곤",
+  "meaning_en": "The state of being very poor.",
+  "examples": [
+   {
+    "en": "Millions of children live in <b>poverty</b>.",
+    "ko": "수백만 명의 아이들이 빈곤 속에 살고 있어."
+   }
+  ],
+  "note": "형용사는 poor. poverty line은 '빈곤선'."
+ },
+ {
+  "level": "beginner",
+  "expression": "powerful",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "강력한, 영향력 있는",
+  "meaning_en": "Having a lot of power or strength.",
+  "examples": [
+   {
+    "en": "That was a really <b>powerful</b> speech.",
+    "ko": "정말 감동적이고 힘 있는 연설이었어."
+   }
+  ],
+  "note": "영화·연설이 '울림이 큰'이라는 뜻으로도 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "practically",
+  "type": "단어 · 부사",
+  "context": "일상 · 대화",
+  "meaning_ko": "거의, 사실상",
+  "meaning_en": "Almost; nearly.",
+  "examples": [
+   {
+    "en": "I <b>practically</b> live at the library during exams.",
+    "ko": "시험 기간엔 거의 도서관에서 살아."
+   }
+  ],
+  "note": "'실용적으로'보다 '거의'라는 뜻으로 회화에서 훨씬 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "precise",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "정확한, 정밀한",
+  "meaning_en": "Exact and accurate.",
+  "examples": [
+   {
+    "en": "Can you be more <b>precise</b>?",
+    "ko": "좀 더 정확하게 말해 줄래?"
+   }
+  ],
+  "note": "To be precise(정확히 말하면). 부사 precisely는 대답으로 '바로 그거야'."
+ },
+ {
+  "level": "beginner",
+  "expression": "preference",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선호, 취향",
+  "meaning_en": "Liking one thing more than another.",
+  "examples": [
+   {
+    "en": "Do you have a <b>preference</b> for the window or aisle seat?",
+    "ko": "창가 자리랑 통로 자리 중에 선호하는 거 있으세요?"
+   }
+  ],
+  "note": "No preference는 '아무거나 괜찮아요'."
+ },
+ {
+  "level": "beginner",
+  "expression": "prejudice",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "편견",
+  "meaning_en": "An unfair opinion formed without knowing the facts.",
+  "examples": [
+   {
+    "en": "We need to fight racial <b>prejudice</b>.",
+    "ko": "인종 편견에 맞서야 해."
+   }
+  ],
+  "note": "bias와 비슷하지만 더 강하고 감정적인 '편견, 선입견'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "premium",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "고급의, 프리미엄",
+  "meaning_en": "Of higher quality and price.",
+  "examples": [
+   {
+    "en": "I upgraded to the <b>premium</b> plan.",
+    "ko": "프리미엄 요금제로 업그레이드했어."
+   }
+  ],
+  "note": "명사로 insurance premium은 '보험료'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "preschool",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유치원, 어린이집",
+  "meaning_en": "A school for children before kindergarten.",
+  "examples": [
+   {
+    "en": "Our daughter starts <b>preschool</b> in March.",
+    "ko": "우리 딸 3월부터 어린이집 다녀."
+   }
+  ],
+  "note": "미국에서 kindergarten은 초등학교 입학 직전 1년 과정이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "preserve",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "보존하다, 지키다",
+  "meaning_en": "To keep something safe or in its original state.",
+  "examples": [
+   {
+    "en": "We need to <b>preserve</b> the forest for future generations.",
+    "ko": "미래 세대를 위해 숲을 보존해야 해."
+   }
+  ],
+  "note": "preserves는 '잼, 저장 식품'. 비슷한 말 conserve."
+ },
+ {
+  "level": "beginner",
+  "expression": "preview",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미리 보기, 예고편",
+  "meaning_en": "A chance to see something before it's officially shown.",
+  "examples": [
+   {
+    "en": "The <b>preview</b> made the movie look amazing.",
+    "ko": "예고편만 보면 영화가 대박 같았어."
+   }
+  ],
+  "note": "예고편은 trailer가 더 흔해요. sneak preview(시사회, 미리 보기)."
+ },
+ {
+  "level": "beginner",
+  "expression": "previously",
+  "type": "단어 · 부사",
+  "context": "직장",
+  "meaning_ko": "이전에",
+  "meaning_en": "Before now.",
+  "examples": [
+   {
+    "en": "She <b>previously</b> worked at Google.",
+    "ko": "그녀는 전에 구글에서 일했어."
+   }
+  ],
+  "note": "드라마 시작 시 Previously on ~는 '지난 이야기'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "priceless",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "값을 매길 수 없는, 대단히 귀중한",
+  "meaning_en": "So valuable that you can't put a price on it; also very funny.",
+  "examples": [
+   {
+    "en": "The look on his face was <b>priceless</b>.",
+    "ko": "걔 표정이 진짜 대박이었어."
+   }
+  ],
+  "note": "priceless는 '가격이 없는'이 아니라 '너무 귀해서 값을 매길 수 없는'이에요. 구어로 '웃겨 죽겠는' 장면에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "priest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신부, 성직자",
+  "meaning_en": "A religious leader, especially in the Catholic Church.",
+  "examples": [
+   {
+    "en": "The <b>priest</b> married them in a small church.",
+    "ko": "신부님이 작은 성당에서 그들의 결혼식을 집전했어."
+   }
+  ],
+  "note": "개신교 목사는 pastor나 minister라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "principle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원칙, 신념",
+  "meaning_en": "A basic rule or belief.",
+  "examples": [
+   {
+    "en": "It's not about the money; it's the <b>principle</b>.",
+    "ko": "돈 문제가 아니라 원칙의 문제야."
+   }
+  ],
+  "note": "on principle(원칙상, 소신 때문에). principal(교장)과 발음이 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "print",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "인쇄하다, 출력하다",
+  "meaning_en": "To put words or pictures on paper using a machine.",
+  "examples": [
+   {
+    "en": "Can you <b>print</b> this for me?",
+    "ko": "이거 좀 출력해 줄래?"
+   }
+  ],
+  "note": "print out(출력하다). the fine print는 '계약서의 깨알 같은 조항'."
+ },
+ {
+  "level": "beginner",
+  "expression": "prior",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "이전의, 사전의",
+  "meaning_en": "Earlier; existing before.",
+  "examples": [
+   {
+    "en": "No <b>prior</b> experience is needed.",
+    "ko": "경력 없어도 됩니다."
+   }
+  ],
+  "note": "prior to는 '~보다 먼저, 이전에'로 before의 격식체예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "prize",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상, 상품",
+  "meaning_en": "Something given to a winner.",
+  "examples": [
+   {
+    "en": "She won first <b>prize</b> in the contest.",
+    "ko": "그녀가 대회에서 1등 상을 받았어."
+   }
+  ],
+  "note": "price(가격)와 헷갈리지 마세요. prize money는 '상금'."
+ },
+ {
+  "level": "beginner",
+  "expression": "procedure",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "절차; (의료) 시술",
+  "meaning_en": "The official way of doing something; or a medical operation.",
+  "examples": [
+   {
+    "en": "What's the <b>procedure</b> for getting a refund?",
+    "ko": "환불받으려면 절차가 어떻게 돼요?"
+   }
+  ],
+  "note": "병원에서 a minor procedure는 '간단한 시술'."
+ },
+ {
+  "level": "beginner",
+  "expression": "produce",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "농산물",
+  "meaning_en": "Fruits and vegetables.",
+  "examples": [
+   {
+    "en": "The <b>produce</b> section is at the back of the store.",
+    "ko": "채소·과일 코너는 가게 안쪽에 있어."
+   }
+  ],
+  "note": "명사일 땐 첫음절에 강세를 둬요. 동사 produce(생산하다)와 발음이 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "producer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "제작자, 프로듀서",
+  "meaning_en": "A person who manages the making of a film, show, or music.",
+  "examples": [
+   {
+    "en": "He's a music <b>producer</b> in LA.",
+    "ko": "그는 LA에서 음악 프로듀서로 일해."
+   }
+  ],
+  "note": "'생산자'라는 경제 용어로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "profession",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직업, 전문직",
+  "meaning_en": "A type of job that needs special training.",
+  "examples": [
+   {
+    "en": "Teaching is a demanding <b>profession</b>.",
+    "ko": "교직은 힘든 직업이야."
+   }
+  ],
+  "note": "형용사 professional. by profession은 '직업상': She's a lawyer by profession."
+ },
+ {
+  "level": "beginner",
+  "expression": "prohibit",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "금지하다",
+  "meaning_en": "To officially forbid something.",
+  "examples": [
+   {
+    "en": "Smoking is <b>prohibited</b> in this building.",
+    "ko": "이 건물에서는 흡연이 금지돼 있습니다."
+   }
+  ],
+  "note": "표지판·규정에 자주 나와요. 회화에선 ban이나 not allowed를 더 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "promising",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "유망한, 장래성 있는",
+  "meaning_en": "Likely to be successful.",
+  "examples": [
+   {
+    "en": "He's a <b>promising</b> young player.",
+    "ko": "그는 유망한 젊은 선수야."
+   }
+  ],
+  "note": "That sounds promising(그거 잘될 것 같다)처럼 계획에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pronunciation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발음",
+  "meaning_en": "The way a word is said.",
+  "examples": [
+   {
+    "en": "Your English <b>pronunciation</b> is really good.",
+    "ko": "너 영어 발음 진짜 좋다."
+   }
+  ],
+  "note": "동사 pronounce와 달리 철자에 o가 빠져요(nun)."
+ },
+ {
+  "level": "beginner",
+  "expression": "property",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재산, 부동산; 소유물",
+  "meaning_en": "Things someone owns, especially land or buildings.",
+  "examples": [
+   {
+    "en": "Please don't touch other people's <b>property</b>.",
+    "ko": "남의 물건에 손대지 마세요."
+   }
+  ],
+  "note": "private property는 '사유지'. 부동산 시장은 the property market(영국)."
+ },
+ {
+  "level": "beginner",
+  "expression": "proposal",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "제안서; 청혼",
+  "meaning_en": "A plan or suggestion; or an offer of marriage.",
+  "examples": [
+   {
+    "en": "I sent the <b>proposal</b> to the client.",
+    "ko": "고객에게 제안서를 보냈어."
+   }
+  ],
+  "note": "동사 propose. 결혼 '프러포즈'도 proposal이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "protective",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "보호하는, 과보호하는",
+  "meaning_en": "Wanting to protect someone.",
+  "examples": [
+   {
+    "en": "My older brother is super <b>protective</b> of me.",
+    "ko": "우리 오빠는 나를 엄청 감싸."
+   }
+  ],
+  "note": "overprotective는 '과보호하는'. protective gear(보호 장비)."
+ },
+ {
+  "level": "beginner",
+  "expression": "psychiatrist",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정신과 의사",
+  "meaning_en": "A doctor who treats mental illness.",
+  "examples": [
+   {
+    "en": "She's seeing a <b>psychiatrist</b> for her depression.",
+    "ko": "그녀는 우울증 때문에 정신과 진료를 받고 있어."
+   }
+  ],
+  "note": "psychologist(심리학자, 상담사)는 약을 처방하지 않아요. p는 묵음."
+ },
+ {
+  "level": "beginner",
+  "expression": "pumpkin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "호박",
+  "meaning_en": "A large round orange vegetable.",
+  "examples": [
+   {
+    "en": "We carved a <b>pumpkin</b> for Halloween.",
+    "ko": "핼러윈 때 호박을 조각했어."
+   }
+  ],
+  "note": "애칭으로 연인이나 아이를 pumpkin이라 부르기도 해요. 애호박은 zucchini."
+ },
+ {
+  "level": "beginner",
+  "expression": "purposely",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "일부러",
+  "meaning_en": "On purpose; intentionally.",
+  "examples": [
+   {
+    "en": "He <b>purposely</b> ignored my message.",
+    "ko": "걔가 일부러 내 메시지를 무시했어."
+   }
+  ],
+  "note": "회화에선 on purpose가 더 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pushover",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "호구, 만만한 사람",
+  "meaning_en": "Someone who is easy to persuade or take advantage of.",
+  "examples": [
+   {
+    "en": "Don't be such a <b>pushover</b>. Say no!",
+    "ko": "그렇게 호구처럼 굴지 마. 싫다고 해!"
+   }
+  ],
+  "note": "한국어 '호구'와 가장 가까운 말이에요. 쉽게 이기는 상대에게도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "puzzled",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "어리둥절한, 당황한",
+  "meaning_en": "Confused because you don't understand something.",
+  "examples": [
+   {
+    "en": "She looked <b>puzzled</b> by the question.",
+    "ko": "그녀는 그 질문에 어리둥절한 표정이었어."
+   }
+  ],
+  "note": "confused와 비슷하지만 '이해가 안 돼서 갸우뚱하는' 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "paragraph",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문단, 단락",
+  "meaning_en": "A section of writing that begins on a new line.",
+  "examples": [
+   {
+    "en": "Read the first <b>paragraph</b> again.",
+    "ko": "첫 번째 문단 다시 읽어 봐."
+   }
+  ],
+  "note": "한국어 '단락'처럼 글쓰기 수업에서 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "parenting",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "육아, 양육",
+  "meaning_en": "The process of raising children.",
+  "examples": [
+   {
+    "en": "<b>Parenting</b> is the hardest job in the world.",
+    "ko": "육아는 세상에서 제일 힘든 일이야."
+   }
+  ],
+  "note": "parenting style(양육 방식). single parent는 '한부모'."
+ },
+ {
+  "level": "beginner",
+  "expression": "passage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(글의) 한 구절; 통로",
+  "meaning_en": "A short part of a book; or a narrow way through.",
+  "examples": [
+   {
+    "en": "Read this <b>passage</b> and answer the questions.",
+    "ko": "이 지문 읽고 질문에 답하세요."
+   }
+  ],
+  "note": "시험 '지문'이 바로 passage예요. rite of passage는 '통과 의례'."
+ },
+ {
+  "level": "beginner",
+  "expression": "passerby",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "행인, 지나가는 사람",
+  "meaning_en": "A person who happens to be walking past.",
+  "examples": [
+   {
+    "en": "A <b>passerby</b> called the police.",
+    "ko": "지나가던 사람이 경찰에 신고했어."
+   }
+  ],
+  "note": "복수형은 passersby(s가 중간에 붙어요)."
+ },
+ {
+  "level": "beginner",
+  "expression": "painting",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "그림, 회화; 페인트칠",
+  "meaning_en": "A picture made with paint; or the act of painting.",
+  "examples": [
+   {
+    "en": "That <b>painting</b> is worth millions.",
+    "ko": "저 그림은 수백만 달러짜리야."
+   }
+  ],
+  "note": "draw는 연필 등으로 '선을 그리다', paint는 '물감으로 그리다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pair",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "한 쌍, 한 벌",
+  "meaning_en": "Two things of the same kind used together.",
+  "examples": [
+   {
+    "en": "I need a new <b>pair</b> of jeans.",
+    "ko": "청바지 하나 새로 사야 해."
+   }
+  ],
+  "note": "바지·안경·가위처럼 두 부분이 있는 물건은 a pair of로 셉니다."
+ }
+]

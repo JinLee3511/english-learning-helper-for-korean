@@ -1,0 +1,768 @@
+[
+ {
+  "level": "beginner",
+  "expression": "complicated",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "복잡한, 골치 아픈",
+  "meaning_en": "Hard to understand or deal with because it has many parts.",
+  "examples": [
+   {
+    "en": "It's <b>complicated</b>. I'll explain later.",
+    "ko": "얘기가 좀 복잡해. 나중에 설명할게."
+   }
+  ],
+  "note": "관계 상태를 물을 때 It's complicated는 '말하자면 길어'라는 단골 대답이에요. complex는 좀 더 객관적·학술적 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "compliment",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "칭찬, 찬사",
+  "meaning_en": "Something nice you say to praise someone.",
+  "examples": [
+   {
+    "en": "Thanks, I'll take that as a <b>compliment</b>.",
+    "ko": "고마워, 칭찬으로 받아들일게."
+   }
+  ],
+  "note": "철자가 비슷한 complement(보완하다)와 헷갈리기 쉬워요. pay someone a compliment는 '칭찬하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "concern",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "걱정, 우려; 관심사",
+  "meaning_en": "A feeling of worry, or something that matters to you.",
+  "examples": [
+   {
+    "en": "Thanks for your <b>concern</b>, but I'm fine.",
+    "ko": "걱정해 줘서 고마운데 난 괜찮아."
+   }
+  ],
+  "note": "That's none of your concern은 '네가 상관할 일 아니야'. 동사로 be concerned about(~을 걱정하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "condition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상태; 조건",
+  "meaning_en": "The state something or someone is in; also a requirement.",
+  "examples": [
+   {
+    "en": "The car is old but in great <b>condition</b>.",
+    "ko": "그 차 오래됐지만 상태는 아주 좋아."
+   }
+  ],
+  "note": "한국어 '컨디션이 안 좋아'는 I'm not feeling well이 자연스러워요. 영어 condition은 주로 물건 상태나 '질환'(a heart condition)을 뜻해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "confident",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "자신감 있는; 확신하는",
+  "meaning_en": "Sure of yourself or sure that something will happen.",
+  "examples": [
+   {
+    "en": "I'm <b>confident</b> we'll finish on time.",
+    "ko": "우리가 제때 끝낼 거라고 확신해."
+   }
+  ],
+  "note": "명사는 confidence. 비슷한 confidential은 '기밀의'라서 완전히 다른 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "confirm",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "확인하다, 확정하다",
+  "meaning_en": "To say or show that something is true or definitely happening.",
+  "examples": [
+   {
+    "en": "I'm calling to <b>confirm</b> your reservation for tomorrow.",
+    "ko": "내일 예약 확인차 전화드렸습니다."
+   }
+  ],
+  "note": "한국어 '컨펌받다'는 get approval이 더 자연스러워요. confirm은 '사실·예약이 맞음을 확인하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "confused",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "헷갈리는, 혼란스러운",
+  "meaning_en": "Unable to understand or think clearly.",
+  "examples": [
+   {
+    "en": "Sorry, I'm a little <b>confused</b>. Which room is it?",
+    "ko": "죄송한데 좀 헷갈려서요. 몇 호실이에요?"
+   }
+  ],
+  "note": "사람이 헷갈리면 confused, 어떤 것이 헷갈리게 하면 confusing. I'm confusing이라고 하면 '나는 헷갈리게 하는 사람'이 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "congratulations",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "축하해!",
+  "meaning_en": "Said to someone to show you are happy about their success or good news.",
+  "examples": [
+   {
+    "en": "You got the job? <b>Congratulations</b>!",
+    "ko": "합격했어? 축하해!"
+   }
+  ],
+  "note": "반드시 복수형 -s를 붙여요. 줄여서 Congrats!라고 많이 하고, 뒤에는 on을 써요(Congratulations on your wedding)."
+ },
+ {
+  "level": "beginner",
+  "expression": "connect",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "연결하다; (사람과) 통하다",
+  "meaning_en": "To join things together; also to feel close to someone.",
+  "examples": [
+   {
+    "en": "I just don't <b>connect</b> with people at work.",
+    "ko": "회사 사람들이랑은 그냥 마음이 안 통해."
+   }
+  ],
+  "note": "와이파이·기기 연결뿐 아니라 사람 간의 정서적 교감에도 자주 써요. 명사 connection."
+ },
+ {
+  "level": "beginner",
+  "expression": "consider",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "고려하다; ~라고 여기다",
+  "meaning_en": "To think carefully about something; to regard as.",
+  "examples": [
+   {
+    "en": "Have you ever <b>considered</b> moving abroad?",
+    "ko": "해외로 이사하는 거 생각해 본 적 있어?"
+   }
+  ],
+  "note": "consider 뒤에는 -ing가 와요(consider moving). I consider him a friend는 '그를 친구로 여긴다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "contact",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "연락하다",
+  "meaning_en": "To call, email, or message someone.",
+  "examples": [
+   {
+    "en": "Feel free to <b>contact</b> me if you have any questions.",
+    "ko": "궁금한 거 있으면 편하게 연락 주세요."
+   }
+  ],
+  "note": "contact to me처럼 to를 붙이면 틀려요. 명사로 keep in contact(연락하고 지내다), contacts(연락처, 콘택트렌즈)."
+ },
+ {
+  "level": "beginner",
+  "expression": "contain",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "들어 있다, 포함하다; (감정을) 억누르다",
+  "meaning_en": "To have something inside; also to keep feelings under control.",
+  "examples": [
+   {
+    "en": "This snack <b>contains</b> nuts.",
+    "ko": "이 과자에는 견과류가 들어 있어요."
+   },
+   {
+    "en": "She could barely <b>contain</b> her excitement.",
+    "ko": "그녀는 신나는 걸 겨우 참았어."
+   }
+  ],
+  "note": "명사 container(용기). 뉴스에서 contain the fire/virus는 '불길·바이러스 확산을 막다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "content",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(온라인) 콘텐츠; 내용물",
+  "meaning_en": "Videos, posts, articles and other material made for people to read or watch.",
+  "examples": [
+   {
+    "en": "He makes cooking <b>content</b> for YouTube.",
+    "ko": "그는 유튜브에 요리 콘텐츠를 올려."
+   }
+  ],
+  "note": "강세가 뒤에 오는 형용사 content(만족하는)는 발음과 뜻이 달라요: I'm content with my life(지금 삶에 만족해)."
+ },
+ {
+  "level": "beginner",
+  "expression": "contest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대회, 시합",
+  "meaning_en": "A competition that people try to win.",
+  "examples": [
+   {
+    "en": "She won first prize in a singing <b>contest</b>.",
+    "ko": "그녀는 노래 대회에서 1등을 했어."
+   }
+  ],
+  "note": "It's no contest는 '비교도 안 돼, 압승이야'. 동사로 contest a decision은 '결정에 이의를 제기하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "contract",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "계약(서)",
+  "meaning_en": "A legal written agreement between people or companies.",
+  "examples": [
+   {
+    "en": "Read the <b>contract</b> carefully before you sign it.",
+    "ko": "서명하기 전에 계약서를 꼼꼼히 읽어."
+   }
+  ],
+  "note": "sign a contract(계약하다), under contract(계약 중인). 동사 contract는 '수축하다, (병에) 걸리다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "control",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "통제하다, 조절하다",
+  "meaning_en": "To have power over something or keep it under command.",
+  "examples": [
+   {
+    "en": "I couldn't <b>control</b> my laughter.",
+    "ko": "웃음을 참을 수가 없었어."
+   }
+  ],
+  "note": "형용사 controlling은 '통제하려 드는'(a controlling boyfriend). out of control은 '걷잡을 수 없는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "convenient",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "편리한, 형편이 좋은",
+  "meaning_en": "Easy, useful, or suitable for your plans.",
+  "examples": [
+   {
+    "en": "Is three o'clock <b>convenient</b> for you?",
+    "ko": "3시 괜찮으세요?"
+   }
+  ],
+  "note": "사람이 주어가 아니에요: Are you convenient?는 틀린 표현. 시간·장소가 '괜찮은지'를 물을 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "conversation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대화",
+  "meaning_en": "A talk between two or more people.",
+  "examples": [
+   {
+    "en": "We had a long <b>conversation</b> about the future.",
+    "ko": "우리는 앞으로에 대해 오래 이야기했어."
+   }
+  ],
+  "note": "make conversation은 '어색함을 깨려고 말을 붙이다'. 줄여서 convo라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "copy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사본, 복사본; (책·음반의) 한 부",
+  "meaning_en": "A thing made to look exactly like another; also one book or magazine.",
+  "examples": [
+   {
+    "en": "Can you make me a <b>copy</b> of this report?",
+    "ko": "이 보고서 한 부 복사해 줄래?"
+   }
+  ],
+  "note": "대화에서 Copy that은 '알겠다, 수신 완료'. copycat은 '따라쟁이'."
+ },
+ {
+  "level": "beginner",
+  "expression": "corner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모퉁이, 구석",
+  "meaning_en": "The place where two sides or streets meet.",
+  "examples": [
+   {
+    "en": "There's a bakery right around the <b>corner</b>.",
+    "ko": "바로 근처에 빵집이 있어."
+   }
+  ],
+  "note": "around the corner는 '아주 가까이' 또는 '곧 다가오는'(Christmas is around the corner). cut corners는 '대충 하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "correct",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "맞는, 정확한",
+  "meaning_en": "Right; without mistakes.",
+  "examples": [
+   {
+    "en": "That's <b>correct</b>. You have a great memory.",
+    "ko": "맞아요. 기억력 좋으시네요."
+   }
+  ],
+  "note": "right보다 격식 있는 말. 동사로 correct me if I'm wrong은 '내가 틀렸으면 정정해 줘'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cost",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "비용이 들다; (대가로) 잃게 하다",
+  "meaning_en": "To have a price; to cause someone to lose something.",
+  "examples": [
+   {
+    "en": "That mistake <b>cost</b> him his job.",
+    "ko": "그 실수로 그는 일자리를 잃었어."
+   }
+  ],
+  "note": "과거형도 cost. at all costs는 '무슨 수를 써서라도'."
+ },
+ {
+  "level": "beginner",
+  "expression": "costume",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의상, 분장",
+  "meaning_en": "Clothes worn to look like someone else, for a party or play.",
+  "examples": [
+   {
+    "en": "What's your Halloween <b>costume</b> this year?",
+    "ko": "올해 할로윈에 뭐로 분장해?"
+   }
+  ],
+  "note": "평소 옷은 clothes나 outfit. costume은 공연·코스튬 파티용 의상이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "couch",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소파",
+  "meaning_en": "A long, soft seat for two or more people.",
+  "examples": [
+   {
+    "en": "You can sleep on the <b>couch</b> tonight.",
+    "ko": "오늘 밤엔 소파에서 자도 돼."
+   }
+  ],
+  "note": "sofa와 같은 뜻으로 미국에서 더 많이 써요. couch potato는 '소파에 붙어 TV만 보는 사람'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cough",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "기침하다",
+  "meaning_en": "To push air out of your throat with a sudden noise.",
+  "examples": [
+   {
+    "en": "I've been <b>coughing</b> all night.",
+    "ko": "밤새 기침했어."
+   }
+  ],
+  "note": "발음은 '코프'. cough up은 '(마지못해) 돈을 내놓다'라는 구어 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "count",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "세다; 중요하다; 믿다",
+  "meaning_en": "To say numbers in order; also to matter, or to rely on someone.",
+  "examples": [
+   {
+    "en": "You can <b>count</b> on me.",
+    "ko": "나만 믿어."
+   },
+   {
+    "en": "It's the thought that <b>counts</b>.",
+    "ko": "중요한 건 마음이지."
+   }
+  ],
+  "note": "count on someone(~에게 기대다), count me in/out(나도 낄게/난 빠질게)이 아주 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "counter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "계산대, 카운터; (부엌) 조리대",
+  "meaning_en": "A long flat surface where people are served or where you prepare food.",
+  "examples": [
+   {
+    "en": "Just leave the keys on the kitchen <b>counter</b>.",
+    "ko": "열쇠는 부엌 조리대에 두고 가."
+   }
+  ],
+  "note": "over the counter는 '처방전 없이 살 수 있는(약)'. countertop은 '조리대 상판'."
+ },
+ {
+  "level": "beginner",
+  "expression": "couple",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "커플; 두어 개, 몇 개",
+  "meaning_en": "Two people in a relationship; also a small number.",
+  "examples": [
+   {
+    "en": "I'll be there in a <b>couple</b> of minutes.",
+    "ko": "몇 분 안에 갈게."
+   }
+  ],
+  "note": "a couple of는 정확히 '둘'이 아니라 '두세 개, 몇몇'으로 느슨하게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "coupon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쿠폰, 할인권",
+  "meaning_en": "A piece of paper or code that gives you a discount.",
+  "examples": [
+   {
+    "en": "I have a <b>coupon</b> for twenty percent off.",
+    "ko": "20퍼센트 할인 쿠폰 있어."
+   }
+  ],
+  "note": "미국 발음은 '쿠판' 또는 '큐판'. 온라인에서는 promo code라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "courage",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "용기",
+  "meaning_en": "The ability to do something that frightens you.",
+  "examples": [
+   {
+    "en": "It took a lot of <b>courage</b> to tell her the truth.",
+    "ko": "그녀에게 사실대로 말하는 데 큰 용기가 필요했어."
+   }
+  ],
+  "note": "형용사는 courageous. work up the courage는 '용기를 내다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "course",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "강좌; (식사의) 코스; 진로",
+  "meaning_en": "A series of lessons; a part of a meal; the direction something takes.",
+  "examples": [
+   {
+    "en": "I'm taking an online <b>course</b> in photography.",
+    "ko": "사진 온라인 강좌를 듣고 있어."
+   }
+  ],
+  "note": "of course(물론)는 상대가 당연한 걸 물을 때만 쓰세요. 질문에 따라 '당연하지, 그것도 몰라?'처럼 들릴 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "court",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법원, 법정; (테니스 등) 코트",
+  "meaning_en": "A place where legal cases are decided; also an area for sports.",
+  "examples": [
+   {
+    "en": "I'll see you in <b>court</b>.",
+    "ko": "법정에서 보자."
+   }
+  ],
+  "note": "take someone to court는 '소송을 걸다'. settle out of court는 '합의로 해결하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cover",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "덮다; (비용을) 대다; 대신 맡다; 다루다",
+  "meaning_en": "To put something over; to pay for; to do someone's job for them; to report on.",
+  "examples": [
+   {
+    "en": "Can you <b>cover</b> my shift on Friday?",
+    "ko": "금요일에 내 근무 대신 해 줄 수 있어?"
+   },
+   {
+    "en": "Don't worry, I've got it <b>covered</b>.",
+    "ko": "걱정 마, 내가 다 알아서 할게."
+   }
+  ],
+  "note": "I'll cover the bill은 '계산은 내가 할게'. 뉴스에서 cover a story는 '기사를 취재하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "coworker",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직장 동료",
+  "meaning_en": "A person who works at the same place as you.",
+  "examples": [
+   {
+    "en": "One of my <b>coworkers</b> brought donuts today.",
+    "ko": "오늘 동료 한 명이 도넛을 사 왔어."
+   }
+  ],
+  "note": "colleague보다 일상적인 말. co-worker로 하이픈을 넣기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crack",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "금, 틈; 갈라진 소리",
+  "meaning_en": "A thin line where something has broken but not come apart.",
+  "examples": [
+   {
+    "en": "There's a <b>crack</b> in my phone screen.",
+    "ko": "폰 화면에 금이 갔어."
+   }
+  ],
+  "note": "동사로 crack a joke(농담하다), crack a case(사건을 풀다), crack up(빵 터지다)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "craft",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공예; 기술, 솜씨",
+  "meaning_en": "Making things by hand with skill; also any skill.",
+  "examples": [
+   {
+    "en": "The kids spent the afternoon doing arts and <b>crafts</b>.",
+    "ko": "애들은 오후 내내 만들기를 했어."
+   }
+  ],
+  "note": "craft beer는 '수제 맥주'. 동사로 craft a message는 '공들여 메시지를 다듬다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cramp",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쥐, 경련; 생리통",
+  "meaning_en": "A sudden painful tightening of a muscle.",
+  "examples": [
+   {
+    "en": "I got a <b>cramp</b> in my leg while swimming.",
+    "ko": "수영하다가 다리에 쥐가 났어."
+   }
+  ],
+  "note": "복수형 cramps는 '생리통'을 가리킬 때 흔히 써요. cramp someone's style은 '~을 거추장스럽게 하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "crash",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "충돌하다; (컴퓨터가) 다운되다; 곯아떨어지다",
+  "meaning_en": "To hit something violently; to stop working; to fall asleep quickly.",
+  "examples": [
+   {
+    "en": "My laptop <b>crashed</b> and I lost everything.",
+    "ko": "노트북이 다운돼서 다 날아갔어."
+   },
+   {
+    "en": "Can I <b>crash</b> at your place tonight?",
+    "ko": "오늘 밤 너희 집에서 좀 자도 돼?"
+   }
+  ],
+  "note": "crash at someone's place는 '~네서 신세 지다'. crash a party는 '초대 안 받고 파티에 쳐들어가다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "crave",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "몹시 먹고 싶다, 갈망하다",
+  "meaning_en": "To want something very strongly, especially food.",
+  "examples": [
+   {
+    "en": "I'm <b>craving</b> something sweet right now.",
+    "ko": "지금 단 게 너무 땡겨."
+   }
+  ],
+  "note": "명사 craving(갈망): I have a craving for pizza. 한국어 '땡기다'와 딱 맞는 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crawl",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "기어가다; 천천히 가다",
+  "meaning_en": "To move on your hands and knees; to move very slowly.",
+  "examples": [
+   {
+    "en": "Traffic was <b>crawling</b> all the way home.",
+    "ko": "집에 오는 내내 차가 거북이걸음이었어."
+   }
+  ],
+  "note": "The place was crawling with tourists는 '관광객이 바글바글했다'. 아기가 '기다'에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crazy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "미친, 말도 안 되는; ~에 푹 빠진",
+  "meaning_en": "Not sensible; very strange; also extremely excited about something.",
+  "examples": [
+   {
+    "en": "That's <b>crazy</b>! I can't believe you met him.",
+    "ko": "말도 안 돼! 네가 그 사람을 만났다고?"
+   }
+  ],
+  "note": "감탄으로 '대박, 미쳤다'처럼 긍정적으로도 써요. be crazy about someone은 '~에게 푹 빠지다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "create",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "만들다, 창조하다",
+  "meaning_en": "To make something new.",
+  "examples": [
+   {
+    "en": "Don't <b>create</b> problems where there aren't any.",
+    "ko": "없는 문제를 만들지 마."
+   }
+  ],
+  "note": "create a scene은 '소란을 피우다'. 명사 creation, creator."
+ },
+ {
+  "level": "beginner",
+  "expression": "creative",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "창의적인",
+  "meaning_en": "Good at thinking of new ideas or making things.",
+  "examples": [
+   {
+    "en": "Get <b>creative</b> with the leftovers.",
+    "ko": "남은 음식으로 머리를 좀 써서 요리해 봐."
+   }
+  ],
+  "note": "get creative는 '창의력을 발휘하다, 머리를 쓰다'. 광고업계에서는 명사로 '광고 시안·제작자'를 뜻하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "creature",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "생물, 동물",
+  "meaning_en": "Any living animal or being, often an unknown or strange one.",
+  "examples": [
+   {
+    "en": "We're all <b>creatures</b> of habit.",
+    "ko": "우리 모두 습관의 동물이야."
+   }
+  ],
+  "note": "creature of habit은 '늘 하던 대로 하는 사람'. 발음은 '크리처'."
+ },
+ {
+  "level": "beginner",
+  "expression": "credit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공로, 인정; 신용(거래); 학점",
+  "meaning_en": "Praise for something you did; the ability to pay later; units of study.",
+  "examples": [
+   {
+    "en": "She deserves all the <b>credit</b> for this.",
+    "ko": "이건 전부 그녀 공이야."
+   }
+  ],
+  "note": "take credit for(공을 가로채다·인정받다), give someone credit(인정해 주다). 영화 끝 '크레딧'도 이 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crew",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "승무원, 작업반; 패거리",
+  "meaning_en": "A group of people working together on a ship, plane, or project; also a group of friends.",
+  "examples": [
+   {
+    "en": "The film <b>crew</b> worked through the night.",
+    "ko": "촬영팀이 밤새 작업했어."
+   }
+  ],
+  "note": "구어로 my crew는 '내 친구들 무리'. 춤추는 '크루'도 같은 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crime",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "범죄",
+  "meaning_en": "An illegal action.",
+  "examples": [
+   {
+    "en": "The <b>crime</b> rate in this area has dropped.",
+    "ko": "이 지역 범죄율이 떨어졌어."
+   }
+  ],
+  "note": "농담으로 It's a crime to waste this cake(이 케이크 남기면 죄야)처럼 과장해서도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "위기",
+  "meaning_en": "A time of serious danger or difficulty.",
+  "examples": [
+   {
+    "en": "The country is facing an energy <b>crisis</b>.",
+    "ko": "그 나라는 에너지 위기를 맞고 있어."
+   }
+  ],
+  "note": "복수형은 crises(크라이시즈). midlife crisis는 '중년의 위기'."
+ },
+ {
+  "level": "beginner",
+  "expression": "crispy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "바삭바삭한",
+  "meaning_en": "Hard and crunchy in a pleasant way, especially fried food.",
+  "examples": [
+   {
+    "en": "I like my bacon extra <b>crispy</b>.",
+    "ko": "난 베이컨 아주 바삭하게 구운 게 좋아."
+   }
+  ],
+  "note": "crisp도 비슷한데, 과일·채소의 '아삭한', 공기의 '상쾌한'에도 써요(a crisp autumn morning)."
+ },
+ {
+  "level": "beginner",
+  "expression": "crowded",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "붐비는, 혼잡한",
+  "meaning_en": "Full of people.",
+  "examples": [
+   {
+    "en": "The subway is always <b>crowded</b> at rush hour.",
+    "ko": "출퇴근 시간엔 지하철이 늘 붐벼."
+   }
+  ],
+  "note": "명사 crowd(군중). '사람이 많다'는 There are many people보다 It's crowded가 자연스러워요."
+ }
+]

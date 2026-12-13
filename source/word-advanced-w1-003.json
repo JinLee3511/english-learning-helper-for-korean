@@ -1,0 +1,752 @@
+[
+  {
+    "level": "advanced",
+    "expression": "attrition",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "(인원) 자연 감소; 소모",
+    "meaning_en": "Gradual reduction, especially of staff.",
+    "examples": [
+      {
+        "en": "The company is reducing staff through <b>attrition</b>, not layoffs.",
+        "ko": "그 회사는 해고 대신 자연 감소로 인원을 줄이고 있어."
+      }
+    ],
+    "note": "war of attrition은 '소모전'. 이직률을 attrition rate라고도 해요."
+  },
+  {
+    "level": "advanced",
+    "expression": "audacious",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "대담한, 뻔뻔한",
+    "meaning_en": "Bold and willing to take risks; sometimes shockingly rude.",
+    "examples": [
+      {
+        "en": "It was an <b>audacious</b> plan, but it worked.",
+        "ko": "대담한 계획이었는데 먹혔어."
+      }
+    ],
+    "note": "긍정·부정 양쪽으로 씀. 명사 audacity는 The audacity!(뻔뻔하기도 하지!)로 SNS 유행어."
+  },
+  {
+    "level": "advanced",
+    "expression": "augment",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "늘리다, 증강하다",
+    "meaning_en": "To make something bigger or better by adding to it.",
+    "examples": [
+      {
+        "en": "She works weekends to <b>augment</b> her income.",
+        "ko": "그녀는 수입을 늘리려고 주말에도 일해."
+      }
+    ],
+    "note": "augmented reality(AR, 증강 현실)가 이 단어."
+  },
+  {
+    "level": "advanced",
+    "expression": "abate",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "약해지다, 누그러지다",
+    "meaning_en": "To become less strong or intense.",
+    "examples": [
+      {
+        "en": "We waited for the storm to <b>abate</b>.",
+        "ko": "우리는 폭풍이 잦아들기를 기다렸어."
+      }
+    ],
+    "note": "폭풍·통증·분노·논란이 '수그러들다'. show no signs of abating(수그러들 기미가 없다)이 흔한 표현."
+  },
+  {
+    "level": "advanced",
+    "expression": "absolve",
+    "type": "단어 · 동사",
+    "context": "관계",
+    "meaning_ko": "(책임·죄를) 면제하다, 사하다",
+    "meaning_en": "To declare someone free from blame or guilt.",
+    "examples": [
+      {
+        "en": "Apologizing doesn't <b>absolve</b> you of responsibility.",
+        "ko": "사과한다고 책임이 면제되는 건 아니야."
+      }
+    ],
+    "note": "absolve A of B. 종교에서 '죄를 사하다'(absolution)."
+  },
+  {
+    "level": "advanced",
+    "expression": "accede",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "(요구에) 응하다; 즉위하다",
+    "meaning_en": "To agree to a request or demand.",
+    "examples": [
+      {
+        "en": "The company finally <b>acceded</b> to the union's demands.",
+        "ko": "회사가 결국 노조 요구를 받아들였어."
+      }
+    ],
+    "note": "accede to ~. exceed(초과하다)와 발음이 비슷해 주의."
+  },
+  {
+    "level": "advanced",
+    "expression": "accost",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "(낯선 사람에게) 다짜고짜 다가가 말을 걸다",
+    "meaning_en": "To approach and speak to someone aggressively.",
+    "examples": [
+      {
+        "en": "I was <b>accosted</b> by a salesman as soon as I walked in.",
+        "ko": "들어가자마자 판매원이 들러붙었어."
+      }
+    ],
+    "note": "불쾌하거나 위협적으로 다가오는 느낌이 있어요."
+  },
+  {
+    "level": "advanced",
+    "expression": "aegis",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "후원, 보호",
+    "meaning_en": "Protection, support, or control of an organization.",
+    "examples": [
+      {
+        "en": "The program runs under the <b>aegis</b> of the UN.",
+        "ko": "그 프로그램은 유엔의 후원 아래 운영돼."
+      }
+    ],
+    "note": "거의 under the aegis of ~ 형태로만 씀. 발음은 '이지스'."
+  },
+  {
+    "level": "advanced",
+    "expression": "affectation",
+    "type": "단어 · 명사",
+    "context": "관계",
+    "meaning_ko": "가식, 꾸민 태도",
+    "meaning_en": "Behavior that is not natural and meant to impress.",
+    "examples": [
+      {
+        "en": "His British accent is just an <b>affectation</b>.",
+        "ko": "그의 영국식 억양은 그냥 꾸며낸 거야."
+      }
+    ],
+    "note": "형용사 affected는 '가식적인'. affection(애정)과 헷갈림 주의."
+  },
+  {
+    "level": "advanced",
+    "expression": "agnostic",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "불가지론의; (특정 방식에) 얽매이지 않는",
+    "meaning_en": "Believing we can't know if God exists; also neutral about a choice.",
+    "examples": [
+      {
+        "en": "Our software is platform-<b>agnostic</b>.",
+        "ko": "우리 소프트웨어는 어떤 플랫폼에서든 돌아가요."
+      }
+    ],
+    "note": "IT 업계에서 '~에 종속되지 않는'이라는 뜻으로 많이 씀. 무신론자는 atheist."
+  },
+  {
+    "level": "advanced",
+    "expression": "alacrity",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "민첩함, 선뜻 나섬",
+    "meaning_en": "Eager and quick readiness.",
+    "examples": [
+      {
+        "en": "She accepted the offer with <b>alacrity</b>.",
+        "ko": "그녀는 그 제안을 냉큼 받아들였어."
+      }
+    ],
+    "note": "with alacrity 형태로 거의 씀. 글에서 쓰는 고급 어휘."
+  },
+  {
+    "level": "advanced",
+    "expression": "alchemy",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "연금술; 신비한 변화",
+    "meaning_en": "Medieval chemistry trying to turn metal into gold; or a magical transformation.",
+    "examples": [
+      {
+        "en": "There's a kind of <b>alchemy</b> between the two actors.",
+        "ko": "두 배우 사이엔 묘한 화학 작용이 있어."
+      }
+    ],
+    "note": "비유적으로 '평범한 걸 특별하게 바꾸는 힘'. 연금술사 alchemist."
+  },
+  {
+    "level": "advanced",
+    "expression": "altercation",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "언쟁, 다툼",
+    "meaning_en": "A noisy argument or minor fight.",
+    "examples": [
+      {
+        "en": "Police were called after an <b>altercation</b> outside the bar.",
+        "ko": "술집 앞 다툼으로 경찰이 출동했어."
+      }
+    ],
+    "note": "뉴스·경찰 보고서에서 '몸싸움 직전의 다툼'을 점잖게 말할 때 씀."
+  },
+  {
+    "level": "advanced",
+    "expression": "amalgam",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "혼합물, 결합",
+    "meaning_en": "A mixture of different things.",
+    "examples": [
+      {
+        "en": "The city is an <b>amalgam</b> of old and new.",
+        "ko": "그 도시는 옛것과 새것이 뒤섞여 있어."
+      }
+    ],
+    "note": "동사 amalgamate(합병하다). 치과용 아말감도 이 단어."
+  },
+  {
+    "level": "advanced",
+    "expression": "amble",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "느긋하게 걷다",
+    "meaning_en": "To walk slowly in a relaxed way.",
+    "examples": [
+      {
+        "en": "We <b>ambled</b> along the beach after dinner.",
+        "ko": "저녁 먹고 해변을 느긋하게 거닐었어."
+      }
+    ],
+    "note": "stroll과 비슷. 서두르지 않는 여유로운 걸음."
+  },
+  {
+    "level": "advanced",
+    "expression": "ameliorate",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "개선하다",
+    "meaning_en": "To make a bad situation better.",
+    "examples": [
+      {
+        "en": "The new policy aims to <b>ameliorate</b> housing shortages.",
+        "ko": "새 정책은 주택난 개선을 목표로 해."
+      }
+    ],
+    "note": "improve의 격식 버전. 정책·학술 문서에 등장."
+  },
+  {
+    "level": "advanced",
+    "expression": "amok",
+    "type": "단어 · 부사",
+    "context": "일상",
+    "meaning_ko": "날뛰며, 통제 불능으로",
+    "meaning_en": "In a wild, uncontrolled way.",
+    "examples": [
+      {
+        "en": "The kids ran <b>amok</b> while the teacher was away.",
+        "ko": "선생님이 없는 사이 애들이 난리를 쳤어."
+      }
+    ],
+    "note": "거의 run amok(날뛰다, 걷잡을 수 없게 되다)으로만 씀. amuck으로도 써요."
+  },
+  {
+    "level": "advanced",
+    "expression": "anemic",
+    "type": "단어 · 형용사",
+    "context": "뉴스",
+    "meaning_ko": "(경제가) 부진한; 빈혈의",
+    "meaning_en": "Weak and lacking energy; also having too few red blood cells.",
+    "examples": [
+      {
+        "en": "The economy showed <b>anemic</b> growth last quarter.",
+        "ko": "지난 분기 경제는 성장세가 지지부진했어."
+      }
+    ],
+    "note": "경제 기사에서 '맥 빠진, 부진한'으로 자주 씀. 영국식 anaemic."
+  },
+  {
+    "level": "advanced",
+    "expression": "annul",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "무효로 하다",
+    "meaning_en": "To officially declare something invalid.",
+    "examples": [
+      {
+        "en": "Their marriage was <b>annulled</b> after just two weeks.",
+        "ko": "그들의 결혼은 2주 만에 무효 처리됐어."
+      }
+    ],
+    "note": "명사 annulment(혼인 무효). 이혼과 달리 '처음부터 없던 일'로 만드는 것."
+  },
+  {
+    "level": "advanced",
+    "expression": "anoint",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "(후계자로) 지명하다; 기름을 붓다",
+    "meaning_en": "To choose someone as a successor; originally to put oil on someone in a ceremony.",
+    "examples": [
+      {
+        "en": "The press has already <b>anointed</b> him the next star.",
+        "ko": "언론은 이미 그를 차세대 스타로 점찍었어."
+      }
+    ],
+    "note": "비유적으로 '낙점하다'. 종교 의식의 '도유'에서 유래."
+  },
+  {
+    "level": "advanced",
+    "expression": "antecedent",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "선례, 전신",
+    "meaning_en": "Something that existed before and influenced something later.",
+    "examples": [
+      {
+        "en": "The film has clear <b>antecedents</b> in 1970s horror.",
+        "ko": "그 영화는 70년대 공포 영화에서 분명한 뿌리를 찾을 수 있어."
+      }
+    ],
+    "note": "문법에서는 대명사의 '선행사'. 복수형 antecedents는 '조상, 내력'."
+  },
+  {
+    "level": "advanced",
+    "expression": "apoplectic",
+    "type": "단어 · 형용사",
+    "context": "감정",
+    "meaning_ko": "노발대발한",
+    "meaning_en": "Extremely angry.",
+    "examples": [
+      {
+        "en": "My dad was <b>apoplectic</b> when he saw the dent in his car.",
+        "ko": "아빠가 차에 찌그러진 거 보고 노발대발하셨어."
+      }
+    ],
+    "note": "furious보다 더 과장된 말. 원래 '뇌졸중의'라는 의학 용어."
+  },
+  {
+    "level": "advanced",
+    "expression": "aplomb",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "침착함, 태연자약",
+    "meaning_en": "Self-confidence and calmness in a difficult situation.",
+    "examples": [
+      {
+        "en": "She handled the tough questions with <b>aplomb</b>.",
+        "ko": "그녀는 곤란한 질문들을 침착하게 받아넘겼어."
+      }
+    ],
+    "note": "거의 with aplomb 형태. 칭찬하는 말."
+  },
+  {
+    "level": "advanced",
+    "expression": "apprise",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "알리다, 통지하다",
+    "meaning_en": "To inform someone about something.",
+    "examples": [
+      {
+        "en": "Please keep me <b>apprised</b> of any changes.",
+        "ko": "변동 사항이 있으면 계속 알려 주세요."
+      }
+    ],
+    "note": "keep someone apprised(계속 알려주다)가 업무 메일 단골. appraise(평가하다)와 구분."
+  },
+  {
+    "level": "advanced",
+    "expression": "approbation",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "승인, 칭찬",
+    "meaning_en": "Approval or praise.",
+    "examples": [
+      {
+        "en": "The plan won the <b>approbation</b> of the board.",
+        "ko": "그 계획은 이사회의 승인을 얻었어."
+      }
+    ],
+    "note": "approval의 아주 격식 있는 표현. 반대는 opprobrium(비난)."
+  },
+  {
+    "level": "advanced",
+    "expression": "apropos",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "적절한; (~에) 관하여",
+    "meaning_en": "Appropriate to the situation; or regarding.",
+    "examples": [
+      {
+        "en": "His comment was oddly <b>apropos</b>.",
+        "ko": "그의 말이 묘하게 딱 맞았어."
+      }
+    ],
+    "note": "apropos of nothing은 '뜬금없이'. 프랑스어에서 온 말로 발음은 '애프러포'."
+  },
+  {
+    "level": "advanced",
+    "expression": "arbiter",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "결정권자, 심판",
+    "meaning_en": "A person with the power to judge or decide.",
+    "examples": [
+      {
+        "en": "She's seen as an <b>arbiter</b> of good taste.",
+        "ko": "그녀는 좋은 취향의 기준으로 여겨져."
+      }
+    ],
+    "note": "arbiter of taste/style이 흔한 짝. 패션·문화 기사에 등장."
+  },
+  {
+    "level": "advanced",
+    "expression": "ardor",
+    "type": "단어 · 명사",
+    "context": "감정",
+    "meaning_ko": "열정, 열의",
+    "meaning_en": "Great enthusiasm or passion.",
+    "examples": [
+      {
+        "en": "Nothing could cool his <b>ardor</b> for the project.",
+        "ko": "무엇도 그 프로젝트에 대한 그의 열정을 식히지 못했어."
+      }
+    ],
+    "note": "영국식 ardour. 형용사 ardent."
+  },
+  {
+    "level": "advanced",
+    "expression": "armistice",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "휴전 (협정)",
+    "meaning_en": "An agreement to stop fighting.",
+    "examples": [
+      {
+        "en": "The <b>armistice</b> ended the fighting in 1953.",
+        "ko": "1953년 정전 협정으로 전투가 끝났어."
+      }
+    ],
+    "note": "한국전쟁의 '정전 협정'이 the Korean Armistice Agreement. ceasefire보다 공식적."
+  },
+  {
+    "level": "advanced",
+    "expression": "artifice",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "술책, 꾸밈",
+    "meaning_en": "Clever tricks used to deceive; or lack of naturalness.",
+    "examples": [
+      {
+        "en": "Her performance was refreshingly free of <b>artifice</b>.",
+        "ko": "그녀의 연기는 꾸밈이 없어서 신선했어."
+      }
+    ],
+    "note": "artificial과 같은 뿌리. 꾸밈없는 연기·글을 칭찬할 때 free of artifice."
+  },
+  {
+    "level": "advanced",
+    "expression": "ascendancy",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "우세, 지배적 위치",
+    "meaning_en": "A position of power or dominance.",
+    "examples": [
+      {
+        "en": "The party is in the <b>ascendancy</b> after the election.",
+        "ko": "선거 후 그 당이 세력을 넓히고 있어."
+      }
+    ],
+    "note": "in the ascendancy(상승세인, 우세한) 형태가 흔함."
+  },
+  {
+    "level": "advanced",
+    "expression": "ascetic",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "금욕적인",
+    "meaning_en": "Avoiding pleasure and comfort, often for religious reasons.",
+    "examples": [
+      {
+        "en": "He lives an almost <b>ascetic</b> life.",
+        "ko": "그는 거의 수도승 같은 금욕적인 삶을 살아."
+      }
+    ],
+    "note": "aesthetic(미적인)과 발음이 비슷해 헷갈리기 쉬워요."
+  },
+  {
+    "level": "advanced",
+    "expression": "aspersion",
+    "type": "단어 · 명사",
+    "context": "관계",
+    "meaning_ko": "비방, 중상",
+    "meaning_en": "A damaging or critical remark.",
+    "examples": [
+      {
+        "en": "I'm not trying to cast <b>aspersions</b> on anyone.",
+        "ko": "누굴 헐뜯으려는 건 아니야."
+      }
+    ],
+    "note": "거의 cast aspersions on ~(~를 비방하다)로만 씀."
+  },
+  {
+    "level": "advanced",
+    "expression": "assent",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "동의, 찬성",
+    "meaning_en": "Official agreement or approval.",
+    "examples": [
+      {
+        "en": "The bill received royal <b>assent</b>.",
+        "ko": "그 법안은 국왕의 재가를 받았어."
+      }
+    ],
+    "note": "nod in assent(고개를 끄덕여 동의하다). ascent(오르막)와 발음이 같아요."
+  },
+  {
+    "level": "advanced",
+    "expression": "assiduous",
+    "type": "단어 · 형용사",
+    "context": "직장",
+    "meaning_ko": "근면한, 꼼꼼한",
+    "meaning_en": "Showing great care and hard work.",
+    "examples": [
+      {
+        "en": "Thanks to her <b>assiduous</b> research, we found the error.",
+        "ko": "그녀의 꼼꼼한 조사 덕분에 오류를 찾았어."
+      }
+    ],
+    "note": "diligent와 비슷하지만 더 격식 있음. 부사 assiduously."
+  },
+  {
+    "level": "advanced",
+    "expression": "attenuate",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "약화시키다, 줄이다",
+    "meaning_en": "To reduce the force or effect of something.",
+    "examples": [
+      {
+        "en": "The walls <b>attenuate</b> the noise from the street.",
+        "ko": "벽이 거리 소음을 줄여 줘."
+      }
+    ],
+    "note": "과학·의학(약독화 백신: attenuated vaccine)에서 자주 씀."
+  },
+  {
+    "level": "advanced",
+    "expression": "augur",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "(징조를) 보이다",
+    "meaning_en": "To be a sign of a future outcome.",
+    "examples": [
+      {
+        "en": "The early results <b>augur</b> well for the campaign.",
+        "ko": "초기 결과를 보면 캠페인 전망이 밝아."
+      }
+    ],
+    "note": "augur well/badly for ~(~에 좋은/나쁜 징조다)가 고정 표현."
+  },
+  {
+    "level": "advanced",
+    "expression": "auspices",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "후원, 주관",
+    "meaning_en": "Support or protection of an organization.",
+    "examples": [
+      {
+        "en": "The talks were held under the <b>auspices</b> of the EU.",
+        "ko": "회담은 EU의 주관 아래 열렸어."
+      }
+    ],
+    "note": "under the auspices of ~ 형태로만 씀. aegis와 같은 뜻."
+  },
+  {
+    "level": "advanced",
+    "expression": "auspicious",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "길조의, 상서로운",
+    "meaning_en": "Showing signs of future success.",
+    "examples": [
+      {
+        "en": "It wasn't the most <b>auspicious</b> start to our trip.",
+        "ko": "여행의 출발이 그다지 순조롭진 않았어."
+      }
+    ],
+    "note": "not an auspicious start처럼 반어적으로 '시작부터 꼬였다'고 할 때 자주 씀."
+  },
+  {
+    "level": "advanced",
+    "expression": "austere",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "소박한, 간소한; 엄격한",
+    "meaning_en": "Plain and without decoration; or strict.",
+    "examples": [
+      {
+        "en": "The room was <b>austere</b>, with just a bed and a desk.",
+        "ko": "방은 침대와 책상뿐인 간소한 곳이었어."
+      }
+    ],
+    "note": "사람에게 쓰면 '근엄한'. 인테리어·디자인 묘사에 자주."
+  },
+  {
+    "level": "advanced",
+    "expression": "austerity",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "긴축 (정책)",
+    "meaning_en": "Strict government spending cuts.",
+    "examples": [
+      {
+        "en": "The government introduced harsh <b>austerity</b> measures.",
+        "ko": "정부는 혹독한 긴축 조치를 도입했어."
+      }
+    ],
+    "note": "austerity measures(긴축 조치)가 경제 뉴스 단골."
+  },
+  {
+    "level": "advanced",
+    "expression": "authoritarian",
+    "type": "단어 · 형용사",
+    "context": "뉴스",
+    "meaning_ko": "권위주의적인, 독재적인",
+    "meaning_en": "Demanding strict obedience to authority.",
+    "examples": [
+      {
+        "en": "The country is ruled by an <b>authoritarian</b> regime.",
+        "ko": "그 나라는 권위주의 정권이 통치하고 있어."
+      }
+    ],
+    "note": "부모·상사 스타일에도 씀(authoritarian parenting). authoritative(권위 있는, 믿을 만한)와 다름."
+  },
+  {
+    "level": "advanced",
+    "expression": "autocrat",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "독재자, 전제 군주",
+    "meaning_en": "A ruler with total power.",
+    "examples": [
+      {
+        "en": "Critics call him an <b>autocrat</b>.",
+        "ko": "비평가들은 그를 독재자라고 불러."
+      }
+    ],
+    "note": "형용사 autocratic은 회사 상사에도 '독단적인'으로 씀."
+  },
+  {
+    "level": "advanced",
+    "expression": "avail",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "이익, 효과",
+    "meaning_en": "Use or benefit.",
+    "examples": [
+      {
+        "en": "We tried to save the plant, but to no <b>avail</b>.",
+        "ko": "그 화분 살려보려고 했는데 소용없었어."
+      }
+    ],
+    "note": "to no avail(소용없이)가 가장 흔함. avail yourself of ~는 '~을 이용하다'(격식)."
+  },
+  {
+    "level": "advanced",
+    "expression": "avarice",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "탐욕",
+    "meaning_en": "Extreme greed for money.",
+    "examples": [
+      {
+        "en": "The film is a story of <b>avarice</b> and betrayal.",
+        "ko": "그 영화는 탐욕과 배신의 이야기야."
+      }
+    ],
+    "note": "greed의 문어적 표현. 7대 죄악의 '탐욕'으로도 등장."
+  },
+  {
+    "level": "advanced",
+    "expression": "averse",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "싫어하는, 꺼리는",
+    "meaning_en": "Strongly disliking or opposed to something.",
+    "examples": [
+      {
+        "en": "I'm not <b>averse</b> to the idea of moving abroad.",
+        "ko": "해외로 이사 가는 것도 싫지는 않아."
+      }
+    ],
+    "note": "risk-averse(위험을 꺼리는)가 경제 용어로 흔함. not averse to는 '마다하지 않는'."
+  },
+  {
+    "level": "advanced",
+    "expression": "avert",
+    "type": "단어 · 동사",
+    "context": "뉴스",
+    "meaning_ko": "피하다, 막다; (눈을) 돌리다",
+    "meaning_en": "To prevent something bad; or to turn your eyes away.",
+    "examples": [
+      {
+        "en": "Quick thinking <b>averted</b> a disaster.",
+        "ko": "순발력 덕분에 참사를 막았어."
+      }
+    ],
+    "note": "avert a crisis/disaster, avert your eyes(눈을 돌리다)."
+  },
+  {
+    "level": "advanced",
+    "expression": "avowed",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "공공연한, 스스로 인정한",
+    "meaning_en": "Openly declared.",
+    "examples": [
+      {
+        "en": "He's an <b>avowed</b> atheist.",
+        "ko": "그는 공공연한 무신론자야."
+      }
+    ],
+    "note": "자기 입장을 공개적으로 밝힌 사람에게 씀. 동사 avow."
+  },
+  {
+    "level": "advanced",
+    "expression": "avuncular",
+    "type": "단어 · 형용사",
+    "context": "관계",
+    "meaning_ko": "삼촌 같은, 다정하고 너그러운",
+    "meaning_en": "Friendly and kind like an uncle.",
+    "examples": [
+      {
+        "en": "The host has an <b>avuncular</b> charm.",
+        "ko": "그 진행자는 푸근한 삼촌 같은 매력이 있어."
+      }
+    ],
+    "note": "나이 든 남성의 친근한 이미지를 묘사할 때 쓰는 고급 어휘."
+  },
+  {
+    "level": "advanced",
+    "expression": "awash",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "넘쳐나는",
+    "meaning_en": "Covered with or having too much of something.",
+    "examples": [
+      {
+        "en": "The market is <b>awash</b> with cheap phones.",
+        "ko": "시장에 싼 휴대폰이 넘쳐나."
+      }
+    ],
+    "note": "be awash with/in ~. 원래 '물에 잠긴'."
+  }
+]

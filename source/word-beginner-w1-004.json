@@ -1,0 +1,752 @@
+[
+  {
+    "level": "beginner",
+    "expression": "badge",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "배지, 명찰, 사원증",
+    "meaning_en": "A small sign worn to show who you are or what you belong to.",
+    "examples": [
+      {
+        "en": "Don't forget to wear your <b>badge</b> in the office.",
+        "ko": "사무실에서는 사원증 꼭 달고 다녀."
+      }
+    ],
+    "note": "경찰 배지, 출입증 모두 badge. 게임·앱의 '업적 배지'도 같은 단어."
+  },
+  {
+    "level": "beginner",
+    "expression": "baggage",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "수하물, 짐; (과거의) 짐",
+    "meaning_en": "Suitcases and bags for travel; also emotional problems from the past.",
+    "examples": [
+      {
+        "en": "He's got a lot of emotional <b>baggage</b> from his last relationship.",
+        "ko": "그는 지난 연애 때문에 마음의 짐이 많아."
+      }
+    ],
+    "note": "셀 수 없는 명사. baggage claim(수하물 찾는 곳). 비유적 '마음의 짐'도 아주 흔해요."
+  },
+  {
+    "level": "beginner",
+    "expression": "baggy",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "헐렁한",
+    "meaning_en": "Hanging loosely on the body.",
+    "examples": [
+      {
+        "en": "He always wears <b>baggy</b> jeans.",
+        "ko": "그는 맨날 헐렁한 청바지를 입어."
+      }
+    ],
+    "note": "oversized와 비슷. 반대는 tight, skinny. 눈 밑이 baggy하면 '눈두덩이 처진'."
+  },
+  {
+    "level": "beginner",
+    "expression": "bait",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "미끼",
+    "meaning_en": "Food used to catch fish or animals; or something used to tempt people.",
+    "examples": [
+      {
+        "en": "Don't take the <b>bait</b>. He's just trying to make you angry.",
+        "ko": "미끼 물지 마. 너 화나게 하려는 거야."
+      }
+    ],
+    "note": "clickbait(낚시성 콘텐츠)가 이 단어. take the bait는 '낚이다'."
+  },
+  {
+    "level": "beginner",
+    "expression": "bang",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "쾅 (소리)",
+    "meaning_en": "A sudden loud noise.",
+    "examples": [
+      {
+        "en": "I heard a loud <b>bang</b> outside.",
+        "ko": "밖에서 쾅 하는 소리가 들렸어."
+      }
+    ],
+    "note": "복수형 bangs는 미국에서 '앞머리'(영국은 fringe). 동사로 '쾅 부딪치다'."
+  },
+  {
+    "level": "beginner",
+    "expression": "barber",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "이발사",
+    "meaning_en": "A person who cuts men's hair.",
+    "examples": [
+      {
+        "en": "I'm going to the <b>barber</b> after work.",
+        "ko": "퇴근하고 이발소 갈 거야."
+      }
+    ],
+    "note": "이발소는 barbershop. 미용사는 hairdresser, hairstylist."
+  },
+  {
+    "level": "beginner",
+    "expression": "bathe",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "목욕시키다, 씻기다",
+    "meaning_en": "To wash someone, usually in a bath.",
+    "examples": [
+      {
+        "en": "I <b>bathe</b> the baby every night.",
+        "ko": "매일 밤 아기 목욕시켜."
+      }
+    ],
+    "note": "명사 bath와 발음이 달라요(베이드). 햇살에 bathed in sunlight는 '햇살을 듬뿍 받은'."
+  },
+  {
+    "level": "beginner",
+    "expression": "battle",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "싸움, 전투",
+    "meaning_en": "A fight or a hard struggle.",
+    "examples": [
+      {
+        "en": "Getting the kids to bed is a nightly <b>battle</b>.",
+        "ko": "애들 재우는 건 매일 밤 전쟁이야."
+      }
+    ],
+    "note": "battle with cancer(암 투병). pick your battles는 '싸울 일만 골라서 싸워'."
+  },
+  {
+    "level": "beginner",
+    "expression": "beam",
+    "type": "단어 · 동사",
+    "context": "감정",
+    "meaning_ko": "활짝 웃다",
+    "meaning_en": "To smile very happily.",
+    "examples": [
+      {
+        "en": "She was <b>beaming</b> when she got the news.",
+        "ko": "그녀는 소식 듣고 함박웃음을 지었어."
+      }
+    ],
+    "note": "명사 beam은 '빛줄기, 들보'. beaming with pride(자랑스러워 싱글벙글)."
+  },
+  {
+    "level": "beginner",
+    "expression": "beast",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "짐승; 괴물 같은 것",
+    "meaning_en": "A large or wild animal; informally, something very impressive or powerful.",
+    "examples": [
+      {
+        "en": "This new laptop is a <b>beast</b>.",
+        "ko": "이 새 노트북 완전 괴물이야."
+      }
+    ],
+    "note": "구어로 사람이 운동을 엄청 잘하면 He's a beast(괴물이야). beast mode는 '전투 모드'."
+  },
+  {
+    "level": "beginner",
+    "expression": "beige",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "베이지색의",
+    "meaning_en": "A light brown color.",
+    "examples": [
+      {
+        "en": "She painted the walls <b>beige</b>.",
+        "ko": "그녀는 벽을 베이지색으로 칠했어."
+      }
+    ],
+    "note": "발음은 '베이쥐'. 구어로 '무난하고 재미없는'이란 뜻으로 놀리기도 해요."
+  },
+  {
+    "level": "beginner",
+    "expression": "bench",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "벤치, 긴 의자; 후보석",
+    "meaning_en": "A long seat for several people.",
+    "examples": [
+      {
+        "en": "Let's sit on that <b>bench</b> for a bit.",
+        "ko": "저 벤치에 잠깐 앉자."
+      }
+    ],
+    "note": "스포츠에서 on the bench는 '벤치 신세, 후보'. 헬스장 벤치프레스도 이 단어."
+  },
+  {
+    "level": "beginner",
+    "expression": "bin",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "쓰레기통; 통",
+    "meaning_en": "A container, especially for rubbish (British).",
+    "examples": [
+      {
+        "en": "Just throw it in the <b>bin</b>.",
+        "ko": "그냥 쓰레기통에 버려."
+      }
+    ],
+    "note": "영국에서는 trash can 대신 bin을 씀. recycling bin(재활용함)."
+  },
+  {
+    "level": "beginner",
+    "expression": "blackout",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "정전; 필름 끊김",
+    "meaning_en": "A loss of electric power; or a temporary loss of memory or consciousness.",
+    "examples": [
+      {
+        "en": "The whole city had a <b>blackout</b> last night.",
+        "ko": "어젯밤 도시 전체가 정전됐어."
+      }
+    ],
+    "note": "술 마시고 기억이 끊긴 건 I blacked out. 커튼 blackout curtains(암막 커튼)."
+  },
+  {
+    "level": "beginner",
+    "expression": "blade",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "칼날, 날",
+    "meaning_en": "The sharp cutting part of a knife or tool.",
+    "examples": [
+      {
+        "en": "Be careful, the <b>blade</b> is really sharp.",
+        "ko": "조심해, 칼날이 진짜 날카로워."
+      }
+    ],
+    "note": "면도날 razor blade, 풀잎 a blade of grass, 선풍기 날개 fan blades."
+  },
+  {
+    "level": "beginner",
+    "expression": "bless",
+    "type": "단어 · 동사",
+    "context": "일상 · 대화",
+    "meaning_ko": "축복하다",
+    "meaning_en": "To ask God to protect someone; used in set phrases.",
+    "examples": [
+      {
+        "en": "\"Achoo!\" \"<b>Bless</b> you.\"",
+        "ko": "\"에취!\" \"조심해.\""
+      }
+    ],
+    "note": "재채기한 사람에게 하는 Bless you는 거의 예의. Bless your heart는 남부식 '아이고 착하기도 하지'(비꼼일 때도 있음)."
+  },
+  {
+    "level": "beginner",
+    "expression": "blind",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "눈이 먼; 맹목적인",
+    "meaning_en": "Unable to see; or not noticing something obvious.",
+    "examples": [
+      {
+        "en": "Love is <b>blind</b>.",
+        "ko": "사랑은 눈이 멀게 해."
+      }
+    ],
+    "note": "blind date(소개팅), blind spot(사각지대). 명사 blinds는 '블라인드(창 가리개)'."
+  },
+  {
+    "level": "beginner",
+    "expression": "blond",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "금발의",
+    "meaning_en": "Having pale yellow hair.",
+    "examples": [
+      {
+        "en": "She dyed her hair <b>blond</b> for the summer.",
+        "ko": "그녀는 여름 맞이로 금발로 염색했어."
+      }
+    ],
+    "note": "여성에게는 blonde로 쓰기도 해요. dirty blond는 '어두운 금발'."
+  },
+  {
+    "level": "beginner",
+    "expression": "blossom",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "(나무의) 꽃",
+    "meaning_en": "A flower on a tree or bush.",
+    "examples": [
+      {
+        "en": "The cherry <b>blossoms</b> are out early this year.",
+        "ko": "올해는 벚꽃이 일찍 폈어."
+      }
+    ],
+    "note": "벚꽃은 cherry blossoms. 동사로 '꽃피다, (관계·재능이) 피어나다'."
+  },
+  {
+    "level": "beginner",
+    "expression": "board",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "탑승하다",
+    "meaning_en": "To get on a plane, train, or ship.",
+    "examples": [
+      {
+        "en": "We're now <b>boarding</b> passengers in rows 20 to 35.",
+        "ko": "지금 20열부터 35열 승객분들 탑승하고 계십니다."
+      }
+    ],
+    "note": "boarding pass(탑승권), on board(탑승한; 동참한). 명사로 '판, 게시판, 이사회'."
+  },
+  {
+    "level": "beginner",
+    "expression": "bonus",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "보너스; 덤",
+    "meaning_en": "Extra money paid to workers; or something extra and good.",
+    "examples": [
+      {
+        "en": "The hotel had free breakfast, which was a nice <b>bonus</b>.",
+        "ko": "호텔이 조식 무료였는데 그게 덤으로 좋았어."
+      }
+    ],
+    "note": "일상에서 '덤, 플러스 요인'으로 많이 씀. Bonus points!(가산점!)."
+  },
+  {
+    "level": "beginner",
+    "expression": "boost",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "높이다, 북돋우다",
+    "meaning_en": "To increase or improve something.",
+    "examples": [
+      {
+        "en": "A short walk can really <b>boost</b> your mood.",
+        "ko": "짧은 산책이 기분을 확 끌어올려 줘."
+      }
+    ],
+    "note": "명사로 a confidence boost(자신감 충전). booster shot은 '추가 접종'."
+  },
+  {
+    "level": "beginner",
+    "expression": "border",
+    "type": "단어 · 명사",
+    "context": "뉴스",
+    "meaning_ko": "국경, 경계",
+    "meaning_en": "The line between two countries or areas.",
+    "examples": [
+      {
+        "en": "We crossed the <b>border</b> into Canada.",
+        "ko": "우리는 국경을 넘어 캐나다로 들어갔어."
+      }
+    ],
+    "note": "border on ~은 '~에 가깝다'(That borders on rude: 무례에 가까워)."
+  },
+  {
+    "level": "beginner",
+    "expression": "bossy",
+    "type": "단어 · 형용사",
+    "context": "관계",
+    "meaning_ko": "이래라저래라 하는, 대장 노릇 하는",
+    "meaning_en": "Always telling other people what to do.",
+    "examples": [
+      {
+        "en": "My older sister is so <b>bossy</b>.",
+        "ko": "우리 언니는 진짜 이래라저래라 해."
+      }
+    ],
+    "note": "boss(상사)에서 나온 형용사. 아이들 사이에서도 많이 쓰는 말."
+  },
+  {
+    "level": "beginner",
+    "expression": "bottom",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "맨 아래, 바닥; 엉덩이",
+    "meaning_en": "The lowest part of something; also your buttocks.",
+    "examples": [
+      {
+        "en": "It's at the <b>bottom</b> of my bag somewhere.",
+        "ko": "내 가방 맨 밑에 어딘가 있어."
+      }
+    ],
+    "note": "from the bottom of my heart(진심으로). 아이들 말로 '엉덩이'도 bottom."
+  },
+  {
+    "level": "beginner",
+    "expression": "bow",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "(머리 숙여) 인사하다, 절하다",
+    "meaning_en": "To bend your head or body forward as a greeting or sign of respect.",
+    "examples": [
+      {
+        "en": "In Korea, people <b>bow</b> to show respect.",
+        "ko": "한국에서는 존경을 표하려고 고개 숙여 인사해."
+      }
+    ],
+    "note": "발음 '바우'. 명사 bow(리본, 활)는 '보우'로 발음이 달라요."
+  },
+  {
+    "level": "beginner",
+    "expression": "bracelet",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "팔찌",
+    "meaning_en": "A piece of jewelry worn around the wrist.",
+    "examples": [
+      {
+        "en": "My best friend and I have matching <b>bracelets</b>.",
+        "ko": "절친이랑 커플 팔찌 했어."
+      }
+    ],
+    "note": "발찌는 anklet, 목걸이는 necklace."
+  },
+  {
+    "level": "beginner",
+    "expression": "braid",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "땋은 머리",
+    "meaning_en": "A length of hair twisted together in a pattern.",
+    "examples": [
+      {
+        "en": "My mom used to put my hair in <b>braids</b>.",
+        "ko": "엄마가 내 머리를 땋아주곤 했어."
+      }
+    ],
+    "note": "영국식은 plait. 동사로 braid your hair(머리를 땋다)."
+  },
+  {
+    "level": "beginner",
+    "expression": "brainstorm",
+    "type": "단어 · 동사",
+    "context": "직장",
+    "meaning_ko": "아이디어를 짜내다",
+    "meaning_en": "To think of many ideas quickly, often in a group.",
+    "examples": [
+      {
+        "en": "Let's <b>brainstorm</b> some names for the new product.",
+        "ko": "신제품 이름 아이디어 좀 같이 내 보자."
+      }
+    ],
+    "note": "명사 brainstorming. 직장·학교 회의에서 매우 흔함."
+  },
+  {
+    "level": "beginner",
+    "expression": "brag",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "자랑하다, 허세 부리다",
+    "meaning_en": "To talk too proudly about yourself.",
+    "examples": [
+      {
+        "en": "Not to <b>brag</b>, but I got the highest score.",
+        "ko": "자랑은 아닌데, 내가 최고점 받았어."
+      }
+    ],
+    "note": "Not to brag, but ~은 자랑할 때 붙이는 농담조 단골. humblebrag은 '겸손한 척 자랑'."
+  },
+  {
+    "level": "beginner",
+    "expression": "brake",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "브레이크",
+    "meaning_en": "The part of a vehicle that makes it stop.",
+    "examples": [
+      {
+        "en": "I had to slam on the <b>brakes</b>.",
+        "ko": "브레이크를 확 밟아야 했어."
+      }
+    ],
+    "note": "slam on the brakes(급브레이크를 밟다). break(휴식)와 발음이 같아요."
+  },
+  {
+    "level": "beginner",
+    "expression": "branch",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "지점, 지사; 나뭇가지",
+    "meaning_en": "A local office of a company; or part of a tree.",
+    "examples": [
+      {
+        "en": "Which <b>branch</b> of the bank do you go to?",
+        "ko": "은행 어느 지점 다녀?"
+      }
+    ],
+    "note": "정부의 '부(府)'도 branch(the executive branch). branch out은 '사업을 확장하다'."
+  },
+  {
+    "level": "beginner",
+    "expression": "brand",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "브랜드, 상표",
+    "meaning_en": "A product name made by a particular company.",
+    "examples": [
+      {
+        "en": "What <b>brand</b> are your sneakers?",
+        "ko": "네 운동화 어디 브랜드야?"
+      }
+    ],
+    "note": "personal brand(개인 브랜드). brand-new는 '완전 새것인'."
+  },
+  {
+    "level": "beginner",
+    "expression": "brave",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "용감한",
+    "meaning_en": "Not afraid of danger or difficulty.",
+    "examples": [
+      {
+        "en": "It was really <b>brave</b> of you to speak up.",
+        "ko": "그렇게 나서서 말한 거 정말 용감했어."
+      }
+    ],
+    "note": "명사 bravery. brave the cold(추위를 무릅쓰다)처럼 동사로도 씀."
+  },
+  {
+    "level": "beginner",
+    "expression": "breakup",
+    "type": "단어 · 명사",
+    "context": "관계",
+    "meaning_ko": "이별, 결별",
+    "meaning_en": "The end of a romantic relationship.",
+    "examples": [
+      {
+        "en": "She's still getting over the <b>breakup</b>.",
+        "ko": "그녀는 아직 이별을 극복하는 중이야."
+      }
+    ],
+    "note": "동사는 break up 두 단어. breakup song(이별 노래)."
+  },
+  {
+    "level": "beginner",
+    "expression": "breath",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "숨, 호흡",
+    "meaning_en": "The air you take in and let out.",
+    "examples": [
+      {
+        "en": "Take a deep <b>breath</b> and relax.",
+        "ko": "숨 한번 깊게 쉬고 긴장 풀어."
+      }
+    ],
+    "note": "명사 breath(브레스), 동사 breathe(브리드). out of breath(숨이 찬), bad breath(입 냄새)."
+  },
+  {
+    "level": "beginner",
+    "expression": "breathe",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "숨 쉬다",
+    "meaning_en": "To take air into your lungs and let it out.",
+    "examples": [
+      {
+        "en": "I can't <b>breathe</b> in this crowd.",
+        "ko": "이 인파 속에서 숨을 못 쉬겠어."
+      }
+    ],
+    "note": "Just breathe(진정해, 숨 쉬어)는 위로할 때 자주 씀. 명사 breath와 발음·철자 구분."
+  },
+  {
+    "level": "beginner",
+    "expression": "breeze",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "산들바람; 식은 죽 먹기",
+    "meaning_en": "A light, gentle wind; informally, something very easy.",
+    "examples": [
+      {
+        "en": "The exam was a <b>breeze</b>.",
+        "ko": "시험 완전 쉬웠어."
+      }
+    ],
+    "note": "It's a breeze는 '식은 죽 먹기'. breezy는 '바람이 살랑 부는; 가벼운'."
+  },
+  {
+    "level": "beginner",
+    "expression": "brew",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "(커피·차를) 끓이다, (맥주를) 양조하다",
+    "meaning_en": "To make coffee, tea, or beer.",
+    "examples": [
+      {
+        "en": "I'll <b>brew</b> a fresh pot of coffee.",
+        "ko": "커피 새로 한 주전자 내릴게."
+      }
+    ],
+    "note": "Something is brewing은 '뭔가 심상치 않은 일이 일어나려 한다'. brewery(양조장)."
+  },
+  {
+    "level": "beginner",
+    "expression": "bride",
+    "type": "단어 · 명사",
+    "context": "관계",
+    "meaning_ko": "신부",
+    "meaning_en": "A woman on her wedding day.",
+    "examples": [
+      {
+        "en": "The <b>bride</b> looked stunning.",
+        "ko": "신부가 정말 눈부셨어."
+      }
+    ],
+    "note": "신랑은 groom, 신부 들러리는 bridesmaid. bride-to-be(예비 신부)."
+  },
+  {
+    "level": "beginner",
+    "expression": "brief",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "짧은, 간단한",
+    "meaning_en": "Lasting a short time; using few words.",
+    "examples": [
+      {
+        "en": "I'll keep this <b>brief</b>.",
+        "ko": "짧게 말할게요."
+      }
+    ],
+    "note": "동사 brief는 '간단히 보고하다'(brief the team). 속옷 briefs도 이 단어."
+  },
+  {
+    "level": "beginner",
+    "expression": "brilliant",
+    "type": "단어 · 형용사",
+    "context": "일상",
+    "meaning_ko": "아주 똑똑한; 훌륭한",
+    "meaning_en": "Very clever or very good.",
+    "examples": [
+      {
+        "en": "That's a <b>brilliant</b> idea!",
+        "ko": "그거 기가 막힌 아이디어다!"
+      }
+    ],
+    "note": "영국에서는 Brilliant!가 '좋아, 최고!'라는 감탄사처럼 쓰여요."
+  },
+  {
+    "level": "beginner",
+    "expression": "broom",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "빗자루",
+    "meaning_en": "A brush with a long handle for sweeping floors.",
+    "examples": [
+      {
+        "en": "Grab the <b>broom</b> and sweep up this mess.",
+        "ko": "빗자루 가져와서 이것 좀 쓸어."
+      }
+    ],
+    "note": "쓰레받기는 dustpan. 마녀의 빗자루도 broom(broomstick)."
+  },
+  {
+    "level": "beginner",
+    "expression": "browse",
+    "type": "단어 · 동사",
+    "context": "일상",
+    "meaning_ko": "둘러보다; 훑어보다",
+    "meaning_en": "To look around casually; or to look through websites.",
+    "examples": [
+      {
+        "en": "\"Can I help you?\" \"No thanks, I'm just <b>browsing</b>.\"",
+        "ko": "\"뭐 도와드릴까요?\" \"괜찮아요, 그냥 구경하는 중이에요.\""
+      }
+    ],
+    "note": "가게에서 I'm just looking과 같은 뜻. 인터넷 '브라우저'도 이 단어."
+  },
+  {
+    "level": "beginner",
+    "expression": "brunch",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "브런치",
+    "meaning_en": "A late morning meal combining breakfast and lunch.",
+    "examples": [
+      {
+        "en": "Let's grab <b>brunch</b> on Sunday.",
+        "ko": "일요일에 브런치 먹자."
+      }
+    ],
+    "note": "breakfast + lunch의 합성어. 미국 주말 문화의 핵심."
+  },
+  {
+    "level": "beginner",
+    "expression": "bruise",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "멍",
+    "meaning_en": "A dark mark on the skin from being hit.",
+    "examples": [
+      {
+        "en": "How did you get that <b>bruise</b> on your arm?",
+        "ko": "팔에 그 멍은 어쩌다 든 거야?"
+      }
+    ],
+    "note": "발음 '브루즈'. 동사로도 씀(I bruise easily: 나 멍이 잘 들어). bruised ego(상처 입은 자존심)."
+  },
+  {
+    "level": "beginner",
+    "expression": "bubble",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "거품, 방울",
+    "meaning_en": "A ball of air or gas in liquid.",
+    "examples": [
+      {
+        "en": "The kids love blowing <b>bubbles</b>.",
+        "ko": "애들이 비눗방울 부는 걸 너무 좋아해."
+      }
+    ],
+    "note": "경제 거품(housing bubble), 자기만의 세상(live in a bubble)도 bubble."
+  },
+  {
+    "level": "beginner",
+    "expression": "bucket",
+    "type": "단어 · 명사",
+    "context": "일상",
+    "meaning_ko": "양동이",
+    "meaning_en": "A round container with a handle for carrying water.",
+    "examples": [
+      {
+        "en": "It's raining in <b>buckets</b>.",
+        "ko": "비가 양동이로 퍼붓듯이 와."
+      }
+    ],
+    "note": "bucket list(죽기 전에 해보고 싶은 일 목록). kick the bucket은 '죽다'(속된 농담)."
+  },
+  {
+    "level": "beginner",
+    "expression": "budget",
+    "type": "단어 · 명사",
+    "context": "직장",
+    "meaning_ko": "예산",
+    "meaning_en": "The amount of money available for something.",
+    "examples": [
+      {
+        "en": "We're way over <b>budget</b> on this project.",
+        "ko": "이 프로젝트 예산을 한참 초과했어."
+      }
+    ],
+    "note": "on a budget(돈을 아껴 쓰는), budget airline(저가 항공사)."
+  },
+  {
+    "level": "beginner",
+    "expression": "bully",
+    "type": "단어 · 동사",
+    "context": "관계",
+    "meaning_ko": "괴롭히다",
+    "meaning_en": "To repeatedly hurt or frighten someone weaker.",
+    "examples": [
+      {
+        "en": "He was <b>bullied</b> all through middle school.",
+        "ko": "그는 중학교 내내 괴롭힘을 당했어."
+      }
+    ],
+    "note": "명사로 '괴롭히는 사람, 일진'. 학교 폭력·따돌림은 bullying, 사이버 괴롭힘은 cyberbullying."
+  }
+]

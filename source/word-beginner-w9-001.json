@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "tab",
+  "type": "단어 · 명사",
+  "context": "일상 · 식당",
+  "meaning_ko": "(술집·식당의) 계산서, 외상 장부",
+  "meaning_en": "A running bill at a bar or restaurant.",
+  "examples": [
+   {
+    "en": "Can we get the <b>tab</b>, please?",
+    "ko": "계산서 좀 주시겠어요?"
+   }
+  ],
+  "note": "pick up the tab는 '계산하다, 쏘다'. 브라우저 탭이라는 뜻도 있고, keep tabs on은 '계속 지켜보다'입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "talented",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "재능 있는, 소질 있는",
+  "meaning_en": "Having a natural ability to do something well.",
+  "examples": [
+   {
+    "en": "Your sister is so <b>talented</b>. Where did she learn to paint like that?",
+    "ko": "너희 언니 진짜 재능 있다. 그림을 어디서 그렇게 배웠대?"
+   }
+  ],
+  "note": "명사는 talent. gifted는 조금 더 타고난 천재성에 가까운 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "햇볕에 그을린 피부, 태닝",
+  "meaning_en": "A brown skin color from being in the sun.",
+  "examples": [
+   {
+    "en": "You got a nice <b>tan</b> on your trip!",
+    "ko": "여행 가서 예쁘게 탔네!"
+   }
+  ],
+  "note": "get a tan은 '피부를 태우다'. 한국어 '선탠'과 달리 영어에서는 suntan보다 tan을 훨씬 많이 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "tap",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "가볍게 톡 치다, 터치하다",
+  "meaning_en": "To touch something lightly and quickly.",
+  "examples": [
+   {
+    "en": "Just <b>tap</b> the screen twice to zoom in.",
+    "ko": "화면을 두 번 톡톡 치면 확대돼요."
+   }
+  ],
+  "note": "명사로 '수도꼭지'(영국), tap water는 '수돗물'. 카드 결제할 때 '대다'도 tap이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "task",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "(해야 할) 일, 업무, 과제",
+  "meaning_en": "A piece of work that needs to be done.",
+  "examples": [
+   {
+    "en": "I have a few <b>tasks</b> to finish before lunch.",
+    "ko": "점심 전에 끝내야 할 일이 몇 개 있어."
+   }
+  ],
+  "note": "homework는 학교 숙제, task는 업무 단위의 일. multitask는 '여러 일을 동시에 하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "tasty",
+  "type": "단어 · 형용사",
+  "context": "일상 · 음식",
+  "meaning_ko": "맛있는",
+  "meaning_en": "Having a pleasant flavor.",
+  "examples": [
+   {
+    "en": "These tacos are really <b>tasty</b>.",
+    "ko": "이 타코 진짜 맛있다."
+   }
+  ],
+  "note": "delicious보다 캐주얼해서 일상 대화에서 많이 씁니다. tasteful은 '세련된, 고상한'이라 전혀 다른 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tease",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "놀리다, 장난치다",
+  "meaning_en": "To make fun of someone in a playful way.",
+  "examples": [
+   {
+    "en": "Stop <b>teasing</b> me about my haircut!",
+    "ko": "내 머리 가지고 그만 놀려!"
+   }
+  ],
+  "note": "친한 사이의 가벼운 장난 느낌. 악의적으로 괴롭히는 건 bully입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "tempting",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "솔깃한, 끌리는",
+  "meaning_en": "Attractive and making you want to do or have it.",
+  "examples": [
+   {
+    "en": "That dessert looks really <b>tempting</b>.",
+    "ko": "저 디저트 진짜 먹고 싶게 생겼다."
+   }
+  ],
+  "note": "동사 tempt는 '유혹하다'. I'm tempted to ~는 '~하고 싶은 마음이 굴뚝같아'."
+ },
+ {
+  "level": "beginner",
+  "expression": "tend",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "~하는 경향이 있다, 주로 ~하다",
+  "meaning_en": "To usually do something or be likely to happen.",
+  "examples": [
+   {
+    "en": "I <b>tend</b> to eat too much when I'm stressed.",
+    "ko": "난 스트레스 받으면 많이 먹는 편이야."
+   }
+  ],
+  "note": "tend to + 동사원형 형태로 거의 씁니다. 명사 tendency는 '경향'."
+ },
+ {
+  "level": "beginner",
+  "expression": "tense",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "긴장한, 팽팽한",
+  "meaning_en": "Nervous and unable to relax.",
+  "examples": [
+   {
+    "en": "The meeting got really <b>tense</b> when they started talking about money.",
+    "ko": "돈 얘기가 나오자 회의 분위기가 확 긴장됐어."
+   }
+  ],
+  "note": "사람뿐 아니라 분위기, 근육에도 씁니다. 문법의 '시제'도 tense예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "terrific",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "아주 좋은, 훌륭한",
+  "meaning_en": "Extremely good.",
+  "examples": [
+   {
+    "en": "You did a <b>terrific</b> job on the presentation.",
+    "ko": "발표 정말 훌륭하게 잘했어."
+   }
+  ],
+  "note": "terrible(끔찍한)과 생김새가 비슷하지만 정반대의 칭찬 표현이니 헷갈리지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "thankful",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "고마워하는, 다행으로 여기는",
+  "meaning_en": "Feeling grateful or relieved.",
+  "examples": [
+   {
+    "en": "I'm just <b>thankful</b> that nobody got hurt.",
+    "ko": "아무도 안 다친 게 그저 다행이야."
+   }
+  ],
+  "note": "grateful과 비슷하지만 thankful은 '다행이다'라는 안도감을 표현할 때도 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "thoughtful",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "사려 깊은, 배려심 있는",
+  "meaning_en": "Showing care for other people's feelings.",
+  "examples": [
+   {
+    "en": "It was so <b>thoughtful</b> of you to bring soup when I was sick.",
+    "ko": "아플 때 수프 가져다준 거 정말 고마웠어, 세심하다."
+   }
+  ],
+  "note": "It's so thoughtful of you는 선물이나 배려에 감사할 때 쓰는 단골 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "thrilled",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "아주 기쁜, 신이 난",
+  "meaning_en": "Extremely happy and excited.",
+  "examples": [
+   {
+    "en": "We're <b>thrilled</b> to announce our engagement!",
+    "ko": "저희 약혼 소식을 전하게 되어 너무 기뻐요!"
+   }
+  ],
+  "note": "happy보다 훨씬 강한 기쁨. not thrilled는 '별로 안 반가운'이라는 완곡한 불만 표현입니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "tidy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "깔끔한, 잘 정돈된",
+  "meaning_en": "Neat and well organized.",
+  "examples": [
+   {
+    "en": "Her apartment is always so <b>tidy</b>.",
+    "ko": "걔 집은 늘 정말 깔끔해."
+   }
+  ],
+  "note": "tidy up은 '정리하다'. clean은 '더럽지 않은', tidy는 '물건이 제자리에 있는'에 초점이 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tight",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "꽉 끼는, (일정·돈이) 빠듯한",
+  "meaning_en": "Fitting closely, or with very little extra time or money.",
+  "examples": [
+   {
+    "en": "These jeans are too <b>tight</b>.",
+    "ko": "이 청바지 너무 꽉 껴."
+   }
+  ],
+  "note": "money is tight는 '돈이 빠듯하다', a tight schedule은 '빡빡한 일정'. sleep tight는 '잘 자'."
+ },
+ {
+  "level": "beginner",
+  "expression": "tiny",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아주 작은, 조그만",
+  "meaning_en": "Very small.",
+  "examples": [
+   {
+    "en": "They live in a <b>tiny</b> apartment downtown.",
+    "ko": "걔네 시내에 있는 조그만 아파트에 살아."
+   }
+  ],
+  "note": "small보다 훨씬 작은 느낌. 귀엽다는 뉘앙스가 담길 때도 많습니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "tip",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "팁, 요령, 조언",
+  "meaning_en": "A small piece of advice, or extra money for service.",
+  "examples": [
+   {
+    "en": "Do you have any <b>tips</b> for staying focused?",
+    "ko": "집중 잘하는 요령 있어?"
+   }
+  ],
+  "note": "봉사료 '팁'과 '꿀팁' 둘 다 tip. 뾰족한 끝(the tip of my tongue)이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "toddler",
+  "type": "단어 · 명사",
+  "context": "일상 · 가족",
+  "meaning_ko": "걸음마 하는 아기 (1~3세)",
+  "meaning_en": "A young child who is just learning to walk.",
+  "examples": [
+   {
+    "en": "Having a <b>toddler</b> at home means you never get to sit down.",
+    "ko": "집에 아장아장 걷는 애가 있으면 앉을 틈이 없어."
+   }
+  ],
+  "note": "baby보다 크고 kid보다 어린 시기를 가리킵니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "tone",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "말투, 어조",
+  "meaning_en": "The way someone's voice sounds, showing their feelings.",
+  "examples": [
+   {
+    "en": "Don't use that <b>tone</b> with me.",
+    "ko": "나한테 그런 말투 쓰지 마."
+   }
+  ],
+  "note": "색조나 근육의 탄력(toned body)을 말할 때도 쓰지만 대화에서는 '말투'가 가장 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "topping",
+  "type": "단어 · 명사",
+  "context": "일상 · 음식",
+  "meaning_ko": "(음식 위에 얹는) 토핑",
+  "meaning_en": "Food put on top of another food.",
+  "examples": [
+   {
+    "en": "What <b>toppings</b> do you want on your pizza?",
+    "ko": "피자에 토핑 뭐 올릴래?"
+   }
+  ],
+  "note": "한국어 '토핑'과 같지만 셀 수 있는 명사라 복수형으로 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "total",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "완전한, 전체의",
+  "meaning_en": "Complete; used to make a description stronger.",
+  "examples": [
+   {
+    "en": "The party was a <b>total</b> disaster.",
+    "ko": "그 파티 완전 망했어."
+   }
+  ],
+  "note": "명사로는 '합계'. 대화에서는 a total stranger(생판 모르는 사람)처럼 강조로 많이 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "touched",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "감동받은",
+  "meaning_en": "Feeling grateful and emotional because of someone's kindness.",
+  "examples": [
+   {
+    "en": "I was really <b>touched</b> by your letter.",
+    "ko": "네 편지 받고 정말 감동했어."
+   }
+  ],
+  "note": "moved와 비슷합니다. touching은 '감동적인', touchy는 '예민한'으로 뜻이 달라져요."
+ },
+ {
+  "level": "beginner",
+  "expression": "touchy",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "예민한, 민감한",
+  "meaning_en": "Easily upset or offended.",
+  "examples": [
+   {
+    "en": "He's a little <b>touchy</b> about his weight.",
+    "ko": "걔 몸무게 얘기에 좀 예민해."
+   }
+  ],
+  "note": "a touchy subject는 '민감한 주제'. touched(감동받은)와 헷갈리지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tough",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "힘든, 어려운, 강인한",
+  "meaning_en": "Difficult, or strong enough to deal with hardship.",
+  "examples": [
+   {
+    "en": "It's been a <b>tough</b> week.",
+    "ko": "이번 주 진짜 힘들었다."
+   }
+  ],
+  "note": "Tough luck은 '안됐네(어쩔 수 없지)'. 고기가 '질기다'고 할 때도 tough예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "track",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "추적하다, 기록하다",
+  "meaning_en": "To follow or record the progress of something.",
+  "examples": [
+   {
+    "en": "I use an app to <b>track</b> my spending.",
+    "ko": "지출 기록하려고 앱을 써."
+   }
+  ],
+  "note": "keep track of는 '파악하다, 챙기다', lose track of time은 '시간 가는 줄 모르다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "traffic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "교통량, 차가 막힘",
+  "meaning_en": "The cars and vehicles on a road.",
+  "examples": [
+   {
+    "en": "Sorry I'm late. The <b>traffic</b> was terrible.",
+    "ko": "늦어서 미안. 차가 엄청 막혔어."
+   }
+  ],
+  "note": "'차 막힘'은 traffic jam, 그냥 traffic만 써도 됩니다. 셀 수 없는 명사라 a traffic은 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "trash",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쓰레기",
+  "meaning_en": "Things you throw away.",
+  "examples": [
+   {
+    "en": "Can you take out the <b>trash</b>?",
+    "ko": "쓰레기 좀 내다 버려 줄래?"
+   }
+  ],
+  "note": "미국은 trash/garbage, 영국은 rubbish. 동사로 '엉망으로 만들다, 혹평하다'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "treat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "한턱, (특별한) 즐거움, 간식",
+  "meaning_en": "Something special and enjoyable, often paid for by someone else.",
+  "examples": [
+   {
+    "en": "Put your wallet away. This is my <b>treat</b>.",
+    "ko": "지갑 넣어. 오늘은 내가 쏠게."
+   }
+  ],
+  "note": "동사 treat는 '대하다, 치료하다'. treat yourself는 '자기한테 선물하다', 강아지 간식도 treat예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tremendous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "엄청난, 굉장한",
+  "meaning_en": "Very great in amount or level.",
+  "examples": [
+   {
+    "en": "She's made <b>tremendous</b> progress this year.",
+    "ko": "그녀는 올해 엄청나게 발전했어."
+   }
+  ],
+  "note": "huge와 비슷한데 좋은 것에 쓸 때가 많아요. tremendously는 '대단히'."
+ },
+ {
+  "level": "beginner",
+  "expression": "trend",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유행, 추세",
+  "meaning_en": "A general direction of change or a popular style.",
+  "examples": [
+   {
+    "en": "That diet is just the latest <b>trend</b>.",
+    "ko": "그 다이어트는 그냥 요즘 유행일 뿐이야."
+   }
+  ],
+  "note": "trending은 SNS에서 '화제가 되는', trendy는 '유행하는, 힙한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "trendy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "유행하는, 힙한",
+  "meaning_en": "Fashionable and modern.",
+  "examples": [
+   {
+    "en": "They opened a <b>trendy</b> cafe near the station.",
+    "ko": "역 근처에 힙한 카페가 생겼어."
+   }
+  ],
+  "note": "살짝 '유행만 쫓는'이라는 비꼬는 뉘앙스가 담길 수도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tricky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "까다로운, 애매한",
+  "meaning_en": "Difficult to do or deal with.",
+  "examples": [
+   {
+    "en": "Parking here can be a little <b>tricky</b>.",
+    "ko": "여기 주차하는 게 좀 까다로워."
+   }
+  ],
+  "note": "difficult보다 부드럽고 '요령이 필요한'이라는 느낌. 한국어 '트릭'처럼 속임수 뜻은 약해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "trip",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여행, (짧은) 다녀오기",
+  "meaning_en": "A journey to a place and back.",
+  "examples": [
+   {
+    "en": "How was your <b>trip</b> to Busan?",
+    "ko": "부산 여행 어땠어?"
+   }
+  ],
+  "note": "travel은 주로 동사·일반 개념, trip은 구체적인 한 번의 여행. 동사 trip은 '발이 걸려 넘어지다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "truly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "진심으로, 정말로",
+  "meaning_en": "Sincerely or really.",
+  "examples": [
+   {
+    "en": "I'm <b>truly</b> sorry for what happened.",
+    "ko": "그 일은 진심으로 미안해."
+   }
+  ],
+  "note": "really보다 격식 있고 진지한 느낌. 편지 끝 Yours truly는 '올림'."
+ },
+ {
+  "level": "beginner",
+  "expression": "trust",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "믿다, 신뢰하다",
+  "meaning_en": "To believe someone is honest and reliable.",
+  "examples": [
+   {
+    "en": "You can <b>trust</b> her. She won't tell anyone.",
+    "ko": "걔 믿어도 돼. 아무한테도 말 안 할 거야."
+   }
+  ],
+  "note": "believe는 말을 믿는 것, trust는 사람 자체를 믿고 맡기는 것. Trust me는 '내 말 믿어'."
+ },
+ {
+  "level": "beginner",
+  "expression": "twin",
+  "type": "단어 · 명사",
+  "context": "일상 · 가족",
+  "meaning_ko": "쌍둥이 (중 한 명)",
+  "meaning_en": "One of two children born at the same time to the same mother.",
+  "examples": [
+   {
+    "en": "I didn't know you had a <b>twin</b>!",
+    "ko": "너 쌍둥이인 줄 몰랐어!"
+   }
+  ],
+  "note": "두 명은 twins. 한 명을 가리킬 땐 my twin brother처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "typical",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "전형적인, 늘 그렇듯한",
+  "meaning_en": "Showing the usual qualities of something or someone.",
+  "examples": [
+   {
+    "en": "He forgot my birthday again. <b>Typical</b>.",
+    "ko": "또 내 생일 까먹었어. 하여간 늘 저래."
+   }
+  ],
+  "note": "대화에서 혼자 Typical!이라고 하면 '역시나, 그럴 줄 알았어'라는 짜증 섞인 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "typically",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "보통, 일반적으로",
+  "meaning_en": "Usually; in most cases.",
+  "examples": [
+   {
+    "en": "I <b>typically</b> work from home on Fridays.",
+    "ko": "난 금요일엔 보통 재택해."
+   }
+  ],
+  "note": "usually와 거의 같지만 조금 더 정돈된 말투. 직장 대화에서 자주 들려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "thirsty",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "목마른",
+  "meaning_en": "Needing something to drink.",
+  "examples": [
+   {
+    "en": "I'm so <b>thirsty</b>. Is there any water?",
+    "ko": "목말라 죽겠어. 물 있어?"
+   }
+  ],
+  "note": "슬랭으로는 '관심·연애에 목마른, 들이대는'이라는 뜻으로도 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "terrifying",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "정말 무서운, 소름 끼치는",
+  "meaning_en": "Extremely frightening.",
+  "examples": [
+   {
+    "en": "Driving in the snow was <b>terrifying</b>.",
+    "ko": "눈길 운전은 진짜 무서웠어."
+   }
+  ],
+  "note": "scary보다 강합니다. terrified는 '겁에 질린'(사람의 상태)."
+ },
+ {
+  "level": "beginner",
+  "expression": "theory",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이론, (개인적인) 추측",
+  "meaning_en": "An idea that explains something, often not yet proven.",
+  "examples": [
+   {
+    "en": "My <b>theory</b> is that he's secretly dating someone.",
+    "ko": "내 추측으론 걔 몰래 누구 만나는 것 같아."
+   }
+  ],
+  "note": "대화에서 I have a theory는 '내 생각엔 말이지'처럼 가벼운 추측을 꺼낼 때 써요. in theory는 '이론상으로는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "therapy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "치료, 상담 치료",
+  "meaning_en": "Treatment for a physical or mental problem.",
+  "examples": [
+   {
+    "en": "She's been going to <b>therapy</b> for her anxiety.",
+    "ko": "그녀는 불안 때문에 상담 치료를 다니고 있어."
+   }
+  ],
+  "note": "미국에서 '상담'을 일상적으로 therapy라고 부르고, 상담사는 therapist예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "timing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "타이밍, 시기 선택",
+  "meaning_en": "The choice of when something happens.",
+  "examples": [
+   {
+    "en": "Great <b>timing</b>! I was just about to call you.",
+    "ko": "타이밍 좋다! 막 전화하려던 참이었어."
+   }
+  ],
+  "note": "bad timing은 '타이밍이 안 좋다'. 한국어 '타이밍'과 똑같이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tummy",
+  "type": "단어 · 명사",
+  "context": "일상 · 건강",
+  "meaning_ko": "배 (아이 말투)",
+  "meaning_en": "A child's word for stomach.",
+  "examples": [
+   {
+    "en": "My <b>tummy</b> hurts.",
+    "ko": "배 아파."
+   }
+  ],
+  "note": "stomach의 귀여운 말. 어른도 친근하게 쓰고 tummy ache(배탈)처럼 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "tuition",
+  "type": "단어 · 명사",
+  "context": "일상 · 학교",
+  "meaning_ko": "등록금, 수업료",
+  "meaning_en": "Money paid for teaching at a school or university.",
+  "examples": [
+   {
+    "en": "<b>Tuition</b> keeps going up every year.",
+    "ko": "등록금이 매년 계속 올라."
+   }
+  ],
+  "note": "tuition fees라고도 해요. 영국에서는 '개인 교습'이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tutor",
+  "type": "단어 · 명사",
+  "context": "일상 · 학교",
+  "meaning_ko": "과외 선생님, 개인 교사",
+  "meaning_en": "A private teacher for one student or a small group.",
+  "examples": [
+   {
+    "en": "I hired a math <b>tutor</b> for my son.",
+    "ko": "아들 수학 과외 선생님을 구했어."
+   }
+  ],
+  "note": "동사로 '과외하다'도 됩니다. 대학의 '지도 교수'를 뜻하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "trap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "덫, 함정",
+  "meaning_en": "A trick or situation that is hard to escape from.",
+  "examples": [
+   {
+    "en": "Don't answer that question. It's a <b>trap</b>.",
+    "ko": "그 질문 대답하지 마. 함정이야."
+   }
+  ],
+  "note": "tourist trap은 '바가지 관광지'. 동사로 '가두다'(be trapped: 갇히다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "trivia",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잡학 상식, 퀴즈용 지식",
+  "meaning_en": "Unimportant facts, often used in quizzes.",
+  "examples": [
+   {
+    "en": "We go to <b>trivia</b> night at the pub every Thursday.",
+    "ko": "우리 매주 목요일에 술집 퀴즈 나이트 가."
+   }
+  ],
+  "note": "미국 술집의 trivia night(상식 퀴즈 대회) 문화가 유명해요. trivial은 '사소한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "trainee",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "수습사원, 교육생",
+  "meaning_en": "Someone who is being trained for a job.",
+  "examples": [
+   {
+    "en": "She started as a <b>trainee</b> and now she runs the department.",
+    "ko": "그녀는 수습으로 시작해서 지금은 부서를 이끌어."
+   }
+  ],
+  "note": "trainer는 '가르치는 사람', trainee는 '배우는 사람'. 한국어 '연습생'도 trainee로 번역해요."
+ }
+]

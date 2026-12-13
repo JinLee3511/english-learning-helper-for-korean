@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "flood",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "홍수",
+  "meaning_en": "A large amount of water covering land that is usually dry.",
+  "examples": [
+   {
+    "en": "The <b>flood</b> destroyed hundreds of homes.",
+    "ko": "홍수로 집 수백 채가 무너졌어."
+   }
+  ],
+  "note": "비유적으로 '쇄도'(a flood of emails). 동사로 '물에 잠기게 하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "fortune",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "큰돈, 재산; 운",
+  "meaning_en": "A very large amount of money; luck.",
+  "examples": [
+   {
+    "en": "That car must have cost a <b>fortune</b>.",
+    "ko": "그 차 엄청 비쌌겠다."
+   }
+  ],
+  "note": "cost a fortune(돈이 엄청 들다)이 가장 흔한 쓰임. fortune teller는 '점쟁이'."
+ },
+ {
+  "level": "beginner",
+  "expression": "faucet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수도꼭지",
+  "meaning_en": "A device that controls the flow of water from a pipe.",
+  "examples": [
+   {
+    "en": "Don't leave the <b>faucet</b> running while you brush.",
+    "ko": "양치하는 동안 물 틀어놓지 마."
+   }
+  ],
+  "note": "미국에서는 faucet, 영국에서는 tap. 둘 다 알아두면 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "favor",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "부탁, 호의",
+  "meaning_en": "Something kind you do to help someone.",
+  "examples": [
+   {
+    "en": "Can you do me a <b>favor</b> and grab my mail?",
+    "ko": "부탁 하나만 해도 돼? 내 우편물 좀 챙겨 줄래?"
+   }
+  ],
+  "note": "do someone a favor, ask a favor가 기본 조합. I owe you a favor는 '신세 졌네'. 영국식 철자 favour."
+ },
+ {
+  "level": "beginner",
+  "expression": "flashlight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손전등",
+  "meaning_en": "A small electric light you hold in your hand.",
+  "examples": [
+   {
+    "en": "Grab the <b>flashlight</b>, the power's out.",
+    "ko": "손전등 가져와, 정전됐어."
+   }
+  ],
+  "note": "미국은 flashlight, 영국은 torch. 휴대폰 손전등 기능도 flashlight라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fluffy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "푹신푹신한, 보송보송한",
+  "meaning_en": "Soft, light, and full of air or fur.",
+  "examples": [
+   {
+    "en": "These pancakes are so <b>fluffy</b>!",
+    "ko": "이 팬케이크 완전 폭신폭신하다!"
+   }
+  ],
+  "note": "강아지 털, 이불, 빵, 구름에 다 써요. 글에 내용이 없을 때 '알맹이 없는'이라는 비판으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fog",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안개",
+  "meaning_en": "Thick cloud close to the ground that makes it hard to see.",
+  "examples": [
+   {
+    "en": "Flights were delayed because of the thick <b>fog</b>.",
+    "ko": "짙은 안개 때문에 비행기가 지연됐어."
+   }
+  ],
+  "note": "형용사 foggy. 머리가 멍할 때 brain fog라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "forbid",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "금지하다, 못 하게 하다",
+  "meaning_en": "To order someone not to do something.",
+  "examples": [
+   {
+    "en": "My parents <b>forbid</b> me from dating until I'm 18.",
+    "ko": "부모님이 열여덟 살 전엔 연애 금지래."
+   }
+  ],
+  "note": "과거 forbade, 과거분사 forbidden. God forbid(그런 일 없어야지)는 관용 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "forehead",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이마",
+  "meaning_en": "The part of your face above your eyes.",
+  "examples": [
+   {
+    "en": "She kissed him on the <b>forehead</b>.",
+    "ko": "그녀가 그의 이마에 뽀뽀했어."
+   }
+  ],
+  "note": "발음은 '포헤드'나 '포리드' 둘 다 들려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "forgetful",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잘 잊어버리는, 건망증 있는",
+  "meaning_en": "Often forgetting things.",
+  "examples": [
+   {
+    "en": "Grandpa's been a bit <b>forgetful</b> lately.",
+    "ko": "할아버지가 요즘 깜빡깜빡하셔."
+   }
+  ],
+  "note": "사람 성향을 말할 때 써요. 비슷하게 absent-minded(멍하니 잘 잊는)."
+ },
+ {
+  "level": "beginner",
+  "expression": "formal",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "격식을 차린, 공식적인",
+  "meaning_en": "Serious and following rules for official or important situations.",
+  "examples": [
+   {
+    "en": "Do I need to wear something <b>formal</b> to the wedding?",
+    "ko": "결혼식에 정장 입고 가야 돼?"
+   }
+  ],
+  "note": "반대는 casual, informal. formal email(격식 있는 이메일)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fortunately",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "다행히",
+  "meaning_en": "Luckily; by good luck.",
+  "examples": [
+   {
+    "en": "<b>Fortunately</b>, no one was hurt.",
+    "ko": "다행히 다친 사람은 없었어."
+   }
+  ],
+  "note": "문장 맨 앞에 많이 쓰고 반대는 unfortunately. luckily와 거의 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "forward",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "앞으로",
+  "meaning_en": "Toward the front or the future.",
+  "examples": [
+   {
+    "en": "I'm looking <b>forward</b> to seeing you!",
+    "ko": "너 만날 날만 기다리고 있어!"
+   }
+  ],
+  "note": "look forward to + -ing가 최빈출. 동사로는 이메일을 '전달하다'(forward the email)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fragile",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "깨지기 쉬운, 연약한",
+  "meaning_en": "Easily broken or damaged.",
+  "examples": [
+   {
+    "en": "Be careful with that box, it's <b>fragile</b>.",
+    "ko": "그 상자 조심해, 깨지는 거야."
+   }
+  ],
+  "note": "택배 상자의 'FRAGILE' 스티커 그 단어. 감정이나 상황이 '불안정한'에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "freezing",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "꽁꽁 얼 정도로 추운",
+  "meaning_en": "Extremely cold.",
+  "examples": [
+   {
+    "en": "Close the window, it's <b>freezing</b> in here!",
+    "ko": "창문 닫아, 여기 완전 얼어 죽겠어!"
+   }
+  ],
+  "note": "very cold보다 훨씬 자주 쓰는 구어 표현. I'm freezing(추워 죽겠어)도 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fry",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "튀기다, 기름에 굽다",
+  "meaning_en": "To cook food in hot oil.",
+  "examples": [
+   {
+    "en": "I'll <b>fry</b> some eggs for breakfast.",
+    "ko": "아침으로 계란 좀 부칠게."
+   }
+  ],
+  "note": "계란 프라이도 fry. 감자튀김은 미국에서 fries, 영국에서 chips."
+ },
+ {
+  "level": "beginner",
+  "expression": "fully",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "완전히, 충분히",
+  "meaning_en": "Completely.",
+  "examples": [
+   {
+    "en": "The hotel is <b>fully</b> booked this weekend.",
+    "ko": "이번 주말엔 호텔이 다 찼어."
+   }
+  ],
+  "note": "fully booked, fully charged(완충), fully aware(충분히 알고 있는)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "further",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "더, 더 나아가",
+  "meaning_en": "More; to a greater degree or distance.",
+  "examples": [
+   {
+    "en": "Let me know if you need any <b>further</b> help.",
+    "ko": "도움이 더 필요하면 말해 줘."
+   }
+  ],
+  "note": "거리에는 farther도 쓰지만 '추가로, 더 깊이'라는 뜻에는 further만 써요. until further notice(추후 공지 때까지)."
+ },
+ {
+  "level": "beginner",
+  "expression": "funny",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "이상한, 수상한",
+  "meaning_en": "Strange or unusual (not only amusing).",
+  "examples": [
+   {
+    "en": "This milk smells <b>funny</b>.",
+    "ko": "이 우유 냄새가 좀 이상해."
+   }
+  ],
+  "note": "'웃긴'만 아는 학습자가 많지만 '이상한'으로도 정말 자주 써요. 헷갈리면 funny ha-ha or funny weird? 라고 되물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fresh",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "신선한, 갓 만든; 새로운",
+  "meaning_en": "Recently made or picked; new and different.",
+  "examples": [
+   {
+    "en": "Let's get some <b>fresh</b> air.",
+    "ko": "바람 좀 쐬자."
+   }
+  ],
+  "note": "fresh start(새 출발), fresh out of college(대학 갓 졸업한)처럼 '새것' 뜻으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "freelance",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "프리랜서의",
+  "meaning_en": "Working for different companies rather than one employer.",
+  "examples": [
+   {
+    "en": "She does <b>freelance</b> design work from home.",
+    "ko": "그녀는 집에서 프리랜서로 디자인 일을 해."
+   }
+  ],
+  "note": "사람은 freelancer, 동사로도 써요(I freelance). 그냥 freelance로 일하다는 work freelance."
+ },
+ {
+  "level": "beginner",
+  "expression": "freeway",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고속도로",
+  "meaning_en": "A wide, fast road with no tolls (US).",
+  "examples": [
+   {
+    "en": "Traffic on the <b>freeway</b> was terrible.",
+    "ko": "고속도로가 엄청 막혔어."
+   }
+  ],
+  "note": "미국 서부에서 freeway, 동부에서 highway나 expressway, 영국은 motorway."
+ },
+ {
+  "level": "beginner",
+  "expression": "fireworks",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "불꽃놀이",
+  "meaning_en": "Colorful explosions in the sky for celebrations.",
+  "examples": [
+   {
+    "en": "We watched the <b>fireworks</b> from the beach.",
+    "ko": "우리는 해변에서 불꽃놀이를 봤어."
+   }
+  ],
+  "note": "보통 복수로 써요. 비유적으로 '격한 말다툼'(There were fireworks at the meeting)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fist",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주먹",
+  "meaning_en": "A hand with the fingers closed tightly.",
+  "examples": [
+   {
+    "en": "He slammed his <b>fist</b> on the table.",
+    "ko": "그가 주먹으로 테이블을 쾅 쳤어."
+   }
+  ],
+  "note": "fist bump(주먹 인사)는 친구끼리 흔한 인사."
+ },
+ {
+  "level": "beginner",
+  "expression": "fitness",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신체 건강, 운동",
+  "meaning_en": "The condition of being physically healthy and strong.",
+  "examples": [
+   {
+    "en": "She's really into <b>fitness</b> these days.",
+    "ko": "그녀 요즘 운동에 푹 빠졌어."
+   }
+  ],
+  "note": "fitness center(헬스장), fitness tracker. 형용사 fit(몸 좋은)에서 나왔어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flip",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "뒤집다, 휙 넘기다",
+  "meaning_en": "To turn something over quickly.",
+  "examples": [
+   {
+    "en": "Wait a minute, then <b>flip</b> the pancake.",
+    "ko": "1분 기다렸다가 팬케이크 뒤집어."
+   }
+  ],
+  "note": "flip a coin(동전 던지기), flip through(휙휙 넘겨 보다). 구어로 flip out은 '폭발하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "flour",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "밀가루",
+  "meaning_en": "Powder made from grain, used for baking.",
+  "examples": [
+   {
+    "en": "We're out of <b>flour</b>, so no cookies today.",
+    "ko": "밀가루가 떨어져서 오늘 쿠키는 못 만들어."
+   }
+  ],
+  "note": "flower(꽃)와 발음이 같아요. 셀 수 없는 명사."
+ },
+ {
+  "level": "beginner",
+  "expression": "flush",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(변기) 물을 내리다",
+  "meaning_en": "To clean a toilet by sending water through it.",
+  "examples": [
+   {
+    "en": "Don't forget to <b>flush</b> the toilet!",
+    "ko": "변기 물 내리는 거 잊지 마!"
+   }
+  ],
+  "note": "얼굴이 '확 붉어지다'라는 뜻도 있어요(flushed with embarrassment)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fool",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "바보, 멍청이",
+  "meaning_en": "A silly or stupid person.",
+  "examples": [
+   {
+    "en": "I felt like a <b>fool</b> for believing him.",
+    "ko": "그 사람 말을 믿다니 내가 바보 같았어."
+   }
+  ],
+  "note": "동사로 '속이다'(You can't fool me). April Fools' Day는 만우절."
+ },
+ {
+  "level": "beginner",
+  "expression": "foreigner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "외국인",
+  "meaning_en": "A person from another country.",
+  "examples": [
+   {
+    "en": "Lots of <b>foreigners</b> live in this neighborhood.",
+    "ko": "이 동네엔 외국인이 많이 살아."
+   }
+  ],
+  "note": "영어권에서는 다소 배타적으로 들릴 수 있어 international visitors, people from abroad 같은 말을 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fountain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "분수",
+  "meaning_en": "A structure that shoots water into the air.",
+  "examples": [
+   {
+    "en": "Kids were splashing in the <b>fountain</b>.",
+    "ko": "애들이 분수에서 물장난을 치고 있었어."
+   }
+  ],
+  "note": "water fountain은 '음수대'. 만년필은 fountain pen."
+ },
+ {
+  "level": "beginner",
+  "expression": "found",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "설립하다, 세우다",
+  "meaning_en": "To start an organization or company.",
+  "examples": [
+   {
+    "en": "The company was <b>founded</b> in 1998.",
+    "ko": "그 회사는 1998년에 설립됐어."
+   }
+  ],
+  "note": "find의 과거형 found와 헷갈리기 쉬운 별개 동사(found-founded-founded). 설립자는 founder."
+ },
+ {
+  "level": "beginner",
+  "expression": "fabric",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "천, 직물",
+  "meaning_en": "Cloth used for making clothes, curtains, etc.",
+  "examples": [
+   {
+    "en": "What kind of <b>fabric</b> is this shirt made of?",
+    "ko": "이 셔츠 무슨 천으로 만든 거야?"
+   }
+  ],
+  "note": "비유적으로 '구조, 근간'(the fabric of society). 섬유유연제는 fabric softener."
+ },
+ {
+  "level": "beginner",
+  "expression": "facility",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시설",
+  "meaning_en": "A building or place used for a particular purpose.",
+  "examples": [
+   {
+    "en": "The gym has great <b>facilities</b>.",
+    "ko": "그 헬스장 시설 정말 좋아."
+   }
+  ],
+  "note": "보통 복수 facilities. sports facilities, medical facility처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fame",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "명성, 유명세",
+  "meaning_en": "The state of being famous.",
+  "examples": [
+   {
+    "en": "He found <b>fame</b> after his video went viral.",
+    "ko": "그는 영상이 터지면서 유명해졌어."
+   }
+  ],
+  "note": "rise to fame(유명해지다), claim to fame(내세울 만한 자랑거리)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fate",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "운명",
+  "meaning_en": "The things that will happen to someone, which they can't control.",
+  "examples": [
+   {
+    "en": "It was <b>fate</b> that brought us together.",
+    "ko": "우리가 만난 건 운명이었어."
+   }
+  ],
+  "note": "destiny와 비슷하지만 fate는 부정적인 결말(a terrible fate)에도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feast",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "진수성찬, 잔치",
+  "meaning_en": "A large, special meal with lots of food.",
+  "examples": [
+   {
+    "en": "Grandma cooked a real <b>feast</b> for Thanksgiving.",
+    "ko": "할머니가 추수감사절에 진짜 한 상 가득 차리셨어."
+   }
+  ],
+  "note": "동사 feast on은 '~을 실컷 먹다'. a feast for the eyes(눈 호강)."
+ },
+ {
+  "level": "beginner",
+  "expression": "fence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "울타리, 담",
+  "meaning_en": "A wooden or metal wall around an area.",
+  "examples": [
+   {
+    "en": "The dog jumped over the <b>fence</b> again.",
+    "ko": "개가 또 울타리를 넘어갔어."
+   }
+  ],
+  "note": "on the fence는 '결정을 못 하고 망설이는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "fiction",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소설, 허구",
+  "meaning_en": "Stories about imaginary people and events.",
+  "examples": [
+   {
+    "en": "I mostly read <b>fiction</b>, especially mysteries.",
+    "ko": "난 주로 소설 읽어, 특히 추리물."
+   }
+  ],
+  "note": "반대는 nonfiction. science fiction(SF)도 여기서 나왔어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "field",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "분야; 들판",
+  "meaning_en": "An area of study or work; an open area of land.",
+  "examples": [
+   {
+    "en": "She's an expert in her <b>field</b>.",
+    "ko": "그녀는 자기 분야의 전문가야."
+   }
+  ],
+  "note": "밭·운동장 뜻도 있지만 대화에선 '분야'로 많이 써요. field trip은 '현장 학습'."
+ },
+ {
+  "level": "beginner",
+  "expression": "finance",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "재무, 금융",
+  "meaning_en": "The management of money.",
+  "examples": [
+   {
+    "en": "He works in <b>finance</b> at a big bank.",
+    "ko": "그는 큰 은행에서 금융 쪽 일을 해."
+   }
+  ],
+  "note": "복수 finances는 '개인 자금 사정'(My finances are a mess). 형용사 financial."
+ },
+ {
+  "level": "beginner",
+  "expression": "fingerprint",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지문",
+  "meaning_en": "The mark left by the pattern on your fingertip.",
+  "examples": [
+   {
+    "en": "Police found his <b>fingerprints</b> on the glass.",
+    "ko": "경찰이 유리잔에서 그의 지문을 찾아냈어."
+   }
+  ],
+  "note": "폰 지문 인식도 fingerprint. 비유적으로 '흔적'이라는 뜻으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fireplace",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벽난로",
+  "meaning_en": "An open place in a wall for a fire.",
+  "examples": [
+   {
+    "en": "We sat by the <b>fireplace</b> drinking cocoa.",
+    "ko": "우리는 벽난로 옆에 앉아서 코코아를 마셨어."
+   }
+  ],
+  "note": "크리스마스 장면 단골. 벽난로 위 선반은 mantel."
+ },
+ {
+  "level": "beginner",
+  "expression": "flow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "흐름",
+  "meaning_en": "A smooth, continuous movement.",
+  "examples": [
+   {
+    "en": "The <b>flow</b> of traffic is better today.",
+    "ko": "오늘은 차가 좀 잘 빠지네."
+   }
+  ],
+  "note": "go with the flow(흐름에 맡기다)는 정말 자주 쓰는 표현. 동사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "frame",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "틀, 액자, 안경테",
+  "meaning_en": "A border that holds a picture, window, or lenses.",
+  "examples": [
+   {
+    "en": "I need a <b>frame</b> for this photo.",
+    "ko": "이 사진 넣을 액자가 필요해."
+   }
+  ],
+  "note": "동사 frame은 '누명을 씌우다'라는 뜻도 있어 범죄 드라마에 자주 나와요(I was framed!)."
+ },
+ {
+  "level": "beginner",
+  "expression": "frost",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "서리",
+  "meaning_en": "A thin white layer of ice on surfaces on cold mornings.",
+  "examples": [
+   {
+    "en": "There was <b>frost</b> on the windshield this morning.",
+    "ko": "오늘 아침 차 앞유리에 서리가 꼈어."
+   }
+  ],
+  "note": "형용사 frosty는 '쌀쌀맞은'(a frosty reply)이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fur",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(동물의) 털, 모피",
+  "meaning_en": "The thick, soft hair of an animal.",
+  "examples": [
+   {
+    "en": "There's cat <b>fur</b> all over my sweater.",
+    "ko": "스웨터에 고양이 털이 잔뜩 묻었어."
+   }
+  ],
+  "note": "사람 머리카락은 hair, 짐승 털은 fur. 모피 코트는 fur coat."
+ },
+ {
+  "level": "beginner",
+  "expression": "fetch",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "가서 가져오다",
+  "meaning_en": "To go and get something and bring it back.",
+  "examples": [
+   {
+    "en": "Can you <b>fetch</b> me a towel?",
+    "ko": "수건 좀 갖다줄래?"
+   }
+  ],
+  "note": "개와 하는 '공 던지고 가져오기' 놀이가 play fetch. 미국 대화보단 영국에서 더 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fiancé",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "약혼자",
+  "meaning_en": "The person someone is engaged to marry.",
+  "examples": [
+   {
+    "en": "This is my <b>fiancé</b>, Daniel.",
+    "ko": "여기는 제 약혼자 대니얼이에요."
+   }
+  ],
+  "note": "원래 남성은 fiancé, 여성은 fiancée로 구분하지만 발음은 같아요(피앙세이)."
+ },
+ {
+  "level": "beginner",
+  "expression": "frightened",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "겁먹은, 무서워하는",
+  "meaning_en": "Feeling afraid.",
+  "examples": [
+   {
+    "en": "The kids were <b>frightened</b> by the thunder.",
+    "ko": "애들이 천둥소리에 겁먹었어."
+   }
+  ],
+  "note": "scared보다 약간 격식 있는 말. 무섭게 만드는 대상은 frightening(a frightening experience)."
+ }
+]

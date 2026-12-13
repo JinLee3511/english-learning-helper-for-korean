@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "puppet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "꼭두각시, 인형",
+  "meaning_en": "A doll moved by hand or strings; or a person controlled by others.",
+  "examples": [
+   {
+    "en": "He's just a <b>puppet</b> of the CEO.",
+    "ko": "그는 그냥 CEO의 꼭두각시일 뿐이야."
+   }
+  ],
+  "note": "정치 뉴스에서 a puppet government(괴뢰 정부)처럼 비유로 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "necessary",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "필요한, 꼭 해야 하는",
+  "meaning_en": "Needed; must be done.",
+  "examples": [
+   {
+    "en": "Is it really <b>necessary</b> to bring all that?",
+    "ko": "그거 다 꼭 가져가야 돼?"
+   }
+  ],
+  "note": "Is that necessary?는 '꼭 그래야 해?'라며 상대 행동을 나무랄 때도 써요. 부사 necessarily는 not necessarily(꼭 그런 건 아니다)로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "needle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바늘, 주삿바늘",
+  "meaning_en": "A thin pointed piece of metal used for sewing or injections.",
+  "examples": [
+   {
+    "en": "I'm scared of <b>needles</b>.",
+    "ko": "난 주삿바늘이 무서워."
+   }
+  ],
+  "note": "like looking for a needle in a haystack은 '모래사장에서 바늘 찾기'."
+ },
+ {
+  "level": "beginner",
+  "expression": "negotiate",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "협상하다, 흥정하다",
+  "meaning_en": "To discuss something to reach an agreement.",
+  "examples": [
+   {
+    "en": "You should <b>negotiate</b> your salary.",
+    "ko": "연봉 협상해 봐."
+   }
+  ],
+  "note": "명사 negotiation. 가격을 깎는 흥정은 haggle도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "newborn",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신생아",
+  "meaning_en": "A baby that was born very recently.",
+  "examples": [
+   {
+    "en": "They have a <b>newborn</b>, so they're always tired.",
+    "ko": "그 집은 갓난아기가 있어서 항상 피곤해해."
+   }
+  ],
+  "note": "형용사로 a newborn baby처럼도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nightclub",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나이트클럽, 클럽",
+  "meaning_en": "A place where people go at night to dance and drink.",
+  "examples": [
+   {
+    "en": "We went to a <b>nightclub</b> downtown.",
+    "ko": "시내에 있는 클럽에 갔어."
+   }
+  ],
+  "note": "보통은 그냥 club이라고 해요. 한국식 '나이트'와는 분위기가 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nonfiction",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "논픽션, 실화 기반 글",
+  "meaning_en": "Writing about real people and events.",
+  "examples": [
+   {
+    "en": "I mostly read <b>nonfiction</b> these days.",
+    "ko": "요즘은 주로 논픽션을 읽어."
+   }
+  ],
+  "note": "반대는 fiction(소설). 서점 코너 이름으로 자주 보여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nor",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "~도 또한 아니다",
+  "meaning_en": "Used after a negative to add another negative.",
+  "examples": [
+   {
+    "en": "I don't eat meat, <b>nor</b> do I drink milk.",
+    "ko": "난 고기도 안 먹고 우유도 안 마셔."
+   }
+  ],
+  "note": "neither A nor B(A도 B도 아닌). nor 뒤엔 도치(nor do I)가 일어나요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nosebleed",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "코피",
+  "meaning_en": "Bleeding from the nose.",
+  "examples": [
+   {
+    "en": "I got a <b>nosebleed</b> from the dry air.",
+    "ko": "건조해서 코피가 났어."
+   }
+  ],
+  "note": "'코피가 나다'는 have/get a nosebleed. nosebleed seats는 경기장의 '맨 꼭대기 좌석'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "notify",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "알리다, 통지하다",
+  "meaning_en": "To officially tell someone about something.",
+  "examples": [
+   {
+    "en": "Please <b>notify</b> us if you can't attend.",
+    "ko": "참석이 어려우시면 저희에게 알려 주세요."
+   }
+  ],
+  "note": "tell보다 격식 있는 말. 명사 notification(알림)."
+ },
+ {
+  "level": "beginner",
+  "expression": "nutrition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영양, 영양 섭취",
+  "meaning_en": "The food your body needs to stay healthy.",
+  "examples": [
+   {
+    "en": "Good <b>nutrition</b> is important for kids.",
+    "ko": "아이들한테는 영양 섭취가 중요해."
+   }
+  ],
+  "note": "nutrition facts는 식품의 '영양 성분표'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nanny",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보모, 아이 돌보미",
+  "meaning_en": "A person paid to take care of children in a family's home.",
+  "examples": [
+   {
+    "en": "We hired a <b>nanny</b> for our twins.",
+    "ko": "쌍둥이 봐 줄 보모를 구했어."
+   }
+  ],
+  "note": "잠깐 봐 주는 사람은 babysitter. 할머니를 nana라고 부르는 것과는 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nationality",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "국적",
+  "meaning_en": "The country you are a citizen of.",
+  "examples": [
+   {
+    "en": "What's your <b>nationality</b>?",
+    "ko": "국적이 어디세요?"
+   }
+  ],
+  "note": "서류에 자주 나오는 단어. 대화에선 Where are you from?이 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nearsighted",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "근시의",
+  "meaning_en": "Unable to see far things clearly.",
+  "examples": [
+   {
+    "en": "I'm <b>nearsighted</b>, so I need glasses to drive.",
+    "ko": "근시라서 운전할 땐 안경 써야 해."
+   }
+  ],
+  "note": "영국에선 short-sighted. 원시는 farsighted예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nerdy",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "범생이 같은, 덕후스러운",
+  "meaning_en": "Very interested in studying or a technical hobby.",
+  "examples": [
+   {
+    "en": "I know it's <b>nerdy</b>, but I love math puzzles.",
+    "ko": "덕후 같은 거 아는데, 난 수학 퍼즐이 좋아."
+   }
+  ],
+  "note": "nerd의 형용사. 요즘은 귀엽고 자랑스러운 느낌으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nightgown",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(여성용) 잠옷 원피스",
+  "meaning_en": "A long loose dress worn to bed.",
+  "examples": [
+   {
+    "en": "She came downstairs in her <b>nightgown</b>.",
+    "ko": "그녀가 잠옷 차림으로 아래층에 내려왔어."
+   }
+  ],
+  "note": "줄여서 nightie라고도 해요. 바지 잠옷은 pajamas."
+ },
+ {
+  "level": "beginner",
+  "expression": "nonprofit",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "비영리 단체",
+  "meaning_en": "An organization that doesn't try to make money.",
+  "examples": [
+   {
+    "en": "She works for a <b>nonprofit</b> that helps refugees.",
+    "ko": "그녀는 난민을 돕는 비영리 단체에서 일해."
+   }
+  ],
+  "note": "NGO와 비슷한 맥락에서 쓰여요. 형용사로 nonprofit organization."
+ },
+ {
+  "level": "beginner",
+  "expression": "nursery",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아기 방; 어린이집",
+  "meaning_en": "A room for a baby; or a place where young children are cared for.",
+  "examples": [
+   {
+    "en": "We painted the <b>nursery</b> yellow.",
+    "ko": "아기 방을 노란색으로 칠했어."
+   }
+  ],
+  "note": "nursery rhyme은 '동요, 전래 동시'. 식물을 키우는 '묘목장'도 nursery예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "obese",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "비만인",
+  "meaning_en": "Very overweight in an unhealthy way.",
+  "examples": [
+   {
+    "en": "More children are becoming <b>obese</b>.",
+    "ko": "비만인 아이들이 늘고 있어."
+   }
+  ],
+  "note": "명사 obesity. 의학·뉴스 용어라 일상에서 사람에게 직접 쓰면 무례해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "olive",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "올리브",
+  "meaning_en": "A small green or black fruit used for oil.",
+  "examples": [
+   {
+    "en": "Could you pass the <b>olive</b> oil?",
+    "ko": "올리브유 좀 건네줄래?"
+   }
+  ],
+  "note": "olive branch는 '화해의 손길': offer an olive branch(화해를 청하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "ornament",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장식품",
+  "meaning_en": "A small decorative object.",
+  "examples": [
+   {
+    "en": "We put <b>ornaments</b> on the Christmas tree.",
+    "ko": "크리스마스트리에 장식을 달았어."
+   }
+  ],
+  "note": "형용사 ornamental(장식용의)."
+ },
+ {
+  "level": "beginner",
+  "expression": "outcome",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "결과",
+  "meaning_en": "The result of something.",
+  "examples": [
+   {
+    "en": "We're happy with the <b>outcome</b> of the meeting.",
+    "ko": "회의 결과에 만족해요."
+   }
+  ],
+  "note": "result보다 '어떤 과정 끝의 결말'이라는 느낌. 뉴스에서 the outcome of the election처럼 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outskirts",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "변두리, 외곽",
+  "meaning_en": "The areas at the edge of a town.",
+  "examples": [
+   {
+    "en": "We live on the <b>outskirts</b> of the city.",
+    "ko": "우린 도시 외곽에 살아."
+   }
+  ],
+  "note": "항상 복수형 the outskirts로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "oval",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "타원형의",
+  "meaning_en": "Shaped like an egg.",
+  "examples": [
+   {
+    "en": "She has an <b>oval</b> face.",
+    "ko": "그녀는 계란형 얼굴이야."
+   }
+  ],
+  "note": "미국 대통령 집무실은 the Oval Office."
+ },
+ {
+  "level": "beginner",
+  "expression": "overcast",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "구름이 잔뜩 낀, 흐린",
+  "meaning_en": "Covered with gray clouds.",
+  "examples": [
+   {
+    "en": "It's <b>overcast</b> today, but it shouldn't rain.",
+    "ko": "오늘 흐리긴 한데 비는 안 올 거래."
+   }
+  ],
+  "note": "cloudy보다 하늘이 완전히 덮인 느낌. 일기 예보에서 자주 들어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overcooked",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "너무 익은",
+  "meaning_en": "Cooked too long.",
+  "examples": [
+   {
+    "en": "The pasta was <b>overcooked</b> and mushy.",
+    "ko": "파스타가 너무 익어서 흐물흐물했어."
+   }
+  ],
+  "note": "반대는 undercooked(덜 익은)."
+ },
+ {
+  "level": "beginner",
+  "expression": "overflow",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "넘치다",
+  "meaning_en": "To spill over the edges because it's too full.",
+  "examples": [
+   {
+    "en": "The bathtub <b>overflowed</b> while I was on the phone.",
+    "ko": "통화하는 사이에 욕조 물이 넘쳤어."
+   }
+  ],
+  "note": "사람이 너무 많을 때 overflowing with people처럼도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overlook",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "간과하다, 못 보고 넘기다",
+  "meaning_en": "To fail to notice something; or to have a view of a place.",
+  "examples": [
+   {
+    "en": "I <b>overlooked</b> a mistake in the report.",
+    "ko": "보고서에 있는 실수를 못 보고 지나쳤어."
+   }
+  ],
+  "note": "look over(검토하다)와 반대에 가까우니 주의! a room overlooking the sea는 '바다가 내려다보이는 방'."
+ },
+ {
+  "level": "beginner",
+  "expression": "overly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "지나치게, 너무",
+  "meaning_en": "Too; more than is good.",
+  "examples": [
+   {
+    "en": "Don't be <b>overly</b> nice to him.",
+    "ko": "걔한테 너무 잘해 주지 마."
+   }
+  ],
+  "note": "not overly는 '그다지 ~하지 않은': I'm not overly worried(그렇게 걱정되진 않아)."
+ },
+ {
+  "level": "beginner",
+  "expression": "overrated",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "과대평가된",
+  "meaning_en": "Thought to be better than it really is.",
+  "examples": [
+   {
+    "en": "Honestly, that restaurant is <b>overrated</b>.",
+    "ko": "솔직히 그 식당 너무 과대평가됐어."
+   }
+  ],
+  "note": "반대는 underrated(과소평가된). 맛집·영화 평가에 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "overview",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "개요, 전체적인 설명",
+  "meaning_en": "A short general description.",
+  "examples": [
+   {
+    "en": "Let me give you a quick <b>overview</b> of the project.",
+    "ko": "프로젝트를 간단히 소개해 드릴게요."
+   }
+  ],
+  "note": "발표 시작 부분에서 아주 자주 쓰는 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "owner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주인, 소유자",
+  "meaning_en": "The person something belongs to.",
+  "examples": [
+   {
+    "en": "Who's the <b>owner</b> of this car?",
+    "ko": "이 차 주인이 누구예요?"
+   }
+  ],
+  "note": "명사 ownership(소유권). 가게 '사장님'도 owner라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outdated",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "구식인, 시대에 뒤떨어진",
+  "meaning_en": "No longer modern or useful.",
+  "examples": [
+   {
+    "en": "This map is totally <b>outdated</b>.",
+    "ko": "이 지도 완전 옛날 거야."
+   }
+  ],
+  "note": "정보·기술·생각에 다 써요: outdated views(구시대적 생각)."
+ },
+ {
+  "level": "beginner",
+  "expression": "outstanding",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "뛰어난; 미지불된",
+  "meaning_en": "Excellent; or not yet paid or done.",
+  "examples": [
+   {
+    "en": "She did an <b>outstanding</b> job on the project.",
+    "ko": "그녀는 그 프로젝트를 정말 훌륭하게 해냈어."
+   }
+  ],
+  "note": "outstanding balance는 '미결제 잔액'으로 은행·청구서에서 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pace",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "속도, 페이스",
+  "meaning_en": "The speed at which something happens.",
+  "examples": [
+   {
+    "en": "Let's slow the <b>pace</b> a little.",
+    "ko": "속도를 조금 늦추자."
+   }
+  ],
+  "note": "at your own pace(자기 속도에 맞춰). keep pace with(~와 보조를 맞추다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "palm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손바닥",
+  "meaning_en": "The inside part of your hand.",
+  "examples": [
+   {
+    "en": "My <b>palms</b> get sweaty when I'm nervous.",
+    "ko": "긴장하면 손바닥에 땀이 나."
+   }
+  ],
+  "note": "palm reading은 '손금 보기'. 야자수도 palm tree예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "프라이팬, 냄비",
+  "meaning_en": "A flat metal container for cooking.",
+  "examples": [
+   {
+    "en": "Heat some oil in a <b>pan</b>.",
+    "ko": "팬에 기름을 좀 두르고 달궈."
+   }
+  ],
+  "note": "동사 pan은 '혹평하다'라는 뜻도 있어요: The critics panned the movie."
+ },
+ {
+  "level": "beginner",
+  "expression": "parade",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "퍼레이드, 행진",
+  "meaning_en": "A public celebration where people walk or ride through the streets.",
+  "examples": [
+   {
+    "en": "We watched the <b>parade</b> from the sidewalk.",
+    "ko": "인도에서 퍼레이드를 구경했어."
+   }
+  ],
+  "note": "rain on someone's parade는 '남의 기쁨에 찬물을 끼얹다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "particular",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "특정한; 까다로운",
+  "meaning_en": "Specific; or hard to please.",
+  "examples": [
+   {
+    "en": "Is there any <b>particular</b> reason you're asking?",
+    "ko": "특별히 물어보는 이유라도 있어?"
+   }
+  ],
+  "note": "in particular(특히). 사람에게 쓰면 '까다로운': She's very particular about coffee."
+ },
+ {
+  "level": "beginner",
+  "expression": "particularly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "특히, 특별히",
+  "meaning_en": "Especially.",
+  "examples": [
+   {
+    "en": "I'm not <b>particularly</b> hungry.",
+    "ko": "별로 배 안 고파."
+   }
+  ],
+  "note": "not particularly는 '그다지 ~않은'으로 회화에서 아주 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "partly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "부분적으로, 어느 정도",
+  "meaning_en": "Not completely; to some degree.",
+  "examples": [
+   {
+    "en": "It was <b>partly</b> my fault.",
+    "ko": "어느 정도는 내 잘못이었어."
+   }
+  ],
+  "note": "일기 예보 partly cloudy는 '부분적으로 흐림, 구름 조금'."
+ },
+ {
+  "level": "beginner",
+  "expression": "pastime",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "취미, 여가 활동",
+  "meaning_en": "An activity you do for fun.",
+  "examples": [
+   {
+    "en": "Baseball is America's favorite <b>pastime</b>.",
+    "ko": "야구는 미국인들이 가장 사랑하는 여가 활동이야."
+   }
+  ],
+  "note": "hobby와 비슷하지만 '시간 보내는 활동'이라는 느낌이 강해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "path",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "길, 오솔길; 진로",
+  "meaning_en": "A narrow way for walking; or a direction in life.",
+  "examples": [
+   {
+    "en": "We followed a <b>path</b> through the woods.",
+    "ko": "숲속 오솔길을 따라갔어."
+   }
+  ],
+  "note": "career path(진로). cross paths with는 '우연히 마주치다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "paw",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(동물의) 발",
+  "meaning_en": "The foot of an animal like a dog or cat.",
+  "examples": [
+   {
+    "en": "The puppy gave me its <b>paw</b>.",
+    "ko": "강아지가 나한테 발을 내밀었어."
+   }
+  ],
+  "note": "사람 손을 장난스럽게 paws라고 하기도 해요: Get your paws off my food!"
+ },
+ {
+  "level": "beginner",
+  "expression": "payment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "결제, 지불(금)",
+  "meaning_en": "Money paid for something.",
+  "examples": [
+   {
+    "en": "We accept card <b>payments</b> only.",
+    "ko": "카드 결제만 가능합니다."
+   }
+  ],
+  "note": "monthly payment(월 납입금), down payment(계약금). 동사 pay."
+ },
+ {
+  "level": "beginner",
+  "expression": "peanut",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "땅콩",
+  "meaning_en": "A small nut that grows underground.",
+  "examples": [
+   {
+    "en": "I'm allergic to <b>peanuts</b>.",
+    "ko": "나 땅콩 알레르기 있어."
+   }
+  ],
+  "note": "peanuts는 구어로 '쥐꼬리만 한 돈'이라는 뜻도 있어요: work for peanuts."
+ },
+ {
+  "level": "beginner",
+  "expression": "perform",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "공연하다; 수행하다",
+  "meaning_en": "To act, sing, or play for an audience; or to do a task.",
+  "examples": [
+   {
+    "en": "The band will <b>perform</b> live tonight.",
+    "ko": "그 밴드가 오늘 밤 라이브 공연을 해."
+   }
+  ],
+  "note": "perform surgery(수술하다), perform well(성과가 좋다)처럼도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "performance",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "공연; 성과, 실적",
+  "meaning_en": "A show; or how well someone does something.",
+  "examples": [
+   {
+    "en": "My <b>performance</b> review is next week.",
+    "ko": "다음 주에 인사 평가가 있어."
+   }
+  ],
+  "note": "performance review는 '업무 성과 평가'. 차나 기계의 '성능'도 performance."
+ },
+ {
+  "level": "beginner",
+  "expression": "perhaps",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "아마, 어쩌면",
+  "meaning_en": "Maybe.",
+  "examples": [
+   {
+    "en": "<b>Perhaps</b> we should ask someone for directions.",
+    "ko": "아무래도 누구한테 길 물어봐야 할까 봐."
+   }
+  ],
+  "note": "maybe보다 정중하고 차분한 느낌이에요. 제안을 부드럽게 할 때 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "perk",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "특전, 혜택",
+  "meaning_en": "An extra benefit you get from a job or situation.",
+  "examples": [
+   {
+    "en": "Free lunch is one of the <b>perks</b> of the job.",
+    "ko": "공짜 점심이 이 회사의 혜택 중 하나야."
+   }
+  ],
+  "note": "perquisite의 줄임말. 구어로 아주 자주 써요."
+ }
+]

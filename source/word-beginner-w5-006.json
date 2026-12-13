@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "mayor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시장(市長)",
+  "meaning_en": "The leader of a city or town government.",
+  "examples": [
+   {
+    "en": "The <b>mayor</b> promised to fix the roads.",
+    "ko": "시장이 도로를 고치겠다고 약속했어."
+   }
+  ],
+  "note": "발음은 '메이어'. 군수·읍장도 보통 mayor로 옮겨요."
+ },
+ {
+  "level": "beginner",
+  "expression": "meaningful",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "의미 있는, 뜻깊은",
+  "meaning_en": "Important or serious; or having a clear meaning.",
+  "examples": [
+   {
+    "en": "I want a job that feels <b>meaningful</b>.",
+    "ko": "난 의미 있다고 느껴지는 일을 하고 싶어."
+   }
+  ],
+  "note": "a meaningful look은 '의미심장한 눈빛'. 반대 meaningless."
+ },
+ {
+  "level": "beginner",
+  "expression": "medal",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "메달",
+  "meaning_en": "A metal disc given as a prize.",
+  "examples": [
+   {
+    "en": "She won a gold <b>medal</b> at the Olympics.",
+    "ko": "그녀는 올림픽에서 금메달을 땄어."
+   }
+  ],
+  "note": "metal(금속)과 발음이 비슷하니 주의. medalist(메달리스트)."
+ },
+ {
+  "level": "beginner",
+  "expression": "method",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방법",
+  "meaning_en": "A particular way of doing something.",
+  "examples": [
+   {
+    "en": "What's your <b>method</b> for remembering names?",
+    "ko": "이름 외우는 너만의 방법 있어?"
+   }
+  ],
+  "note": "way보다 체계적인 '방식'. method acting은 배역에 완전히 몰입하는 연기법."
+ },
+ {
+  "level": "beginner",
+  "expression": "military",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군대, 군",
+  "meaning_en": "The armed forces of a country.",
+  "examples": [
+   {
+    "en": "My brother is serving in the <b>military</b>.",
+    "ko": "우리 오빠 군 복무 중이야."
+   }
+  ],
+  "note": "형용사 '군의'(military service = 병역). 한국 남자 '군대 가다'는 do military service."
+ },
+ {
+  "level": "beginner",
+  "expression": "mission",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "임무, 사명",
+  "meaning_en": "An important job or goal.",
+  "examples": [
+   {
+    "en": "Finding a parking spot here is a <b>mission</b>.",
+    "ko": "여기서 주차 자리 찾는 건 완전 미션이야."
+   }
+  ],
+  "note": "Mission accomplished!는 '임무 완수!'라는 장난스러운 감탄. mission statement(기업 사명 선언문)."
+ },
+ {
+  "level": "beginner",
+  "expression": "idol",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우상; 아이돌",
+  "meaning_en": "A person who is greatly admired, especially a celebrity.",
+  "examples": [
+   {
+    "en": "Growing up, my <b>idol</b> was my older sister.",
+    "ko": "어릴 땐 우리 언니가 내 우상이었어."
+   }
+  ],
+  "note": "영어권에선 K-pop 아이돌 외에도 '존경하는 대상'이라는 뜻으로 넓게 써요. 동사 idolize(우상화하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "idiot",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "바보, 멍청이",
+  "meaning_en": "A very stupid person.",
+  "examples": [
+   {
+    "en": "I'm such an <b>idiot</b> — I left my keys inside.",
+    "ko": "나 진짜 바보야. 열쇠를 안에 두고 나왔어."
+   }
+  ],
+  "note": "자기 자신에게 쓰면 가벼운 자책, 남에게 쓰면 꽤 무례한 말. 형용사 idiotic."
+ },
+ {
+  "level": "beginner",
+  "expression": "ill",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아픈, 병든",
+  "meaning_en": "Sick; not healthy.",
+  "examples": [
+   {
+    "en": "She's been <b>ill</b> all week.",
+    "ko": "그녀는 일주일 내내 아팠어."
+   }
+  ],
+  "note": "sick보다 조금 격식 있는 말이에요. feel ill(몸이 안 좋다). 명사 앞에선 sick을 주로 써요(a sick child)."
+ },
+ {
+  "level": "beginner",
+  "expression": "imitate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "흉내 내다, 모방하다",
+  "meaning_en": "To copy the way someone speaks or behaves.",
+  "examples": [
+   {
+    "en": "My son loves to <b>imitate</b> his teacher.",
+    "ko": "우리 아들은 선생님 흉내 내는 걸 좋아해."
+   }
+  ],
+  "note": "명사 imitation은 '모조품'(imitation leather)이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "immigrant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이민자",
+  "meaning_en": "A person who comes to live permanently in another country.",
+  "examples": [
+   {
+    "en": "My grandparents were <b>immigrants</b> from Italy.",
+    "ko": "우리 조부모님은 이탈리아에서 온 이민자셨어."
+   }
+  ],
+  "note": "들어오는 이민은 immigrate, 나가는 이민은 emigrate. 명사 immigration은 공항 '출입국 심사대'이기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "inflation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "물가 상승, 인플레이션",
+  "meaning_en": "A general rise in prices over time.",
+  "examples": [
+   {
+    "en": "With <b>inflation</b> this high, groceries cost a fortune.",
+    "ko": "물가가 이렇게 오르니 장보는 데 돈이 엄청 들어."
+   }
+  ],
+  "note": "동사 inflate는 '부풀리다'(풍선, 숫자). grade inflation은 '학점 인플레'."
+ },
+ {
+  "level": "beginner",
+  "expression": "instructor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "강사, 교관",
+  "meaning_en": "A person who teaches a practical skill.",
+  "examples": [
+   {
+    "en": "My yoga <b>instructor</b> is super patient.",
+    "ko": "우리 요가 강사님은 엄청 인내심이 많아."
+   }
+  ],
+  "note": "운전·수영·운동처럼 기술을 가르치는 사람에게 teacher보다 instructor를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "invade",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "침략하다; 침해하다",
+  "meaning_en": "To enter a country by force; or to go into a space without permission.",
+  "examples": [
+   {
+    "en": "Sorry, I didn't mean to <b>invade</b> your privacy.",
+    "ko": "미안, 네 사생활 침해하려던 건 아니었어."
+   }
+  ],
+  "note": "invade someone's space(남의 공간을 침범하다)처럼 일상에서도 써요. 명사 invasion."
+ },
+ {
+  "level": "beginner",
+  "expression": "invoice",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "청구서, 송장",
+  "meaning_en": "A document that lists what you owe for goods or work.",
+  "examples": [
+   {
+    "en": "I'll send you the <b>invoice</b> by Friday.",
+    "ko": "금요일까지 청구서 보내 드릴게요."
+   }
+  ],
+  "note": "프리랜서 필수 단어. receipt는 '영수증'(지불 후), invoice는 '청구서'(지불 전)."
+ },
+ {
+  "level": "beginner",
+  "expression": "irresponsible",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "무책임한",
+  "meaning_en": "Not thinking about the results of your actions.",
+  "examples": [
+   {
+    "en": "It was <b>irresponsible</b> to leave the kids alone.",
+    "ko": "애들만 두고 간 건 무책임했어."
+   }
+  ],
+  "note": "반대 responsible. 명사 irresponsibility."
+ },
+ {
+  "level": "beginner",
+  "expression": "jackpot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대박, 최고 당첨금",
+  "meaning_en": "The biggest prize in a game; or a lucky success.",
+  "examples": [
+   {
+    "en": "This thrift store is a <b>jackpot</b> — look at these jackets!",
+    "ko": "이 중고 가게 완전 노다지다. 이 재킷들 봐!"
+   }
+  ],
+  "note": "hit the jackpot은 '대박 나다'. 원래 슬롯머신·복권의 최고 상금."
+ },
+ {
+  "level": "beginner",
+  "expression": "janitor",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "건물 관리인, 청소부",
+  "meaning_en": "A person whose job is to clean and look after a building.",
+  "examples": [
+   {
+    "en": "The <b>janitor</b> unlocked the classroom for us.",
+    "ko": "관리인 아저씨가 교실 문을 열어 주셨어."
+   }
+  ],
+  "note": "영국에선 caretaker. 요즘엔 custodian이라는 말도 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "jail",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "감옥, 구치소",
+  "meaning_en": "A place where people are kept as punishment.",
+  "examples": [
+   {
+    "en": "He spent a night in <b>jail</b>.",
+    "ko": "그는 하룻밤 유치장 신세를 졌어."
+   }
+  ],
+  "note": "prison보다 단기 구금 시설에 가까운 말. 농담으로 \"That should be illegal. Go to jail!\"처럼도."
+ },
+ {
+  "level": "beginner",
+  "expression": "jaw",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "턱",
+  "meaning_en": "The bone at the bottom of your face that moves when you talk.",
+  "examples": [
+   {
+    "en": "My <b>jaw</b> hurts from chewing gum all day.",
+    "ko": "하루 종일 껌 씹어서 턱이 아파."
+   }
+  ],
+  "note": "jaw-dropping은 '입이 떡 벌어지는'. My jaw dropped(입이 떡 벌어졌어)."
+ },
+ {
+  "level": "beginner",
+  "expression": "jug",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주전자, 물병",
+  "meaning_en": "A container with a handle for pouring liquids.",
+  "examples": [
+   {
+    "en": "There's a <b>jug</b> of water on the table.",
+    "ko": "식탁에 물 한 주전자 있어."
+   }
+  ],
+  "note": "미국에선 큰 플라스틱 통(a gallon jug of milk)도 jug라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kiosk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "키오스크, 무인 주문기; 매점",
+  "meaning_en": "A small booth or a self-service machine.",
+  "examples": [
+   {
+    "en": "You can order at the <b>kiosk</b> by the door.",
+    "ko": "입구 옆 키오스크에서 주문하시면 돼요."
+   }
+  ],
+  "note": "원래는 신문·간식 파는 작은 '가판대'. 요즘은 무인 단말기를 주로 가리켜요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ladder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사다리",
+  "meaning_en": "A tool with steps for climbing up.",
+  "examples": [
+   {
+    "en": "Hold the <b>ladder</b> while I change the bulb.",
+    "ko": "전구 가는 동안 사다리 좀 잡아 줘."
+   }
+  ],
+  "note": "climb the corporate ladder는 '회사에서 출세하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "landscape",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "풍경, 경치",
+  "meaning_en": "Everything you can see in an area of land.",
+  "examples": [
+   {
+    "en": "The <b>landscape</b> in Iceland is unreal.",
+    "ko": "아이슬란드 풍경은 비현실적이야."
+   }
+  ],
+  "note": "사진·화면의 '가로 방향'도 landscape(세로는 portrait). 업계 판도라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "laughter",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "웃음, 웃음소리",
+  "meaning_en": "The sound or act of laughing.",
+  "examples": [
+   {
+    "en": "The room was filled with <b>laughter</b>.",
+    "ko": "방이 웃음소리로 가득했어."
+   }
+  ],
+  "note": "Laughter is the best medicine(웃음이 최고의 약). 동사는 laugh."
+ },
+ {
+  "level": "beginner",
+  "expression": "lawsuit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소송",
+  "meaning_en": "A case brought to a court of law.",
+  "examples": [
+   {
+    "en": "She filed a <b>lawsuit</b> against her former employer.",
+    "ko": "그녀는 전 직장을 상대로 소송을 냈어."
+   }
+  ],
+  "note": "file a lawsuit(소송을 제기하다), sue(고소하다)와 함께 알아 두세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "league",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "리그; 수준, 급",
+  "meaning_en": "A group of sports teams; or a level of quality.",
+  "examples": [
+   {
+    "en": "She's way out of my <b>league</b>.",
+    "ko": "그녀는 나한텐 너무 과분해."
+   }
+  ],
+  "note": "out of someone's league는 '넘사벽, 급이 다른'이라는 아주 흔한 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "lens",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "렌즈",
+  "meaning_en": "A curved glass in glasses, cameras, etc.",
+  "examples": [
+   {
+    "en": "I lost a contact <b>lens</b> this morning.",
+    "ko": "오늘 아침에 콘택트렌즈 하나 잃어버렸어."
+   }
+  ],
+  "note": "비유적으로 through the lens of(~의 관점으로)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lifeguard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인명 구조원",
+  "meaning_en": "A person whose job is to watch swimmers and save them if needed.",
+  "examples": [
+   {
+    "en": "There's no <b>lifeguard</b> on duty after six.",
+    "ko": "6시 이후엔 안전 요원이 없어."
+   }
+  ],
+  "note": "beach와 pool 안내판 단골 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "lighter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라이터",
+  "meaning_en": "A small device that makes a flame.",
+  "examples": [
+   {
+    "en": "Do you have a <b>lighter</b>?",
+    "ko": "라이터 있어?"
+   }
+  ],
+  "note": "형용사 light의 비교급 lighter(더 가벼운)와 같은 철자."
+ },
+ {
+  "level": "beginner",
+  "expression": "limp",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "절뚝거리다",
+  "meaning_en": "To walk with difficulty because of an injured leg.",
+  "examples": [
+   {
+    "en": "He <b>limped</b> off the field after the tackle.",
+    "ko": "그는 태클을 당하고 절뚝거리며 경기장을 나갔어."
+   }
+  ],
+  "note": "형용사 limp는 '축 늘어진, 힘없는'(a limp handshake)."
+ },
+ {
+  "level": "beginner",
+  "expression": "liquor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "독한 술, 양주",
+  "meaning_en": "Strong alcoholic drinks like whiskey or vodka.",
+  "examples": [
+   {
+    "en": "You can buy <b>liquor</b> at the corner store.",
+    "ko": "길모퉁이 가게에서 술 살 수 있어."
+   }
+  ],
+  "note": "미국 liquor store는 '주류 판매점'. 발음 '리커'."
+ },
+ {
+  "level": "beginner",
+  "expression": "literature",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문학; 자료",
+  "meaning_en": "Books and writing valued as art; or written material on a subject.",
+  "examples": [
+   {
+    "en": "She majored in English <b>literature</b>.",
+    "ko": "그녀는 영문학을 전공했어."
+   }
+  ],
+  "note": "'관련 문헌, 홍보 책자'라는 뜻도 있어요(the literature on climate change)."
+ },
+ {
+  "level": "beginner",
+  "expression": "living",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "생계, 생활비 벌이",
+  "meaning_en": "The money you earn to live on.",
+  "examples": [
+   {
+    "en": "What do you do for a <b>living</b>?",
+    "ko": "무슨 일 하세요?"
+   }
+  ],
+  "note": "What do you do for a living?은 직업을 묻는 가장 자연스러운 표현. make a living(생계를 꾸리다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "loaf",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(빵) 한 덩어리",
+  "meaning_en": "Bread shaped and baked in one piece.",
+  "examples": [
+   {
+    "en": "Grab a <b>loaf</b> of bread on your way home.",
+    "ko": "집에 오는 길에 식빵 한 봉지 사 와."
+   }
+  ],
+  "note": "복수형 loaves. 동사 loaf (around)는 '빈둥거리다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lodge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "산장, 오두막",
+  "meaning_en": "A small house in the countryside, often for holidays.",
+  "examples": [
+   {
+    "en": "We stayed at a ski <b>lodge</b> for the weekend.",
+    "ko": "주말 동안 스키 산장에서 묵었어."
+   }
+  ],
+  "note": "동사 lodge a complaint는 '정식으로 항의를 제기하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "lotion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "로션",
+  "meaning_en": "A cream you put on your skin.",
+  "examples": [
+   {
+    "en": "My hands get so dry — I need <b>lotion</b>.",
+    "ko": "손이 너무 건조해서 로션 발라야겠어."
+   }
+  ],
+  "note": "자외선 차단제는 sunscreen. 한국의 '로션'은 moisturizer라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "luckily",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "다행히",
+  "meaning_en": "Fortunately; because of good luck.",
+  "examples": [
+   {
+    "en": "<b>Luckily</b>, nobody was home when the pipe burst.",
+    "ko": "다행히 수도관이 터졌을 때 집에 아무도 없었어."
+   }
+  ],
+  "note": "fortunately와 같은 뜻, 회화에서 더 가볍게 씀."
+ },
+ {
+  "level": "beginner",
+  "expression": "luxurious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "호화로운, 고급스러운",
+  "meaning_en": "Very comfortable and expensive.",
+  "examples": [
+   {
+    "en": "The hotel room was so <b>luxurious</b>.",
+    "ko": "호텔 방이 진짜 호화로웠어."
+   }
+  ],
+  "note": "명사 luxury. luxuriant(무성한)와 헷갈리지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "maid",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가정부, 객실 청소원",
+  "meaning_en": "A woman whose job is to clean in a house or hotel.",
+  "examples": [
+   {
+    "en": "The <b>maid</b> already cleaned our room.",
+    "ko": "객실 청소가 벌써 끝났어."
+   }
+  ],
+  "note": "maid of honor는 '신부 들러리 대표'. 요즘 호텔에선 housekeeping이라는 말을 더 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "makeover",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "변신, 새 단장",
+  "meaning_en": "A complete change in appearance.",
+  "examples": [
+   {
+    "en": "The café got a total <b>makeover</b>.",
+    "ko": "그 카페 완전히 새로 단장했어."
+   }
+  ],
+  "note": "외모·집·브랜드 모두에 써요. 리얼리티 쇼 '변신 프로그램'의 단골 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "mammal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "포유류",
+  "meaning_en": "An animal that feeds its babies milk.",
+  "examples": [
+   {
+    "en": "Whales are <b>mammals</b>, not fish.",
+    "ko": "고래는 물고기가 아니라 포유류야."
+   }
+  ],
+  "note": "파충류 reptile, 양서류 amphibian도 함께."
+ },
+ {
+  "level": "beginner",
+  "expression": "mansion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대저택",
+  "meaning_en": "A very large, expensive house.",
+  "examples": [
+   {
+    "en": "He bought a <b>mansion</b> in Beverly Hills.",
+    "ko": "그는 베벌리힐스에 대저택을 샀어."
+   }
+  ],
+  "note": "한국의 '맨션(아파트)'과 달리 영어에선 '으리으리한 단독 저택'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "massage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마사지",
+  "meaning_en": "Rubbing someone's body to relax muscles.",
+  "examples": [
+   {
+    "en": "I booked a <b>massage</b> for after the hike.",
+    "ko": "등산 끝나고 받을 마사지 예약했어."
+   }
+  ],
+  "note": "동사로도 써요. massage the numbers는 '숫자를 조작하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "maze",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미로",
+  "meaning_en": "A confusing network of paths.",
+  "examples": [
+   {
+    "en": "The old town is a <b>maze</b> of tiny streets.",
+    "ko": "구시가지는 좁은 골목들이 미로 같아."
+   }
+  ],
+  "note": "labyrinth와 비슷. 비유적으로 a maze of rules(복잡한 규정)."
+ },
+ {
+  "level": "beginner",
+  "expression": "meditate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "명상하다",
+  "meaning_en": "To sit quietly and focus your mind.",
+  "examples": [
+   {
+    "en": "I try to <b>meditate</b> for ten minutes every morning.",
+    "ko": "매일 아침 10분씩 명상하려고 해."
+   }
+  ],
+  "note": "명사 meditation. medicate(투약하다)와 헷갈리지 않게."
+ },
+ {
+  "level": "beginner",
+  "expression": "memo",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "메모, 회람",
+  "meaning_en": "A short written message, especially at work.",
+  "examples": [
+   {
+    "en": "Didn't you get the <b>memo</b>?",
+    "ko": "그 공지 못 받았어?"
+   }
+  ],
+  "note": "\"Didn't get the memo\"는 '나만 몰랐나 봐(분위기 파악 못 했네)'라는 관용 표현으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "memorable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "기억에 남는",
+  "meaning_en": "Worth remembering or easy to remember.",
+  "examples": [
+   {
+    "en": "It was the most <b>memorable</b> trip of my life.",
+    "ko": "내 인생에서 가장 기억에 남는 여행이었어."
+   }
+  ],
+  "note": "unforgettable과 비슷하지만 좀 더 차분한 말."
+ },
+ {
+  "level": "beginner",
+  "expression": "mentor",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "멘토, 조언자",
+  "meaning_en": "An experienced person who advises someone less experienced.",
+  "examples": [
+   {
+    "en": "My first boss became my <b>mentor</b>.",
+    "ko": "첫 상사가 내 멘토가 됐어."
+   }
+  ],
+  "note": "동사 mentor(지도하다), 지도받는 사람은 mentee."
+ },
+ {
+  "level": "beginner",
+  "expression": "microwave",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "전자레인지에 돌리다",
+  "meaning_en": "To heat food in a microwave oven.",
+  "examples": [
+   {
+    "en": "Just <b>microwave</b> it for two minutes.",
+    "ko": "그냥 전자레인지에 2분 돌려."
+   }
+  ],
+  "note": "명사 '전자레인지'를 동사로 그대로 쓰는 게 포인트. nuke it이라고 장난스럽게도 해요."
+ }
+]

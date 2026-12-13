@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "mean",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "못된, 심술궂은",
+  "meaning_en": "Unkind or cruel.",
+  "examples": [
+   {
+    "en": "That was a really <b>mean</b> thing to say.",
+    "ko": "그건 진짜 못된 말이었어."
+   }
+  ],
+  "note": "동사 mean(의미하다)만 알면 놓치는 뜻. 반대로 '끝내주는'이라는 슬랭(a mean guitarist)도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mature",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "성숙한, 철든",
+  "meaning_en": "Behaving like a sensible adult.",
+  "examples": [
+   {
+    "en": "She's very <b>mature</b> for her age.",
+    "ko": "그 애는 나이에 비해 정말 성숙해."
+   }
+  ],
+  "note": "반대는 immature. 영화 등급의 mature content는 '성인용 내용'."
+ },
+ {
+  "level": "beginner",
+  "expression": "meanwhile",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "그동안, 한편",
+  "meaning_en": "At the same time, or in the time between two events.",
+  "examples": [
+   {
+    "en": "The pasta needs ten minutes. <b>Meanwhile</b>, let's make the sauce.",
+    "ko": "파스타 10분 삶아야 하니까 그동안 소스 만들자."
+   }
+  ],
+  "note": "in the meantime과 같은 뜻. 글에선 '한편으로는'처럼 대조를 나타낼 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "measure",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "재다, 측정하다",
+  "meaning_en": "To find the size, amount or degree of something.",
+  "examples": [
+   {
+    "en": "Did you <b>measure</b> the room before buying the sofa?",
+    "ko": "소파 사기 전에 방 치수 쟀어?"
+   }
+  ],
+  "note": "명사 measure는 '조치, 대책'(safety measures)이라는 뜻으로 뉴스에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mention",
+  "type": "단어 · 동사",
+  "context": "대화",
+  "meaning_ko": "언급하다, 말하다",
+  "meaning_en": "To talk about something briefly.",
+  "examples": [
+   {
+    "en": "Did I <b>mention</b> I'm moving next month?",
+    "ko": "나 다음 달에 이사 간다고 말했던가?"
+   }
+  ],
+  "note": "감사 인사에 \"Don't mention it\"은 '별말씀을요'. not to mention은 '~는 말할 것도 없고'."
+ },
+ {
+  "level": "beginner",
+  "expression": "mess",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "엉망, 난장판",
+  "meaning_en": "A dirty, untidy or confusing state.",
+  "examples": [
+   {
+    "en": "Sorry about the <b>mess</b> — I wasn't expecting guests.",
+    "ko": "지저분해서 미안, 손님 올 줄 몰랐어."
+   }
+  ],
+  "note": "사람에게 I'm a mess라고 하면 '나 완전 엉망이야(멘탈 붕괴)'. mess up은 '망치다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "messy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "지저분한, 엉망인",
+  "meaning_en": "Untidy or dirty; or complicated and unpleasant.",
+  "examples": [
+   {
+    "en": "They went through a really <b>messy</b> divorce.",
+    "ko": "그 사람들 이혼 과정이 엄청 복잡하고 험했어."
+   }
+  ],
+  "note": "방이 지저분할 때뿐 아니라 관계·상황이 '꼬이고 골치 아픈'에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mild",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "순한, 약한; 온화한",
+  "meaning_en": "Not strong, severe or extreme.",
+  "examples": [
+   {
+    "en": "Can I get the curry <b>mild</b>, please?",
+    "ko": "카레 순한 맛으로 주세요."
+   }
+  ],
+  "note": "날씨엔 '포근한'(a mild winter), 증상엔 '가벼운'(mild symptoms). 매운맛 단계는 mild-medium-hot."
+ },
+ {
+  "level": "beginner",
+  "expression": "mind",
+  "type": "단어 · 동사",
+  "context": "대화",
+  "meaning_ko": "꺼리다, 싫어하다",
+  "meaning_en": "To be bothered or annoyed by something.",
+  "examples": [
+   {
+    "en": "Do you <b>mind</b> if I open the window?",
+    "ko": "창문 좀 열어도 될까요?"
+   }
+  ],
+  "note": "Do you mind~?에 '괜찮다'고 답할 땐 \"Not at all\"이나 \"No, go ahead\"처럼 부정으로 답해요. Yes라고 하면 '싫다'는 뜻!"
+ },
+ {
+  "level": "beginner",
+  "expression": "minor",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "사소한, 작은",
+  "meaning_en": "Small and not very important or serious.",
+  "examples": [
+   {
+    "en": "It's just a <b>minor</b> scratch. Don't worry.",
+    "ko": "그냥 살짝 긁힌 거야. 걱정 마."
+   }
+  ],
+  "note": "명사 minor는 '미성년자', 부전공도 minor. 반대말 major."
+ },
+ {
+  "level": "beginner",
+  "expression": "miserable",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "비참한, 너무 우울한",
+  "meaning_en": "Very unhappy or unpleasant.",
+  "examples": [
+   {
+    "en": "I was <b>miserable</b> the whole week I was sick.",
+    "ko": "아팠던 일주일 내내 너무 비참했어."
+   }
+  ],
+  "note": "날씨에도 써요(miserable weather = 우중충하고 짜증 나는 날씨). 명사 misery."
+ },
+ {
+  "level": "beginner",
+  "expression": "mood",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "기분, 분위기",
+  "meaning_en": "The way you feel at a particular time.",
+  "examples": [
+   {
+    "en": "I'm not in the <b>mood</b> for a party tonight.",
+    "ko": "오늘 밤엔 파티할 기분 아니야."
+   }
+  ],
+  "note": "be in a good/bad mood(기분이 좋다/나쁘다). 한국어 '무드'보다 '기분'의 뜻이 기본이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "moody",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "기분 변화가 심한, 변덕스러운",
+  "meaning_en": "Often changing mood, especially becoming angry or sad.",
+  "examples": [
+   {
+    "en": "He's been really <b>moody</b> since he lost his job.",
+    "ko": "걔 실직하고 나서 기분이 오락가락해."
+   }
+  ],
+  "note": "한국어 '무드 있는(분위기 있는)'과 전혀 달라요. 부정적인 뜻이니 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "motivate",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "동기를 부여하다, 의욕을 주다",
+  "meaning_en": "To make someone want to do something.",
+  "examples": [
+   {
+    "en": "I need something to <b>motivate</b> me to clean my room.",
+    "ko": "방 치우게 만들 뭔가가 필요해."
+   }
+  ],
+  "note": "형용사 motivated(의욕 있는), 명사 motivation. I have zero motivation은 '의욕 제로'."
+ },
+ {
+  "level": "beginner",
+  "expression": "mug",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "머그잔",
+  "meaning_en": "A large cup with a handle.",
+  "examples": [
+   {
+    "en": "She gave me a <b>mug</b> that says \"World's Best Boss.\"",
+    "ko": "'세계 최고 상사'라고 적힌 머그잔을 선물 받았어."
+   }
+  ],
+  "note": "동사 mug는 '노상강도질하다'(I got mugged). 슬랭으로 '얼굴'이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mumble",
+  "type": "단어 · 동사",
+  "context": "대화",
+  "meaning_ko": "웅얼거리다, 중얼거리다",
+  "meaning_en": "To speak quietly and unclearly.",
+  "examples": [
+   {
+    "en": "Stop <b>mumbling</b> — I can't hear you.",
+    "ko": "웅얼거리지 마, 하나도 안 들려."
+   }
+  ],
+  "note": "mutter는 불평하듯 중얼거리는 것, mumble은 발음이 뭉개지는 데 초점."
+ },
+ {
+  "level": "beginner",
+  "expression": "mutual",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "서로의, 공통의",
+  "meaning_en": "Felt or shared by two or more people.",
+  "examples": [
+   {
+    "en": "We met through a <b>mutual</b> friend.",
+    "ko": "우리는 서로 아는 친구 통해서 만났어."
+   }
+  ],
+  "note": "a mutual friend(겹지인)가 대표 표현. 좋아하는 감정이 서로 같을 땐 \"The feeling is mutual.\""
+ },
+ {
+  "level": "beginner",
+  "expression": "mysterious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "신비로운, 수상한",
+  "meaning_en": "Strange and hard to explain or understand.",
+  "examples": [
+   {
+    "en": "A <b>mysterious</b> package showed up at my door.",
+    "ko": "정체불명의 택배가 문 앞에 와 있었어."
+   }
+  ],
+  "note": "명사 mystery는 '추리물'이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "makeup",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화장, 메이크업",
+  "meaning_en": "Cosmetics put on the face.",
+  "examples": [
+   {
+    "en": "She doesn't wear much <b>makeup</b>.",
+    "ko": "걔는 화장을 별로 안 해."
+   }
+  ],
+  "note": "wear makeup(화장한 상태), put on makeup(화장하다). make-up exam은 '재시험, 보충시험'."
+ },
+ {
+  "level": "beginner",
+  "expression": "manual",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "설명서, 매뉴얼",
+  "meaning_en": "A book that tells you how to use something.",
+  "examples": [
+   {
+    "en": "Nobody reads the <b>manual</b>, but maybe you should.",
+    "ko": "아무도 설명서 안 읽긴 하지만 넌 좀 읽어 봐."
+   }
+  ],
+  "note": "형용사로는 '수동의, 손으로 하는'(manual transmission = 수동 변속기, manual labor = 육체노동)."
+ },
+ {
+  "level": "beginner",
+  "expression": "mattress",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "매트리스",
+  "meaning_en": "The soft part of a bed you lie on.",
+  "examples": [
+   {
+    "en": "This <b>mattress</b> is way too hard for me.",
+    "ko": "이 매트리스 나한텐 너무 딱딱해."
+   }
+  ],
+  "note": "침대 틀은 bed frame. 한국어 '매트'는 영어로 mat이 아니라 보통 mattress예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "membership",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "회원 자격, 회원권",
+  "meaning_en": "The state of being a member of a group or club.",
+  "examples": [
+   {
+    "en": "My gym <b>membership</b> expires next week.",
+    "ko": "헬스장 회원권 다음 주에 끝나."
+   }
+  ],
+  "note": "cancel/renew a membership(해지/갱신하다)이 자주 쓰여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "memorize",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "외우다, 암기하다",
+  "meaning_en": "To learn something so you can remember it exactly.",
+  "examples": [
+   {
+    "en": "I still can't <b>memorize</b> my own phone number.",
+    "ko": "난 아직도 내 전화번호를 못 외워."
+   }
+  ],
+  "note": "remember는 '기억하다', memorize는 일부러 '외우다'. 구분하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mental",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "정신의, 마음의",
+  "meaning_en": "Relating to the mind.",
+  "examples": [
+   {
+    "en": "Taking a break is good for your <b>mental</b> health.",
+    "ko": "쉬는 건 정신 건강에 좋아."
+   }
+  ],
+  "note": "영국 구어에서 mental은 '미친'(That's mental!)이라는 뜻도 있어요. 한국어 '멘탈'은 보통 mental strength에 해당."
+ },
+ {
+  "level": "beginner",
+  "expression": "mercy",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "자비, 용서",
+  "meaning_en": "Kindness shown to someone you could punish or hurt.",
+  "examples": [
+   {
+    "en": "The judge showed no <b>mercy</b>.",
+    "ko": "판사는 전혀 봐주지 않았다."
+   }
+  ],
+  "note": "at the mercy of는 '~에 좌우되는, 속수무책인'. 감탄사로 Mercy!는 옛날식 '세상에!'."
+ },
+ {
+  "level": "beginner",
+  "expression": "mileage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주행 거리; 연비",
+  "meaning_en": "The number of miles a car has traveled, or how far it goes on fuel.",
+  "examples": [
+   {
+    "en": "The car is old but has low <b>mileage</b>.",
+    "ko": "차가 오래되긴 했는데 주행 거리가 짧아."
+   }
+  ],
+  "note": "get a lot of mileage out of는 '~을 실컷 우려먹다'. 항공 '마일리지'는 보통 miles라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mobile",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "이동식의, 휴대용의",
+  "meaning_en": "Able to move or be moved easily.",
+  "examples": [
+   {
+    "en": "You can order through our <b>mobile</b> app.",
+    "ko": "저희 모바일 앱으로 주문하실 수 있어요."
+   }
+  ],
+  "note": "영국에선 휴대폰을 mobile, 미국에선 cell phone이라고 주로 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mop",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "대걸레질하다",
+  "meaning_en": "To clean a floor with a mop.",
+  "examples": [
+   {
+    "en": "I just <b>mopped</b> the floor, so be careful.",
+    "ko": "방금 바닥 닦았으니까 조심해."
+   }
+  ],
+  "note": "명사 mop은 '대걸레', 또 '덥수룩한 머리'(a mop of curly hair)라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mosquito",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모기",
+  "meaning_en": "A small flying insect that bites and sucks blood.",
+  "examples": [
+   {
+    "en": "I got eaten alive by <b>mosquitoes</b> last night.",
+    "ko": "어젯밤에 모기한테 엄청 물렸어."
+   }
+  ],
+  "note": "모기 물린 자국은 mosquito bite. get eaten alive는 '엄청 물리다'라는 과장 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "motive",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "동기, 이유",
+  "meaning_en": "A reason for doing something, especially a crime.",
+  "examples": [
+   {
+    "en": "Police still don't know the <b>motive</b> for the attack.",
+    "ko": "경찰은 아직 범행 동기를 모릅니다."
+   }
+  ],
+  "note": "ulterior motive는 '숨은 속셈'. 일상에서도 What's your motive?는 '무슨 꿍꿍이야?'."
+ },
+ {
+  "level": "beginner",
+  "expression": "mud",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "진흙",
+  "meaning_en": "Wet, soft earth.",
+  "examples": [
+   {
+    "en": "Take off your shoes — they're covered in <b>mud</b>.",
+    "ko": "신발 벗어, 진흙투성이잖아."
+   }
+  ],
+  "note": "형용사 muddy(진흙투성이의). Here's mud in your eye는 옛날식 건배사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "muscle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "근육",
+  "meaning_en": "Body tissue that makes you move and gives you strength.",
+  "examples": [
+   {
+    "en": "My <b>muscles</b> are so sore from yesterday's workout.",
+    "ko": "어제 운동해서 근육이 너무 아파."
+   }
+  ],
+  "note": "pull a muscle은 '근육이 결리다/삐다'. 발음은 '머슬'(c는 묵음)."
+ },
+ {
+  "level": "beginner",
+  "expression": "myth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잘못된 통념; 신화",
+  "meaning_en": "A belief that many people have but that is not true.",
+  "examples": [
+   {
+    "en": "It's a <b>myth</b> that you lose most heat through your head.",
+    "ko": "열이 대부분 머리로 빠져나간다는 건 잘못 알려진 얘기야."
+   }
+  ],
+  "note": "일상에선 '신화'보다 '근거 없는 속설'로 더 많이 써요. myth-busting은 '속설 깨기'."
+ },
+ {
+  "level": "beginner",
+  "expression": "mainly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "주로, 대부분",
+  "meaning_en": "Mostly; more than anything else.",
+  "examples": [
+   {
+    "en": "I <b>mainly</b> listen to podcasts on the bus.",
+    "ko": "버스에선 주로 팟캐스트 들어."
+   }
+  ],
+  "note": "mostly와 거의 같은 뜻. '메인리'라고 발음."
+ },
+ {
+  "level": "beginner",
+  "expression": "maintain",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "유지하다, 지키다",
+  "meaning_en": "To keep something at the same level or in good condition.",
+  "examples": [
+   {
+    "en": "It's hard to <b>maintain</b> a healthy diet when you travel.",
+    "ko": "여행 다니면 건강한 식단 유지하기 힘들어."
+   }
+  ],
+  "note": "명사 maintenance는 '유지 보수, 관리'. high-maintenance는 '손이 많이 가는(까다로운) 사람'."
+ },
+ {
+  "level": "beginner",
+  "expression": "mate",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "친구, 짝",
+  "meaning_en": "A friend (British/Australian); or a partner.",
+  "examples": [
+   {
+    "en": "Cheers, <b>mate</b>!",
+    "ko": "고마워, 친구!"
+   }
+  ],
+  "note": "영국·호주식 호칭. roommate, classmate처럼 합성어로도 많이 쓰여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "medium",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "중간의",
+  "meaning_en": "In the middle between small and large.",
+  "examples": [
+   {
+    "en": "I'll have a <b>medium</b> latte, please.",
+    "ko": "라테 미디엄 사이즈로 주세요."
+   }
+  ],
+  "note": "스테이크 굽기도 rare-medium-well done. 명사 medium은 '매체; 영매'."
+ },
+ {
+  "level": "beginner",
+  "expression": "melt",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "녹다, 녹이다",
+  "meaning_en": "To change from solid to liquid because of heat.",
+  "examples": [
+   {
+    "en": "Eat your ice cream before it <b>melts</b>.",
+    "ko": "아이스크림 녹기 전에 먹어."
+   }
+  ],
+  "note": "My heart melted는 '마음이 사르르 녹았다'. meltdown은 '(감정) 폭발, 붕괴'."
+ },
+ {
+  "level": "beginner",
+  "expression": "midnight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자정, 밤 12시",
+  "meaning_en": "Twelve o'clock at night.",
+  "examples": [
+   {
+    "en": "The store's open until <b>midnight</b>.",
+    "ko": "그 가게 밤 12시까지 열어."
+   }
+  ],
+  "note": "midnight snack(야식)이 자주 쓰이는 짝. burn the midnight oil은 '밤늦게까지 일하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "mint",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "박하; 민트 사탕",
+  "meaning_en": "A plant with a fresh taste, or a candy with that taste.",
+  "examples": [
+   {
+    "en": "Want a <b>mint</b>? I've got some in my bag.",
+    "ko": "민트 사탕 줄까? 가방에 있어."
+   }
+  ],
+  "note": "in mint condition은 '새것 같은 상태'. 중고 거래에서 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "miracle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기적",
+  "meaning_en": "A very surprising and lucky event.",
+  "examples": [
+   {
+    "en": "It's a <b>miracle</b> nobody got hurt.",
+    "ko": "아무도 안 다친 게 기적이야."
+   }
+  ],
+  "note": "형용사 miraculous. 과장해서 \"It's a miracle! You're on time!\"처럼 놀리기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "moist",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "촉촉한",
+  "meaning_en": "Slightly wet, often in a good way.",
+  "examples": [
+   {
+    "en": "This chocolate cake is so <b>moist</b>.",
+    "ko": "이 초콜릿 케이크 진짜 촉촉해."
+   }
+  ],
+  "note": "원어민 중 이 단어 소리를 싫어하는 사람이 많다는 게 유명한 농담거리예요. 피부엔 moisturizer(보습제)."
+ },
+ {
+  "level": "beginner",
+  "expression": "mostly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "대부분, 주로",
+  "meaning_en": "Almost all; mainly.",
+  "examples": [
+   {
+    "en": "The audience was <b>mostly</b> teenagers.",
+    "ko": "관객은 대부분 10대였어."
+   }
+  ],
+  "note": "almost와 헷갈리기 쉬워요. almost는 '거의', mostly는 '대부분'."
+ },
+ {
+  "level": "beginner",
+  "expression": "movement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "움직임; (사회) 운동",
+  "meaning_en": "A change in position; or a group of people working for a cause.",
+  "examples": [
+   {
+    "en": "She's part of the climate <b>movement</b>.",
+    "ko": "그녀는 기후 운동에 참여하고 있어."
+   }
+  ],
+  "note": "운동(exercise)과 달리 movement는 사회·정치적 '운동'이나 몸의 '움직임'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mute",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "음소거하다",
+  "meaning_en": "To turn off the sound of something.",
+  "examples": [
+   {
+    "en": "You're on <b>mute</b>! We can't hear you.",
+    "ko": "음소거 돼 있어! 안 들려."
+   }
+  ],
+  "note": "화상 회의 필수 단어. unmute(음소거 해제). 형용사로 '말 없는'도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lane",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "차선; 좁은 길",
+  "meaning_en": "A part of a road for one line of cars; or a narrow road.",
+  "examples": [
+   {
+    "en": "Get in the left <b>lane</b> — our exit is coming up.",
+    "ko": "왼쪽 차선으로 들어가, 곧 나가야 해."
+   }
+  ],
+  "note": "stay in your lane은 '네 일이나 신경 써, 주제넘게 굴지 마'라는 관용 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "lawn",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잔디밭",
+  "meaning_en": "An area of short grass near a house.",
+  "examples": [
+   {
+    "en": "Can you mow the <b>lawn</b> this weekend?",
+    "ko": "이번 주말에 잔디 좀 깎아 줄래?"
+   }
+  ],
+  "note": "mow the lawn(잔디를 깎다)이 단골 짝. Get off my lawn!은 '참견 마라'는 꼰대 농담."
+ },
+ {
+  "level": "beginner",
+  "expression": "layer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "층, 겹",
+  "meaning_en": "A level or sheet of something covering a surface or between others.",
+  "examples": [
+   {
+    "en": "Wear <b>layers</b> — it gets cold at night.",
+    "ko": "여러 겹 껴입어. 밤엔 추워져."
+   }
+  ],
+  "note": "동사로 '겹쳐 입다/쌓다'. layered haircut은 '층 낸 머리'."
+ },
+ {
+  "level": "beginner",
+  "expression": "leather",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가죽",
+  "meaning_en": "Animal skin prepared to make shoes, bags, etc.",
+  "examples": [
+   {
+    "en": "I'm saving up for a <b>leather</b> jacket.",
+    "ko": "가죽 재킷 사려고 돈 모으는 중이야."
+   }
+  ],
+  "note": "fake leather, vegan leather(인조 가죽)도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "license",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "면허(증), 허가",
+  "meaning_en": "An official document that allows you to do something.",
+  "examples": [
+   {
+    "en": "I just got my driver's <b>license</b>!",
+    "ko": "나 운전면허 땄어!"
+   }
+  ],
+  "note": "영국 철자는 명사 licence. 동사 license는 '허가하다'."
+ }
+]

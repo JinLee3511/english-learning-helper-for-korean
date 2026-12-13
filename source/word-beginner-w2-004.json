@@ -1,0 +1,760 @@
+[
+ {
+  "level": "beginner",
+  "expression": "cruel",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "잔인한, 모진",
+  "meaning_en": "Causing pain or suffering on purpose, or not caring about it.",
+  "examples": [
+   {
+    "en": "Don't be so <b>cruel</b>. He's trying his best.",
+    "ko": "너무 모질게 굴지 마. 걔도 최선을 다하고 있잖아."
+   }
+  ],
+  "note": "명사 cruelty(잔인함). life can be cruel(인생은 가혹할 때가 있다)처럼 상황에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crumb",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(빵·과자) 부스러기",
+  "meaning_en": "A very small piece of bread, cake, or cookie.",
+  "examples": [
+   {
+    "en": "There are <b>crumbs</b> all over the couch.",
+    "ko": "소파에 과자 부스러기가 잔뜩 있어."
+   }
+  ],
+  "note": "비유로 crumbs of information(정보 쪼가리)처럼 '아주 적은 양'을 뜻하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crunchy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아삭아삭한, 바삭한",
+  "meaning_en": "Making a loud noise when you bite it; firm and crisp.",
+  "examples": [
+   {
+    "en": "I love <b>crunchy</b> peanut butter.",
+    "ko": "난 땅콩 알갱이 씹히는 땅콩버터가 좋아."
+   }
+  ],
+  "note": "crunchy peanut butter는 알갱이가 있는 것, smooth/creamy는 부드러운 것. 동사 crunch는 '와작와작 씹다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "confess",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "고백하다, 자백하다",
+  "meaning_en": "To admit something you did wrong or something you were hiding.",
+  "examples": [
+   {
+    "en": "I have to <b>confess</b>, I didn't read the book.",
+    "ko": "고백하자면, 나 그 책 안 읽었어."
+   }
+  ],
+  "note": "한국어 '고백(사랑 고백)'은 보통 tell someone how you feel이 자연스러워요. confess는 잘못이나 비밀을 털어놓는 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "cuddle",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "껴안다, 꼭 안고 있다",
+  "meaning_en": "To hold someone closely and lovingly.",
+  "examples": [
+   {
+    "en": "The kids love to <b>cuddle</b> with the puppy.",
+    "ko": "애들이 강아지를 꼭 껴안고 있는 걸 좋아해."
+   }
+  ],
+  "note": "hug는 잠깐 안는 것, cuddle은 오래 포근하게 안고 있는 것. 형용사 cuddly는 '안고 싶은, 포근한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cue",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신호, 단서",
+  "meaning_en": "A signal for someone to do something.",
+  "examples": [
+   {
+    "en": "That's my <b>cue</b> to leave.",
+    "ko": "이제 난 가 볼 때가 됐네."
+   }
+  ],
+  "note": "원래 연극의 '큐 사인'. right on cue는 '때마침, 딱 맞춰'. take a cue from은 '~을 본보기로 삼다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cuisine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "요리(법), (특정 나라의) 음식",
+  "meaning_en": "A style of cooking, especially from a particular country.",
+  "examples": [
+   {
+    "en": "Korean <b>cuisine</b> is getting really popular here.",
+    "ko": "여기서 한국 음식이 정말 인기를 끌고 있어."
+   }
+  ],
+  "note": "발음은 '퀴진'. 메뉴판이나 맛집 소개에서 food보다 격식 있게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "culture",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문화; (조직의) 분위기",
+  "meaning_en": "The customs, arts, and ideas of a group of people.",
+  "examples": [
+   {
+    "en": "The company <b>culture</b> here is very relaxed.",
+    "ko": "여기 회사 분위기는 아주 자유로워."
+   }
+  ],
+  "note": "company/work culture는 '조직 문화'. culture shock(문화 충격)도 그대로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cure",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "치료법, 해결책",
+  "meaning_en": "Medicine or treatment that makes an illness go away.",
+  "examples": [
+   {
+    "en": "Is there a <b>cure</b> for a hangover?",
+    "ko": "숙취 없애는 방법 있어?"
+   }
+  ],
+  "note": "동사로 '치료하다'. treat는 치료 행위, cure는 '완치'의 뉘앙스예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "curious",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "궁금한, 호기심 많은; 이상한",
+  "meaning_en": "Wanting to know about something; also strange.",
+  "examples": [
+   {
+    "en": "Just <b>curious</b>, how old are you?",
+    "ko": "그냥 궁금해서 그런데, 몇 살이야?"
+   }
+  ],
+  "note": "Just curious는 질문이 무례하게 들리지 않게 덧붙이는 말이에요. 명사 curiosity(호기심)."
+ },
+ {
+  "level": "beginner",
+  "expression": "curly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "곱슬곱슬한",
+  "meaning_en": "Having curls; not straight.",
+  "examples": [
+   {
+    "en": "She has long, <b>curly</b> hair.",
+    "ko": "그녀는 긴 곱슬머리야."
+   }
+  ],
+  "note": "반대는 straight. wavy는 '살짝 웨이브가 있는'."
+ },
+ {
+  "level": "beginner",
+  "expression": "currency",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "통화, 화폐",
+  "meaning_en": "The type of money used in a country.",
+  "examples": [
+   {
+    "en": "You'll need to exchange some <b>currency</b> at the airport.",
+    "ko": "공항에서 환전 좀 해야 할 거야."
+   }
+  ],
+  "note": "foreign currency(외화), cryptocurrency(암호화폐)."
+ },
+ {
+  "level": "beginner",
+  "expression": "current",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "현재의, 지금의",
+  "meaning_en": "Happening or existing now.",
+  "examples": [
+   {
+    "en": "What's your <b>current</b> address?",
+    "ko": "현재 주소가 어떻게 되세요?"
+   }
+  ],
+  "note": "부사 currently(현재). 명사 current는 '물살, 전류'. current events는 '시사'."
+ },
+ {
+  "level": "beginner",
+  "expression": "curtain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "커튼; (무대의) 막",
+  "meaning_en": "A piece of cloth hung to cover a window or stage.",
+  "examples": [
+   {
+    "en": "Could you close the <b>curtains</b>? The sun's in my eyes.",
+    "ko": "커튼 좀 쳐 줄래? 해가 눈부셔."
+   }
+  ],
+  "note": "curtain call(커튼콜), It's curtains for him(그는 이제 끝장이다)이라는 구어도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "curve",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "곡선, 커브",
+  "meaning_en": "A line or shape that bends smoothly.",
+  "examples": [
+   {
+    "en": "Slow down. There's a sharp <b>curve</b> ahead.",
+    "ko": "속도 줄여. 앞에 급커브 있어."
+   }
+  ],
+  "note": "learning curve는 '익숙해지는 데 걸리는 과정'(a steep learning curve = 배울 게 많다). throw someone a curve는 '허를 찌르다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cushion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쿠션, 방석; 완충 장치",
+  "meaning_en": "A soft pillow for a chair or sofa; also something that protects against problems.",
+  "examples": [
+   {
+    "en": "Having some savings gives you a <b>cushion</b>.",
+    "ko": "저축이 좀 있으면 여유가 생겨."
+   }
+  ],
+  "note": "동사 cushion the blow는 '충격을 완화하다'. 의자 '방석'도 cushion이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "custom",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관습, 풍습",
+  "meaning_en": "A traditional way of doing something.",
+  "examples": [
+   {
+    "en": "It's a local <b>custom</b> to take your shoes off inside.",
+    "ko": "실내에서 신발 벗는 게 이 지역 관습이야."
+   }
+  ],
+  "note": "customs는 '세관'. custom-made는 '맞춤 제작한'이라는 형용사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "customer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손님, 고객",
+  "meaning_en": "A person who buys things from a store or business.",
+  "examples": [
+   {
+    "en": "The <b>customer</b> is always right.",
+    "ko": "손님은 왕이다."
+   }
+  ],
+  "note": "customer service(고객 서비스). 전문 서비스의 고객은 client라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cute",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "귀여운; (미국) 매력적인",
+  "meaning_en": "Pretty and charming; in American English, also attractive.",
+  "examples": [
+   {
+    "en": "That guy at the coffee shop is kind of <b>cute</b>.",
+    "ko": "커피숍 그 남자 좀 괜찮더라."
+   }
+  ],
+  "note": "미국에서 성인에게 cute는 '매력 있다, 잘생겼다'는 뜻도 돼요. 비꼬아서 Very cute는 '참 잘했네'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cycle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주기, 순환; 자전거",
+  "meaning_en": "A series of events that repeat; also a bicycle.",
+  "examples": [
+   {
+    "en": "It's hard to break the <b>cycle</b> of stress and bad sleep.",
+    "ko": "스트레스랑 불면의 악순환을 끊기가 어려워."
+   }
+  ],
+  "note": "vicious cycle(악순환), news cycle(뉴스 주기). 동사 cycle은 '자전거를 타다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cunning",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "교활한, 꾀가 많은",
+  "meaning_en": "Clever at tricking people to get what you want.",
+  "examples": [
+   {
+    "en": "The villain had a <b>cunning</b> plan.",
+    "ko": "악당에게는 교활한 계획이 있었어."
+   }
+  ],
+  "note": "시험 '커닝'은 영어로 cheating이에요. cunning은 '교활한'이라 시험 얘기에 쓰면 오해를 사요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cider",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사과 주스, 사과술",
+  "meaning_en": "A drink made from apples; in the US often non-alcoholic, in the UK alcoholic.",
+  "examples": [
+   {
+    "en": "We drank hot apple <b>cider</b> at the fall festival.",
+    "ko": "가을 축제에서 따뜻한 사과 음료를 마셨어."
+   }
+  ],
+  "note": "한국의 '사이다(탄산음료)'는 영어로 Sprite나 lemon-lime soda예요. 외국에서 cider를 시키면 사과 음료나 술이 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cab",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "택시",
+  "meaning_en": "A taxi.",
+  "examples": [
+   {
+    "en": "Let's just grab a <b>cab</b>. It's too far to walk.",
+    "ko": "그냥 택시 잡자. 걷기엔 너무 멀어."
+   }
+  ],
+  "note": "grab/get/take a cab. 미국 구어에서 taxi보다 자주 들려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cable",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "케이블, 전선; 유선 방송",
+  "meaning_en": "A thick wire; also cable television.",
+  "examples": [
+   {
+    "en": "Do you have a USB <b>cable</b> I can borrow?",
+    "ko": "USB 케이블 빌릴 수 있어?"
+   }
+  ],
+  "note": "cable은 '케이블 TV'를 줄여 말하기도 해요(We don't have cable)."
+ },
+ {
+  "level": "beginner",
+  "expression": "cage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(동물) 우리, 새장",
+  "meaning_en": "A box made of bars for keeping animals.",
+  "examples": [
+   {
+    "en": "The bird escaped from its <b>cage</b>.",
+    "ko": "새가 새장에서 탈출했어."
+   }
+  ],
+  "note": "rattle someone's cage는 '~을 일부러 자극하다, 화나게 하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "calculate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "계산하다; 추정하다",
+  "meaning_en": "To find an amount using numbers; to judge or estimate.",
+  "examples": [
+   {
+    "en": "Let me <b>calculate</b> how much each of us owes.",
+    "ko": "각자 얼마씩 내야 하는지 계산해 볼게."
+   }
+  ],
+  "note": "형용사 calculated는 '계산된, 의도적인'(a calculated risk), calculating은 '계산적인, 타산적인'(사람에게 부정적)."
+ },
+ {
+  "level": "beginner",
+  "expression": "campaign",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "캠페인, (선거) 운동; 군사 작전",
+  "meaning_en": "A planned series of actions to achieve a goal, especially in politics or advertising.",
+  "examples": [
+   {
+    "en": "The senator launched her <b>campaign</b> last month.",
+    "ko": "그 상원의원은 지난달 선거 운동을 시작했어."
+   }
+  ],
+  "note": "동사로 campaign for(~을 위해 운동하다). 발음은 '캠페인', g는 묵음."
+ },
+ {
+  "level": "beginner",
+  "expression": "capital",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수도; 자본; 대문자",
+  "meaning_en": "The city where a country's government is; also money for investment.",
+  "examples": [
+   {
+    "en": "What's the <b>capital</b> of Australia?",
+    "ko": "호주 수도가 어디야?"
+   }
+  ],
+  "note": "capital letter(대문자), capital punishment(사형). 비즈니스에서는 '자본금'."
+ },
+ {
+  "level": "beginner",
+  "expression": "capture",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "포착하다, (사진에) 담다; 붙잡다",
+  "meaning_en": "To catch someone; to show something accurately in a photo or words.",
+  "examples": [
+   {
+    "en": "This photo really <b>captures</b> her personality.",
+    "ko": "이 사진은 그녀의 성격을 정말 잘 담아냈어."
+   }
+  ],
+  "note": "'화면 캡처'는 screenshot이 일반적이에요. capture the moment는 '순간을 담다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "care",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "신경 쓰다, 상관하다",
+  "meaning_en": "To feel that something is important; to be worried about it.",
+  "examples": [
+   {
+    "en": "I don't <b>care</b> what people think.",
+    "ko": "남들이 어떻게 생각하든 상관없어."
+   }
+  ],
+  "note": "Who cares?(누가 신경이나 써?), I couldn't care less(전혀 관심 없어). take care of는 '돌보다, 처리하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "case",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경우; 사건; 케이스",
+  "meaning_en": "A particular situation; a legal or police matter; also a container.",
+  "examples": [
+   {
+    "en": "Take an umbrella just in <b>case</b>.",
+    "ko": "혹시 모르니까 우산 챙겨."
+   }
+  ],
+  "note": "just in case(혹시 모르니까), in that case(그렇다면). 형사의 '사건'도 case."
+ },
+ {
+  "level": "beginner",
+  "expression": "cast",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "깁스; 출연진",
+  "meaning_en": "A hard cover that protects a broken bone; also the actors in a show.",
+  "examples": [
+   {
+    "en": "He's got his arm in a <b>cast</b>.",
+    "ko": "그 사람 팔에 깁스했어."
+   }
+  ],
+  "note": "'깁스'는 독일어에서 온 말이라 영어로는 cast예요. 동사 cast는 '배역을 정하다, 던지다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cavity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "충치; 구멍",
+  "meaning_en": "A hole in a tooth caused by decay.",
+  "examples": [
+   {
+    "en": "The dentist said I have two <b>cavities</b>.",
+    "ko": "치과에서 충치가 두 개 있대."
+   }
+  ],
+  "note": "'충치'를 일상에서는 cavity라고 해요. tooth decay는 좀 더 의학적인 말."
+ },
+ {
+  "level": "beginner",
+  "expression": "ceiling",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "천장; 상한선",
+  "meaning_en": "The top inside surface of a room; also an upper limit.",
+  "examples": [
+   {
+    "en": "The apartment has really high <b>ceilings</b>.",
+    "ko": "그 아파트는 천장이 정말 높아."
+   }
+  ],
+  "note": "glass ceiling은 '유리 천장(보이지 않는 승진 장벽)'. hit the ceiling은 '격노하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cereal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시리얼; 곡물",
+  "meaning_en": "Breakfast food made from grain, eaten with milk.",
+  "examples": [
+   {
+    "en": "I just had a bowl of <b>cereal</b> for dinner.",
+    "ko": "저녁으로 그냥 시리얼 한 그릇 먹었어."
+   }
+  ],
+  "note": "발음이 같은 serial(연속된)과 헷갈리지 마세요. serial killer는 '연쇄 살인범'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cheek",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "볼, 뺨; 뻔뻔함",
+  "meaning_en": "The soft side of the face below the eye; also rude confidence.",
+  "examples": [
+   {
+    "en": "She kissed him on the <b>cheek</b>.",
+    "ko": "그녀는 그의 볼에 뽀뽀했어."
+   }
+  ],
+  "note": "영국 구어에서 What a cheek!는 '뻔뻔하기도 하지!'. tongue in cheek은 '농담조의'."
+ },
+ {
+  "level": "beginner",
+  "expression": "childish",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "유치한, 어린애 같은",
+  "meaning_en": "Behaving in a silly way, like a child (negative).",
+  "examples": [
+   {
+    "en": "Stop being so <b>childish</b>.",
+    "ko": "그만 유치하게 굴어."
+   }
+  ],
+  "note": "childlike는 '아이 같은 순수한'이라는 긍정적인 뜻이에요. 둘을 구분해서 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "choir",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "합창단, 성가대",
+  "meaning_en": "A group of people who sing together.",
+  "examples": [
+   {
+    "en": "She sings in the church <b>choir</b>.",
+    "ko": "그녀는 교회 성가대에서 노래해."
+   }
+  ],
+  "note": "철자와 달리 발음은 '콰이어'. preaching to the choir는 '이미 동의하는 사람에게 설교하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "close",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "가까운; 친한; 아슬아슬한",
+  "meaning_en": "Near; having a strong relationship; almost happening.",
+  "examples": [
+   {
+    "en": "We're really <b>close</b>. We tell each other everything.",
+    "ko": "우리 진짜 친해. 서로 다 얘기해."
+   },
+   {
+    "en": "That was <b>close</b>! We almost missed the train.",
+    "ko": "큰일 날 뻔했다! 기차 놓칠 뻔했어."
+   }
+  ],
+  "note": "형용사일 때 발음은 '클로우스'(s), 동사 '닫다'는 '클로우즈'(z). a close call은 '구사일생'."
+ },
+ {
+  "level": "beginner",
+  "expression": "clothing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의류, 옷",
+  "meaning_en": "Clothes in general.",
+  "examples": [
+   {
+    "en": "The store sells women's <b>clothing</b> and shoes.",
+    "ko": "그 가게는 여성 의류랑 신발을 팔아."
+   }
+  ],
+  "note": "clothing은 셀 수 없는 명사라 a clothing으로 쓰지 않아요. 옷 한 벌은 a piece of clothing."
+ },
+ {
+  "level": "beginner",
+  "expression": "club",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "클럽, 동아리; 나이트클럽",
+  "meaning_en": "A group of people who meet for an activity; also a place for dancing.",
+  "examples": [
+   {
+    "en": "I joined a book <b>club</b> to meet new people.",
+    "ko": "새로운 사람 만나려고 독서 모임에 들어갔어."
+   }
+  ],
+  "note": "학교 '동아리'도 club. Join the club!은 '나도 그래, 너만 그런 거 아냐'라는 위로·농담이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "code",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "암호, 코드; 규정",
+  "meaning_en": "A system of signals or secret words; also rules or computer instructions.",
+  "examples": [
+   {
+    "en": "What's the <b>code</b> for the front door?",
+    "ko": "현관 비밀번호가 뭐야?"
+   }
+  ],
+  "note": "dress code(복장 규정), zip code(우편번호), door code(현관 비번). 프로그래밍 코드도 같은 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "collar",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(옷의) 깃, 칼라; (개) 목걸이",
+  "meaning_en": "The part of a shirt around the neck; also a band around a pet's neck.",
+  "examples": [
+   {
+    "en": "There's a stain on your <b>collar</b>.",
+    "ko": "너 옷깃에 얼룩 묻었어."
+   }
+  ],
+  "note": "white-collar(사무직), blue-collar(육체 노동직). 개 목걸이도 collar예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "college",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대학",
+  "meaning_en": "A university or a school for education after high school.",
+  "examples": [
+   {
+    "en": "Where did you go to <b>college</b>?",
+    "ko": "대학 어디 나왔어?"
+   }
+  ],
+  "note": "미국에서는 대학 전반을 college라고 많이 해요. go to college(대학에 다니다)에는 the를 안 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "comb",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "빗",
+  "meaning_en": "A flat tool with teeth for making hair neat.",
+  "examples": [
+   {
+    "en": "Do you have a <b>comb</b> I can borrow?",
+    "ko": "빗 좀 빌릴 수 있어?"
+   }
+  ],
+  "note": "b는 묵음이라 '코움'. 동사 comb through는 '샅샅이 뒤지다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "comedy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "코미디, 희극",
+  "meaning_en": "Funny entertainment that makes people laugh.",
+  "examples": [
+   {
+    "en": "I'm in the mood for a romantic <b>comedy</b>.",
+    "ko": "로맨틱 코미디가 보고 싶은 기분이야."
+   }
+  ],
+  "note": "rom-com(로맨틱 코미디), stand-up comedy(스탠드업 코미디). 코미디언은 comedian."
+ },
+ {
+  "level": "beginner",
+  "expression": "community",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지역 사회, 공동체",
+  "meaning_en": "The people who live in one area or share interests.",
+  "examples": [
+   {
+    "en": "Everyone in the <b>community</b> helped rebuild the school.",
+    "ko": "지역 주민 모두가 학교 재건을 도왔어."
+   }
+  ],
+  "note": "community center(주민 센터), online community(온라인 커뮤니티)."
+ },
+ {
+  "level": "beginner",
+  "expression": "company",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "함께 있음, 동행; 손님; 회사",
+  "meaning_en": "Being with someone; guests; also a business.",
+  "examples": [
+   {
+    "en": "I enjoy your <b>company</b>.",
+    "ko": "너랑 같이 있으면 즐거워."
+   },
+   {
+    "en": "We're having <b>company</b> tonight.",
+    "ko": "오늘 밤에 손님이 와."
+   }
+  ],
+  "note": "'회사'만 알기 쉬운데 keep someone company(곁에 있어 주다), have company(손님이 오다)가 아주 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "concentrate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "집중하다",
+  "meaning_en": "To give all your attention to something.",
+  "examples": [
+   {
+    "en": "I can't <b>concentrate</b> with all this noise.",
+    "ko": "이렇게 시끄러우면 집중을 못 하겠어."
+   }
+  ],
+  "note": "concentrate on(~에 집중하다). 명사로 juice concentrate는 '농축 주스'."
+ },
+ {
+  "level": "beginner",
+  "expression": "conference",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회의, 학회, 콘퍼런스",
+  "meaning_en": "A large formal meeting, often lasting several days.",
+  "examples": [
+   {
+    "en": "She's at a <b>conference</b> in Chicago all week.",
+    "ko": "그녀는 이번 주 내내 시카고에서 열리는 콘퍼런스에 가 있어."
+   }
+  ],
+  "note": "conference call(전화 회의), press conference(기자 회견), conference room(회의실)."
+ }
+]

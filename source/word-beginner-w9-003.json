@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "vacant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비어 있는, (표정이) 멍한",
+  "meaning_en": "Empty or not being used.",
+  "examples": [
+   {
+    "en": "Is this seat <b>vacant</b>?",
+    "ko": "이 자리 비었어요?"
+   }
+  ],
+  "note": "화장실 문의 VACANT는 '비어 있음'. a vacant look은 '멍한 표정'."
+ },
+ {
+  "level": "beginner",
+  "expression": "vacuum",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "청소기로 청소하다",
+  "meaning_en": "To clean with a vacuum cleaner.",
+  "examples": [
+   {
+    "en": "I need to <b>vacuum</b> the living room before the guests arrive.",
+    "ko": "손님 오기 전에 거실 청소기 돌려야 해."
+   }
+  ],
+  "note": "명사로는 '진공, 청소기'. in a vacuum은 '고립된 상태로, 맥락 없이'."
+ },
+ {
+  "level": "beginner",
+  "expression": "vague",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "모호한, 애매한",
+  "meaning_en": "Not clear or detailed.",
+  "examples": [
+   {
+    "en": "He was really <b>vague</b> about where he'd been.",
+    "ko": "그는 어디 있었는지 엄청 애매하게 말했어."
+   }
+  ],
+  "note": "I have a vague memory는 '어렴풋이 기억나'. 발음 '베이그'."
+ },
+ {
+  "level": "beginner",
+  "expression": "valid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "유효한, 타당한",
+  "meaning_en": "Legally acceptable, or reasonable and logical.",
+  "examples": [
+   {
+    "en": "That's a <b>valid</b> point.",
+    "ko": "일리 있는 말이야."
+   }
+  ],
+  "note": "여권·티켓이 '유효한', 의견이 '타당한' 둘 다 자주 써요. 반대 invalid."
+ },
+ {
+  "level": "beginner",
+  "expression": "valuable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "소중한, 값진",
+  "meaning_en": "Worth a lot of money or very useful.",
+  "examples": [
+   {
+    "en": "Thanks for your time. I know it's <b>valuable</b>.",
+    "ko": "시간 내 줘서 고마워. 바쁜 거 알아."
+   }
+  ],
+  "note": "valuables(복수 명사)는 '귀중품'. invaluable은 '매우 귀중한'(반대 아님!)."
+ },
+ {
+  "level": "beginner",
+  "expression": "value",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "소중히 여기다",
+  "meaning_en": "To think something is important.",
+  "examples": [
+   {
+    "en": "I really <b>value</b> your opinion.",
+    "ko": "네 의견을 정말 소중하게 생각해."
+   }
+  ],
+  "note": "명사로 '가치'. value for money는 '가성비'."
+ },
+ {
+  "level": "beginner",
+  "expression": "vary",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(서로) 다르다, 달라지다",
+  "meaning_en": "To be different in different situations.",
+  "examples": [
+   {
+    "en": "Prices <b>vary</b> depending on the season.",
+    "ko": "가격은 시즌에 따라 달라요."
+   }
+  ],
+  "note": "It varies는 '그때그때 달라'. variety(다양성), various(다양한)와 같은 뿌리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "vegan",
+  "type": "단어 · 명사",
+  "context": "일상 · 음식",
+  "meaning_ko": "비건, 완전 채식주의자",
+  "meaning_en": "Someone who eats no animal products at all.",
+  "examples": [
+   {
+    "en": "My roommate is <b>vegan</b>, so we cook a lot of tofu.",
+    "ko": "룸메이트가 비건이라 두부 요리를 많이 해."
+   }
+  ],
+  "note": "vegetarian은 고기·생선만 안 먹고 유제품·계란은 먹기도 해요. 형용사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "vehicle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "차량, 탈것",
+  "meaning_en": "A car, bus, truck or other machine for transport.",
+  "examples": [
+   {
+    "en": "Please stay inside your <b>vehicle</b>.",
+    "ko": "차량 안에 계속 계셔 주세요."
+   }
+  ],
+  "note": "발음 '비어클'(h는 거의 안 들려요). 안내 방송·뉴스에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "venue",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(행사) 장소",
+  "meaning_en": "The place where an event happens.",
+  "examples": [
+   {
+    "en": "We still haven't found a <b>venue</b> for the wedding.",
+    "ko": "아직 결혼식 장소를 못 구했어."
+   }
+  ],
+  "note": "공연·결혼식·회의 장소에 써요. place보다 행사용 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "version",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "버전, (같은 것의 다른) 판",
+  "meaning_en": "A form of something slightly different from others.",
+  "examples": [
+   {
+    "en": "I like the original <b>version</b> better.",
+    "ko": "난 원곡이 더 좋아."
+   }
+  ],
+  "note": "His version of the story는 '그 사람 쪽 이야기'."
+ },
+ {
+  "level": "beginner",
+  "expression": "versus",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "~대, ~와 비교하여",
+  "meaning_en": "Against; compared to.",
+  "examples": [
+   {
+    "en": "It's Korea <b>versus</b> Japan tonight.",
+    "ko": "오늘 밤에 한국 대 일본 경기야."
+   }
+  ],
+  "note": "사실 전치사예요. 줄여서 vs. 비교할 때도 써요(cost versus quality)."
+ },
+ {
+  "level": "beginner",
+  "expression": "via",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "~을 통해, ~을 거쳐",
+  "meaning_en": "By way of; using.",
+  "examples": [
+   {
+    "en": "I'll send it to you <b>via</b> email.",
+    "ko": "이메일로 보내 줄게."
+   }
+  ],
+  "note": "전치사로 쓰여요. 경유지(via Tokyo)와 수단(via text) 둘 다 됩니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "villain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "악당, 악역",
+  "meaning_en": "The bad character in a story.",
+  "examples": [
+   {
+    "en": "The <b>villain</b> was more interesting than the hero.",
+    "ko": "주인공보다 악당이 더 매력 있었어."
+   }
+  ],
+  "note": "villain era는 '착한 척 그만하고 내 멋대로 사는 시기'라는 요즘 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "vintage",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "빈티지의, 옛날 감성의",
+  "meaning_en": "Old but high quality and fashionable.",
+  "examples": [
+   {
+    "en": "She found a <b>vintage</b> leather jacket at the flea market.",
+    "ko": "그녀가 벼룩시장에서 빈티지 가죽 재킷을 찾았어."
+   }
+  ],
+  "note": "와인의 '빈티지(생산 연도)'에서 온 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "visible",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "눈에 보이는, 뚜렷한",
+  "meaning_en": "Able to be seen.",
+  "examples": [
+   {
+    "en": "The stain is barely <b>visible</b>.",
+    "ko": "얼룩이 거의 안 보여."
+   }
+  ],
+  "note": "반대 invisible. visibility는 '가시성, 시야'."
+ },
+ {
+  "level": "beginner",
+  "expression": "vital",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "필수적인, 매우 중요한",
+  "meaning_en": "Extremely important or necessary.",
+  "examples": [
+   {
+    "en": "It's <b>vital</b> that you take this medicine every day.",
+    "ko": "이 약은 매일 꼭 드셔야 해요."
+   }
+  ],
+  "note": "important보다 강해요. vital signs는 '활력 징후'."
+ },
+ {
+  "level": "beginner",
+  "expression": "vivid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "생생한, 선명한",
+  "meaning_en": "Very clear, bright or detailed.",
+  "examples": [
+   {
+    "en": "I had a really <b>vivid</b> dream last night.",
+    "ko": "어젯밤에 엄청 생생한 꿈을 꿨어."
+   }
+  ],
+  "note": "기억·꿈·색깔에 잘 어울려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "volume",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음량, 볼륨; 양",
+  "meaning_en": "How loud a sound is; also an amount.",
+  "examples": [
+   {
+    "en": "Can you turn the <b>volume</b> down a bit?",
+    "ko": "볼륨 좀 줄여 줄래?"
+   }
+  ],
+  "note": "책의 '권'(Volume 2)이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "volunteer",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "자원하다, 자원봉사하다",
+  "meaning_en": "To offer to do something without being forced or paid.",
+  "examples": [
+   {
+    "en": "I <b>volunteer</b> at an animal shelter on weekends.",
+    "ko": "주말마다 유기동물 보호소에서 봉사해."
+   }
+  ],
+  "note": "명사 '자원봉사자'. 회의에서 Any volunteers?는 '하실 분?'."
+ },
+ {
+  "level": "beginner",
+  "expression": "vote",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "투표하다",
+  "meaning_en": "To choose officially in an election.",
+  "examples": [
+   {
+    "en": "Did you <b>vote</b> yet?",
+    "ko": "투표했어?"
+   }
+  ],
+  "note": "명사로도 써요. vote for/against(찬성/반대 투표하다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "vlog",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "브이로그, 영상 일기",
+  "meaning_en": "A video blog.",
+  "examples": [
+   {
+    "en": "She posts a <b>vlog</b> every week about her life in Paris.",
+    "ko": "그녀는 매주 파리 생활 브이로그를 올려."
+   }
+  ],
+  "note": "video+blog. vlogger는 브이로거."
+ },
+ {
+  "level": "beginner",
+  "expression": "wake",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "깨다, 깨우다",
+  "meaning_en": "To stop sleeping, or to make someone stop sleeping.",
+  "examples": [
+   {
+    "en": "Don't <b>wake</b> the baby.",
+    "ko": "아기 깨우지 마."
+   }
+  ],
+  "note": "wake up이 일상적이고, wake-up call은 '모닝콜, 정신이 번쩍 드는 계기'."
+ },
+ {
+  "level": "beginner",
+  "expression": "wander",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "돌아다니다, 헤매다",
+  "meaning_en": "To walk around without a clear purpose.",
+  "examples": [
+   {
+    "en": "We spent the afternoon <b>wandering</b> around the old town.",
+    "ko": "오후 내내 구시가지를 이리저리 돌아다녔어."
+   }
+  ],
+  "note": "My mind wandered는 '딴생각했어'. wonder(궁금해하다)와 발음 구분!"
+ },
+ {
+  "level": "beginner",
+  "expression": "wardrobe",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "옷장, (가진) 옷 전체",
+  "meaning_en": "A cupboard for clothes, or all the clothes someone owns.",
+  "examples": [
+   {
+    "en": "I need to update my <b>wardrobe</b> for the new job.",
+    "ko": "새 직장 때문에 옷을 좀 새로 장만해야겠어."
+   }
+  ],
+  "note": "closet은 미국식 '붙박이 옷장'. wardrobe malfunction은 '옷 사고'."
+ },
+ {
+  "level": "beginner",
+  "expression": "warn",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "경고하다, 미리 알려 주다",
+  "meaning_en": "To tell someone about a possible danger.",
+  "examples": [
+   {
+    "en": "I <b>warned</b> you it would be crowded.",
+    "ko": "붐빌 거라고 내가 미리 말했잖아."
+   }
+  ],
+  "note": "Don't say I didn't warn you(내가 경고 안 했다고 하지 마)."
+ },
+ {
+  "level": "beginner",
+  "expression": "warranty",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "품질 보증(서)",
+  "meaning_en": "A promise to repair or replace a product.",
+  "examples": [
+   {
+    "en": "Is the laptop still under <b>warranty</b>?",
+    "ko": "노트북 아직 보증 기간이야?"
+   }
+  ],
+  "note": "under warranty(보증 기간 내). guarantee와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "waste",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "낭비하다",
+  "meaning_en": "To use something badly or more than necessary.",
+  "examples": [
+   {
+    "en": "Stop <b>wasting</b> my time.",
+    "ko": "내 시간 낭비하게 하지 마."
+   }
+  ],
+  "note": "명사 '낭비, 쓰레기'. a waste of money는 '돈 낭비'."
+ },
+ {
+  "level": "beginner",
+  "expression": "weird",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "이상한, 기묘한",
+  "meaning_en": "Strange or unusual.",
+  "examples": [
+   {
+    "en": "That's <b>weird</b>. I thought I locked the door.",
+    "ko": "이상하네. 문 잠근 줄 알았는데."
+   }
+  ],
+  "note": "strange보다 구어적이고 훨씬 자주 써요. 철자 ei 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "whine",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "징징대다, 투덜대다",
+  "meaning_en": "To complain in an annoying, childish way.",
+  "examples": [
+   {
+    "en": "Stop <b>whining</b> and finish your homework.",
+    "ko": "징징대지 말고 숙제 끝내."
+   }
+  ],
+  "note": "wine(와인)과 발음이 같아요. complain보다 유치한 느낌."
+ },
+ {
+  "level": "beginner",
+  "expression": "whisper",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "속삭이다",
+  "meaning_en": "To speak very quietly.",
+  "examples": [
+   {
+    "en": "Why are you <b>whispering</b>?",
+    "ko": "왜 속삭여?"
+   }
+  ],
+  "note": "명사로도 써요(in a whisper: 속삭이듯)."
+ },
+ {
+  "level": "beginner",
+  "expression": "whole",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "전체의, 온",
+  "meaning_en": "All of something.",
+  "examples": [
+   {
+    "en": "I spent the <b>whole</b> day in bed.",
+    "ko": "하루 종일 침대에 있었어."
+   }
+  ],
+  "note": "the whole thing(통째로), on the whole(대체로). hole(구멍)과 발음 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wild",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "야생의; 정신없는, 대박인",
+  "meaning_en": "Not tame; also exciting or crazy.",
+  "examples": [
+   {
+    "en": "That party last night was <b>wild</b>.",
+    "ko": "어젯밤 파티 진짜 난리였어."
+   }
+  ],
+  "note": "구어에서 That's wild!는 '대박, 말도 안 돼!'."
+ },
+ {
+  "level": "beginner",
+  "expression": "willing",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "기꺼이 ~하는",
+  "meaning_en": "Ready to do something if needed.",
+  "examples": [
+   {
+    "en": "Are you <b>willing</b> to work weekends?",
+    "ko": "주말 근무도 가능하세요?"
+   }
+  ],
+  "note": "be willing to ~ 형태. 면접 단골 질문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wipe",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "닦다",
+  "meaning_en": "To clean something by rubbing it with a cloth.",
+  "examples": [
+   {
+    "en": "Can you <b>wipe</b> the table, please?",
+    "ko": "식탁 좀 닦아 줄래?"
+   }
+  ],
+  "note": "wipes는 '물티슈'. wipe out은 '전멸시키다, 완전 지치다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "wise",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "현명한, 지혜로운",
+  "meaning_en": "Showing good judgment.",
+  "examples": [
+   {
+    "en": "That was a <b>wise</b> decision.",
+    "ko": "그거 현명한 결정이었어."
+   }
+  ],
+  "note": "wise guy는 '잘난 척하는 녀석'. smart보다 경험에서 나온 지혜."
+ },
+ {
+  "level": "beginner",
+  "expression": "witty",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "재치 있는",
+  "meaning_en": "Clever and funny with words.",
+  "examples": [
+   {
+    "en": "Her speech was short and <b>witty</b>.",
+    "ko": "그녀의 연설은 짧고 재치 있었어."
+   }
+  ],
+  "note": "명사 wit(재치). funny보다 '말솜씨'에 초점이 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wonder",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "궁금해하다",
+  "meaning_en": "To want to know something.",
+  "examples": [
+   {
+    "en": "I <b>wonder</b> if she got my message.",
+    "ko": "걔가 내 메시지 받았는지 궁금하네."
+   }
+  ],
+  "note": "I was wondering if ~는 '혹시 ~해 주실 수 있을까요'라는 공손한 부탁 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "workout",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "운동",
+  "meaning_en": "A session of physical exercise.",
+  "examples": [
+   {
+    "en": "I do a quick <b>workout</b> every morning.",
+    "ko": "매일 아침 간단하게 운동해."
+   }
+  ],
+  "note": "동사구 work out(운동하다)의 명사형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "worth",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "~할 가치가 있는",
+  "meaning_en": "Good or useful enough to deserve something.",
+  "examples": [
+   {
+    "en": "The movie is long, but it's totally <b>worth</b> it.",
+    "ko": "영화가 길긴 한데 볼 가치는 충분해."
+   }
+  ],
+  "note": "worth it(그만한 가치가 있는)이 핵심 표현. worth -ing 형태도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wow",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "와, 우와",
+  "meaning_en": "Used to show surprise or admiration.",
+  "examples": [
+   {
+    "en": "<b>Wow</b>, you look amazing!",
+    "ko": "와, 너 진짜 멋지다!"
+   }
+  ],
+  "note": "감탄뿐 아니라 어이없을 때도 써요(Wow. Just wow)."
+ },
+ {
+  "level": "beginner",
+  "expression": "wrap",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "싸다, 포장하다",
+  "meaning_en": "To cover something in paper or cloth.",
+  "examples": [
+   {
+    "en": "I still need to <b>wrap</b> the presents.",
+    "ko": "아직 선물 포장해야 해."
+   }
+  ],
+  "note": "wrap up은 '마무리하다'. 음식 '랩'도 wrap이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wreck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "엉망인 상태, 난파선; 만신창이",
+  "meaning_en": "Something badly damaged; a person in a bad state.",
+  "examples": [
+   {
+    "en": "I was a nervous <b>wreck</b> before the interview.",
+    "ko": "면접 전에 긴장해서 멘붕이었어."
+   }
+  ],
+  "note": "a nervous wreck(극도로 긴장한 사람)가 단골 표현. 동사로 '망치다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "wrinkle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주름",
+  "meaning_en": "A small line on the skin or in cloth.",
+  "examples": [
+   {
+    "en": "This shirt has a lot of <b>wrinkles</b>.",
+    "ko": "이 셔츠 엄청 구겨졌다."
+   }
+  ],
+  "note": "피부 주름과 옷 구김 모두 wrinkle. wrinkled는 '구겨진'."
+ },
+ {
+  "level": "beginner",
+  "expression": "whoa",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "워워, 잠깐, 우와",
+  "meaning_en": "Used to show surprise or to tell someone to slow down.",
+  "examples": [
+   {
+    "en": "<b>Whoa</b>, slow down! You're driving too fast.",
+    "ko": "워워, 천천히! 너무 빨리 달린다."
+   }
+  ],
+  "note": "원래 말을 멈추게 하는 소리. 놀라움에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "whoops",
+  "type": "단어 · 감탄사",
+  "context": "일상 · 대화",
+  "meaning_ko": "아이고, 어머 (실수)",
+  "meaning_en": "Used when you make a small mistake.",
+  "examples": [
+   {
+    "en": "<b>Whoops</b>! I spilled the milk.",
+    "ko": "어머! 우유 쏟았다."
+   }
+  ],
+  "note": "oops와 같은 뜻. 아주 사소한 실수에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "yawn",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "하품하다",
+  "meaning_en": "To open your mouth wide because you are tired or bored.",
+  "examples": [
+   {
+    "en": "Stop <b>yawning</b>! You're making me sleepy.",
+    "ko": "그만 하품해! 나까지 졸리잖아."
+   }
+  ],
+  "note": "명사로도 써요. 아주 지루한 것을 a yawn이라고도 합니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "yell",
+  "type": "단어 · 동사",
+  "context": "감정",
+  "meaning_ko": "소리 지르다",
+  "meaning_en": "To shout loudly.",
+  "examples": [
+   {
+    "en": "Don't <b>yell</b> at me!",
+    "ko": "나한테 소리 지르지 마!"
+   }
+  ],
+  "note": "yell at은 '~에게 소리 지르다(화내다)', yell to는 '~를 부르다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "weekday",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "평일, 주중",
+  "meaning_en": "Any day from Monday to Friday.",
+  "examples": [
+   {
+    "en": "The museum is less crowded on <b>weekdays</b>.",
+    "ko": "박물관은 평일에 덜 붐벼."
+   }
+  ],
+  "note": "on weekdays(평일에). 반대는 weekend."
+ },
+ {
+  "level": "beginner",
+  "expression": "weigh",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "무게가 ~이다, 무게를 재다",
+  "meaning_en": "To have a particular weight, or to measure weight.",
+  "examples": [
+   {
+    "en": "How much does your suitcase <b>weigh</b>?",
+    "ko": "캐리어 무게 얼마나 나가?"
+   }
+  ],
+  "note": "명사 weight. weigh the pros and cons는 '장단점을 따져 보다'."
+ }
+]

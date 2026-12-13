@@ -1,0 +1,848 @@
+[
+{
+"level": "beginner",
+"expression": "rich",
+"type": "단어 · 형용사",
+"context": "일상",
+"meaning_ko": "부유한; (음식이) 진한, 느끼한; 풍부한",
+"meaning_en": "Having a lot of money; (of food) heavy and full of flavor.",
+"examples": [
+{
+"en": "This chocolate cake is too <b>rich</b> for me.",
+"ko": "이 초코 케이크 나한텐 너무 진하고 느끼해."
+},
+{
+"en": "The soil here is <b>rich</b> in minerals.",
+"ko": "이 지역 흙은 미네랄이 풍부해."
+}
+],
+"note": "음식에 쓰면 버터·크림이 많아 '진하고 묵직한' 맛입니다. That's rich!는 '어이없네, 네가 할 말은 아니지'라는 비꼬는 말이에요."
+},
+{
+"level": "beginner",
+"expression": "rid",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "없애다, 제거하다 (get rid of)",
+"meaning_en": "To remove something unwanted.",
+"examples": [
+{
+"en": "I need to get <b>rid</b> of all these old clothes.",
+"ko": "이 헌 옷들 다 처분해야겠어."
+},
+{
+"en": "I can't get <b>rid</b> of this headache.",
+"ko": "두통이 도무지 안 가셔."
+}
+],
+"note": "거의 항상 get rid of 형태로 씁니다. 물건 처분, 사람 떼어내기, 감기·습관 없애기에 두루 써요."
+},
+{
+"level": "beginner",
+"expression": "riddle",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "수수께끼",
+"meaning_en": "A puzzling question with a clever answer.",
+"examples": [
+{
+"en": "My son loves telling <b>riddles</b> at dinner.",
+"ko": "우리 아들은 저녁 먹을 때 수수께끼 내는 걸 좋아해."
+}
+],
+"note": "형용사 riddled with는 '~투성이인'이라는 전혀 다른 뜻입니다(riddled with errors 오류투성이)."
+},
+{
+"level": "beginner",
+"expression": "ridiculous",
+"type": "단어 · 형용사",
+"context": "일상 · 대화",
+"meaning_ko": "말도 안 되는, 터무니없는",
+"meaning_en": "Very silly or unreasonable.",
+"examples": [
+{
+"en": "Twenty dollars for a coffee? That's <b>ridiculous</b>!",
+"ko": "커피 한 잔에 20달러? 말도 안 돼!"
+},
+{
+"en": "You look <b>ridiculous</b> in that hat.",
+"ko": "그 모자 쓰니까 완전 웃기게 생겼어."
+}
+],
+"note": "가격·상황·사람에 두루 쓰는 회화 단골 단어입니다. 부사 ridiculously는 '어이없을 정도로'예요(ridiculously cheap)."
+},
+{
+"level": "beginner",
+"expression": "rim",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "가장자리, 테두리",
+"meaning_en": "The outer edge of something round.",
+"examples": [
+{
+"en": "She wore glasses with thick black <b>rims</b>.",
+"ko": "그녀는 두꺼운 검은 뿔테 안경을 썼어."
+}
+],
+"note": "컵·안경·바퀴의 테두리에 씁니다. 자동차 '휠'도 rims라고 해요."
+},
+{
+"level": "beginner",
+"expression": "ring",
+"type": "단어 · 동사",
+"context": "일상 · 대화",
+"meaning_ko": "(벨이) 울리다; 전화하다",
+"meaning_en": "To make a bell sound; to phone someone (UK).",
+"examples": [
+{
+"en": "Your phone's <b>ringing</b>.",
+"ko": "너 전화 울린다."
+},
+{
+"en": "Does that name <b>ring</b> a bell?",
+"ko": "그 이름 들어 본 적 있어?"
+}
+],
+"note": "ring a bell은 '들어 본 것 같다, 낯익다'라는 관용 표현입니다. 영국에서 give me a ring은 '전화해'예요."
+},
+{
+"level": "beginner",
+"expression": "ringtone",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "벨소리",
+"meaning_en": "The sound a phone makes when someone calls.",
+"examples": [
+{
+"en": "I changed my <b>ringtone</b> to my favorite song.",
+"ko": "벨소리 내가 좋아하는 노래로 바꿨어."
+}
+],
+"note": "한국어 '벨소리'를 bell sound라고 하지 않도록 주의하세요."
+},
+{
+"level": "beginner",
+"expression": "rinse",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "헹구다",
+"meaning_en": "To wash something quickly with clean water.",
+"examples": [
+{
+"en": "<b>Rinse</b> the rice a few times before cooking it.",
+"ko": "밥 하기 전에 쌀을 몇 번 헹궈."
+}
+],
+"note": "wash는 비누 등으로 씻는 것, rinse는 물로 헹궈 내는 것입니다. 구강 청결제는 mouth rinse라고도 해요."
+},
+{
+"level": "beginner",
+"expression": "rip",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "찢다, 찢어지다",
+"meaning_en": "To tear something quickly.",
+"examples": [
+{
+"en": "I <b>ripped</b> my jeans climbing over the fence.",
+"ko": "울타리 넘다가 청바지 찢어졌어."
+}
+],
+"note": "rip off는 '바가지 씌우다'(rip-off는 '바가지'), RIP는 Rest In Peace(고이 잠드소서)의 약자입니다."
+},
+{
+"level": "beginner",
+"expression": "ripe",
+"type": "단어 · 형용사",
+"context": "일상",
+"meaning_ko": "익은, 무르익은",
+"meaning_en": "Ready to eat; ready for something.",
+"examples": [
+{
+"en": "These bananas aren't <b>ripe</b> yet.",
+"ko": "이 바나나 아직 덜 익었어."
+}
+],
+"note": "과일이 익은 것은 ripe, 요리가 익은 것은 cooked/done입니다. live to a ripe old age는 '천수를 누리다'예요."
+},
+{
+"level": "beginner",
+"expression": "rise",
+"type": "단어 · 동사",
+"context": "뉴스",
+"meaning_ko": "오르다, 증가하다; 뜨다",
+"meaning_en": "To go up or increase.",
+"examples": [
+{
+"en": "Prices keep <b>rising</b> every year.",
+"ko": "물가가 해마다 계속 올라."
+},
+{
+"en": "The sun <b>rises</b> at six this time of year.",
+"ko": "요즘은 해가 6시에 떠."
+}
+],
+"note": "rise는 스스로 오르는 것이라 목적어가 없고, raise는 무언가를 올립니다. 명사로 on the rise는 '증가 추세'예요."
+},
+{
+"level": "beginner",
+"expression": "risk",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "위험, 리스크",
+"meaning_en": "The chance that something bad will happen.",
+"examples": [
+{
+"en": "I don't want to take that <b>risk</b>.",
+"ko": "그런 위험은 감수하고 싶지 않아."
+},
+{
+"en": "You're <b>risking</b> your health by skipping meals.",
+"ko": "끼니 거르다가 건강 해친다."
+}
+],
+"note": "take a risk(위험을 무릅쓰다), at risk(위험에 처한)가 기본 조합입니다. 동사 risk -ing는 '~할 위험을 무릅쓰다'예요."
+},
+{
+"level": "beginner",
+"expression": "risky",
+"type": "단어 · 형용사",
+"context": "일상",
+"meaning_ko": "위험한, 모험적인",
+"meaning_en": "Involving the chance of failure or danger.",
+"examples": [
+{
+"en": "Quitting without another job lined up is pretty <b>risky</b>.",
+"ko": "다른 일자리 없이 그만두는 건 꽤 위험해."
+}
+],
+"note": "dangerous는 몸이 다칠 수 있는 위험, risky는 실패·손해 가능성에 더 가깝습니다."
+},
+{
+"level": "beginner",
+"expression": "rival",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "경쟁자, 라이벌",
+"meaning_en": "A person or group you compete with.",
+"examples": [
+{
+"en": "The two companies have been <b>rivals</b> for decades.",
+"ko": "두 회사는 수십 년째 라이벌이야."
+}
+],
+"note": "동사로는 '~에 필적하다'(Few cities can rival Paris)입니다. 경쟁 관계는 rivalry예요."
+},
+{
+"level": "beginner",
+"expression": "roar",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "으르렁거리다, 포효하다; 크게 웃다",
+"meaning_en": "To make a loud deep sound.",
+"examples": [
+{
+"en": "The crowd <b>roared</b> when he scored.",
+"ko": "그가 골을 넣자 관중이 함성을 질렀다."
+}
+],
+"note": "사자 울음, 엔진 굉음, 관중 함성에 씁니다. roar with laughter는 '배꼽 잡고 웃다'예요."
+},
+{
+"level": "beginner",
+"expression": "roast",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "(오븐에) 굽다, 볶다; 놀리다",
+"meaning_en": "To cook in an oven; to make fun of someone in a joking way.",
+"examples": [
+{
+"en": "We <b>roasted</b> a chicken for dinner.",
+"ko": "저녁으로 닭을 오븐에 구웠어."
+},
+{
+"en": "My friends totally <b>roasted</b> me for my haircut.",
+"ko": "친구들이 내 머리 보고 엄청 놀렸어."
+}
+],
+"note": "요리에선 오븐 구이·원두 로스팅이고, 회화에선 '친한 사이에서 짓궂게 놀리다'라는 뜻으로 많이 씁니다."
+},
+{
+"level": "beginner",
+"expression": "rob",
+"type": "단어 · 동사",
+"context": "뉴스",
+"meaning_ko": "(사람·장소를) 털다, 강탈하다",
+"meaning_en": "To steal from a person or place.",
+"examples": [
+{
+"en": "Two men <b>robbed</b> a jewelry store last night.",
+"ko": "어젯밤 남자 두 명이 보석 가게를 털었다."
+}
+],
+"note": "rob 뒤엔 사람·장소가, steal 뒤엔 물건이 옵니다(rob a bank / steal money). 바가지를 쓰면 That's robbery!라고도 해요."
+},
+{
+"level": "beginner",
+"expression": "robbery",
+"type": "단어 · 명사",
+"context": "뉴스",
+"meaning_ko": "강도 (사건)",
+"meaning_en": "The crime of stealing from a person or place.",
+"examples": [
+{
+"en": "Police are investigating a bank <b>robbery</b> downtown.",
+"ko": "경찰이 시내 은행 강도 사건을 수사 중이다."
+}
+],
+"note": "강도범은 robber, 빈집털이는 burglary입니다. 터무니없는 가격엔 daylight robbery(날강도)라고도 해요."
+},
+{
+"level": "beginner",
+"expression": "rocky",
+"type": "단어 · 형용사",
+"context": "일상",
+"meaning_ko": "바위투성이의; 순탄치 않은",
+"meaning_en": "Full of rocks; difficult and uncertain.",
+"examples": [
+{
+"en": "They had a <b>rocky</b> start, but they're happy now.",
+"ko": "그 커플 처음엔 삐걱댔지만 지금은 행복해."
+}
+],
+"note": "a rocky relationship(불안한 관계)처럼 비유적으로 많이 씁니다."
+},
+{
+"level": "beginner",
+"expression": "role",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "역할; 배역",
+"meaning_en": "A part or function; a character in a film or play.",
+"examples": [
+{
+"en": "She played the main <b>role</b> in the musical.",
+"ko": "그녀가 뮤지컬에서 주인공을 맡았어."
+},
+{
+"en": "Parents play a huge <b>role</b> in a child's life.",
+"ko": "부모는 아이 인생에서 큰 역할을 해."
+}
+],
+"note": "play a role in(~에서 역할을 하다)과 role model(본보기)이 흔한 조합입니다."
+},
+{
+"level": "beginner",
+"expression": "roll",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "구르다, 굴리다; 말다",
+"meaning_en": "To move by turning over; to make into a tube shape.",
+"examples": [
+{
+"en": "The ball <b>rolled</b> under the car.",
+"ko": "공이 차 밑으로 굴러갔어."
+},
+{
+"en": "Don't <b>roll</b> your eyes at me!",
+"ko": "나한테 눈 흘기지 마!"
+}
+],
+"note": "roll one's eyes는 짜증·무시의 '눈을 굴리다'입니다. 명사로는 '롤빵, 두루마리'(toilet roll)예요."
+},
+{
+"level": "beginner",
+"expression": "romance",
+"type": "단어 · 명사",
+"context": "관계",
+"meaning_ko": "연애, 로맨스",
+"meaning_en": "A love relationship; a feeling of love and excitement.",
+"examples": [
+{
+"en": "It was a summer <b>romance</b> that didn't last.",
+"ko": "오래가지 못한 여름날의 연애였어."
+}
+],
+"note": "로맨스 장르 영화·소설도 romance라고 합니다. 형용사는 romantic이에요."
+},
+{
+"level": "beginner",
+"expression": "romantic",
+"type": "단어 · 형용사",
+"context": "관계",
+"meaning_ko": "낭만적인; 연애의",
+"meaning_en": "Connected with love; showing strong feelings of love.",
+"examples": [
+{
+"en": "He planned a <b>romantic</b> dinner for their anniversary.",
+"ko": "그가 기념일에 로맨틱한 저녁을 준비했어."
+},
+{
+"en": "We're just friends, nothing <b>romantic</b>.",
+"ko": "우린 그냥 친구야, 그런 사이 아니야."
+}
+],
+"note": "romantic relationship은 '연인 관계'를 뜻합니다. 현실과 거리가 먼 '낭만주의자'를 a hopeless romantic이라 해요."
+},
+{
+"level": "beginner",
+"expression": "rooftop",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "옥상",
+"meaning_en": "The top outside surface of a building.",
+"examples": [
+{
+"en": "Let's grab a drink at that <b>rooftop</b> bar.",
+"ko": "저 루프톱 바에서 한잔하자."
+}
+],
+"note": "rooftop bar, rooftop garden처럼 형용사처럼 씁니다. 집 지붕 자체는 roof예요."
+},
+{
+"level": "beginner",
+"expression": "roommate",
+"type": "단어 · 명사",
+"context": "관계",
+"meaning_ko": "룸메이트, 같이 사는 사람",
+"meaning_en": "A person you share a room or apartment with.",
+"examples": [
+{
+"en": "My <b>roommate</b> never does the dishes.",
+"ko": "내 룸메는 설거지를 절대 안 해."
+}
+],
+"note": "미국에선 같은 집에 사는 사람도 roommate라고 하고, 영국에선 flatmate라고 합니다."
+},
+{
+"level": "beginner",
+"expression": "root",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "뿌리; 근원",
+"meaning_en": "The part of a plant under the ground; the origin of something.",
+"examples": [
+{
+"en": "Money is the <b>root</b> of the problem.",
+"ko": "돈이 문제의 근원이야."
+},
+{
+"en": "I'm <b>rooting</b> for you!",
+"ko": "너 응원할게!"
+}
+],
+"note": "동사 root for는 '~를 응원하다'로 회화에서 아주 많이 씁니다. roots는 '뿌리, 출신'(my Korean roots)이에요."
+},
+{
+"level": "beginner",
+"expression": "rope",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "밧줄",
+"meaning_en": "A thick, strong cord.",
+"examples": [
+{
+"en": "Tie the boat with this <b>rope</b>.",
+"ko": "이 밧줄로 보트 묶어."
+}
+],
+"note": "learn the ropes는 '요령을 익히다', show someone the ropes는 '일을 가르쳐 주다'라는 직장 관용 표현입니다."
+},
+{
+"level": "beginner",
+"expression": "rot",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "썩다, 부패하다",
+"meaning_en": "To decay slowly.",
+"examples": [
+{
+"en": "The apples were left to <b>rot</b> on the ground.",
+"ko": "사과들이 땅에서 썩어 가고 있었어."
+}
+],
+"note": "형용사는 rotten입니다. 요즘 brain rot은 '저질 콘텐츠 과다 시청으로 머리가 멍해지는 것'이라는 신조어예요."
+},
+{
+"level": "beginner",
+"expression": "rotate",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "회전하다; 교대로 하다",
+"meaning_en": "To turn around a center; to take turns.",
+"examples": [
+{
+"en": "We <b>rotate</b> cleaning duties every week.",
+"ko": "우리는 매주 청소 당번을 돌아가며 해."
+},
+{
+"en": "<b>Rotate</b> the photo to the left.",
+"ko": "사진을 왼쪽으로 돌려."
+}
+],
+"note": "'돌아가며 맡다'라는 뜻을 꼭 알아두세요. 명사 rotation은 '교대 근무, 순환'이에요."
+},
+{
+"level": "beginner",
+"expression": "rotten",
+"type": "단어 · 형용사",
+"context": "일상",
+"meaning_ko": "썩은; 형편없는, 최악의",
+"meaning_en": "Decayed; very bad or unpleasant.",
+"examples": [
+{
+"en": "This egg smells <b>rotten</b>.",
+"ko": "이 계란 썩은 냄새 나."
+},
+{
+"en": "I've had a <b>rotten</b> day.",
+"ko": "오늘 하루 최악이었어."
+}
+],
+"note": "spoiled rotten은 '버릇없이 오냐오냐 키운'이라는 표현입니다(He's spoiled rotten)."
+},
+{
+"level": "beginner",
+"expression": "rough",
+"type": "단어 · 형용사",
+"context": "일상",
+"meaning_ko": "거친; 힘든; 대략적인",
+"meaning_en": "Not smooth; difficult; not exact.",
+"examples": [
+{
+"en": "<b>Rough</b> day at work?",
+"ko": "회사에서 힘든 하루였어?"
+},
+{
+"en": "Can you give me a <b>rough</b> idea of the cost?",
+"ko": "비용이 대충 얼마나 들지 알려 줄래?"
+}
+],
+"note": "rough day/week(힘든 하루/한 주)는 위로할 때 자주 씁니다. rough draft는 '초안'이에요."
+},
+{
+"level": "beginner",
+"expression": "roughly",
+"type": "단어 · 부사",
+"context": "일상",
+"meaning_ko": "대략, 약; 거칠게",
+"meaning_en": "Approximately; in a rough way.",
+"examples": [
+{
+"en": "It takes <b>roughly</b> an hour to get there.",
+"ko": "거기까지 대략 한 시간 걸려."
+}
+],
+"note": "about, around보다 약간 격식 있는 '대략'입니다. roughly speaking은 '대충 말하면'이에요."
+},
+{
+"level": "beginner",
+"expression": "round",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "(경기) 회차, 라운드; (술) 한 차례 돌리기",
+"meaning_en": "One stage of a contest; drinks bought for everyone in a group.",
+"examples": [
+{
+"en": "This <b>round</b> is on me.",
+"ko": "이번 잔은 내가 쏠게."
+},
+{
+"en": "She made it to the final <b>round</b>.",
+"ko": "그녀는 결승 라운드까지 올라갔어."
+}
+],
+"note": "술자리에서 a round는 '일행 모두의 한 잔씩'입니다. 영국에선 전치사 around 대신 round를 자주 써요."
+},
+{
+"level": "beginner",
+"expression": "route",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "경로, 노선",
+"meaning_en": "The way from one place to another.",
+"examples": [
+{
+"en": "Which <b>route</b> is faster, the highway or the city?",
+"ko": "고속도로랑 시내 중 어느 길이 더 빨라?"
+}
+],
+"note": "미국에선 '라우트'와 '루트' 발음이 둘 다 쓰입니다. bus route는 '버스 노선'이에요."
+},
+{
+"level": "beginner",
+"expression": "routine",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "일과, 루틴",
+"meaning_en": "Your usual way of doing things.",
+"examples": [
+{
+"en": "Coffee and a walk are part of my morning <b>routine</b>.",
+"ko": "커피랑 산책이 내 아침 루틴이야."
+},
+{
+"en": "It's just a <b>routine</b> check-up.",
+"ko": "그냥 정기 검진이야."
+}
+],
+"note": "형용사로는 '일상적인, 정기적인'입니다. 코미디언의 짜인 공연 순서도 routine이라고 해요."
+},
+{
+"level": "beginner",
+"expression": "row",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "줄, 열; 연속",
+"meaning_en": "A line of people or things side by side.",
+"examples": [
+{
+"en": "We sat in the front <b>row</b>.",
+"ko": "우리는 맨 앞줄에 앉았어."
+},
+{
+"en": "She won three times in a <b>row</b>.",
+"ko": "그녀는 세 번 연속으로 이겼어."
+}
+],
+"note": "in a row는 '연속으로'라는 핵심 표현입니다. 영국에서 '라우'로 읽으면 '말다툼'이라는 다른 뜻이에요."
+},
+{
+"level": "beginner",
+"expression": "royal",
+"type": "단어 · 형용사",
+"context": "뉴스",
+"meaning_ko": "왕실의, 왕의",
+"meaning_en": "Connected with a king or queen.",
+"examples": [
+{
+"en": "Millions watched the <b>royal</b> wedding on TV.",
+"ko": "수백만 명이 왕실 결혼식을 TV로 봤다."
+}
+],
+"note": "the royals는 '왕실 가족'입니다. 회화에선 a royal pain(엄청난 골칫거리)처럼 강조로도 써요."
+},
+{
+"level": "beginner",
+"expression": "rub",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "문지르다, 비비다",
+"meaning_en": "To move your hand or something back and forth on a surface.",
+"examples": [
+{
+"en": "Stop <b>rubbing</b> your eyes.",
+"ko": "눈 좀 그만 비벼."
+},
+{
+"en": "Don't <b>rub</b> it in.",
+"ko": "약 올리지 마."
+}
+],
+"note": "rub it in은 '(상대의 실수·불운을) 자꾸 들춰 약 올리다'라는 뜻입니다. rub off on은 '~에게 옮다, 영향을 주다'예요."
+},
+{
+"level": "beginner",
+"expression": "rubbish",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "쓰레기; 헛소리",
+"meaning_en": "Waste (UK); nonsense.",
+"examples": [
+{
+"en": "Can you take the <b>rubbish</b> out?",
+"ko": "쓰레기 좀 내다 줄래?"
+},
+{
+"en": "That's complete <b>rubbish</b>!",
+"ko": "완전 헛소리야!"
+}
+],
+"note": "영국식 표현으로 미국은 trash, garbage를 씁니다. 영국에선 '형편없는'이라는 형용사로도 써요(I'm rubbish at maths)."
+},
+{
+"level": "beginner",
+"expression": "rude",
+"type": "단어 · 형용사",
+"context": "관계",
+"meaning_ko": "무례한, 버릇없는",
+"meaning_en": "Not polite.",
+"examples": [
+{
+"en": "It's <b>rude</b> to check your phone during dinner.",
+"ko": "밥 먹으면서 폰 보는 건 예의가 아니야."
+}
+],
+"note": "a rude awakening은 '갑자기 냉혹한 현실을 깨닫는 것'입니다. Don't be rude는 '버릇없이 굴지 마'예요."
+},
+{
+"level": "beginner",
+"expression": "rug",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "(작은) 깔개, 러그",
+"meaning_en": "A small carpet.",
+"examples": [
+{
+"en": "The dog spilled water all over the <b>rug</b>.",
+"ko": "강아지가 러그에 물을 다 쏟았어."
+}
+],
+"note": "sweep something under the rug는 '(문제를) 덮어 버리다, 숨기다'라는 관용 표현입니다."
+},
+{
+"level": "beginner",
+"expression": "ruin",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "망치다, 엉망으로 만들다",
+"meaning_en": "To spoil or destroy something completely.",
+"examples": [
+{
+"en": "The rain <b>ruined</b> our picnic.",
+"ko": "비 때문에 소풍 망쳤어."
+},
+{
+"en": "Don't <b>ruin</b> the ending for me!",
+"ko": "결말 스포하지 마!"
+}
+],
+"note": "회화에서 ruin은 '분위기·계획·결말을 망치다'로 아주 자주 씁니다. 명사 ruins는 '폐허, 유적'이에요."
+},
+{
+"level": "beginner",
+"expression": "rule",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "규칙",
+"meaning_en": "An instruction about what is allowed.",
+"examples": [
+{
+"en": "As a <b>rule</b>, I don't work on weekends.",
+"ko": "원칙적으로 난 주말엔 일 안 해."
+},
+{
+"en": "Let's <b>rule</b> that option out.",
+"ko": "그 선택지는 빼자."
+}
+],
+"note": "as a rule(대체로, 원칙적으로), rule out(배제하다)을 함께 알아두세요. 동사 rule은 '지배하다, 판결하다'예요."
+},
+{
+"level": "beginner",
+"expression": "rumor",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "소문",
+"meaning_en": "A story that may or may not be true.",
+"examples": [
+{
+"en": "There's a <b>rumor</b> going around that they're dating.",
+"ko": "그 둘이 사귄다는 소문이 돌고 있어."
+},
+{
+"en": "<b>Rumor</b> has it the boss is leaving.",
+"ko": "듣자 하니 사장님이 그만두신대."
+}
+],
+"note": "Rumor has it (that)은 '소문에 의하면'이라는 회화 표현입니다. 영국 철자는 rumour예요."
+},
+{
+"level": "beginner",
+"expression": "runny",
+"type": "단어 · 형용사",
+"context": "일상",
+"meaning_ko": "콧물이 흐르는; 묽은",
+"meaning_en": "(of a nose) producing liquid; more liquid than usual.",
+"examples": [
+{
+"en": "I have a <b>runny</b> nose and a sore throat.",
+"ko": "콧물 나고 목이 아파."
+},
+{
+"en": "I like my eggs a little <b>runny</b>.",
+"ko": "계란은 노른자가 좀 흐르게 익힌 게 좋아."
+}
+],
+"note": "a runny nose(콧물)는 병원에서 꼭 쓰는 표현입니다. 코가 막힌 건 a stuffy nose예요."
+},
+{
+"level": "beginner",
+"expression": "runway",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "활주로; (패션쇼) 런웨이",
+"meaning_en": "A strip where planes take off and land; a catwalk.",
+"examples": [
+{
+"en": "Our plane sat on the <b>runway</b> for an hour.",
+"ko": "비행기가 활주로에서 한 시간이나 대기했어."
+}
+],
+"note": "비즈니스에선 '(자금이 바닥나기까지) 남은 기간'이라는 뜻으로도 씁니다."
+},
+{
+"level": "beginner",
+"expression": "rural",
+"type": "단어 · 형용사",
+"context": "뉴스",
+"meaning_ko": "시골의, 농촌의",
+"meaning_en": "Connected with the countryside.",
+"examples": [
+{
+"en": "She grew up in a <b>rural</b> area with no internet.",
+"ko": "그녀는 인터넷도 안 되는 시골에서 자랐어."
+}
+],
+"note": "반대말은 urban(도시의)입니다. 회화에선 the countryside를 더 많이 써요."
+},
+{
+"level": "beginner",
+"expression": "rush",
+"type": "단어 · 동사",
+"context": "일상",
+"meaning_ko": "서두르다, 급히 가다",
+"meaning_en": "To move or do something very quickly.",
+"examples": [
+{
+"en": "There's no need to <b>rush</b>, take your time.",
+"ko": "서두를 필요 없어, 천천히 해."
+},
+{
+"en": "Sorry, I'm in a <b>rush</b>.",
+"ko": "미안, 나 지금 급해."
+}
+],
+"note": "in a rush는 '급한'이라는 표현이고, rush hour는 '출퇴근 혼잡 시간'입니다. adrenaline rush는 '짜릿한 흥분'이에요."
+},
+{
+"level": "beginner",
+"expression": "rusty",
+"type": "단어 · 형용사",
+"context": "일상",
+"meaning_ko": "녹슨; (실력이) 녹슨, 무뎌진",
+"meaning_en": "Covered in rust; not as good as before because of no practice.",
+"examples": [
+{
+"en": "My Spanish is a bit <b>rusty</b>.",
+"ko": "내 스페인어 실력이 좀 녹슬었어."
+}
+],
+"note": "오래 안 해서 실력이 줄었다고 할 때 아주 자연스러운 표현입니다."
+},
+{
+"level": "beginner",
+"expression": "realtor",
+"type": "단어 · 명사",
+"context": "일상",
+"meaning_ko": "부동산 중개인",
+"meaning_en": "A person whose job is to help people buy, sell, or rent homes.",
+"examples": [
+{
+"en": "Our <b>realtor</b> found us a great apartment near the park.",
+"ko": "부동산 중개인이 공원 근처에 괜찮은 아파트를 찾아 줬어."
+}
+],
+"note": "미국식 표현이며 real estate agent와 같은 뜻입니다. 영국에선 estate agent라고 해요."
+}
+]

@@ -1,0 +1,788 @@
+[
+ {
+  "level": "beginner",
+  "expression": "dare",
+  "type": "단어 · 동사",
+  "context": "일상 · 대화",
+  "meaning_ko": "감히 ~하다, ~할 용기가 있다",
+  "meaning_en": "To be brave or rude enough to do something.",
+  "examples": [
+   {
+    "en": "Don't you <b>dare</b> tell Mom about this.",
+    "ko": "이거 엄마한테 말하기만 해 봐."
+   },
+   {
+    "en": "I didn't <b>dare</b> ask him for a raise.",
+    "ko": "차마 사장님한테 월급 올려 달라는 말을 못 했어."
+   }
+  ],
+  "note": "How dare you! 는 '어떻게 감히!'라는 분노 표현. I dare you 는 '할 수 있으면 해 봐'라는 도발이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "deal",
+  "type": "단어 · 명사",
+  "context": "일상 · 대화",
+  "meaning_ko": "거래, 일, 문제",
+  "meaning_en": "An agreement, or a situation being talked about.",
+  "examples": [
+   {
+    "en": "You buy lunch and I'll get coffee. <b>Deal</b>?",
+    "ko": "점심은 네가 사고 커피는 내가 살게. 콜?"
+   },
+   {
+    "en": "What's the <b>deal</b> with him today? He won't talk to anyone.",
+    "ko": "쟤 오늘 왜 저래? 아무하고도 말을 안 해."
+   }
+  ],
+  "note": "It's a deal(좋아, 그렇게 하자), What's the deal?(무슨 일이야?), big deal(대단한 일) 처럼 회화에서 엄청 자주 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "decent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "괜찮은, 꽤 쓸 만한",
+  "meaning_en": "Good enough; of acceptable quality.",
+  "examples": [
+   {
+    "en": "The food was <b>decent</b>, but way too expensive.",
+    "ko": "음식은 괜찮았는데 너무 비쌌어."
+   },
+   {
+    "en": "He's a <b>decent</b> guy. You can trust him.",
+    "ko": "걔 괜찮은 애야. 믿어도 돼."
+   }
+  ],
+  "note": "'훌륭하다'가 아니라 '나쁘지 않다, 기본은 한다' 정도의 칭찬. 사람에게 쓰면 '예의 바르고 괜찮은 사람'이라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "deadline",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "마감, 마감 기한",
+  "meaning_en": "The time by which something must be finished.",
+  "examples": [
+   {
+    "en": "I can't go out tonight. I've got a <b>deadline</b> tomorrow.",
+    "ko": "오늘 밤엔 못 나가. 내일 마감이 있어."
+   }
+  ],
+  "note": "meet a deadline(마감을 지키다), miss a deadline(마감을 놓치다)이 짝꿍 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "delay",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "지연시키다, 미루다",
+  "meaning_en": "To make something happen later than planned.",
+  "examples": [
+   {
+    "en": "Our flight was <b>delayed</b> by three hours.",
+    "ko": "비행기가 세 시간이나 지연됐어."
+   }
+  ],
+  "note": "비행기·기차가 늦어질 때 be delayed 형태로 가장 많이 씁니다. 명사로도 똑같이 delay."
+ },
+ {
+  "level": "beginner",
+  "expression": "deliver",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "배달하다, (약속·기대를) 해내다",
+  "meaning_en": "To bring something to a place; to do what was promised.",
+  "examples": [
+   {
+    "en": "Can you <b>deliver</b> this by Friday?",
+    "ko": "금요일까지 배달 가능할까요?"
+   },
+   {
+    "en": "He promised big results, and he <b>delivered</b>.",
+    "ko": "그 사람이 큰 성과를 약속했는데 진짜 해냈어."
+   }
+  ],
+  "note": "'배달하다' 외에 '기대에 부응하다'라는 뜻도 자주 써요. The new album really delivers = 새 앨범 기대만큼 좋다."
+ },
+ {
+  "level": "beginner",
+  "expression": "deny",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "부인하다, 아니라고 하다",
+  "meaning_en": "To say that something is not true.",
+  "examples": [
+   {
+    "en": "He <b>denied</b> eating the last cookie, but there were crumbs on his shirt.",
+    "ko": "걔는 마지막 쿠키 안 먹었다고 잡아뗐는데 셔츠에 부스러기가 묻어 있었어."
+   }
+  ],
+  "note": "deny는 사실을 부인하는 것, refuse는 요청을 거절하는 것. 헷갈리기 쉬워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "depend",
+  "type": "단어 · 동사",
+  "context": "일상 · 대화",
+  "meaning_ko": "~에 달려 있다, 의지하다",
+  "meaning_en": "To be decided by something; to rely on someone.",
+  "examples": [
+   {
+    "en": "\"Are you coming tonight?\" \"It <b>depends</b> on how much work I have.\"",
+    "ko": "\"오늘 밤 올 거야?\" \"일이 얼마나 남았느냐에 따라 달라.\""
+   }
+  ],
+  "note": "대답할 때 It depends(상황 따라 달라)만 써도 아주 자연스러워요. depend on 형태로 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "deserve",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "~을 받을 만하다, ~할 자격이 있다",
+  "meaning_en": "To have earned something because of what you did.",
+  "examples": [
+   {
+    "en": "You worked so hard. You <b>deserve</b> a break.",
+    "ko": "진짜 열심히 했잖아. 좀 쉬어도 돼."
+   }
+  ],
+  "note": "칭찬·보상뿐 아니라 벌에도 씁니다. You deserve it(넌 그럴 자격 있어)은 축하할 때 단골."
+ },
+ {
+  "level": "beginner",
+  "expression": "desperate",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "절박한, 간절한",
+  "meaning_en": "Feeling that you will do anything because a situation is very bad.",
+  "examples": [
+   {
+    "en": "I'm <b>desperate</b> for coffee right now.",
+    "ko": "지금 커피가 너무 간절해."
+   }
+  ],
+  "note": "desperate for ~ 는 '~가 너무 필요한'. 연애에서 '너무 매달리는'이라는 부정적 뉘앙스로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "detail",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세부 사항, 디테일",
+  "meaning_en": "A small fact or part of something.",
+  "examples": [
+   {
+    "en": "She remembers every little <b>detail</b> of our first date.",
+    "ko": "그녀는 우리 첫 데이트를 하나하나 다 기억해."
+   }
+  ],
+  "note": "in detail(자세히), I'll spare you the details(자세한 건 생략할게)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "determined",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "굳게 결심한, 의지가 강한",
+  "meaning_en": "Having decided firmly to do something.",
+  "examples": [
+   {
+    "en": "She's <b>determined</b> to run a marathon this year.",
+    "ko": "그녀는 올해 꼭 마라톤을 뛰겠다고 마음먹었어."
+   }
+  ],
+  "note": "be determined to ~ 형태로 '꼭 ~하기로 마음먹다'. 성격 칭찬으로도 자주 쓰여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "device",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기기, 장치",
+  "meaning_en": "A machine or tool made for a specific purpose, like a phone.",
+  "examples": [
+   {
+    "en": "Please turn off all electronic <b>devices</b> before takeoff.",
+    "ko": "이륙 전에 모든 전자기기를 꺼 주세요."
+   }
+  ],
+  "note": "폰·태블릿 같은 전자기기를 통틀어 부를 때 자주 써요. 발음은 '디바이스', 동사 devise와 구별하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "diet",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "식단, 다이어트",
+  "meaning_en": "The food you usually eat; a plan to eat less to lose weight.",
+  "examples": [
+   {
+    "en": "I'm trying to eat a healthier <b>diet</b>.",
+    "ko": "좀 더 건강하게 먹으려고 노력 중이야."
+   }
+  ],
+  "note": "영어 diet는 '평소 식습관'이라는 뜻이 기본이에요. '다이어트 중'은 I'm on a diet."
+ },
+ {
+  "level": "beginner",
+  "expression": "dig",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(땅을) 파다, 뒤지다",
+  "meaning_en": "To make a hole in the ground; to search through something.",
+  "examples": [
+   {
+    "en": "The dog <b>dug</b> a hole in the backyard.",
+    "ko": "개가 뒷마당에 구멍을 팠어."
+   },
+   {
+    "en": "She <b>dug</b> through her bag looking for her keys.",
+    "ko": "그녀는 열쇠를 찾느라 가방을 뒤졌어."
+   }
+  ],
+  "note": "dig into는 '(음식을) 먹기 시작하다' 또는 '파고들다'. 과거형은 dug."
+ },
+ {
+  "level": "beginner",
+  "expression": "disappointed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "실망한",
+  "meaning_en": "Sad because something was not as good as you hoped.",
+  "examples": [
+   {
+    "en": "I was really <b>disappointed</b> with the ending.",
+    "ko": "결말이 진짜 실망스러웠어."
+   }
+  ],
+  "note": "사람이 실망하면 disappointed, 실망스러운 대상은 disappointing. -ed/-ing 구분 주의."
+ },
+ {
+  "level": "beginner",
+  "expression": "disaster",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재앙, 엉망진창",
+  "meaning_en": "A terrible event; something that goes completely wrong.",
+  "examples": [
+   {
+    "en": "The party was a total <b>disaster</b>. Nobody came.",
+    "ko": "파티 완전 망했어. 아무도 안 왔어."
+   }
+  ],
+  "note": "자연재해뿐 아니라 일상에서 '완전 망함'을 과장할 때도 씁니다."
+ },
+ {
+  "level": "beginner",
+  "expression": "discount",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "할인",
+  "meaning_en": "An amount taken off the usual price.",
+  "examples": [
+   {
+    "en": "Do you offer a <b>discount</b> for students?",
+    "ko": "학생 할인 있나요?"
+   }
+  ],
+  "note": "get a discount(할인 받다), Is there a student discount?(학생 할인 있어요?)가 쇼핑 필수 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "disgusting",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "역겨운, 토 나오는",
+  "meaning_en": "Very unpleasant and making you feel sick.",
+  "examples": [
+   {
+    "en": "There's moldy food in the fridge. It's <b>disgusting</b>.",
+    "ko": "냉장고에 곰팡이 핀 음식 있어. 진짜 역겨워."
+   }
+  ],
+  "note": "음식·냄새뿐 아니라 '행동이 역겹다'에도 써요. 짧게 Gross!라고도 많이 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dish",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "요리, 접시",
+  "meaning_en": "A plate or bowl; a particular food prepared as a meal.",
+  "examples": [
+   {
+    "en": "What's your favorite Korean <b>dish</b>?",
+    "ko": "제일 좋아하는 한국 음식이 뭐야?"
+   },
+   {
+    "en": "It's your turn to do the <b>dishes</b>.",
+    "ko": "이번엔 네가 설거지할 차례야."
+   }
+  ],
+  "note": "do the dishes는 '설거지하다'. 메뉴의 '요리 하나'도 dish라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "distance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "거리, 거리감",
+  "meaning_en": "The amount of space between two places or people.",
+  "examples": [
+   {
+    "en": "The station is within walking <b>distance</b>.",
+    "ko": "역까지 걸어갈 만한 거리야."
+   }
+  ],
+  "note": "long-distance relationship(장거리 연애), keep your distance(거리를 두다)로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "disturb",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "방해하다",
+  "meaning_en": "To interrupt someone or make them stop what they are doing.",
+  "examples": [
+   {
+    "en": "Sorry to <b>disturb</b> you, but do you have a minute?",
+    "ko": "방해해서 죄송한데, 잠깐 시간 되세요?"
+   }
+  ],
+  "note": "호텔 문고리 Do Not Disturb(방해하지 마세요)로 익숙하죠. Sorry to disturb you는 정중한 말 걸기."
+ },
+ {
+  "level": "beginner",
+  "expression": "divorce",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "이혼",
+  "meaning_en": "The legal end of a marriage.",
+  "examples": [
+   {
+    "en": "My parents got a <b>divorce</b> when I was ten.",
+    "ko": "부모님은 내가 열 살 때 이혼하셨어."
+   }
+  ],
+  "note": "동사로도 써요: They got divorced(그들은 이혼했어). divorced는 '이혼한 상태'."
+ },
+ {
+  "level": "beginner",
+  "expression": "dizzy",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "어지러운",
+  "meaning_en": "Feeling like everything is spinning and you might fall.",
+  "examples": [
+   {
+    "en": "I stood up too fast and felt <b>dizzy</b>.",
+    "ko": "너무 빨리 일어났더니 어지러웠어."
+   }
+  ],
+  "note": "feel dizzy(어지럽다)로 많이 쓰고, 정신없을 때 비유로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "donate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "기부하다, 기증하다",
+  "meaning_en": "To give money or things to help people.",
+  "examples": [
+   {
+    "en": "We <b>donated</b> our old clothes to charity.",
+    "ko": "우리는 헌 옷을 자선단체에 기부했어."
+   }
+  ],
+  "note": "donate blood(헌혈하다)도 자주 쓰는 표현. 명사는 donation."
+ },
+ {
+  "level": "beginner",
+  "expression": "doubt",
+  "type": "단어 · 동사",
+  "context": "일상 · 대화",
+  "meaning_ko": "의심하다, ~일 것 같지 않다",
+  "meaning_en": "To think something is probably not true.",
+  "examples": [
+   {
+    "en": "I <b>doubt</b> he'll show up on time.",
+    "ko": "걔가 제시간에 올 리가 없어."
+   }
+  ],
+  "note": "I doubt it은 '그럴 리 없을걸'이라는 뜻. b는 묵음이라 '다웃'으로 발음해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "downstairs",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "아래층에(서)",
+  "meaning_en": "On or to a lower floor of a building.",
+  "examples": [
+   {
+    "en": "Breakfast is ready. Come <b>downstairs</b>!",
+    "ko": "아침 다 됐어. 내려와!"
+   }
+  ],
+  "note": "앞에 to를 붙이지 않아요. go downstairs가 맞고, go to downstairs는 틀린 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "dozen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "12개, 수십",
+  "meaning_en": "A group of twelve.",
+  "examples": [
+   {
+    "en": "I bought a <b>dozen</b> eggs.",
+    "ko": "달걀 한 판(12개) 샀어."
+   },
+   {
+    "en": "I've told you <b>dozens</b> of times!",
+    "ko": "내가 수십 번은 말했잖아!"
+   }
+  ],
+  "note": "dozens of는 '수십 개의', '엄청 많은'이라는 뜻으로 과장할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drag",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "질질 끌다, 억지로 데려가다",
+  "meaning_en": "To pull something heavy along; to make someone go somewhere unwillingly.",
+  "examples": [
+   {
+    "en": "My friend <b>dragged</b> me to a horror movie.",
+    "ko": "친구가 나를 공포 영화에 억지로 끌고 갔어."
+   }
+  ],
+  "note": "명사로 What a drag!은 '진짜 귀찮다, 지루하다'라는 회화 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drawer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "서랍",
+  "meaning_en": "A box-shaped part of furniture that slides in and out.",
+  "examples": [
+   {
+    "en": "The scissors are in the top <b>drawer</b>.",
+    "ko": "가위는 맨 위 서랍에 있어."
+   }
+  ],
+  "note": "발음은 '드로어'보다 '드로-r'에 가깝게 한 음절처럼 들려요. draw(그리다)와 헷갈리지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drip",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(물방울이) 똑똑 떨어지다",
+  "meaning_en": "To fall in small drops.",
+  "examples": [
+   {
+    "en": "The kitchen faucet keeps <b>dripping</b>.",
+    "ko": "부엌 수도꼭지에서 물이 계속 똑똑 떨어져."
+   }
+  ],
+  "note": "수도꼭지가 새거나 땀이 뚝뚝 떨어질 때 써요. 커피 '드립'도 같은 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "drop",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "떨어뜨리다, 내려 주다",
+  "meaning_en": "To let something fall; to take someone somewhere by car and leave them.",
+  "examples": [
+   {
+    "en": "I <b>dropped</b> my phone and the screen cracked.",
+    "ko": "폰을 떨어뜨려서 화면이 깨졌어."
+   },
+   {
+    "en": "Can you <b>drop</b> me at the station?",
+    "ko": "역에 좀 내려 줄래?"
+   }
+  ],
+  "note": "drop off(차로 데려다주다), drop by(잠깐 들르다)로 회화에서 정말 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drown",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "물에 빠져 죽다, 익사하다",
+  "meaning_en": "To die under water because you cannot breathe.",
+  "examples": [
+   {
+    "en": "He almost <b>drowned</b> when he was a kid.",
+    "ko": "걔는 어릴 때 물에 빠져 죽을 뻔했어."
+   },
+   {
+    "en": "I'm <b>drowning</b> in emails this week.",
+    "ko": "이번 주에 이메일에 파묻혀 죽겠어."
+   }
+  ],
+  "note": "drown in work처럼 '~에 파묻히다'라는 비유로도 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drunk",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "술 취한",
+  "meaning_en": "Having drunk too much alcohol.",
+  "examples": [
+   {
+    "en": "He got <b>drunk</b> and called his ex.",
+    "ko": "걔 술 취해서 전 여친한테 전화했어."
+   }
+  ],
+  "note": "get drunk(취하다), a little drunk(약간 취한). drunk는 drink의 과거분사이기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "due",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "~하기로 되어 있는, 마감인",
+  "meaning_en": "Expected or required at a certain time.",
+  "examples": [
+   {
+    "en": "The rent is <b>due</b> on the first of the month.",
+    "ko": "월세는 매달 1일에 내야 해."
+   }
+  ],
+  "note": "The report is due Friday(보고서 금요일 마감), The baby is due in May(5월 출산 예정)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dull",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "지루한, 무딘, 칙칙한",
+  "meaning_en": "Boring; not sharp; not bright.",
+  "examples": [
+   {
+    "en": "The lecture was so <b>dull</b> I almost fell asleep.",
+    "ko": "강의가 너무 지루해서 졸 뻔했어."
+   }
+  ],
+  "note": "boring보다 약간 문어적이지만 자주 써요. 칼이 무딜 때, 색이 칙칙할 때도 dull."
+ },
+ {
+  "level": "beginner",
+  "expression": "dumb",
+  "type": "단어 · 형용사",
+  "context": "일상 · 대화",
+  "meaning_ko": "멍청한, 바보 같은",
+  "meaning_en": "Stupid; not smart.",
+  "examples": [
+   {
+    "en": "That was a <b>dumb</b> mistake. I should have checked.",
+    "ko": "어이없는 실수였어. 확인했어야 했는데."
+   }
+  ],
+  "note": "stupid보다 가볍게 쓰는 구어체. 사람을 직접 부르면 실례가 될 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dump",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "버리다, (연인을) 차다",
+  "meaning_en": "To throw something away carelessly; to end a relationship with someone.",
+  "examples": [
+   {
+    "en": "She <b>dumped</b> him by text.",
+    "ko": "그녀는 문자로 걔를 찼어."
+   }
+  ],
+  "note": "get dumped는 '차이다'. 명사 dump는 '쓰레기장, 지저분한 곳'."
+ },
+ {
+  "level": "beginner",
+  "expression": "dust",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "먼지",
+  "meaning_en": "Tiny dry pieces of dirt.",
+  "examples": [
+   {
+    "en": "There's <b>dust</b> all over the bookshelf.",
+    "ko": "책장이 먼지투성이야."
+   }
+  ],
+  "note": "동사로 dust는 '먼지를 털다'. 형용사는 dusty(먼지투성이의)."
+ },
+ {
+  "level": "beginner",
+  "expression": "duty",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "의무, 근무",
+  "meaning_en": "Something you must do; work you do as part of your job.",
+  "examples": [
+   {
+    "en": "The nurse on <b>duty</b> helped me right away.",
+    "ko": "근무 중이던 간호사가 바로 도와줬어."
+   }
+  ],
+  "note": "on duty(근무 중), off duty(비번), duty-free(면세)로 자주 보여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "daily",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "매일의, 일상의",
+  "meaning_en": "Happening every day.",
+  "examples": [
+   {
+    "en": "Coffee is part of my <b>daily</b> routine.",
+    "ko": "커피는 내 하루 일과의 일부야."
+   }
+  ],
+  "note": "daily routine(하루 일과), daily life(일상생활). 부사로도 써요: I exercise daily."
+ },
+ {
+  "level": "beginner",
+  "expression": "damage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "피해, 손상",
+  "meaning_en": "Physical harm to something.",
+  "examples": [
+   {
+    "en": "The storm caused a lot of <b>damage</b> to the town.",
+    "ko": "폭풍 때문에 마을이 큰 피해를 입었어."
+   }
+  ],
+  "note": "셀 수 없는 명사라 a damage라고 안 해요. 동사로도 써요: The storm damaged the roof."
+ },
+ {
+  "level": "beginner",
+  "expression": "damp",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "축축한, 눅눅한",
+  "meaning_en": "Slightly wet, often in an unpleasant way.",
+  "examples": [
+   {
+    "en": "My clothes are still <b>damp</b> from the rain.",
+    "ko": "비 맞은 옷이 아직 축축해."
+   }
+  ],
+  "note": "wet보다 약하게 젖은 상태. 장마철 '눅눅하다'에 딱 맞는 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dawn",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "새벽, 동틀 녘",
+  "meaning_en": "The time of day when light first appears.",
+  "examples": [
+   {
+    "en": "We left at <b>dawn</b> to avoid traffic.",
+    "ko": "차 막히는 걸 피하려고 새벽에 출발했어."
+   }
+  ],
+  "note": "at dawn(새벽에). 동사 It dawned on me는 '문득 깨달았다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "deaf",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "귀가 먹은, 청각 장애가 있는",
+  "meaning_en": "Unable to hear, or unable to hear well.",
+  "examples": [
+   {
+    "en": "My grandfather is a little <b>deaf</b>, so speak loudly.",
+    "ko": "할아버지가 귀가 좀 어두우시니까 크게 말해."
+   }
+  ],
+  "note": "발음은 '데프'. turn a deaf ear는 '못 들은 척하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "debt",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "빚, 부채",
+  "meaning_en": "Money that you owe to someone.",
+  "examples": [
+   {
+    "en": "He's still paying off his student <b>debt</b>.",
+    "ko": "그는 아직 학자금 대출을 갚고 있어."
+   }
+  ],
+  "note": "b는 묵음이라 '뎃'으로 발음해요. in debt(빚진 상태), pay off a debt(빚을 갚다)."
+ },
+ {
+  "level": "beginner",
+  "expression": "decade",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "10년",
+  "meaning_en": "A period of ten years.",
+  "examples": [
+   {
+    "en": "They've been friends for over a <b>decade</b>.",
+    "ko": "그 둘은 10년 넘게 친구야."
+   }
+  ],
+  "note": "for decades(수십 년 동안), in the last decade(지난 10년간)처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "decorate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꾸미다, 장식하다",
+  "meaning_en": "To make a place look nicer by adding things to it.",
+  "examples": [
+   {
+    "en": "We <b>decorated</b> the tree together on Christmas Eve.",
+    "ko": "크리스마스이브에 같이 트리를 꾸몄어."
+   }
+  ],
+  "note": "집 인테리어를 하다, 케이크를 장식하다 둘 다 decorate. 명사는 decoration."
+ },
+ {
+  "level": "beginner",
+  "expression": "degree",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학위, (온도) 도",
+  "meaning_en": "A qualification from a university; a unit of temperature.",
+  "examples": [
+   {
+    "en": "She has a <b>degree</b> in economics.",
+    "ko": "그녀는 경제학 학위가 있어."
+   }
+  ],
+  "note": "bachelor's degree(학사), master's degree(석사). It's 30 degrees(30도야)."
+ },
+ {
+  "level": "beginner",
+  "expression": "delete",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "삭제하다, 지우다",
+  "meaning_en": "To remove something, especially from a computer or phone.",
+  "examples": [
+   {
+    "en": "I accidentally <b>deleted</b> all my photos.",
+    "ko": "실수로 사진을 전부 지워 버렸어."
+   }
+  ],
+  "note": "글·파일·앱을 지울 때 써요. 연락처나 사진을 '지워 버리다'에도 자연스러워요."
+ }
+]

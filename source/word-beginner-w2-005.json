@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "conflict",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "갈등, 충돌; (일정이) 겹침",
+  "meaning_en": "A serious disagreement or fight; also a clash of plans.",
+  "examples": [
+   {
+    "en": "I have a scheduling <b>conflict</b> on Monday.",
+    "ko": "월요일엔 일정이 겹쳐서요."
+   }
+  ],
+  "note": "회사에서 scheduling conflict는 '선약이 있다'를 정중하게 말하는 표현. conflict of interest는 '이해 충돌'."
+ },
+ {
+  "level": "beginner",
+  "expression": "consist",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "~로 이루어지다, 구성되다",
+  "meaning_en": "To be made of particular parts or things.",
+  "examples": [
+   {
+    "en": "The team <b>consists</b> of five designers and two developers.",
+    "ko": "그 팀은 디자이너 다섯 명과 개발자 두 명으로 구성돼 있어."
+   }
+  ],
+  "note": "항상 consist of 형태로 쓰고 수동태로 쓰지 않아요(is consisted of는 틀림)."
+ },
+ {
+  "level": "beginner",
+  "expression": "constant",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "끊임없는; 일정한",
+  "meaning_en": "Happening all the time; also staying the same.",
+  "examples": [
+   {
+    "en": "I'm tired of his <b>constant</b> complaining.",
+    "ko": "걔가 끊임없이 불평하는 거 지긋지긋해."
+   }
+  ],
+  "note": "부사 constantly(늘, 줄곧)가 대화에서 아주 흔해요. She's constantly on her phone."
+ },
+ {
+  "level": "beginner",
+  "expression": "construction",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공사, 건설",
+  "meaning_en": "The work of building roads, houses, and other structures.",
+  "examples": [
+   {
+    "en": "There's <b>construction</b> next door, so it's really noisy.",
+    "ko": "옆집이 공사 중이라 정말 시끄러워."
+   }
+  ],
+  "note": "under construction(공사 중), construction site(공사 현장). 형용사 constructive는 '건설적인'."
+ },
+ {
+  "level": "beginner",
+  "expression": "consult",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "상담하다, (전문가에게) 상의하다; 참고하다",
+  "meaning_en": "To ask an expert for advice or information.",
+  "examples": [
+   {
+    "en": "You should <b>consult</b> a doctor before taking that.",
+    "ko": "그거 먹기 전에 의사와 상의하는 게 좋아."
+   }
+  ],
+  "note": "명사 consultant(컨설턴트), consultation(상담). consult a dictionary는 '사전을 찾아보다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "consumer",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소비자",
+  "meaning_en": "A person who buys goods or services.",
+  "examples": [
+   {
+    "en": "<b>Consumers</b> are spending less on eating out.",
+    "ko": "소비자들이 외식비 지출을 줄이고 있어."
+   }
+  ],
+  "note": "동사 consume(소비하다), 명사 consumption(소비). 뉴스에서 consumer prices는 '소비자 물가'."
+ },
+ {
+  "level": "beginner",
+  "expression": "container",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "용기, 통; 컨테이너",
+  "meaning_en": "Something used to hold or carry things, like a box or jar.",
+  "examples": [
+   {
+    "en": "Put the leftovers in a plastic <b>container</b>.",
+    "ko": "남은 음식은 플라스틱 용기에 담아."
+   }
+  ],
+  "note": "반찬통 같은 '밀폐 용기'도 container예요. 화물 '컨테이너'도 같은 단어."
+ },
+ {
+  "level": "beginner",
+  "expression": "contribute",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "기여하다, 보탬이 되다; 기부하다",
+  "meaning_en": "To give money, time, or ideas to help something; to be one cause of something.",
+  "examples": [
+   {
+    "en": "Everyone <b>contributed</b> ten dollars for her gift.",
+    "ko": "모두 10달러씩 보태서 그녀 선물을 샀어."
+   }
+  ],
+  "note": "contribute to는 좋은 일뿐 아니라 원인에도 써요: Stress contributed to his illness."
+ },
+ {
+  "level": "beginner",
+  "expression": "convince",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "설득하다, 납득시키다",
+  "meaning_en": "To make someone believe something or agree to do it.",
+  "examples": [
+   {
+    "en": "She <b>convinced</b> me to try sushi.",
+    "ko": "그녀가 나를 설득해서 초밥을 먹어 보게 했어."
+   }
+  ],
+  "note": "형용사 convinced(확신하는), convincing(설득력 있는). persuade와 거의 같은 뜻으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cooperate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "협력하다, 협조하다",
+  "meaning_en": "To work together or help willingly.",
+  "examples": [
+   {
+    "en": "The suspect refused to <b>cooperate</b> with police.",
+    "ko": "용의자는 경찰 조사에 협조하길 거부했어."
+   }
+  ],
+  "note": "명사 cooperation. 날씨가 '도와주다'도 The weather didn't cooperate라고 재미있게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cop",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경찰",
+  "meaning_en": "A police officer (informal).",
+  "examples": [
+   {
+    "en": "Someone called the <b>cops</b> because of the noise.",
+    "ko": "누가 소음 때문에 경찰을 불렀어."
+   }
+  ],
+  "note": "police officer의 구어. cop out은 '책임을 회피하다', a cop-out은 '핑계'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cottage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(시골의) 작은 집, 별장",
+  "meaning_en": "A small house, usually in the countryside.",
+  "examples": [
+   {
+    "en": "We spent the summer at a <b>cottage</b> by the sea.",
+    "ko": "바닷가 작은 별장에서 여름을 보냈어."
+   }
+  ],
+  "note": "cottage cheese(코티지 치즈), cottage industry(가내 수공업)도 자주 보여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cotton",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "면, 목화",
+  "meaning_en": "Soft natural cloth made from a plant.",
+  "examples": [
+   {
+    "en": "This shirt is 100% <b>cotton</b>.",
+    "ko": "이 셔츠는 면 100퍼센트야."
+   }
+  ],
+  "note": "cotton candy(솜사탕), cotton swab(면봉), cotton ball(화장솜)."
+ },
+ {
+  "level": "beginner",
+  "expression": "counselor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상담사, 카운슬러; (캠프) 지도 교사",
+  "meaning_en": "A person trained to give advice about personal problems.",
+  "examples": [
+   {
+    "en": "The school <b>counselor</b> helped me pick my classes.",
+    "ko": "학교 상담 선생님이 수강 과목 고르는 걸 도와주셨어."
+   }
+  ],
+  "note": "영국식 철자는 counsellor. 비슷한 발음의 council(의회)과 헷갈리지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "countryside",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시골, 전원 지역",
+  "meaning_en": "Land outside towns and cities, with fields and farms.",
+  "examples": [
+   {
+    "en": "I'd love to retire somewhere in the <b>countryside</b>.",
+    "ko": "은퇴하면 시골 어딘가에서 살고 싶어."
+   }
+  ],
+  "note": "the country도 '시골'이라는 뜻으로 써요(live in the country). countryside는 풍경이 강조돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crosswalk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "횡단보도",
+  "meaning_en": "A marked place where people can cross the street.",
+  "examples": [
+   {
+    "en": "Always use the <b>crosswalk</b>.",
+    "ko": "항상 횡단보도로 건너."
+   }
+  ],
+  "note": "영국에서는 zebra crossing이나 pedestrian crossing. 무단횡단은 jaywalking."
+ },
+ {
+  "level": "beginner",
+  "expression": "cupboard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "찬장, 수납장",
+  "meaning_en": "A cabinet with shelves and a door, often in a kitchen.",
+  "examples": [
+   {
+    "en": "The mugs are in the <b>cupboard</b> next to the fridge.",
+    "ko": "머그잔은 냉장고 옆 찬장에 있어."
+   }
+  ],
+  "note": "발음은 '커버드'(p 묵음). 미국에서는 cabinet을 더 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cruise",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "크루즈 여행, 유람선 여행",
+  "meaning_en": "A holiday on a large ship that stops at several places.",
+  "examples": [
+   {
+    "en": "My parents went on a <b>cruise</b> for their anniversary.",
+    "ko": "부모님이 결혼기념일에 크루즈 여행을 가셨어."
+   }
+  ],
+  "note": "동사 cruise는 '순항하다, 여유롭게 다니다'. cruise control은 자동차의 '정속 주행 장치'."
+ },
+ {
+  "level": "beginner",
+  "expression": "caffeine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "카페인",
+  "meaning_en": "A substance in coffee and tea that makes you feel awake.",
+  "examples": [
+   {
+    "en": "I need some <b>caffeine</b> before I can function.",
+    "ko": "카페인 좀 들어가야 정신이 들 것 같아."
+   }
+  ],
+  "note": "decaf는 '디카페인 커피'. caffeinated는 '카페인이 든, 카페인 충전한'."
+ },
+ {
+  "level": "beginner",
+  "expression": "carbs",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "탄수화물",
+  "meaning_en": "Foods like bread, rice, and pasta (short for carbohydrates).",
+  "examples": [
+   {
+    "en": "I'm trying to cut down on <b>carbs</b>.",
+    "ko": "탄수화물 좀 줄이려고 해."
+   }
+  ],
+  "note": "대화에서는 carbohydrates 대신 거의 carbs라고 해요. low-carb diet는 '저탄수화물 식단'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cardboard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "판지, 골판지",
+  "meaning_en": "Thick, stiff paper used to make boxes.",
+  "examples": [
+   {
+    "en": "We packed everything into <b>cardboard</b> boxes.",
+    "ko": "전부 종이 박스에 쌌어."
+   }
+  ],
+  "note": "'박스'는 보통 cardboard box. 맛없는 음식을 tastes like cardboard(종이 씹는 맛)라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "clearly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "분명히, 명백히; 또렷하게",
+  "meaning_en": "Obviously; also in a way that is easy to see or hear.",
+  "examples": [
+   {
+    "en": "<b>Clearly</b>, he didn't read the instructions.",
+    "ko": "보아하니 걔 설명서를 안 읽었네."
+   }
+  ],
+  "note": "문장 앞의 Clearly는 '누가 봐도'라는 살짝 비꼬는 뉘앙스가 있을 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "coincidence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우연의 일치",
+  "meaning_en": "When two things happen at the same time by chance.",
+  "examples": [
+   {
+    "en": "What a <b>coincidence</b>! I was just about to call you.",
+    "ko": "이런 우연이! 나도 막 너한테 전화하려던 참이었어."
+   }
+  ],
+  "note": "형용사 coincidental. Is it just a coincidence?는 '그냥 우연일까?'"
+ },
+ {
+  "level": "beginner",
+  "expression": "collapse",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "무너지다, 붕괴하다; 쓰러지다",
+  "meaning_en": "To fall down suddenly; also to fail completely.",
+  "examples": [
+   {
+    "en": "He <b>collapsed</b> on the couch after his shift.",
+    "ko": "그는 근무 끝나고 소파에 쓰러지듯 누웠어."
+   }
+  ],
+  "note": "건물 붕괴, 회사·협상 결렬, 사람이 '쓰러지다'까지 두루 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "colorful",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "다채로운, 화려한; 개성 있는",
+  "meaning_en": "Full of bright colors; also interesting and lively.",
+  "examples": [
+   {
+    "en": "He has a <b>colorful</b> past.",
+    "ko": "그 사람 과거가 꽤 파란만장해."
+   }
+  ],
+  "note": "사람이나 이야기에 쓰면 '다사다난한, 독특한'. colorful language는 '거친 말, 욕설'을 돌려 말하는 것."
+ },
+ {
+  "level": "beginner",
+  "expression": "column",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기둥; (신문) 칼럼; (표의) 세로줄",
+  "meaning_en": "A tall post; a regular newspaper article; a vertical section of a table.",
+  "examples": [
+   {
+    "en": "Add the numbers in the second <b>column</b>.",
+    "ko": "두 번째 열의 숫자를 더해."
+   }
+  ],
+  "note": "엑셀에서 column은 세로 '열', row는 가로 '행'. 발음은 '칼럼'(n 묵음)."
+ },
+ {
+  "level": "beginner",
+  "expression": "combination",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조합; (자물쇠) 비밀번호",
+  "meaning_en": "A mix of different things; also the numbers that open a lock.",
+  "examples": [
+   {
+    "en": "Peanut butter and banana is a great <b>combination</b>.",
+    "ko": "땅콩버터랑 바나나는 최고의 조합이야."
+   }
+  ],
+  "note": "combination lock은 '번호 자물쇠'. 줄여서 combo라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "comedian",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "코미디언, 개그맨",
+  "meaning_en": "A person whose job is to make people laugh.",
+  "examples": [
+   {
+    "en": "My uncle thinks he's a <b>comedian</b>.",
+    "ko": "우리 삼촌은 자기가 개그맨인 줄 알아."
+   }
+  ],
+  "note": "'개그맨'은 콩글리시라 영어로는 comedian. 웃긴 친구에게 농담으로 Okay, comedian이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "comic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "만화(책); 코미디언",
+  "meaning_en": "A magazine or book of stories told in pictures; also a comedian.",
+  "examples": [
+   {
+    "en": "He's been collecting <b>comics</b> since he was ten.",
+    "ko": "그는 열 살 때부터 만화책을 모아 왔어."
+   }
+  ],
+  "note": "comic book(만화책), comic strip(신문 연재 만화). 형용사 comic은 '웃긴, 희극의'."
+ },
+ {
+  "level": "beginner",
+  "expression": "commit",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(범죄를) 저지르다; 전념하다, 약속하다",
+  "meaning_en": "To do something wrong or illegal; to promise to give your time or effort.",
+  "examples": [
+   {
+    "en": "I can't <b>commit</b> to anything until I see my schedule.",
+    "ko": "일정 보기 전까진 확답을 못 하겠어."
+   }
+  ],
+  "note": "명사 commitment(헌신, 약속). commit a crime(범죄를 저지르다). 연애에서 He won't commit은 '진지한 관계를 피한다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "communicate",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "의사소통하다, 전달하다",
+  "meaning_en": "To share information or feelings with others.",
+  "examples": [
+   {
+    "en": "We need to <b>communicate</b> better as a team.",
+    "ko": "우리 팀은 소통을 더 잘해야 해."
+   }
+  ],
+  "note": "명사 communication. 관계 문제의 단골 원인으로 lack of communication(소통 부족)이 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "complex",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "복잡한, 복합적인",
+  "meaning_en": "Having many connected parts; hard to understand.",
+  "examples": [
+   {
+    "en": "It's a <b>complex</b> issue with no easy answer.",
+    "ko": "쉽게 답이 나오지 않는 복잡한 문제야."
+   }
+  ],
+  "note": "명사 complex는 '단지'(apartment complex) 또는 '콤플렉스'(an inferiority complex). '외모 콤플렉스'는 insecurity가 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "concept",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개념, 발상",
+  "meaning_en": "An idea of how something is or could be.",
+  "examples": [
+   {
+    "en": "Some people just don't get the <b>concept</b> of personal space.",
+    "ko": "어떤 사람들은 개인 공간이란 개념을 아예 몰라."
+   }
+  ],
+  "note": "한국어 '콘셉트(컨셉)'는 영어로 theme나 idea가 더 자연스러울 때가 많아요(a party theme)."
+ },
+ {
+  "level": "beginner",
+  "expression": "conclusion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "결론, 결말",
+  "meaning_en": "The end of something, or a decision reached after thinking.",
+  "examples": [
+   {
+    "en": "Don't jump to <b>conclusions</b>.",
+    "ko": "성급하게 결론 내리지 마."
+   }
+  ],
+  "note": "jump to conclusions(속단하다), in conclusion(결론적으로). 동사 conclude."
+ },
+ {
+  "level": "beginner",
+  "expression": "condo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(분양) 아파트, 콘도",
+  "meaning_en": "An apartment that you own in a building with other owned units (short for condominium).",
+  "examples": [
+   {
+    "en": "They bought a <b>condo</b> downtown.",
+    "ko": "그들은 시내에 아파트를 샀어."
+   }
+  ],
+  "note": "미국에서 apartment는 보통 '월세 아파트', condo는 '소유한 아파트'. 한국의 '콘도(리조트)'와는 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "connection",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연결; 관계, 연줄",
+  "meaning_en": "A link between things; a relationship, or someone who can help you.",
+  "examples": [
+   {
+    "en": "The Wi-Fi <b>connection</b> here is terrible.",
+    "ko": "여기 와이파이 연결 상태가 최악이야."
+   }
+  ],
+  "note": "비행기 connection은 '환승편'. He got the job through connections는 '연줄로 취업했다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "considerate",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "사려 깊은, 배려하는",
+  "meaning_en": "Thinking about other people's feelings and needs.",
+  "examples": [
+   {
+    "en": "It was very <b>considerate</b> of you to call ahead.",
+    "ko": "미리 전화해 주다니 정말 배려심 깊으시네요."
+   }
+  ],
+  "note": "considerable(상당한)과 헷갈리기 쉬워요. considerate = 배려하는, considerable = 꽤 많은."
+ },
+ {
+  "level": "beginner",
+  "expression": "continent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대륙",
+  "meaning_en": "One of the large areas of land on Earth, like Asia or Africa.",
+  "examples": [
+   {
+    "en": "She's lived on three different <b>continents</b>.",
+    "ko": "그녀는 세 대륙에서 살아 봤어."
+   }
+  ],
+  "note": "영국에서 the Continent는 '(영국을 제외한) 유럽 대륙'을 가리켜요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cord",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전선, 줄, 끈",
+  "meaning_en": "A thick string or an electrical wire.",
+  "examples": [
+   {
+    "en": "Watch out, don't trip over the <b>cord</b>.",
+    "ko": "조심해, 전선에 걸려 넘어지지 마."
+   }
+  ],
+  "note": "cordless는 '무선의'. cut the cord는 '케이블 TV를 끊다' 또는 '부모에게서 독립하다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "costly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "값비싼; 대가가 큰",
+  "meaning_en": "Expensive; also causing loss or problems.",
+  "examples": [
+   {
+    "en": "That turned out to be a <b>costly</b> mistake.",
+    "ko": "그건 대가가 큰 실수로 드러났어."
+   }
+  ],
+  "note": "expensive는 주로 가격, costly는 '손해가 큰'이라는 결과에도 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "countless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "셀 수 없이 많은",
+  "meaning_en": "Too many to count.",
+  "examples": [
+   {
+    "en": "I've told you <b>countless</b> times to lock the door.",
+    "ko": "문 잠그라고 셀 수 없이 말했잖아."
+   }
+  ],
+  "note": "countless times는 '수도 없이'. a million times와 비슷한 과장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "courier",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "택배 기사, 배달원; 택배 회사",
+  "meaning_en": "A person or company that delivers packages and documents.",
+  "examples": [
+   {
+    "en": "I'll send the documents by <b>courier</b>.",
+    "ko": "서류는 퀵(택배)으로 보낼게."
+   }
+  ],
+  "note": "한국어 '퀵서비스'나 '택배'에 가까운 말. 발음은 '쿠리어'."
+ },
+ {
+  "level": "beginner",
+  "expression": "creepy",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "소름 끼치는, 섬뜩한",
+  "meaning_en": "Strange or scary in a way that makes you uncomfortable.",
+  "examples": [
+   {
+    "en": "That old house is so <b>creepy</b> at night.",
+    "ko": "그 낡은 집은 밤에 진짜 으스스해."
+   }
+  ],
+  "note": "사람에게 쓰면 '기분 나쁘게 들이대는, 소름 돋는'. He's kind of creepy는 꽤 강한 부정 평가예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "criminal",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "범죄자",
+  "meaning_en": "A person who has committed a crime.",
+  "examples": [
+   {
+    "en": "The police are still looking for the <b>criminals</b>.",
+    "ko": "경찰이 아직 범인들을 찾고 있어."
+   }
+  ],
+  "note": "형용사로 criminal record(전과). It's criminal!은 '말도 안 되게 부당해!'라는 과장 표현."
+ },
+ {
+  "level": "beginner",
+  "expression": "critical",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비판적인; 매우 중요한; 위독한",
+  "meaning_en": "Saying what is wrong; extremely important; very serious.",
+  "examples": [
+   {
+    "en": "Why are you always so <b>critical</b> of me?",
+    "ko": "너는 왜 맨날 나를 그렇게 비판해?"
+   }
+  ],
+  "note": "critical condition은 '위독한 상태', critical thinking은 '비판적 사고'. 문맥으로 뜻을 구분하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "criticize",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "비판하다, 흠잡다",
+  "meaning_en": "To say what you think is bad about someone or something.",
+  "examples": [
+   {
+    "en": "Stop <b>criticizing</b> everything I do.",
+    "ko": "내가 하는 거마다 흠잡지 좀 마."
+   }
+  ],
+  "note": "명사 criticism, 비평가는 critic. 영국식 철자는 criticise."
+ },
+ {
+  "level": "beginner",
+  "expression": "crooked",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비뚤어진, 굽은; 부정직한",
+  "meaning_en": "Not straight; also dishonest.",
+  "examples": [
+   {
+    "en": "The picture on the wall is <b>crooked</b>.",
+    "ko": "벽에 걸린 그림이 삐뚤어졌어."
+   }
+  ],
+  "note": "발음은 '크루키드'. a crooked cop은 '부패한 경찰'."
+ },
+ {
+  "level": "beginner",
+  "expression": "crop",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "농작물, 수확량",
+  "meaning_en": "Plants grown by farmers, or the amount harvested.",
+  "examples": [
+   {
+    "en": "The drought destroyed most of this year's <b>crops</b>.",
+    "ko": "가뭄으로 올해 농작물 대부분이 망가졌어."
+   }
+  ],
+  "note": "동사 crop은 '(사진을) 자르다'(crop a photo). crop top은 '배꼽티'."
+ },
+ {
+  "level": "beginner",
+  "expression": "cross",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "건너다; 교차하다",
+  "meaning_en": "To go from one side to the other.",
+  "examples": [
+   {
+    "en": "Look both ways before you <b>cross</b> the street.",
+    "ko": "길 건너기 전에 양쪽을 잘 봐."
+   }
+  ],
+  "note": "It crossed my mind는 '그 생각이 문득 들었어'. cross my fingers는 '행운을 빌다'."
+ },
+ {
+  "level": "beginner",
+  "expression": "crowd",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "군중, 인파; 무리",
+  "meaning_en": "A large group of people in one place.",
+  "examples": [
+   {
+    "en": "I hate big <b>crowds</b>, so I left early.",
+    "ko": "사람 많은 게 싫어서 일찍 나왔어."
+   }
+  ],
+  "note": "the wrong crowd는 '나쁜 친구들 무리'(He fell in with the wrong crowd). 형용사 crowded."
+ }
+]

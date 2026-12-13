@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "assertion",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "주장, 단언",
+  "meaning_en": "A confident statement.",
+  "examples": [
+   {
+    "en": "His <b>assertion</b> that he was innocent convinced no one.",
+    "ko": "무죄라는 그의 주장은 아무도 설득하지 못했다."
+   }
+  ],
+  "note": "assert는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "confession",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "자백, 고백",
+  "meaning_en": "Admitting something.",
+  "examples": [
+   {
+    "en": "I have a <b>confession</b> to make: I ate your cake.",
+    "ko": "고백할 게 있어. 네 케이크 내가 먹었어."
+   }
+  ],
+  "note": "confess는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "justification",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "정당화, 명분",
+  "meaning_en": "A good reason for doing something.",
+  "examples": [
+   {
+    "en": "There's no <b>justification</b> for violence.",
+    "ko": "폭력은 어떤 명분으로도 정당화될 수 없다."
+   }
+  ],
+  "note": "justify는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clarification",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "해명, 설명",
+  "meaning_en": "Making something clearer.",
+  "examples": [
+   {
+    "en": "I need some <b>clarification</b> on this point.",
+    "ko": "이 부분 좀 더 설명이 필요해요."
+   }
+  ],
+  "note": "clarify는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grievance",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "불만, 고충",
+  "meaning_en": "A complaint about unfair treatment.",
+  "examples": [
+   {
+    "en": "Workers listed their <b>grievances</b>.",
+    "ko": "노동자들이 고충을 나열했다."
+   }
+  ],
+  "note": "공식적인 불만이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plea",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "간청, 답변(법정)",
+  "meaning_en": "An urgent request; a statement in court.",
+  "examples": [
+   {
+    "en": "She made a <b>plea</b> for help.",
+    "ko": "그녀는 도움을 간청했다."
+   }
+  ],
+  "note": "plead guilty는 유죄를 인정하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inquiry",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "문의, 조사",
+  "meaning_en": "A question or official investigation.",
+  "examples": [
+   {
+    "en": "Thank you for your <b>inquiry</b>.",
+    "ko": "문의해 주셔서 감사합니다."
+   }
+  ],
+  "note": "enquiry는 영국식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "query",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "질문, 문의",
+  "meaning_en": "A question.",
+  "examples": [
+   {
+    "en": "Contact us with any <b>queries</b>.",
+    "ko": "궁금한 점은 연락 주세요."
+   }
+  ],
+  "note": "데이터베이스 쿼리도 같은 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "input",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "의견, 입력",
+  "meaning_en": "Ideas or information given.",
+  "examples": [
+   {
+    "en": "Thanks for your <b>input</b>.",
+    "ko": "의견 줘서 고마워."
+   }
+  ],
+  "note": "회의에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "oath",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "맹세, 선서",
+  "meaning_en": "A formal promise.",
+  "examples": [
+   {
+    "en": "The president took the <b>oath</b> of office.",
+    "ko": "대통령이 취임 선서를 했다."
+   }
+  ],
+  "note": "under oath는 선서한 상태로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flattery",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "아첨",
+  "meaning_en": "Too much praise.",
+  "examples": [
+   {
+    "en": "<b>Flattery</b> will get you nowhere.",
+    "ko": "아첨해도 소용없어."
+   }
+  ],
+  "note": "flatter는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pun",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "말장난",
+  "meaning_en": "A joke using a word's double meaning.",
+  "examples": [
+   {
+    "en": "Dad loves bad <b>puns</b>.",
+    "ko": "아빠는 썰렁한 말장난을 좋아해."
+   }
+  ],
+  "note": "아재 개그와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chitchat",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "잡담",
+  "meaning_en": "Light, casual talk.",
+  "examples": [
+   {
+    "en": "Enough <b>chitchat</b>; let's start.",
+    "ko": "잡담은 그만, 시작하자."
+   }
+  ],
+  "note": "small talk과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stutter",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "말을 더듬다",
+  "meaning_en": "To repeat sounds when speaking.",
+  "examples": [
+   {
+    "en": "He <b>stutters</b> when he's nervous.",
+    "ko": "그는 긴장하면 말을 더듬는다."
+   }
+  ],
+  "note": "stammer와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "proclaim",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "선언하다",
+  "meaning_en": "To announce publicly.",
+  "examples": [
+   {
+    "en": "They <b>proclaimed</b> him the winner.",
+    "ko": "그들은 그를 우승자로 선언했다."
+   }
+  ],
+  "note": "declare보다 엄숙해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plead",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "간청하다, 답변하다",
+  "meaning_en": "To beg; to answer a charge in court.",
+  "examples": [
+   {
+    "en": "He <b>pleaded</b> with her to stay.",
+    "ko": "그는 그녀에게 남아 달라고 애원했다."
+   }
+  ],
+  "note": "plead not guilty는 무죄를 주장하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eavesdrop",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "엿듣다",
+  "meaning_en": "To secretly listen.",
+  "examples": [
+   {
+    "en": "Were you <b>eavesdropping</b> on us?",
+    "ko": "너 우리 얘기 엿들었어?"
+   }
+  ],
+  "note": "overhear는 우연히 듣다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "preach",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "설교하다, 훈계하다",
+  "meaning_en": "To give a religious talk; to lecture.",
+  "examples": [
+   {
+    "en": "Don't <b>preach</b> to me about money.",
+    "ko": "돈 얘기로 나한테 훈계하지 마."
+   }
+  ],
+  "note": "preach to the choir는 이미 동의하는 사람에게 말하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ramble",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "횡설수설하다, 거닐다",
+  "meaning_en": "To talk too long without focus; to walk.",
+  "examples": [
+   {
+    "en": "Sorry, I'm <b>rambling</b>.",
+    "ko": "미안, 내가 말이 길어졌네."
+   }
+  ],
+  "note": "산책하다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "babble",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "재잘거리다, 옹알이하다",
+  "meaning_en": "To talk quickly and meaninglessly.",
+  "examples": [
+   {
+    "en": "The baby <b>babbled</b> happily.",
+    "ko": "아기가 즐겁게 옹알이했다."
+   }
+  ],
+  "note": "의미 없는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chatter",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "수다 떨다, 덜덜 떨다",
+  "meaning_en": "To talk quickly about small things; to rattle.",
+  "examples": [
+   {
+    "en": "My teeth were <b>chattering</b> from the cold.",
+    "ko": "추워서 이가 덜덜 떨렸다."
+   }
+  ],
+  "note": "명사로 수다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "banter",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "농담 주고받기",
+  "meaning_en": "Friendly teasing talk.",
+  "examples": [
+   {
+    "en": "I love the <b>banter</b> between them.",
+    "ko": "둘이 티격태격 농담하는 게 좋아."
+   }
+  ],
+  "note": "영국식 대화 문화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "refute",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "반박하다",
+  "meaning_en": "To prove wrong.",
+  "examples": [
+   {
+    "en": "She <b>refuted</b> every claim.",
+    "ko": "그녀는 모든 주장을 반박했다."
+   }
+  ],
+  "note": "deny보다 증거를 들어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paraphrase",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "바꿔 말하다",
+  "meaning_en": "To say in different words.",
+  "examples": [
+   {
+    "en": "Can you <b>paraphrase</b> that?",
+    "ko": "다른 말로 설명해 줄래?"
+   }
+  ],
+  "note": "인용 대신 쓰는 방법이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rephrase",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "바꿔 표현하다",
+  "meaning_en": "To say in a new way.",
+  "examples": [
+   {
+    "en": "Let me <b>rephrase</b> the question.",
+    "ko": "질문을 바꿔 말할게."
+   }
+  ],
+  "note": "오해를 풀 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "retort",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "되받아치다",
+  "meaning_en": "To reply sharply.",
+  "examples": [
+   {
+    "en": "\"Mind your own business,\" she <b>retorted</b>.",
+    "ko": "\"네 일이나 신경 써\"라고 그녀가 쏘아붙였다."
+   }
+  ],
+  "note": "날카로운 대꾸예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "allege",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "주장하다(증거 없이)",
+  "meaning_en": "To claim without proof.",
+  "examples": [
+   {
+    "en": "Police <b>allege</b> he stole the car.",
+    "ko": "경찰은 그가 차를 훔쳤다고 주장한다."
+   }
+  ],
+  "note": "allegedly는 ~라고 알려진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "engagement party",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "약혼 파티",
+  "meaning_en": "A party to celebrate an engagement.",
+  "examples": [
+   {
+    "en": "We're throwing an <b>engagement party</b> for them.",
+    "ko": "그들을 위해 약혼 파티를 열 거야."
+   }
+  ],
+  "note": "engagement는 약혼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bridal shower",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "신부 파티",
+  "meaning_en": "A party with gifts for a bride.",
+  "examples": [
+   {
+    "en": "Her friends threw a <b>bridal shower</b>.",
+    "ko": "친구들이 신부 파티를 열어 줬다."
+   }
+  ],
+  "note": "미국 문화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "baby shower",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "출산 축하 파티",
+  "meaning_en": "A party with gifts before a baby is born.",
+  "examples": [
+   {
+    "en": "We bought diapers for the <b>baby shower</b>.",
+    "ko": "베이비 샤워 선물로 기저귀를 샀다."
+   }
+  ],
+  "note": "shower는 선물 세례예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "farewell party",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "송별회",
+  "meaning_en": "A party for someone leaving.",
+  "examples": [
+   {
+    "en": "We had a <b>farewell party</b> for our boss.",
+    "ko": "상사 송별회를 했다."
+   }
+  ],
+  "note": "farewell은 작별이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surprise party",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "깜짝 파티",
+  "meaning_en": "A party the guest doesn't know about.",
+  "examples": [
+   {
+    "en": "Don't tell her about the <b>surprise party</b>!",
+    "ko": "깜짝 파티 얘기 걔한테 하지 마!"
+   }
+  ],
+  "note": "throw a surprise party로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "graduation party",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "졸업 파티",
+  "meaning_en": "A party to celebrate graduating.",
+  "examples": [
+   {
+    "en": "Are you coming to my <b>graduation party</b>?",
+    "ko": "내 졸업 파티 올 거야?"
+   }
+  ],
+  "note": "grad party로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carnival",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "카니발, 축제",
+  "meaning_en": "A festival with parades and fun.",
+  "examples": [
+   {
+    "en": "The town holds a <b>carnival</b> every spring.",
+    "ko": "그 마을은 매년 봄 축제를 연다."
+   }
+  ],
+  "note": "이동 놀이공원도 carnival이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "memorial",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "추모비, 추모식",
+  "meaning_en": "Something to remember the dead.",
+  "examples": [
+   {
+    "en": "We visited the war <b>memorial</b>.",
+    "ko": "전쟁 기념비를 방문했다."
+   }
+  ],
+  "note": "memorial service는 추도식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "RSVP",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "참석 여부 회신",
+  "meaning_en": "A reply to an invitation.",
+  "examples": [
+   {
+    "en": "Please <b>RSVP</b> by Friday.",
+    "ko": "금요일까지 참석 여부를 알려 주세요."
+   }
+  ],
+  "note": "프랑스어 répondez s'il vous plaît의 약자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guest list",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "손님 명단",
+  "meaning_en": "A list of invited people.",
+  "examples": [
+   {
+    "en": "Is my name on the <b>guest list</b>?",
+    "ko": "손님 명단에 내 이름 있어?"
+   }
+  ],
+  "note": "클럽 입장 명단에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hostess",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "여주인, 안내 직원",
+  "meaning_en": "A woman who hosts; a restaurant greeter.",
+  "examples": [
+   {
+    "en": "The <b>hostess</b> showed us to our table.",
+    "ko": "안내 직원이 테이블로 안내해 줬다."
+   }
+  ],
+  "note": "host의 여성형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrapping paper",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "포장지",
+  "meaning_en": "Decorative paper for gifts.",
+  "examples": [
+   {
+    "en": "We ran out of <b>wrapping paper</b>.",
+    "ko": "포장지가 다 떨어졌어."
+   }
+  ],
+  "note": "gift wrap이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "greeting card",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "축하 카드",
+  "meaning_en": "A card for special occasions.",
+  "examples": [
+   {
+    "en": "I wrote a message in the <b>greeting card</b>.",
+    "ko": "축하 카드에 메시지를 썼다."
+   }
+  ],
+  "note": "birthday card 등을 포함해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bouquet",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "꽃다발",
+  "meaning_en": "A bunch of flowers.",
+  "examples": [
+   {
+    "en": "The bride threw her <b>bouquet</b>.",
+    "ko": "신부가 부케를 던졌다."
+   }
+  ],
+  "note": "발음은 부케이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "confetti",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "색종이 조각",
+  "meaning_en": "Small pieces of colored paper thrown at celebrations.",
+  "examples": [
+   {
+    "en": "<b>Confetti</b> fell from the ceiling.",
+    "ko": "천장에서 색종이 조각이 떨어졌다."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "champagne",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "샴페인",
+  "meaning_en": "A sparkling French wine.",
+  "examples": [
+   {
+    "en": "Let's open the <b>champagne</b>!",
+    "ko": "샴페인 따자!"
+   }
+  ],
+  "note": "발음은 섐페인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Thanksgiving",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "추수감사절",
+  "meaning_en": "A US holiday in November.",
+  "examples": [
+   {
+    "en": "We eat turkey on <b>Thanksgiving</b>.",
+    "ko": "추수감사절엔 칠면조를 먹는다."
+   }
+  ],
+  "note": "11월 넷째 목요일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "New Year's Eve",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "새해 전날, 12월 31일",
+  "meaning_en": "The last night of the year.",
+  "examples": [
+   {
+    "en": "Where are you spending <b>New Year's Eve</b>?",
+    "ko": "12월 31일 어디서 보내?"
+   }
+  ],
+  "note": "카운트다운하는 날이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Halloween",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "핼러윈",
+  "meaning_en": "October 31, a costume holiday.",
+  "examples": [
+   {
+    "en": "What are you dressing up as for <b>Halloween</b>?",
+    "ko": "핼러윈에 뭘로 분장해?"
+   }
+  ],
+  "note": "trick or treat이 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lunar New Year",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "설날, 음력 설",
+  "meaning_en": "The new year by the lunar calendar.",
+  "examples": [
+   {
+    "en": "We visit our grandparents on <b>Lunar New Year</b>.",
+    "ko": "설날엔 조부모님 댁에 가."
+   }
+  ],
+  "note": "Chinese New Year라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "long weekend",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "연휴",
+  "meaning_en": "A weekend with an extra day off.",
+  "examples": [
+   {
+    "en": "It's a <b>long weekend</b>! Let's travel.",
+    "ko": "연휴다! 여행 가자."
+   }
+  ],
+  "note": "3일 연휴를 주로 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "public holiday",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "공휴일",
+  "meaning_en": "An official day off.",
+  "examples": [
+   {
+    "en": "Banks are closed on <b>public holidays</b>.",
+    "ko": "은행은 공휴일에 문을 닫는다."
+   }
+  ],
+  "note": "national holiday라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "decoration",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "장식",
+  "meaning_en": "Something that makes a place look nice.",
+  "examples": [
+   {
+    "en": "We put up Christmas <b>decorations</b>.",
+    "ko": "크리스마스 장식을 달았다."
+   }
+  ],
+  "note": "decorate는 동사예요."
+ }
+]

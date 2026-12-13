@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Let's touch base",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(잠깐) 연락해서 상황 공유하자",
+  "meaning_en": "Let's briefly talk to check in.",
+  "examples": [
+   {
+    "en": "Let's <b>touch base</b> next week about the launch.",
+    "ko": "다음 주에 출시 건으로 잠깐 얘기 나눠요."
+   }
+  ],
+  "note": "가볍게 근황·진행 상황을 확인하자는 비즈니스 단골 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's circle back",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "나중에 다시 얘기하자",
+  "meaning_en": "Let's return to this topic later.",
+  "examples": [
+   {
+    "en": "Good question. <b>Let's circle back</b> to that after lunch.",
+    "ko": "좋은 질문이에요. 그건 점심 먹고 다시 얘기해요."
+   }
+  ],
+  "note": "회의에서 주제를 잠시 미룰 때 써요. 너무 자주 쓰면 회피처럼 들려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll loop you in",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "너도 (메일·대화에) 넣어 줄게",
+  "meaning_en": "I'll include you in the conversation.",
+  "examples": [
+   {
+    "en": "<b>I'll loop you in</b> on the email thread.",
+    "ko": "그 메일 스레드에 너도 참조로 넣어 줄게."
+   }
+  ],
+  "note": "loop someone in = 정보 공유 대상에 포함시키다."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's take this offline",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이건 따로 얘기하자",
+  "meaning_en": "Let's discuss this separately, not in this meeting.",
+  "examples": [
+   {
+    "en": "This is getting detailed. <b>Let's take this offline</b>.",
+    "ko": "얘기가 너무 세부적으로 가네요. 이건 따로 얘기해요."
+   }
+  ],
+  "note": "온라인/오프라인과 상관없이 '회의 밖에서'라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm at capacity",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "더 이상 일을 받을 여유가 없어요",
+  "meaning_en": "I can't take on any more work.",
+  "examples": [
+   {
+    "en": "I'd love to help, but <b>I'm at capacity</b> this week.",
+    "ko": "돕고 싶은데 이번 주는 일이 꽉 찼어요."
+   }
+  ],
+  "note": "정중하게 업무를 거절할 때 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's out of scope",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그건 범위 밖이에요",
+  "meaning_en": "That isn't part of this project.",
+  "examples": [
+   {
+    "en": "Redesigning the app is <b>out of scope</b> for this sprint.",
+    "ko": "앱 리디자인은 이번 스프린트 범위가 아니에요."
+   }
+  ],
+  "note": "in scope(범위 안)도 함께 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What's the ETA?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "언제쯤 될까요?",
+  "meaning_en": "When do you expect it to be done or arrive?",
+  "examples": [
+   {
+    "en": "<b>What's the ETA</b> on the final report?",
+    "ko": "최종 보고서는 언제쯤 나올까요?"
+   }
+  ],
+  "note": "ETA = estimated time of arrival. 업무 완료 예상 시점에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Per my last email",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "지난 메일에서 말씀드렸듯이",
+  "meaning_en": "As I said in my previous email.",
+  "examples": [
+   {
+    "en": "<b>Per my last email</b>, the deadline is Friday.",
+    "ko": "지난번 메일에서 말씀드렸듯이 마감은 금요일입니다."
+   }
+  ],
+  "note": "'제 메일 안 읽으셨죠?'라는 은근한 짜증으로 들릴 수 있어 조심해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Going forward",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "앞으로는",
+  "meaning_en": "From now on.",
+  "examples": [
+   {
+    "en": "<b>Going forward</b>, please send reports by noon.",
+    "ko": "앞으로는 보고서를 정오까지 보내 주세요."
+   }
+  ],
+  "note": "from now on보다 업무적인 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you have the bandwidth?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(일을 맡을) 여유 있어요?",
+  "meaning_en": "Do you have time and energy for this?",
+  "examples": [
+   {
+    "en": "<b>Do you have the bandwidth</b> to take on another client?",
+    "ko": "고객 한 명 더 맡을 여유 있어요?"
+   }
+  ],
+  "note": "원래 통신 용어인데 사람의 업무 여력을 말할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "action items",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "해야 할 일, 후속 조치",
+  "meaning_en": "Tasks that need to be done after a meeting.",
+  "examples": [
+   {
+    "en": "Let's go over the <b>action items</b> before we finish.",
+    "ko": "끝내기 전에 할 일 목록을 정리하죠."
+   }
+  ],
+  "note": "회의록 마지막에 자주 들어가요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deliverables",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "결과물, 산출물",
+  "meaning_en": "Things that must be produced and handed over.",
+  "examples": [
+   {
+    "en": "What are the key <b>deliverables</b> for this phase?",
+    "ko": "이번 단계의 주요 결과물은 뭔가요?"
+   }
+  ],
+  "note": "주로 복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stakeholders",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이해관계자",
+  "meaning_en": "People who are affected by or interested in a project.",
+  "examples": [
+   {
+    "en": "We need to update all the <b>stakeholders</b>.",
+    "ko": "모든 이해관계자에게 상황을 알려야 해요."
+   }
+  ],
+  "note": "회사 내 관련 부서, 고객, 투자자 등을 두루 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's table this",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이건 보류합시다",
+  "meaning_en": "Let's postpone discussing this.",
+  "examples": [
+   {
+    "en": "We're out of time. <b>Let's table this</b> for now.",
+    "ko": "시간이 없네요. 이건 일단 보류하죠."
+   }
+  ],
+  "note": "미국에서는 '보류', 영국에서는 '안건으로 올리다'로 뜻이 반대일 수 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's on my radar",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "인지하고 있어요",
+  "meaning_en": "I'm aware of it and keeping track.",
+  "examples": [
+   {
+    "en": "Don't worry, the bug fix <b>is on my radar</b>.",
+    "ko": "걱정 마세요, 그 버그 수정 건 알고 있어요."
+   }
+  ],
+  "note": "아직 착수는 안 했을 수도 있다는 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Ping me",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "메시지 하나 줘",
+  "meaning_en": "Send me a quick message.",
+  "examples": [
+   {
+    "en": "<b>Ping me</b> when you're ready to start.",
+    "ko": "시작할 준비 되면 메시지 줘."
+   }
+  ],
+  "note": "슬랙·메신저로 짧게 연락하라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heads-down",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(방해 없이) 집중해서 일하는",
+  "meaning_en": "Focused intensely on work.",
+  "examples": [
+   {
+    "en": "I'll be <b>heads-down</b> on the report all afternoon.",
+    "ko": "오후 내내 보고서에 집중할 거예요."
+   }
+  ],
+  "note": "heads up(미리 알림)과 헷갈리지 마세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the top of my head",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "지금 바로 떠오르는 대로는",
+  "meaning_en": "Without checking or thinking carefully.",
+  "examples": [
+   {
+    "en": "<b>Off the top of my head</b>, I'd say about 200 users.",
+    "ko": "지금 생각나는 대로 말하면 사용자 200명 정도요."
+   }
+  ],
+  "note": "정확하지 않을 수 있다는 단서를 다는 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Just to clarify",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "확실히 하자면",
+  "meaning_en": "To make sure I understand correctly.",
+  "examples": [
+   {
+    "en": "<b>Just to clarify</b>, you need this by Monday?",
+    "ko": "확인차 여쭤보는데, 월요일까지 필요하신 거죠?"
+   }
+  ],
+  "note": "오해를 막으려고 다시 확인할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll follow up",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "후속으로 연락드릴게요",
+  "meaning_en": "I'll contact you again about this later.",
+  "examples": [
+   {
+    "en": "<b>I'll follow up</b> with the details tomorrow.",
+    "ko": "내일 자세한 내용 다시 연락드릴게요."
+   }
+  ],
+  "note": "follow-up email(후속 메일)도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "As discussed",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "논의한 대로",
+  "meaning_en": "As we talked about earlier.",
+  "examples": [
+   {
+    "en": "<b>As discussed</b>, I've attached the contract.",
+    "ko": "논의한 대로 계약서 첨부드립니다."
+   }
+  ],
+  "note": "회의 후 메일 첫 문장으로 아주 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's pick up where we left off",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "하던 데서부터 이어서 하죠",
+  "meaning_en": "Let's continue from where we stopped.",
+  "examples": [
+   {
+    "en": "Welcome back. <b>Let's pick up where we left off</b>.",
+    "ko": "다시 오셨네요. 하던 데서부터 이어 가죠."
+   }
+  ],
+  "note": "회의나 수업을 재개할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's sync up",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "한번 맞춰 보죠",
+  "meaning_en": "Let's meet to share updates and align.",
+  "examples": [
+   {
+    "en": "<b>Let's sync up</b> before the client call.",
+    "ko": "고객 통화 전에 한번 맞춰 봐요."
+   }
+  ],
+  "note": "sync는 synchronize의 줄임말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "push back (on something)",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(~에) 이의를 제기하다",
+  "meaning_en": "To disagree with or resist a suggestion.",
+  "examples": [
+   {
+    "en": "I'd like to <b>push back</b> a little <b>on</b> that timeline.",
+    "ko": "그 일정에 대해 조금 이의를 제기하고 싶어요."
+   }
+  ],
+  "note": "일정을 '미루다'라는 뜻도 있어요: push the meeting back."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take ownership",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "책임지고 맡다",
+  "meaning_en": "To accept full responsibility for something.",
+  "examples": [
+   {
+    "en": "I want you to <b>take ownership</b> of this project.",
+    "ko": "이 프로젝트는 당신이 책임지고 맡아 줬으면 해요."
+   }
+  ],
+  "note": "주인의식이라는 뉘앙스로 평가·피드백에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run something by someone",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "~에게 (의견을) 물어보다",
+  "meaning_en": "To tell someone about an idea to get their opinion.",
+  "examples": [
+   {
+    "en": "Can I <b>run</b> something <b>by</b> you quickly?",
+    "ko": "잠깐 의견 좀 여쭤봐도 될까요?"
+   }
+  ],
+  "note": "결정 전에 확인받는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quick win",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "빠르게 얻을 수 있는 성과",
+  "meaning_en": "An improvement that is easy and fast to achieve.",
+  "examples": [
+   {
+    "en": "Fixing the signup button would be a <b>quick win</b>.",
+    "ko": "가입 버튼 고치는 건 금방 성과 낼 수 있는 일이에요."
+   }
+  ],
+  "note": "low-hanging fruit와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scope creep",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "업무 범위가 슬금슬금 늘어남",
+  "meaning_en": "When a project keeps growing beyond its original plan.",
+  "examples": [
+   {
+    "en": "Watch out for <b>scope creep</b>. The client keeps adding features.",
+    "ko": "범위가 자꾸 늘어나는 거 조심해요. 고객이 계속 기능을 추가해요."
+   }
+  ],
+  "note": "프로젝트 관리 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "OOO",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "부재중",
+  "meaning_en": "Out of office.",
+  "examples": [
+   {
+    "en": "I'll be <b>OOO</b> Thursday and Friday.",
+    "ko": "목요일, 금요일은 부재중이에요."
+   }
+  ],
+  "note": "메신저 상태나 메일 자동응답에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "EOD",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "오늘 업무 마감 때까지",
+  "meaning_en": "End of day.",
+  "examples": [
+   {
+    "en": "Can you send it by <b>EOD</b>?",
+    "ko": "오늘 퇴근 전까지 보내 줄 수 있어요?"
+   }
+  ],
+  "note": "EOW(이번 주 마감까지)도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's hop on a call",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "잠깐 통화하죠",
+  "meaning_en": "Let's have a quick phone or video call.",
+  "examples": [
+   {
+    "en": "This is hard to explain by text. <b>Let's hop on a call</b>.",
+    "ko": "글로 설명하기 어렵네요. 잠깐 통화해요."
+   }
+  ],
+  "note": "hop on은 가볍게 '잠깐 들어가다'라는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you elaborate?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "좀 더 자세히 말씀해 주시겠어요?",
+  "meaning_en": "Could you explain in more detail?",
+  "examples": [
+   {
+    "en": "<b>Could you elaborate</b> on the risks you mentioned?",
+    "ko": "말씀하신 위험 요소를 좀 더 자세히 설명해 주시겠어요?"
+   }
+  ],
+  "note": "elaborate on something 형태로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I see your point, but",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "무슨 말씀인지 알겠지만",
+  "meaning_en": "I understand your view, but I disagree.",
+  "examples": [
+   {
+    "en": "<b>I see your point, but</b> the budget won't allow it.",
+    "ko": "무슨 말씀인지 알겠지만 예산상 어려워요."
+   }
+  ],
+  "note": "반대 의견을 부드럽게 꺼낼 때 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is that a hard deadline?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그 마감은 절대 못 바꾸는 건가요?",
+  "meaning_en": "Is the deadline fixed and not flexible?",
+  "examples": [
+   {
+    "en": "<b>Is that a hard deadline</b>, or can we have a few extra days?",
+    "ko": "그 마감은 확정인가요, 아니면 며칠 더 받을 수 있나요?"
+   }
+  ],
+  "note": "반대는 soft deadline(조정 가능한 마감)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm double-booked",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "일정이 겹쳤어요",
+  "meaning_en": "I have two appointments at the same time.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I'm double-booked</b> at 3. Can we move it?",
+    "ko": "죄송해요, 3시에 일정이 겹쳤어요. 옮길 수 있을까요?"
+   }
+  ],
+  "note": "캘린더 일정 충돌을 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's push the meeting",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "회의를 미루죠",
+  "meaning_en": "Let's move the meeting to a later time.",
+  "examples": [
+   {
+    "en": "<b>Let's push the meeting</b> to Thursday.",
+    "ko": "회의를 목요일로 미뤄요."
+   }
+  ],
+  "note": "push back과 같은 뜻으로 일정을 뒤로 옮길 때 써요. 앞당기는 건 move up."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We're behind schedule",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "일정이 밀렸어요",
+  "meaning_en": "We are later than planned.",
+  "examples": [
+   {
+    "en": "<b>We're</b> two weeks <b>behind schedule</b>.",
+    "ko": "일정이 2주 밀렸어요."
+   }
+  ],
+  "note": "반대는 ahead of schedule(예정보다 빠른)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We're on track",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "계획대로 가고 있어요",
+  "meaning_en": "Things are going as planned.",
+  "examples": [
+   {
+    "en": "Don't worry, <b>we're on track</b> to launch in May.",
+    "ko": "걱정 마세요, 5월 출시 계획대로 가고 있어요."
+   }
+  ],
+  "note": "off track은 계획에서 벗어났다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on the same page",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "생각이 같은, 같은 이해를 가진",
+  "meaning_en": "Agreeing or understanding things the same way.",
+  "examples": [
+   {
+    "en": "Let's make sure we're all <b>on the same page</b>.",
+    "ko": "다들 같은 이해를 하고 있는지 확인해 봐요."
+   }
+  ],
+  "note": "회의 마무리 때 아주 흔한 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's brainstorm",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "아이디어를 같이 내 보죠",
+  "meaning_en": "Let's come up with ideas together.",
+  "examples": [
+   {
+    "en": "<b>Let's brainstorm</b> some names for the new product.",
+    "ko": "신제품 이름 아이디어 같이 내 봐요."
+   }
+  ],
+  "note": "brainstorming session(아이디어 회의)도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The budget is tight",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "예산이 빠듯해요",
+  "meaning_en": "There isn't much money available.",
+  "examples": [
+   {
+    "en": "<b>The budget is tight</b> this quarter, so no new hires.",
+    "ko": "이번 분기는 예산이 빠듯해서 신규 채용은 없어요."
+   }
+  ],
+  "note": "tight는 시간·예산이 여유 없다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's find a time",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "시간 한번 잡아요",
+  "meaning_en": "Let's schedule a meeting.",
+  "examples": [
+   {
+    "en": "<b>Let's find a time</b> to go over the numbers.",
+    "ko": "수치 검토할 시간 한번 잡아요."
+   }
+  ],
+  "note": "메일 끝에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll keep you in the loop",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "진행 상황 계속 공유할게요",
+  "meaning_en": "I'll keep you updated.",
+  "examples": [
+   {
+    "en": "<b>I'll keep you in the loop</b> as things develop.",
+    "ko": "진행되는 대로 계속 공유드릴게요."
+   }
+  ],
+  "note": "Keep me in the loop(저한테도 공유해 주세요)로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You cut out",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "말이 끊겼어요",
+  "meaning_en": "Your audio stopped for a moment.",
+  "examples": [
+   {
+    "en": "Sorry, <b>you cut out</b>. Could you say that again?",
+    "ko": "죄송해요, 말이 끊겼어요. 다시 말씀해 주시겠어요?"
+   }
+  ],
+  "note": "화상·전화 회의에서 매우 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What's the priority here?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "여기서 우선순위가 뭐죠?",
+  "meaning_en": "Which task matters most right now?",
+  "examples": [
+   {
+    "en": "We can't do everything. <b>What's the priority here</b>?",
+    "ko": "다 할 순 없어요. 여기서 우선순위가 뭐죠?"
+   }
+  ],
+  "note": "업무가 몰릴 때 정리용으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I dropped the ball on this",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이건 제가 놓쳤어요",
+  "meaning_en": "I made a mistake by not doing what I should have.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I dropped the ball on this</b>. I'll fix it today.",
+    "ko": "죄송해요, 이건 제가 놓쳤어요. 오늘 바로 고칠게요."
+   }
+  ],
+  "note": "drop the ball(실수하다)을 업무 사과 문장으로 쓴 형태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you walk me through it?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "하나씩 설명해 주실래요?",
+  "meaning_en": "Can you explain it step by step?",
+  "examples": [
+   {
+    "en": "<b>Can you walk me through</b> the new process?",
+    "ko": "새 절차를 하나씩 설명해 주실 수 있어요?"
+   }
+  ],
+  "note": "walk someone through = 단계별로 안내하다."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's regroup",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "다시 모여서 정리하죠",
+  "meaning_en": "Let's meet again to reorganize our plan.",
+  "examples": [
+   {
+    "en": "Let's work on this separately and <b>regroup</b> at 4.",
+    "ko": "각자 작업하고 4시에 다시 모여 정리해요."
+   }
+  ],
+  "note": "계획이 틀어졌을 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moving parts",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "얽혀 있는 여러 요소",
+  "meaning_en": "Many separate elements that must work together.",
+  "examples": [
+   {
+    "en": "There are a lot of <b>moving parts</b> in this launch.",
+    "ko": "이번 출시에는 신경 쓸 요소가 많아요."
+   }
+  ],
+  "note": "복잡하다는 걸 돌려 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Sounds good to me",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "저는 좋아요",
+  "meaning_en": "I agree with that.",
+  "examples": [
+   {
+    "en": "Meeting at 10? <b>Sounds good to me</b>.",
+    "ko": "10시 회의요? 저는 좋아요."
+   }
+  ],
+  "note": "메일 답장으로 가장 흔한 동의 표현이에요."
+ }
+]

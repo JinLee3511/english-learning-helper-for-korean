@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Take a toll",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "타격을 주다, 무리가 가다",
+  "meaning_en": "To have a bad effect over time.",
+  "examples": [
+   {
+    "en": "Working nights is <b>taking a toll</b> on my health.",
+    "ko": "야간 근무 때문에 건강이 상하고 있어."
+   }
+  ],
+  "note": "take a toll on + 대상 형태로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take the edge off",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(고통·긴장을) 누그러뜨리다",
+  "meaning_en": "To make something less intense.",
+  "examples": [
+   {
+    "en": "A cup of tea might <b>take the edge off</b>.",
+    "ko": "차 한 잔이면 좀 진정될 거야."
+   }
+  ],
+  "note": "배고픔·통증·긴장 등에 다 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Talk someone's ear off",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "쉴 새 없이 말을 걸다",
+  "meaning_en": "To talk to someone for a very long time.",
+  "examples": [
+   {
+    "en": "My neighbor <b>talked my ear off</b> for an hour.",
+    "ko": "옆집 사람이 한 시간 동안 쉬지 않고 말했어."
+   }
+  ],
+  "note": "귀가 떨어질 정도로 말한다는 과장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Throw someone a curveball",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "예상 못한 난제를 던지다",
+  "meaning_en": "To surprise someone with something difficult.",
+  "examples": [
+   {
+    "en": "Life <b>threw us a curveball</b> when I lost my job.",
+    "ko": "내가 실직하면서 인생이 예상 밖으로 꼬였어."
+   }
+  ],
+  "note": "야구의 커브볼에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Tie up loose ends",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "남은 자잘한 일을 마무리하다",
+  "meaning_en": "To finish the small remaining tasks.",
+  "examples": [
+   {
+    "en": "I need a day to <b>tie up loose ends</b> before vacation.",
+    "ko": "휴가 전에 남은 일 정리하려면 하루 필요해."
+   }
+  ],
+  "note": "퇴사·휴가 전에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hear it through the grapevine",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "소문으로 듣다",
+  "meaning_en": "To learn something through gossip.",
+  "examples": [
+   {
+    "en": "I <b>heard it through the grapevine</b> that they're dating.",
+    "ko": "걔네 사귄다는 거 소문으로 들었어."
+   }
+  ],
+  "note": "grapevine은 비공식 소문 경로를 뜻해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Under fire",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "거센 비판을 받는",
+  "meaning_en": "Being strongly criticized.",
+  "examples": [
+   {
+    "en": "The company is <b>under fire</b> for its new policy.",
+    "ko": "그 회사는 새 정책 때문에 뭇매를 맞고 있어."
+   }
+  ],
+  "note": "뉴스에서 아주 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Up to speed",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(최신 정보를) 다 파악한",
+  "meaning_en": "Fully informed about the latest situation.",
+  "examples": [
+   {
+    "en": "Can you bring me <b>up to speed</b> on the project?",
+    "ko": "프로젝트 진행 상황 좀 알려 줄래?"
+   }
+  ],
+  "note": "get/bring someone up to speed 형태로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Up in arms",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "몹시 화가 난, 들고일어난",
+  "meaning_en": "Very angry and protesting.",
+  "examples": [
+   {
+    "en": "Parents are <b>up in arms</b> about the school's decision.",
+    "ko": "학부모들이 학교 결정에 들고일어났어."
+   }
+  ],
+  "note": "여러 사람이 집단으로 반발할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Wake up on the wrong side of the bed",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아침부터 기분이 언짢다",
+  "meaning_en": "To be grumpy for no clear reason.",
+  "examples": [
+   {
+    "en": "What's with Sam? Did he <b>wake up on the wrong side of the bed</b>?",
+    "ko": "샘 왜 저래? 아침부터 기분 안 좋은가?"
+   }
+  ],
+  "note": "get up on the wrong side of the bed라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Wear thin",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(인내심이) 바닥나다, 식상해지다",
+  "meaning_en": "To become weaker or less effective over time.",
+  "examples": [
+   {
+    "en": "My patience is <b>wearing thin</b>.",
+    "ko": "내 인내심도 바닥나고 있어."
+   }
+  ],
+  "note": "같은 농담이 식상해질 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get a word in edgewise",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(말할) 틈을 비집고 들어가다",
+  "meaning_en": "To manage to speak when someone else is talking a lot.",
+  "examples": [
+   {
+    "en": "She talked so much I couldn't <b>get a word in edgewise</b>.",
+    "ko": "그녀가 말을 너무 많이 해서 끼어들 틈이 없었어."
+   }
+  ],
+  "note": "주로 부정문으로 써요. 영국은 edgeways."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Without a hitch",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아무 문제 없이",
+  "meaning_en": "Smoothly, with no problems.",
+  "examples": [
+   {
+    "en": "The wedding went off <b>without a hitch</b>.",
+    "ko": "결혼식은 아무 탈 없이 진행됐어."
+   }
+  ],
+  "note": "go off without a hitch 형태가 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Go back to the basics",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "기본으로 돌아가다",
+  "meaning_en": "To return to the simplest, most important things.",
+  "examples": [
+   {
+    "en": "When my business struggled, I <b>went back to the basics</b>.",
+    "ko": "사업이 힘들어졌을 때 기본으로 돌아갔어."
+   }
+  ],
+  "note": "back to basics로 짧게도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Go the distance",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "끝까지 해내다",
+  "meaning_en": "To continue until the end.",
+  "examples": [
+   {
+    "en": "I didn't think he'd <b>go the distance</b>, but he finished the race.",
+    "ko": "끝까지 갈 줄 몰랐는데 완주했어."
+   }
+  ],
+  "note": "권투에서 마지막 라운드까지 버티는 데서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Go off the rails",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "궤도를 벗어나다, 엇나가다",
+  "meaning_en": "To start behaving in a wild or wrong way.",
+  "examples": [
+   {
+    "en": "The meeting <b>went off the rails</b> after ten minutes.",
+    "ko": "회의가 10분 만에 산으로 갔어."
+   }
+  ],
+  "note": "사람이 엇나갈 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get a kick out of something",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~이 무척 재밌다",
+  "meaning_en": "To enjoy something a lot.",
+  "examples": [
+   {
+    "en": "My dad <b>gets a kick out of</b> bad puns.",
+    "ko": "우리 아빠는 썰렁한 말장난을 엄청 좋아해."
+   }
+  ],
+  "note": "주로 소소한 재미에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get the short end of the stick",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "손해 보다, 불리한 쪽을 맡다",
+  "meaning_en": "To be treated unfairly or get the worst part.",
+  "examples": [
+   {
+    "en": "I always <b>get the short end of the stick</b> when we split chores.",
+    "ko": "집안일 나눌 때 맨날 내가 손해 봐."
+   }
+  ],
+  "note": "짧은 막대기를 뽑는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get wind of something",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~을 낌새 채다, 소문을 듣다",
+  "meaning_en": "To hear about something secret.",
+  "examples": [
+   {
+    "en": "If the boss <b>gets wind of</b> this, we're in trouble.",
+    "ko": "사장님이 이거 알게 되면 우리 큰일 나."
+   }
+  ],
+  "note": "냄새를 바람으로 맡는다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Give someone the benefit of the doubt",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~을 일단 믿어 주다",
+  "meaning_en": "To believe someone even though you're not sure.",
+  "examples": [
+   {
+    "en": "He's late again, but I'll <b>give him the benefit of the doubt</b>.",
+    "ko": "또 늦었지만 일단 믿어 줄게."
+   }
+  ],
+  "note": "의심스러워도 좋게 해석해 준다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Keep your chin up",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "기운 내",
+  "meaning_en": "Stay positive in a hard situation.",
+  "examples": [
+   {
+    "en": "<b>Keep your chin up</b>. Things will get better.",
+    "ko": "기운 내. 다 나아질 거야."
+   }
+  ],
+  "note": "Chin up(기운 내)의 긴 형태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Have a field day",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "신나게 물어뜯다, 신이 나다",
+  "meaning_en": "To enjoy something a lot, often at someone else's expense.",
+  "examples": [
+   {
+    "en": "The media will <b>have a field day</b> with this scandal.",
+    "ko": "언론이 이 스캔들로 신나게 떠들어 댈 거야."
+   }
+  ],
+  "note": "남의 실수를 즐길 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Straight from the horse's mouth",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "당사자에게서 직접",
+  "meaning_en": "Directly from the original source.",
+  "examples": [
+   {
+    "en": "I heard it <b>straight from the horse's mouth</b>. She's quitting.",
+    "ko": "본인한테 직접 들었어. 그녀가 그만둔대."
+   }
+  ],
+  "note": "소문이 아니라 확실한 정보라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hit a wall",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "벽에 부딪히다, 한계에 다다르다",
+  "meaning_en": "To reach a point where you can't progress.",
+  "examples": [
+   {
+    "en": "I <b>hit a wall</b> halfway through my thesis.",
+    "ko": "논문 쓰다가 중간에 벽에 부딪혔어."
+   }
+  ],
+  "note": "운동하다 지칠 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hit a nerve",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아픈 데를 건드리다",
+  "meaning_en": "To upset someone by mentioning a sensitive topic.",
+  "examples": [
+   {
+    "en": "My comment about his job seemed to <b>hit a nerve</b>.",
+    "ko": "그 사람 직장 얘기가 아픈 데를 건드린 것 같아."
+   }
+  ],
+  "note": "strike a nerve라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hold your tongue",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "말을 참다",
+  "meaning_en": "To stop yourself from saying something.",
+  "examples": [
+   {
+    "en": "I wanted to argue, but I <b>held my tongue</b>.",
+    "ko": "따지고 싶었지만 꾹 참았어."
+   }
+  ],
+  "note": "bite your tongue과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In the heat of the moment",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "순간 욱해서, 흥분한 김에",
+  "meaning_en": "Without thinking because of strong emotion.",
+  "examples": [
+   {
+    "en": "I said things I didn't mean <b>in the heat of the moment</b>.",
+    "ko": "순간 욱해서 진심 아닌 말을 했어."
+   }
+  ],
+  "note": "사과할 때 자주 붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In the works",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "진행 중인, 준비 중인",
+  "meaning_en": "Being planned or developed.",
+  "examples": [
+   {
+    "en": "A sequel is already <b>in the works</b>.",
+    "ko": "후속편이 이미 준비 중이래."
+   }
+  ],
+  "note": "in the pipeline과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Learn the ropes",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "요령을 익히다",
+  "meaning_en": "To learn how to do a new job.",
+  "examples": [
+   {
+    "en": "It took me a month to <b>learn the ropes</b> here.",
+    "ko": "여기서 일 요령 익히는 데 한 달 걸렸어."
+   }
+  ],
+  "note": "show someone the ropes(요령을 가르쳐 주다)와 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Just what the doctor ordered",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "딱 필요했던 것",
+  "meaning_en": "Exactly what was needed.",
+  "examples": [
+   {
+    "en": "A week at the beach was <b>just what the doctor ordered</b>.",
+    "ko": "바닷가에서 보낸 일주일이 딱 필요했던 거였어."
+   }
+  ],
+  "note": "휴식·음식 등에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Know the drill",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(늘 하던 거라) 어떻게 하는지 알다",
+  "meaning_en": "To know the usual procedure.",
+  "examples": [
+   {
+    "en": "You <b>know the drill</b>: phones off, bags under the seat.",
+    "ko": "다들 알죠? 휴대폰 끄고 가방은 의자 밑에."
+   }
+  ],
+  "note": "You know the drill 형태로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Leave someone hanging",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~을 기다리게 내버려 두다",
+  "meaning_en": "To not respond to someone.",
+  "examples": [
+   {
+    "en": "Don't <b>leave me hanging</b>. Are you coming or not?",
+    "ko": "애태우지 말고. 올 거야 말 거야?"
+   }
+  ],
+  "note": "하이파이브를 안 받아 줄 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let someone off the hook",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~을 봐주다, 책임에서 풀어 주다",
+  "meaning_en": "To excuse someone from a punishment or duty.",
+  "examples": [
+   {
+    "en": "I'll <b>let you off the hook</b> this time.",
+    "ko": "이번엔 봐줄게."
+   }
+  ],
+  "note": "off the hook은 '곤경에서 벗어난'이라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lose your touch",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "감이 떨어지다",
+  "meaning_en": "To lose a skill you used to have.",
+  "examples": [
+   {
+    "en": "I haven't cooked in years. I've <b>lost my touch</b>.",
+    "ko": "몇 년 동안 요리를 안 했더니 감이 떨어졌어."
+   }
+  ],
+  "note": "Still got it(아직 안 죽었어)과 대조돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "To make a long story short",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "간단히 말하면",
+  "meaning_en": "To summarize quickly.",
+  "examples": [
+   {
+    "en": "<b>To make a long story short</b>, we missed the flight.",
+    "ko": "짧게 말하면, 우리 비행기 놓쳤어."
+   }
+  ],
+  "note": "Long story short로 더 줄여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Make headway",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "진척을 보이다",
+  "meaning_en": "To make progress.",
+  "examples": [
+   {
+    "en": "We're finally <b>making headway</b> on the project.",
+    "ko": "드디어 프로젝트에 진척이 보여."
+   }
+  ],
+  "note": "어려운 일이 조금씩 나아갈 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Miss the mark",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "핵심을 놓치다, 기대에 못 미치다",
+  "meaning_en": "To fail to achieve the intended result.",
+  "examples": [
+   {
+    "en": "The ad campaign completely <b>missed the mark</b>.",
+    "ko": "그 광고 캠페인은 완전히 헛다리 짚었어."
+   }
+  ],
+  "note": "과녁을 빗나간다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Mixed feelings",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "복잡한 심경",
+  "meaning_en": "Both positive and negative feelings.",
+  "examples": [
+   {
+    "en": "I have <b>mixed feelings</b> about moving.",
+    "ko": "이사에 대해 마음이 복잡해."
+   }
+  ],
+  "note": "have mixed feelings about + 대상."
+ },
+ {
+  "level": "intermediate",
+  "expression": "My hands are tied",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "나도 어쩔 수가 없어",
+  "meaning_en": "I don't have the power to help.",
+  "examples": [
+   {
+    "en": "I'd love to give you a refund, but <b>my hands are tied</b>.",
+    "ko": "환불해 드리고 싶지만 제 권한 밖이에요."
+   }
+  ],
+  "note": "규정 때문에 못 해 줄 때 정중하게 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Neck and neck",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "막상막하인",
+  "meaning_en": "Very close in a competition.",
+  "examples": [
+   {
+    "en": "The two candidates are <b>neck and neck</b>.",
+    "ko": "두 후보가 막상막하야."
+   }
+  ],
+  "note": "경마에서 목 차이로 다투는 데서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "No strings attached",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아무 조건 없이",
+  "meaning_en": "Without any conditions.",
+  "examples": [
+   {
+    "en": "They gave us the money, <b>no strings attached</b>.",
+    "ko": "그들은 아무 조건 없이 돈을 줬어."
+   }
+  ],
+  "note": "연애에서는 '부담 없는 관계'라는 뜻으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not my cup of tea",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "내 취향이 아니야",
+  "meaning_en": "Not something I like.",
+  "examples": [
+   {
+    "en": "Horror movies are <b>not my cup of tea</b>.",
+    "ko": "공포 영화는 내 취향 아니야."
+   }
+  ],
+  "note": "정중하게 싫다고 할 때 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Make a mountain out of a molehill",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "별것 아닌 일을 크게 부풀리다",
+  "meaning_en": "To treat a small problem as a big one.",
+  "examples": [
+   {
+    "en": "It's just a scratch. Don't <b>make a mountain out of a molehill</b>.",
+    "ko": "그냥 긁힌 거야. 별것도 아닌 걸로 호들갑 떨지 마."
+   }
+  ],
+  "note": "두더지 흙더미를 산으로 만든다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On cloud nine",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "너무 행복한",
+  "meaning_en": "Extremely happy.",
+  "examples": [
+   {
+    "en": "She's been <b>on cloud nine</b> since the proposal.",
+    "ko": "그녀는 청혼받고 나서 완전 구름 위를 걷고 있어."
+   }
+  ],
+  "note": "over the moon과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On the fence",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(결정을 못 하고) 고민 중인",
+  "meaning_en": "Undecided.",
+  "examples": [
+   {
+    "en": "I'm still <b>on the fence</b> about the job offer.",
+    "ko": "그 일자리 제안은 아직 고민 중이야."
+   }
+  ],
+  "note": "sit on the fence는 '중립을 지키다'라는 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On the go",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "바쁘게 돌아다니는",
+  "meaning_en": "Very busy and active.",
+  "examples": [
+   {
+    "en": "I've been <b>on the go</b> all day.",
+    "ko": "하루 종일 바쁘게 돌아다녔어."
+   }
+  ],
+  "note": "snacks on the go(이동하며 먹는 간식)처럼도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Out of the blue",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "갑자기, 난데없이",
+  "meaning_en": "Suddenly and unexpectedly.",
+  "examples": [
+   {
+    "en": "My ex texted me <b>out of the blue</b>.",
+    "ko": "전 애인이 난데없이 문자를 보냈어."
+   }
+  ],
+  "note": "맑은 하늘에서 날벼락이라는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Out of the loop",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(정보에서) 소외된",
+  "meaning_en": "Not informed about what is happening.",
+  "examples": [
+   {
+    "en": "I've been on vacation, so I'm a bit <b>out of the loop</b>.",
+    "ko": "휴가 갔다 와서 돌아가는 상황을 잘 몰라."
+   }
+  ],
+  "note": "반대는 in the loop."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Over the moon",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "날아갈 듯 기쁜",
+  "meaning_en": "Extremely happy.",
+  "examples": [
+   {
+    "en": "We were <b>over the moon</b> when we heard the news.",
+    "ko": "그 소식 듣고 우리 날아갈 듯 기뻤어."
+   }
+  ],
+  "note": "영국에서 특히 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Over the top",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "지나친, 과한",
+  "meaning_en": "Too much; exaggerated.",
+  "examples": [
+   {
+    "en": "The decorations were a bit <b>over the top</b>.",
+    "ko": "장식이 좀 과했어."
+   }
+  ],
+  "note": "줄여서 OTT라고도 해요."
+ }
+]

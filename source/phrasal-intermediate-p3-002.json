@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "bank on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 믿고 기대다",
+  "meaning_en": "To rely on something happening.",
+  "examples": [
+   {
+    "en": "Don't <b>bank on</b> getting a bonus this year.",
+    "ko": "올해 보너스 받을 거라고 너무 믿지 마."
+   }
+  ],
+  "note": "은행에 맡긴 듯 확신한다는 이미지예요. 주로 부정문."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blurt something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "불쑥 말해 버리다",
+  "meaning_en": "To say something suddenly without thinking.",
+  "examples": [
+   {
+    "en": "I accidentally <b>blurted out</b> the surprise.",
+    "ko": "깜짝 파티 얘기를 나도 모르게 불쑥 말해 버렸어."
+   }
+  ],
+  "note": "비밀을 실수로 말할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bottle something up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(감정을) 꾹 참고 쌓아 두다",
+  "meaning_en": "To hide strong feelings instead of expressing them.",
+  "examples": [
+   {
+    "en": "It's not healthy to <b>bottle up</b> your feelings.",
+    "ko": "감정을 꾹꾹 눌러 담는 건 건강에 안 좋아."
+   }
+  ],
+  "note": "병에 넣고 마개를 닫는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fend someone off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(공격·질문을) 막아 내다",
+  "meaning_en": "To defend yourself against someone or something.",
+  "examples": [
+   {
+    "en": "The actor <b>fended off</b> questions about his divorce.",
+    "ko": "그 배우는 이혼에 관한 질문을 피해 갔어."
+   }
+  ],
+  "note": "귀찮은 사람·질문을 쳐낼 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "goof off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "빈둥거리다, 농땡이 치다",
+  "meaning_en": "To waste time instead of working.",
+  "examples": [
+   {
+    "en": "Stop <b>goofing off</b> and help me clean.",
+    "ko": "농땡이 그만 치고 청소 좀 도와."
+   }
+  ],
+  "note": "미국 구어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hit someone up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에게 연락하다",
+  "meaning_en": "To contact someone, often to make plans.",
+  "examples": [
+   {
+    "en": "<b>Hit me up</b> if you're free this weekend.",
+    "ko": "주말에 시간 되면 연락해."
+   }
+  ],
+  "note": "친구 사이 캐주얼한 표현이에요. 돈을 부탁할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold out for something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(더 좋은 것을) 버티며 기다리다",
+  "meaning_en": "To wait and refuse to accept less than you want.",
+  "examples": [
+   {
+    "en": "She's <b>holding out for</b> a better offer.",
+    "ko": "그녀는 더 좋은 제안이 올 때까지 버티는 중이야."
+   }
+  ],
+  "note": "hold out만 쓰면 '버티다, 견디다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jump on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에 재빨리 달려들다",
+  "meaning_en": "To quickly take an opportunity or start a task.",
+  "examples": [
+   {
+    "en": "That deal won't last. <b>Jump on</b> it!",
+    "ko": "그 할인 오래 안 가. 얼른 잡아!"
+   }
+  ],
+  "note": "업무에서 I'll jump on it(바로 처리할게요)도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kick in",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "효과가 나타나기 시작하다",
+  "meaning_en": "To start to have an effect.",
+  "examples": [
+   {
+    "en": "The painkillers should <b>kick in</b> soon.",
+    "ko": "진통제가 곧 듣기 시작할 거야."
+   }
+  ],
+  "note": "돈을 보태다(chip in)라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lay someone off",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "(경영상 이유로) 해고하다",
+  "meaning_en": "To end someone's job because there isn't enough work.",
+  "examples": [
+   {
+    "en": "The factory <b>laid off</b> 200 workers.",
+    "ko": "그 공장은 200명을 정리 해고했어."
+   }
+  ],
+  "note": "잘못 때문에 해고하는 fire와 달라요. 명사는 layoff."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nail something down",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "~을 확정하다",
+  "meaning_en": "To reach a final, clear decision.",
+  "examples": [
+   {
+    "en": "Let's <b>nail down</b> the date for the party.",
+    "ko": "파티 날짜 확정하자."
+   }
+  ],
+  "note": "못을 박듯 확실히 정한다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "root for someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 응원하다",
+  "meaning_en": "To support and hope someone succeeds.",
+  "examples": [
+   {
+    "en": "Who are you <b>rooting for</b> in the final?",
+    "ko": "결승에서 누구 응원해?"
+   }
+  ],
+  "note": "cheer for보다 '속으로 잘되길 바라는' 느낌도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shrug something off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 대수롭지 않게 넘기다",
+  "meaning_en": "To treat something as unimportant.",
+  "examples": [
+   {
+    "en": "He <b>shrugged off</b> the injury and kept playing.",
+    "ko": "그는 부상을 대수롭지 않게 넘기고 계속 뛰었어."
+   }
+  ],
+  "note": "어깨를 으쓱하는 동작에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slack off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "게으름 피우다, 대충 하다",
+  "meaning_en": "To work less hard than you should.",
+  "examples": [
+   {
+    "en": "I've been <b>slacking off</b> at the gym lately.",
+    "ko": "요즘 헬스를 좀 게을리했어."
+   }
+  ],
+  "note": "slacker는 게으름뱅이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stick up for someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~의 편을 들어 주다",
+  "meaning_en": "To defend someone who is being criticized.",
+  "examples": [
+   {
+    "en": "Thanks for <b>sticking up for</b> me in the meeting.",
+    "ko": "회의에서 내 편 들어 줘서 고마워."
+   }
+  ],
+  "note": "stand up for와 비슷하지만 더 구어적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "suck up to someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에게 아부하다",
+  "meaning_en": "To be too nice to someone to gain advantage.",
+  "examples": [
+   {
+    "en": "He's always <b>sucking up to</b> the boss.",
+    "ko": "걔는 맨날 사장한테 아부해."
+   }
+  ],
+  "note": "부정적인 표현이에요. 아부쟁이는 suck-up."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tag along",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "따라가다, 꼽사리 끼다",
+  "meaning_en": "To go somewhere with someone, often uninvited.",
+  "examples": [
+   {
+    "en": "Mind if I <b>tag along</b>?",
+    "ko": "나도 따라가도 돼?"
+   }
+  ],
+  "note": "부담 없이 끼고 싶을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "talk down to someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 깔보며 말하다",
+  "meaning_en": "To speak to someone as if they're not smart.",
+  "examples": [
+   {
+    "en": "Don't <b>talk down to</b> me. I'm not a child.",
+    "ko": "날 무시하는 투로 말하지 마. 나 애 아니야."
+   }
+  ],
+  "note": "가르치려 드는 말투를 비판할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tone something down",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 누그러뜨리다, 수위를 낮추다",
+  "meaning_en": "To make something less strong or extreme.",
+  "examples": [
+   {
+    "en": "Maybe <b>tone down</b> the jokes in front of your parents.",
+    "ko": "부모님 앞에선 농담 수위 좀 낮춰."
+   }
+  ],
+  "note": "색·말투·표현 등 다양하게 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wolf something down",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "허겁지겁 먹다",
+  "meaning_en": "To eat something very quickly.",
+  "examples": [
+   {
+    "en": "He <b>wolfed down</b> his lunch in five minutes.",
+    "ko": "걔 점심을 5분 만에 허겁지겁 먹어 치웠어."
+   }
+  ],
+  "note": "늑대처럼 먹는다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "zero in on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에 초점을 맞추다",
+  "meaning_en": "To focus closely on something.",
+  "examples": [
+   {
+    "en": "Let's <b>zero in on</b> the main problem.",
+    "ko": "핵심 문제에 집중해 보자."
+   }
+  ],
+  "note": "조준을 맞추는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "act out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(아이가) 말썽을 부리다",
+  "meaning_en": "To behave badly, often because of emotions.",
+  "examples": [
+   {
+    "en": "Kids often <b>act out</b> when they're tired.",
+    "ko": "애들은 피곤하면 자주 떼를 써."
+   }
+  ],
+  "note": "장면을 연기해 보다(act something out)라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bail on someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 바람맞히다, 약속을 깨다",
+  "meaning_en": "To leave or cancel plans with someone.",
+  "examples": [
+   {
+    "en": "Sorry to <b>bail on</b> you last night.",
+    "ko": "어젯밤에 약속 펑크 내서 미안해."
+   }
+  ],
+  "note": "bail만 쓰면 '빠지다, 튀다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beef something up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 강화하다",
+  "meaning_en": "To make something stronger or bigger.",
+  "examples": [
+   {
+    "en": "We need to <b>beef up</b> security.",
+    "ko": "보안을 강화해야 해."
+   }
+  ],
+  "note": "살을 붙여 튼튼하게 만든다는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boil down to something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "결국 ~로 귀결되다",
+  "meaning_en": "To have something as the main point.",
+  "examples": [
+   {
+    "en": "It all <b>boils down to</b> money.",
+    "ko": "결국 다 돈 문제야."
+   }
+  ],
+  "note": "국물을 졸여 핵심만 남긴다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "butter someone up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에게 아첨하다, 비위를 맞추다",
+  "meaning_en": "To be nice to someone to get something.",
+  "examples": [
+   {
+    "en": "He's <b>buttering</b> you <b>up</b> because he wants a favor.",
+    "ko": "걔가 너한테 부탁할 게 있어서 비위 맞추는 거야."
+   }
+  ],
+  "note": "suck up보다 가볍고 장난스러워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cash in on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 이용해 돈을 벌다",
+  "meaning_en": "To profit from a situation.",
+  "examples": [
+   {
+    "en": "Companies are <b>cashing in on</b> the trend.",
+    "ko": "회사들이 그 유행으로 한몫 챙기고 있어."
+   }
+  ],
+  "note": "남의 인기나 상황을 이용한다는 뉘앙스가 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clam up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "입을 꾹 다물다",
+  "meaning_en": "To suddenly stop talking.",
+  "examples": [
+   {
+    "en": "He <b>clammed up</b> when I asked about his ex.",
+    "ko": "전 여친 얘기 꺼내니까 입을 꾹 다물더라."
+   }
+  ],
+  "note": "조개(clam)가 입을 닫는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crank something out",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "~을 (빠르게) 대량으로 만들어 내다",
+  "meaning_en": "To produce something quickly and in large amounts.",
+  "examples": [
+   {
+    "en": "She <b>cranks out</b> a new novel every year.",
+    "ko": "그녀는 매년 새 소설을 찍어 내."
+   }
+  ],
+  "note": "질보다 양이라는 뉘앙스가 있을 수 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drag something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 질질 끌다",
+  "meaning_en": "To make something last longer than needed.",
+  "examples": [
+   {
+    "en": "Let's not <b>drag out</b> this meeting.",
+    "ko": "이 회의 질질 끌지 말자."
+   }
+  ],
+  "note": "drag on은 '(저절로) 길어지다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drum something up",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "(지지·관심을) 끌어모으다",
+  "meaning_en": "To try to get support or business.",
+  "examples": [
+   {
+    "en": "We're trying to <b>drum up</b> interest in the event.",
+    "ko": "행사에 관심을 끌어모으려고 노력 중이야."
+   }
+  ],
+  "note": "북을 쳐서 사람을 모으는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall back on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(어려울 때) ~에 기대다",
+  "meaning_en": "To use something when other options fail.",
+  "examples": [
+   {
+    "en": "It's good to have savings to <b>fall back on</b>.",
+    "ko": "기댈 수 있는 저축이 있으면 좋아."
+   }
+  ],
+  "note": "fallback(대비책)도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fess up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(잘못을) 털어놓다",
+  "meaning_en": "To admit something.",
+  "examples": [
+   {
+    "en": "Come on, <b>fess up</b>. Who ate my cookies?",
+    "ko": "자, 털어놔. 내 쿠키 누가 먹었어?"
+   }
+  ],
+  "note": "confess의 구어 줄임말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gear up (for something)",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(~을) 준비하다",
+  "meaning_en": "To prepare for something.",
+  "examples": [
+   {
+    "en": "The city is <b>gearing up for</b> the marathon.",
+    "ko": "도시가 마라톤 준비로 분주해."
+   }
+  ],
+  "note": "장비(gear)를 갖춘다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hash something out",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "~을 (논의해서) 결론 내다",
+  "meaning_en": "To discuss something in detail to settle it.",
+  "examples": [
+   {
+    "en": "We stayed late to <b>hash out</b> the details.",
+    "ko": "세부 사항을 정리하느라 늦게까지 남았어."
+   }
+  ],
+  "note": "의견 차이를 치열하게 논의할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jack something up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(가격을) 확 올리다",
+  "meaning_en": "To raise prices sharply.",
+  "examples": [
+   {
+    "en": "They <b>jacked up</b> the rent by 20 percent.",
+    "ko": "월세를 20퍼센트나 확 올렸어."
+   }
+  ],
+  "note": "자동차 잭으로 들어 올리는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kick something off",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "~을 시작하다",
+  "meaning_en": "To start an event or activity.",
+  "examples": [
+   {
+    "en": "Let's <b>kick off</b> the meeting with some good news.",
+    "ko": "좋은 소식으로 회의를 시작하죠."
+   }
+  ],
+  "note": "축구 킥오프에서 왔어요. 명사 kickoff도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live up to something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(기대에) 부응하다",
+  "meaning_en": "To be as good as expected.",
+  "examples": [
+   {
+    "en": "The movie didn't <b>live up to</b> the hype.",
+    "ko": "그 영화는 기대만큼은 아니었어."
+   }
+  ],
+  "note": "live up to expectations 형태로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loosen up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "긴장을 풀다",
+  "meaning_en": "To relax and become less serious.",
+  "examples": [
+   {
+    "en": "<b>Loosen up</b>! It's a party.",
+    "ko": "긴장 좀 풀어! 파티잖아."
+   }
+  ],
+  "note": "몸을 푸는 스트레칭에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "max something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(한도까지) 다 써 버리다",
+  "meaning_en": "To use all of something available.",
+  "examples": [
+   {
+    "en": "I <b>maxed out</b> my credit card on vacation.",
+    "ko": "휴가 때 카드 한도를 다 써 버렸어."
+   }
+  ],
+  "note": "maxed out = 한계에 이른, 지친."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick up on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 눈치채다",
+  "meaning_en": "To notice something that isn't obvious.",
+  "examples": [
+   {
+    "en": "Did you <b>pick up on</b> the tension between them?",
+    "ko": "걔들 사이 묘한 기류 눈치챘어?"
+   }
+  ],
+  "note": "분위기·뉘앙스를 알아챌 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pitch in",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(함께) 거들다",
+  "meaning_en": "To help with a shared task.",
+  "examples": [
+   {
+    "en": "If everyone <b>pitches in</b>, we'll finish fast.",
+    "ko": "다 같이 거들면 금방 끝나."
+   }
+  ],
+  "note": "chip in과 비슷하지만 돈보다 일손에 더 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play along",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "장단을 맞춰 주다",
+  "meaning_en": "To pretend to agree or cooperate.",
+  "examples": [
+   {
+    "en": "Just <b>play along</b> and act surprised.",
+    "ko": "그냥 맞춰 주고 놀란 척해."
+   }
+  ],
+  "note": "play along with someone 형태로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "polish something off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 해치우다, 다 먹어 치우다",
+  "meaning_en": "To finish something quickly.",
+  "examples": [
+   {
+    "en": "We <b>polished off</b> two pizzas.",
+    "ko": "우리 피자 두 판을 해치웠어."
+   }
+  ],
+  "note": "일을 끝낼 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rein something in",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 억제하다, 통제하다",
+  "meaning_en": "To control something more strictly.",
+  "examples": [
+   {
+    "en": "We need to <b>rein in</b> spending.",
+    "ko": "지출을 줄여야 해."
+   }
+  ],
+  "note": "말 고삐(rein)를 당기는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roll something out",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "(제품·서비스를) 출시하다",
+  "meaning_en": "To introduce something new to the public.",
+  "examples": [
+   {
+    "en": "The app will <b>roll out</b> the update next week.",
+    "ko": "앱이 다음 주에 업데이트를 배포할 거예요."
+   }
+  ],
+  "note": "명사 rollout(출시, 배포)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scale back",
+  "type": "구동사",
+  "context": "직장 · 일상",
+  "meaning_ko": "규모를 줄이다",
+  "meaning_en": "To reduce the size or amount of something.",
+  "examples": [
+   {
+    "en": "We had to <b>scale back</b> our plans.",
+    "ko": "계획을 축소해야 했어."
+   }
+  ],
+  "note": "scale down과 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shell out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(큰돈을) 쓰다",
+  "meaning_en": "To pay a lot of money, often unwillingly.",
+  "examples": [
+   {
+    "en": "I <b>shelled out</b> $300 for concert tickets.",
+    "ko": "콘서트 티켓에 300달러나 썼어."
+   }
+  ],
+  "note": "cough up과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sink in",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(사실이) 실감 나다",
+  "meaning_en": "To be fully understood or realized.",
+  "examples": [
+   {
+    "en": "It hasn't really <b>sunk in</b> that I'm moving abroad.",
+    "ko": "해외로 이사 간다는 게 아직 실감이 안 나."
+   }
+  ],
+  "note": "주로 hasn't sunk in yet 형태로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swing by",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "잠깐 들르다",
+  "meaning_en": "To visit a place briefly.",
+  "examples": [
+   {
+    "en": "I'll <b>swing by</b> your place after work.",
+    "ko": "퇴근하고 너희 집에 잠깐 들를게."
+   }
+  ],
+  "note": "stop by, drop by와 비슷해요."
+ }
+]

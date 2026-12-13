@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "Takes one to know one",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "사돈 남 말 하네",
+  "meaning_en": "You're criticizing someone for a fault you also have.",
+  "examples": [
+   {
+    "en": "\"You're so lazy.\" \"<b>Takes one to know one</b>.\"",
+    "ko": "\"너 진짜 게으르다.\" \"사돈 남 말 하네.\""
+   }
+  ],
+  "note": "유치한 말싸움에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Don't read into it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너무 깊게 생각하지 마",
+  "meaning_en": "Don't look for hidden meanings.",
+  "examples": [
+   {
+    "en": "I just said hi. <b>Don't read into it</b>.",
+    "ko": "그냥 인사한 거야. 깊게 생각하지 마."
+   }
+  ],
+  "note": "read into = 숨은 의미를 찾다."
+ },
+ {
+  "level": "advanced",
+  "expression": "I could get used to this",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 적응되겠는데",
+  "meaning_en": "I'd enjoy this if it continued.",
+  "examples": [
+   {
+    "en": "Breakfast in bed? <b>I could get used to this</b>.",
+    "ko": "침대에서 아침? 이거 익숙해지겠는데."
+   }
+  ],
+  "note": "좋은 상황을 즐길 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Not to brag, but",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "자랑은 아닌데",
+  "meaning_en": "Used before saying something boastful.",
+  "examples": [
+   {
+    "en": "<b>Not to brag, but</b> I aced the exam.",
+    "ko": "자랑은 아닌데 시험 만점 받았어."
+   }
+  ],
+  "note": "실제로는 자랑하는 반어적 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Don't knock it till you've tried it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "해 보지도 않고 욕하지 마",
+  "meaning_en": "Don't criticize something you haven't tried.",
+  "examples": [
+   {
+    "en": "Fried pickles are great. <b>Don't knock it till you've tried it</b>.",
+    "ko": "피클 튀김 맛있어. 먹어 보지도 않고 뭐라 하지 마."
+   }
+  ],
+  "note": "음식·취미 추천할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "You read my mind",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 마음 읽었네",
+  "meaning_en": "You thought of exactly what I was thinking.",
+  "examples": [
+   {
+    "en": "Coffee? <b>You read my mind</b>.",
+    "ko": "커피? 내 마음 읽었구나."
+   }
+  ],
+  "note": "타이밍이 딱 맞을 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I couldn't have put it better myself",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 해도 그보다 잘 말할 순 없었을 거야",
+  "meaning_en": "You said exactly what I think.",
+  "examples": [
+   {
+    "en": "Well said. <b>I couldn't have put it better myself</b>.",
+    "ko": "잘 말했어. 나도 그렇게 잘 말하진 못했을 거야."
+   }
+  ],
+  "note": "강한 동의를 표현해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "My thoughts exactly",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 생각이 딱 그거야",
+  "meaning_en": "I agree completely.",
+  "examples": [
+   {
+    "en": "\"We should leave early.\" \"<b>My thoughts exactly</b>.\"",
+    "ko": "\"일찍 출발해야겠다.\" \"내 생각이 딱 그거야.\""
+   }
+  ],
+  "note": "짧게 동의할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll be the bigger person",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 어른스럽게 굴게",
+  "meaning_en": "I'll act maturely even though they didn't.",
+  "examples": [
+   {
+    "en": "Fine, <b>I'll be the bigger person</b> and apologize first.",
+    "ko": "좋아, 내가 어른스럽게 먼저 사과할게."
+   }
+  ],
+  "note": "싸움 후 먼저 양보할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cry me a river",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그래서 어쩌라고 (빈정)",
+  "meaning_en": "I don't feel sorry for you.",
+  "examples": [
+   {
+    "en": "You only got a $1,000 bonus? <b>Cry me a river</b>.",
+    "ko": "보너스 천 달러밖에 못 받았다고? 그래서 어쩌라고."
+   }
+  ],
+  "note": "동정할 가치 없다는 비꼼이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "What's the worst that could happen?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "최악이라 봐야 뭐 별일 있겠어?",
+  "meaning_en": "It's not that risky.",
+  "examples": [
+   {
+    "en": "Just ask her out. <b>What's the worst that could happen?</b>",
+    "ko": "그냥 데이트 신청해. 최악이라 봐야 별일 있겠어?"
+   }
+  ],
+  "note": "용기를 북돋울 때 써요. 반어적으로 쓰이기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Here goes nothing",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "에라 모르겠다, 해 보자",
+  "meaning_en": "I'm about to try something that may fail.",
+  "examples": [
+   {
+    "en": "<b>Here goes nothing</b>. *jumps into the pool*",
+    "ko": "에라 모르겠다. *수영장에 뛰어든다*"
+   }
+  ],
+  "note": "도전 직전에 혼잣말처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Now or never",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "지금 아니면 기회 없어",
+  "meaning_en": "This is the only chance.",
+  "examples": [
+   {
+    "en": "The sale ends today. It's <b>now or never</b>.",
+    "ko": "세일 오늘 끝나. 지금 아니면 안 돼."
+   }
+  ],
+  "note": "결단을 촉구할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's get this over with",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "빨리 해치워 버리자",
+  "meaning_en": "Let's finish this unpleasant task quickly.",
+  "examples": [
+   {
+    "en": "Dentist time. <b>Let's get this over with</b>.",
+    "ko": "치과 갈 시간이야. 빨리 끝내 버리자."
+   }
+  ],
+  "note": "싫은 일을 할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's not worth the hassle",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그렇게까지 할 가치 없어",
+  "meaning_en": "It's too much trouble.",
+  "examples": [
+   {
+    "en": "Returning it online? <b>It's not worth the hassle</b>.",
+    "ko": "온라인으로 반품? 그 수고할 가치 없어."
+   }
+  ],
+  "note": "hassle(귀찮은 일)."
+ },
+ {
+  "level": "advanced",
+  "expression": "No harm, no foul",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "손해 본 거 없으면 됐어",
+  "meaning_en": "If no damage was done, there's no problem.",
+  "examples": [
+   {
+    "en": "You almost spilled it, but you didn't. <b>No harm, no foul</b>.",
+    "ko": "쏟을 뻔했지만 안 쏟았잖아. 그럼 된 거야."
+   }
+  ],
+  "note": "농구 용어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's no use",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "소용없어",
+  "meaning_en": "It's pointless.",
+  "examples": [
+   {
+    "en": "<b>It's no use</b> arguing with him. He never listens.",
+    "ko": "걔랑 따져 봐야 소용없어. 절대 안 들어."
+   }
+  ],
+  "note": "It's no use + -ing 형태로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Live and let live",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "서로 간섭하지 말고 살자",
+  "meaning_en": "Accept other people's choices.",
+  "examples": [
+   {
+    "en": "I don't like his style, but <b>live and let live</b>.",
+    "ko": "그 사람 스타일은 별로지만 서로 터치 안 하는 게 좋지."
+   }
+  ],
+  "note": "관용을 표현해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "So be it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그렇다면 할 수 없지",
+  "meaning_en": "I accept it.",
+  "examples": [
+   {
+    "en": "If they don't want to come, <b>so be it</b>.",
+    "ko": "걔네가 안 오겠다면 할 수 없지."
+   }
+  ],
+  "note": "체념 섞인 수용이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It is what it is",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어쩔 수 없지 뭐",
+  "meaning_en": "The situation can't be changed.",
+  "examples": [
+   {
+    "en": "We missed the flight. <b>It is what it is</b>.",
+    "ko": "비행기 놓쳤어. 어쩔 수 없지 뭐."
+   }
+  ],
+  "note": "현실을 받아들일 때 아주 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's a small price to pay",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그 정도면 감수할 만해",
+  "meaning_en": "It's worth the cost.",
+  "examples": [
+   {
+    "en": "Losing sleep is <b>a small price to pay</b> for a healthy baby.",
+    "ko": "잠 좀 못 자는 건 건강한 아기에 비하면 작은 대가야."
+   }
+  ],
+  "note": "더 큰 이익을 위한 희생을 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Say when",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "됐으면 말해",
+  "meaning_en": "Tell me when to stop pouring.",
+  "examples": [
+   {
+    "en": "Let me pour you some wine. <b>Say when</b>.",
+    "ko": "와인 따라 줄게. 됐으면 말해."
+   }
+  ],
+  "note": "대답은 When!이라고 재치 있게 하기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Off you go",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "자, 가 봐",
+  "meaning_en": "Go now.",
+  "examples": [
+   {
+    "en": "Bags packed? <b>Off you go</b>, then.",
+    "ko": "짐 다 쌌어? 그럼 가 봐."
+   }
+  ],
+  "note": "아이를 보낼 때 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Don't let it go to your head",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "우쭐대지 마",
+  "meaning_en": "Don't become arrogant because of it.",
+  "examples": [
+   {
+    "en": "You won, but <b>don't let it go to your head</b>.",
+    "ko": "이기긴 했지만 우쭐대지는 마."
+   }
+  ],
+  "note": "칭찬 뒤에 붙이는 농담이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Who died and made you boss?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "네가 뭔데 이래라저래라야?",
+  "meaning_en": "You have no right to give orders.",
+  "examples": [
+   {
+    "en": "Stop telling me what to do. <b>Who died and made you boss?</b>",
+    "ko": "나한테 이래라저래라 하지 마. 네가 뭔데?"
+   }
+  ],
+  "note": "무례하니 친한 사이에서만 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Be careful what you wish for",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "원하는 걸 조심해",
+  "meaning_en": "Getting what you want might not be good.",
+  "examples": [
+   {
+    "en": "You wanted more responsibility. <b>Be careful what you wish for</b>.",
+    "ko": "책임 더 원했잖아. 원하는 걸 조심했어야지."
+   }
+  ],
+  "note": "소원이 이뤄져도 문제가 생길 수 있다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Points for trying",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "노력은 인정",
+  "meaning_en": "At least you tried.",
+  "examples": [
+   {
+    "en": "The cake collapsed, but <b>points for trying</b>.",
+    "ko": "케이크가 무너졌지만 노력은 인정할게."
+   }
+  ],
+  "note": "A for effort라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's a wash",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "결국 본전이야, 그게 그거야",
+  "meaning_en": "The gains and losses cancel out.",
+  "examples": [
+   {
+    "en": "I saved on rent but pay more for gas, so <b>it's a wash</b>.",
+    "ko": "월세는 아꼈는데 기름값이 더 나와서 결국 본전이야."
+   }
+  ],
+  "note": "미국 구어 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "There's no telling",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어떻게 될지 알 수 없어",
+  "meaning_en": "It's impossible to know.",
+  "examples": [
+   {
+    "en": "<b>There's no telling</b> what he'll do next.",
+    "ko": "그가 다음에 뭘 할지는 아무도 몰라."
+   }
+  ],
+  "note": "There's no telling + 의문사절."
+ },
+ {
+  "level": "advanced",
+  "expression": "There are no two ways about it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "두말할 필요도 없어",
+  "meaning_en": "There's no other way to see it.",
+  "examples": [
+   {
+    "en": "It was a mistake. <b>There are no two ways about it</b>.",
+    "ko": "그건 실수였어. 두말할 필요 없어."
+   }
+  ],
+  "note": "확실성을 강조해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "You've outdone yourself",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이번엔 진짜 최고다",
+  "meaning_en": "You did even better than usual.",
+  "examples": [
+   {
+    "en": "This dinner is amazing. <b>You've outdone yourself</b>.",
+    "ko": "저녁 정말 맛있다. 이번엔 진짜 최고야."
+   }
+  ],
+  "note": "칭찬할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "That's not on",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그건 아니지, 용납 못 해",
+  "meaning_en": "That's not acceptable.",
+  "examples": [
+   {
+    "en": "Taking credit for my work? <b>That's not on</b>.",
+    "ko": "내 공을 가로채? 그건 아니지."
+   }
+  ],
+  "note": "영국 영어 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll make a note of it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "기억해 둘게",
+  "meaning_en": "I'll remember that.",
+  "examples": [
+   {
+    "en": "You prefer tea? <b>I'll make a note of it</b>.",
+    "ko": "차를 더 좋아한다고? 기억해 둘게."
+   }
+  ],
+  "note": "make a mental note(머릿속에 적어 두다)도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'm not made of stone",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나도 감정이 있는 사람이야",
+  "meaning_en": "I have feelings too.",
+  "examples": [
+   {
+    "en": "Of course I cried. <b>I'm not made of stone</b>.",
+    "ko": "당연히 울었지. 나도 목석은 아니야."
+   }
+  ],
+  "note": "감정 표현을 정당화할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Don't hold back",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "망설이지 말고 다 말해",
+  "meaning_en": "Say or do everything without restraint.",
+  "examples": [
+   {
+    "en": "Tell me what you really think. <b>Don't hold back</b>.",
+    "ko": "진짜 생각을 말해 줘. 망설이지 말고."
+   }
+  ],
+  "note": "전력을 다하라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll level with you",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "솔직하게 말할게",
+  "meaning_en": "I'll be completely honest.",
+  "examples": [
+   {
+    "en": "<b>I'll level with you</b>: the job is yours if you want it.",
+    "ko": "솔직히 말할게. 원하면 그 자리는 네 거야."
+   }
+  ],
+  "note": "중요한 사실을 털어놓을 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "What I meant was",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 말은 그러니까",
+  "meaning_en": "Used to clarify what you said.",
+  "examples": [
+   {
+    "en": "Sorry, <b>what I meant was</b> we need more time.",
+    "ko": "미안, 내 말은 시간이 더 필요하다는 거였어."
+   }
+  ],
+  "note": "오해를 바로잡을 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "That's not how I remember it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 기억은 다른데",
+  "meaning_en": "I remember it differently.",
+  "examples": [
+   {
+    "en": "You paid? <b>That's not how I remember it</b>.",
+    "ko": "네가 냈다고? 내 기억은 다른데."
+   }
+  ],
+  "note": "부드럽게 반박할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll leave you to it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그럼 하던 거 계속해",
+  "meaning_en": "I'll go and let you continue.",
+  "examples": [
+   {
+    "en": "Looks like you're busy. <b>I'll leave you to it</b>.",
+    "ko": "바빠 보이네. 하던 거 계속해."
+   }
+  ],
+  "note": "대화를 마무리하고 자리를 뜰 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's your call",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "네가 결정해",
+  "meaning_en": "It's your decision.",
+  "examples": [
+   {
+    "en": "Pizza or sushi? <b>It's your call</b>.",
+    "ko": "피자 아니면 초밥? 네가 정해."
+   }
+  ],
+  "note": "your decision의 구어 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's not up to me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 정하는 게 아니야",
+  "meaning_en": "I don't have the authority to decide.",
+  "examples": [
+   {
+    "en": "I'd love to hire you, but <b>it's not up to me</b>.",
+    "ko": "채용하고 싶지만 내가 정하는 게 아니야."
+   }
+  ],
+  "note": "결정권이 없음을 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll see what I can do",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어떻게 해 볼게",
+  "meaning_en": "I'll try to help.",
+  "examples": [
+   {
+    "en": "No tickets left? <b>I'll see what I can do</b>.",
+    "ko": "표가 없다고? 내가 어떻게 해 볼게."
+   }
+  ],
+  "note": "확답 없이 노력하겠다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's not the done thing",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그건 예의가 아니야",
+  "meaning_en": "It's not socially acceptable.",
+  "examples": [
+   {
+    "en": "Wearing white to a wedding <b>isn't the done thing</b>.",
+    "ko": "결혼식에 흰옷 입는 건 예의가 아니야."
+   }
+  ],
+  "note": "영국식 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Well, I never",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "세상에, 이럴 수가",
+  "meaning_en": "I'm shocked.",
+  "examples": [
+   {
+    "en": "<b>Well, I never</b>! Talking to your mother like that!",
+    "ko": "세상에! 엄마한테 그렇게 말하다니!"
+   }
+  ],
+  "note": "예스러운 놀람 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Don't hold it against me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 너무 미워하지 마",
+  "meaning_en": "Don't blame me for it.",
+  "examples": [
+   {
+    "en": "I voted for the other guy. <b>Don't hold it against me</b>.",
+    "ko": "나 다른 후보 찍었어. 너무 미워하지 마."
+   }
+  ],
+  "note": "hold something against someone = 원망하다."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's not and say we did",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "하지 말고 한 걸로 치자",
+  "meaning_en": "Let's skip it.",
+  "examples": [
+   {
+    "en": "Group project meeting? <b>Let's not and say we did</b>.",
+    "ko": "조별 과제 회의? 안 하고 한 걸로 치자."
+   }
+  ],
+  "note": "장난스러운 거절이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Spoken like a true",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "역시 ~답게 말하네",
+  "meaning_en": "You said that exactly like a typical (person).",
+  "examples": [
+   {
+    "en": "\"Sleep is for the weak.\" \"<b>Spoken like a true</b> college student.\"",
+    "ko": "\"잠은 약한 자나 자는 거야.\" \"역시 대학생답네.\""
+   }
+  ],
+  "note": "뒤에 직업·신분을 붙여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Don't get smart with me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "말대꾸하지 마, 까불지 마",
+  "meaning_en": "Don't be sarcastic or disrespectful to me.",
+  "examples": [
+   {
+    "en": "<b>Don't get smart with me</b>, young man.",
+    "ko": "까불지 마라, 이 녀석아."
+   }
+  ],
+  "note": "부모·선생님이 자주 하는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Just as well",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "오히려 잘됐네",
+  "meaning_en": "It's fortunate.",
+  "examples": [
+   {
+    "en": "The concert was canceled. <b>Just as well</b>. I was tired.",
+    "ko": "콘서트 취소됐어. 오히려 잘됐어. 피곤했거든."
+   }
+  ],
+  "note": "It's just as well (that)~ 형태로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fancy meeting you here",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여기서 다 만나네",
+  "meaning_en": "What a surprise to see you here.",
+  "examples": [
+   {
+    "en": "<b>Fancy meeting you here</b>! Do you shop here often?",
+    "ko": "여기서 다 만나네! 여기 자주 와?"
+   }
+  ],
+  "note": "우연한 만남에 써요."
+ }
+]

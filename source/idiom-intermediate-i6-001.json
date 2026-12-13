@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "A dime a dozen",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "흔해 빠진",
+  "meaning_en": "Very common and of little value.",
+  "examples": [
+   {
+    "en": "Coffee shops are <b>a dime a dozen</b> around here.",
+    "ko": "이 근처엔 카페가 널렸어."
+   }
+  ],
+  "note": "10센트에 12개라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A penny saved is a penny earned",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아끼는 게 버는 거다",
+  "meaning_en": "Saving money is as good as earning it.",
+  "examples": [
+   {
+    "en": "Skip the snack. <b>A penny saved is a penny earned</b>.",
+    "ko": "간식 사지 마. 아끼는 게 버는 거야."
+   }
+  ],
+  "note": "절약을 강조하는 속담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "All ears",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "귀 기울여 듣는",
+  "meaning_en": "Listening eagerly.",
+  "examples": [
+   {
+    "en": "Tell me everything. I'm <b>all ears</b>.",
+    "ko": "다 말해 봐. 귀 쫑긋 세우고 있어."
+   }
+  ],
+  "note": "I'm all ears 형태로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Bad egg",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "나쁜 녀석",
+  "meaning_en": "A dishonest or unpleasant person.",
+  "examples": [
+   {
+    "en": "Stay away from him. He's a <b>bad egg</b>.",
+    "ko": "걔 멀리해. 질이 안 좋아."
+   }
+  ],
+  "note": "bad apple과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Be in two minds",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "마음을 못 정하다",
+  "meaning_en": "To be unable to decide.",
+  "examples": [
+   {
+    "en": "I'm <b>in two minds</b> about moving to Seoul.",
+    "ko": "서울로 이사 갈지 마음을 못 정하겠어."
+   }
+  ],
+  "note": "미국은 of two minds라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Big cheese",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "거물, 높은 사람",
+  "meaning_en": "An important person.",
+  "examples": [
+   {
+    "en": "The <b>big cheese</b> is visiting our office today.",
+    "ko": "오늘 높으신 분이 우리 사무실에 와."
+   }
+  ],
+  "note": "농담조 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Blow it",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "망치다, 기회를 날리다",
+  "meaning_en": "To ruin a chance.",
+  "examples": [
+   {
+    "en": "I had one shot and I <b>blew it</b>.",
+    "ko": "기회가 한 번이었는데 날려 버렸어."
+   }
+  ],
+  "note": "I blew it(내가 망쳤어)이 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lose sleep over something",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~ 때문에 잠 못 이루다, 걱정하다",
+  "meaning_en": "To worry about something.",
+  "examples": [
+   {
+    "en": "Don't <b>lose sleep over</b> one bad grade.",
+    "ko": "성적 하나 때문에 잠 못 자지 마."
+   }
+  ],
+  "note": "주로 부정문으로 '걱정 마'라고 할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Call it quits",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "그만두다, 끝내다",
+  "meaning_en": "To stop doing something.",
+  "examples": [
+   {
+    "en": "After ten years, they <b>called it quits</b>.",
+    "ko": "10년 만에 그들은 끝냈어."
+   }
+  ],
+  "note": "관계·일을 끝낼 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Catch someone red-handed",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "현장에서 딱 잡다",
+  "meaning_en": "To catch someone in the act.",
+  "examples": [
+   {
+    "en": "I <b>caught him red-handed</b> eating my cake.",
+    "ko": "내 케이크 먹는 걸 현장에서 딱 잡았어."
+   }
+  ],
+  "note": "손에 피가 묻은 채 잡힌다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Clean as a whistle",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아주 깨끗한",
+  "meaning_en": "Very clean; innocent.",
+  "examples": [
+   {
+    "en": "His record is <b>clean as a whistle</b>.",
+    "ko": "그의 기록은 아주 깨끗해."
+   }
+  ],
+  "note": "전과가 없다는 뜻으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Come to blows",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "주먹다짐까지 가다",
+  "meaning_en": "To start fighting physically.",
+  "examples": [
+   {
+    "en": "They argued but didn't <b>come to blows</b>.",
+    "ko": "말다툼은 했지만 주먹다짐까진 안 갔어."
+   }
+  ],
+  "note": "말싸움이 격해질 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Cool it",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "진정해",
+  "meaning_en": "Calm down; stop.",
+  "examples": [
+   {
+    "en": "<b>Cool it</b>, guys. It's just a game.",
+    "ko": "얘들아, 진정해. 그냥 게임이잖아."
+   }
+  ],
+  "note": "명령형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Cross your mind",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "생각이 들다",
+  "meaning_en": "To think of something briefly.",
+  "examples": [
+   {
+    "en": "It never <b>crossed my mind</b> that she was lying.",
+    "ko": "그녀가 거짓말한다는 생각은 전혀 못 했어."
+   }
+  ],
+  "note": "주어는 생각한 내용이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Cup of joe",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "커피 한 잔",
+  "meaning_en": "A cup of coffee.",
+  "examples": [
+   {
+    "en": "I can't function without my morning <b>cup of joe</b>.",
+    "ko": "아침 커피 없인 정신이 안 들어."
+   }
+  ],
+  "note": "미국 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Down the road",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "나중에, 앞으로",
+  "meaning_en": "In the future.",
+  "examples": [
+   {
+    "en": "We might have kids <b>down the road</b>.",
+    "ko": "나중에 아이를 가질 수도 있어."
+   }
+  ],
+  "note": "down the line이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Drop someone a line",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~에게 연락하다",
+  "meaning_en": "To write or send a short message.",
+  "examples": [
+   {
+    "en": "<b>Drop me a line</b> when you get to Paris.",
+    "ko": "파리 도착하면 연락 줘."
+   }
+  ],
+  "note": "편지 시대 표현이지만 지금도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Every now and then",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "가끔",
+  "meaning_en": "Occasionally.",
+  "examples": [
+   {
+    "en": "I eat fast food <b>every now and then</b>.",
+    "ko": "가끔 패스트푸드 먹어."
+   }
+  ],
+  "note": "every so often과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Few and far between",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "드문, 가뭄에 콩 나듯",
+  "meaning_en": "Rare.",
+  "examples": [
+   {
+    "en": "Good jobs are <b>few and far between</b> here.",
+    "ko": "여기선 좋은 일자리가 드물어."
+   }
+  ],
+  "note": "rare의 구어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Fill someone's shoes",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~의 자리를 대신하다",
+  "meaning_en": "To replace someone successfully.",
+  "examples": [
+   {
+    "en": "It'll be hard to <b>fill her shoes</b>.",
+    "ko": "그녀의 빈자리를 채우긴 어려울 거야."
+   }
+  ],
+  "note": "전임자가 훌륭했을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Find your feet",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "적응하다, 자리를 잡다",
+  "meaning_en": "To become comfortable in a new situation.",
+  "examples": [
+   {
+    "en": "It took me a month to <b>find my feet</b> at school.",
+    "ko": "학교에 적응하는 데 한 달 걸렸어."
+   }
+  ],
+  "note": "영국 영어에서 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Fly the coop",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "떠나다, 독립하다",
+  "meaning_en": "To leave home or escape.",
+  "examples": [
+   {
+    "en": "All my kids have <b>flown the coop</b>.",
+    "ko": "우리 애들 다 독립했어."
+   }
+  ],
+  "note": "닭장(coop)을 떠난다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "For the birds",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "하찮은, 쓸데없는",
+  "meaning_en": "Worthless or silly.",
+  "examples": [
+   {
+    "en": "This meeting is <b>for the birds</b>.",
+    "ko": "이 회의 쓸데없어."
+   }
+  ],
+  "note": "미국 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get a grip",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "정신 차려",
+  "meaning_en": "Control your emotions.",
+  "examples": [
+   {
+    "en": "<b>Get a grip</b>! It's only a spider.",
+    "ko": "정신 차려! 그냥 거미잖아."
+   }
+  ],
+  "note": "과민 반응하는 사람에게 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get the message",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "알아듣다, 눈치채다",
+  "meaning_en": "To understand what someone means.",
+  "examples": [
+   {
+    "en": "She didn't call back. I <b>got the message</b>.",
+    "ko": "그녀가 연락 안 해서 눈치챘어."
+   }
+  ],
+  "note": "I get the message(알겠어, 됐어)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get the sack",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "잘리다",
+  "meaning_en": "To be fired.",
+  "examples": [
+   {
+    "en": "He <b>got the sack</b> for stealing.",
+    "ko": "그는 도둑질해서 잘렸어."
+   }
+  ],
+  "note": "영국 영어에서 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get under someone's skin",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~의 신경을 긁다",
+  "meaning_en": "To annoy someone.",
+  "examples": [
+   {
+    "en": "His whistling really <b>gets under my skin</b>.",
+    "ko": "그의 휘파람이 정말 신경 쓰여."
+   }
+  ],
+  "note": "끌린다는 뜻으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Give someone a piece of your mind",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~에게 한마디 하다, 따지다",
+  "meaning_en": "To tell someone angrily what you think.",
+  "examples": [
+   {
+    "en": "I'm going to <b>give him a piece of my mind</b>.",
+    "ko": "그 사람한테 한마디 해야겠어."
+   }
+  ],
+  "note": "화가 나서 따질 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Go down well",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "반응이 좋다",
+  "meaning_en": "To be received well.",
+  "examples": [
+   {
+    "en": "His speech <b>went down well</b> with the crowd.",
+    "ko": "그의 연설은 청중 반응이 좋았어."
+   }
+  ],
+  "note": "반대는 go down badly."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Mind over matter",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "정신력의 문제",
+  "meaning_en": "Willpower can overcome physical problems.",
+  "examples": [
+   {
+    "en": "Running in the cold is <b>mind over matter</b>.",
+    "ko": "추위에 달리는 건 정신력 문제야."
+   }
+  ],
+  "note": "의지로 극복하라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hands down",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "단연코, 압도적으로",
+  "meaning_en": "Easily; without doubt.",
+  "examples": [
+   {
+    "en": "This is <b>hands down</b> the best pizza in town.",
+    "ko": "여기가 단연코 동네 최고의 피자집이야."
+   }
+  ],
+  "note": "win hands down(쉽게 이기다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Have a heart",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "좀 봐줘, 인정 좀 베풀어",
+  "meaning_en": "Be kind or merciful.",
+  "examples": [
+   {
+    "en": "<b>Have a heart</b>. It's his first mistake.",
+    "ko": "좀 봐줘. 첫 실수잖아."
+   }
+  ],
+  "note": "부탁할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Have a screw loose",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "나사 하나 빠졌다",
+  "meaning_en": "To be a little crazy.",
+  "examples": [
+   {
+    "en": "He talks to his car. He must <b>have a screw loose</b>.",
+    "ko": "그 사람 차한테 말 걸어. 나사 하나 빠졌나 봐."
+   }
+  ],
+  "note": "농담조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Have your head screwed on",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "분별력 있다",
+  "meaning_en": "To be sensible.",
+  "examples": [
+   {
+    "en": "She's young, but she <b>has her head screwed on</b>.",
+    "ko": "그녀는 어리지만 생각이 똑바로 박혀 있어."
+   }
+  ],
+  "note": "has her head screwed on right라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You could hear a pin drop",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "쥐 죽은 듯 조용했다",
+  "meaning_en": "It was completely silent.",
+  "examples": [
+   {
+    "en": "When he walked in, <b>you could hear a pin drop</b>.",
+    "ko": "그가 들어오자 쥐 죽은 듯 조용해졌어."
+   }
+  ],
+  "note": "긴장된 정적을 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "High and dry",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "곤경에 버려진",
+  "meaning_en": "Abandoned without help.",
+  "examples": [
+   {
+    "en": "My ride left me <b>high and dry</b>.",
+    "ko": "태워 준다던 친구가 날 버려두고 갔어."
+   }
+  ],
+  "note": "leave someone high and dry."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hit or miss",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "되는 대로인, 복불복",
+  "meaning_en": "Sometimes good, sometimes bad.",
+  "examples": [
+   {
+    "en": "The food there is <b>hit or miss</b>.",
+    "ko": "거기 음식은 복불복이야."
+   }
+  ],
+  "note": "hit-and-miss라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hot under the collar",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "화가 난",
+  "meaning_en": "Angry or annoyed.",
+  "examples": [
+   {
+    "en": "He gets <b>hot under the collar</b> about politics.",
+    "ko": "그는 정치 얘기만 나오면 열받아."
+   }
+  ],
+  "note": "얼굴이 달아오른다는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In a bind",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "곤란한 처지에",
+  "meaning_en": "In a difficult situation.",
+  "examples": [
+   {
+    "en": "I'm <b>in a bind</b>. Can you lend me some money?",
+    "ko": "나 곤란한 상황이야. 돈 좀 빌려줄래?"
+   }
+  ],
+  "note": "in a jam, in a pickle과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In a flash",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "순식간에",
+  "meaning_en": "Very quickly.",
+  "examples": [
+   {
+    "en": "I'll be back <b>in a flash</b>.",
+    "ko": "금방 돌아올게."
+   }
+  ],
+  "note": "in no time과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In a jam",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "곤경에 빠진",
+  "meaning_en": "In trouble.",
+  "examples": [
+   {
+    "en": "My car broke down. I'm <b>in a jam</b>.",
+    "ko": "차가 고장 나서 곤란해."
+   }
+  ],
+  "note": "잼처럼 끈적하게 갇힌 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In full swing",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "한창인",
+  "meaning_en": "At the busiest or most active point.",
+  "examples": [
+   {
+    "en": "The party was <b>in full swing</b> when we arrived.",
+    "ko": "우리가 도착했을 때 파티가 한창이었어."
+   }
+  ],
+  "note": "행사·시즌에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Jump the queue",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "새치기하다",
+  "meaning_en": "To cut in line.",
+  "examples": [
+   {
+    "en": "Hey, don't <b>jump the queue</b>!",
+    "ko": "야, 새치기하지 마!"
+   }
+  ],
+  "note": "미국은 cut in line이라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Keep your shirt on",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "진정해, 서두르지 마",
+  "meaning_en": "Be patient; calm down.",
+  "examples": [
+   {
+    "en": "<b>Keep your shirt on</b>! I'm almost ready.",
+    "ko": "진정해! 거의 다 준비했어."
+   }
+  ],
+  "note": "hold your horses와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let your guard down",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "경계를 풀다",
+  "meaning_en": "To relax and stop being careful.",
+  "examples": [
+   {
+    "en": "Never <b>let your guard down</b> in a big city.",
+    "ko": "대도시에선 절대 경계를 풀지 마."
+   }
+  ],
+  "note": "마음을 열다는 뜻으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Light as a feather",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "깃털처럼 가벼운",
+  "meaning_en": "Very light.",
+  "examples": [
+   {
+    "en": "This new laptop is <b>light as a feather</b>.",
+    "ko": "이 새 노트북 깃털처럼 가벼워."
+   }
+  ],
+  "note": "무게를 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Little by little",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "조금씩",
+  "meaning_en": "Gradually.",
+  "examples": [
+   {
+    "en": "<b>Little by little</b>, my English improved.",
+    "ko": "조금씩 영어 실력이 늘었어."
+   }
+  ],
+  "note": "bit by bit과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Look like a million dollars",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "끝내주게 멋져 보이다",
+  "meaning_en": "To look very attractive.",
+  "examples": [
+   {
+    "en": "You <b>look like a million dollars</b> tonight.",
+    "ko": "오늘 밤 너 완전 멋있다."
+   }
+  ],
+  "note": "feel like a million bucks와 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lose your cool",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "냉정을 잃다",
+  "meaning_en": "To become angry.",
+  "examples": [
+   {
+    "en": "Don't <b>lose your cool</b> in front of the kids.",
+    "ko": "애들 앞에서 이성 잃지 마."
+   }
+  ],
+  "note": "keep your cool의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Next to nothing",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "거의 공짜로, 거의 없는",
+  "meaning_en": "Almost nothing.",
+  "examples": [
+   {
+    "en": "I bought this sofa for <b>next to nothing</b>.",
+    "ko": "이 소파 거의 공짜로 샀어."
+   }
+  ],
+  "note": "for next to nothing 형태가 흔해요."
+ }
+]

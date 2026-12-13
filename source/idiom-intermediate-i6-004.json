@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Not my day",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "오늘 되는 일이 없네",
+  "meaning_en": "Everything is going wrong for me today.",
+  "examples": [
+   {
+    "en": "I spilled coffee and missed the bus. <b>Not my day</b>.",
+    "ko": "커피 쏟고 버스도 놓쳤어. 오늘 되는 일이 없네."
+   }
+  ],
+  "note": "It's not my day로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Up to your ears",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(일에) 파묻힌",
+  "meaning_en": "Very busy with something.",
+  "examples": [
+   {
+    "en": "I'm <b>up to my ears</b> in homework.",
+    "ko": "숙제에 파묻혀 있어."
+   }
+  ],
+  "note": "up to your eyeballs라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Out of the question",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "절대 불가능한",
+  "meaning_en": "Impossible; not allowed.",
+  "examples": [
+   {
+    "en": "A raise this year is <b>out of the question</b>.",
+    "ko": "올해 월급 인상은 절대 불가야."
+   }
+  ],
+  "note": "강한 거절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Out of touch",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "현실을 모르는, 연락이 끊긴",
+  "meaning_en": "Not aware of current events; not in contact.",
+  "examples": [
+   {
+    "en": "Politicians are often <b>out of touch</b> with ordinary people.",
+    "ko": "정치인들은 종종 서민의 현실을 몰라."
+   }
+  ],
+  "note": "lose touch(연락이 끊기다)와 관련 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Paint yourself into a corner",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "스스로 궁지에 몰다",
+  "meaning_en": "To create a situation with no way out.",
+  "examples": [
+   {
+    "en": "By promising too much, he <b>painted himself into a corner</b>.",
+    "ko": "너무 많이 약속해서 그는 스스로 궁지에 몰렸어."
+   }
+  ],
+  "note": "방 바닥을 칠하다 구석에 갇히는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Pass the time",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "시간을 때우다",
+  "meaning_en": "To do something while waiting.",
+  "examples": [
+   {
+    "en": "We played cards to <b>pass the time</b>.",
+    "ko": "시간 때우려고 카드놀이를 했어."
+   }
+  ],
+  "note": "kill time과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Pull a face",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "얼굴을 찌푸리다",
+  "meaning_en": "To make a funny or disgusted expression.",
+  "examples": [
+   {
+    "en": "She <b>pulled a face</b> when she tasted the soup.",
+    "ko": "그녀는 수프를 맛보고 얼굴을 찡그렸어."
+   }
+  ],
+  "note": "make a face라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Push the boat out",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "돈을 펑펑 쓰다, 한턱내다",
+  "meaning_en": "To spend a lot to celebrate.",
+  "examples": [
+   {
+    "en": "Let's <b>push the boat out</b> for your birthday.",
+    "ko": "네 생일이니 크게 한번 쏘자."
+   }
+  ],
+  "note": "영국 영어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Read the fine print",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "작은 글씨까지 꼼꼼히 읽다",
+  "meaning_en": "To check the details of a contract.",
+  "examples": [
+   {
+    "en": "Always <b>read the fine print</b> before signing.",
+    "ko": "서명 전엔 항상 작은 글씨까지 읽어."
+   }
+  ],
+  "note": "영국은 small print."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Rough it",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "불편하게 지내다",
+  "meaning_en": "To live without comforts.",
+  "examples": [
+   {
+    "en": "We <b>roughed it</b> in a tent for a week.",
+    "ko": "일주일 동안 텐트에서 불편하게 지냈어."
+   }
+  ],
+  "note": "캠핑할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Run a mile",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(질색하며) 도망가다",
+  "meaning_en": "To try very hard to avoid something.",
+  "examples": [
+   {
+    "en": "If you mention marriage, he'll <b>run a mile</b>.",
+    "ko": "결혼 얘기 꺼내면 그는 질색하고 도망갈 거야."
+   }
+  ],
+  "note": "영국 영어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Run the risk",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "위험을 무릅쓰다",
+  "meaning_en": "To do something that could have a bad result.",
+  "examples": [
+   {
+    "en": "You <b>run the risk</b> of losing everything.",
+    "ko": "다 잃을 위험이 있어."
+   }
+  ],
+  "note": "run the risk of + -ing."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Save for a rainy day",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "만일에 대비해 저축하다",
+  "meaning_en": "To save money for future problems.",
+  "examples": [
+   {
+    "en": "I'm <b>saving for a rainy day</b>.",
+    "ko": "만일을 대비해 저축하고 있어."
+   }
+  ],
+  "note": "rainy day fund(비상금)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Second to none",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "누구에게도 뒤지지 않는",
+  "meaning_en": "The best.",
+  "examples": [
+   {
+    "en": "Their customer service is <b>second to none</b>.",
+    "ko": "그들의 고객 서비스는 최고야."
+   }
+  ],
+  "note": "칭찬할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Don't shoot the messenger",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "전달한 사람한테 화내지 마",
+  "meaning_en": "Don't blame me for bad news I'm only reporting.",
+  "examples": [
+   {
+    "en": "<b>Don't shoot the messenger</b>, but the trip is canceled.",
+    "ko": "나한테 화내지 마. 여행 취소됐대."
+   }
+  ],
+  "note": "나쁜 소식을 전할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Skeleton crew",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "최소 인원",
+  "meaning_en": "The minimum number of staff.",
+  "examples": [
+   {
+    "en": "Only a <b>skeleton crew</b> works on holidays.",
+    "ko": "휴일엔 최소 인원만 근무해."
+   }
+  ],
+  "note": "skeleton staff라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Smell fishy",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "수상한 냄새가 나다",
+  "meaning_en": "To seem suspicious.",
+  "examples": [
+   {
+    "en": "His story <b>smells fishy</b> to me.",
+    "ko": "그의 이야기는 수상해."
+   }
+  ],
+  "note": "Something's fishy(뭔가 수상해)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Spill your guts",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "속을 다 털어놓다",
+  "meaning_en": "To tell everything you know or feel.",
+  "examples": [
+   {
+    "en": "After a few drinks, he <b>spilled his guts</b>.",
+    "ko": "술 몇 잔 들어가자 그는 속을 다 털어놨어."
+   }
+  ],
+  "note": "spill the beans보다 감정적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Start off on the right foot",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "첫출발을 잘하다",
+  "meaning_en": "To begin well.",
+  "examples": [
+   {
+    "en": "Let's <b>start off on the right foot</b> this year.",
+    "ko": "올해는 첫출발을 잘해 보자."
+   }
+  ],
+  "note": "get off on the wrong foot의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Step up your game",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "실력을 끌어올리다",
+  "meaning_en": "To improve your performance.",
+  "examples": [
+   {
+    "en": "If you want the promotion, <b>step up your game</b>.",
+    "ko": "승진하고 싶으면 분발해."
+   }
+  ],
+  "note": "up your game이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Stir the pot",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "분란을 일으키다",
+  "meaning_en": "To cause trouble deliberately.",
+  "examples": [
+   {
+    "en": "She loves to <b>stir the pot</b> in group chats.",
+    "ko": "그녀는 단톡방에서 분란 일으키는 걸 좋아해."
+   }
+  ],
+  "note": "pot stirrer(분란꾼)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Stop at nothing",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "무슨 짓이든 하다",
+  "meaning_en": "To do anything to get what you want.",
+  "examples": [
+   {
+    "en": "He'll <b>stop at nothing</b> to win.",
+    "ko": "그는 이기기 위해서라면 무슨 짓이든 할 거야."
+   }
+  ],
+  "note": "목적을 위해 수단을 가리지 않는다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take a turn for the worse",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(상황이) 악화되다",
+  "meaning_en": "To become worse.",
+  "examples": [
+   {
+    "en": "Her health <b>took a turn for the worse</b>.",
+    "ko": "그녀의 건강이 악화됐어."
+   }
+  ],
+  "note": "반대는 take a turn for the better."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take sides",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "편을 들다",
+  "meaning_en": "To support one person in an argument.",
+  "examples": [
+   {
+    "en": "I don't want to <b>take sides</b>.",
+    "ko": "난 누구 편도 들고 싶지 않아."
+   }
+  ],
+  "note": "친구들 싸움에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take the heat",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "비난을 감수하다",
+  "meaning_en": "To accept criticism.",
+  "examples": [
+   {
+    "en": "The manager <b>took the heat</b> for the team's mistake.",
+    "ko": "매니저가 팀의 실수에 대한 비난을 떠안았어."
+   }
+  ],
+  "note": "take the heat off(부담을 덜어 주다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Talk turkey",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "진지하게 본론을 얘기하다",
+  "meaning_en": "To discuss seriously, especially business.",
+  "examples": [
+   {
+    "en": "Okay, let's <b>talk turkey</b>. What's your price?",
+    "ko": "좋아요, 본론으로 들어가죠. 얼마예요?"
+   }
+  ],
+  "note": "미국 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The bigger they are, the harder they fall",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "높이 오를수록 떨어지면 크게 다친다",
+  "meaning_en": "Powerful people suffer more when they fail.",
+  "examples": [
+   {
+    "en": "Don't fear the champion. <b>The bigger they are, the harder they fall</b>.",
+    "ko": "챔피언 겁내지 마. 큰 놈일수록 크게 넘어져."
+   }
+  ],
+  "note": "약자를 격려할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "There's no place like home",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "집만 한 곳이 없다",
+  "meaning_en": "Home is the best place.",
+  "examples": [
+   {
+    "en": "Great trip, but <b>there's no place like home</b>.",
+    "ko": "여행 좋았지만 집만 한 곳이 없어."
+   }
+  ],
+  "note": "여행 후에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Think twice",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "다시 한번 생각하다",
+  "meaning_en": "To consider carefully.",
+  "examples": [
+   {
+    "en": "<b>Think twice</b> before you quit.",
+    "ko": "그만두기 전에 다시 한번 생각해."
+   }
+  ],
+  "note": "without thinking twice(망설임 없이)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Tip your hat to",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~에게 경의를 표하다",
+  "meaning_en": "To show respect or credit.",
+  "examples": [
+   {
+    "en": "I <b>tip my hat to</b> the organizers.",
+    "ko": "주최 측에 경의를 표합니다."
+   }
+  ],
+  "note": "hats off to와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Under lock and key",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "철통같이 보관된",
+  "meaning_en": "Locked up safely.",
+  "examples": [
+   {
+    "en": "The diamonds are kept <b>under lock and key</b>.",
+    "ko": "다이아몬드는 철통같이 보관돼 있어."
+   }
+  ],
+  "note": "사람이 감금된 상태에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Wear and tear",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(사용에 따른) 마모",
+  "meaning_en": "Damage from normal use.",
+  "examples": [
+   {
+    "en": "The sofa shows some <b>wear and tear</b>.",
+    "ko": "소파가 좀 닳았어."
+   }
+  ],
+  "note": "임대 계약서에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A whole new ball game",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "완전히 다른 상황",
+  "meaning_en": "A completely different situation.",
+  "examples": [
+   {
+    "en": "Managing people is <b>a whole new ball game</b>.",
+    "ko": "사람을 관리하는 건 완전히 다른 얘기야."
+   }
+  ],
+  "note": "a different ball game이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let it all hang out",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "마음껏 풀어지다",
+  "meaning_en": "To relax and be yourself.",
+  "examples": [
+   {
+    "en": "On vacation, I just <b>let it all hang out</b>.",
+    "ko": "휴가 때는 그냥 마음껏 풀어져."
+   }
+  ],
+  "note": "격식을 버린다는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lose touch",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "연락이 끊기다",
+  "meaning_en": "To stop being in contact.",
+  "examples": [
+   {
+    "en": "We <b>lost touch</b> after high school.",
+    "ko": "고등학교 이후로 연락이 끊겼어."
+   }
+  ],
+  "note": "keep in touch의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Make up for lost time",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "잃어버린 시간을 만회하다",
+  "meaning_en": "To do a lot of something you missed.",
+  "examples": [
+   {
+    "en": "We're <b>making up for lost time</b> after years apart.",
+    "ko": "몇 년 떨어져 있었던 시간을 만회하고 있어."
+   }
+  ],
+  "note": "오랜만에 만난 사람들에게 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Ringing off the hook",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "전화가 쉴 새 없이 울리는",
+  "meaning_en": "Receiving many calls.",
+  "examples": [
+   {
+    "en": "Our phones have been <b>ringing off the hook</b> since the ad.",
+    "ko": "광고 나간 뒤로 전화가 불이 나."
+   }
+  ],
+  "note": "인기·문의 폭주를 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Peace of mind",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "마음의 평화, 안심",
+  "meaning_en": "Freedom from worry.",
+  "examples": [
+   {
+    "en": "Insurance gives me <b>peace of mind</b>.",
+    "ko": "보험이 있으니 마음이 놓여."
+   }
+  ],
+  "note": "piece of mind로 잘못 쓰기 쉬워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Quick on the uptake",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "이해가 빠른",
+  "meaning_en": "Fast at understanding.",
+  "examples": [
+   {
+    "en": "She's <b>quick on the uptake</b>. You only explain once.",
+    "ko": "그녀는 이해가 빨라서 한 번만 설명하면 돼."
+   }
+  ],
+  "note": "반대는 slow on the uptake."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Right as rain",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "완전히 괜찮은",
+  "meaning_en": "Perfectly fine.",
+  "examples": [
+   {
+    "en": "Get some sleep and you'll be <b>right as rain</b>.",
+    "ko": "좀 자면 멀쩡해질 거야."
+   }
+  ],
+  "note": "회복을 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take a beating",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "크게 손해 보다, 두들겨 맞다",
+  "meaning_en": "To suffer damage or defeat.",
+  "examples": [
+   {
+    "en": "My savings <b>took a beating</b> last year.",
+    "ko": "작년에 내 저축이 크게 줄었어."
+   }
+  ],
+  "note": "stocks took a beating(주가가 폭락했다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take a breather",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "잠깐 숨 돌리다",
+  "meaning_en": "To rest for a short time.",
+  "examples": [
+   {
+    "en": "Let's <b>take a breather</b> before the next part.",
+    "ko": "다음으로 넘어가기 전에 잠깐 쉬자."
+   }
+  ],
+  "note": "take a break와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take it on the chin",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(불운을) 담담히 받아들이다",
+  "meaning_en": "To accept a bad situation bravely.",
+  "examples": [
+   {
+    "en": "He lost, but he <b>took it on the chin</b>.",
+    "ko": "그는 졌지만 담담히 받아들였어."
+   }
+  ],
+  "note": "권투에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take something in stride",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "대수롭지 않게 받아들이다",
+  "meaning_en": "To deal with something calmly.",
+  "examples": [
+   {
+    "en": "She <b>took the bad news in stride</b>.",
+    "ko": "그녀는 나쁜 소식을 담담하게 받아들였어."
+   }
+  ],
+  "note": "영국은 in your stride."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Third wheel",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "눈치 없는 끼인 사람",
+  "meaning_en": "An extra person with a couple.",
+  "examples": [
+   {
+    "en": "I don't want to be the <b>third wheel</b> on your date.",
+    "ko": "너희 데이트에 끼는 눈치 없는 사람 되긴 싫어."
+   }
+  ],
+  "note": "한국어 '깍두기'와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Throw your weight around",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "힘을 과시하다, 갑질하다",
+  "meaning_en": "To use power in an unpleasant way.",
+  "examples": [
+   {
+    "en": "The new boss is <b>throwing his weight around</b>.",
+    "ko": "새 상사가 갑질하고 있어."
+   }
+  ],
+  "note": "권력을 남용하는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Time on your hands",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "남는 시간",
+  "meaning_en": "Free time with nothing to do.",
+  "examples": [
+   {
+    "en": "Since I retired, I have a lot of <b>time on my hands</b>.",
+    "ko": "은퇴하고 나니 남는 시간이 많아."
+   }
+  ],
+  "note": "too much time on your hands(할 일 없이 한가한)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "To the letter",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "글자 그대로, 정확히",
+  "meaning_en": "Exactly as instructed.",
+  "examples": [
+   {
+    "en": "Follow the recipe <b>to the letter</b>.",
+    "ko": "레시피를 정확히 따라 해."
+   }
+  ],
+  "note": "by the book과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Too close for comfort",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아슬아슬한, 너무 가까운",
+  "meaning_en": "Uncomfortably close.",
+  "examples": [
+   {
+    "en": "That car came <b>too close for comfort</b>.",
+    "ko": "그 차가 아슬아슬하게 가까이 왔어."
+   }
+  ],
+  "note": "위험이 가까울 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Twiddle your thumbs",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "빈둥거리다",
+  "meaning_en": "To do nothing while waiting.",
+  "examples": [
+   {
+    "en": "I spent an hour <b>twiddling my thumbs</b> at the airport.",
+    "ko": "공항에서 한 시간 동안 빈둥거렸어."
+   }
+  ],
+  "note": "엄지를 빙빙 돌리는 모습이에요."
+ }
+]

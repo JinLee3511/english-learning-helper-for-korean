@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "leaf through something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 휙휙 넘겨 보다",
+  "meaning_en": "To turn pages quickly without reading carefully.",
+  "examples": [
+   {
+    "en": "I <b>leafed through</b> a magazine while I waited.",
+    "ko": "기다리면서 잡지를 휙휙 넘겨 봤어."
+   }
+  ],
+  "note": "flip through와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "let on",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(비밀을) 드러내다, 티 내다",
+  "meaning_en": "To reveal a secret.",
+  "examples": [
+   {
+    "en": "Don't <b>let on</b> that you know about the party.",
+    "ko": "파티 알고 있다는 거 티 내지 마."
+   }
+  ],
+  "note": "주로 부정문으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "look past something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 너그럽게 넘어가다",
+  "meaning_en": "To ignore a fault and see the good.",
+  "examples": [
+   {
+    "en": "I can <b>look past</b> his messiness. He's kind.",
+    "ko": "그 사람 지저분한 건 넘어갈 수 있어. 착하잖아."
+   }
+  ],
+  "note": "단점을 눈감아 준다는 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "make for something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에 도움이 되다; ~을 향해 가다",
+  "meaning_en": "To result in; to move toward.",
+  "examples": [
+   {
+    "en": "Short meetings <b>make for</b> happier teams.",
+    "ko": "짧은 회의가 팀을 더 행복하게 만들어."
+   }
+  ],
+  "note": "make for great TV(재밌는 볼거리가 되다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "mark something up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(가격을) 올리다",
+  "meaning_en": "To increase the price.",
+  "examples": [
+   {
+    "en": "Stores often <b>mark up</b> prices before a sale.",
+    "ko": "가게들은 세일 전에 가격을 올리곤 해."
+   }
+  ],
+  "note": "명사 markup(이윤 폭)."
+ },
+ {
+  "level": "advanced",
+  "expression": "nose around",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "기웃거리다, 염탐하다",
+  "meaning_en": "To look around somewhere, often secretly.",
+  "examples": [
+   {
+    "en": "Why were you <b>nosing around</b> in my room?",
+    "ko": "왜 내 방을 기웃거렸어?"
+   }
+  ],
+  "note": "nosy(참견하기 좋아하는)와 관련 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pass something off as something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 …으로 속이다",
+  "meaning_en": "To pretend something is something else.",
+  "examples": [
+   {
+    "en": "He tried to <b>pass off</b> the copy <b>as</b> the original.",
+    "ko": "그는 복제품을 진품인 척 속이려 했어."
+   }
+  ],
+  "note": "pass yourself off as(~인 척하다)도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "phase something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 단계적으로 폐지하다",
+  "meaning_en": "To gradually stop using something.",
+  "examples": [
+   {
+    "en": "The company is <b>phasing out</b> plastic bags.",
+    "ko": "회사가 비닐봉지를 단계적으로 없애고 있어."
+   }
+  ],
+  "note": "반대는 phase in(단계적 도입)."
+ },
+ {
+  "level": "advanced",
+  "expression": "play on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 이용하다, 파고들다",
+  "meaning_en": "To use someone's feelings to your advantage.",
+  "examples": [
+   {
+    "en": "The ad <b>plays on</b> people's fears.",
+    "ko": "그 광고는 사람들의 두려움을 이용해."
+   }
+  ],
+  "note": "말장난(play on words)에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plow ahead",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(반대에도) 밀고 나가다",
+  "meaning_en": "To continue despite problems or opposition.",
+  "examples": [
+   {
+    "en": "They <b>plowed ahead</b> with the plan anyway.",
+    "ko": "그들은 그래도 계획을 밀어붙였어."
+   }
+  ],
+  "note": "영국 철자는 plough."
+ },
+ {
+  "level": "advanced",
+  "expression": "pull ahead",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "앞서 나가다",
+  "meaning_en": "To move into the lead.",
+  "examples": [
+   {
+    "en": "In the last lap, she <b>pulled ahead</b>.",
+    "ko": "마지막 바퀴에서 그녀가 앞서 나갔어."
+   }
+  ],
+  "note": "경쟁·선거에서도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "put something across",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 (잘) 전달하다",
+  "meaning_en": "To explain an idea clearly.",
+  "examples": [
+   {
+    "en": "He's good at <b>putting</b> his ideas <b>across</b>.",
+    "ko": "그는 자기 생각을 잘 전달해."
+   }
+  ],
+  "note": "get across와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "put something forward",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(의견·후보를) 내놓다",
+  "meaning_en": "To suggest an idea or plan.",
+  "examples": [
+   {
+    "en": "She <b>put forward</b> a new proposal.",
+    "ko": "그녀가 새 제안을 내놓았어."
+   }
+  ],
+  "note": "회의·공식 상황에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shut someone out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 따돌리다, 마음을 닫다",
+  "meaning_en": "To exclude someone.",
+  "examples": [
+   {
+    "en": "Don't <b>shut me out</b>. Talk to me.",
+    "ko": "나한테 마음 닫지 마. 얘기해 줘."
+   }
+  ],
+  "note": "스포츠에서는 '완봉승하다'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sit something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에 참여하지 않고 빠지다",
+  "meaning_en": "To not take part in an activity.",
+  "examples": [
+   {
+    "en": "I'll <b>sit</b> this dance <b>out</b>.",
+    "ko": "이번 춤은 쉴게."
+   }
+  ],
+  "note": "끝날 때까지 기다린다는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sound someone out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~의 의견을 슬쩍 떠보다",
+  "meaning_en": "To try to find out what someone thinks.",
+  "examples": [
+   {
+    "en": "Can you <b>sound out</b> the boss about a raise?",
+    "ko": "사장님한테 월급 인상 얘기 좀 슬쩍 떠봐 줄래?"
+   }
+  ],
+  "note": "직접 묻기 전에 분위기를 보는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "square something away",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 깔끔히 정리하다",
+  "meaning_en": "To finish or organize something.",
+  "examples": [
+   {
+    "en": "Let's get the paperwork <b>squared away</b>.",
+    "ko": "서류 작업 깔끔하게 마무리하자."
+   }
+  ],
+  "note": "미국 군대 표현에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stand down",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "물러나다, 대기 해제하다",
+  "meaning_en": "To leave a position; to stop being ready for action.",
+  "examples": [
+   {
+    "en": "The troops were ordered to <b>stand down</b>.",
+    "ko": "부대에 대기 해제 명령이 내려졌어."
+   }
+  ],
+  "note": "step down과 비슷하게 사임에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "step back",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "한발 물러나다, 거리를 두고 보다",
+  "meaning_en": "To stop and think about a situation from a distance.",
+  "examples": [
+   {
+    "en": "Let's <b>step back</b> and look at the big picture.",
+    "ko": "한발 물러서서 큰 그림을 보자."
+   }
+  ],
+  "note": "역할에서 물러날 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bring something forward",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(일정을) 앞당기다",
+  "meaning_en": "To move an event to an earlier time.",
+  "examples": [
+   {
+    "en": "The meeting was <b>brought forward</b> to Monday.",
+    "ko": "회의가 월요일로 앞당겨졌어."
+   }
+  ],
+  "note": "영국 영어에서 흔해요. 미국은 move up."
+ },
+ {
+  "level": "advanced",
+  "expression": "clear out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(급히) 떠나다; ~을 싹 비우다",
+  "meaning_en": "To leave quickly; to empty a place.",
+  "examples": [
+   {
+    "en": "We need to <b>clear out</b> the garage this weekend.",
+    "ko": "이번 주말에 차고 싹 비워야 해."
+   }
+  ],
+  "note": "Clear out!(나가!)처럼 명령으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "count someone in",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 끼워 주다",
+  "meaning_en": "To include someone in a plan.",
+  "examples": [
+   {
+    "en": "Going camping? <b>Count me in</b>!",
+    "ko": "캠핑 가? 나도 껴 줘!"
+   }
+  ],
+  "note": "반대는 Count me out(난 빠질래)."
+ },
+ {
+  "level": "advanced",
+  "expression": "dig into something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 파헤치다; 먹기 시작하다",
+  "meaning_en": "To investigate; to start eating.",
+  "examples": [
+   {
+    "en": "Reporters are <b>digging into</b> his past.",
+    "ko": "기자들이 그의 과거를 파헤치고 있어."
+   }
+  ],
+  "note": "Dig in!(먹자!)도 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fly by",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(시간이) 쏜살같이 지나가다",
+  "meaning_en": "To pass very quickly.",
+  "examples": [
+   {
+    "en": "The summer just <b>flew by</b>.",
+    "ko": "여름이 순식간에 지나갔어."
+   }
+  ],
+  "note": "Time flies와 같은 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hold off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(비가) 오지 않다; 미루다",
+  "meaning_en": "To not happen yet; to delay.",
+  "examples": [
+   {
+    "en": "Hopefully the rain will <b>hold off</b> until after the game.",
+    "ko": "경기 끝날 때까지 비가 안 오면 좋겠다."
+   }
+  ],
+  "note": "hold off on + 일 = 보류하다."
+ },
+ {
+  "level": "advanced",
+  "expression": "kick something around",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 이리저리 논의하다",
+  "meaning_en": "To discuss an idea informally.",
+  "examples": [
+   {
+    "en": "We've been <b>kicking around</b> the idea of moving.",
+    "ko": "이사 가는 걸 이리저리 얘기해 보는 중이야."
+   }
+  ],
+  "note": "toss around와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "palm something off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(쓸모없는 것을) 떠넘기다",
+  "meaning_en": "To get rid of something unwanted by giving it to someone.",
+  "examples": [
+   {
+    "en": "He <b>palmed off</b> his old laptop on me.",
+    "ko": "걔가 자기 낡은 노트북을 나한테 떠넘겼어."
+   }
+  ],
+  "note": "palm off A on B 형태로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plump for something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(고민 끝에) ~을 고르다",
+  "meaning_en": "To choose something after thinking.",
+  "examples": [
+   {
+    "en": "In the end, I <b>plumped for</b> the blue one.",
+    "ko": "결국 파란 걸로 골랐어."
+   }
+  ],
+  "note": "영국 영어 구어 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "round something off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 마무리하다; 반올림하다",
+  "meaning_en": "To finish something in a pleasant way; to round a number.",
+  "examples": [
+   {
+    "en": "We <b>rounded off</b> the evening with dessert.",
+    "ko": "디저트로 저녁을 마무리했어."
+   }
+  ],
+  "note": "숫자 반올림에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pull back",
+  "type": "구동사",
+  "context": "일상 · 동사",
+  "meaning_ko": "물러서다, 손을 떼다",
+  "meaning_en": "To withdraw or decide not to do something.",
+  "examples": [
+   {
+    "en": "Investors are <b>pulling back</b> from risky stocks.",
+    "ko": "투자자들이 위험한 주식에서 손을 떼고 있어."
+   }
+  ],
+  "note": "pull back from + 대상."
+ },
+ {
+  "level": "advanced",
+  "expression": "rope something off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(밧줄로) 구역을 막다",
+  "meaning_en": "To block an area with ropes.",
+  "examples": [
+   {
+    "en": "The VIP area was <b>roped off</b>.",
+    "ko": "VIP 구역은 줄로 막혀 있었어."
+   }
+  ],
+  "note": "cordon off와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sleep on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(결정을) 하룻밤 자며 생각하다",
+  "meaning_en": "To wait until the next day to decide.",
+  "examples": [
+   {
+    "en": "Let me <b>sleep on it</b> and tell you tomorrow.",
+    "ko": "하룻밤 생각해 보고 내일 말해 줄게."
+   }
+  ],
+  "note": "급하게 결정하지 않겠다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "snap at someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에게 쏘아붙이다",
+  "meaning_en": "To speak to someone angrily.",
+  "examples": [
+   {
+    "en": "Sorry I <b>snapped at</b> you earlier.",
+    "ko": "아까 쏘아붙여서 미안해."
+   }
+  ],
+  "note": "개가 물려고 덤비는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spill over",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(다른 곳까지) 번지다",
+  "meaning_en": "To spread into another area.",
+  "examples": [
+   {
+    "en": "The conflict could <b>spill over</b> into neighboring countries.",
+    "ko": "분쟁이 이웃 나라로 번질 수 있어."
+   }
+  ],
+  "note": "명사 spillover(파급 효과)."
+ },
+ {
+  "level": "advanced",
+  "expression": "stack up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(비교해서) 어떤지, 견줄 만하다",
+  "meaning_en": "To compare with something else.",
+  "examples": [
+   {
+    "en": "How does this phone <b>stack up</b> against the iPhone?",
+    "ko": "이 폰은 아이폰이랑 비교하면 어때?"
+   }
+  ],
+  "note": "stack up against + 비교 대상."
+ },
+ {
+  "level": "advanced",
+  "expression": "stick it out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "끝까지 버티다",
+  "meaning_en": "To continue doing something difficult.",
+  "examples": [
+   {
+    "en": "I hated the job, but I <b>stuck it out</b> for a year.",
+    "ko": "그 일이 싫었지만 1년은 버텼어."
+   }
+  ],
+  "note": "tough it out과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "talk something up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 띄우다, 치켜세우다",
+  "meaning_en": "To praise something to make it seem better.",
+  "examples": [
+   {
+    "en": "He really <b>talked up</b> the restaurant.",
+    "ko": "그가 그 식당을 엄청 띄웠어."
+   }
+  ],
+  "note": "반대는 talk down(깎아내리다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "tie in with something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~와 연결되다, 맞물리다",
+  "meaning_en": "To be connected with something.",
+  "examples": [
+   {
+    "en": "The book launch <b>ties in with</b> the movie release.",
+    "ko": "책 출간이 영화 개봉과 맞물려 있어."
+   }
+  ],
+  "note": "명사 tie-in(연계 상품)."
+ },
+ {
+  "level": "advanced",
+  "expression": "turn something around",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(상황을) 반전시키다",
+  "meaning_en": "To make a failing situation successful.",
+  "examples": [
+   {
+    "en": "The new coach <b>turned</b> the team <b>around</b>.",
+    "ko": "새 감독이 팀을 완전히 바꿔 놨어."
+   }
+  ],
+  "note": "명사 turnaround(반전, 회생)."
+ },
+ {
+  "level": "advanced",
+  "expression": "veer off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(갑자기) 방향을 틀다, 벗어나다",
+  "meaning_en": "To suddenly change direction.",
+  "examples": [
+   {
+    "en": "The car <b>veered off</b> the road.",
+    "ko": "차가 갑자기 도로를 벗어났어."
+   }
+  ],
+  "note": "대화가 주제에서 벗어날 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "walk back something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(발언을) 철회하다",
+  "meaning_en": "To take back something you said.",
+  "examples": [
+   {
+    "en": "The senator <b>walked back</b> his comments.",
+    "ko": "그 상원의원은 자기 발언을 철회했어."
+   }
+  ],
+  "note": "정치 뉴스에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wear on",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(시간이) 천천히 흐르다",
+  "meaning_en": "To pass slowly.",
+  "examples": [
+   {
+    "en": "As the night <b>wore on</b>, people got tired.",
+    "ko": "밤이 깊어 갈수록 사람들이 지쳤어."
+   }
+  ],
+  "note": "wear on someone은 '신경을 거슬리게 하다'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "whip someone into shape",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 단련시키다",
+  "meaning_en": "To train someone to be fit or effective.",
+  "examples": [
+   {
+    "en": "The new manager <b>whipped</b> the team <b>into shape</b>.",
+    "ko": "새 매니저가 팀을 제대로 단련시켰어."
+   }
+  ],
+  "note": "get into shape(몸을 만들다)과 관련 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "zero out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(금액을) 0으로 만들다",
+  "meaning_en": "To reduce to zero.",
+  "examples": [
+   {
+    "en": "I finally <b>zeroed out</b> my credit card balance.",
+    "ko": "드디어 카드값을 다 갚았어."
+   }
+  ],
+  "note": "재무·회계에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brush something aside",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 무시하고 넘기다",
+  "meaning_en": "To refuse to consider something seriously.",
+  "examples": [
+   {
+    "en": "He <b>brushed aside</b> my concerns.",
+    "ko": "그는 내 걱정을 무시하고 넘겼어."
+   }
+  ],
+  "note": "brush off와 비슷하지만 더 단호한 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "edge someone out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 근소한 차이로 이기다",
+  "meaning_en": "To beat someone by a small margin.",
+  "examples": [
+   {
+    "en": "She <b>edged out</b> her rival by two points.",
+    "ko": "그녀는 경쟁자를 2점 차로 간신히 이겼어."
+   }
+  ],
+  "note": "밀어낸다는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "puzzle something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 머리 싸매고 풀어내다",
+  "meaning_en": "To solve something by thinking hard.",
+  "examples": [
+   {
+    "en": "It took me an hour to <b>puzzle out</b> the instructions.",
+    "ko": "설명서를 이해하는 데 한 시간 걸렸어."
+   }
+  ],
+  "note": "figure out보다 더 애쓴 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hand off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(업무를) 넘기다",
+  "meaning_en": "To pass responsibility to someone else.",
+  "examples": [
+   {
+    "en": "I'll <b>hand off</b> the project to Mark next week.",
+    "ko": "다음 주에 프로젝트를 마크에게 넘길게."
+   }
+  ],
+  "note": "명사 handoff(인수인계)."
+ },
+ {
+  "level": "advanced",
+  "expression": "hit back (at someone)",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(~에게) 반격하다",
+  "meaning_en": "To respond to criticism or attack.",
+  "examples": [
+   {
+    "en": "The actor <b>hit back at</b> critics on social media.",
+    "ko": "그 배우는 SNS에서 비평가들에게 반격했어."
+   }
+  ],
+  "note": "뉴스 헤드라인에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fork something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(마지못해 돈을) 내다",
+  "meaning_en": "To pay money, especially unwillingly.",
+  "examples": [
+   {
+    "en": "I had to <b>fork out</b> $500 for car repairs.",
+    "ko": "차 수리에 500달러나 내야 했어."
+   }
+  ],
+  "note": "shell out, cough up과 비슷해요."
+ }
+]

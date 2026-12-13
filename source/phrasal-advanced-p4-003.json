@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "steer clear of something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 피하다, 멀리하다",
+  "meaning_en": "To avoid someone or something.",
+  "examples": [
+   {
+    "en": "I'd <b>steer clear of</b> that restaurant.",
+    "ko": "나라면 그 식당은 피할 거야."
+   }
+  ],
+  "note": "조언할 때 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stir something up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(문제·감정을) 일으키다, 선동하다",
+  "meaning_en": "To cause trouble or strong feelings.",
+  "examples": [
+   {
+    "en": "He loves to <b>stir up</b> drama online.",
+    "ko": "걔는 온라인에서 분란 일으키는 걸 좋아해."
+   }
+  ],
+  "note": "stir up trouble/memories 형태로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stop short of something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~까지는 하지 않다",
+  "meaning_en": "To almost do something but not quite.",
+  "examples": [
+   {
+    "en": "She <b>stopped short of</b> calling him a liar.",
+    "ko": "그녀는 그를 거짓말쟁이라고 부르기 직전에 멈췄어."
+   }
+  ],
+  "note": "뉴스에서 '~까지는 언급하지 않았다'로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strike out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "실패하다; 독립하다",
+  "meaning_en": "To fail; or to start doing something independently.",
+  "examples": [
+   {
+    "en": "He <b>struck out</b> on his own and started a company.",
+    "ko": "그는 독립해서 회사를 차렸어."
+   }
+  ],
+  "note": "야구 삼진에서 와서 '실패하다'라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "string someone along",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 희망 고문하다",
+  "meaning_en": "To deceive someone by making false promises.",
+  "examples": [
+   {
+    "en": "He's just <b>stringing you along</b>. He'll never commit.",
+    "ko": "걔 그냥 너 희망 고문하는 거야. 절대 진지하게 안 사귈걸."
+   }
+  ],
+  "note": "연애나 채용 상황에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "swear by something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 철석같이 믿고 추천하다",
+  "meaning_en": "To strongly believe something works.",
+  "examples": [
+   {
+    "en": "My mom <b>swears by</b> ginger tea for colds.",
+    "ko": "우리 엄마는 감기엔 생강차가 최고라고 철석같이 믿어."
+   }
+  ],
+  "note": "제품 추천할 때 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take someone on",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 고용하다; ~와 맞서다",
+  "meaning_en": "To hire someone; to fight or compete against someone.",
+  "examples": [
+   {
+    "en": "Few people dare to <b>take on</b> the champion.",
+    "ko": "챔피언에게 감히 도전하는 사람은 거의 없어."
+   }
+  ],
+  "note": "take on work(일을 맡다)도 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tamp something down",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 억누르다, 진정시키다",
+  "meaning_en": "To reduce or control something.",
+  "examples": [
+   {
+    "en": "The company tried to <b>tamp down</b> the rumors.",
+    "ko": "회사는 소문을 잠재우려 했어."
+   }
+  ],
+  "note": "뉴스에서 기대·우려를 진정시킬 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tear into someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 맹렬히 비난하다",
+  "meaning_en": "To criticize someone fiercely.",
+  "examples": [
+   {
+    "en": "The reviewers <b>tore into</b> the new film.",
+    "ko": "평론가들이 신작을 혹평했어."
+   }
+  ],
+  "note": "음식을 '허겁지겁 먹다'라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tease something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(숨은 정보를) 끌어내다",
+  "meaning_en": "To get information with effort.",
+  "examples": [
+   {
+    "en": "The study <b>teases out</b> the effects of sleep on memory.",
+    "ko": "그 연구는 수면이 기억에 미치는 영향을 밝혀내."
+   }
+  ],
+  "note": "엉킨 실을 풀어내는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "throw someone off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 혼란스럽게 하다",
+  "meaning_en": "To confuse or distract someone.",
+  "examples": [
+   {
+    "en": "The sudden question <b>threw me off</b>.",
+    "ko": "갑작스러운 질문에 당황했어."
+   }
+  ],
+  "note": "추적자를 따돌린다는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tip someone off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에게 (몰래) 귀띔하다",
+  "meaning_en": "To secretly warn someone.",
+  "examples": [
+   {
+    "en": "Someone <b>tipped off</b> the police.",
+    "ko": "누군가 경찰에 제보했어."
+   }
+  ],
+  "note": "명사 tip-off(제보)."
+ },
+ {
+  "level": "advanced",
+  "expression": "toss something around",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(아이디어를) 이리저리 얘기해 보다",
+  "meaning_en": "To discuss ideas casually.",
+  "examples": [
+   {
+    "en": "We <b>tossed around</b> a few names for the baby.",
+    "ko": "아기 이름 후보 몇 개를 이것저것 얘기해 봤어."
+   }
+  ],
+  "note": "throw around라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "touch on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 간단히 언급하다",
+  "meaning_en": "To mention briefly.",
+  "examples": [
+   {
+    "en": "The speaker only <b>touched on</b> the main issue.",
+    "ko": "연사는 핵심 문제를 잠깐만 언급했어."
+   }
+  ],
+  "note": "깊이 다루지 않는다는 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tough it out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "끝까지 견디다",
+  "meaning_en": "To continue through a difficult situation.",
+  "examples": [
+   {
+    "en": "The job is hard, but I'll <b>tough it out</b>.",
+    "ko": "일이 힘들지만 끝까지 버틸 거야."
+   }
+  ],
+  "note": "포기하지 않는다는 의지를 표현해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trump something up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(혐의를) 날조하다",
+  "meaning_en": "To invent a false accusation.",
+  "examples": [
+   {
+    "en": "He was arrested on <b>trumped-up</b> charges.",
+    "ko": "그는 조작된 혐의로 체포됐어."
+   }
+  ],
+  "note": "형용사 trumped-up으로 주로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "turn on someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에게 갑자기 등을 돌리다, 공격하다",
+  "meaning_en": "To suddenly attack or become hostile toward someone.",
+  "examples": [
+   {
+    "en": "The dog suddenly <b>turned on</b> its owner.",
+    "ko": "개가 갑자기 주인을 공격했어."
+   }
+  ],
+  "note": "turn something on(켜다)과 다른 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "usher something in",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(새 시대를) 열다",
+  "meaning_en": "To be the start of something new.",
+  "examples": [
+   {
+    "en": "The smartphone <b>ushered in</b> a new era.",
+    "ko": "스마트폰이 새 시대를 열었어."
+   }
+  ],
+  "note": "안내원(usher)이 들여보내는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vouch for someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 보증하다",
+  "meaning_en": "To say that someone is honest or good.",
+  "examples": [
+   {
+    "en": "I can <b>vouch for</b> him. He's reliable.",
+    "ko": "내가 그 사람 보증할게. 믿을 만해."
+   }
+  ],
+  "note": "추천서·채용 상황에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wade through something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(지루한 것을) 힘겹게 해치우다",
+  "meaning_en": "To deal with a lot of boring material.",
+  "examples": [
+   {
+    "en": "I had to <b>wade through</b> 200 emails.",
+    "ko": "이메일 200통을 꾸역꾸역 처리해야 했어."
+   }
+  ],
+  "note": "물속을 힘겹게 걷는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wallow in something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(감정에) 빠져 허우적대다",
+  "meaning_en": "To enjoy feeling sorry for yourself.",
+  "examples": [
+   {
+    "en": "Stop <b>wallowing in</b> self-pity.",
+    "ko": "자기 연민에 빠져 있지 마."
+   }
+  ],
+  "note": "진흙에서 뒹구는 돼지 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ward something off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 막다, 물리치다",
+  "meaning_en": "To protect yourself from something.",
+  "examples": [
+   {
+    "en": "Garlic is said to <b>ward off</b> vampires.",
+    "ko": "마늘이 뱀파이어를 막아 준다고들 하지."
+   }
+  ],
+  "note": "질병·위험을 예방할 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wash over someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(감정이) 밀려오다",
+  "meaning_en": "To be felt strongly and suddenly.",
+  "examples": [
+   {
+    "en": "A wave of relief <b>washed over</b> me.",
+    "ko": "안도감이 밀려왔어."
+   }
+  ],
+  "note": "파도처럼 덮친다는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "water something down",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 약화시키다, 희석하다",
+  "meaning_en": "To make something weaker or less extreme.",
+  "examples": [
+   {
+    "en": "The final bill was <b>watered down</b>.",
+    "ko": "최종 법안은 많이 약해졌어."
+   }
+  ],
+  "note": "원래는 물을 타서 묽게 한다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wear someone down",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 지치게 하다",
+  "meaning_en": "To make someone tired or less determined.",
+  "examples": [
+   {
+    "en": "The constant noise is <b>wearing me down</b>.",
+    "ko": "계속되는 소음에 지쳐 가고 있어."
+   }
+  ],
+  "note": "끈질기게 졸라 포기하게 만들 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weigh in (on something)",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(~에 대해) 의견을 내다",
+  "meaning_en": "To give your opinion.",
+  "examples": [
+   {
+    "en": "Would anyone else like to <b>weigh in</b>?",
+    "ko": "다른 분들도 의견 있으세요?"
+   }
+  ],
+  "note": "권투 계체량에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weigh on someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~의 마음을 짓누르다",
+  "meaning_en": "To make someone worry.",
+  "examples": [
+   {
+    "en": "The decision has been <b>weighing on</b> me.",
+    "ko": "그 결정이 계속 마음을 짓눌러."
+   }
+  ],
+  "note": "weigh on my mind 형태가 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "while away the time",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(느긋하게) 시간을 보내다",
+  "meaning_en": "To spend time in a relaxed way.",
+  "examples": [
+   {
+    "en": "We <b>whiled away the afternoon</b> playing cards.",
+    "ko": "카드놀이하며 오후를 한가로이 보냈어."
+   }
+  ],
+  "note": "the hours/afternoon 등을 목적어로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "whittle something down",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 (조금씩) 줄이다",
+  "meaning_en": "To gradually reduce something.",
+  "examples": [
+   {
+    "en": "We <b>whittled</b> the list <b>down</b> to three candidates.",
+    "ko": "후보를 세 명으로 추렸어."
+   }
+  ],
+  "note": "나무를 깎는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "win someone over",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 설득해 자기편으로 만들다",
+  "meaning_en": "To persuade someone to support you.",
+  "examples": [
+   {
+    "en": "Her honesty <b>won</b> the audience <b>over</b>.",
+    "ko": "그녀의 솔직함이 관객을 사로잡았어."
+   }
+  ],
+  "note": "win over the critics(평단을 사로잡다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "wipe something out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 전멸시키다, 싹 없애다",
+  "meaning_en": "To destroy something completely.",
+  "examples": [
+   {
+    "en": "The flood <b>wiped out</b> the whole village.",
+    "ko": "홍수로 마을 전체가 쓸려 나갔어."
+   }
+  ],
+  "note": "be wiped out은 '완전히 녹초가 되다'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wise up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "정신 차리다, 사정을 알게 되다",
+  "meaning_en": "To become aware of the truth.",
+  "examples": [
+   {
+    "en": "It's time to <b>wise up</b> and stop trusting him.",
+    "ko": "이제 정신 차리고 그 사람 믿지 마."
+   }
+  ],
+  "note": "wise up to + 대상 형태로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "write something off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 (가망 없다고) 포기하다",
+  "meaning_en": "To decide something is a failure or worthless.",
+  "examples": [
+   {
+    "en": "Don't <b>write him off</b> just yet.",
+    "ko": "아직 그를 포기하지 마."
+   }
+  ],
+  "note": "회계에서는 '손실 처리하다', 차는 '폐차하다'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bail someone out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 (곤경에서) 구해 주다",
+  "meaning_en": "To help someone out of a difficult situation.",
+  "examples": [
+   {
+    "en": "My parents <b>bailed me out</b> when I lost my job.",
+    "ko": "실직했을 때 부모님이 날 도와주셨어."
+   }
+  ],
+  "note": "원래 '보석금을 내 주다'라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "barge in",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "불쑥 들이닥치다",
+  "meaning_en": "To enter rudely without permission.",
+  "examples": [
+   {
+    "en": "He <b>barged in</b> without knocking.",
+    "ko": "그는 노크도 없이 불쑥 들어왔어."
+   }
+  ],
+  "note": "barge into + 장소."
+ },
+ {
+  "level": "advanced",
+  "expression": "black out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "의식을 잃다, 필름이 끊기다",
+  "meaning_en": "To suddenly lose consciousness or memory.",
+  "examples": [
+   {
+    "en": "I <b>blacked out</b> for a few seconds.",
+    "ko": "몇 초 동안 정신을 잃었어."
+   }
+  ],
+  "note": "정전(blackout)과도 관련 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blow over",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(문제·소동이) 잠잠해지다",
+  "meaning_en": "To pass without serious effects.",
+  "examples": [
+   {
+    "en": "Don't worry, the scandal will <b>blow over</b>.",
+    "ko": "걱정 마, 그 스캔들은 잠잠해질 거야."
+   }
+  ],
+  "note": "폭풍이 지나가는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "boil over",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(감정이) 폭발하다",
+  "meaning_en": "To become uncontrollable, often angrily.",
+  "examples": [
+   {
+    "en": "Tensions <b>boiled over</b> at the meeting.",
+    "ko": "회의에서 긴장이 폭발했어."
+   }
+  ],
+  "note": "냄비가 끓어 넘치는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bone up on something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 벼락치기로 공부하다",
+  "meaning_en": "To study something quickly before a test.",
+  "examples": [
+   {
+    "en": "I need to <b>bone up on</b> my French before the trip.",
+    "ko": "여행 전에 프랑스어를 좀 벼락치기 해야 해."
+   }
+  ],
+  "note": "brush up on과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "breeze through something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 거뜬히 해내다",
+  "meaning_en": "To do something easily.",
+  "examples": [
+   {
+    "en": "She <b>breezed through</b> the interview.",
+    "ko": "그녀는 면접을 가뿐히 치렀어."
+   }
+  ],
+  "note": "sail through와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "buy into something",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 그대로 믿다",
+  "meaning_en": "To believe an idea.",
+  "examples": [
+   {
+    "en": "I don't <b>buy into</b> all that hype.",
+    "ko": "난 그런 과대 선전 안 믿어."
+   }
+  ],
+  "note": "buy만 써도 '믿다'라는 뜻이 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "buy someone off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 매수하다",
+  "meaning_en": "To pay someone to stop causing trouble.",
+  "examples": [
+   {
+    "en": "They tried to <b>buy off</b> the witness.",
+    "ko": "그들은 증인을 매수하려 했어."
+   }
+  ],
+  "note": "뇌물로 입막음하는 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cast something aside",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 내던지다, 버리다",
+  "meaning_en": "To get rid of something no longer wanted.",
+  "examples": [
+   {
+    "en": "She <b>cast aside</b> her doubts and said yes.",
+    "ko": "그녀는 의심을 떨쳐 내고 승낙했어."
+   }
+  ],
+  "note": "문어적인 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "catch someone out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~의 허점을 잡다",
+  "meaning_en": "To show that someone has made a mistake or lied.",
+  "examples": [
+   {
+    "en": "The tricky question <b>caught</b> him <b>out</b>.",
+    "ko": "까다로운 질문에 그가 걸려들었어."
+   }
+  ],
+  "note": "영국 영어에서 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "close in on someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에게 다가가다, 포위망을 좁히다",
+  "meaning_en": "To get nearer to someone, often to catch them.",
+  "examples": [
+   {
+    "en": "Police are <b>closing in on</b> the suspect.",
+    "ko": "경찰이 용의자에 대한 포위망을 좁히고 있어."
+   }
+  ],
+  "note": "목표 달성에 가까워질 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come down on someone",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~을 호되게 꾸짖다",
+  "meaning_en": "To criticize or punish someone severely.",
+  "examples": [
+   {
+    "en": "The teacher <b>came down</b> hard <b>on</b> cheaters.",
+    "ko": "선생님은 부정행위자를 엄하게 다스렸어."
+   }
+  ],
+  "note": "come down hard on 형태가 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cop out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(책임을) 회피하다",
+  "meaning_en": "To avoid doing something you should do.",
+  "examples": [
+   {
+    "en": "Saying \"it depends\" is a <b>cop-out</b>.",
+    "ko": "\"상황에 따라 달라\"라는 건 회피하는 대답이야."
+   }
+  ],
+  "note": "명사 cop-out(회피)으로 많이 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "die down",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "잦아들다",
+  "meaning_en": "To gradually become less strong.",
+  "examples": [
+   {
+    "en": "Wait until the noise <b>dies down</b>.",
+    "ko": "소음이 잦아들 때까지 기다려."
+   }
+  ],
+  "note": "바람·박수·관심 등에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "even out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "고르게 되다, 균형이 맞다",
+  "meaning_en": "To become level or equal.",
+  "examples": [
+   {
+    "en": "Our workload should <b>even out</b> next month.",
+    "ko": "다음 달엔 업무량이 고르게 될 거야."
+   }
+  ],
+  "note": "even something out(고르게 하다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "knock off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "(일을) 마치다, 퇴근하다",
+  "meaning_en": "To stop working.",
+  "examples": [
+   {
+    "en": "Let's <b>knock off</b> early today.",
+    "ko": "오늘은 일찍 마치자."
+   }
+  ],
+  "note": "knockoff(짝퉁)는 다른 뜻이에요."
+ }
+]

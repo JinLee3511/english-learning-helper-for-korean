@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "ozone layer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오존층",
+  "meaning_en": "A layer protecting Earth from UV rays.",
+  "examples": [
+   {
+    "en": "The <b>ozone layer</b> is slowly recovering.",
+    "ko": "오존층이 서서히 회복되고 있다."
+   }
+  ],
+  "note": "환경 뉴스 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "greenhouse effect",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "온실 효과",
+  "meaning_en": "Warming caused by trapped heat.",
+  "examples": [
+   {
+    "en": "The <b>greenhouse effect</b> is warming the planet.",
+    "ko": "온실 효과로 지구가 더워지고 있다."
+   }
+  ],
+  "note": "greenhouse는 온실이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sediment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "침전물, 퇴적물",
+  "meaning_en": "Material that settles at the bottom.",
+  "examples": [
+   {
+    "en": "There's <b>sediment</b> at the bottom of the bottle.",
+    "ko": "병 바닥에 침전물이 있다."
+   }
+  ],
+  "note": "와인 찌꺼기에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crystal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수정, 결정",
+  "meaning_en": "A clear mineral; a solid with regular shape.",
+  "examples": [
+   {
+    "en": "Salt forms tiny <b>crystals</b>.",
+    "ko": "소금은 작은 결정을 이룬다."
+   }
+  ],
+  "note": "crystal clear는 아주 명확한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "copper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "구리",
+  "meaning_en": "A reddish-brown metal.",
+  "examples": [
+   {
+    "en": "Old pipes are made of <b>copper</b>.",
+    "ko": "오래된 배관은 구리로 되어 있다."
+   }
+  ],
+  "note": "속어로 경찰이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "steel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "강철",
+  "meaning_en": "A strong metal of iron and carbon.",
+  "examples": [
+   {
+    "en": "The bridge is made of <b>steel</b>.",
+    "ko": "그 다리는 강철로 만들어졌다."
+   }
+  ],
+  "note": "nerves of steel은 강심장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "aluminum",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "알루미늄",
+  "meaning_en": "A light silver metal.",
+  "examples": [
+   {
+    "en": "Recycle your <b>aluminum</b> cans.",
+    "ko": "알루미늄 캔은 재활용해."
+   }
+  ],
+  "note": "영국은 aluminium이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rubber",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고무",
+  "meaning_en": "A stretchy material.",
+  "examples": [
+   {
+    "en": "The soles are made of <b>rubber</b>.",
+    "ko": "밑창은 고무로 되어 있다."
+   }
+  ],
+  "note": "rubber band는 고무줄이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "particle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "입자",
+  "meaning_en": "A very small piece.",
+  "examples": [
+   {
+    "en": "Fine dust <b>particles</b> are harmful.",
+    "ko": "미세먼지 입자는 해롭다."
+   }
+  ],
+  "note": "fine particles는 미세먼지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "laser",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "레이저",
+  "meaning_en": "A narrow beam of strong light.",
+  "examples": [
+   {
+    "en": "The cat chased the <b>laser</b> pointer.",
+    "ko": "고양이가 레이저 포인터를 쫓아갔다."
+   }
+  ],
+  "note": "laser focus는 고도의 집중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "프리즘",
+  "meaning_en": "Glass that splits light into colors.",
+  "examples": [
+   {
+    "en": "A <b>prism</b> makes a rainbow.",
+    "ko": "프리즘은 무지개를 만든다."
+   }
+  ],
+  "note": "관점의 비유로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vibration",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "진동",
+  "meaning_en": "Shaking movement.",
+  "examples": [
+   {
+    "en": "I felt the <b>vibration</b> of my phone.",
+    "ko": "폰 진동을 느꼈다."
+   }
+  ],
+  "note": "vibrate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sound wave",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음파",
+  "meaning_en": "Vibrations that carry sound.",
+  "examples": [
+   {
+    "en": "<b>Sound waves</b> travel through air.",
+    "ko": "음파는 공기를 통해 전달된다."
+   }
+  ],
+  "note": "wave는 파동이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "signal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신호, 수신 상태",
+  "meaning_en": "A message by light or sound; reception.",
+  "examples": [
+   {
+    "en": "I have no <b>signal</b> here.",
+    "ko": "여기 신호가 안 잡혀."
+   }
+  ],
+  "note": "동사로 신호를 보내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sensor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "센서",
+  "meaning_en": "A device that detects changes.",
+  "examples": [
+   {
+    "en": "The light has a motion <b>sensor</b>.",
+    "ko": "그 조명엔 동작 센서가 있다."
+   }
+  ],
+  "note": "sense는 감지하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "robotics",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "로봇 공학",
+  "meaning_en": "The science of robots.",
+  "examples": [
+   {
+    "en": "He's studying <b>robotics</b> at university.",
+    "ko": "그는 대학에서 로봇 공학을 공부한다."
+   }
+  ],
+  "note": "robot의 학문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "artificial intelligence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인공 지능",
+  "meaning_en": "Computer systems that act intelligently.",
+  "examples": [
+   {
+    "en": "<b>Artificial intelligence</b> is changing every industry.",
+    "ko": "인공 지능이 모든 산업을 바꾸고 있다."
+   }
+  ],
+  "note": "AI로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "machine learning",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "머신 러닝",
+  "meaning_en": "AI that learns from data.",
+  "examples": [
+   {
+    "en": "The app uses <b>machine learning</b> to recommend songs.",
+    "ko": "그 앱은 머신 러닝으로 노래를 추천한다."
+   }
+  ],
+  "note": "AI의 한 분야예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quantum",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "양자의",
+  "meaning_en": "Related to tiny units of energy.",
+  "examples": [
+   {
+    "en": "<b>Quantum</b> computers are still experimental.",
+    "ko": "양자 컴퓨터는 아직 실험 단계다."
+   }
+  ],
+  "note": "quantum leap은 비약적 발전이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nuclear energy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원자력",
+  "meaning_en": "Energy from splitting atoms.",
+  "examples": [
+   {
+    "en": "France relies on <b>nuclear energy</b>.",
+    "ko": "프랑스는 원자력에 의존한다."
+   }
+  ],
+  "note": "nuclear power라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fusion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "융합, 퓨전",
+  "meaning_en": "Joining together.",
+  "examples": [
+   {
+    "en": "This restaurant serves Korean-Mexican <b>fusion</b>.",
+    "ko": "이 식당은 한국·멕시코 퓨전 요리를 판다."
+   }
+  ],
+  "note": "nuclear fusion은 핵융합이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "renewable energy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재생 에너지",
+  "meaning_en": "Energy from sun, wind and so on.",
+  "examples": [
+   {
+    "en": "The city plans to use 100% <b>renewable energy</b>.",
+    "ko": "시는 재생 에너지 100% 사용을 계획한다."
+   }
+  ],
+  "note": "renewables로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wind turbine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "풍력 발전기",
+  "meaning_en": "A machine making electricity from wind.",
+  "examples": [
+   {
+    "en": "Giant <b>wind turbines</b> line the coast.",
+    "ko": "거대한 풍력 발전기가 해안을 따라 서 있다."
+   }
+  ],
+  "note": "turbine은 회전 날개 기계예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solar panel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "태양광 패널",
+  "meaning_en": "A panel turning sunlight into power.",
+  "examples": [
+   {
+    "en": "We put <b>solar panels</b> on our roof.",
+    "ko": "지붕에 태양광 패널을 달았다."
+   }
+  ],
+  "note": "solar는 태양의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "electric vehicle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전기차",
+  "meaning_en": "A car powered by electricity.",
+  "examples": [
+   {
+    "en": "More people are buying <b>electric vehicles</b>.",
+    "ko": "전기차를 사는 사람이 늘고 있다."
+   }
+  ],
+  "note": "EV로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hybrid car",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "하이브리드 차",
+  "meaning_en": "A car using fuel and electricity.",
+  "examples": [
+   {
+    "en": "My <b>hybrid car</b> saves a lot on gas.",
+    "ko": "하이브리드 차라 기름값이 많이 절약돼."
+   }
+  ],
+  "note": "hybrid는 혼합의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emissions",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배출, 배기가스",
+  "meaning_en": "Gases released into the air.",
+  "examples": [
+   {
+    "en": "The law limits car <b>emissions</b>.",
+    "ko": "그 법은 자동차 배출 가스를 제한한다."
+   }
+  ],
+  "note": "emit은 배출하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carbon footprint",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "탄소 발자국",
+  "meaning_en": "Total carbon a person produces.",
+  "examples": [
+   {
+    "en": "Flying increases your <b>carbon footprint</b>.",
+    "ko": "비행기를 타면 탄소 발자국이 커진다."
+   }
+  ],
+  "note": "환경 대화 필수 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "space station",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우주 정거장",
+  "meaning_en": "A base in space.",
+  "examples": [
+   {
+    "en": "Astronauts live on the <b>space station</b> for months.",
+    "ko": "우주인들은 몇 달 동안 우주 정거장에서 지낸다."
+   }
+  ],
+  "note": "ISS는 국제 우주 정거장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "engineering",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공학",
+  "meaning_en": "Designing and building machines and structures.",
+  "examples": [
+   {
+    "en": "She has a degree in <b>engineering</b>.",
+    "ko": "그녀는 공학 학위가 있다."
+   }
+  ],
+  "note": "engineer는 기술자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "virtual reality",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가상 현실",
+  "meaning_en": "A computer-made 3D world.",
+  "examples": [
+   {
+    "en": "I tried a <b>virtual reality</b> game.",
+    "ko": "가상 현실 게임을 해 봤어."
+   }
+  ],
+  "note": "VR로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "augmented reality",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "증강 현실",
+  "meaning_en": "Digital images added to the real world.",
+  "examples": [
+   {
+    "en": "The app uses <b>augmented reality</b> to show furniture in your room.",
+    "ko": "그 앱은 증강 현실로 방에 가구를 보여 준다."
+   }
+  ],
+  "note": "AR로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "automation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자동화",
+  "meaning_en": "Using machines instead of people.",
+  "examples": [
+   {
+    "en": "<b>Automation</b> could replace many jobs.",
+    "ko": "자동화가 많은 일자리를 대체할 수 있다."
+   }
+  ],
+  "note": "automate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "드론",
+  "meaning_en": "An unmanned flying device.",
+  "examples": [
+   {
+    "en": "They filmed the wedding with a <b>drone</b>.",
+    "ko": "결혼식을 드론으로 촬영했다."
+   }
+  ],
+  "note": "윙윙거리는 소리라는 원뜻이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blockchain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "블록체인",
+  "meaning_en": "A digital record system used for crypto.",
+  "examples": [
+   {
+    "en": "Bitcoin runs on <b>blockchain</b>.",
+    "ko": "비트코인은 블록체인 기반이다."
+   }
+  ],
+  "note": "암호 화폐 기반 기술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smart home",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스마트 홈",
+  "meaning_en": "A home with connected devices.",
+  "examples": [
+   {
+    "en": "I control my <b>smart home</b> with my phone.",
+    "ko": "폰으로 스마트 홈을 조종해."
+   }
+  ],
+  "note": "IoT 기술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "voice assistant",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음성 비서",
+  "meaning_en": "A program that answers voice commands.",
+  "examples": [
+   {
+    "en": "I asked my <b>voice assistant</b> to set an alarm.",
+    "ko": "음성 비서에게 알람을 맞춰 달라고 했다."
+   }
+  ],
+  "note": "Siri, Alexa 등이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "QR code",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "QR 코드",
+  "meaning_en": "A square code scanned by phones.",
+  "examples": [
+   {
+    "en": "Scan the <b>QR code</b> to see the menu.",
+    "ko": "QR 코드를 스캔해서 메뉴를 보세요."
+   }
+  ],
+  "note": "Quick Response의 약자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "barcode",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바코드",
+  "meaning_en": "Lines that store product data.",
+  "examples": [
+   {
+    "en": "The cashier scanned the <b>barcode</b>.",
+    "ko": "계산원이 바코드를 찍었다."
+   }
+  ],
+  "note": "bar는 막대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "e-commerce",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전자 상거래",
+  "meaning_en": "Buying and selling online.",
+  "examples": [
+   {
+    "en": "<b>E-commerce</b> sales keep growing.",
+    "ko": "전자 상거래 매출이 계속 늘고 있다."
+   }
+  ],
+  "note": "online shopping의 업계 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shopping cart",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장바구니, 카트",
+  "meaning_en": "A cart in a store; online basket.",
+  "examples": [
+   {
+    "en": "I left items in my <b>shopping cart</b>.",
+    "ko": "장바구니에 물건을 넣어 뒀어."
+   }
+  ],
+  "note": "영국은 trolley예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tracking number",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "운송장 번호",
+  "meaning_en": "A code to follow a delivery.",
+  "examples": [
+   {
+    "en": "Can you send me the <b>tracking number</b>?",
+    "ko": "운송장 번호 보내 줄래요?"
+   }
+  ],
+  "note": "배송 조회에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "3D printing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "3D 프린팅",
+  "meaning_en": "Making objects layer by layer from a design.",
+  "examples": [
+   {
+    "en": "They made a house using <b>3D printing</b>.",
+    "ko": "그들은 3D 프린팅으로 집을 만들었다."
+   }
+  ],
+  "note": "3D printer는 기계예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "domain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도메인, 영역",
+  "meaning_en": "A website address; an area of knowledge.",
+  "examples": [
+   {
+    "en": "I bought a <b>domain</b> for my blog.",
+    "ko": "블로그용 도메인을 샀어."
+   }
+  ],
+  "note": "전문 영역이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "homepage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "홈페이지(첫 화면)",
+  "meaning_en": "The main page of a website.",
+  "examples": [
+   {
+    "en": "Click the logo to go back to the <b>homepage</b>.",
+    "ko": "로고를 누르면 첫 화면으로 돌아가요."
+   }
+  ],
+  "note": "영어에선 사이트 전체가 아니라 첫 페이지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "font",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "글꼴",
+  "meaning_en": "A style of letters.",
+  "examples": [
+   {
+    "en": "Use a bigger <b>font</b> for the title.",
+    "ko": "제목은 더 큰 글꼴을 써."
+   }
+  ],
+  "note": "typeface와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meme",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "밈",
+  "meaning_en": "A funny image or idea shared online.",
+  "examples": [
+   {
+    "en": "This <b>meme</b> is everywhere.",
+    "ko": "이 밈이 어디에나 있어."
+   }
+  ],
+  "note": "발음은 밈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "laboratory",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "실험실",
+  "meaning_en": "A room for scientific experiments.",
+  "examples": [
+   {
+    "en": "The samples were sent to a <b>laboratory</b>.",
+    "ko": "샘플이 실험실로 보내졌다."
+   }
+  ],
+  "note": "lab으로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "biofuel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바이오 연료",
+  "meaning_en": "Fuel made from plants.",
+  "examples": [
+   {
+    "en": "Some buses run on <b>biofuel</b>.",
+    "ko": "일부 버스는 바이오 연료로 다닌다."
+   }
+  ],
+  "note": "bio는 생물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "neural network",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신경망",
+  "meaning_en": "A computer system modeled on the brain.",
+  "examples": [
+   {
+    "en": "The <b>neural network</b> can recognize faces.",
+    "ko": "그 신경망은 얼굴을 인식할 수 있다."
+   }
+  ],
+  "note": "AI 기술 용어예요."
+ }
+]

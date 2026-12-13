@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "atom",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원자",
+  "meaning_en": "The smallest unit of an element.",
+  "examples": [
+   {
+    "en": "Everything is made of <b>atoms</b>.",
+    "ko": "모든 것은 원자로 이루어져 있다."
+   }
+  ],
+  "note": "atomic은 원자의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "molecule",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "분자",
+  "meaning_en": "A group of atoms bonded together.",
+  "examples": [
+   {
+    "en": "A water <b>molecule</b> has three atoms.",
+    "ko": "물 분자는 원자 세 개로 이루어져 있다."
+   }
+  ],
+  "note": "molecular는 분자의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gene",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유전자",
+  "meaning_en": "A unit of heredity in DNA.",
+  "examples": [
+   {
+    "en": "Eye color is decided by <b>genes</b>.",
+    "ko": "눈 색은 유전자가 결정한다."
+   }
+  ],
+  "note": "jeans와 발음이 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chromosome",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "염색체",
+  "meaning_en": "A structure carrying genes.",
+  "examples": [
+   {
+    "en": "Humans have 46 <b>chromosomes</b>.",
+    "ko": "사람은 염색체가 46개다."
+   }
+  ],
+  "note": "발음은 크로모솜이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "organism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유기체, 생물",
+  "meaning_en": "A living thing.",
+  "examples": [
+   {
+    "en": "Bacteria are tiny <b>organisms</b>.",
+    "ko": "박테리아는 아주 작은 생물이다."
+   }
+  ],
+  "note": "organic과 같은 뿌리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bacteria",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세균, 박테리아",
+  "meaning_en": "Tiny living things, some cause disease.",
+  "examples": [
+   {
+    "en": "Wash your hands to kill <b>bacteria</b>.",
+    "ko": "세균을 없애려면 손을 씻어."
+   }
+  ],
+  "note": "단수는 bacterium이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fungus",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "곰팡이, 균류",
+  "meaning_en": "Mushrooms, mold and similar life.",
+  "examples": [
+   {
+    "en": "A <b>fungus</b> is growing on the wall.",
+    "ko": "벽에 곰팡이가 자라고 있다."
+   }
+  ],
+  "note": "복수형은 fungi예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "evolution",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "진화",
+  "meaning_en": "Gradual change of species over time.",
+  "examples": [
+   {
+    "en": "Darwin's theory of <b>evolution</b> changed science.",
+    "ko": "다윈의 진화론은 과학을 바꿨다."
+   }
+  ],
+  "note": "evolve는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mutation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "돌연변이",
+  "meaning_en": "A change in genes.",
+  "examples": [
+   {
+    "en": "The virus has a new <b>mutation</b>.",
+    "ko": "그 바이러스에 새로운 변이가 생겼다."
+   }
+  ],
+  "note": "mutant는 돌연변이체예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fossil",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화석",
+  "meaning_en": "Remains of ancient life in rock.",
+  "examples": [
+   {
+    "en": "We found a dinosaur <b>fossil</b>.",
+    "ko": "공룡 화석을 발견했다."
+   }
+  ],
+  "note": "fossil fuel은 화석 연료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gravity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "중력, 심각성",
+  "meaning_en": "The force that pulls things down; seriousness.",
+  "examples": [
+   {
+    "en": "<b>Gravity</b> keeps us on the ground.",
+    "ko": "중력이 우리를 땅에 붙어 있게 한다."
+   }
+  ],
+  "note": "상황의 심각성에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "magnetic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "자석의, 매력적인",
+  "meaning_en": "Having the power of a magnet; attractive.",
+  "examples": [
+   {
+    "en": "She has a <b>magnetic</b> personality.",
+    "ko": "그녀는 사람을 끄는 매력이 있다."
+   }
+  ],
+  "note": "magnet은 자석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "voltage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전압",
+  "meaning_en": "Electrical force measured in volts.",
+  "examples": [
+   {
+    "en": "Korea uses 220 <b>voltage</b>.",
+    "ko": "한국은 220볼트를 쓴다."
+   }
+  ],
+  "note": "high voltage는 고압 전류예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "circuit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "회로, 순회",
+  "meaning_en": "A path for electricity; a route.",
+  "examples": [
+   {
+    "en": "The <b>circuit</b> overloaded and the power went out.",
+    "ko": "회로에 과부하가 걸려 전기가 나갔다."
+   }
+  ],
+  "note": "short circuit은 합선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "radiation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방사선, 복사",
+  "meaning_en": "Energy sent out as waves or particles.",
+  "examples": [
+   {
+    "en": "X-rays use a small amount of <b>radiation</b>.",
+    "ko": "엑스레이는 소량의 방사선을 쓴다."
+   }
+  ],
+  "note": "radioactive는 방사능의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wavelength",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "파장",
+  "meaning_en": "Distance between waves.",
+  "examples": [
+   {
+    "en": "We're on the same <b>wavelength</b>.",
+    "ko": "우린 생각이 잘 통해."
+   }
+  ],
+  "note": "on the same wavelength는 마음이 맞다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frequency",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "빈도, 주파수",
+  "meaning_en": "How often; radio wave rate.",
+  "examples": [
+   {
+    "en": "The <b>frequency</b> of accidents has dropped.",
+    "ko": "사고 빈도가 줄었다."
+   }
+  ],
+  "note": "frequent는 잦은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "velocity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "속도",
+  "meaning_en": "Speed in a direction.",
+  "examples": [
+   {
+    "en": "The <b>velocity</b> of the wind was 100 km/h.",
+    "ko": "풍속은 시속 100킬로미터였다."
+   }
+  ],
+  "note": "speed보다 과학적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "acceleration",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가속, 가속도",
+  "meaning_en": "Increase in speed.",
+  "examples": [
+   {
+    "en": "This car has fast <b>acceleration</b>.",
+    "ko": "이 차는 가속이 빠르다."
+   }
+  ],
+  "note": "accelerate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boiling point",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "끓는점, 한계점",
+  "meaning_en": "Temperature at which liquid boils; breaking point.",
+  "examples": [
+   {
+    "en": "Tension reached <b>boiling point</b>.",
+    "ko": "긴장이 한계점에 다다랐다."
+   }
+  ],
+  "note": "물의 끓는점은 100도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freezing point",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어는점",
+  "meaning_en": "Temperature at which liquid freezes.",
+  "examples": [
+   {
+    "en": "The temperature dropped below <b>freezing point</b>.",
+    "ko": "기온이 영하로 떨어졌다."
+   }
+  ],
+  "note": "freezing은 몹시 추운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "oxygen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "산소",
+  "meaning_en": "A gas needed to breathe.",
+  "examples": [
+   {
+    "en": "Plants produce <b>oxygen</b>.",
+    "ko": "식물은 산소를 만든다."
+   }
+  ],
+  "note": "oxygen mask는 산소마스크예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hydrogen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수소",
+  "meaning_en": "The lightest gas.",
+  "examples": [
+   {
+    "en": "Water is made of <b>hydrogen</b> and oxygen.",
+    "ko": "물은 수소와 산소로 이루어져 있다."
+   }
+  ],
+  "note": "hydrogen car는 수소차예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carbon dioxide",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이산화탄소",
+  "meaning_en": "A gas we breathe out.",
+  "examples": [
+   {
+    "en": "Trees absorb <b>carbon dioxide</b>.",
+    "ko": "나무는 이산화탄소를 흡수한다."
+   }
+  ],
+  "note": "CO2로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nitrogen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "질소",
+  "meaning_en": "A gas that makes up most of the air.",
+  "examples": [
+   {
+    "en": "<b>Nitrogen</b> makes up 78% of the air.",
+    "ko": "질소는 공기의 78%를 차지한다."
+   }
+  ],
+  "note": "질소 과자 포장에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "element",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원소, 요소",
+  "meaning_en": "A basic chemical substance; a part.",
+  "examples": [
+   {
+    "en": "Surprise is a key <b>element</b> of comedy.",
+    "ko": "놀라움은 코미디의 핵심 요소다."
+   }
+  ],
+  "note": "in my element는 물 만난 고기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compound",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화합물, 복합체",
+  "meaning_en": "A substance of two or more elements.",
+  "examples": [
+   {
+    "en": "Salt is a chemical <b>compound</b>.",
+    "ko": "소금은 화합물이다."
+   }
+  ],
+  "note": "compound interest는 복리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "microscope",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현미경",
+  "meaning_en": "A tool for seeing tiny things.",
+  "examples": [
+   {
+    "en": "We looked at cells under a <b>microscope</b>.",
+    "ko": "현미경으로 세포를 봤다."
+   }
+  ],
+  "note": "under the microscope는 철저히 검토되는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "telescope",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "망원경",
+  "meaning_en": "A tool for seeing far objects.",
+  "examples": [
+   {
+    "en": "We saw Saturn through a <b>telescope</b>.",
+    "ko": "망원경으로 토성을 봤다."
+   }
+  ],
+  "note": "tele는 먼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "specimen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "표본, 견본",
+  "meaning_en": "A sample for study.",
+  "examples": [
+   {
+    "en": "The lab collected blood <b>specimens</b>.",
+    "ko": "실험실에서 혈액 표본을 채취했다."
+   }
+  ],
+  "note": "sample과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "observation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관찰",
+  "meaning_en": "Watching carefully.",
+  "examples": [
+   {
+    "en": "He was kept in hospital for <b>observation</b>.",
+    "ko": "그는 경과 관찰을 위해 입원했다."
+   }
+  ],
+  "note": "observe는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "measurement",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "측정, 치수",
+  "meaning_en": "Finding size or amount.",
+  "examples": [
+   {
+    "en": "Take the <b>measurements</b> of the room.",
+    "ko": "방 치수를 재."
+   }
+  ],
+  "note": "measure는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mechanics",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "역학, 작동 방식",
+  "meaning_en": "How things work; physics of motion.",
+  "examples": [
+   {
+    "en": "I don't understand the <b>mechanics</b> of the game.",
+    "ko": "그 게임 방식을 이해 못 하겠어."
+   }
+  ],
+  "note": "mechanic은 정비공이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "astronomy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "천문학",
+  "meaning_en": "The study of space.",
+  "examples": [
+   {
+    "en": "He's always been into <b>astronomy</b>.",
+    "ko": "그는 늘 천문학에 관심이 많았다."
+   }
+  ],
+  "note": "astrology(점성술)와 구별해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "geology",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지질학",
+  "meaning_en": "The study of rocks and Earth.",
+  "examples": [
+   {
+    "en": "She studied <b>geology</b> in college.",
+    "ko": "그녀는 대학에서 지질학을 공부했다."
+   }
+  ],
+  "note": "geo는 땅이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ecology",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "생태학, 생태",
+  "meaning_en": "Study of living things and environment.",
+  "examples": [
+   {
+    "en": "The dam harmed the river's <b>ecology</b>.",
+    "ko": "댐이 강의 생태계를 해쳤다."
+   }
+  ],
+  "note": "eco-friendly와 같은 뿌리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "genetics",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유전학",
+  "meaning_en": "The study of genes.",
+  "examples": [
+   {
+    "en": "<b>Genetics</b> play a role in height.",
+    "ko": "키에는 유전이 영향을 준다."
+   }
+  ],
+  "note": "genetic은 유전의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "galaxy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "은하",
+  "meaning_en": "A huge system of stars.",
+  "examples": [
+   {
+    "en": "Our <b>galaxy</b> is called the Milky Way.",
+    "ko": "우리 은하는 은하수라고 불린다."
+   }
+  ],
+  "note": "갤럭시 폰 이름도 여기서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solar system",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "태양계",
+  "meaning_en": "The sun and its planets.",
+  "examples": [
+   {
+    "en": "Jupiter is the largest planet in our <b>solar system</b>.",
+    "ko": "목성은 태양계에서 가장 큰 행성이다."
+   }
+  ],
+  "note": "solar는 태양의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "satellite",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "위성",
+  "meaning_en": "An object orbiting a planet.",
+  "examples": [
+   {
+    "en": "We watch the game via <b>satellite</b>.",
+    "ko": "위성으로 경기를 본다."
+   }
+  ],
+  "note": "satellite dish는 위성 안테나예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "asteroid",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소행성",
+  "meaning_en": "A rocky object orbiting the sun.",
+  "examples": [
+   {
+    "en": "An <b>asteroid</b> may have killed the dinosaurs.",
+    "ko": "소행성이 공룡을 멸종시켰을지도 모른다."
+   }
+  ],
+  "note": "SF 영화 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "comet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "혜성",
+  "meaning_en": "An icy object with a bright tail.",
+  "examples": [
+   {
+    "en": "A <b>comet</b> passes by every 76 years.",
+    "ko": "혜성 하나가 76년마다 지나간다."
+   }
+  ],
+  "note": "꼬리가 있는 별이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meteor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유성, 별똥별",
+  "meaning_en": "A space rock burning in the sky.",
+  "examples": [
+   {
+    "en": "We saw a <b>meteor</b> shower last night.",
+    "ko": "어젯밤 유성우를 봤다."
+   }
+  ],
+  "note": "meteor shower는 유성우예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eclipse",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(일식·월식) 식",
+  "meaning_en": "When one space body blocks another.",
+  "examples": [
+   {
+    "en": "We watched the solar <b>eclipse</b>.",
+    "ko": "일식을 봤다."
+   }
+  ],
+  "note": "동사로 가리다·능가하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "constellation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "별자리",
+  "meaning_en": "A pattern of stars.",
+  "examples": [
+   {
+    "en": "Can you find the Big Dipper <b>constellation</b>?",
+    "ko": "북두칠성 찾을 수 있어?"
+   }
+  ],
+  "note": "star sign은 점성술 별자리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "astronaut",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우주 비행사",
+  "meaning_en": "A person who travels in space.",
+  "examples": [
+   {
+    "en": "She dreams of becoming an <b>astronaut</b>.",
+    "ko": "그녀는 우주 비행사가 되는 게 꿈이다."
+   }
+  ],
+  "note": "astro는 별이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spacecraft",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우주선",
+  "meaning_en": "A vehicle for space travel.",
+  "examples": [
+   {
+    "en": "The <b>spacecraft</b> landed on Mars.",
+    "ko": "우주선이 화성에 착륙했다."
+   }
+  ],
+  "note": "spaceship과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crater",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "분화구",
+  "meaning_en": "A large hole made by impact or volcano.",
+  "examples": [
+   {
+    "en": "The moon is covered in <b>craters</b>.",
+    "ko": "달은 분화구로 덮여 있다."
+   }
+  ],
+  "note": "움푹 팬 큰 구멍이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lunar",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "달의",
+  "meaning_en": "Related to the moon.",
+  "examples": [
+   {
+    "en": "Chuseok follows the <b>lunar</b> calendar.",
+    "ko": "추석은 음력을 따른다."
+   }
+  ],
+  "note": "Lunar New Year는 설날이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "erosion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "침식",
+  "meaning_en": "Gradual wearing away.",
+  "examples": [
+   {
+    "en": "<b>Erosion</b> is eating away the coast.",
+    "ko": "침식이 해안을 깎아 내고 있다."
+   }
+  ],
+  "note": "erode는 동사예요."
+ }
+]

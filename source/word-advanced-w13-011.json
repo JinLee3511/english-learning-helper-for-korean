@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "liquidity",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "유동성",
+  "meaning_en": "How easily assets can become cash.",
+  "examples": [
+   {
+    "en": "The bank faced a <b>liquidity</b> crisis.",
+    "ko": "그 은행은 유동성 위기에 처했다."
+   }
+  ],
+  "note": "경제 뉴스 필수 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "solvency",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "지급 능력",
+  "meaning_en": "Ability to pay debts.",
+  "examples": [
+   {
+    "en": "Investors doubt the firm's <b>solvency</b>.",
+    "ko": "투자자들은 그 회사의 지급 능력을 의심한다."
+   }
+  ],
+  "note": "solvent는 지급 능력이 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insolvency",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "지급 불능, 파산",
+  "meaning_en": "Inability to pay debts.",
+  "examples": [
+   {
+    "en": "The company declared <b>insolvency</b>.",
+    "ko": "그 회사는 지급 불능을 선언했다."
+   }
+  ],
+  "note": "bankruptcy와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "amortization",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "분할 상환, 상각",
+  "meaning_en": "Paying off debt in installments.",
+  "examples": [
+   {
+    "en": "The loan has a 30-year <b>amortization</b>.",
+    "ko": "그 대출은 30년 분할 상환이다."
+   }
+  ],
+  "note": "회계에선 무형 자산 상각이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "depreciation",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "가치 하락, 감가상각",
+  "meaning_en": "A fall in value over time.",
+  "examples": [
+   {
+    "en": "Cars suffer fast <b>depreciation</b>.",
+    "ko": "자동차는 가치가 빨리 떨어진다."
+   }
+  ],
+  "note": "depreciate는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "appreciation",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "가치 상승, 감사",
+  "meaning_en": "A rise in value; gratitude.",
+  "examples": [
+   {
+    "en": "The won's <b>appreciation</b> hurt exporters.",
+    "ko": "원화 가치 상승이 수출 기업에 타격을 줬다."
+   }
+  ],
+  "note": "감사라는 뜻이 더 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "arbitrage",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "차익 거래",
+  "meaning_en": "Profiting from price differences.",
+  "examples": [
+   {
+    "en": "He made money through currency <b>arbitrage</b>.",
+    "ko": "그는 환율 차익 거래로 돈을 벌었다."
+   }
+  ],
+  "note": "금융 전문 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bailout",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "구제 금융",
+  "meaning_en": "Financial rescue.",
+  "examples": [
+   {
+    "en": "The airline needed a government <b>bailout</b>.",
+    "ko": "그 항공사는 정부 구제 금융이 필요했다."
+   }
+  ],
+  "note": "bail out은 동사구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bear market",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "약세장",
+  "meaning_en": "A market with falling prices.",
+  "examples": [
+   {
+    "en": "We're in a <b>bear market</b>.",
+    "ko": "지금은 약세장이다."
+   }
+  ],
+  "note": "곰이 아래로 내려치는 모습에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bull market",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "강세장",
+  "meaning_en": "A market with rising prices.",
+  "examples": [
+   {
+    "en": "The <b>bull market</b> lasted a decade.",
+    "ko": "강세장이 10년간 이어졌다."
+   }
+  ],
+  "note": "황소가 뿔로 올려치는 모습이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "capital gains",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자본 이득, 양도 차익",
+  "meaning_en": "Profit from selling assets.",
+  "examples": [
+   {
+    "en": "You'll pay tax on <b>capital gains</b>.",
+    "ko": "양도 차익에 세금을 내게 된다."
+   }
+  ],
+  "note": "capital gains tax는 양도 소득세예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cash flow",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "현금 흐름",
+  "meaning_en": "Money moving in and out.",
+  "examples": [
+   {
+    "en": "The café has <b>cash flow</b> problems.",
+    "ko": "그 카페는 현금 흐름에 문제가 있다."
+   }
+  ],
+  "note": "흑자 도산의 원인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conglomerate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "복합 기업, 재벌",
+  "meaning_en": "A large company owning many businesses.",
+  "examples": [
+   {
+    "en": "Samsung is a huge <b>conglomerate</b>.",
+    "ko": "삼성은 거대 복합 기업이다."
+   }
+  ],
+  "note": "한국 재벌은 chaebol로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "consortium",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "컨소시엄",
+  "meaning_en": "A group of companies working together.",
+  "examples": [
+   {
+    "en": "A <b>consortium</b> of banks funded the project.",
+    "ko": "은행 컨소시엄이 그 사업에 자금을 댔다."
+   }
+  ],
+  "note": "복수형은 consortia예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deflation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "디플레이션, 물가 하락",
+  "meaning_en": "A general fall in prices.",
+  "examples": [
+   {
+    "en": "<b>Deflation</b> can be worse than inflation.",
+    "ko": "디플레이션은 인플레이션보다 나쁠 수 있다."
+   }
+  ],
+  "note": "deflate는 바람이 빠지다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stagflation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "스태그플레이션",
+  "meaning_en": "High inflation with no growth.",
+  "examples": [
+   {
+    "en": "Economists warn of <b>stagflation</b>.",
+    "ko": "경제학자들은 스태그플레이션을 경고한다."
+   }
+  ],
+  "note": "stagnation + inflation이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "downturn",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경기 침체",
+  "meaning_en": "A decline in activity.",
+  "examples": [
+   {
+    "en": "Sales fell during the <b>downturn</b>.",
+    "ko": "불황기에 매출이 줄었다."
+   }
+  ],
+  "note": "economic downturn으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "upturn",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "호전, 상승",
+  "meaning_en": "An improvement.",
+  "examples": [
+   {
+    "en": "There's been an <b>upturn</b> in tourism.",
+    "ko": "관광업이 호전됐다."
+   }
+  ],
+  "note": "downturn의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "monetary",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "통화의, 금전의",
+  "meaning_en": "Relating to money.",
+  "examples": [
+   {
+    "en": "The central bank sets <b>monetary</b> policy.",
+    "ko": "중앙은행이 통화 정책을 결정한다."
+   }
+  ],
+  "note": "fiscal은 재정의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "embezzlement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "횡령",
+  "meaning_en": "Stealing money entrusted to you.",
+  "examples": [
+   {
+    "en": "He was jailed for <b>embezzlement</b>.",
+    "ko": "그는 횡령으로 수감됐다."
+   }
+  ],
+  "note": "embezzle은 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "holdings",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "보유 자산, 보유 주식",
+  "meaning_en": "Assets someone owns.",
+  "examples": [
+   {
+    "en": "She sold her <b>holdings</b> in the company.",
+    "ko": "그녀는 그 회사 보유 주식을 팔았다."
+   }
+  ],
+  "note": "holding company는 지주 회사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "IPO",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "기업 공개, 상장",
+  "meaning_en": "Initial public offering.",
+  "examples": [
+   {
+    "en": "The startup is planning an <b>IPO</b>.",
+    "ko": "그 스타트업은 상장을 계획하고 있다."
+   }
+  ],
+  "note": "go public은 상장하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profit margin",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "이익률",
+  "meaning_en": "Profit as a percentage of revenue.",
+  "examples": [
+   {
+    "en": "Restaurants have thin <b>profit margins</b>.",
+    "ko": "식당은 이익률이 낮다."
+   }
+  ],
+  "note": "thin/slim margin으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stock option",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스톡옵션",
+  "meaning_en": "A right to buy company shares cheaply.",
+  "examples": [
+   {
+    "en": "Employees get <b>stock options</b>.",
+    "ko": "직원들은 스톡옵션을 받는다."
+   }
+  ],
+  "note": "스타트업 보상 수단이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "underwriting",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "인수, 보험 심사",
+  "meaning_en": "Assessing risk for loans or insurance.",
+  "examples": [
+   {
+    "en": "<b>Underwriting</b> takes about a week.",
+    "ko": "심사에 약 일주일이 걸린다."
+   }
+  ],
+  "note": "underwriter는 인수 업자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "valuation",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "기업 가치 평가",
+  "meaning_en": "An estimate of worth.",
+  "examples": [
+   {
+    "en": "The startup hit a billion-dollar <b>valuation</b>.",
+    "ko": "그 스타트업은 기업 가치 10억 달러를 찍었다."
+   }
+  ],
+  "note": "유니콘 기업 기준이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "venture capital",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "벤처 캐피털",
+  "meaning_en": "Money invested in startups.",
+  "examples": [
+   {
+    "en": "They raised <b>venture capital</b> last year.",
+    "ko": "그들은 작년에 벤처 투자를 유치했다."
+   }
+  ],
+  "note": "VC로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "volatility",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "변동성",
+  "meaning_en": "Tendency to change rapidly.",
+  "examples": [
+   {
+    "en": "Crypto is known for its <b>volatility</b>.",
+    "ko": "암호화폐는 변동성으로 유명하다."
+   }
+  ],
+  "note": "volatile은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "write-off",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "손실 처리, 폐차",
+  "meaning_en": "A debt cancelled; something beyond repair.",
+  "examples": [
+   {
+    "en": "The car was a total <b>write-off</b>.",
+    "ko": "그 차는 완전히 폐차 수준이었다."
+   }
+  ],
+  "note": "write off는 동사구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contingency",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "만일의 사태",
+  "meaning_en": "A possible future event.",
+  "examples": [
+   {
+    "en": "We have a plan for every <b>contingency</b>.",
+    "ko": "우리는 모든 비상 상황에 대비한 계획이 있다."
+   }
+  ],
+  "note": "contingency plan은 비상 계획이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "liaison",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "연락 담당자, 연계",
+  "meaning_en": "A person who connects groups.",
+  "examples": [
+   {
+    "en": "She's our <b>liaison</b> with the client.",
+    "ko": "그녀가 고객사 연락 담당이다."
+   }
+  ],
+  "note": "불륜이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "metrics",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "지표",
+  "meaning_en": "Measurements used to track performance.",
+  "examples": [
+   {
+    "en": "What <b>metrics</b> do you use for success?",
+    "ko": "성공을 어떤 지표로 측정하나요?"
+   }
+  ],
+  "note": "KPI와 함께 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "outsourcing",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "외주, 아웃소싱",
+  "meaning_en": "Contracting work to outside companies.",
+  "examples": [
+   {
+    "en": "<b>Outsourcing</b> cut their costs.",
+    "ko": "외주로 그들의 비용이 줄었다."
+   }
+  ],
+  "note": "outsource는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oversight",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "감독, 실수",
+  "meaning_en": "Supervision; an unintentional mistake.",
+  "examples": [
+   {
+    "en": "It was just an <b>oversight</b>.",
+    "ko": "그냥 실수였어."
+   }
+  ],
+  "note": "감독과 실수라는 정반대 뜻이 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pipeline",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "송유관, 진행 중인 일",
+  "meaning_en": "A pipe; projects in progress.",
+  "examples": [
+   {
+    "en": "We have several deals in the <b>pipeline</b>.",
+    "ko": "진행 중인 거래가 몇 건 있다."
+   }
+  ],
+  "note": "in the pipeline은 준비 중인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "restructuring",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "구조 조정",
+  "meaning_en": "Reorganizing a company.",
+  "examples": [
+   {
+    "en": "The <b>restructuring</b> led to layoffs.",
+    "ko": "구조 조정으로 해고가 있었다."
+   }
+  ],
+  "note": "한국어 구조 조정과 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "retention",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "유지, 보유",
+  "meaning_en": "Keeping something, like staff or customers.",
+  "examples": [
+   {
+    "en": "Employee <b>retention</b> is our priority.",
+    "ko": "직원 이탈 방지가 우선이다."
+   }
+  ],
+  "note": "customer retention은 고객 유지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scalability",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "확장성",
+  "meaning_en": "Ability to grow efficiently.",
+  "examples": [
+   {
+    "en": "Investors care about <b>scalability</b>.",
+    "ko": "투자자들은 확장성을 중시한다."
+   }
+  ],
+  "note": "scalable은 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "severance",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "퇴직금, 단절",
+  "meaning_en": "Pay given when a job ends.",
+  "examples": [
+   {
+    "en": "He got six months' <b>severance</b>.",
+    "ko": "그는 6개월치 퇴직금을 받았다."
+   }
+  ],
+  "note": "severance package로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "throughput",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "처리량",
+  "meaning_en": "The amount processed in a time.",
+  "examples": [
+   {
+    "en": "The new system doubled <b>throughput</b>.",
+    "ko": "새 시스템으로 처리량이 두 배가 됐다."
+   }
+  ],
+  "note": "IT·제조 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "workforce",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "인력, 노동력",
+  "meaning_en": "All the workers.",
+  "examples": [
+   {
+    "en": "Women make up half the <b>workforce</b>.",
+    "ko": "여성이 노동력의 절반을 차지한다."
+   }
+  ],
+  "note": "labor force와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wither",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "시들다",
+  "meaning_en": "To dry up and shrink.",
+  "examples": [
+   {
+    "en": "The plants <b>withered</b> in the heat.",
+    "ko": "더위에 식물들이 시들었다."
+   }
+  ],
+  "note": "withering look은 경멸하는 눈빛이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wrath",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "분노, 격노",
+  "meaning_en": "Extreme anger.",
+  "examples": [
+   {
+    "en": "He feared his father's <b>wrath</b>.",
+    "ko": "그는 아버지의 분노를 두려워했다."
+   }
+  ],
+  "note": "문어적이고 강해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wry",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비꼬는 듯한, 쓴",
+  "meaning_en": "Dryly humorous.",
+  "examples": [
+   {
+    "en": "She gave a <b>wry</b> smile.",
+    "ko": "그녀는 쓴웃음을 지었다."
+   }
+  ],
+  "note": "wry humor는 건조한 유머예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "zenith",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정점",
+  "meaning_en": "The highest point.",
+  "examples": [
+   {
+    "en": "The empire was at its <b>zenith</b>.",
+    "ko": "그 제국은 전성기에 있었다."
+   }
+  ],
+  "note": "nadir는 최저점이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "anesthesia",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "마취",
+  "meaning_en": "Loss of sensation for surgery.",
+  "examples": [
+   {
+    "en": "He's still under <b>anesthesia</b>.",
+    "ko": "그는 아직 마취 상태다."
+   }
+  ],
+  "note": "general anesthesia는 전신 마취예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "antibody",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "항체",
+  "meaning_en": "A protein that fights infection.",
+  "examples": [
+   {
+    "en": "The test checks for <b>antibodies</b>.",
+    "ko": "그 검사는 항체를 확인한다."
+   }
+  ],
+  "note": "antigen은 항원이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "benign tumor",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "양성 종양",
+  "meaning_en": "A non-cancerous growth.",
+  "examples": [
+   {
+    "en": "Luckily, it was a <b>benign tumor</b>.",
+    "ko": "다행히 양성 종양이었다."
+   }
+  ],
+  "note": "malignant는 악성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "biopsy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "조직 검사",
+  "meaning_en": "Removing tissue for testing.",
+  "examples": [
+   {
+    "en": "The doctor ordered a <b>biopsy</b>.",
+    "ko": "의사가 조직 검사를 지시했다."
+   }
+  ],
+  "note": "발음은 바이옵시예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cardiac",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "심장의",
+  "meaning_en": "Relating to the heart.",
+  "examples": [
+   {
+    "en": "He went into <b>cardiac</b> arrest.",
+    "ko": "그는 심정지 상태가 됐다."
+   }
+  ],
+  "note": "cardiac arrest는 심정지예요."
+ }
+]

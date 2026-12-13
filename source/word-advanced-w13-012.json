@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "cardiovascular",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "심혈관의",
+  "meaning_en": "Relating to the heart and blood vessels.",
+  "examples": [
+   {
+    "en": "Running improves <b>cardiovascular</b> health.",
+    "ko": "달리기는 심혈관 건강을 개선한다."
+   }
+  ],
+  "note": "cardio는 유산소 운동이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chronic illness",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "만성 질환",
+  "meaning_en": "A long-lasting disease.",
+  "examples": [
+   {
+    "en": "She manages a <b>chronic illness</b>.",
+    "ko": "그녀는 만성 질환을 관리하고 있다."
+   }
+  ],
+  "note": "acute는 급성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cognitive",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "인지의",
+  "meaning_en": "Relating to thinking.",
+  "examples": [
+   {
+    "en": "Sleep affects <b>cognitive</b> function.",
+    "ko": "수면은 인지 기능에 영향을 준다."
+   }
+  ],
+  "note": "cognition은 인지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "comorbidity",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "동반 질환, 기저 질환",
+  "meaning_en": "Two or more diseases at once.",
+  "examples": [
+   {
+    "en": "Patients with <b>comorbidities</b> face higher risk.",
+    "ko": "기저 질환이 있는 환자는 위험이 더 크다."
+   }
+  ],
+  "note": "팬데믹 때 자주 들었어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "congenital",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "선천적인",
+  "meaning_en": "Present from birth.",
+  "examples": [
+   {
+    "en": "He has a <b>congenital</b> heart defect.",
+    "ko": "그는 선천성 심장 결함이 있다."
+   }
+  ],
+  "note": "congenial(마음 맞는)과 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contagion",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "전염, 확산",
+  "meaning_en": "The spread of disease or ideas.",
+  "examples": [
+   {
+    "en": "Fear spread like a <b>contagion</b>.",
+    "ko": "두려움이 전염병처럼 번졌다."
+   }
+  ],
+  "note": "financial contagion은 금융 위기 전이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dementia",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "치매",
+  "meaning_en": "Loss of memory and thinking ability.",
+  "examples": [
+   {
+    "en": "Her grandmother has <b>dementia</b>.",
+    "ko": "그녀의 할머니는 치매를 앓고 계신다."
+   }
+  ],
+  "note": "Alzheimer's는 치매의 한 종류예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dosage",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "복용량",
+  "meaning_en": "The amount of medicine to take.",
+  "examples": [
+   {
+    "en": "Don't exceed the recommended <b>dosage</b>.",
+    "ko": "권장 복용량을 넘지 마세요."
+   }
+  ],
+  "note": "dose는 1회분이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "epidemiology",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "역학",
+  "meaning_en": "The study of disease spread.",
+  "examples": [
+   {
+    "en": "She's a professor of <b>epidemiology</b>.",
+    "ko": "그녀는 역학 교수다."
+   }
+  ],
+  "note": "epidemiologist는 역학자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "genetic",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "유전의",
+  "meaning_en": "Relating to genes.",
+  "examples": [
+   {
+    "en": "Eye color is <b>genetic</b>.",
+    "ko": "눈 색깔은 유전이다."
+   }
+  ],
+  "note": "genetics는 유전학이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "immunity",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "면역, 면책",
+  "meaning_en": "Protection from disease; exemption.",
+  "examples": [
+   {
+    "en": "Vaccines build <b>immunity</b>.",
+    "ko": "백신은 면역을 형성한다."
+   }
+  ],
+  "note": "diplomatic immunity는 외교 면책권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incubation period",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "잠복기",
+  "meaning_en": "Time between infection and symptoms.",
+  "examples": [
+   {
+    "en": "The <b>incubation period</b> is about a week.",
+    "ko": "잠복기는 약 일주일이다."
+   }
+  ],
+  "note": "incubate는 배양하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intravenous",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "정맥 주사의",
+  "meaning_en": "Into a vein.",
+  "examples": [
+   {
+    "en": "He was given <b>intravenous</b> fluids.",
+    "ko": "그는 수액을 맞았다."
+   }
+  ],
+  "note": "IV로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lesion",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "병변",
+  "meaning_en": "An area of damaged tissue.",
+  "examples": [
+   {
+    "en": "The scan showed a small <b>lesion</b>.",
+    "ko": "검사에서 작은 병변이 보였다."
+   }
+  ],
+  "note": "의학 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "malignant",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "악성의",
+  "meaning_en": "Cancerous and spreading.",
+  "examples": [
+   {
+    "en": "The tumor was <b>malignant</b>.",
+    "ko": "종양은 악성이었다."
+   }
+  ],
+  "note": "benign은 양성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "neurological",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "신경의",
+  "meaning_en": "Relating to the nervous system.",
+  "examples": [
+   {
+    "en": "Stroke is a <b>neurological</b> emergency.",
+    "ko": "뇌졸중은 신경계 응급 상황이다."
+   }
+  ],
+  "note": "neurologist는 신경과 의사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "outpatient",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "외래 환자",
+  "meaning_en": "A patient not staying overnight.",
+  "examples": [
+   {
+    "en": "It's an <b>outpatient</b> procedure.",
+    "ko": "그건 외래 시술이다."
+   }
+  ],
+  "note": "형용사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inpatient",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "입원 환자",
+  "meaning_en": "A patient staying in hospital.",
+  "examples": [
+   {
+    "en": "He was treated as an <b>inpatient</b>.",
+    "ko": "그는 입원 치료를 받았다."
+   }
+  ],
+  "note": "impatient(참을성 없는)와 헷갈려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "palliative",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "완화의",
+  "meaning_en": "Relieving pain without curing.",
+  "examples": [
+   {
+    "en": "She's receiving <b>palliative</b> care.",
+    "ko": "그녀는 완화 치료를 받고 있다."
+   }
+  ],
+  "note": "호스피스와 관련 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pathogen",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "병원체",
+  "meaning_en": "A germ that causes disease.",
+  "examples": [
+   {
+    "en": "The <b>pathogen</b> spreads through water.",
+    "ko": "그 병원체는 물을 통해 퍼진다."
+   }
+  ],
+  "note": "pathogenic은 병원성의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pediatric",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "소아과의",
+  "meaning_en": "Relating to children's medicine.",
+  "examples": [
+   {
+    "en": "She works in a <b>pediatric</b> ward.",
+    "ko": "그녀는 소아 병동에서 일한다."
+   }
+  ],
+  "note": "pediatrician은 소아과 의사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "placebo",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "위약, 플라세보",
+  "meaning_en": "A fake treatment.",
+  "examples": [
+   {
+    "en": "The <b>placebo</b> effect is real.",
+    "ko": "플라세보 효과는 실재한다."
+   }
+  ],
+  "note": "nocebo는 반대 효과예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prognosis",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "예후, 전망",
+  "meaning_en": "The likely outcome of an illness.",
+  "examples": [
+   {
+    "en": "The <b>prognosis</b> is good.",
+    "ko": "예후가 좋다."
+   }
+  ],
+  "note": "diagnosis는 진단이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prosthetic",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "보철의, 의수족의",
+  "meaning_en": "Artificial body part.",
+  "examples": [
+   {
+    "en": "He runs on a <b>prosthetic</b> leg.",
+    "ko": "그는 의족으로 달린다."
+   }
+  ],
+  "note": "prosthesis는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "psychiatric",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "정신과의",
+  "meaning_en": "Relating to mental illness.",
+  "examples": [
+   {
+    "en": "She was admitted to a <b>psychiatric</b> ward.",
+    "ko": "그녀는 정신과 병동에 입원했다."
+   }
+  ],
+  "note": "psychiatrist는 정신과 의사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rehabilitation",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "재활",
+  "meaning_en": "Recovery training after illness or injury.",
+  "examples": [
+   {
+    "en": "He's in <b>rehabilitation</b> after knee surgery.",
+    "ko": "그는 무릎 수술 후 재활 중이다."
+   }
+  ],
+  "note": "rehab으로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "remission",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "(병의) 차도, 관해",
+  "meaning_en": "A period when a disease improves.",
+  "examples": [
+   {
+    "en": "Her cancer is in <b>remission</b>.",
+    "ko": "그녀의 암은 관해 상태다."
+   }
+  ],
+  "note": "완치와는 달라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "respiratory",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "호흡기의",
+  "meaning_en": "Relating to breathing.",
+  "examples": [
+   {
+    "en": "He has a <b>respiratory</b> infection.",
+    "ko": "그는 호흡기 감염이 있다."
+   }
+  ],
+  "note": "respiration은 호흡이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sedative",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "진정제",
+  "meaning_en": "A drug that calms or causes sleep.",
+  "examples": [
+   {
+    "en": "The doctor gave her a mild <b>sedative</b>.",
+    "ko": "의사가 그녀에게 약한 진정제를 줬다."
+   }
+  ],
+  "note": "sedate는 진정시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "syndrome",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "증후군",
+  "meaning_en": "A group of symptoms.",
+  "examples": [
+   {
+    "en": "He was diagnosed with a rare <b>syndrome</b>.",
+    "ko": "그는 희귀 증후군 진단을 받았다."
+   }
+  ],
+  "note": "비유적으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "therapeutic",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "치료의, 마음을 치유하는",
+  "meaning_en": "Healing; relaxing.",
+  "examples": [
+   {
+    "en": "Gardening is <b>therapeutic</b> for me.",
+    "ko": "정원 가꾸기는 나에게 힐링이다."
+   }
+  ],
+  "note": "therapy와 관련돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "transplant",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "이식",
+  "meaning_en": "Moving an organ to another body.",
+  "examples": [
+   {
+    "en": "He needs a kidney <b>transplant</b>.",
+    "ko": "그는 신장 이식이 필요하다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vital signs",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "활력 징후",
+  "meaning_en": "Basic body measures like pulse.",
+  "examples": [
+   {
+    "en": "The nurse checked his <b>vital signs</b>.",
+    "ko": "간호사가 그의 활력 징후를 확인했다."
+   }
+  ],
+  "note": "vitals로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "acoustics",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음향 (시설)",
+  "meaning_en": "How sound travels in a space.",
+  "examples": [
+   {
+    "en": "The hall has amazing <b>acoustics</b>.",
+    "ko": "그 홀은 음향이 훌륭하다."
+   }
+  ],
+  "note": "acoustic guitar의 그 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "astrophysics",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "천체 물리학",
+  "meaning_en": "The physics of stars and space.",
+  "examples": [
+   {
+    "en": "She studied <b>astrophysics</b> at MIT.",
+    "ko": "그녀는 MIT에서 천체 물리학을 공부했다."
+   }
+  ],
+  "note": "astronomy는 천문학이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "combustion",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "연소",
+  "meaning_en": "Burning.",
+  "examples": [
+   {
+    "en": "The <b>combustion</b> engine changed the world.",
+    "ko": "내연 기관이 세상을 바꿨다."
+   }
+  ],
+  "note": "spontaneous combustion은 자연 발화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cosmos",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우주",
+  "meaning_en": "The universe as an ordered system.",
+  "examples": [
+   {
+    "en": "Humans are tiny in the <b>cosmos</b>.",
+    "ko": "우주에서 인간은 아주 작다."
+   }
+  ],
+  "note": "cosmic은 우주의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "entropy",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "엔트로피, 무질서",
+  "meaning_en": "A measure of disorder.",
+  "examples": [
+   {
+    "en": "My desk is a study in <b>entropy</b>.",
+    "ko": "내 책상은 무질서의 표본이다."
+   }
+  ],
+  "note": "농담으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enzyme",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "효소",
+  "meaning_en": "A protein that speeds reactions.",
+  "examples": [
+   {
+    "en": "<b>Enzymes</b> help digest food.",
+    "ko": "효소는 음식 소화를 돕는다."
+   }
+  ],
+  "note": "발음은 엔자임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "genome",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "게놈, 유전체",
+  "meaning_en": "All the genetic material of an organism.",
+  "examples": [
+   {
+    "en": "Scientists mapped the human <b>genome</b>.",
+    "ko": "과학자들이 인간 게놈을 해독했다."
+   }
+  ],
+  "note": "genomics는 유전체학이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "geothermal",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "지열의",
+  "meaning_en": "Using heat from inside the earth.",
+  "examples": [
+   {
+    "en": "Iceland uses <b>geothermal</b> energy.",
+    "ko": "아이슬란드는 지열 에너지를 쓴다."
+   }
+  ],
+  "note": "geo는 땅이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inertia",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관성, 무기력",
+  "meaning_en": "Resistance to change.",
+  "examples": [
+   {
+    "en": "Institutional <b>inertia</b> slows reform.",
+    "ko": "조직의 관성이 개혁을 늦춘다."
+   }
+  ],
+  "note": "비유적으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "kinetic",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "운동의",
+  "meaning_en": "Relating to motion.",
+  "examples": [
+   {
+    "en": "<b>Kinetic</b> energy depends on speed.",
+    "ko": "운동 에너지는 속도에 달려 있다."
+   }
+  ],
+  "note": "potential energy는 위치 에너지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nuclear fission",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "핵분열",
+  "meaning_en": "Splitting an atom's nucleus.",
+  "examples": [
+   {
+    "en": "Power plants use <b>nuclear fission</b>.",
+    "ko": "발전소는 핵분열을 이용한다."
+   }
+  ],
+  "note": "fusion은 핵융합이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oxidation",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "산화",
+  "meaning_en": "A reaction with oxygen.",
+  "examples": [
+   {
+    "en": "Rust is a form of <b>oxidation</b>.",
+    "ko": "녹은 산화의 한 형태다."
+   }
+  ],
+  "note": "oxidize는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "photosynthesis",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "광합성",
+  "meaning_en": "How plants make food from light.",
+  "examples": [
+   {
+    "en": "<b>Photosynthesis</b> produces oxygen.",
+    "ko": "광합성은 산소를 만든다."
+   }
+  ],
+  "note": "생물 시간 필수 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "solvent",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "용매, 지급 능력 있는",
+  "meaning_en": "A liquid that dissolves; able to pay debts.",
+  "examples": [
+   {
+    "en": "Water is a common <b>solvent</b>.",
+    "ko": "물은 흔한 용매다."
+   }
+  ],
+  "note": "형용사로 지급 능력 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sustainability",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "지속 가능성",
+  "meaning_en": "Ability to continue without harming the environment.",
+  "examples": [
+   {
+    "en": "The brand focuses on <b>sustainability</b>.",
+    "ko": "그 브랜드는 지속 가능성에 집중한다."
+   }
+  ],
+  "note": "ESG와 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "synthesis",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "합성, 종합",
+  "meaning_en": "Combining parts into a whole.",
+  "examples": [
+   {
+    "en": "The essay is a <b>synthesis</b> of several theories.",
+    "ko": "그 에세이는 여러 이론의 종합이다."
+   }
+  ],
+  "note": "synthesize는 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tectonic",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "지각의, 판의",
+  "meaning_en": "Relating to Earth's crust plates.",
+  "examples": [
+   {
+    "en": "<b>Tectonic</b> plates cause earthquakes.",
+    "ko": "지각판이 지진을 일으킨다."
+   }
+  ],
+  "note": "tectonic shift는 지각 변동(대변화)이에요."
+ }
+]

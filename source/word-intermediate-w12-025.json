@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "casting",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "캐스팅, 배역 선정",
+  "meaning_en": "Choosing actors for roles.",
+  "examples": [
+   {
+    "en": "The <b>casting</b> for this drama is perfect.",
+    "ko": "이 드라마 캐스팅 완벽해."
+   }
+  ],
+  "note": "cast는 출연진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screenwriter",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "시나리오 작가",
+  "meaning_en": "A person who writes movie scripts.",
+  "examples": [
+   {
+    "en": "The <b>screenwriter</b> won an award.",
+    "ko": "시나리오 작가가 상을 받았다."
+   }
+  ],
+  "note": "drama writer라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screenplay",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "각본",
+  "meaning_en": "The written script of a movie.",
+  "examples": [
+   {
+    "en": "She wrote the <b>screenplay</b> in six months.",
+    "ko": "그녀는 6개월 만에 각본을 썼다."
+   }
+  ],
+  "note": "script와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prequel",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "프리퀄, 전편",
+  "meaning_en": "A story set before the original.",
+  "examples": [
+   {
+    "en": "The <b>prequel</b> explains the villain's past.",
+    "ko": "프리퀄이 악당의 과거를 설명한다."
+   }
+  ],
+  "note": "sequel의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spin-off",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "스핀오프",
+  "meaning_en": "A new show based on another show.",
+  "examples": [
+   {
+    "en": "The side character got her own <b>spin-off</b>.",
+    "ko": "그 조연이 자기 스핀오프를 얻었다."
+   }
+  ],
+  "note": "파생 상품에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "franchise",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "프랜차이즈, 시리즈",
+  "meaning_en": "A series of related films; a chain business.",
+  "examples": [
+   {
+    "en": "It's the biggest movie <b>franchise</b> ever.",
+    "ko": "역대 최대 영화 시리즈다."
+   }
+  ],
+  "note": "가맹점 사업도 franchise예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blockbuster",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "블록버스터, 대작",
+  "meaning_en": "A very successful film.",
+  "examples": [
+   {
+    "en": "It's the summer's biggest <b>blockbuster</b>.",
+    "ko": "올여름 최대 흥행작이다."
+   }
+  ],
+  "note": "대히트 상품에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "box office",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "흥행 성적, 매표소",
+  "meaning_en": "Ticket sales; ticket booth.",
+  "examples": [
+   {
+    "en": "The film did well at the <b>box office</b>.",
+    "ko": "그 영화는 흥행에 성공했다."
+   }
+  ],
+  "note": "box-office hit은 흥행작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "teaser",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "티저 (예고편)",
+  "meaning_en": "A short preview to create interest.",
+  "examples": [
+   {
+    "en": "The <b>teaser</b> got ten million views.",
+    "ko": "티저가 천만 뷰를 찍었다."
+   }
+  ],
+  "note": "trailer보다 짧아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subtitles",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "자막",
+  "meaning_en": "Translated text on screen.",
+  "examples": [
+   {
+    "en": "I watch foreign films with <b>subtitles</b>.",
+    "ko": "외국 영화는 자막 켜고 봐."
+   }
+  ],
+  "note": "captions는 같은 언어 자막이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dubbing",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "더빙",
+  "meaning_en": "Replacing dialogue in another language.",
+  "examples": [
+   {
+    "en": "I prefer subtitles to <b>dubbing</b>.",
+    "ko": "더빙보다 자막이 좋아."
+   }
+  ],
+  "note": "dub은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soundtrack",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "사운드트랙, OST",
+  "meaning_en": "Music from a film.",
+  "examples": [
+   {
+    "en": "The <b>soundtrack</b> is on my playlist.",
+    "ko": "그 OST가 내 플레이리스트에 있어."
+   }
+  ],
+  "note": "OST는 original soundtrack이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cinematography",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "촬영 기법, 영상미",
+  "meaning_en": "The art of filming.",
+  "examples": [
+   {
+    "en": "The <b>cinematography</b> was stunning.",
+    "ko": "영상미가 정말 멋졌다."
+   }
+  ],
+  "note": "cinematographer는 촬영 감독이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "special effects",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "특수 효과",
+  "meaning_en": "Visual tricks in films.",
+  "examples": [
+   {
+    "en": "The <b>special effects</b> look so real.",
+    "ko": "특수 효과가 너무 진짜 같아."
+   }
+  ],
+  "note": "SFX로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "CGI",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "컴퓨터 그래픽",
+  "meaning_en": "Computer-generated images.",
+  "examples": [
+   {
+    "en": "The dragon was made with <b>CGI</b>.",
+    "ko": "그 용은 CG로 만들었다."
+   }
+  ],
+  "note": "한국에선 CG라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "romcom",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "로맨틱 코미디",
+  "meaning_en": "A romantic comedy.",
+  "examples": [
+   {
+    "en": "Let's watch a <b>romcom</b> tonight.",
+    "ko": "오늘 밤 로코 보자."
+   }
+  ],
+  "note": "rom-com으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "season finale",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "시즌 마지막 회",
+  "meaning_en": "The last episode of a season.",
+  "examples": [
+   {
+    "en": "The <b>season finale</b> ended on a cliffhanger.",
+    "ko": "시즌 마지막 회가 궁금하게 끝났다."
+   }
+  ],
+  "note": "series finale는 완결 회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "binge-watch",
+  "type": "단어 · 동사",
+  "context": "영화·드라마",
+  "meaning_ko": "몰아 보다",
+  "meaning_en": "To watch many episodes in a row.",
+  "examples": [
+   {
+    "en": "I <b>binge-watched</b> the whole season.",
+    "ko": "시즌 전체를 정주행했어."
+   }
+  ],
+  "note": "binge는 폭식·탐닉이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "storyline",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "줄거리",
+  "meaning_en": "The plot of a story.",
+  "examples": [
+   {
+    "en": "The <b>storyline</b> was hard to follow.",
+    "ko": "줄거리를 따라가기 어려웠어."
+   }
+  ],
+  "note": "plot과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "protagonist",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "주인공",
+  "meaning_en": "The main character.",
+  "examples": [
+   {
+    "en": "The <b>protagonist</b> is a young detective.",
+    "ko": "주인공은 젊은 형사다."
+   }
+  ],
+  "note": "main character의 격식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "antagonist",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "적대자, 악역",
+  "meaning_en": "The character who opposes the hero.",
+  "examples": [
+   {
+    "en": "The <b>antagonist</b> was more interesting than the hero.",
+    "ko": "악역이 주인공보다 더 흥미로웠다."
+   }
+  ],
+  "note": "villain과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heroine",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "여주인공, 여걸",
+  "meaning_en": "A female hero.",
+  "examples": [
+   {
+    "en": "The <b>heroine</b> saves the city.",
+    "ko": "여주인공이 도시를 구한다."
+   }
+  ],
+  "note": "heroin(마약)과 철자가 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "supporting role",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "조연",
+  "meaning_en": "A secondary role in a film.",
+  "examples": [
+   {
+    "en": "She won an award for her <b>supporting role</b>.",
+    "ko": "그녀는 조연으로 상을 받았다."
+   }
+  ],
+  "note": "lead role은 주연이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stunt double",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "스턴트 대역",
+  "meaning_en": "A person who does dangerous scenes for an actor.",
+  "examples": [
+   {
+    "en": "A <b>stunt double</b> did the car chase.",
+    "ko": "카 체이스는 스턴트 대역이 했다."
+   }
+  ],
+  "note": "stunt는 묘기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "critic",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "비평가",
+  "meaning_en": "A person who reviews art or films.",
+  "examples": [
+   {
+    "en": "<b>Critics</b> loved the film.",
+    "ko": "비평가들이 그 영화를 극찬했다."
+   }
+  ],
+  "note": "criticism은 비판이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nomination",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "후보 지명",
+  "meaning_en": "Being named for an award.",
+  "examples": [
+   {
+    "en": "The film got five <b>nominations</b>.",
+    "ko": "그 영화는 5개 부문 후보에 올랐다."
+   }
+  ],
+  "note": "nominate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "red carpet",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "레드 카펫",
+  "meaning_en": "A carpet for celebrities at events.",
+  "examples": [
+   {
+    "en": "Stars walked the <b>red carpet</b>.",
+    "ko": "스타들이 레드 카펫을 걸었다."
+   }
+  ],
+  "note": "roll out the red carpet은 극진히 환대하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paparazzi",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "파파라치",
+  "meaning_en": "Photographers who follow celebrities.",
+  "examples": [
+   {
+    "en": "The <b>paparazzi</b> followed her everywhere.",
+    "ko": "파파라치가 그녀를 어디든 따라다녔다."
+   }
+  ],
+  "note": "복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fan base",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "팬층",
+  "meaning_en": "A group of fans.",
+  "examples": [
+   {
+    "en": "The band has a huge <b>fan base</b> in Asia.",
+    "ko": "그 밴드는 아시아에 팬층이 두텁다."
+   }
+  ],
+  "note": "fanbase로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fandom",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "팬덤",
+  "meaning_en": "Fans as a community.",
+  "examples": [
+   {
+    "en": "Her <b>fandom</b> is very active online.",
+    "ko": "그녀의 팬덤은 온라인에서 아주 활발하다."
+   }
+  ],
+  "note": "fan + kingdom에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "headliner",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "헤드라이너",
+  "meaning_en": "The main act at a show.",
+  "examples": [
+   {
+    "en": "Who's the <b>headliner</b> at the festival?",
+    "ko": "페스티벌 헤드라이너가 누구야?"
+   }
+  ],
+  "note": "가장 마지막에 나오는 주인공 공연이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "setlist",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "공연 곡 목록",
+  "meaning_en": "The list of songs at a concert.",
+  "examples": [
+   {
+    "en": "The <b>setlist</b> had all their hits.",
+    "ko": "공연 곡 목록에 히트곡이 다 있었다."
+   }
+  ],
+  "note": "set list로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chorus",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "후렴, 합창단",
+  "meaning_en": "The repeated part of a song; a choir.",
+  "examples": [
+   {
+    "en": "Everyone sang along to the <b>chorus</b>.",
+    "ko": "다들 후렴을 따라 불렀다."
+   }
+  ],
+  "note": "in chorus는 한목소리로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "verse",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "절, 운문",
+  "meaning_en": "A section of a song or poem.",
+  "examples": [
+   {
+    "en": "I only know the first <b>verse</b>.",
+    "ko": "1절만 알아."
+   }
+  ],
+  "note": "시를 뜻하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tempo",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "템포, 속도",
+  "meaning_en": "The speed of music.",
+  "examples": [
+   {
+    "en": "The song has a fast <b>tempo</b>.",
+    "ko": "그 노래는 템포가 빠르다."
+   }
+  ],
+  "note": "삶의 속도에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vocalist",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "보컬",
+  "meaning_en": "A singer in a band.",
+  "examples": [
+   {
+    "en": "The band's <b>vocalist</b> has an amazing range.",
+    "ko": "그 밴드 보컬의 음역이 대단하다."
+   }
+  ],
+  "note": "lead vocalist는 메인 보컬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "conductor",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "지휘자, 차장",
+  "meaning_en": "A person who leads an orchestra; train staff.",
+  "examples": [
+   {
+    "en": "The <b>conductor</b> raised his baton.",
+    "ko": "지휘자가 지휘봉을 들었다."
+   }
+  ],
+  "note": "열차 차장도 conductor예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "duet",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "듀엣",
+  "meaning_en": "A song for two performers.",
+  "examples": [
+   {
+    "en": "They sang a <b>duet</b> at the wedding.",
+    "ko": "그들은 결혼식에서 듀엣을 불렀다."
+   }
+  ],
+  "note": "발음은 듀엣이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "record label",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "음반사",
+  "meaning_en": "A company that produces music.",
+  "examples": [
+   {
+    "en": "She signed with a major <b>record label</b>.",
+    "ko": "그녀는 대형 음반사와 계약했다."
+   }
+  ],
+  "note": "label이라고만 해도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "backstage",
+  "type": "단어 · 부사",
+  "context": "영화·드라마",
+  "meaning_ko": "무대 뒤에서",
+  "meaning_en": "Behind the stage.",
+  "examples": [
+   {
+    "en": "We met the band <b>backstage</b>.",
+    "ko": "무대 뒤에서 밴드를 만났다."
+   }
+  ],
+  "note": "형용사로도 써요(backstage pass)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "standing ovation",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "기립 박수",
+  "meaning_en": "Audience standing to clap.",
+  "examples": [
+   {
+    "en": "The show got a <b>standing ovation</b>.",
+    "ko": "그 공연은 기립 박수를 받았다."
+   }
+  ],
+  "note": "ovation은 박수갈채예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intermission",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "중간 휴식 시간",
+  "meaning_en": "A break during a performance.",
+  "examples": [
+   {
+    "en": "Let's get snacks during the <b>intermission</b>.",
+    "ko": "인터미션에 간식 사자."
+   }
+  ],
+  "note": "영국은 interval이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "playwright",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "극작가",
+  "meaning_en": "A person who writes plays.",
+  "examples": [
+   {
+    "en": "Shakespeare is the most famous <b>playwright</b>.",
+    "ko": "셰익스피어는 가장 유명한 극작가다."
+   }
+  ],
+  "note": "wright는 만드는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "memoir",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "회고록",
+  "meaning_en": "A book about your own life experiences.",
+  "examples": [
+   {
+    "en": "The actress published a <b>memoir</b>.",
+    "ko": "그 여배우는 회고록을 냈다."
+   }
+  ],
+  "note": "발음은 멤와예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "autobiography",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "자서전",
+  "meaning_en": "A book about your own life.",
+  "examples": [
+   {
+    "en": "His <b>autobiography</b> became a bestseller.",
+    "ko": "그의 자서전은 베스트셀러가 됐다."
+   }
+  ],
+  "note": "biography는 전기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bestseller",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "베스트셀러",
+  "meaning_en": "A book that sells very well.",
+  "examples": [
+   {
+    "en": "Her first novel was a <b>bestseller</b>.",
+    "ko": "그녀의 첫 소설은 베스트셀러였다."
+   }
+  ],
+  "note": "best-selling은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hardcover",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "양장본",
+  "meaning_en": "A book with a stiff cover.",
+  "examples": [
+   {
+    "en": "I prefer <b>hardcovers</b> to paperbacks.",
+    "ko": "난 문고판보다 양장본이 좋아."
+   }
+  ],
+  "note": "영국은 hardback이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "publisher",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "출판사",
+  "meaning_en": "A company that publishes books.",
+  "examples": [
+   {
+    "en": "The <b>publisher</b> rejected his manuscript.",
+    "ko": "출판사가 그의 원고를 거절했다."
+   }
+  ],
+  "note": "publish는 출판하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "graphic novel",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "그래픽 노블",
+  "meaning_en": "A book-length comic story.",
+  "examples": [
+   {
+    "en": "This <b>graphic novel</b> is like a movie on paper.",
+    "ko": "이 그래픽 노블은 종이 위의 영화 같아."
+   }
+  ],
+  "note": "만화 장편 소설이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "curator",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "큐레이터",
+  "meaning_en": "A person who manages a museum collection.",
+  "examples": [
+   {
+    "en": "The <b>curator</b> gave us a tour.",
+    "ko": "큐레이터가 우리를 안내했다."
+   }
+  ],
+  "note": "curate는 엄선하다예요."
+ }
+]

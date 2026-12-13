@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "umpire",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(야구·테니스) 심판",
+  "meaning_en": "An official in baseball or tennis.",
+  "examples": [
+   {
+    "en": "The <b>umpire</b> called it a strike.",
+    "ko": "심판이 스트라이크를 선언했다."
+   }
+  ],
+  "note": "축구·농구는 referee예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rookie",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신인",
+  "meaning_en": "A first-year player or worker.",
+  "examples": [
+   {
+    "en": "The <b>rookie</b> scored the winning goal.",
+    "ko": "신인이 결승골을 넣었다."
+   }
+  ],
+  "note": "rookie mistake는 초보적 실수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "championship",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선수권 대회, 우승",
+  "meaning_en": "A competition to find the best.",
+  "examples": [
+   {
+    "en": "They won the national <b>championship</b>.",
+    "ko": "그들은 전국 선수권 대회에서 우승했다."
+   }
+  ],
+  "note": "champion은 우승자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tournament",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "토너먼트, 대회",
+  "meaning_en": "A competition with many rounds.",
+  "examples": [
+   {
+    "en": "Our school hosted a chess <b>tournament</b>.",
+    "ko": "우리 학교에서 체스 대회를 열었다."
+   }
+  ],
+  "note": "발음은 터너먼트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "playoffs",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "플레이오프",
+  "meaning_en": "Games after the regular season to find a winner.",
+  "examples": [
+   {
+    "en": "The team made it to the <b>playoffs</b>.",
+    "ko": "그 팀은 플레이오프에 진출했다."
+   }
+  ],
+  "note": "미국 스포츠 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "semifinal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "준결승",
+  "meaning_en": "The round before the final.",
+  "examples": [
+   {
+    "en": "They lost in the <b>semifinal</b>.",
+    "ko": "그들은 준결승에서 졌다."
+   }
+  ],
+  "note": "semi는 반이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quarterfinal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "8강전",
+  "meaning_en": "The round before the semifinal.",
+  "examples": [
+   {
+    "en": "Korea reached the <b>quarterfinal</b>.",
+    "ko": "한국이 8강에 올랐다."
+   }
+  ],
+  "note": "quarter는 4분의 1이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fixture",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경기 일정, 붙박이",
+  "meaning_en": "A scheduled match; a fixed item.",
+  "examples": [
+   {
+    "en": "The <b>fixtures</b> for next season are out.",
+    "ko": "다음 시즌 경기 일정이 나왔다."
+   }
+  ],
+  "note": "집의 붙박이 설비도 fixture예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extra time",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연장전(축구)",
+  "meaning_en": "Additional time after a tied game.",
+  "examples": [
+   {
+    "en": "The match went into <b>extra time</b>.",
+    "ko": "경기가 연장전에 들어갔다."
+   }
+  ],
+  "note": "미국은 overtime이라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "penalty kick",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "페널티킥",
+  "meaning_en": "A free shot at goal after a foul.",
+  "examples": [
+   {
+    "en": "He missed the <b>penalty kick</b>.",
+    "ko": "그는 페널티킥을 놓쳤다."
+   }
+  ],
+  "note": "PK로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "free kick",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "프리킥",
+  "meaning_en": "A kick given after a foul.",
+  "examples": [
+   {
+    "en": "She scored from a <b>free kick</b>.",
+    "ko": "그녀는 프리킥으로 골을 넣었다."
+   }
+  ],
+  "note": "직접·간접 프리킥이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offside",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "오프사이드의",
+  "meaning_en": "In an illegal forward position.",
+  "examples": [
+   {
+    "en": "The goal didn't count; he was <b>offside</b>.",
+    "ko": "그가 오프사이드라 골이 무효였다."
+   }
+  ],
+  "note": "축구 규칙 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "goalkeeper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "골키퍼",
+  "meaning_en": "The player who guards the goal.",
+  "examples": [
+   {
+    "en": "The <b>goalkeeper</b> made an amazing save.",
+    "ko": "골키퍼가 놀라운 선방을 했다."
+   }
+  ],
+  "note": "goalie로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "striker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공격수",
+  "meaning_en": "A forward who scores goals.",
+  "examples": [
+   {
+    "en": "He's the team's top <b>striker</b>.",
+    "ko": "그는 팀의 최고 공격수다."
+   }
+  ],
+  "note": "파업 참가자라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "midfielder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미드필더",
+  "meaning_en": "A player in the middle of the field.",
+  "examples": [
+   {
+    "en": "The <b>midfielder</b> passed to the striker.",
+    "ko": "미드필더가 공격수에게 패스했다."
+   }
+  ],
+  "note": "midfield는 중원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inning",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(야구) 이닝, 회",
+  "meaning_en": "One part of a baseball game.",
+  "examples": [
+   {
+    "en": "They scored three runs in the ninth <b>inning</b>.",
+    "ko": "그들은 9회에 3점을 냈다."
+   }
+  ],
+  "note": "크리켓은 innings예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "touchdown",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "터치다운, 착륙",
+  "meaning_en": "A score in American football; landing.",
+  "examples": [
+   {
+    "en": "He ran 50 yards for a <b>touchdown</b>.",
+    "ko": "그는 50야드를 달려 터치다운했다."
+   }
+  ],
+  "note": "비행기 착륙에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quarterback",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쿼터백",
+  "meaning_en": "The player who leads the offense in American football.",
+  "examples": [
+   {
+    "en": "The <b>quarterback</b> threw a long pass.",
+    "ko": "쿼터백이 긴 패스를 던졌다."
+   }
+  ],
+  "note": "리더 역할 비유로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dribble",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "드리블하다, 침을 흘리다",
+  "meaning_en": "To move a ball with small touches; to drool.",
+  "examples": [
+   {
+    "en": "He <b>dribbled</b> past three defenders.",
+    "ko": "그는 수비수 셋을 드리블로 제쳤다."
+   }
+  ],
+  "note": "아기 침 흘리기도 dribble이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rebound",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "리바운드, 반등",
+  "meaning_en": "A ball bouncing back; recovery.",
+  "examples": [
+   {
+    "en": "He grabbed the <b>rebound</b> and scored.",
+    "ko": "그는 리바운드를 잡아 득점했다."
+   }
+  ],
+  "note": "on the rebound는 실연 직후예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "three-pointer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "3점 슛",
+  "meaning_en": "A basketball shot worth three points.",
+  "examples": [
+   {
+    "en": "She hit a <b>three-pointer</b> at the buzzer.",
+    "ko": "그녀는 종료 버저와 함께 3점 슛을 넣었다."
+   }
+  ],
+  "note": "three로 줄이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "volley",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발리",
+  "meaning_en": "Hitting the ball before it bounces.",
+  "examples": [
+   {
+    "en": "He scored with a brilliant <b>volley</b>.",
+    "ko": "그는 멋진 발리 슛으로 득점했다."
+   }
+  ],
+  "note": "volleyball의 어원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rally",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "랠리, 집회",
+  "meaning_en": "A long exchange of shots; a public meeting.",
+  "examples": [
+   {
+    "en": "That was the longest <b>rally</b> of the match.",
+    "ko": "그게 경기 최장 랠리였다."
+   }
+  ],
+  "note": "정치 집회도 rally예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "match point",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "매치 포인트",
+  "meaning_en": "A point that can win the match.",
+  "examples": [
+   {
+    "en": "She saved three <b>match points</b>.",
+    "ko": "그녀는 매치 포인트 세 번을 막아 냈다."
+   }
+  ],
+  "note": "테니스·배드민턴 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hurdles",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "허들 경기",
+  "meaning_en": "A race with obstacles to jump.",
+  "examples": [
+   {
+    "en": "She won gold in the 100-meter <b>hurdles</b>.",
+    "ko": "그녀는 100m 허들에서 금메달을 땄다."
+   }
+  ],
+  "note": "장애물이라는 비유로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pole vault",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장대높이뛰기",
+  "meaning_en": "Jumping over a bar using a pole.",
+  "examples": [
+   {
+    "en": "The <b>pole vault</b> looks terrifying.",
+    "ko": "장대높이뛰기는 무서워 보여."
+   }
+  ],
+  "note": "vault는 뛰어넘다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "javelin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "창던지기, 창",
+  "meaning_en": "A spear thrown in sports.",
+  "examples": [
+   {
+    "en": "He threw the <b>javelin</b> 80 meters.",
+    "ko": "그는 창을 80미터 던졌다."
+   }
+  ],
+  "note": "발음은 재블린이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "decathlon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "10종 경기",
+  "meaning_en": "A contest of ten events.",
+  "examples": [
+   {
+    "en": "The <b>decathlon</b> takes two days.",
+    "ko": "10종 경기는 이틀 걸린다."
+   }
+  ],
+  "note": "deca는 10이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "triathlon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "철인 3종 경기",
+  "meaning_en": "Swimming, cycling and running race.",
+  "examples": [
+   {
+    "en": "He finished his first <b>triathlon</b>.",
+    "ko": "그는 첫 철인 3종 경기를 완주했다."
+   }
+  ],
+  "note": "tri는 3이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gymnastics",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "체조",
+  "meaning_en": "Sport of exercises on equipment.",
+  "examples": [
+   {
+    "en": "She's done <b>gymnastics</b> since age five.",
+    "ko": "그녀는 다섯 살 때부터 체조를 했다."
+   }
+  ],
+  "note": "gymnast는 체조 선수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "martial arts",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무술",
+  "meaning_en": "Fighting sports like taekwondo.",
+  "examples": [
+   {
+    "en": "He teaches <b>martial arts</b> to kids.",
+    "ko": "그는 아이들에게 무술을 가르친다."
+   }
+  ],
+  "note": "martial은 전쟁의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fencing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "펜싱, 울타리",
+  "meaning_en": "Sword fighting sport; fences.",
+  "examples": [
+   {
+    "en": "<b>Fencing</b> requires quick reflexes.",
+    "ko": "펜싱은 빠른 반사 신경이 필요하다."
+   }
+  ],
+  "note": "울타리 재료도 fencing이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "archery",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "양궁",
+  "meaning_en": "Shooting arrows at a target.",
+  "examples": [
+   {
+    "en": "Korea is famous for <b>archery</b>.",
+    "ko": "한국은 양궁으로 유명하다."
+   }
+  ],
+  "note": "archer는 궁수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rowing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조정",
+  "meaning_en": "Sport of moving a boat with oars.",
+  "examples": [
+   {
+    "en": "He joined the <b>rowing</b> team at college.",
+    "ko": "그는 대학에서 조정부에 들어갔다."
+   }
+  ],
+  "note": "row는 노를 젓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scuba diving",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스쿠버 다이빙",
+  "meaning_en": "Diving with an air tank.",
+  "examples": [
+   {
+    "en": "We went <b>scuba diving</b> in Thailand.",
+    "ko": "태국에서 스쿠버 다이빙을 했다."
+   }
+  ],
+  "note": "go scuba diving으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "figure skating",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "피겨 스케이팅",
+  "meaning_en": "Skating with jumps and spins.",
+  "examples": [
+   {
+    "en": "She's a famous <b>figure skating</b> champion.",
+    "ko": "그녀는 유명한 피겨 스케이팅 챔피언이다."
+   }
+  ],
+  "note": "figure skater는 선수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "caddie",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "캐디",
+  "meaning_en": "A person who carries golf clubs.",
+  "examples": [
+   {
+    "en": "The <b>caddie</b> suggested a different club.",
+    "ko": "캐디가 다른 클럽을 권했다."
+   }
+  ],
+  "note": "caddy로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "putt",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "퍼팅하다",
+  "meaning_en": "To hit a golf ball gently toward the hole.",
+  "examples": [
+   {
+    "en": "He <b>putted</b> for a birdie.",
+    "ko": "그는 버디를 노리고 퍼팅했다."
+   }
+  ],
+  "note": "put과 철자가 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "checkmate",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "체크메이트, 외통수",
+  "meaning_en": "A winning move in chess.",
+  "examples": [
+   {
+    "en": "Three moves later, it was <b>checkmate</b>.",
+    "ko": "세 수 뒤에 체크메이트였다."
+   }
+  ],
+  "note": "궁지에 몰린 상황 비유로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rink",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스케이트장",
+  "meaning_en": "An area of ice for skating.",
+  "examples": [
+   {
+    "en": "Let's go to the ice <b>rink</b>.",
+    "ko": "아이스링크 가자."
+   }
+  ],
+  "note": "roller rink도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "locker room",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "탈의실, 라커룸",
+  "meaning_en": "A room where players change.",
+  "examples": [
+   {
+    "en": "The coach gave a speech in the <b>locker room</b>.",
+    "ko": "감독이 라커룸에서 연설했다."
+   }
+  ],
+  "note": "locker room talk는 남자들끼리 음담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scoreboard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전광판, 점수판",
+  "meaning_en": "A board showing the score.",
+  "examples": [
+   {
+    "en": "Look at the <b>scoreboard</b>; we're winning!",
+    "ko": "전광판 봐, 우리가 이기고 있어!"
+   }
+  ],
+  "note": "score는 점수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spectator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관중",
+  "meaning_en": "A person watching an event.",
+  "examples": [
+   {
+    "en": "Thousands of <b>spectators</b> filled the stadium.",
+    "ko": "수천 명의 관중이 경기장을 메웠다."
+   }
+  ],
+  "note": "spectator sport는 보는 스포츠예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mascot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마스코트",
+  "meaning_en": "A character representing a team.",
+  "examples": [
+   {
+    "en": "The team <b>mascot</b> danced with the kids.",
+    "ko": "팀 마스코트가 아이들과 춤췄다."
+   }
+  ],
+  "note": "행운의 상징이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "podium",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시상대, 연단",
+  "meaning_en": "A platform for winners or speakers.",
+  "examples": [
+   {
+    "en": "She stood on the <b>podium</b> with her medal.",
+    "ko": "그녀는 메달을 걸고 시상대에 섰다."
+   }
+  ],
+  "note": "연설대도 podium이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "personal best",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개인 최고 기록",
+  "meaning_en": "Your best ever result.",
+  "examples": [
+   {
+    "en": "I ran a <b>personal best</b> today!",
+    "ko": "오늘 개인 최고 기록 세웠어!"
+   }
+  ],
+  "note": "PB로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stamina",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "체력, 지구력",
+  "meaning_en": "Ability to keep going physically.",
+  "examples": [
+   {
+    "en": "Running builds <b>stamina</b>.",
+    "ko": "달리기는 체력을 키운다."
+   }
+  ],
+  "note": "endurance와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "agility",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "민첩성",
+  "meaning_en": "Ability to move quickly and easily.",
+  "examples": [
+   {
+    "en": "Soccer requires speed and <b>agility</b>.",
+    "ko": "축구는 속도와 민첩성이 필요하다."
+   }
+  ],
+  "note": "agile은 민첩한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "doping",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도핑, 약물 복용",
+  "meaning_en": "Using banned drugs in sports.",
+  "examples": [
+   {
+    "en": "He was banned for <b>doping</b>.",
+    "ko": "그는 도핑으로 출전 정지를 받았다."
+   }
+  ],
+  "note": "doping test는 도핑 검사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forfeit",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "몰수패하다, 박탈당하다",
+  "meaning_en": "To lose by not playing; to give up a right.",
+  "examples": [
+   {
+    "en": "The team had to <b>forfeit</b> the game.",
+    "ko": "그 팀은 몰수패를 당했다."
+   }
+  ],
+  "note": "발음은 포핏이에요."
+ }
+]

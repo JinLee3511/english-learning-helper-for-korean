@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "speculation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "추측, 투기",
+  "meaning_en": "Guessing without facts; risky investing.",
+  "examples": [
+   {
+    "en": "There's a lot of <b>speculation</b> about their breakup.",
+    "ko": "그들의 결별에 대한 추측이 무성하다."
+   }
+  ],
+  "note": "speculate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spontaneity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "즉흥성",
+  "meaning_en": "Acting without planning.",
+  "examples": [
+   {
+    "en": "I miss the <b>spontaneity</b> of my twenties.",
+    "ko": "20대의 즉흥적인 삶이 그리워."
+   }
+  ],
+  "note": "spontaneous의 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stability",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안정",
+  "meaning_en": "Being steady.",
+  "examples": [
+   {
+    "en": "Kids need <b>stability</b> at home.",
+    "ko": "아이들은 가정의 안정이 필요하다."
+   }
+  ],
+  "note": "stable은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "standpoint",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관점",
+  "meaning_en": "A point of view.",
+  "examples": [
+   {
+    "en": "From a financial <b>standpoint</b>, it's a bad idea.",
+    "ko": "재정적 관점에서 보면 나쁜 생각이야."
+   }
+  ],
+  "note": "viewpoint와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stereotype",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고정관념",
+  "meaning_en": "An oversimplified idea about a group.",
+  "examples": [
+   {
+    "en": "That's just a <b>stereotype</b> about Koreans.",
+    "ko": "그건 한국인에 대한 고정관념일 뿐이야."
+   }
+  ],
+  "note": "stereotypical은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stigma",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오명, 낙인",
+  "meaning_en": "Shame linked to something.",
+  "examples": [
+   {
+    "en": "There's still a <b>stigma</b> around mental illness.",
+    "ko": "정신 질환엔 아직 낙인이 있다."
+   }
+  ],
+  "note": "사회 문제 기사에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stimulus",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자극, 부양책",
+  "meaning_en": "Something that causes a reaction.",
+  "examples": [
+   {
+    "en": "The government announced an economic <b>stimulus</b>.",
+    "ko": "정부가 경기 부양책을 발표했다."
+   }
+  ],
+  "note": "복수형은 stimuli예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "substance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "물질, 실체",
+  "meaning_en": "A material; real meaning.",
+  "examples": [
+   {
+    "en": "The speech had no <b>substance</b>.",
+    "ko": "그 연설은 알맹이가 없었다."
+   }
+  ],
+  "note": "substance abuse는 약물 남용이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subtlety",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미묘함",
+  "meaning_en": "A small but important detail.",
+  "examples": [
+   {
+    "en": "The <b>subtlety</b> of the acting impressed me.",
+    "ko": "섬세한 연기에 감동했다."
+   }
+  ],
+  "note": "b는 묵음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "급증",
+  "meaning_en": "A sudden increase.",
+  "examples": [
+   {
+    "en": "There's been a <b>surge</b> in online shopping.",
+    "ko": "온라인 쇼핑이 급증했다."
+   }
+  ],
+  "note": "power surge는 전력 급증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surveillance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "감시",
+  "meaning_en": "Close watching, often by police.",
+  "examples": [
+   {
+    "en": "The building is under 24-hour <b>surveillance</b>.",
+    "ko": "그 건물은 24시간 감시 중이다."
+   }
+  ],
+  "note": "CCTV는 surveillance camera예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "suspicion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의심",
+  "meaning_en": "A feeling something is wrong.",
+  "examples": [
+   {
+    "en": "I had a <b>suspicion</b> he was lying.",
+    "ko": "그가 거짓말한다는 의심이 들었다."
+   }
+  ],
+  "note": "suspicious는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "symbol",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상징",
+  "meaning_en": "Something that represents an idea.",
+  "examples": [
+   {
+    "en": "The dove is a <b>symbol</b> of peace.",
+    "ko": "비둘기는 평화의 상징이다."
+   }
+  ],
+  "note": "symbolic은 상징적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "symmetry",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대칭",
+  "meaning_en": "Equal shape on both sides.",
+  "examples": [
+   {
+    "en": "Her face has perfect <b>symmetry</b>.",
+    "ko": "그녀의 얼굴은 완벽한 대칭이다."
+   }
+  ],
+  "note": "symmetrical은 대칭의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "synergy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시너지",
+  "meaning_en": "Combined effect greater than separate parts.",
+  "examples": [
+   {
+    "en": "The two teams have great <b>synergy</b>.",
+    "ko": "두 팀은 시너지가 훌륭하다."
+   }
+  ],
+  "note": "비즈니스 유행어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "taboo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "금기",
+  "meaning_en": "Something you mustn't talk about or do.",
+  "examples": [
+   {
+    "en": "Money is a <b>taboo</b> topic in my family.",
+    "ko": "우리 집에서 돈 얘기는 금기다."
+   }
+  ],
+  "note": "형용사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tactic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전술, 작전",
+  "meaning_en": "A planned method.",
+  "examples": [
+   {
+    "en": "That's a common sales <b>tactic</b>.",
+    "ko": "그건 흔한 판매 수법이다."
+   }
+  ],
+  "note": "strategy보다 구체적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "temptation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유혹",
+  "meaning_en": "A desire to do something unwise.",
+  "examples": [
+   {
+    "en": "I couldn't resist the <b>temptation</b>.",
+    "ko": "유혹을 이길 수 없었어."
+   }
+  ],
+  "note": "tempt는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tenure",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재임 기간, 종신 재직권",
+  "meaning_en": "Time in a position; permanent job status.",
+  "examples": [
+   {
+    "en": "During his <b>tenure</b>, sales doubled.",
+    "ko": "그의 재임 기간에 매출이 두 배가 됐다."
+   }
+  ],
+  "note": "교수 종신직에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tolerance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관용, 내성",
+  "meaning_en": "Accepting differences; resistance to a drug.",
+  "examples": [
+   {
+    "en": "I have a low <b>tolerance</b> for spicy food.",
+    "ko": "나는 매운 걸 잘 못 먹어."
+   }
+  ],
+  "note": "zero tolerance는 무관용이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "transparency",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "투명성",
+  "meaning_en": "Openness and honesty.",
+  "examples": [
+   {
+    "en": "Voters want more <b>transparency</b> from the government.",
+    "ko": "유권자들은 정부의 투명성을 더 원한다."
+   }
+  ],
+  "note": "transparent는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "triumph",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "승리, 대성공",
+  "meaning_en": "A great victory.",
+  "examples": [
+   {
+    "en": "The concert was a <b>triumph</b>.",
+    "ko": "콘서트는 대성공이었다."
+   }
+  ],
+  "note": "triumphant는 의기양양한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "uncertainty",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "불확실성",
+  "meaning_en": "Not knowing.",
+  "examples": [
+   {
+    "en": "There's a lot of <b>uncertainty</b> about the future.",
+    "ko": "미래에 대한 불확실성이 크다."
+   }
+  ],
+  "note": "uncertain은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "urgency",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "긴급",
+  "meaning_en": "Need for quick action.",
+  "examples": [
+   {
+    "en": "There's no <b>urgency</b>; take your time.",
+    "ko": "급할 거 없어, 천천히 해."
+   }
+  ],
+  "note": "sense of urgency는 위기의식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "validity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유효성, 타당성",
+  "meaning_en": "Being legally or logically acceptable.",
+  "examples": [
+   {
+    "en": "Check the <b>validity</b> of your passport.",
+    "ko": "여권 유효 기간을 확인해."
+   }
+  ],
+  "note": "valid는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "variable",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "변수",
+  "meaning_en": "Something that can change.",
+  "examples": [
+   {
+    "en": "Weather is the main <b>variable</b>.",
+    "ko": "날씨가 주요 변수다."
+   }
+  ],
+  "note": "형용사로 가변적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "versatility",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다재다능함",
+  "meaning_en": "Ability to do many things.",
+  "examples": [
+   {
+    "en": "The actor is known for his <b>versatility</b>.",
+    "ko": "그 배우는 다재다능함으로 유명하다."
+   }
+  ],
+  "note": "versatile은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "viewpoint",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관점",
+  "meaning_en": "An opinion or way of seeing.",
+  "examples": [
+   {
+    "en": "Let's hear a different <b>viewpoint</b>.",
+    "ko": "다른 관점도 들어 보자."
+   }
+  ],
+  "note": "point of view와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vigor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "활력, 정력",
+  "meaning_en": "Energy and strength.",
+  "examples": [
+   {
+    "en": "He returned to work with new <b>vigor</b>.",
+    "ko": "그는 새로운 활력으로 업무에 복귀했다."
+   }
+  ],
+  "note": "vigorous는 활발한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "visibility",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가시성, 시야",
+  "meaning_en": "How far you can see; being noticed.",
+  "examples": [
+   {
+    "en": "<b>Visibility</b> is poor because of fog.",
+    "ko": "안개로 시야가 나쁘다."
+   }
+  ],
+  "note": "브랜드 노출에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "zeal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "열의",
+  "meaning_en": "Great enthusiasm.",
+  "examples": [
+   {
+    "en": "She works with great <b>zeal</b>.",
+    "ko": "그녀는 대단한 열의로 일한다."
+   }
+  ],
+  "note": "zealous는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "assurance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보증, 확신",
+  "meaning_en": "A promise; confidence.",
+  "examples": [
+   {
+    "en": "He gave me his <b>assurance</b> that it was safe.",
+    "ko": "그는 안전하다고 장담했다."
+   }
+  ],
+  "note": "quality assurance는 품질 보증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "calamity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재앙",
+  "meaning_en": "A terrible disaster.",
+  "examples": [
+   {
+    "en": "The flood was a <b>calamity</b> for farmers.",
+    "ko": "홍수는 농민들에게 재앙이었다."
+   }
+  ],
+  "note": "disaster보다 문어적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "caliber",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "역량, 수준",
+  "meaning_en": "Level of quality or ability.",
+  "examples": [
+   {
+    "en": "We need people of your <b>caliber</b>.",
+    "ko": "당신 같은 수준의 인재가 필요해요."
+   }
+  ],
+  "note": "총의 구경도 caliber예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "continuity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연속성",
+  "meaning_en": "Being continuous without breaks.",
+  "examples": [
+   {
+    "en": "The film has <b>continuity</b> errors.",
+    "ko": "그 영화엔 장면 연결 오류가 있다."
+   }
+  ],
+  "note": "영화 '옥에 티'를 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "correlation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상관관계",
+  "meaning_en": "A connection between two things.",
+  "examples": [
+   {
+    "en": "There's a <b>correlation</b> between sleep and mood.",
+    "ko": "수면과 기분 사이엔 상관관계가 있다."
+   }
+  ],
+  "note": "correlation is not causation은 상관이 인과는 아니다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "density",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "밀도",
+  "meaning_en": "How crowded or thick something is.",
+  "examples": [
+   {
+    "en": "Seoul has a high population <b>density</b>.",
+    "ko": "서울은 인구 밀도가 높다."
+   }
+  ],
+  "note": "dense는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dependency",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의존",
+  "meaning_en": "Relying on something.",
+  "examples": [
+   {
+    "en": "Reduce your <b>dependency</b> on caffeine.",
+    "ko": "카페인 의존을 줄여."
+   }
+  ],
+  "note": "dependence와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dominance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지배, 우세",
+  "meaning_en": "Power over others.",
+  "examples": [
+   {
+    "en": "The team's <b>dominance</b> lasted a decade.",
+    "ko": "그 팀의 독주는 10년간 이어졌다."
+   }
+  ],
+  "note": "dominant는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "elegance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우아함",
+  "meaning_en": "Graceful style.",
+  "examples": [
+   {
+    "en": "The dress has simple <b>elegance</b>.",
+    "ko": "그 드레스는 단순한 우아함이 있다."
+   }
+  ],
+  "note": "elegant는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eligibility",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자격",
+  "meaning_en": "Being allowed to do or get something.",
+  "examples": [
+   {
+    "en": "Check your <b>eligibility</b> for the grant.",
+    "ko": "보조금 수급 자격을 확인해."
+   }
+  ],
+  "note": "eligible은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emergence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "출현, 부상",
+  "meaning_en": "Coming into existence.",
+  "examples": [
+   {
+    "en": "The <b>emergence</b> of AI changed many jobs.",
+    "ko": "AI의 등장이 많은 직업을 바꿨다."
+   }
+  ],
+  "note": "emerge는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "endeavor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "노력, 시도",
+  "meaning_en": "A serious attempt.",
+  "examples": [
+   {
+    "en": "Good luck in your future <b>endeavors</b>.",
+    "ko": "앞으로 하시는 일 잘되길 바랍니다."
+   }
+  ],
+  "note": "퇴사 인사에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "entity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "실체, 독립체",
+  "meaning_en": "Something that exists separately.",
+  "examples": [
+   {
+    "en": "The two companies are separate legal <b>entities</b>.",
+    "ko": "두 회사는 별개의 법인이다."
+   }
+  ],
+  "note": "법률 문서에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fraction",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "분수, 일부",
+  "meaning_en": "A small part; a math fraction.",
+  "examples": [
+   {
+    "en": "It costs a <b>fraction</b> of the original price.",
+    "ko": "원래 가격의 일부밖에 안 해."
+   }
+  ],
+  "note": "a fraction of는 극히 일부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hostility",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "적대감",
+  "meaning_en": "Unfriendly feelings.",
+  "examples": [
+   {
+    "en": "There was open <b>hostility</b> between them.",
+    "ko": "그들 사이엔 공공연한 적대감이 있었다."
+   }
+  ],
+  "note": "hostile은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inclination",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의향, 성향",
+  "meaning_en": "A tendency or desire.",
+  "examples": [
+   {
+    "en": "I have no <b>inclination</b> to go out tonight.",
+    "ko": "오늘 밤엔 나갈 마음이 전혀 없어."
+   }
+  ],
+  "note": "inclined to는 ~하고 싶은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "indication",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "징후, 표시",
+  "meaning_en": "A sign.",
+  "examples": [
+   {
+    "en": "There's no <b>indication</b> of a problem.",
+    "ko": "문제의 징후는 없다."
+   }
+  ],
+  "note": "indicate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interaction",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상호 작용, 교류",
+  "meaning_en": "Communication between people or things.",
+  "examples": [
+   {
+    "en": "The app encourages <b>interaction</b> between users.",
+    "ko": "그 앱은 사용자 간 교류를 장려한다."
+   }
+  ],
+  "note": "interact는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interpretation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해석, 통역",
+  "meaning_en": "Explaining meaning; translating speech.",
+  "examples": [
+   {
+    "en": "That's one <b>interpretation</b> of the poem.",
+    "ko": "그건 그 시에 대한 한 가지 해석이다."
+   }
+  ],
+  "note": "interpreter는 통역사예요."
+ }
+]

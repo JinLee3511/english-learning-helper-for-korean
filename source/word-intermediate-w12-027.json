@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "magnitude",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "규모, 강도",
+  "meaning_en": "Great size or importance.",
+  "examples": [
+   {
+    "en": "We didn't realize the <b>magnitude</b> of the problem.",
+    "ko": "문제의 규모를 깨닫지 못했다."
+   }
+  ],
+  "note": "지진 규모에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mainstream",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주류",
+  "meaning_en": "What most people think or like.",
+  "examples": [
+   {
+    "en": "The band is moving into the <b>mainstream</b>.",
+    "ko": "그 밴드는 주류로 진입하고 있다."
+   }
+  ],
+  "note": "형용사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "malfunction",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오작동",
+  "meaning_en": "A failure to work properly.",
+  "examples": [
+   {
+    "en": "A computer <b>malfunction</b> delayed the flight.",
+    "ko": "컴퓨터 오작동으로 비행이 지연됐다."
+   }
+  ],
+  "note": "mal은 나쁜이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mechanism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장치, 메커니즘",
+  "meaning_en": "A system of parts; a process.",
+  "examples": [
+   {
+    "en": "Crying is a natural coping <b>mechanism</b>.",
+    "ko": "우는 건 자연스러운 대처 방법이다."
+   }
+  ],
+  "note": "defense mechanism은 방어 기제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mentality",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사고방식",
+  "meaning_en": "A way of thinking.",
+  "examples": [
+   {
+    "en": "He has a winner's <b>mentality</b>.",
+    "ko": "그는 승자의 사고방식을 지녔다."
+   }
+  ],
+  "note": "멘탈은 콩글리시에 가까워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "merit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장점, 가치",
+  "meaning_en": "A good quality.",
+  "examples": [
+   {
+    "en": "The idea has some <b>merit</b>.",
+    "ko": "그 아이디어도 일리가 있다."
+   }
+  ],
+  "note": "on its merits는 그 자체로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "metaphor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "은유",
+  "meaning_en": "A comparison without like or as.",
+  "examples": [
+   {
+    "en": "\"Life is a journey\" is a <b>metaphor</b>.",
+    "ko": "'인생은 여정이다'는 은유다."
+   }
+  ],
+  "note": "simile은 직유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mindset",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사고방식, 마음가짐",
+  "meaning_en": "A fixed way of thinking.",
+  "examples": [
+   {
+    "en": "You need a growth <b>mindset</b>.",
+    "ko": "성장 마인드셋이 필요해."
+   }
+  ],
+  "note": "자기계발서 단골어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "misconception",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오해",
+  "meaning_en": "A wrong idea.",
+  "examples": [
+   {
+    "en": "It's a common <b>misconception</b> that bats are blind.",
+    "ko": "박쥐가 눈이 멀었다는 건 흔한 오해다."
+   }
+  ],
+  "note": "common misconception으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "momentum",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "탄력, 기세",
+  "meaning_en": "Force that keeps something moving.",
+  "examples": [
+   {
+    "en": "The campaign is gaining <b>momentum</b>.",
+    "ko": "캠페인이 탄력을 받고 있다."
+   }
+  ],
+  "note": "gain/lose momentum으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "morale",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사기",
+  "meaning_en": "Confidence and spirit of a group.",
+  "examples": [
+   {
+    "en": "Team <b>morale</b> is low after the layoffs.",
+    "ko": "정리 해고 후 팀 사기가 낮다."
+   }
+  ],
+  "note": "moral(도덕)과 구별해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "necessity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "필수품, 필요",
+  "meaning_en": "Something needed.",
+  "examples": [
+   {
+    "en": "A car is a <b>necessity</b> here.",
+    "ko": "여기선 차가 필수야."
+   }
+  ],
+  "note": "Necessity is the mother of invention."
+ },
+ {
+  "level": "intermediate",
+  "expression": "niche",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "틈새, 적소",
+  "meaning_en": "A special area or market.",
+  "examples": [
+   {
+    "en": "She found her <b>niche</b> in graphic design.",
+    "ko": "그녀는 그래픽 디자인에서 자기 자리를 찾았다."
+   }
+  ],
+  "note": "niche market은 틈새시장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "norm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "표준, 규범",
+  "meaning_en": "What is usual or expected.",
+  "examples": [
+   {
+    "en": "Working from home is now the <b>norm</b>.",
+    "ko": "이제 재택근무가 표준이 됐다."
+   }
+  ],
+  "note": "social norms는 사회 규범이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "notion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개념, 생각",
+  "meaning_en": "An idea or belief.",
+  "examples": [
+   {
+    "en": "I have no <b>notion</b> of what he meant.",
+    "ko": "그가 무슨 뜻이었는지 전혀 모르겠어."
+   }
+  ],
+  "note": "idea보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nuance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "뉘앙스, 미묘한 차이",
+  "meaning_en": "A small difference in meaning.",
+  "examples": [
+   {
+    "en": "It's hard to translate the <b>nuance</b>.",
+    "ko": "그 뉘앙스는 번역하기 어렵다."
+   }
+  ],
+  "note": "nuanced는 미묘한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "obligation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의무",
+  "meaning_en": "Something you must do.",
+  "examples": [
+   {
+    "en": "You're under no <b>obligation</b> to buy.",
+    "ko": "꼭 구매하실 의무는 없습니다."
+   }
+  ],
+  "note": "oblige는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "obsession",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집착",
+  "meaning_en": "Thinking about something too much.",
+  "examples": [
+   {
+    "en": "His <b>obsession</b> with his phone is worrying.",
+    "ko": "그의 휴대폰 집착이 걱정돼."
+   }
+  ],
+  "note": "obsessed with로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paradox",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "역설",
+  "meaning_en": "Something that seems contradictory but is true.",
+  "examples": [
+   {
+    "en": "It's a <b>paradox</b>: the more I rest, the more tired I feel.",
+    "ko": "역설적이게도 쉴수록 더 피곤해."
+   }
+  ],
+  "note": "paradoxically는 역설적으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "participation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "참여",
+  "meaning_en": "Taking part.",
+  "examples": [
+   {
+    "en": "Thanks for your <b>participation</b>.",
+    "ko": "참여해 주셔서 감사합니다."
+   }
+  ],
+  "note": "participate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perception",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인식, 지각",
+  "meaning_en": "The way you see or understand something.",
+  "examples": [
+   {
+    "en": "Public <b>perception</b> of the brand has changed.",
+    "ko": "그 브랜드에 대한 대중의 인식이 바뀌었다."
+   }
+  ],
+  "note": "perceive는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "persistence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "끈기",
+  "meaning_en": "Continuing despite difficulty.",
+  "examples": [
+   {
+    "en": "<b>Persistence</b> pays off.",
+    "ko": "끈기는 보상받는다."
+   }
+  ],
+  "note": "persistent는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "phenomenon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현상",
+  "meaning_en": "Something that happens and can be observed.",
+  "examples": [
+   {
+    "en": "K-pop is a global <b>phenomenon</b>.",
+    "ko": "K팝은 세계적인 현상이다."
+   }
+  ],
+  "note": "복수형은 phenomena예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pitfall",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "함정, 위험",
+  "meaning_en": "A hidden danger.",
+  "examples": [
+   {
+    "en": "Avoid these common <b>pitfalls</b> when investing.",
+    "ko": "투자할 때 이런 흔한 함정을 피해."
+   }
+  ],
+  "note": "주로 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "precedent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선례",
+  "meaning_en": "An earlier example that guides later ones.",
+  "examples": [
+   {
+    "en": "This case sets a dangerous <b>precedent</b>.",
+    "ko": "이 사건은 위험한 선례를 남긴다."
+   }
+  ],
+  "note": "unprecedented는 전례 없는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "premise",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전제",
+  "meaning_en": "An idea an argument is based on.",
+  "examples": [
+   {
+    "en": "The movie's <b>premise</b> is interesting.",
+    "ko": "그 영화의 설정은 흥미롭다."
+   }
+  ],
+  "note": "premises는 부지·구내예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prestige",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "명성, 위신",
+  "meaning_en": "Respect from success.",
+  "examples": [
+   {
+    "en": "The job has a lot of <b>prestige</b>.",
+    "ko": "그 직업은 위신이 높다."
+   }
+  ],
+  "note": "prestigious는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "privilege",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "특권",
+  "meaning_en": "A special right or advantage.",
+  "examples": [
+   {
+    "en": "It's a <b>privilege</b> to work with you.",
+    "ko": "함께 일하게 돼서 영광입니다."
+   }
+  ],
+  "note": "privileged는 특권층의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "probability",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "확률, 가능성",
+  "meaning_en": "The chance something will happen.",
+  "examples": [
+   {
+    "en": "The <b>probability</b> of winning is low.",
+    "ko": "이길 확률이 낮다."
+   }
+  ],
+  "note": "probable은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prospect",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전망, 가능성",
+  "meaning_en": "Possibility of something in the future.",
+  "examples": [
+   {
+    "en": "The <b>prospect</b> of moving abroad excites me.",
+    "ko": "해외로 이사한다는 전망에 설레."
+   }
+  ],
+  "note": "잠재 고객도 prospect예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "proportion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비율, 균형",
+  "meaning_en": "A part compared to the whole.",
+  "examples": [
+   {
+    "en": "A large <b>proportion</b> of students work part-time.",
+    "ko": "많은 비율의 학생이 아르바이트를 한다."
+   }
+  ],
+  "note": "out of proportion은 과장된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "proximity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "근접",
+  "meaning_en": "Nearness.",
+  "examples": [
+   {
+    "en": "The hotel's <b>proximity</b> to the beach is great.",
+    "ko": "그 호텔은 해변과 가까워서 좋다."
+   }
+  ],
+  "note": "close의 격식 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rationale",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "근거, 이유",
+  "meaning_en": "The reasons behind a decision.",
+  "examples": [
+   {
+    "en": "What's the <b>rationale</b> behind this rule?",
+    "ko": "이 규칙의 근거가 뭐예요?"
+   }
+  ],
+  "note": "발음은 래셔낼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "realm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영역, 왕국",
+  "meaning_en": "An area of activity; a kingdom.",
+  "examples": [
+   {
+    "en": "It's within the <b>realm</b> of possibility.",
+    "ko": "가능성의 범위 안에 있다."
+   }
+  ],
+  "note": "판타지에서 왕국이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recognition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인정, 알아봄",
+  "meaning_en": "Acknowledgment; knowing someone.",
+  "examples": [
+   {
+    "en": "She finally got <b>recognition</b> for her work.",
+    "ko": "그녀는 마침내 업적을 인정받았다."
+   }
+  ],
+  "note": "face recognition은 얼굴 인식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recollection",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기억, 회상",
+  "meaning_en": "A memory.",
+  "examples": [
+   {
+    "en": "I have no <b>recollection</b> of saying that.",
+    "ko": "그런 말 한 기억이 없어."
+   }
+  ],
+  "note": "recall과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reluctance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "꺼림",
+  "meaning_en": "Unwillingness.",
+  "examples": [
+   {
+    "en": "She agreed with some <b>reluctance</b>.",
+    "ko": "그녀는 마지못해 동의했다."
+   }
+  ],
+  "note": "reluctant는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remedy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "치료법, 해결책",
+  "meaning_en": "A cure or solution.",
+  "examples": [
+   {
+    "en": "Honey is a home <b>remedy</b> for coughs.",
+    "ko": "꿀은 기침에 좋은 민간요법이다."
+   }
+  ],
+  "note": "home remedy는 민간요법이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "resemblance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "닮음",
+  "meaning_en": "Being similar.",
+  "examples": [
+   {
+    "en": "There's a strong family <b>resemblance</b>.",
+    "ko": "가족끼리 많이 닮았다."
+   }
+  ],
+  "note": "resemble은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "resilience",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "회복력",
+  "meaning_en": "Ability to recover from difficulty.",
+  "examples": [
+   {
+    "en": "Kids show amazing <b>resilience</b>.",
+    "ko": "아이들은 놀라운 회복력을 보인다."
+   }
+  ],
+  "note": "resilient는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "resistance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "저항",
+  "meaning_en": "Opposing something.",
+  "examples": [
+   {
+    "en": "There was strong <b>resistance</b> to the change.",
+    "ko": "변화에 대한 강한 저항이 있었다."
+   }
+  ],
+  "note": "저항력에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "revelation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폭로, 깨달음",
+  "meaning_en": "A surprising discovery.",
+  "examples": [
+   {
+    "en": "The interview contained shocking <b>revelations</b>.",
+    "ko": "인터뷰엔 충격적인 폭로가 담겼다."
+   }
+  ],
+  "note": "reveal은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ritual",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의식, 습관",
+  "meaning_en": "A repeated ceremony or habit.",
+  "examples": [
+   {
+    "en": "Coffee is my morning <b>ritual</b>.",
+    "ko": "커피는 내 아침 의식이야."
+   }
+  ],
+  "note": "종교 의례에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rivalry",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경쟁 관계",
+  "meaning_en": "Competition between rivals.",
+  "examples": [
+   {
+    "en": "There's a long <b>rivalry</b> between the two teams.",
+    "ko": "두 팀은 오랜 라이벌 관계다."
+   }
+  ],
+  "note": "rival은 경쟁자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scrutiny",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정밀 조사, 감시",
+  "meaning_en": "Close examination.",
+  "examples": [
+   {
+    "en": "The company is under public <b>scrutiny</b>.",
+    "ko": "그 회사는 대중의 감시를 받고 있다."
+   }
+  ],
+  "note": "scrutinize는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sentiment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "감정, 정서",
+  "meaning_en": "A feeling or opinion.",
+  "examples": [
+   {
+    "en": "I share your <b>sentiment</b>.",
+    "ko": "나도 같은 생각이야."
+   }
+  ],
+  "note": "sentimental은 감상적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "significance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "중요성, 의미",
+  "meaning_en": "Importance.",
+  "examples": [
+   {
+    "en": "The date has special <b>significance</b> for us.",
+    "ko": "그 날짜는 우리에게 특별한 의미가 있다."
+   }
+  ],
+  "note": "significant는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "simplicity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단순함",
+  "meaning_en": "Being simple.",
+  "examples": [
+   {
+    "en": "I love the <b>simplicity</b> of this design.",
+    "ko": "이 디자인의 단순함이 좋아."
+   }
+  ],
+  "note": "simple의 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solidarity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연대",
+  "meaning_en": "Unity and support among people.",
+  "examples": [
+   {
+    "en": "We stand in <b>solidarity</b> with the workers.",
+    "ko": "우리는 노동자들과 연대합니다."
+   }
+  ],
+  "note": "시위·성명에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spectrum",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "범위, 스펙트럼",
+  "meaning_en": "A wide range.",
+  "examples": [
+   {
+    "en": "The class covers a wide <b>spectrum</b> of topics.",
+    "ko": "그 수업은 폭넓은 주제를 다룬다."
+   }
+  ],
+  "note": "on the spectrum은 자폐 스펙트럼을 뜻하기도 해요."
+ }
+]

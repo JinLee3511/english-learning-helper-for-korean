@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Under the impression",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~라고 생각하고 있던",
+  "meaning_en": "Believing something, often wrongly.",
+  "examples": [
+   {
+    "en": "I was <b>under the impression</b> the party was tonight.",
+    "ko": "파티가 오늘 밤인 줄 알았어."
+   }
+  ],
+  "note": "착각했다는 뉘앙스가 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Waste your breath",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "말해 봤자 입만 아프다",
+  "meaning_en": "To talk without effect.",
+  "examples": [
+   {
+    "en": "Don't <b>waste your breath</b>. He won't listen.",
+    "ko": "말해 봤자 입만 아파. 걔 안 들어."
+   }
+  ],
+  "note": "save your breath와 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Ask for the moon",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "무리한 걸 요구하다",
+  "meaning_en": "To ask for something impossible.",
+  "examples": [
+   {
+    "en": "I'm not <b>asking for the moon</b>, just a day off.",
+    "ko": "무리한 거 바라는 거 아니야, 하루 쉬고 싶을 뿐이야."
+   }
+  ],
+  "note": "cry for the moon이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "At a loose end",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "할 일 없이 한가한",
+  "meaning_en": "Having nothing to do.",
+  "examples": [
+   {
+    "en": "I'm <b>at a loose end</b> this weekend. Want to hang out?",
+    "ko": "이번 주말 할 일이 없어. 놀래?"
+   }
+  ],
+  "note": "미국은 at loose ends."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Come to your senses",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "정신을 차리다",
+  "meaning_en": "To start thinking clearly again.",
+  "examples": [
+   {
+    "en": "He finally <b>came to his senses</b> and apologized.",
+    "ko": "그는 드디어 정신 차리고 사과했어."
+   }
+  ],
+  "note": "bring someone to their senses(정신 차리게 하다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "By a hair",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "간발의 차이로",
+  "meaning_en": "By a very small amount.",
+  "examples": [
+   {
+    "en": "We missed the train <b>by a hair</b>.",
+    "ko": "간발의 차이로 기차를 놓쳤어."
+   }
+  ],
+  "note": "by a hair's breadth라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Call it even",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "비긴 걸로 하다, 퉁치다",
+  "meaning_en": "To agree that no one owes anything.",
+  "examples": [
+   {
+    "en": "You bought lunch, I bought coffee. Let's <b>call it even</b>.",
+    "ko": "네가 점심 샀고 내가 커피 샀으니 퉁치자."
+   }
+  ],
+  "note": "We're even(우리 비겼어)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Catch your breath",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "숨을 고르다",
+  "meaning_en": "To rest after exercise or stress.",
+  "examples": [
+   {
+    "en": "Give me a second to <b>catch my breath</b>.",
+    "ko": "숨 좀 고르게 잠깐만."
+   }
+  ],
+  "note": "정신없는 일 후에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Change your tune",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "말을 바꾸다, 태도가 달라지다",
+  "meaning_en": "To change your opinion.",
+  "examples": [
+   {
+    "en": "He hated the idea, but he <b>changed his tune</b> when he saw the profits.",
+    "ko": "그는 그 아이디어를 싫어했지만 수익을 보고 말을 바꿨어."
+   }
+  ],
+  "note": "입장을 바꾼 걸 비꼴 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Close but no cigar",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아깝다, 거의 맞았는데",
+  "meaning_en": "Almost correct, but not quite.",
+  "examples": [
+   {
+    "en": "You guessed 40? <b>Close but no cigar</b>. I'm 42.",
+    "ko": "40살이라고? 아깝다. 42살이야."
+   }
+  ],
+  "note": "박람회 상품이 시가였던 데서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Come in handy",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "쓸모가 있다",
+  "meaning_en": "To be useful.",
+  "examples": [
+   {
+    "en": "Keep the box. It might <b>come in handy</b>.",
+    "ko": "상자 버리지 마. 쓸모 있을지도 몰라."
+   }
+  ],
+  "note": "나중에 유용할 거라는 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Cost a fortune",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "큰돈이 들다",
+  "meaning_en": "To be very expensive.",
+  "examples": [
+   {
+    "en": "That watch must have <b>cost a fortune</b>.",
+    "ko": "그 시계 엄청 비쌌겠다."
+   }
+  ],
+  "note": "cost an arm and a leg과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do the honors",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(대표로) 영광스러운 일을 하다",
+  "meaning_en": "To perform a ceremonial task.",
+  "examples": [
+   {
+    "en": "Would you like to <b>do the honors</b> and cut the cake?",
+    "ko": "케이크 커팅 해 주시겠어요?"
+   }
+  ],
+  "note": "건배, 개막 등을 맡길 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Don't sweat it",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "걱정 마, 신경 쓰지 마",
+  "meaning_en": "Don't worry about it.",
+  "examples": [
+   {
+    "en": "You forgot? <b>Don't sweat it</b>.",
+    "ko": "까먹었어? 신경 쓰지 마."
+   }
+  ],
+  "note": "no worries와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Down in the mouth",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "시무룩한",
+  "meaning_en": "Sad and depressed.",
+  "examples": [
+   {
+    "en": "Why are you so <b>down in the mouth</b>?",
+    "ko": "왜 그렇게 시무룩해?"
+   }
+  ],
+  "note": "입꼬리가 처진 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Draw the short straw",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "재수 없게 걸리다",
+  "meaning_en": "To be chosen for an unpleasant task.",
+  "examples": [
+   {
+    "en": "I <b>drew the short straw</b> and had to clean the bathroom.",
+    "ko": "재수 없게 걸려서 화장실 청소했어."
+   }
+  ],
+  "note": "제비뽑기에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Drop a hint",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "넌지시 암시하다",
+  "meaning_en": "To suggest something indirectly.",
+  "examples": [
+   {
+    "en": "I <b>dropped a hint</b> about what I want for my birthday.",
+    "ko": "생일 선물로 갖고 싶은 걸 넌지시 말했어."
+   }
+  ],
+  "note": "take a hint(눈치채다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Eat out of someone's hand",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~가 하라는 대로 하다",
+  "meaning_en": "To be completely under someone's control.",
+  "examples": [
+   {
+    "en": "Within minutes, she had the audience <b>eating out of her hand</b>.",
+    "ko": "몇 분 만에 그녀는 관객을 완전히 사로잡았어."
+   }
+  ],
+  "note": "have someone eating out of your hand."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Fall asleep at the wheel",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(책임을) 소홀히 하다",
+  "meaning_en": "To not pay attention to your duties.",
+  "examples": [
+   {
+    "en": "The regulators <b>fell asleep at the wheel</b>.",
+    "ko": "규제 당국이 손을 놓고 있었어."
+   }
+  ],
+  "note": "운전 중 조는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Feel at home",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "편하게 느끼다",
+  "meaning_en": "To feel comfortable.",
+  "examples": [
+   {
+    "en": "They made me <b>feel at home</b> right away.",
+    "ko": "그들은 날 바로 편하게 해 줬어."
+   }
+  ],
+  "note": "Make yourself at home(편하게 있어)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Fish for compliments",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "칭찬을 유도하다",
+  "meaning_en": "To try to get praise.",
+  "examples": [
+   {
+    "en": "\"I look terrible, right?\" Stop <b>fishing for compliments</b>.",
+    "ko": "\"나 별로지?\" 칭찬 받으려고 그러지 마."
+   }
+  ],
+  "note": "낚시하듯 칭찬을 낚는다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Give it your all",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "최선을 다하다",
+  "meaning_en": "To try as hard as you can.",
+  "examples": [
+   {
+    "en": "Just <b>give it your all</b> and don't worry about winning.",
+    "ko": "이기는 건 걱정 말고 최선을 다해."
+   }
+  ],
+  "note": "give it everything you've got."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Go halves",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "반반 내다",
+  "meaning_en": "To split the cost equally.",
+  "examples": [
+   {
+    "en": "Let's <b>go halves</b> on the pizza.",
+    "ko": "피자값 반반 내자."
+   }
+  ],
+  "note": "go Dutch와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Go the whole hog",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "끝까지 하다, 화끈하게 하다",
+  "meaning_en": "To do something completely.",
+  "examples": [
+   {
+    "en": "We <b>went the whole hog</b> and booked first class.",
+    "ko": "화끈하게 일등석을 예약했어."
+   }
+  ],
+  "note": "whole hog = 전부."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hard to swallow",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "받아들이기 힘든",
+  "meaning_en": "Difficult to accept or believe.",
+  "examples": [
+   {
+    "en": "The truth was <b>hard to swallow</b>.",
+    "ko": "진실은 받아들이기 힘들었어."
+   }
+  ],
+  "note": "bitter pill to swallow와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Have the guts",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "배짱이 있다",
+  "meaning_en": "To have courage.",
+  "examples": [
+   {
+    "en": "I didn't <b>have the guts</b> to tell her.",
+    "ko": "그녀에게 말할 배짱이 없었어."
+   }
+  ],
+  "note": "guts = 용기."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hit the hay",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "잠자리에 들다",
+  "meaning_en": "To go to bed.",
+  "examples": [
+   {
+    "en": "I'm exhausted. Time to <b>hit the hay</b>.",
+    "ko": "너무 피곤해. 이제 자야겠다."
+   }
+  ],
+  "note": "hit the sack과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In the flesh",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "실물로, 직접",
+  "meaning_en": "In person.",
+  "examples": [
+   {
+    "en": "I finally saw her <b>in the flesh</b>!",
+    "ko": "드디어 그녀를 실물로 봤어!"
+   }
+  ],
+  "note": "유명인을 직접 볼 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's a wrap",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "다 끝났다",
+  "meaning_en": "It's finished.",
+  "examples": [
+   {
+    "en": "Last scene done. <b>It's a wrap</b>!",
+    "ko": "마지막 장면 끝. 촬영 종료!"
+   }
+  ],
+  "note": "영화 촬영에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lend an ear",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "귀 기울여 주다",
+  "meaning_en": "To listen sympathetically.",
+  "examples": [
+   {
+    "en": "If you need to talk, I'll <b>lend an ear</b>.",
+    "ko": "얘기하고 싶으면 들어 줄게."
+   }
+  ],
+  "note": "lend a hand와 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Make it up as you go along",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "즉흥적으로 하다",
+  "meaning_en": "To decide what to do as you do it.",
+  "examples": [
+   {
+    "en": "I have no plan. I'm <b>making it up as I go along</b>.",
+    "ko": "계획 없어. 그때그때 하는 거야."
+   }
+  ],
+  "note": "wing it과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Make the most of",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~을 최대한 활용하다",
+  "meaning_en": "To use something fully.",
+  "examples": [
+   {
+    "en": "<b>Make the most of</b> your time in Paris.",
+    "ko": "파리에 있는 동안 최대한 즐겨."
+   }
+  ],
+  "note": "기회·시간에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "More often than not",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "대개, 보통",
+  "meaning_en": "Usually.",
+  "examples": [
+   {
+    "en": "<b>More often than not</b>, he's late.",
+    "ko": "그는 대개 늦어."
+   }
+  ],
+  "note": "usually의 구어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "No sweat",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "문제없어, 식은 죽 먹기",
+  "meaning_en": "No problem.",
+  "examples": [
+   {
+    "en": "\"Can you help?\" \"<b>No sweat</b>.\"",
+    "ko": "\"도와줄래?\" \"문제없어.\""
+   }
+  ],
+  "note": "쉽다는 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not my thing",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "내 취향이 아니야",
+  "meaning_en": "Something I don't enjoy.",
+  "examples": [
+   {
+    "en": "Clubbing is <b>not my thing</b>.",
+    "ko": "클럽은 내 취향 아니야."
+   }
+  ],
+  "note": "not my cup of tea와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On a whim",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "충동적으로",
+  "meaning_en": "Suddenly, without planning.",
+  "examples": [
+   {
+    "en": "I bought the ticket <b>on a whim</b>.",
+    "ko": "충동적으로 표를 샀어."
+   }
+  ],
+  "note": "whim = 변덕."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On second thought",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "다시 생각해 보니",
+  "meaning_en": "After reconsidering.",
+  "examples": [
+   {
+    "en": "<b>On second thought</b>, I'll have the salad.",
+    "ko": "다시 생각해 보니 샐러드로 할게요."
+   }
+  ],
+  "note": "영국은 on second thoughts."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On the fly",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "즉석에서, 그때그때",
+  "meaning_en": "Quickly, without preparation.",
+  "examples": [
+   {
+    "en": "We fixed the bug <b>on the fly</b>.",
+    "ko": "버그를 즉석에서 고쳤어."
+   }
+  ],
+  "note": "IT 업계에서도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Out of the picture",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "관련 없는, 빠진",
+  "meaning_en": "No longer involved.",
+  "examples": [
+   {
+    "en": "Her ex is <b>out of the picture</b> now.",
+    "ko": "그녀의 전 애인은 이제 끝난 사이야."
+   }
+  ],
+  "note": "이제 관계없다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Pull your hair out",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "몹시 답답해하다",
+  "meaning_en": "To be extremely frustrated.",
+  "examples": [
+   {
+    "en": "This printer makes me want to <b>pull my hair out</b>.",
+    "ko": "이 프린터 때문에 머리 쥐어뜯고 싶어."
+   }
+  ],
+  "note": "tear your hair out이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Put your mind to it",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "마음먹다",
+  "meaning_en": "To focus your effort on something.",
+  "examples": [
+   {
+    "en": "You can do anything if you <b>put your mind to it</b>.",
+    "ko": "마음만 먹으면 뭐든 할 수 있어."
+   }
+  ],
+  "note": "격려할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Small talk",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "잡담, 스몰토크",
+  "meaning_en": "Light, casual conversation.",
+  "examples": [
+   {
+    "en": "I'm not good at <b>small talk</b>.",
+    "ko": "나는 스몰토크를 잘 못해."
+   }
+  ],
+  "note": "make small talk(잡담하다)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "So to speak",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "말하자면",
+  "meaning_en": "In a manner of speaking.",
+  "examples": [
+   {
+    "en": "He's the brain of the team, <b>so to speak</b>.",
+    "ko": "그는 말하자면 팀의 두뇌야."
+   }
+  ],
+  "note": "비유를 쓸 때 덧붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Stand on your own two feet",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "자립하다",
+  "meaning_en": "To be independent.",
+  "examples": [
+   {
+    "en": "It's time to <b>stand on your own two feet</b>.",
+    "ko": "이제 자립할 때야."
+   }
+  ],
+  "note": "부모에게서 독립할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The real McCoy",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "진짜, 진품",
+  "meaning_en": "The genuine thing.",
+  "examples": [
+   {
+    "en": "This is <b>the real McCoy</b>, not a copy.",
+    "ko": "이건 복제품이 아니라 진짜야."
+   }
+  ],
+  "note": "유래는 여러 설이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Time will tell",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "시간이 말해 줄 거야",
+  "meaning_en": "The truth will become clear later.",
+  "examples": [
+   {
+    "en": "Is he the right guy? <b>Time will tell</b>.",
+    "ko": "그가 맞는 사람이냐고? 시간이 지나면 알겠지."
+   }
+  ],
+  "note": "확신이 없을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Wait on someone hand and foot",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~을 극진히 시중들다",
+  "meaning_en": "To do everything for someone.",
+  "examples": [
+   {
+    "en": "He expects his wife to <b>wait on him hand and foot</b>.",
+    "ko": "그는 아내가 손발이 되어 시중들길 바라."
+   }
+  ],
+  "note": "비판적인 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Wet your whistle",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "목을 축이다",
+  "meaning_en": "To have a drink.",
+  "examples": [
+   {
+    "en": "Let's stop at the bar to <b>wet our whistles</b>.",
+    "ko": "목 좀 축이러 바에 들르자."
+   }
+  ],
+  "note": "주로 술에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Have a go at someone",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~을 나무라다",
+  "meaning_en": "To criticize someone.",
+  "examples": [
+   {
+    "en": "My boss <b>had a go at</b> me for being late.",
+    "ko": "상사가 지각했다고 나를 나무랐어."
+   }
+  ],
+  "note": "영국 영어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hold the phone",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "잠깐만, 잠깐 기다려",
+  "meaning_en": "Wait a moment; stop.",
+  "examples": [
+   {
+    "en": "<b>Hold the phone</b>. You're getting married?",
+    "ko": "잠깐만. 너 결혼한다고?"
+   }
+  ],
+  "note": "놀라운 소식에 말을 끊을 때 써요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "muggy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "후텁지근한",
+  "meaning_en": "Hot and humid.",
+  "examples": [
+   {
+    "en": "It's so <b>muggy</b> today.",
+    "ko": "오늘 너무 후텁지근해."
+   }
+  ],
+  "note": "한국 여름 날씨에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sweltering",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "찌는 듯이 더운",
+  "meaning_en": "Extremely hot.",
+  "examples": [
+   {
+    "en": "The subway was <b>sweltering</b>.",
+    "ko": "지하철이 찜통이었다."
+   }
+  ],
+  "note": "hot보다 훨씬 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breezy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "산들바람이 부는",
+  "meaning_en": "With a light wind.",
+  "examples": [
+   {
+    "en": "It's a <b>breezy</b> spring day.",
+    "ko": "산들바람 부는 봄날이다."
+   }
+  ],
+  "note": "성격이 쾌활한이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sleet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "진눈깨비",
+  "meaning_en": "Rain mixed with snow.",
+  "examples": [
+   {
+    "en": "Snow turned to <b>sleet</b> in the afternoon.",
+    "ko": "오후에 눈이 진눈깨비로 바뀌었다."
+   }
+  ],
+  "note": "hail은 우박이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "haze",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연무, 실안개",
+  "meaning_en": "Light fog or dust in the air.",
+  "examples": [
+   {
+    "en": "A <b>haze</b> covered the city.",
+    "ko": "도시에 뿌연 연무가 꼈다."
+   }
+  ],
+  "note": "hazy는 흐릿한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smog",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스모그",
+  "meaning_en": "Polluted air.",
+  "examples": [
+   {
+    "en": "Heavy <b>smog</b> closed the schools.",
+    "ko": "심한 스모그로 학교가 휴교했다."
+   }
+  ],
+  "note": "smoke + fog예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thunderstorm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "뇌우",
+  "meaning_en": "A storm with thunder and lightning.",
+  "examples": [
+   {
+    "en": "The <b>thunderstorm</b> knocked out the power.",
+    "ko": "뇌우로 정전이 됐다."
+   }
+  ],
+  "note": "storm보다 구체적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blizzard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "눈보라",
+  "meaning_en": "A severe snowstorm.",
+  "examples": [
+   {
+    "en": "We were stuck at home during the <b>blizzard</b>.",
+    "ko": "눈보라 동안 집에 갇혀 있었다."
+   }
+  ],
+  "note": "강풍을 동반한 폭설이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heat wave",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폭염",
+  "meaning_en": "A period of very hot weather.",
+  "examples": [
+   {
+    "en": "The <b>heat wave</b> lasted two weeks.",
+    "ko": "폭염이 2주 동안 이어졌다."
+   }
+  ],
+  "note": "뉴스 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cold snap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "갑작스러운 한파",
+  "meaning_en": "A short period of sudden cold.",
+  "examples": [
+   {
+    "en": "A <b>cold snap</b> froze the pipes.",
+    "ko": "갑작스런 한파로 수도관이 얼었다."
+   }
+  ],
+  "note": "cold spell이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "humidity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "습도",
+  "meaning_en": "Amount of water in the air.",
+  "examples": [
+   {
+    "en": "The <b>humidity</b> makes my hair frizzy.",
+    "ko": "습도 때문에 머리가 부스스해."
+   }
+  ],
+  "note": "humid는 습한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Celsius",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "섭씨",
+  "meaning_en": "A temperature scale (water freezes at 0).",
+  "examples": [
+   {
+    "en": "It's 30 degrees <b>Celsius</b> today.",
+    "ko": "오늘 섭씨 30도야."
+   }
+  ],
+  "note": "°C로 표기해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Fahrenheit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화씨",
+  "meaning_en": "A temperature scale used in the US.",
+  "examples": [
+   {
+    "en": "90 degrees <b>Fahrenheit</b> is about 32°C.",
+    "ko": "화씨 90도는 섭씨 약 32도다."
+   }
+  ],
+  "note": "°F로 표기해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crisp",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "상쾌한, 바삭한",
+  "meaning_en": "Cool and fresh; firm and crunchy.",
+  "examples": [
+   {
+    "en": "I love <b>crisp</b> autumn mornings.",
+    "ko": "상쾌한 가을 아침이 좋아."
+   }
+  ],
+  "note": "음식에는 바삭한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dew",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이슬",
+  "meaning_en": "Water drops on grass in the morning.",
+  "examples": [
+   {
+    "en": "The grass was wet with <b>dew</b>.",
+    "ko": "풀이 이슬로 젖어 있었다."
+   }
+  ],
+  "note": "dewy는 촉촉한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "twilight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "황혼, 땅거미",
+  "meaning_en": "Dim light after sunset.",
+  "examples": [
+   {
+    "en": "We walked home in the <b>twilight</b>.",
+    "ko": "해 질 녘에 걸어서 집에 갔다."
+   }
+  ],
+  "note": "인생의 황혼기에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gust",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "돌풍",
+  "meaning_en": "A sudden strong wind.",
+  "examples": [
+   {
+    "en": "A <b>gust</b> of wind blew my hat off.",
+    "ko": "돌풍에 모자가 날아갔다."
+   }
+  ],
+  "note": "gusty는 바람이 센이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gale",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "강풍",
+  "meaning_en": "A very strong wind.",
+  "examples": [
+   {
+    "en": "The ferry was canceled due to <b>gales</b>.",
+    "ko": "강풍 때문에 페리가 결항됐다."
+   }
+  ],
+  "note": "gales of laughter는 폭소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tornado",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "토네이도",
+  "meaning_en": "A violent spinning wind.",
+  "examples": [
+   {
+    "en": "A <b>tornado</b> destroyed the town.",
+    "ko": "토네이도가 마을을 파괴했다."
+   }
+  ],
+  "note": "twister라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monsoon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장마, 계절풍",
+  "meaning_en": "Rainy season in South Asia.",
+  "examples": [
+   {
+    "en": "The <b>monsoon</b> brings heavy rain.",
+    "ko": "몬순은 폭우를 가져온다."
+   }
+  ],
+  "note": "한국 장마도 이렇게 번역해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rainy season",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장마철",
+  "meaning_en": "The time of year with much rain.",
+  "examples": [
+   {
+    "en": "Bring an umbrella; it's <b>rainy season</b>.",
+    "ko": "우산 챙겨, 장마철이야."
+   }
+  ],
+  "note": "장마의 쉬운 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "equinox",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "춘분, 추분",
+  "meaning_en": "When day and night are equal.",
+  "examples": [
+   {
+    "en": "The spring <b>equinox</b> is in March.",
+    "ko": "춘분은 3월이다."
+   }
+  ],
+  "note": "equal + night에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solstice",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "하지, 동지",
+  "meaning_en": "Longest or shortest day of the year.",
+  "examples": [
+   {
+    "en": "The winter <b>solstice</b> is the darkest day.",
+    "ko": "동지는 밤이 가장 긴 날이다."
+   }
+  ],
+  "note": "summer solstice는 하지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "terrain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지형",
+  "meaning_en": "The physical features of land.",
+  "examples": [
+   {
+    "en": "The <b>terrain</b> here is rocky.",
+    "ko": "여기 지형은 바위투성이야."
+   }
+  ],
+  "note": "rough terrain으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meadow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "초원, 풀밭",
+  "meaning_en": "A field of grass and flowers.",
+  "examples": [
+   {
+    "en": "Cows were grazing in the <b>meadow</b>.",
+    "ko": "소들이 풀밭에서 풀을 뜯고 있었다."
+   }
+  ],
+  "note": "목가적인 장면에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pasture",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "목초지",
+  "meaning_en": "Land for animals to eat grass.",
+  "examples": [
+   {
+    "en": "The horses are out in the <b>pasture</b>.",
+    "ko": "말들이 목초지에 나가 있다."
+   }
+  ],
+  "note": "put out to pasture는 은퇴시키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "orchard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "과수원",
+  "meaning_en": "A field of fruit trees.",
+  "examples": [
+   {
+    "en": "We picked apples at an <b>orchard</b>.",
+    "ko": "과수원에서 사과를 땄다."
+   }
+  ],
+  "note": "발음은 오처드예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vineyard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "포도밭",
+  "meaning_en": "A farm growing grapes.",
+  "examples": [
+   {
+    "en": "They toured a <b>vineyard</b> in France.",
+    "ko": "그들은 프랑스 포도밭을 둘러봤다."
+   }
+  ],
+  "note": "발음은 빈야드예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grove",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "작은 숲",
+  "meaning_en": "A small group of trees.",
+  "examples": [
+   {
+    "en": "There's an olive <b>grove</b> behind the house.",
+    "ko": "집 뒤에 올리브 숲이 있다."
+   }
+  ],
+  "note": "orchard보다 작은 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swamp",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "늪",
+  "meaning_en": "Wet, muddy land.",
+  "examples": [
+   {
+    "en": "Alligators live in the <b>swamp</b>.",
+    "ko": "늪에는 악어가 산다."
+   }
+  ],
+  "note": "be swamped는 일에 파묻히다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "marsh",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "습지",
+  "meaning_en": "Low wet land with grass.",
+  "examples": [
+   {
+    "en": "Birds nest in the <b>marsh</b>.",
+    "ko": "새들이 습지에 둥지를 튼다."
+   }
+  ],
+  "note": "swamp보다 풀이 많아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wetland",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "습지대",
+  "meaning_en": "Land covered by shallow water.",
+  "examples": [
+   {
+    "en": "The <b>wetlands</b> are protected.",
+    "ko": "그 습지대는 보호 구역이다."
+   }
+  ],
+  "note": "환경 보호 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "creek",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개울",
+  "meaning_en": "A small stream.",
+  "examples": [
+   {
+    "en": "The kids played in the <b>creek</b>.",
+    "ko": "애들이 개울에서 놀았다."
+   }
+  ],
+  "note": "up the creek은 곤경에 처한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "riverbank",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "강둑",
+  "meaning_en": "The land along a river.",
+  "examples": [
+   {
+    "en": "We had a picnic on the <b>riverbank</b>.",
+    "ko": "강둑에서 소풍을 했다."
+   }
+  ],
+  "note": "bank는 둑이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ridge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "산등성이",
+  "meaning_en": "A long narrow top of a hill.",
+  "examples": [
+   {
+    "en": "We hiked along the <b>ridge</b>.",
+    "ko": "산등성이를 따라 하이킹했다."
+   }
+  ],
+  "note": "콧날 같은 길쭉한 부분에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mountain range",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "산맥",
+  "meaning_en": "A line of mountains.",
+  "examples": [
+   {
+    "en": "The Alps are a famous <b>mountain range</b>.",
+    "ko": "알프스는 유명한 산맥이다."
+   }
+  ],
+  "note": "range는 범위·줄이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plateau",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고원, 정체기",
+  "meaning_en": "High flat land; a stage with no progress.",
+  "examples": [
+   {
+    "en": "The town sits on a high <b>plateau</b>.",
+    "ko": "그 마을은 높은 고원에 있다."
+   }
+  ],
+  "note": "hit a plateau는 정체기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prairie",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대초원",
+  "meaning_en": "A large flat grassland.",
+  "examples": [
+   {
+    "en": "Buffalo once roamed the <b>prairie</b>.",
+    "ko": "한때 들소가 대초원을 누볐다."
+   }
+  ],
+  "note": "북미 대초원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dune",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모래 언덕",
+  "meaning_en": "A hill of sand.",
+  "examples": [
+   {
+    "en": "We climbed the sand <b>dunes</b>.",
+    "ko": "모래 언덕을 올랐다."
+   }
+  ],
+  "note": "사막·해변에 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "oasis",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오아시스",
+  "meaning_en": "A green place with water in a desert.",
+  "examples": [
+   {
+    "en": "This café is an <b>oasis</b> in the busy city.",
+    "ko": "이 카페는 바쁜 도시 속 오아시스야."
+   }
+  ],
+  "note": "비유적으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coral reef",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "산호초",
+  "meaning_en": "An underwater structure made of coral.",
+  "examples": [
+   {
+    "en": "We snorkeled near a <b>coral reef</b>.",
+    "ko": "산호초 근처에서 스노클링했다."
+   }
+  ],
+  "note": "reef는 암초예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tide",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조수, 물결",
+  "meaning_en": "The rise and fall of the sea.",
+  "examples": [
+   {
+    "en": "The <b>tide</b> is coming in.",
+    "ko": "밀물이 들어오고 있다."
+   }
+  ],
+  "note": "turn the tide는 형세를 바꾸다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shoreline",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해안선",
+  "meaning_en": "The edge of the sea or lake.",
+  "examples": [
+   {
+    "en": "We walked along the <b>shoreline</b>.",
+    "ko": "해안선을 따라 걸었다."
+   }
+  ],
+  "note": "shore는 해안이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coastline",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해안선",
+  "meaning_en": "The outline of a coast.",
+  "examples": [
+   {
+    "en": "The <b>coastline</b> is famous for its cliffs.",
+    "ko": "그 해안선은 절벽으로 유명하다."
+   }
+  ],
+  "note": "지도상 해안 모양이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bay",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "만",
+  "meaning_en": "Part of the sea curving into land.",
+  "examples": [
+   {
+    "en": "Boats were anchored in the <b>bay</b>.",
+    "ko": "보트들이 만에 정박해 있었다."
+   }
+  ],
+  "note": "San Francisco Bay처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gulf",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "만, 큰 격차",
+  "meaning_en": "A large bay; a big gap.",
+  "examples": [
+   {
+    "en": "There's a huge <b>gulf</b> between rich and poor.",
+    "ko": "빈부 사이에 큰 격차가 있다."
+   }
+  ],
+  "note": "bay보다 커요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strait",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해협",
+  "meaning_en": "A narrow sea passage between lands.",
+  "examples": [
+   {
+    "en": "Ships pass through the <b>strait</b>.",
+    "ko": "배들이 해협을 지나간다."
+   }
+  ],
+  "note": "straight와 발음이 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boulder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "큰 바위",
+  "meaning_en": "A very large rock.",
+  "examples": [
+   {
+    "en": "A <b>boulder</b> blocked the road.",
+    "ko": "큰 바위가 길을 막았다."
+   }
+  ],
+  "note": "bouldering은 볼더링이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clay",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "점토, 찰흙",
+  "meaning_en": "Soft earth used for pottery.",
+  "examples": [
+   {
+    "en": "The kids made bowls out of <b>clay</b>.",
+    "ko": "아이들이 찰흙으로 그릇을 만들었다."
+   }
+  ],
+  "note": "clay court는 테니스 클레이 코트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soil",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "흙, 토양",
+  "meaning_en": "The earth plants grow in.",
+  "examples": [
+   {
+    "en": "This <b>soil</b> is perfect for tomatoes.",
+    "ko": "이 흙은 토마토 키우기에 딱이야."
+   }
+  ],
+  "note": "dirt보다 정확한 말이에요."
+ }
+]

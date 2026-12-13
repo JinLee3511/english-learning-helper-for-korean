@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "curriculum",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "교육 과정",
+  "meaning_en": "The subjects taught at a school.",
+  "examples": [
+   {
+    "en": "Coding is now part of the <b>curriculum</b>.",
+    "ko": "코딩이 이제 교육 과정에 포함됐다."
+   }
+  ],
+  "note": "복수형은 curricula예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "syllabus",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "강의 계획서",
+  "meaning_en": "An outline of a course.",
+  "examples": [
+   {
+    "en": "Check the <b>syllabus</b> for due dates.",
+    "ko": "마감일은 강의 계획서에서 확인해."
+   }
+  ],
+  "note": "첫 수업에 나눠 줘요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trimester",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "3학기제의 한 학기",
+  "meaning_en": "One of three terms in a year.",
+  "examples": [
+   {
+    "en": "The school year has three <b>trimesters</b>.",
+    "ko": "학년이 3학기로 나뉜다."
+   }
+  ],
+  "note": "semester는 2학기제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "final exam",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "기말고사",
+  "meaning_en": "The last test of a course.",
+  "examples": [
+   {
+    "en": "My <b>final exam</b> is on Monday.",
+    "ko": "기말고사가 월요일이야."
+   }
+  ],
+  "note": "finals로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thesis",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학위 논문, 주장",
+  "meaning_en": "A long research paper; main argument.",
+  "examples": [
+   {
+    "en": "She's writing her master's <b>thesis</b>.",
+    "ko": "그녀는 석사 논문을 쓰고 있다."
+   }
+  ],
+  "note": "에세이의 핵심 주장도 thesis예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dissertation",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "박사 논문",
+  "meaning_en": "A long research paper for a PhD.",
+  "examples": [
+   {
+    "en": "He spent four years on his <b>dissertation</b>.",
+    "ko": "그는 박사 논문에 4년을 썼다."
+   }
+  ],
+  "note": "thesis보다 길어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "research paper",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "연구 논문, 리포트",
+  "meaning_en": "A paper based on research.",
+  "examples": [
+   {
+    "en": "Our <b>research paper</b> is due next week.",
+    "ko": "연구 리포트 마감이 다음 주야."
+   }
+  ],
+  "note": "학부 과제에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lab report",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "실험 보고서",
+  "meaning_en": "A report about a science experiment.",
+  "examples": [
+   {
+    "en": "I stayed up writing my <b>lab report</b>.",
+    "ko": "실험 보고서 쓰느라 밤샜어."
+   }
+  ],
+  "note": "lab은 laboratory예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "workbook",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "문제집",
+  "meaning_en": "A book with exercises.",
+  "examples": [
+   {
+    "en": "Finish pages 10 to 12 in your <b>workbook</b>.",
+    "ko": "문제집 10~12쪽 풀어 와."
+   }
+  ],
+  "note": "textbook은 교과서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lecturer",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "강사",
+  "meaning_en": "A person who gives university lectures.",
+  "examples": [
+   {
+    "en": "The <b>lecturer</b> spoke too fast.",
+    "ko": "강사가 너무 빨리 말했어."
+   }
+  ],
+  "note": "영국 대학 직급이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "teaching assistant",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "조교",
+  "meaning_en": "A student who helps a professor.",
+  "examples": [
+   {
+    "en": "Ask the <b>teaching assistant</b> about your grade.",
+    "ko": "성적은 조교에게 물어봐."
+   }
+  ],
+  "note": "TA로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dean",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학장",
+  "meaning_en": "The head of a college department.",
+  "examples": [
+   {
+    "en": "The <b>dean</b> gave a speech at graduation.",
+    "ko": "학장이 졸업식에서 연설했다."
+   }
+  ],
+  "note": "dean's list는 우등생 명단이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "faculty",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "교수진, 능력",
+  "meaning_en": "Teachers at a university; an ability.",
+  "examples": [
+   {
+    "en": "The <b>faculty</b> voted on the new rules.",
+    "ko": "교수진이 새 규칙에 투표했다."
+   }
+  ],
+  "note": "mental faculties는 정신 능력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dormitory",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "기숙사",
+  "meaning_en": "A building where students live.",
+  "examples": [
+   {
+    "en": "I lived in a <b>dormitory</b> my first year.",
+    "ko": "1학년 때 기숙사에서 살았어."
+   }
+  ],
+  "note": "dorm으로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "auditorium",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "강당",
+  "meaning_en": "A large hall for events.",
+  "examples": [
+   {
+    "en": "The concert is in the school <b>auditorium</b>.",
+    "ko": "콘서트는 학교 강당에서 해."
+   }
+  ],
+  "note": "audience와 같은 뿌리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "enrollment",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "등록, 입학",
+  "meaning_en": "Signing up for a school or course.",
+  "examples": [
+   {
+    "en": "<b>Enrollment</b> opens in March.",
+    "ko": "등록은 3월에 시작한다."
+   }
+  ],
+  "note": "enroll은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "student loan",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학자금 대출",
+  "meaning_en": "Money borrowed to pay for school.",
+  "examples": [
+   {
+    "en": "I'm still paying off my <b>student loans</b>.",
+    "ko": "아직 학자금 대출 갚는 중이야."
+   }
+  ],
+  "note": "미국 사회 문제로 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "elective",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "선택 과목",
+  "meaning_en": "A course you choose.",
+  "examples": [
+   {
+    "en": "I took photography as an <b>elective</b>.",
+    "ko": "선택 과목으로 사진을 들었어."
+   }
+  ],
+  "note": "required course는 필수 과목이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prerequisite",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "선수 과목, 전제 조건",
+  "meaning_en": "Something required first.",
+  "examples": [
+   {
+    "en": "Biology 101 is a <b>prerequisite</b> for this class.",
+    "ko": "생물 101은 이 수업의 선수 과목이다."
+   }
+  ],
+  "note": "prereq로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "transcript",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "성적 증명서, 대본",
+  "meaning_en": "Official record of grades; written text of speech.",
+  "examples": [
+   {
+    "en": "Send your <b>transcript</b> with the application.",
+    "ko": "지원서와 함께 성적 증명서를 보내."
+   }
+  ],
+  "note": "대화 녹취록도 transcript예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "GPA",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "평균 학점",
+  "meaning_en": "Grade point average.",
+  "examples": [
+   {
+    "en": "She graduated with a 4.0 <b>GPA</b>.",
+    "ko": "그녀는 학점 4.0으로 졸업했다."
+   }
+  ],
+  "note": "미국 대학의 학점 기준이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "report card",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "성적표",
+  "meaning_en": "A school report of grades.",
+  "examples": [
+   {
+    "en": "I hid my <b>report card</b> from my parents.",
+    "ko": "성적표를 부모님께 숨겼어."
+   }
+  ],
+  "note": "초·중·고 성적표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bachelor's degree",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학사 학위",
+  "meaning_en": "A four-year university degree.",
+  "examples": [
+   {
+    "en": "She has a <b>bachelor's degree</b> in history.",
+    "ko": "그녀는 역사학 학사 학위가 있다."
+   }
+  ],
+  "note": "BA, BS로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "master's degree",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "석사 학위",
+  "meaning_en": "A degree after a bachelor's.",
+  "examples": [
+   {
+    "en": "He's getting a <b>master's degree</b> in design.",
+    "ko": "그는 디자인 석사 과정 중이다."
+   }
+  ],
+  "note": "MA, MS로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "undergraduate",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학부생",
+  "meaning_en": "A student working on a first degree.",
+  "examples": [
+   {
+    "en": "Most <b>undergraduates</b> live on campus.",
+    "ko": "대부분의 학부생이 캠퍼스에 산다."
+   }
+  ],
+  "note": "undergrad로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "alumni",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "졸업생, 동문",
+  "meaning_en": "Former students of a school.",
+  "examples": [
+   {
+    "en": "The <b>alumni</b> donated a new library.",
+    "ko": "동문들이 새 도서관을 기증했다."
+   }
+  ],
+  "note": "단수는 alumnus예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "valedictorian",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "수석 졸업생",
+  "meaning_en": "The top student who speaks at graduation.",
+  "examples": [
+   {
+    "en": "She was the <b>valedictorian</b> of her class.",
+    "ko": "그녀는 수석 졸업생이었다."
+   }
+  ],
+  "note": "졸업 연설을 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "commencement",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "졸업식, 시작",
+  "meaning_en": "A graduation ceremony; a beginning.",
+  "examples": [
+   {
+    "en": "The <b>commencement</b> speech was inspiring.",
+    "ko": "졸업식 연설이 감동적이었다."
+   }
+  ],
+  "note": "새 출발이라는 의미예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "field trip",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "현장 학습",
+  "meaning_en": "A school trip for learning.",
+  "examples": [
+   {
+    "en": "We went on a <b>field trip</b> to the museum.",
+    "ko": "박물관으로 현장 학습을 갔다."
+   }
+  ],
+  "note": "소풍과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "suspension",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "정학, 정지",
+  "meaning_en": "Being temporarily banned.",
+  "examples": [
+   {
+    "en": "He got a three-day <b>suspension</b> for fighting.",
+    "ko": "그는 싸워서 3일 정학을 받았다."
+   }
+  ],
+  "note": "자동차 서스펜션도 같은 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "expulsion",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "퇴학, 추방",
+  "meaning_en": "Being forced to leave permanently.",
+  "examples": [
+   {
+    "en": "Cheating can lead to <b>expulsion</b>.",
+    "ko": "부정행위는 퇴학으로 이어질 수 있다."
+   }
+  ],
+  "note": "expel은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plagiarism",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "표절",
+  "meaning_en": "Copying someone's work as your own.",
+  "examples": [
+   {
+    "en": "The essay was flagged for <b>plagiarism</b>.",
+    "ko": "그 에세이는 표절로 적발됐다."
+   }
+  ],
+  "note": "plagiarize는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cram",
+  "type": "단어 · 동사",
+  "context": "학교",
+  "meaning_ko": "벼락치기하다",
+  "meaning_en": "To study a lot just before a test.",
+  "examples": [
+   {
+    "en": "I <b>crammed</b> all night for the test.",
+    "ko": "시험 때문에 밤새 벼락치기했어."
+   }
+  ],
+  "note": "억지로 쑤셔 넣다라는 원뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "study group",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "스터디",
+  "meaning_en": "Students who study together.",
+  "examples": [
+   {
+    "en": "Want to join our <b>study group</b>?",
+    "ko": "우리 스터디 들어올래?"
+   }
+  ],
+  "note": "한국식 스터디의 원어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flashcard",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "단어 카드",
+  "meaning_en": "A card for memorizing.",
+  "examples": [
+   {
+    "en": "I use <b>flashcards</b> to learn vocabulary.",
+    "ko": "단어 외울 때 단어 카드를 써."
+   }
+  ],
+  "note": "앞뒤에 문제와 답을 적어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tardy",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "지각한",
+  "meaning_en": "Late.",
+  "examples": [
+   {
+    "en": "Three <b>tardy</b> marks equal one absence.",
+    "ko": "지각 세 번이 결석 한 번이에요."
+   }
+  ],
+  "note": "late보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "homeroom",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "담임 반, 조회 시간",
+  "meaning_en": "The class where students meet each morning.",
+  "examples": [
+   {
+    "en": "Our <b>homeroom</b> teacher is strict.",
+    "ko": "우리 담임 선생님은 엄하셔."
+   }
+  ],
+  "note": "미국 학교 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "community college",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "2년제 대학",
+  "meaning_en": "A two-year local college.",
+  "examples": [
+   {
+    "en": "I started at a <b>community college</b> to save money.",
+    "ko": "돈을 아끼려고 2년제 대학에서 시작했어."
+   }
+  ],
+  "note": "편입 경로로 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vocational school",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "직업 학교",
+  "meaning_en": "A school for job skills.",
+  "examples": [
+   {
+    "en": "He learned welding at a <b>vocational school</b>.",
+    "ko": "그는 직업 학교에서 용접을 배웠다."
+   }
+  ],
+  "note": "trade school이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boarding school",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "기숙 학교",
+  "meaning_en": "A school where students live.",
+  "examples": [
+   {
+    "en": "She was sent to a <b>boarding school</b> in England.",
+    "ko": "그녀는 영국 기숙 학교로 보내졌다."
+   }
+  ],
+  "note": "영국 드라마에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "distance learning",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "원격 학습",
+  "meaning_en": "Studying remotely, often online.",
+  "examples": [
+   {
+    "en": "<b>Distance learning</b> became common during the pandemic.",
+    "ko": "팬데믹 동안 원격 학습이 흔해졌다."
+   }
+  ],
+  "note": "online learning과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "peer review",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "동료 평가",
+  "meaning_en": "Checking of work by others at the same level.",
+  "examples": [
+   {
+    "en": "Our essays go through <b>peer review</b>.",
+    "ko": "우리 에세이는 동료 평가를 거친다."
+   }
+  ],
+  "note": "학술 논문 심사도 peer review예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rubric",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "채점 기준표",
+  "meaning_en": "A guide for grading.",
+  "examples": [
+   {
+    "en": "Read the <b>rubric</b> before you write.",
+    "ko": "쓰기 전에 채점 기준표를 읽어."
+   }
+  ],
+  "note": "미국 학교 필수 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "citation",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "인용, 출처 표기",
+  "meaning_en": "A reference to a source.",
+  "examples": [
+   {
+    "en": "Every quote needs a <b>citation</b>.",
+    "ko": "모든 인용엔 출처가 필요해."
+   }
+  ],
+  "note": "cite는 인용하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bibliography",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "참고 문헌",
+  "meaning_en": "A list of sources used.",
+  "examples": [
+   {
+    "en": "Don't forget the <b>bibliography</b> at the end.",
+    "ko": "끝에 참고 문헌 잊지 마."
+   }
+  ],
+  "note": "works cited라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "footnote",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "각주",
+  "meaning_en": "A note at the bottom of a page.",
+  "examples": [
+   {
+    "en": "See the <b>footnote</b> for details.",
+    "ko": "자세한 건 각주를 봐."
+   }
+  ],
+  "note": "작은 일화를 비유하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hypothesis",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "가설",
+  "meaning_en": "An idea to be tested.",
+  "examples": [
+   {
+    "en": "Our <b>hypothesis</b> turned out to be wrong.",
+    "ko": "우리 가설이 틀린 것으로 드러났다."
+   }
+  ],
+  "note": "복수형은 hypotheses예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "proofread",
+  "type": "단어 · 동사",
+  "context": "학교",
+  "meaning_ko": "교정하다",
+  "meaning_en": "To check writing for mistakes.",
+  "examples": [
+   {
+    "en": "Always <b>proofread</b> before you submit.",
+    "ko": "제출 전에 항상 교정해."
+   }
+  ],
+  "note": "오타 확인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fluency",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "유창함",
+  "meaning_en": "Speaking a language smoothly.",
+  "examples": [
+   {
+    "en": "Watching dramas helped my <b>fluency</b>.",
+    "ko": "드라마 보는 게 유창성에 도움이 됐어."
+   }
+  ],
+  "note": "fluent는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bilingual",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "2개 국어를 하는",
+  "meaning_en": "Speaking two languages well.",
+  "examples": [
+   {
+    "en": "Their kids are <b>bilingual</b>.",
+    "ko": "그 집 애들은 2개 국어를 해."
+   }
+  ],
+  "note": "trilingual은 3개 국어예요."
+ }
+]

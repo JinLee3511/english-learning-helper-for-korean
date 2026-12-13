@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "fabric softener",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "섬유 유연제",
+  "meaning_en": "Liquid that makes clothes soft.",
+  "examples": [
+   {
+    "en": "I love the smell of this <b>fabric softener</b>.",
+    "ko": "이 섬유 유연제 냄새 너무 좋아."
+   }
+  ],
+  "note": "softener로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bleach",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "표백제, 락스",
+  "meaning_en": "A strong chemical for cleaning and whitening.",
+  "examples": [
+   {
+    "en": "Don't mix <b>bleach</b> with other cleaners.",
+    "ko": "락스를 다른 세제랑 섞지 마."
+   }
+  ],
+  "note": "동사로 표백하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ironing board",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다리미판",
+  "meaning_en": "A board for ironing clothes.",
+  "examples": [
+   {
+    "en": "Set up the <b>ironing board</b> for me.",
+    "ko": "다리미판 좀 펴 줘."
+   }
+  ],
+  "note": "iron은 다리미예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pillowcase",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "베갯잇",
+  "meaning_en": "A cloth cover for a pillow.",
+  "examples": [
+   {
+    "en": "Change your <b>pillowcase</b> every week.",
+    "ko": "베갯잇은 매주 갈아."
+   }
+  ],
+  "note": "pillow cover라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "duvet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이불(솜이불)",
+  "meaning_en": "A thick soft quilt.",
+  "examples": [
+   {
+    "en": "I need a warmer <b>duvet</b> for winter.",
+    "ko": "겨울용 더 따뜻한 이불이 필요해."
+   }
+  ],
+  "note": "발음은 두베이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "comforter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이불",
+  "meaning_en": "A thick bed cover (US).",
+  "examples": [
+   {
+    "en": "She bought a new <b>comforter</b> for her bed.",
+    "ko": "그녀는 침대용 새 이불을 샀다."
+   }
+  ],
+  "note": "미국에선 duvet 대신 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quilt",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "퀼트 이불",
+  "meaning_en": "A bed cover made of sewn pieces.",
+  "examples": [
+   {
+    "en": "My grandma made this <b>quilt</b>.",
+    "ko": "할머니가 이 퀼트 이불을 만드셨어."
+   }
+  ],
+  "note": "조각을 이어 붙인 이불이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blinds",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "블라인드",
+  "meaning_en": "Window covers made of slats.",
+  "examples": [
+   {
+    "en": "Close the <b>blinds</b>, the sun is too bright.",
+    "ko": "블라인드 내려, 햇빛이 너무 세."
+   }
+  ],
+  "note": "주로 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "doormat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현관 매트, 호구",
+  "meaning_en": "A mat at the door; a person others walk over.",
+  "examples": [
+   {
+    "en": "Wipe your feet on the <b>doormat</b>.",
+    "ko": "현관 매트에 발 닦아."
+   }
+  ],
+  "note": "사람에게 쓰면 만만한 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dustpan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쓰레받기",
+  "meaning_en": "A flat pan for collecting dust.",
+  "examples": [
+   {
+    "en": "Hand me the broom and <b>dustpan</b>.",
+    "ko": "빗자루랑 쓰레받기 좀 줘."
+   }
+  ],
+  "note": "dust + pan이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sponge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스펀지, 수세미",
+  "meaning_en": "A soft object for washing.",
+  "examples": [
+   {
+    "en": "Use the soft <b>sponge</b> on that pan.",
+    "ko": "그 팬엔 부드러운 수세미를 써."
+   }
+  ],
+  "note": "흡수력 좋은 사람을 비유하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "declutter",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "잡동사니를 정리하다",
+  "meaning_en": "To remove things you don't need.",
+  "examples": [
+   {
+    "en": "I spent Sunday <b>decluttering</b> my closet.",
+    "ko": "일요일에 옷장 정리를 했어."
+   }
+  ],
+  "note": "clutter는 잡동사니예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shower curtain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "샤워 커튼",
+  "meaning_en": "A curtain around a shower.",
+  "examples": [
+   {
+    "en": "The <b>shower curtain</b> is moldy.",
+    "ko": "샤워 커튼에 곰팡이가 폈어."
+   }
+  ],
+  "note": "욕실 필수품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toiletries",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세면도구",
+  "meaning_en": "Soap, toothpaste and so on.",
+  "examples": [
+   {
+    "en": "Pack your <b>toiletries</b> in a small bag.",
+    "ko": "세면도구는 작은 가방에 챙겨."
+   }
+  ],
+  "note": "항상 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "conditioner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "린스, 컨디셔너",
+  "meaning_en": "Hair product used after shampoo.",
+  "examples": [
+   {
+    "en": "Use <b>conditioner</b> after shampoo.",
+    "ko": "샴푸 후에 린스를 써."
+   }
+  ],
+  "note": "한국어 린스는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recycling bin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재활용 통",
+  "meaning_en": "A bin for recyclable waste.",
+  "examples": [
+   {
+    "en": "Put the bottles in the <b>recycling bin</b>.",
+    "ko": "병은 재활용 통에 넣어."
+   }
+  ],
+  "note": "trash can과 구별해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compost",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "퇴비",
+  "meaning_en": "Rotted food and plants used as fertilizer.",
+  "examples": [
+   {
+    "en": "We turn food scraps into <b>compost</b>.",
+    "ko": "음식물 찌꺼기로 퇴비를 만든다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "renovation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "리모델링, 수리",
+  "meaning_en": "Repairing and improving a building.",
+  "examples": [
+   {
+    "en": "The kitchen <b>renovation</b> took two months.",
+    "ko": "주방 리모델링에 두 달 걸렸다."
+   }
+  ],
+  "note": "renovate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unfurnished",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "가구가 없는",
+  "meaning_en": "Without furniture.",
+  "examples": [
+   {
+    "en": "The apartment comes <b>unfurnished</b>.",
+    "ko": "그 집은 가구 없이 나와요."
+   }
+  ],
+  "note": "furnished는 가구 딸린이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "townhouse",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "타운하우스",
+  "meaning_en": "A house joined to others in a row.",
+  "examples": [
+   {
+    "en": "They live in a two-story <b>townhouse</b>.",
+    "ko": "그들은 2층짜리 타운하우스에 산다."
+   }
+  ],
+  "note": "연립 주택과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "balcony",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발코니",
+  "meaning_en": "A platform outside an upper window.",
+  "examples": [
+   {
+    "en": "I grow herbs on my <b>balcony</b>.",
+    "ko": "발코니에서 허브를 키워."
+   }
+  ],
+  "note": "극장 2층석도 balcony예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "backyard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "뒷마당",
+  "meaning_en": "The yard behind a house.",
+  "examples": [
+   {
+    "en": "The kids are playing in the <b>backyard</b>.",
+    "ko": "애들이 뒷마당에서 놀고 있어."
+   }
+  ],
+  "note": "front yard는 앞마당이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "staircase",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "계단",
+  "meaning_en": "A set of stairs.",
+  "examples": [
+   {
+    "en": "The old <b>staircase</b> creaks.",
+    "ko": "오래된 계단이 삐걱거린다."
+   }
+  ],
+  "note": "stairs보다 구조물 전체를 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extension cord",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "멀티탭, 연장선",
+  "meaning_en": "A long cable to reach an outlet.",
+  "examples": [
+   {
+    "en": "We need an <b>extension cord</b> for the lamp.",
+    "ko": "램프 쓰려면 연장선이 필요해."
+   }
+  ],
+  "note": "power strip은 멀티탭이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "light bulb",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전구",
+  "meaning_en": "The glass part of a lamp that gives light.",
+  "examples": [
+   {
+    "en": "The <b>light bulb</b> in the hall burned out.",
+    "ko": "복도 전구가 나갔어."
+   }
+  ],
+  "note": "아이디어 떠오름의 상징이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fuse",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "퓨즈",
+  "meaning_en": "A safety part that breaks electrical flow.",
+  "examples": [
+   {
+    "en": "The <b>fuse</b> blew and the lights went off.",
+    "ko": "퓨즈가 나가서 불이 꺼졌다."
+   }
+  ],
+  "note": "short fuse는 욱하는 성미예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thermostat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "온도 조절기",
+  "meaning_en": "A device to control temperature.",
+  "examples": [
+   {
+    "en": "Turn the <b>thermostat</b> down a bit.",
+    "ko": "온도 조절기를 좀 낮춰."
+   }
+  ],
+  "note": "발음은 써모스탯이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "radiator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라디에이터, 난방기",
+  "meaning_en": "A metal heater on the wall.",
+  "examples": [
+   {
+    "en": "Dry your socks on the <b>radiator</b>.",
+    "ko": "양말을 라디에이터에 말려."
+   }
+  ],
+  "note": "차 냉각기도 radiator예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dehumidifier",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "제습기",
+  "meaning_en": "A machine that removes moisture.",
+  "examples": [
+   {
+    "en": "We run the <b>dehumidifier</b> in summer.",
+    "ko": "여름엔 제습기를 돌려."
+   }
+  ],
+  "note": "humidifier는 가습기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smoke detector",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화재 감지기",
+  "meaning_en": "A device that beeps when it senses smoke.",
+  "examples": [
+   {
+    "en": "The <b>smoke detector</b> went off when I made toast.",
+    "ko": "토스트 굽다가 화재 감지기가 울렸어."
+   }
+  ],
+  "note": "smoke alarm이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fire extinguisher",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소화기",
+  "meaning_en": "A device to put out fires.",
+  "examples": [
+   {
+    "en": "Keep a <b>fire extinguisher</b> in the kitchen.",
+    "ko": "부엌에 소화기를 둬."
+   }
+  ],
+  "note": "extinguish는 끄다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deadbolt",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보조 잠금장치",
+  "meaning_en": "A strong extra lock.",
+  "examples": [
+   {
+    "en": "Always lock the <b>deadbolt</b> at night.",
+    "ko": "밤엔 꼭 보조 잠금장치를 잠가."
+   }
+  ],
+  "note": "현관 보안 장치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spare key",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여분 열쇠",
+  "meaning_en": "An extra key.",
+  "examples": [
+   {
+    "en": "I left a <b>spare key</b> with my neighbor.",
+    "ko": "이웃에게 여분 열쇠를 맡겼어."
+   }
+  ],
+  "note": "spare는 여분의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "security camera",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방범 카메라, CCTV",
+  "meaning_en": "A camera for safety.",
+  "examples": [
+   {
+    "en": "The <b>security camera</b> caught the thief.",
+    "ko": "방범 카메라에 도둑이 찍혔다."
+   }
+  ],
+  "note": "CCTV는 영국에서 더 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moving truck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이삿짐 트럭",
+  "meaning_en": "A truck for moving furniture.",
+  "examples": [
+   {
+    "en": "The <b>moving truck</b> comes at nine.",
+    "ko": "이삿짐 트럭이 9시에 와."
+   }
+  ],
+  "note": "영국은 removal van이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "packing tape",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "포장 테이프",
+  "meaning_en": "Strong tape for boxes.",
+  "examples": [
+   {
+    "en": "We ran out of <b>packing tape</b>.",
+    "ko": "박스 테이프가 다 떨어졌어."
+   }
+  ],
+  "note": "이사 필수품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cardboard box",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "골판지 상자",
+  "meaning_en": "A box made of thick paper.",
+  "examples": [
+   {
+    "en": "Our apartment is full of <b>cardboard boxes</b>.",
+    "ko": "우리 집이 택배 상자로 가득해."
+   }
+  ],
+  "note": "cardboard는 판지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "utility room",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다용도실",
+  "meaning_en": "A room for laundry and storage.",
+  "examples": [
+   {
+    "en": "The washing machine is in the <b>utility room</b>.",
+    "ko": "세탁기는 다용도실에 있어."
+   }
+  ],
+  "note": "보일러실 역할도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dry cleaner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세탁소",
+  "meaning_en": "A shop that cleans clothes with chemicals.",
+  "examples": [
+   {
+    "en": "I need to pick up my suit from the <b>dry cleaner</b>.",
+    "ko": "세탁소에서 정장 찾아와야 해."
+   }
+  ],
+  "note": "dry cleaning은 드라이클리닝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "repairman",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수리 기사",
+  "meaning_en": "A person who fixes things.",
+  "examples": [
+   {
+    "en": "The <b>repairman</b> fixed the fridge.",
+    "ko": "수리 기사가 냉장고를 고쳤다."
+   }
+  ],
+  "note": "repair person으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "locksmith",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "열쇠공",
+  "meaning_en": "A person who makes and fixes locks.",
+  "examples": [
+   {
+    "en": "I locked myself out and called a <b>locksmith</b>.",
+    "ko": "문이 잠겨서 열쇠공을 불렀다."
+   }
+  ],
+  "note": "smith는 장인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exterminator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해충 방제업자",
+  "meaning_en": "A person who kills pests.",
+  "examples": [
+   {
+    "en": "We called an <b>exterminator</b> for the ants.",
+    "ko": "개미 때문에 방역 업체를 불렀다."
+   }
+  ],
+  "note": "exterminate는 박멸하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dampness",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "습기",
+  "meaning_en": "Slight wetness.",
+  "examples": [
+   {
+    "en": "<b>Dampness</b> in the basement causes mold.",
+    "ko": "지하실 습기가 곰팡이를 만든다."
+   }
+  ],
+  "note": "damp는 축축한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insulation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단열(재)",
+  "meaning_en": "Material that keeps heat in.",
+  "examples": [
+   {
+    "en": "Good <b>insulation</b> saves on heating bills.",
+    "ko": "단열이 잘되면 난방비가 절약된다."
+   }
+  ],
+  "note": "insulate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "maintenance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유지 보수, 관리",
+  "meaning_en": "Keeping something in good condition.",
+  "examples": [
+   {
+    "en": "The elevator is under <b>maintenance</b>.",
+    "ko": "엘리베이터 점검 중입니다."
+   }
+  ],
+  "note": "high-maintenance는 손이 많이 가는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screwdriver",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "드라이버",
+  "meaning_en": "A tool for turning screws.",
+  "examples": [
+   {
+    "en": "Pass me the <b>screwdriver</b>.",
+    "ko": "드라이버 좀 건네줘."
+   }
+  ],
+  "note": "칵테일 이름이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrench",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "렌치, 스패너",
+  "meaning_en": "A tool for turning nuts.",
+  "examples": [
+   {
+    "en": "I need a <b>wrench</b> to fix the pipe.",
+    "ko": "파이프 고치려면 렌치가 필요해."
+   }
+  ],
+  "note": "영국은 spanner예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screw",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나사",
+  "meaning_en": "A small metal pin with a spiral.",
+  "examples": [
+   {
+    "en": "One <b>screw</b> is missing from the shelf.",
+    "ko": "선반에 나사 하나가 빠졌어."
+   }
+  ],
+  "note": "screw up은 망치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toolbox",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공구함",
+  "meaning_en": "A box for tools.",
+  "examples": [
+   {
+    "en": "Grab the <b>toolbox</b> from the garage.",
+    "ko": "차고에서 공구함 가져와."
+   }
+  ],
+  "note": "tool kit이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wallpaper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벽지, 배경 화면",
+  "meaning_en": "Paper on walls; phone background.",
+  "examples": [
+   {
+    "en": "I changed my phone <b>wallpaper</b>.",
+    "ko": "폰 배경 화면 바꿨어."
+   }
+  ],
+  "note": "컴퓨터 배경에도 써요."
+ }
+]

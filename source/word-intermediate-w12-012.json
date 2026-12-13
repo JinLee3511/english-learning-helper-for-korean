@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "browser",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "브라우저",
+  "meaning_en": "A program for viewing websites.",
+  "examples": [
+   {
+    "en": "Try opening it in a different <b>browser</b>.",
+    "ko": "다른 브라우저에서 열어 봐."
+   }
+  ],
+  "note": "Chrome, Safari 등이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bookmark",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "즐겨찾기, 책갈피",
+  "meaning_en": "A saved link; a page marker in a book.",
+  "examples": [
+   {
+    "en": "I added the site to my <b>bookmarks</b>.",
+    "ko": "그 사이트를 즐겨찾기에 추가했어."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cache",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "캐시",
+  "meaning_en": "Temporary stored data.",
+  "examples": [
+   {
+    "en": "Clear your <b>cache</b> if the page looks wrong.",
+    "ko": "페이지가 이상하면 캐시를 지워 봐."
+   }
+  ],
+  "note": "발음은 캐시(cash와 같음)예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cookie",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "쿠키(웹)",
+  "meaning_en": "Small data a website saves on your device.",
+  "examples": [
+   {
+    "en": "This site uses <b>cookies</b>.",
+    "ko": "이 사이트는 쿠키를 사용합니다."
+   }
+  ],
+  "note": "과자 쿠키와 철자가 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "database",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "데이터베이스",
+  "meaning_en": "An organized collection of data.",
+  "examples": [
+   {
+    "en": "All customer info is in the <b>database</b>.",
+    "ko": "고객 정보는 전부 데이터베이스에 있다."
+   }
+  ],
+  "note": "DB로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "uninstall",
+  "type": "단어 · 동사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "삭제하다(앱)",
+  "meaning_en": "To remove a program.",
+  "examples": [
+   {
+    "en": "I <b>uninstalled</b> the game to stop playing.",
+    "ko": "게임을 끊으려고 삭제했어."
+   }
+  ],
+  "note": "install의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "username",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "사용자 이름, 아이디",
+  "meaning_en": "The name used to log in.",
+  "examples": [
+   {
+    "en": "I forgot my <b>username</b>.",
+    "ko": "아이디를 까먹었어."
+   }
+  ],
+  "note": "한국식 아이디(ID)예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "two-factor authentication",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "2단계 인증",
+  "meaning_en": "A second check when logging in.",
+  "examples": [
+   {
+    "en": "Turn on <b>two-factor authentication</b> for safety.",
+    "ko": "보안을 위해 2단계 인증을 켜."
+   }
+  ],
+  "note": "2FA로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "verification",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "인증, 확인",
+  "meaning_en": "Checking that something is true.",
+  "examples": [
+   {
+    "en": "Enter the <b>verification</b> code we sent you.",
+    "ko": "보내 드린 인증 코드를 입력하세요."
+   }
+  ],
+  "note": "verify는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "encryption",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "암호화",
+  "meaning_en": "Turning data into a secret code.",
+  "examples": [
+   {
+    "en": "The app uses end-to-end <b>encryption</b>.",
+    "ko": "그 앱은 종단 간 암호화를 쓴다."
+   }
+  ],
+  "note": "encrypt는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "firewall",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "방화벽",
+  "meaning_en": "Security that blocks unwanted access.",
+  "examples": [
+   {
+    "en": "The <b>firewall</b> blocked the website.",
+    "ko": "방화벽이 그 사이트를 차단했다."
+   }
+  ],
+  "note": "원래 건물 방화벽이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "malware",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "악성 코드",
+  "meaning_en": "Harmful software.",
+  "examples": [
+   {
+    "en": "Don't click that link; it could be <b>malware</b>.",
+    "ko": "그 링크 누르지 마, 악성 코드일 수도 있어."
+   }
+  ],
+  "note": "malicious + software예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "phishing",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "피싱",
+  "meaning_en": "Tricking people into giving private info.",
+  "examples": [
+   {
+    "en": "That email is a <b>phishing</b> scam.",
+    "ko": "그 메일은 피싱 사기야."
+   }
+  ],
+  "note": "fishing과 발음이 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hacker",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "해커",
+  "meaning_en": "A person who breaks into computer systems.",
+  "examples": [
+   {
+    "en": "<b>Hackers</b> stole millions of passwords.",
+    "ko": "해커들이 수백만 개 비밀번호를 훔쳤다."
+   }
+  ],
+  "note": "hack은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cybersecurity",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "사이버 보안",
+  "meaning_en": "Protecting computers from attacks.",
+  "examples": [
+   {
+    "en": "She works in <b>cybersecurity</b>.",
+    "ko": "그녀는 사이버 보안 분야에서 일한다."
+   }
+  ],
+  "note": "cyber는 컴퓨터 관련이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bandwidth",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "대역폭, 여력",
+  "meaning_en": "Data capacity; personal capacity.",
+  "examples": [
+   {
+    "en": "Streaming uses a lot of <b>bandwidth</b>.",
+    "ko": "스트리밍은 대역폭을 많이 쓴다."
+   }
+  ],
+  "note": "구어로 여유·여력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "router",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "공유기",
+  "meaning_en": "A device that sends internet around a home.",
+  "examples": [
+   {
+    "en": "Try restarting the <b>router</b>.",
+    "ko": "공유기를 재부팅해 봐."
+   }
+  ],
+  "note": "발음은 라우터예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "modem",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "모뎀",
+  "meaning_en": "A device that connects to the internet.",
+  "examples": [
+   {
+    "en": "The <b>modem</b> light is blinking red.",
+    "ko": "모뎀 불이 빨갛게 깜빡여."
+   }
+  ],
+  "note": "공유기와 함께 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "adapter",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "어댑터",
+  "meaning_en": "A device that connects different plugs.",
+  "examples": [
+   {
+    "en": "Bring a power <b>adapter</b> for Europe.",
+    "ko": "유럽용 전원 어댑터 챙겨."
+   }
+  ],
+  "note": "adaptor로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "power bank",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "보조 배터리",
+  "meaning_en": "A portable battery charger.",
+  "examples": [
+   {
+    "en": "My <b>power bank</b> saved me on the trip.",
+    "ko": "여행에서 보조 배터리가 날 살렸어."
+   }
+  ],
+  "note": "portable charger라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "touchscreen",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "터치스크린",
+  "meaning_en": "A screen you control by touching.",
+  "examples": [
+   {
+    "en": "The <b>touchscreen</b> isn't responding.",
+    "ko": "터치스크린이 반응을 안 해."
+   }
+  ],
+  "note": "touch screen으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trackpad",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "트랙패드",
+  "meaning_en": "A touch area on a laptop for moving the cursor.",
+  "examples": [
+   {
+    "en": "I prefer a mouse to a <b>trackpad</b>.",
+    "ko": "난 트랙패드보다 마우스가 좋아."
+   }
+  ],
+  "note": "touchpad라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wearable",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "웨어러블 기기",
+  "meaning_en": "A device you wear, like a smartwatch.",
+  "examples": [
+   {
+    "en": "<b>Wearables</b> can track your sleep.",
+    "ko": "웨어러블 기기로 수면을 측정할 수 있다."
+   }
+  ],
+  "note": "형용사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smartwatch",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "스마트워치",
+  "meaning_en": "A watch with computer functions.",
+  "examples": [
+   {
+    "en": "My <b>smartwatch</b> counts my steps.",
+    "ko": "스마트워치가 걸음 수를 세 줘."
+   }
+  ],
+  "note": "wearable의 대표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "webcam",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "웹캠",
+  "meaning_en": "A camera for video calls.",
+  "examples": [
+   {
+    "en": "Turn on your <b>webcam</b>, please.",
+    "ko": "웹캠 켜 주세요."
+   }
+  ],
+  "note": "camera라고만 하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flash drive",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "USB 메모리",
+  "meaning_en": "A small portable storage device.",
+  "examples": [
+   {
+    "en": "Save the file on a <b>flash drive</b>.",
+    "ko": "파일을 USB에 저장해."
+   }
+  ],
+  "note": "thumb drive, USB stick이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hard drive",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "하드 드라이브",
+  "meaning_en": "Main storage in a computer.",
+  "examples": [
+   {
+    "en": "My <b>hard drive</b> is almost full.",
+    "ko": "하드가 거의 꽉 찼어."
+   }
+  ],
+  "note": "external hard drive는 외장 하드예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "operating system",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "운영 체제",
+  "meaning_en": "Main software like Windows or iOS.",
+  "examples": [
+   {
+    "en": "Update your <b>operating system</b> regularly.",
+    "ko": "운영 체제를 정기적으로 업데이트해."
+   }
+  ],
+  "note": "OS로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interface",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "인터페이스",
+  "meaning_en": "How users interact with a program.",
+  "examples": [
+   {
+    "en": "The new <b>interface</b> is confusing.",
+    "ko": "새 인터페이스가 헷갈려."
+   }
+  ],
+  "note": "UI는 user interface예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "user-friendly",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "사용하기 쉬운",
+  "meaning_en": "Easy to use.",
+  "examples": [
+   {
+    "en": "This app is very <b>user-friendly</b>.",
+    "ko": "이 앱은 정말 쓰기 편해."
+   }
+  ],
+  "note": "기기·서비스 칭찬에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glitch",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "오류, 결함",
+  "meaning_en": "A small technical problem.",
+  "examples": [
+   {
+    "en": "A <b>glitch</b> deleted my message.",
+    "ko": "오류 때문에 메시지가 지워졌어."
+   }
+  ],
+  "note": "bug보다 일시적인 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bug",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "버그, 오류",
+  "meaning_en": "An error in software.",
+  "examples": [
+   {
+    "en": "The developers fixed the <b>bug</b>.",
+    "ko": "개발자들이 버그를 고쳤다."
+   }
+  ],
+  "note": "벌레라는 원뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lag",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "렉, 지연",
+  "meaning_en": "A delay in response.",
+  "examples": [
+   {
+    "en": "There's too much <b>lag</b> in this game.",
+    "ko": "이 게임 렉이 너무 심해."
+   }
+  ],
+  "note": "동사로 뒤처지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buffering",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "버퍼링",
+  "meaning_en": "Loading video before playing.",
+  "examples": [
+   {
+    "en": "The video keeps <b>buffering</b>.",
+    "ko": "영상이 계속 버퍼링 걸려."
+   }
+  ],
+  "note": "인터넷이 느릴 때 생겨요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "streaming",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "스트리밍",
+  "meaning_en": "Watching or listening online without downloading.",
+  "examples": [
+   {
+    "en": "Which <b>streaming</b> service do you use?",
+    "ko": "어떤 스트리밍 서비스 써?"
+   }
+  ],
+  "note": "stream은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ad blocker",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "광고 차단기",
+  "meaning_en": "A tool that hides online ads.",
+  "examples": [
+   {
+    "en": "Please turn off your <b>ad blocker</b>.",
+    "ko": "광고 차단기를 꺼 주세요."
+   }
+  ],
+  "note": "사이트 안내 문구로 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "privacy settings",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "개인 정보 설정",
+  "meaning_en": "Options for who sees your info.",
+  "examples": [
+   {
+    "en": "Check your <b>privacy settings</b> on social media.",
+    "ko": "SNS 개인 정보 설정을 확인해."
+   }
+  ],
+  "note": "SNS 안전 필수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "content creator",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "콘텐츠 크리에이터",
+  "meaning_en": "A person who makes online videos or posts.",
+  "examples": [
+   {
+    "en": "She quit her job to be a <b>content creator</b>.",
+    "ko": "그녀는 크리에이터가 되려고 회사를 그만뒀다."
+   }
+  ],
+  "note": "유튜버 등을 포함해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trending",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "유행 중인, 인기 급상승",
+  "meaning_en": "Popular right now online.",
+  "examples": [
+   {
+    "en": "That song is <b>trending</b> on TikTok.",
+    "ko": "그 노래 틱톡에서 유행 중이야."
+   }
+  ],
+  "note": "trend는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "caption",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "캡션, 설명 글",
+  "meaning_en": "Text under a photo or video.",
+  "examples": [
+   {
+    "en": "I can't think of a good <b>caption</b>.",
+    "ko": "괜찮은 캡션이 생각 안 나."
+   }
+  ],
+  "note": "자막이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "group chat",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "단톡방",
+  "meaning_en": "A chat with several people.",
+  "examples": [
+   {
+    "en": "Our family <b>group chat</b> is so active.",
+    "ko": "우리 가족 단톡방이 엄청 활발해."
+   }
+  ],
+  "note": "GC로 줄이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screen time",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "화면 사용 시간",
+  "meaning_en": "Time spent looking at screens.",
+  "examples": [
+   {
+    "en": "I'm trying to cut my <b>screen time</b>.",
+    "ko": "휴대폰 사용 시간을 줄이려 해."
+   }
+  ],
+  "note": "아이 교육 얘기에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dark mode",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "다크 모드",
+  "meaning_en": "A display setting with a dark background.",
+  "examples": [
+   {
+    "en": "I always use <b>dark mode</b> at night.",
+    "ko": "밤엔 항상 다크 모드를 써."
+   }
+  ],
+  "note": "눈의 피로를 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "autocorrect",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "자동 수정",
+  "meaning_en": "A feature that fixes spelling as you type.",
+  "examples": [
+   {
+    "en": "<b>Autocorrect</b> changed my message into nonsense.",
+    "ko": "자동 수정이 내 메시지를 이상하게 바꿨어."
+   }
+  ],
+  "note": "웃긴 오타의 원인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keyboard shortcut",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "단축키",
+  "meaning_en": "Keys pressed together to do a task.",
+  "examples": [
+   {
+    "en": "Ctrl+C is a common <b>keyboard shortcut</b>.",
+    "ko": "Ctrl+C는 흔한 단축키다."
+   }
+  ],
+  "note": "hotkey라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "template",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "템플릿, 양식",
+  "meaning_en": "A ready-made format.",
+  "examples": [
+   {
+    "en": "Use this <b>template</b> for your report.",
+    "ko": "보고서는 이 양식을 써."
+   }
+  ],
+  "note": "발음은 템플릿이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "search engine",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "검색 엔진",
+  "meaning_en": "A website for finding information.",
+  "examples": [
+   {
+    "en": "Type it into a <b>search engine</b>.",
+    "ko": "검색 엔진에 쳐 봐."
+   }
+  ],
+  "note": "Google, Naver 등이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cursor",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "커서",
+  "meaning_en": "The pointer on a screen.",
+  "examples": [
+   {
+    "en": "Move the <b>cursor</b> to the top.",
+    "ko": "커서를 맨 위로 옮겨."
+   }
+  ],
+  "note": "깜빡이는 막대도 cursor예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pixel",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "픽셀, 화소",
+  "meaning_en": "A tiny dot on a screen.",
+  "examples": [
+   {
+    "en": "The photo is only 500 <b>pixels</b> wide.",
+    "ko": "그 사진은 가로 500픽셀밖에 안 돼."
+   }
+  ],
+  "note": "picture element의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chatbot",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "챗봇",
+  "meaning_en": "A program that chats with users.",
+  "examples": [
+   {
+    "en": "I asked the <b>chatbot</b> about my order.",
+    "ko": "챗봇에게 주문에 대해 물어봤다."
+   }
+  ],
+  "note": "AI 상담원이에요."
+ }
+]

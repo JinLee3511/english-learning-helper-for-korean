@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "petal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "꽃잎",
+  "meaning_en": "One colored part of a flower.",
+  "examples": [
+   {
+    "en": "Cherry blossom <b>petals</b> covered the street.",
+    "ko": "벚꽃잎이 거리를 덮었다."
+   }
+  ],
+  "note": "sepal은 꽃받침이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thorn",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가시",
+  "meaning_en": "A sharp point on a plant.",
+  "examples": [
+   {
+    "en": "Careful, roses have <b>thorns</b>.",
+    "ko": "조심해, 장미는 가시가 있어."
+   }
+  ],
+  "note": "a thorn in my side는 눈엣가시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weed",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잡초",
+  "meaning_en": "An unwanted wild plant.",
+  "examples": [
+   {
+    "en": "I spent the morning pulling <b>weeds</b>.",
+    "ko": "아침 내내 잡초를 뽑았다."
+   }
+  ],
+  "note": "속어로 대마초를 뜻하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moss",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이끼",
+  "meaning_en": "A small soft green plant.",
+  "examples": [
+   {
+    "en": "The rocks were covered in <b>moss</b>.",
+    "ko": "바위들이 이끼로 덮여 있었다."
+   }
+  ],
+  "note": "습한 곳에 자라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fern",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "양치식물",
+  "meaning_en": "A green plant with feathery leaves.",
+  "examples": [
+   {
+    "en": "<b>Ferns</b> grow well in the shade.",
+    "ko": "양치식물은 그늘에서 잘 자란다."
+   }
+  ],
+  "note": "고사리도 fern이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ivy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "담쟁이덩굴",
+  "meaning_en": "A climbing plant.",
+  "examples": [
+   {
+    "en": "<b>Ivy</b> covers the old building.",
+    "ko": "담쟁이덩굴이 오래된 건물을 덮고 있다."
+   }
+  ],
+  "note": "Ivy League의 유래예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shrub",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관목",
+  "meaning_en": "A small bush.",
+  "examples": [
+   {
+    "en": "Plant some <b>shrubs</b> along the fence.",
+    "ko": "울타리를 따라 관목을 좀 심어."
+   }
+  ],
+  "note": "bush와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hedge",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "산울타리",
+  "meaning_en": "A row of bushes forming a fence.",
+  "examples": [
+   {
+    "en": "He trimmed the <b>hedge</b>.",
+    "ko": "그는 산울타리를 다듬었다."
+   }
+  ],
+  "note": "hedge your bets는 양다리 걸치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "덩굴, 포도나무",
+  "meaning_en": "A climbing plant.",
+  "examples": [
+   {
+    "en": "Grapes grow on <b>vines</b>.",
+    "ko": "포도는 덩굴에서 자란다."
+   }
+  ],
+  "note": "through the grapevine은 소문으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cactus",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선인장",
+  "meaning_en": "A desert plant with spines.",
+  "examples": [
+   {
+    "en": "A <b>cactus</b> is easy to keep alive.",
+    "ko": "선인장은 키우기 쉽다."
+   }
+  ],
+  "note": "복수형은 cacti예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소나무",
+  "meaning_en": "An evergreen tree with needles.",
+  "examples": [
+   {
+    "en": "The air smelled of <b>pine</b>.",
+    "ko": "소나무 향이 났다."
+   }
+  ],
+  "note": "pine for는 그리워하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "oak",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "참나무, 떡갈나무",
+  "meaning_en": "A large strong tree.",
+  "examples": [
+   {
+    "en": "The table is made of <b>oak</b>.",
+    "ko": "그 테이블은 참나무로 만들어졌다."
+   }
+  ],
+  "note": "acorn은 도토리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "maple",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단풍나무",
+  "meaning_en": "A tree with colorful leaves in fall.",
+  "examples": [
+   {
+    "en": "Canada's flag has a <b>maple</b> leaf.",
+    "ko": "캐나다 국기엔 단풍잎이 있다."
+   }
+  ],
+  "note": "maple syrup이 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bamboo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대나무",
+  "meaning_en": "A tall fast-growing plant.",
+  "examples": [
+   {
+    "en": "Pandas eat <b>bamboo</b>.",
+    "ko": "판다는 대나무를 먹는다."
+   }
+  ],
+  "note": "가구 재료로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trunk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나무 줄기, 트렁크",
+  "meaning_en": "Main stem of a tree; car storage.",
+  "examples": [
+   {
+    "en": "The tree <b>trunk</b> was hollow.",
+    "ko": "나무 줄기 속이 비어 있었다."
+   }
+  ],
+  "note": "코끼리 코도 trunk예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bloom",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꽃이 피다",
+  "meaning_en": "To produce flowers.",
+  "examples": [
+   {
+    "en": "The roses <b>bloom</b> in June.",
+    "ko": "장미는 6월에 핀다."
+   }
+  ],
+  "note": "in full bloom은 만개한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reptile",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "파충류",
+  "meaning_en": "Cold-blooded animals like snakes.",
+  "examples": [
+   {
+    "en": "Lizards are <b>reptiles</b>.",
+    "ko": "도마뱀은 파충류다."
+   }
+  ],
+  "note": "포유류는 mammal이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "amphibian",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "양서류",
+  "meaning_en": "Animals living on land and in water.",
+  "examples": [
+   {
+    "en": "Frogs are <b>amphibians</b>.",
+    "ko": "개구리는 양서류다."
+   }
+  ],
+  "note": "amphibious는 수륙 양용의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "predator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "포식자",
+  "meaning_en": "An animal that hunts others.",
+  "examples": [
+   {
+    "en": "Lions are top <b>predators</b>.",
+    "ko": "사자는 최상위 포식자다."
+   }
+  ],
+  "note": "prey는 먹잇감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "herd",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(동물) 떼",
+  "meaning_en": "A group of large animals.",
+  "examples": [
+   {
+    "en": "A <b>herd</b> of cows blocked the road.",
+    "ko": "소 떼가 길을 막았다."
+   }
+  ],
+  "note": "herd mentality는 군중 심리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(새·양) 떼",
+  "meaning_en": "A group of birds or sheep.",
+  "examples": [
+   {
+    "en": "A <b>flock</b> of birds flew south.",
+    "ko": "새 떼가 남쪽으로 날아갔다."
+   }
+  ],
+  "note": "동사로 몰려들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swarm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(곤충) 떼, 무리",
+  "meaning_en": "A large moving group of insects.",
+  "examples": [
+   {
+    "en": "A <b>swarm</b> of bees attacked us.",
+    "ko": "벌 떼가 우리를 공격했다."
+   }
+  ],
+  "note": "사람이 몰려드는 것에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "den",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "굴, 서재",
+  "meaning_en": "A wild animal's home; a cozy room.",
+  "examples": [
+   {
+    "en": "The fox returned to its <b>den</b>.",
+    "ko": "여우가 굴로 돌아갔다."
+   }
+  ],
+  "note": "집의 작은 거실도 den이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "burrow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "굴",
+  "meaning_en": "A hole dug by an animal.",
+  "examples": [
+   {
+    "en": "Rabbits live in <b>burrows</b>.",
+    "ko": "토끼는 굴에 산다."
+   }
+  ],
+  "note": "동사로 파고들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hibernate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "동면하다",
+  "meaning_en": "To sleep through winter.",
+  "examples": [
+   {
+    "en": "Bears <b>hibernate</b> in winter.",
+    "ko": "곰은 겨울잠을 잔다."
+   }
+  ],
+  "note": "농담으로 집에 틀어박히는 것도 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tame",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "길들여진",
+  "meaning_en": "Not wild; gentle.",
+  "examples": [
+   {
+    "en": "The deer here are surprisingly <b>tame</b>.",
+    "ko": "여기 사슴들은 의외로 순하다."
+   }
+  ],
+  "note": "동사로 길들이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "endangered species",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "멸종 위기종",
+  "meaning_en": "Animals at risk of disappearing.",
+  "examples": [
+   {
+    "en": "Pandas were once an <b>endangered species</b>.",
+    "ko": "판다는 한때 멸종 위기종이었다."
+   }
+  ],
+  "note": "환경 뉴스 필수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "species",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "종",
+  "meaning_en": "A group of similar living things.",
+  "examples": [
+   {
+    "en": "There are thousands of <b>species</b> of ants.",
+    "ko": "개미의 종은 수천 가지다."
+   }
+  ],
+  "note": "단수·복수 형태가 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ecosystem",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "생태계",
+  "meaning_en": "Living things and their environment.",
+  "examples": [
+   {
+    "en": "Plastic harms the ocean <b>ecosystem</b>.",
+    "ko": "플라스틱은 해양 생태계를 해친다."
+   }
+  ],
+  "note": "비즈니스 생태계에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "biodiversity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "생물 다양성",
+  "meaning_en": "Variety of life in an area.",
+  "examples": [
+   {
+    "en": "Rainforests have rich <b>biodiversity</b>.",
+    "ko": "열대 우림은 생물 다양성이 풍부하다."
+   }
+  ],
+  "note": "bio + diversity예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nature reserve",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자연 보호 구역",
+  "meaning_en": "Protected land for wildlife.",
+  "examples": [
+   {
+    "en": "Hunting is banned in the <b>nature reserve</b>.",
+    "ko": "자연 보호 구역에선 사냥이 금지다."
+   }
+  ],
+  "note": "preserve라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "national park",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "국립 공원",
+  "meaning_en": "A park protected by the government.",
+  "examples": [
+   {
+    "en": "We camped in a <b>national park</b>.",
+    "ko": "국립 공원에서 캠핑했다."
+   }
+  ],
+  "note": "Yellowstone이 최초예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rainforest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "열대 우림",
+  "meaning_en": "A thick tropical forest with heavy rain.",
+  "examples": [
+   {
+    "en": "The Amazon is the largest <b>rainforest</b>.",
+    "ko": "아마존은 가장 큰 열대 우림이다."
+   }
+  ],
+  "note": "jungle과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cyclone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사이클론",
+  "meaning_en": "A big rotating storm.",
+  "examples": [
+   {
+    "en": "A <b>cyclone</b> hit the coast.",
+    "ko": "사이클론이 해안을 강타했다."
+   }
+  ],
+  "note": "인도양의 태풍이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "woods",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "숲",
+  "meaning_en": "A small forest.",
+  "examples": [
+   {
+    "en": "We got lost in the <b>woods</b>.",
+    "ko": "숲에서 길을 잃었다."
+   }
+  ],
+  "note": "out of the woods는 고비를 넘긴이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seed",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "씨앗",
+  "meaning_en": "A small part that grows into a plant.",
+  "examples": [
+   {
+    "en": "Plant the <b>seeds</b> in spring.",
+    "ko": "봄에 씨앗을 심어."
+   }
+  ],
+  "note": "토너먼트 시드도 seed예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beak",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부리",
+  "meaning_en": "A bird's hard mouth.",
+  "examples": [
+   {
+    "en": "The parrot cracked the nut with its <b>beak</b>.",
+    "ko": "앵무새가 부리로 견과류를 깼다."
+   }
+  ],
+  "note": "bill이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "claw",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발톱, 집게발",
+  "meaning_en": "A sharp nail of an animal.",
+  "examples": [
+   {
+    "en": "The cat scratched me with its <b>claws</b>.",
+    "ko": "고양이가 발톱으로 날 긁었다."
+   }
+  ],
+  "note": "게 집게발도 claw예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hoof",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발굽",
+  "meaning_en": "The hard foot of a horse or cow.",
+  "examples": [
+   {
+    "en": "The horse hurt its <b>hoof</b>.",
+    "ko": "말이 발굽을 다쳤다."
+   }
+  ],
+  "note": "복수형은 hooves예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지느러미",
+  "meaning_en": "A thin part a fish uses to swim.",
+  "examples": [
+   {
+    "en": "We saw a shark <b>fin</b> in the water.",
+    "ko": "물에서 상어 지느러미를 봤다."
+   }
+  ],
+  "note": "수영 오리발은 flippers예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tusk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "엄니, 상아",
+  "meaning_en": "A long tooth of an elephant.",
+  "examples": [
+   {
+    "en": "Elephants are hunted for their <b>tusks</b>.",
+    "ko": "코끼리는 상아 때문에 사냥당한다."
+   }
+  ],
+  "note": "ivory는 상아 재료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mane",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "갈기",
+  "meaning_en": "Long hair on a lion's or horse's neck.",
+  "examples": [
+   {
+    "en": "The lion shook its <b>mane</b>.",
+    "ko": "사자가 갈기를 흔들었다."
+   }
+  ],
+  "note": "풍성한 머리를 농담으로 말하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stray",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "길 잃은",
+  "meaning_en": "Lost; without a home.",
+  "examples": [
+   {
+    "en": "She adopted a <b>stray</b> cat.",
+    "ko": "그녀는 길고양이를 입양했다."
+   }
+  ],
+  "note": "명사로 떠돌이 동물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kennel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개집, 애견 호텔",
+  "meaning_en": "A house or boarding place for dogs.",
+  "examples": [
+   {
+    "en": "We left the dog at a <b>kennel</b>.",
+    "ko": "개를 애견 호텔에 맡겼다."
+   }
+  ],
+  "note": "doghouse도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "litter box",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고양이 화장실",
+  "meaning_en": "A box for a cat's toilet.",
+  "examples": [
+   {
+    "en": "Clean the <b>litter box</b> daily.",
+    "ko": "고양이 화장실을 매일 치워."
+   }
+  ],
+  "note": "litter는 모래·깔개예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breed",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "품종",
+  "meaning_en": "A type of animal.",
+  "examples": [
+   {
+    "en": "What <b>breed</b> is your dog?",
+    "ko": "너희 개 무슨 품종이야?"
+   }
+  ],
+  "note": "동사로 번식시키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cub",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(맹수의) 새끼",
+  "meaning_en": "A young lion, bear, etc.",
+  "examples": [
+   {
+    "en": "The bear and her <b>cubs</b> crossed the road.",
+    "ko": "어미 곰과 새끼들이 길을 건넜다."
+   }
+  ],
+  "note": "puppy, kitten과 구별해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "foal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "망아지",
+  "meaning_en": "A young horse.",
+  "examples": [
+   {
+    "en": "The <b>foal</b> stood up minutes after birth.",
+    "ko": "망아지는 태어나 몇 분 만에 일어섰다."
+   }
+  ],
+  "note": "calf는 송아지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toad",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "두꺼비",
+  "meaning_en": "A frog-like animal with dry skin.",
+  "examples": [
+   {
+    "en": "A <b>toad</b> was sitting by the pond.",
+    "ko": "두꺼비가 연못가에 앉아 있었다."
+   }
+  ],
+  "note": "frog보다 피부가 울퉁불퉁해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tortoise",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "육지 거북",
+  "meaning_en": "A turtle that lives on land.",
+  "examples": [
+   {
+    "en": "The <b>tortoise</b> is over 100 years old.",
+    "ko": "그 육지 거북은 100살이 넘었다."
+   }
+  ],
+  "note": "바다거북은 turtle이에요."
+ }
+]

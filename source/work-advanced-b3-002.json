@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "fiscal year",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "회계 연도",
+  "meaning_en": "A 12-month period used for accounting.",
+  "examples": [
+   {
+    "en": "Our <b>fiscal year</b> ends in March.",
+    "ko": "우리 회계 연도는 3월에 끝나요."
+   }
+  ],
+  "note": "FY로 줄여 써요: FY2026."
+ },
+ {
+  "level": "advanced",
+  "expression": "year-over-year",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "전년 대비",
+  "meaning_en": "Compared with the same period last year.",
+  "examples": [
+   {
+    "en": "Sales grew 12% <b>year-over-year</b>.",
+    "ko": "매출이 전년 대비 12% 늘었어요."
+   }
+  ],
+  "note": "YoY로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overhead",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "간접비, 고정비",
+  "meaning_en": "Regular business costs like rent.",
+  "examples": [
+   {
+    "en": "Moving online cut our <b>overhead</b>.",
+    "ko": "온라인으로 옮기면서 고정비를 줄였어요."
+   }
+  ],
+  "note": "overhead costs라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profit margins",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이익률",
+  "meaning_en": "The percentage of revenue that is profit.",
+  "examples": [
+   {
+    "en": "Our <b>profit margins</b> are shrinking.",
+    "ko": "이익률이 줄고 있어요."
+   }
+  ],
+  "note": "thin margins(박한 이윤)."
+ },
+ {
+  "level": "advanced",
+  "expression": "revenue stream",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "수익원",
+  "meaning_en": "A source of income.",
+  "examples": [
+   {
+    "en": "Subscriptions are a new <b>revenue stream</b>.",
+    "ko": "구독이 새로운 수익원이에요."
+   }
+  ],
+  "note": "diversify revenue streams(수익원을 다각화하다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "cash cow",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "캐시카우, 돈줄",
+  "meaning_en": "A product that reliably makes money.",
+  "examples": [
+   {
+    "en": "The old product line is still a <b>cash cow</b>.",
+    "ko": "구 제품군이 아직 든든한 돈줄이에요."
+   }
+  ],
+  "note": "한국에서도 그대로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exit strategy",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "출구 전략",
+  "meaning_en": "A plan for leaving a business or situation.",
+  "examples": [
+   {
+    "en": "What's your <b>exit strategy</b> for this investment?",
+    "ko": "이 투자의 출구 전략은 뭐예요?"
+   }
+  ],
+  "note": "스타트업 매각·상장 계획을 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stretch goal",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "도전 목표",
+  "meaning_en": "An ambitious target beyond the normal goal.",
+  "examples": [
+   {
+    "en": "Our <b>stretch goal</b> is one million users.",
+    "ko": "도전 목표는 사용자 백만 명이에요."
+   }
+  ],
+  "note": "크라우드펀딩에서도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "culture fit",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "조직 문화 적합성",
+  "meaning_en": "How well someone matches a company's values.",
+  "examples": [
+   {
+    "en": "She's skilled, but is she a good <b>culture fit</b>?",
+    "ko": "실력은 좋은데 조직 문화에 잘 맞을까요?"
+   }
+  ],
+  "note": "채용 평가에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lateral move",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "수평 이동",
+  "meaning_en": "Moving to a different job at the same level.",
+  "examples": [
+   {
+    "en": "It's a <b>lateral move</b>, but I'll learn new skills.",
+    "ko": "같은 직급 이동이지만 새로운 걸 배울 거예요."
+   }
+  ],
+  "note": "승진이 아닌 전환을 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "performance review",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "인사 평가",
+  "meaning_en": "A formal evaluation of an employee.",
+  "examples": [
+   {
+    "en": "My <b>performance review</b> is next week.",
+    "ko": "다음 주에 인사 평가가 있어요."
+   }
+  ],
+  "note": "annual review라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "micromanage",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "세세하게 간섭하다",
+  "meaning_en": "To control every small detail of someone's work.",
+  "examples": [
+   {
+    "en": "I hate it when my boss <b>micromanages</b> me.",
+    "ko": "상사가 사사건건 간섭하면 너무 싫어요."
+   }
+  ],
+  "note": "명사 micromanager."
+ },
+ {
+  "level": "advanced",
+  "expression": "post-mortem",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "사후 검토",
+  "meaning_en": "A review after a project to learn from it.",
+  "examples": [
+   {
+    "en": "Let's do a <b>post-mortem</b> on the failed launch.",
+    "ko": "실패한 출시를 사후 검토해 봐요."
+   }
+  ],
+  "note": "원래 '부검'이라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "elevator pitch",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "짧은 핵심 소개",
+  "meaning_en": "A short, persuasive summary.",
+  "examples": [
+   {
+    "en": "Can you give me your <b>elevator pitch</b>?",
+    "ko": "30초 안에 핵심을 소개해 줄래요?"
+   }
+  ],
+  "note": "엘리베이터 타는 동안 할 수 있는 설명이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "game changer",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "판도를 바꾸는 것",
+  "meaning_en": "Something that changes a situation completely.",
+  "examples": [
+   {
+    "en": "This software is a <b>game changer</b> for small shops.",
+    "ko": "이 소프트웨어는 소상공인에게 판도를 바꿀 거예요."
+   }
+  ],
+  "note": "혁신적인 것을 칭찬할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quick turnaround",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "빠른 처리",
+  "meaning_en": "Completing something fast.",
+  "examples": [
+   {
+    "en": "Thanks for the <b>quick turnaround</b>!",
+    "ko": "빨리 처리해 주셔서 감사해요!"
+   }
+  ],
+  "note": "tight turnaround(촉박한 일정)도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "out of pocket",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "연락이 안 되는; 자비로",
+  "meaning_en": "Unavailable; paid with your own money.",
+  "examples": [
+   {
+    "en": "I'll be <b>out of pocket</b> until Monday.",
+    "ko": "월요일까지 연락이 어려워요."
+   }
+  ],
+  "note": "'자비 부담(out-of-pocket expenses)'이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "per diem",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "일일 출장비",
+  "meaning_en": "A daily allowance for expenses.",
+  "examples": [
+   {
+    "en": "The company gives a $60 <b>per diem</b> for meals.",
+    "ko": "회사에서 식비로 하루 60달러를 줘요."
+   }
+  ],
+  "note": "라틴어로 '하루당'이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reply all",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "전체 답장",
+  "meaning_en": "Replying to everyone on an email.",
+  "examples": [
+   {
+    "en": "Please don't hit <b>reply all</b> for a simple thank-you.",
+    "ko": "간단한 감사 인사로 전체 답장은 하지 마세요."
+   }
+  ],
+  "note": "reply-all storm(전체 답장 폭탄)."
+ },
+ {
+  "level": "advanced",
+  "expression": "TL;DR",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "요약하면",
+  "meaning_en": "Too long; didn't read (a short summary).",
+  "examples": [
+   {
+    "en": "<b>TL;DR</b>: the meeting is moved to Friday.",
+    "ko": "요약: 회의가 금요일로 옮겨졌어요."
+   }
+  ],
+  "note": "긴 글 맨 위에 요약으로 붙여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "PTO",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "유급 휴가",
+  "meaning_en": "Paid time off.",
+  "examples": [
+   {
+    "en": "I'm taking three days of <b>PTO</b> next week.",
+    "ko": "다음 주에 유급 휴가 3일 써요."
+   }
+  ],
+  "note": "미국 직장에서 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "WFH",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "재택근무",
+  "meaning_en": "Working from home.",
+  "examples": [
+   {
+    "en": "I'm <b>WFH</b> today if you need me.",
+    "ko": "오늘 재택근무 중이니 필요하면 연락 주세요."
+   }
+  ],
+  "note": "메신저 상태에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's align on next steps",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "다음 단계를 정리하죠",
+  "meaning_en": "Let's agree on what to do next.",
+  "examples": [
+   {
+    "en": "Before we hang up, <b>let's align on next steps</b>.",
+    "ko": "끊기 전에 다음 할 일을 정리하죠."
+   }
+  ],
+  "note": "회의 마무리 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll defer to you on that",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그 부분은 당신 판단에 따를게요",
+  "meaning_en": "I'll accept your judgment on that.",
+  "examples": [
+   {
+    "en": "You know the market better. <b>I'll defer to you on that</b>.",
+    "ko": "시장은 당신이 더 잘 아니 그 판단에 따를게요."
+   }
+  ],
+  "note": "defer to + 사람 = 의견을 존중하다."
+ },
+ {
+  "level": "advanced",
+  "expression": "Can we get a read on",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "~에 대한 감을 잡을 수 있을까요?",
+  "meaning_en": "Can we understand what someone thinks?",
+  "examples": [
+   {
+    "en": "<b>Can we get a read on</b> how the client feels?",
+    "ko": "고객 반응이 어떤지 파악할 수 있을까요?"
+   }
+  ],
+  "note": "get a read on = 파악하다."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'm not sure that's the best use of our time",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그게 시간을 잘 쓰는 건지 모르겠어요",
+  "meaning_en": "I don't think this is worth our time.",
+  "examples": [
+   {
+    "en": "Debating fonts? <b>I'm not sure that's the best use of our time</b>.",
+    "ko": "글꼴 논쟁이요? 그게 시간을 잘 쓰는 건지 모르겠네요."
+   }
+  ],
+  "note": "정중하게 반대할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's take that as an action item",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그건 할 일로 잡아 둡시다",
+  "meaning_en": "Let's record that as a task.",
+  "examples": [
+   {
+    "en": "Good point. <b>Let's take that as an action item</b>.",
+    "ko": "좋은 지적이에요. 할 일로 기록해 두죠."
+   }
+  ],
+  "note": "회의 중 과제를 정할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "That's a non-starter",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그건 애초에 안 돼요",
+  "meaning_en": "That idea has no chance of working.",
+  "examples": [
+   {
+    "en": "Cutting salaries is a <b>non-starter</b>.",
+    "ko": "급여 삭감은 애초에 불가능해요."
+   }
+  ],
+  "note": "논의할 가치도 없다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I want to be mindful of time",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "시간을 고려해야 할 것 같아요",
+  "meaning_en": "I'm aware we have limited time.",
+  "examples": [
+   {
+    "en": "<b>I want to be mindful of time</b>, so let's move on.",
+    "ko": "시간 관계상 다음으로 넘어갈게요."
+   }
+  ],
+  "note": "회의 진행자가 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's not reinvent the process",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "절차를 새로 만들 필요는 없죠",
+  "meaning_en": "Let's use what already works.",
+  "examples": [
+   {
+    "en": "We already have a template. <b>Let's not reinvent the process</b>.",
+    "ko": "이미 템플릿이 있으니 절차를 새로 만들 필요 없어요."
+   }
+  ],
+  "note": "reinvent the wheel의 변형이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll take the lead on this",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이건 제가 주도할게요",
+  "meaning_en": "I'll be in charge of this.",
+  "examples": [
+   {
+    "en": "<b>I'll take the lead on this</b> and update everyone Friday.",
+    "ko": "이건 제가 맡아서 금요일에 공유할게요."
+   }
+  ],
+  "note": "take the lead = 주도하다."
+ },
+ {
+  "level": "advanced",
+  "expression": "We're spread too thin",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "인력이 너무 분산돼 있어요",
+  "meaning_en": "We have too many tasks for our people.",
+  "examples": [
+   {
+    "en": "<b>We're spread too thin</b> to take on another project.",
+    "ko": "인력이 너무 분산돼서 프로젝트를 더 맡을 수 없어요."
+   }
+  ],
+  "note": "spread yourself too thin의 응용이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "That's a big ask",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그건 무리한 부탁이에요",
+  "meaning_en": "That's a difficult request.",
+  "examples": [
+   {
+    "en": "Finishing by tomorrow is <b>a big ask</b>.",
+    "ko": "내일까지 끝내는 건 무리한 요구예요."
+   }
+  ],
+  "note": "ask를 명사로 쓰는 비즈니스 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll get the ball rolling on that",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그거 착수할게요",
+  "meaning_en": "I'll start working on it.",
+  "examples": [
+   {
+    "en": "<b>I'll get the ball rolling on</b> the hiring process.",
+    "ko": "채용 절차 착수할게요."
+   }
+  ],
+  "note": "get the ball rolling(일을 시작하다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's keep this between us for now",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "당분간은 우리끼리만 알죠",
+  "meaning_en": "Don't share this information yet.",
+  "examples": [
+   {
+    "en": "The merger isn't public. <b>Let's keep this between us for now</b>.",
+    "ko": "합병은 아직 비공개예요. 당분간 우리끼리만 알아요."
+   }
+  ],
+  "note": "기밀을 당부할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll circle up with the team",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "팀이랑 얘기해 볼게요",
+  "meaning_en": "I'll gather the team to discuss.",
+  "examples": [
+   {
+    "en": "<b>I'll circle up with the team</b> and get back to you.",
+    "ko": "팀이랑 얘기해 보고 다시 연락드릴게요."
+   }
+  ],
+  "note": "circle up = 모여서 논의하다."
+ },
+ {
+  "level": "advanced",
+  "expression": "That's a fair ask",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "합당한 요청이네요",
+  "meaning_en": "That's a reasonable request.",
+  "examples": [
+   {
+    "en": "More training? <b>That's a fair ask</b>.",
+    "ko": "교육을 더 원한다고요? 합당한 요청이네요."
+   }
+  ],
+  "note": "big ask의 반대 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's revisit this next quarter",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "다음 분기에 다시 검토하죠",
+  "meaning_en": "Let's discuss this again in three months.",
+  "examples": [
+   {
+    "en": "No budget now. <b>Let's revisit this next quarter</b>.",
+    "ko": "지금은 예산이 없어요. 다음 분기에 다시 보죠."
+   }
+  ],
+  "note": "정중한 보류 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I need to push back on that timeline",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그 일정은 좀 어렵습니다",
+  "meaning_en": "I need to disagree with that schedule.",
+  "examples": [
+   {
+    "en": "<b>I need to push back on that timeline</b>. It's too tight.",
+    "ko": "그 일정은 좀 어려워요. 너무 빠듯해요."
+   }
+  ],
+  "note": "push back = 이의를 제기하다."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's above board",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "공명정대해요, 문제없어요",
+  "meaning_en": "It's honest and legal.",
+  "examples": [
+   {
+    "en": "Don't worry, the deal is completely <b>above board</b>.",
+    "ko": "걱정 마세요, 그 거래는 완전히 투명해요."
+   }
+  ],
+  "note": "카드 게임에서 손을 테이블 위에 둔다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We dropped the ball as a team",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "팀 전체가 실수했어요",
+  "meaning_en": "We all failed to do what we should.",
+  "examples": [
+   {
+    "en": "<b>We dropped the ball as a team</b>, and we'll fix it.",
+    "ko": "팀 전체가 놓쳤어요. 바로잡겠습니다."
+   }
+  ],
+  "note": "책임을 공유하는 사과예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's get everyone on the same page",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "모두 같은 이해를 갖게 하죠",
+  "meaning_en": "Let's make sure everyone understands the same thing.",
+  "examples": [
+   {
+    "en": "Send a summary to <b>get everyone on the same page</b>.",
+    "ko": "모두 같은 이해를 갖도록 요약본을 보내요."
+   }
+  ],
+  "note": "정보 공유를 강조해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll be your point of contact",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "제가 담당 창구예요",
+  "meaning_en": "I'll be the person you communicate with.",
+  "examples": [
+   {
+    "en": "For any questions, <b>I'll be your point of contact</b>.",
+    "ko": "궁금한 점은 저한테 연락 주세요."
+   }
+  ],
+  "note": "POC로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Please advise",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "조언 부탁드립니다, 어떻게 할지 알려 주세요",
+  "meaning_en": "Please tell me what to do.",
+  "examples": [
+   {
+    "en": "The vendor raised prices. <b>Please advise</b>.",
+    "ko": "업체가 가격을 올렸어요. 어떻게 할지 알려 주세요."
+   }
+  ],
+  "note": "격식 있는 이메일 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Kindly note",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "참고 부탁드립니다",
+  "meaning_en": "Please be aware.",
+  "examples": [
+   {
+    "en": "<b>Kindly note</b> that the office is closed Monday.",
+    "ko": "월요일에 사무실 휴무인 점 참고 부탁드려요."
+   }
+  ],
+  "note": "다소 딱딱한 격식 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'm cc'ing my colleague",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "제 동료를 참조로 넣었어요",
+  "meaning_en": "I'm adding my colleague to this email.",
+  "examples": [
+   {
+    "en": "<b>I'm cc'ing my colleague</b>, who handles billing.",
+    "ko": "결제 담당 동료를 참조로 넣었어요."
+   }
+  ],
+  "note": "cc = carbon copy."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's timebox this",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "시간을 정해 두고 하죠",
+  "meaning_en": "Let's set a fixed time limit for this.",
+  "examples": [
+   {
+    "en": "<b>Let's timebox this</b> to 15 minutes.",
+    "ko": "이건 15분으로 시간을 정해 두고 하죠."
+   }
+  ],
+  "note": "애자일 업무 방식에서 온 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's keep it high-level",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "큰 틀에서만 얘기하죠",
+  "meaning_en": "Let's not go into details.",
+  "examples": [
+   {
+    "en": "For the board, <b>let's keep it high-level</b>.",
+    "ko": "이사회에선 큰 틀만 얘기해요."
+   }
+  ],
+  "note": "반대는 get into the weeds(세부로 파고들다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "I don't want to get into the weeds",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "세부 사항까지 들어가고 싶지 않아요",
+  "meaning_en": "I don't want to discuss small details.",
+  "examples": [
+   {
+    "en": "<b>I don't want to get into the weeds</b>, but the numbers are off.",
+    "ko": "세부까지 들어가진 않겠지만 숫자가 안 맞아요."
+   }
+  ],
+  "note": "in the weeds = 자잘한 일에 파묻힌."
+ },
+ {
+  "level": "advanced",
+  "expression": "That's a heavy lift",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그건 손이 많이 가는 일이에요",
+  "meaning_en": "That requires a lot of effort.",
+  "examples": [
+   {
+    "en": "Migrating all the data is a <b>heavy lift</b>.",
+    "ko": "데이터 전부 옮기는 건 손이 많이 가요."
+   }
+  ],
+  "note": "반대는 light lift."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "Let's take a step back",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "한발 물러서서 보죠",
+  "meaning_en": "Let's look at the bigger picture.",
+  "examples": [
+   {
+    "en": "We're stuck on details. <b>Let's take a step back</b>.",
+    "ko": "세부 사항에 갇혀 있네요. 한발 물러서서 보죠."
+   }
+  ],
+  "note": "회의가 막힐 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'd like to flag something",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "짚고 넘어갈 게 있어요",
+  "meaning_en": "I want to point out a potential issue.",
+  "examples": [
+   {
+    "en": "Before we move on, <b>I'd like to flag something</b> about the budget.",
+    "ko": "넘어가기 전에 예산 관련해서 짚을 게 있어요."
+   }
+  ],
+  "note": "flag = 문제를 표시하다."
+ },
+ {
+  "level": "advanced",
+  "expression": "To piggyback on that",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그 말에 덧붙이자면",
+  "meaning_en": "To add to what someone just said.",
+  "examples": [
+   {
+    "en": "<b>To piggyback on that</b>, we should also test on mobile.",
+    "ko": "덧붙이자면 모바일에서도 테스트해야 해요."
+   }
+  ],
+  "note": "회의에서 앞 발언에 보탤 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's not boil the ocean",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "너무 판을 키우지 말죠",
+  "meaning_en": "Let's not try to do too much at once.",
+  "examples": [
+   {
+    "en": "<b>Let's not boil the ocean</b>. Focus on one market first.",
+    "ko": "판을 너무 키우지 말고 한 시장부터 집중하죠."
+   }
+  ],
+  "note": "불가능한 큰일을 벌이지 말자는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "move the needle",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "유의미한 변화를 만들다",
+  "meaning_en": "To make a noticeable difference.",
+  "examples": [
+   {
+    "en": "Will this campaign actually <b>move the needle</b> on sales?",
+    "ko": "이 캠페인이 실제로 매출에 변화를 줄까요?"
+   }
+  ],
+  "note": "계기판 바늘이 움직인다는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's double-click on that",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그거 좀 더 파고들어 보죠",
+  "meaning_en": "Let's look at that in more detail.",
+  "examples": [
+   {
+    "en": "Interesting point. <b>Let's double-click on that</b>.",
+    "ko": "흥미로운 지적이네요. 그거 좀 더 파 보죠."
+   }
+  ],
+  "note": "IT 업계 유행어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "single source of truth",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "단일 기준 자료",
+  "meaning_en": "One trusted place for official information.",
+  "examples": [
+   {
+    "en": "This spreadsheet is our <b>single source of truth</b>.",
+    "ko": "이 스프레드시트가 우리의 유일한 기준 자료예요."
+   }
+  ],
+  "note": "SSOT로 줄이기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's park that",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그건 일단 보류하죠",
+  "meaning_en": "Let's set that topic aside for now.",
+  "examples": [
+   {
+    "en": "Good idea, but <b>let's park that</b> for next week.",
+    "ko": "좋은 아이디어지만 다음 주로 보류하죠."
+   }
+  ],
+  "note": "parking lot(보류 안건 목록)도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "run it up the flagpole",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(아이디어를) 반응 보려고 내놓다",
+  "meaning_en": "To present an idea to see the reaction.",
+  "examples": [
+   {
+    "en": "Let's <b>run it up the flagpole</b> and see who salutes.",
+    "ko": "아이디어를 일단 내놓고 반응을 보죠."
+   }
+  ],
+  "note": "다소 예스러운 비즈니스 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "table stakes",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "기본 요건",
+  "meaning_en": "The minimum needed to compete.",
+  "examples": [
+   {
+    "en": "Fast shipping is <b>table stakes</b> these days.",
+    "ko": "요즘 빠른 배송은 기본이에요."
+   }
+  ],
+  "note": "포커 최소 판돈에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "value add",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "부가 가치",
+  "meaning_en": "An extra benefit.",
+  "examples": [
+   {
+    "en": "What's the <b>value add</b> for the customer?",
+    "ko": "고객에게 주는 부가 가치가 뭐예요?"
+   }
+  ],
+  "note": "value-added service(부가 서비스)."
+ },
+ {
+  "level": "advanced",
+  "expression": "deep dive",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "심층 분석",
+  "meaning_en": "A detailed examination.",
+  "examples": [
+   {
+    "en": "Let's do a <b>deep dive</b> into the user data.",
+    "ko": "사용자 데이터를 심층 분석해 봐요."
+   }
+  ],
+  "note": "동사로 deep-dive into도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pain point",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "고객이 겪는 불편",
+  "meaning_en": "A specific problem customers have.",
+  "examples": [
+   {
+    "en": "Long wait times are a major <b>pain point</b>.",
+    "ko": "긴 대기 시간이 주요 불편 사항이에요."
+   }
+  ],
+  "note": "마케팅·제품 기획에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "north star",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "궁극적 목표, 길잡이",
+  "meaning_en": "The main guiding goal.",
+  "examples": [
+   {
+    "en": "Customer happiness is our <b>north star</b>.",
+    "ko": "고객 만족이 우리의 궁극적 목표예요."
+   }
+  ],
+  "note": "north star metric(핵심 지표)."
+ },
+ {
+  "level": "advanced",
+  "expression": "best practice",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "모범 사례",
+  "meaning_en": "The most effective method.",
+  "examples": [
+   {
+    "en": "It's <b>best practice</b> to back up your files daily.",
+    "ko": "매일 파일을 백업하는 게 모범 관행이에요."
+   }
+  ],
+  "note": "복수 best practices로도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "learnings",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "배운 점, 교훈",
+  "meaning_en": "Lessons learned from experience.",
+  "examples": [
+   {
+    "en": "What were the key <b>learnings</b> from the launch?",
+    "ko": "출시에서 얻은 주요 교훈은 뭐였어요?"
+   }
+  ],
+  "note": "원래 비표준이지만 비즈니스에서 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "headwinds",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "역풍, 악재",
+  "meaning_en": "Factors that slow progress.",
+  "examples": [
+   {
+    "en": "The company faces economic <b>headwinds</b>.",
+    "ko": "회사가 경제적 역풍을 맞고 있어요."
+   }
+  ],
+  "note": "반대는 tailwinds(순풍, 호재)."
+ },
+ {
+  "level": "advanced",
+  "expression": "runway (자금 여력)",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(자금이 버틸 수 있는) 기간",
+  "meaning_en": "How long a company can operate before money runs out.",
+  "examples": [
+   {
+    "en": "We have about 18 months of <b>runway</b>.",
+    "ko": "자금으로 약 18개월 버틸 수 있어요."
+   }
+  ],
+  "note": "스타트업 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "burn rate",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "현금 소진 속도",
+  "meaning_en": "How fast a company spends its money.",
+  "examples": [
+   {
+    "en": "Our <b>burn rate</b> is too high.",
+    "ko": "현금 소진 속도가 너무 빨라요."
+   }
+  ],
+  "note": "runway와 함께 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bottleneck",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "병목, 지연 원인",
+  "meaning_en": "A point where work slows down.",
+  "examples": [
+   {
+    "en": "Approval from legal is our biggest <b>bottleneck</b>.",
+    "ko": "법무팀 승인이 가장 큰 병목이에요."
+   }
+  ],
+  "note": "병 목처럼 좁아지는 곳이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "escalate",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(상급자에게) 보고하다, 올리다",
+  "meaning_en": "To pass a problem to someone with more authority.",
+  "examples": [
+   {
+    "en": "If it's not fixed by noon, <b>escalate</b> it to IT.",
+    "ko": "정오까지 안 고쳐지면 IT에 올리세요."
+   }
+  ],
+  "note": "'악화되다'라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sunset",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(제품·서비스를) 단계적으로 종료하다",
+  "meaning_en": "To phase out a product.",
+  "examples": [
+   {
+    "en": "We're <b>sunsetting</b> the old app next month.",
+    "ko": "다음 달에 구 앱을 종료해요."
+   }
+  ],
+  "note": "IT 업계에서 동사로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "onboarding",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "신규 입사자 적응 과정",
+  "meaning_en": "Helping new employees settle in.",
+  "examples": [
+   {
+    "en": "<b>Onboarding</b> takes about two weeks.",
+    "ko": "신규 입사자 교육은 2주 정도 걸려요."
+   }
+  ],
+  "note": "반대는 offboarding(퇴사 처리)."
+ },
+ {
+  "level": "advanced",
+  "expression": "headcount",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "인원수, 정원",
+  "meaning_en": "The number of employees.",
+  "examples": [
+   {
+    "en": "We don't have the <b>headcount</b> to hire more.",
+    "ko": "추가 채용할 정원이 없어요."
+   }
+  ],
+  "note": "headcount freeze(채용 동결)."
+ },
+ {
+  "level": "advanced",
+  "expression": "manage expectations",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "기대치를 조율하다",
+  "meaning_en": "To make sure people don't expect too much.",
+  "examples": [
+   {
+    "en": "Let's <b>manage expectations</b> with the client.",
+    "ko": "고객의 기대치를 조율해 둡시다."
+   }
+  ],
+  "note": "미리 현실적인 기대를 심어 주는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hard stop",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(다음 일정 때문에) 반드시 끝내야 하는 시간",
+  "meaning_en": "A time you must end a meeting.",
+  "examples": [
+   {
+    "en": "I have a <b>hard stop</b> at 3.",
+    "ko": "저는 3시에 꼭 나가야 해요."
+   }
+  ],
+  "note": "회의 시작할 때 미리 알려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's put this to bed",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이건 마무리 짓죠",
+  "meaning_en": "Let's finish and settle this.",
+  "examples": [
+   {
+    "en": "We've debated enough. <b>Let's put this to bed</b>.",
+    "ko": "충분히 논의했어요. 이제 매듭짓죠."
+   }
+  ],
+  "note": "결론을 내자는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in my wheelhouse",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "내 전문 분야인",
+  "meaning_en": "Within your area of expertise.",
+  "examples": [
+   {
+    "en": "Data analysis is right <b>in my wheelhouse</b>.",
+    "ko": "데이터 분석은 제 전문이에요."
+   }
+  ],
+  "note": "not in my wheelhouse(내 분야가 아니야)."
+ },
+ {
+  "level": "advanced",
+  "expression": "get your ducks in a row",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "준비를 착착 해 두다",
+  "meaning_en": "To organize everything well.",
+  "examples": [
+   {
+    "en": "<b>Get your ducks in a row</b> before the audit.",
+    "ko": "감사 전에 준비를 착착 해 둬요."
+   }
+  ],
+  "note": "오리들이 줄 서 있는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "boots on the ground",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "현장 인력",
+  "meaning_en": "People working directly in a location.",
+  "examples": [
+   {
+    "en": "We need more <b>boots on the ground</b> in Asia.",
+    "ko": "아시아에 현장 인력이 더 필요해요."
+   }
+  ],
+  "note": "원래 군사 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "back-of-the-envelope",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "대략적인 (계산)",
+  "meaning_en": "Rough and quick.",
+  "examples": [
+   {
+    "en": "A <b>back-of-the-envelope</b> calculation says it'll cost $10K.",
+    "ko": "대충 계산해 보면 만 달러쯤 들 거예요."
+   }
+  ],
+  "note": "봉투 뒷면에 끄적인 계산이라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "core competency",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "핵심 역량",
+  "meaning_en": "What a company does best.",
+  "examples": [
+   {
+    "en": "Customer service is our <b>core competency</b>.",
+    "ko": "고객 서비스가 우리의 핵심 역량이에요."
+   }
+  ],
+  "note": "경영 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "make a business case",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "사업적 타당성을 입증하다",
+  "meaning_en": "To show why something is worth investing in.",
+  "examples": [
+   {
+    "en": "You'll need to <b>make a business case</b> for the new tool.",
+    "ko": "새 도구 도입의 타당성을 입증해야 해요."
+   }
+  ],
+  "note": "예산 요청 시 필요해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ROI",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "투자 대비 수익",
+  "meaning_en": "Return on investment.",
+  "examples": [
+   {
+    "en": "What's the <b>ROI</b> on this campaign?",
+    "ko": "이 캠페인의 투자 대비 수익은 어때요?"
+   }
+  ],
+  "note": "'알오아이'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "KPI",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "핵심 성과 지표",
+  "meaning_en": "Key performance indicator.",
+  "examples": [
+   {
+    "en": "Our main <b>KPI</b> is monthly active users.",
+    "ko": "우리 주요 성과 지표는 월간 활성 사용자예요."
+   }
+  ],
+  "note": "복수 KPIs."
+ },
+ {
+  "level": "advanced",
+  "expression": "run point on something",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "~을 주도하다, 책임지다",
+  "meaning_en": "To lead a project or task.",
+  "examples": [
+   {
+    "en": "Can you <b>run point on</b> the client presentation?",
+    "ko": "고객 발표를 맡아 주실래요?"
+   }
+  ],
+  "note": "군사 용어(선두를 맡다)에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "socialize an idea",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(아이디어를) 미리 공유해 공감을 얻다",
+  "meaning_en": "To share an idea informally to build support.",
+  "examples": [
+   {
+    "en": "Let's <b>socialize the idea</b> with the team before the meeting.",
+    "ko": "회의 전에 팀원들과 아이디어를 미리 공유하죠."
+   }
+  ],
+  "note": "정식 제안 전에 분위기를 띄우는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blue-sky thinking",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "제약 없는 자유로운 발상",
+  "meaning_en": "Creative ideas without limits.",
+  "examples": [
+   {
+    "en": "This session is for <b>blue-sky thinking</b>.",
+    "ko": "이번 세션은 제약 없이 아이디어를 내는 자리예요."
+   }
+  ],
+  "note": "브레인스토밍에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "value proposition",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "가치 제안",
+  "meaning_en": "Why customers should choose you.",
+  "examples": [
+   {
+    "en": "What's our <b>value proposition</b>?",
+    "ko": "우리 제품의 가치 제안이 뭐죠?"
+   }
+  ],
+  "note": "마케팅 핵심 개념이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "close the loop",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "마무리 연락을 하다",
+  "meaning_en": "To follow up and confirm completion.",
+  "examples": [
+   {
+    "en": "Can you <b>close the loop</b> with the vendor?",
+    "ko": "공급업체와 마무리 연락 해 줄래요?"
+   }
+  ],
+  "note": "일을 깔끔히 끝맺는다는 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "touch points",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(고객과의) 접점",
+  "meaning_en": "Points of contact with customers.",
+  "examples": [
+   {
+    "en": "We need to improve every customer <b>touch point</b>.",
+    "ko": "모든 고객 접점을 개선해야 해요."
+   }
+  ],
+  "note": "마케팅 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "granular",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "세부적인",
+  "meaning_en": "Very detailed.",
+  "examples": [
+   {
+    "en": "Let's get more <b>granular</b> with the data.",
+    "ko": "데이터를 좀 더 세부적으로 봐요."
+   }
+  ],
+  "note": "알갱이(granule)에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "actionable",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "실행 가능한",
+  "meaning_en": "Able to be acted on.",
+  "examples": [
+   {
+    "en": "We need <b>actionable</b> insights, not just charts.",
+    "ko": "차트만 말고 실행 가능한 인사이트가 필요해요."
+   }
+  ],
+  "note": "actionable feedback(실천 가능한 피드백)."
+ },
+ {
+  "level": "advanced",
+  "expression": "scalable",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "확장 가능한",
+  "meaning_en": "Able to grow easily.",
+  "examples": [
+   {
+    "en": "Is this business model <b>scalable</b>?",
+    "ko": "이 사업 모델이 확장 가능한가요?"
+   }
+  ],
+  "note": "스타트업에서 아주 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cross-functional",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "여러 부서가 협업하는",
+  "meaning_en": "Involving different departments.",
+  "examples": [
+   {
+    "en": "It's a <b>cross-functional</b> team of designers and engineers.",
+    "ko": "디자이너와 엔지니어가 함께하는 협업 팀이에요."
+   }
+  ],
+  "note": "cross-functional collaboration."
+ },
+ {
+  "level": "advanced",
+  "expression": "work in silos",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "부서 간 단절된 채 일하다",
+  "meaning_en": "To work separately without sharing information.",
+  "examples": [
+   {
+    "en": "Our teams <b>work in silos</b>, and it slows us down.",
+    "ko": "팀들이 따로 놀아서 속도가 느려요."
+   }
+  ],
+  "note": "곡물 저장고(silo)에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "upskill",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "직무 역량을 높이다",
+  "meaning_en": "To learn new skills for work.",
+  "examples": [
+   {
+    "en": "We're <b>upskilling</b> staff in data analysis.",
+    "ko": "직원들의 데이터 분석 역량을 높이고 있어요."
+   }
+  ],
+  "note": "reskill(재교육)과 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "golden handshake",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "(퇴직 시) 두둑한 퇴직금",
+  "meaning_en": "A large payment when leaving a company.",
+  "examples": [
+   {
+    "en": "The CEO left with a <b>golden handshake</b>.",
+    "ko": "CEO는 두둑한 퇴직금을 받고 떠났어요."
+   }
+  ],
+  "note": "golden parachute와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "severance package",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "퇴직 위로금",
+  "meaning_en": "Pay given to employees who are laid off.",
+  "examples": [
+   {
+    "en": "They offered a generous <b>severance package</b>.",
+    "ko": "그들은 넉넉한 퇴직 위로금을 제시했어요."
+   }
+  ],
+  "note": "정리 해고 시 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "due diligence",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "실사, 사전 조사",
+  "meaning_en": "Careful research before a deal.",
+  "examples": [
+   {
+    "en": "We need to do our <b>due diligence</b> before investing.",
+    "ko": "투자 전에 꼼꼼히 실사해야 해요."
+   }
+  ],
+  "note": "인수합병·투자 용어예요."
+ }
+]

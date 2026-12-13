@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "peripheral",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "주변적인, 부수적인",
+  "meaning_en": "On the edge; not central.",
+  "examples": [
+   {
+    "en": "That's a <b>peripheral</b> issue.",
+    "ko": "그건 부수적인 문제야."
+   }
+  ],
+  "note": "명사로 주변 기기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "permeate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "스며들다, 퍼지다",
+  "meaning_en": "To spread throughout.",
+  "examples": [
+   {
+    "en": "The smell of coffee <b>permeated</b> the office.",
+    "ko": "커피 향이 사무실에 퍼졌다."
+   }
+  ],
+  "note": "pervade와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perpetrate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "(범죄를) 저지르다",
+  "meaning_en": "To commit a crime.",
+  "examples": [
+   {
+    "en": "The attack was <b>perpetrated</b> by a small group.",
+    "ko": "그 공격은 소규모 집단이 저질렀다."
+   }
+  ],
+  "note": "perpetrator는 가해자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "persevere",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "끈기 있게 계속하다",
+  "meaning_en": "To keep going despite difficulty.",
+  "examples": [
+   {
+    "en": "If you <b>persevere</b>, you'll succeed.",
+    "ko": "끈기 있게 하면 성공할 거야."
+   }
+  ],
+  "note": "perseverance는 인내예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "persona",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "페르소나, 이미지",
+  "meaning_en": "The image one presents to others.",
+  "examples": [
+   {
+    "en": "His on-screen <b>persona</b> is nothing like the real him.",
+    "ko": "화면 속 그의 이미지는 실제와 전혀 다르다."
+   }
+  ],
+  "note": "라틴어로 가면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pertinacious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "집요한",
+  "meaning_en": "Holding firmly to a purpose.",
+  "examples": [
+   {
+    "en": "The <b>pertinacious</b> reporter kept calling.",
+    "ko": "집요한 기자가 계속 전화했다."
+   }
+  ],
+  "note": "tenacious와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peruse",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "정독하다, 훑어보다",
+  "meaning_en": "To read carefully (often used to mean skim).",
+  "examples": [
+   {
+    "en": "She <b>perused</b> the menu.",
+    "ko": "그녀는 메뉴를 꼼꼼히 봤다."
+   }
+  ],
+  "note": "원래 정독이지만 훑어보다로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perverse",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비뚤어진, 심술궂은",
+  "meaning_en": "Deliberately unreasonable.",
+  "examples": [
+   {
+    "en": "He takes <b>perverse</b> pleasure in annoying people.",
+    "ko": "그는 사람들을 짜증 나게 하며 묘한 쾌감을 느낀다."
+   }
+  ],
+  "note": "pervert(변태)와 구분하세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "phenomenal",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "경이적인",
+  "meaning_en": "Extraordinary.",
+  "examples": [
+   {
+    "en": "Her performance was <b>phenomenal</b>.",
+    "ko": "그녀의 공연은 경이로웠다."
+   }
+  ],
+  "note": "phenomenon은 현상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "philistine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "교양 없는 사람",
+  "meaning_en": "Someone hostile to art and culture.",
+  "examples": [
+   {
+    "en": "Only a <b>philistine</b> would call that boring.",
+    "ko": "교양 없는 사람이나 저걸 지루하다고 할 거야."
+   }
+  ],
+  "note": "성경의 블레셋인에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "placid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "차분한, 잔잔한",
+  "meaning_en": "Calm and peaceful.",
+  "examples": [
+   {
+    "en": "The lake was <b>placid</b> at dawn.",
+    "ko": "새벽 호수는 잔잔했다."
+   }
+  ],
+  "note": "사람 성격에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plagiarize",
+  "type": "단어 · 동사",
+  "context": "학교",
+  "meaning_ko": "표절하다",
+  "meaning_en": "To copy someone's work as your own.",
+  "examples": [
+   {
+    "en": "He was expelled for <b>plagiarizing</b> an essay.",
+    "ko": "그는 에세이 표절로 퇴학당했다."
+   }
+  ],
+  "note": "plagiarism은 표절이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plaintive",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "구슬픈",
+  "meaning_en": "Sounding sad.",
+  "examples": [
+   {
+    "en": "We heard the <b>plaintive</b> cry of a cat.",
+    "ko": "고양이의 구슬픈 울음소리가 들렸다."
+   }
+  ],
+  "note": "plaintiff(원고)와 어원이 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plight",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "곤경",
+  "meaning_en": "A difficult situation.",
+  "examples": [
+   {
+    "en": "The film shows the <b>plight</b> of refugees.",
+    "ko": "그 영화는 난민들의 곤경을 보여 준다."
+   }
+  ],
+  "note": "뉴스에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plunder",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "약탈하다",
+  "meaning_en": "To steal goods by force.",
+  "examples": [
+   {
+    "en": "Invaders <b>plundered</b> the city.",
+    "ko": "침략자들이 도시를 약탈했다."
+   }
+  ],
+  "note": "loot와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "poised",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "침착한, ~할 태세인",
+  "meaning_en": "Calm; ready to act.",
+  "examples": [
+   {
+    "en": "The company is <b>poised</b> for growth.",
+    "ko": "그 회사는 성장할 태세다."
+   }
+  ],
+  "note": "poise는 침착함이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "polarize",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "양극화시키다",
+  "meaning_en": "To divide into opposing groups.",
+  "examples": [
+   {
+    "en": "The issue has <b>polarized</b> the country.",
+    "ko": "그 사안은 나라를 양극화시켰다."
+   }
+  ],
+  "note": "polarization은 양극화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "portent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "징조",
+  "meaning_en": "A sign of what's to come.",
+  "examples": [
+   {
+    "en": "Dark clouds are a <b>portent</b> of storms.",
+    "ko": "먹구름은 폭풍의 징조다."
+   }
+  ],
+  "note": "portentous는 불길한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "posterity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "후세",
+  "meaning_en": "Future generations.",
+  "examples": [
+   {
+    "en": "Save these photos for <b>posterity</b>.",
+    "ko": "이 사진들은 후세를 위해 남겨 둬."
+   }
+  ],
+  "note": "for posterity로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "postulate",
+  "type": "단어 · 동사",
+  "context": "학교",
+  "meaning_ko": "가정하다",
+  "meaning_en": "To suggest as a basis for reasoning.",
+  "examples": [
+   {
+    "en": "Scientists <b>postulate</b> that life began in water.",
+    "ko": "과학자들은 생명이 물에서 시작됐다고 가정한다."
+   }
+  ],
+  "note": "명사로 공준이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "potent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "강력한",
+  "meaning_en": "Very strong.",
+  "examples": [
+   {
+    "en": "This coffee is <b>potent</b>.",
+    "ko": "이 커피 진짜 독해."
+   }
+  ],
+  "note": "potency는 효능이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "preamble",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "서문, 서두",
+  "meaning_en": "An introduction.",
+  "examples": [
+   {
+    "en": "Skip the <b>preamble</b> and get to the point.",
+    "ko": "서론은 건너뛰고 본론으로 들어가."
+   }
+  ],
+  "note": "헌법 전문도 preamble이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "precipitate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "촉발하다",
+  "meaning_en": "To cause suddenly.",
+  "examples": [
+   {
+    "en": "The scandal <b>precipitated</b> his resignation.",
+    "ko": "그 스캔들이 그의 사임을 촉발했다."
+   }
+  ],
+  "note": "precipitation은 강수량이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "preclude",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "배제하다, 불가능하게 하다",
+  "meaning_en": "To prevent from happening.",
+  "examples": [
+   {
+    "en": "His injury <b>precludes</b> him from playing.",
+    "ko": "부상 때문에 그는 경기에 나갈 수 없다."
+   }
+  ],
+  "note": "rule out과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "precursor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전신, 선구자",
+  "meaning_en": "Something that comes before.",
+  "examples": [
+   {
+    "en": "The telegraph was a <b>precursor</b> of the internet.",
+    "ko": "전신은 인터넷의 전신이었다."
+   }
+  ],
+  "note": "forerunner와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "predatory",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "약탈적인",
+  "meaning_en": "Exploiting others.",
+  "examples": [
+   {
+    "en": "They target students with <b>predatory</b> loans.",
+    "ko": "그들은 약탈적 대출로 학생들을 노린다."
+   }
+  ],
+  "note": "predator는 포식자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "predicament",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "곤경",
+  "meaning_en": "A difficult situation.",
+  "examples": [
+   {
+    "en": "I'm in a bit of a <b>predicament</b>.",
+    "ko": "좀 곤란한 상황이야."
+   }
+  ],
+  "note": "plight와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "preempt",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "선수를 치다",
+  "meaning_en": "To act first to prevent something.",
+  "examples": [
+   {
+    "en": "She <b>preempted</b> his question with an answer.",
+    "ko": "그녀는 그가 묻기도 전에 답했다."
+   }
+  ],
+  "note": "preemptive는 선제적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "premonition",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "예감",
+  "meaning_en": "A feeling something will happen.",
+  "examples": [
+   {
+    "en": "I had a <b>premonition</b> something was wrong.",
+    "ko": "뭔가 잘못됐다는 예감이 들었다."
+   }
+  ],
+  "note": "hunch와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "preponderance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우세, 다수",
+  "meaning_en": "A larger number or amount.",
+  "examples": [
+   {
+    "en": "A <b>preponderance</b> of evidence points to him.",
+    "ko": "대다수 증거가 그를 가리킨다."
+   }
+  ],
+  "note": "법정 용어로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pretext",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "구실",
+  "meaning_en": "A false reason.",
+  "examples": [
+   {
+    "en": "He called on the <b>pretext</b> of returning a book.",
+    "ko": "그는 책을 돌려준다는 구실로 전화했다."
+   }
+  ],
+  "note": "on the pretext of로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prevaricate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "얼버무리다",
+  "meaning_en": "To avoid telling the truth directly.",
+  "examples": [
+   {
+    "en": "Stop <b>prevaricating</b> and answer me.",
+    "ko": "얼버무리지 말고 대답해."
+   }
+  ],
+  "note": "equivocate와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "primeval",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "태고의",
+  "meaning_en": "From the earliest time.",
+  "examples": [
+   {
+    "en": "They hiked through <b>primeval</b> forest.",
+    "ko": "그들은 원시림을 하이킹했다."
+   }
+  ],
+  "note": "primordial과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "proclivity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "성향",
+  "meaning_en": "A natural tendency.",
+  "examples": [
+   {
+    "en": "He has a <b>proclivity</b> for exaggeration.",
+    "ko": "그는 과장하는 성향이 있다."
+   }
+  ],
+  "note": "propensity와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "procure",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "조달하다",
+  "meaning_en": "To obtain with care.",
+  "examples": [
+   {
+    "en": "We need to <b>procure</b> more supplies.",
+    "ko": "물품을 더 조달해야 한다."
+   }
+  ],
+  "note": "procurement는 조달이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profane",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "불경한, 상스러운",
+  "meaning_en": "Disrespectful of sacred things; vulgar.",
+  "examples": [
+   {
+    "en": "He used <b>profane</b> language.",
+    "ko": "그는 상스러운 말을 썼다."
+   }
+  ],
+  "note": "profanity는 욕설이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profligate",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "낭비가 심한",
+  "meaning_en": "Wastefully extravagant.",
+  "examples": [
+   {
+    "en": "The government's <b>profligate</b> spending angered voters.",
+    "ko": "정부의 방만한 지출이 유권자를 화나게 했다."
+   }
+  ],
+  "note": "prodigal과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profuse",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아낌없는, 다량의",
+  "meaning_en": "Plentiful.",
+  "examples": [
+   {
+    "en": "He offered <b>profuse</b> apologies.",
+    "ko": "그는 연신 사과했다."
+   }
+  ],
+  "note": "profusely는 부사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "proliferate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "급증하다",
+  "meaning_en": "To increase rapidly.",
+  "examples": [
+   {
+    "en": "Coffee shops have <b>proliferated</b> downtown.",
+    "ko": "시내에 카페가 급증했다."
+   }
+  ],
+  "note": "proliferation은 확산이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "promulgate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "공포하다, 널리 알리다",
+  "meaning_en": "To make known officially.",
+  "examples": [
+   {
+    "en": "The new rules were <b>promulgated</b> last week.",
+    "ko": "새 규칙이 지난주 공포됐다."
+   }
+  ],
+  "note": "법령 공포에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "propagate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "번식시키다, 퍼뜨리다",
+  "meaning_en": "To spread or reproduce.",
+  "examples": [
+   {
+    "en": "Social media <b>propagates</b> rumors quickly.",
+    "ko": "소셜 미디어는 소문을 빠르게 퍼뜨린다."
+   }
+  ],
+  "note": "propaganda와 어원이 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "propriety",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "예의범절",
+  "meaning_en": "Correct behavior.",
+  "examples": [
+   {
+    "en": "She always observes <b>propriety</b>.",
+    "ko": "그녀는 늘 예의범절을 지킨다."
+   }
+  ],
+  "note": "property와 혼동 주의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prosecute",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "기소하다",
+  "meaning_en": "To bring legal action against.",
+  "examples": [
+   {
+    "en": "Trespassers will be <b>prosecuted</b>.",
+    "ko": "무단 침입자는 기소됩니다."
+   }
+  ],
+  "note": "prosecutor는 검사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "protract",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "연장하다",
+  "meaning_en": "To prolong.",
+  "examples": [
+   {
+    "en": "The negotiations were <b>protracted</b>.",
+    "ko": "협상이 길어졌다."
+   }
+  ],
+  "note": "protracted는 장기화된이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "provincial",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "지방의, 편협한",
+  "meaning_en": "Of the provinces; narrow-minded.",
+  "examples": [
+   {
+    "en": "His views are a bit <b>provincial</b>.",
+    "ko": "그의 견해는 좀 편협하다."
+   }
+  ],
+  "note": "부정적 뉘앙스가 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "provisional",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "임시의",
+  "meaning_en": "Temporary.",
+  "examples": [
+   {
+    "en": "This is a <b>provisional</b> schedule.",
+    "ko": "이건 임시 일정이다."
+   }
+  ],
+  "note": "provisional license는 임시 면허예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prudence",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "신중함",
+  "meaning_en": "Careful good judgment.",
+  "examples": [
+   {
+    "en": "Financial <b>prudence</b> paid off.",
+    "ko": "재정적 신중함이 결실을 맺었다."
+   }
+  ],
+  "note": "prudent는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "puerile",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "유치한",
+  "meaning_en": "Childishly silly.",
+  "examples": [
+   {
+    "en": "His <b>puerile</b> jokes aren't funny.",
+    "ko": "그의 유치한 농담은 재미없다."
+   }
+  ],
+  "note": "childish의 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pundit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전문가, 논평가",
+  "meaning_en": "An expert who comments publicly.",
+  "examples": [
+   {
+    "en": "TV <b>pundits</b> predicted a landslide.",
+    "ko": "TV 논평가들은 압승을 예측했다."
+   }
+  ],
+  "note": "힌디어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "purport",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "~라고 주장하다",
+  "meaning_en": "To claim, often falsely.",
+  "examples": [
+   {
+    "en": "The letter <b>purports</b> to be from the bank.",
+    "ko": "그 편지는 은행에서 온 것이라고 주장한다."
+   }
+  ],
+  "note": "purportedly는 소문에 의하면이에요."
+ }
+]

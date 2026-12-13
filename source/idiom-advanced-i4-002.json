@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "Call a spade a spade",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "돌려 말하지 않고 있는 그대로 말하다",
+  "meaning_en": "To speak directly and honestly.",
+  "examples": [
+   {
+    "en": "Let's <b>call a spade a spade</b>: this project failed.",
+    "ko": "있는 그대로 말하자. 이 프로젝트는 실패했어."
+   }
+  ],
+  "note": "솔직한 평가를 할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Can't hold a candle to",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~의 발끝에도 못 미친다",
+  "meaning_en": "To be much worse than someone or something.",
+  "examples": [
+   {
+    "en": "The remake <b>can't hold a candle to</b> the original.",
+    "ko": "리메이크는 원작 발끝에도 못 따라가."
+   }
+  ],
+  "note": "비교 대상이 훨씬 낫다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cast the first stone",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "먼저 남을 비난하다",
+  "meaning_en": "To be the first to criticize, though you're not perfect.",
+  "examples": [
+   {
+    "en": "We've all made mistakes. Who are we to <b>cast the first stone</b>?",
+    "ko": "우리 다 실수하잖아. 누가 누굴 먼저 손가락질해?"
+   }
+  ],
+  "note": "성경 구절에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Champ at the bit",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "몹시 안달하다, 좀이 쑤시다",
+  "meaning_en": "To be very impatient to start.",
+  "examples": [
+   {
+    "en": "The kids were <b>champing at the bit</b> to open their presents.",
+    "ko": "애들은 선물 뜯고 싶어 안달이었어."
+   }
+  ],
+  "note": "chomping at the bit이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Change horses in midstream",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "도중에 방침을 바꾸다",
+  "meaning_en": "To change plans or leaders in the middle of something.",
+  "examples": [
+   {
+    "en": "It's risky to <b>change horses in midstream</b>.",
+    "ko": "중간에 방향을 바꾸는 건 위험해."
+   }
+  ],
+  "note": "강 중간에서 말을 바꾸면 위험하다는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Chew the fat",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "수다를 떨다",
+  "meaning_en": "To chat casually for a long time.",
+  "examples": [
+   {
+    "en": "We sat on the porch <b>chewing the fat</b>.",
+    "ko": "현관에 앉아 한참 수다를 떨었어."
+   }
+  ],
+  "note": "shoot the breeze와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Come full circle",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "돌고 돌아 제자리로 오다",
+  "meaning_en": "To return to where you started.",
+  "examples": [
+   {
+    "en": "I started my career here, and now I've <b>come full circle</b>.",
+    "ko": "여기서 커리어를 시작했는데 돌고 돌아 다시 왔네."
+   }
+  ],
+  "note": "인생의 순환을 말할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Come out of the woodwork",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(숨어 있던 사람들이) 우르르 나타나다",
+  "meaning_en": "To appear suddenly, often unwanted.",
+  "examples": [
+   {
+    "en": "When I won the lottery, relatives <b>came out of the woodwork</b>.",
+    "ko": "복권 당첨되니까 친척들이 어디선가 우르르 나타났어."
+   }
+  ],
+  "note": "주로 부정적인 상황에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Come up short",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(목표에) 조금 못 미치다",
+  "meaning_en": "To fail to reach a goal.",
+  "examples": [
+   {
+    "en": "We raised money, but we <b>came up short</b> by $2,000.",
+    "ko": "모금했지만 2천 달러가 모자랐어."
+   }
+  ],
+  "note": "스포츠 뉴스에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cook the books",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "장부를 조작하다",
+  "meaning_en": "To falsify financial records.",
+  "examples": [
+   {
+    "en": "The CFO was caught <b>cooking the books</b>.",
+    "ko": "재무 이사가 장부 조작하다 걸렸어."
+   }
+  ],
+  "note": "회계 부정 뉴스에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cool your heels",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "(하염없이) 기다리다",
+  "meaning_en": "To be kept waiting.",
+  "examples": [
+   {
+    "en": "They left me <b>cooling my heels</b> in the lobby for an hour.",
+    "ko": "로비에서 한 시간이나 기다리게 했어."
+   }
+  ],
+  "note": "남이 기다리게 만들 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cross that bridge when you come to it",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "그 일은 닥치면 생각하자",
+  "meaning_en": "Deal with a problem only when it happens.",
+  "examples": [
+   {
+    "en": "What if it rains? We'll <b>cross that bridge when we come to it</b>.",
+    "ko": "비 오면 어떡하냐고? 그건 그때 가서 생각하자."
+   }
+  ],
+  "note": "미리 걱정하지 말자는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Curiosity killed the cat",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "너무 알려고 하면 다친다",
+  "meaning_en": "Being too curious can get you in trouble.",
+  "examples": [
+   {
+    "en": "Stop asking about the box. <b>Curiosity killed the cat</b>.",
+    "ko": "상자 얘기 그만 물어봐. 너무 알면 다쳐."
+   }
+  ],
+  "note": "호기심 많은 사람에게 장난스럽게 경고할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cut your losses",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "더 손해 보기 전에 손 떼다",
+  "meaning_en": "To stop doing something that is failing.",
+  "examples": [
+   {
+    "en": "The business isn't working. Time to <b>cut our losses</b>.",
+    "ko": "사업이 안 돼. 더 잃기 전에 접을 때야."
+   }
+  ],
+  "note": "투자 용어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cut from the same cloth",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "똑같은 부류다",
+  "meaning_en": "Very similar in character.",
+  "examples": [
+   {
+    "en": "He and his father are <b>cut from the same cloth</b>.",
+    "ko": "그와 그의 아버지는 판박이야."
+   }
+  ],
+  "note": "성격이 비슷하다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Damned if you do, damned if you don't",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "이래도 욕먹고 저래도 욕먹는다",
+  "meaning_en": "You'll be criticized whatever you choose.",
+  "examples": [
+   {
+    "en": "If I quit, they'll blame me. If I stay, they'll blame me. <b>Damned if you do, damned if you don't</b>.",
+    "ko": "그만둬도 욕먹고 남아도 욕먹어. 진퇴양난이야."
+   }
+  ],
+  "note": "캐치-22와 비슷한 상황이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dark horse",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "다크호스, 의외의 강자",
+  "meaning_en": "Someone unknown who unexpectedly succeeds.",
+  "examples": [
+   {
+    "en": "Keep an eye on her. She's the <b>dark horse</b> in this race.",
+    "ko": "그녀를 주목해. 이번 경쟁의 다크호스야."
+   }
+  ],
+  "note": "한국어에서도 그대로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dead in the water",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "가망 없는, 진척이 멈춘",
+  "meaning_en": "Unable to make progress.",
+  "examples": [
+   {
+    "en": "Without funding, the project is <b>dead in the water</b>.",
+    "ko": "자금 없이는 그 프로젝트는 끝이야."
+   }
+  ],
+  "note": "바람 없는 배가 멈춘 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dead ringer",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "꼭 닮은 사람",
+  "meaning_en": "Someone who looks exactly like someone else.",
+  "examples": [
+   {
+    "en": "He's a <b>dead ringer</b> for Brad Pitt.",
+    "ko": "그 사람 브래드 피트랑 똑같이 생겼어."
+   }
+  ],
+  "note": "dead ringer for + 사람 형태로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The devil is in the details",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "악마는 디테일에 있다",
+  "meaning_en": "Small details can cause big problems.",
+  "examples": [
+   {
+    "en": "The plan sounds simple, but <b>the devil is in the details</b>.",
+    "ko": "계획은 간단해 보이지만 세부 사항이 문제야."
+   }
+  ],
+  "note": "세부 사항을 꼼꼼히 보라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dig your heels in",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "완강히 버티다, 고집부리다",
+  "meaning_en": "To refuse to change your mind.",
+  "examples": [
+   {
+    "en": "When I suggested moving, she <b>dug her heels in</b>.",
+    "ko": "이사 가자고 했더니 그녀가 완강히 버텼어."
+   }
+  ],
+  "note": "발꿈치를 땅에 박고 버티는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dodge a bullet",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "위기를 간신히 피하다",
+  "meaning_en": "To narrowly avoid a bad situation.",
+  "examples": [
+   {
+    "en": "That company went bankrupt. You <b>dodged a bullet</b> by not joining.",
+    "ko": "그 회사 파산했어. 너 입사 안 해서 다행이다."
+   }
+  ],
+  "note": "연애에서도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dog-eat-dog",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "약육강식의, 치열한",
+  "meaning_en": "Very competitive and ruthless.",
+  "examples": [
+   {
+    "en": "It's a <b>dog-eat-dog</b> world out there.",
+    "ko": "세상은 약육강식이야."
+   }
+  ],
+  "note": "dog-eat-dog world/industry 형태로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Done and dusted",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "완전히 끝난",
+  "meaning_en": "Completely finished.",
+  "examples": [
+   {
+    "en": "The report is <b>done and dusted</b>.",
+    "ko": "보고서 완전히 끝냈어."
+   }
+  ],
+  "note": "영국 영어에서 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Don't look a gift horse in the mouth",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "공짜로 받은 건 트집 잡지 마",
+  "meaning_en": "Don't criticize something you got for free.",
+  "examples": [
+   {
+    "en": "It's a free upgrade. <b>Don't look a gift horse in the mouth</b>.",
+    "ko": "공짜 업그레이드잖아. 트집 잡지 마."
+   }
+  ],
+  "note": "말의 이빨로 나이를 보던 데서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Down the drain",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "물거품이 된, 허사가 된",
+  "meaning_en": "Wasted.",
+  "examples": [
+   {
+    "en": "All that work went <b>down the drain</b>.",
+    "ko": "그 노력이 다 물거품이 됐어."
+   }
+  ],
+  "note": "돈·노력이 헛되이 사라질 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Draw the line",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "선을 긋다",
+  "meaning_en": "To set a limit on what you will accept.",
+  "examples": [
+   {
+    "en": "I don't mind helping, but I <b>draw the line</b> at lying.",
+    "ko": "돕는 건 괜찮지만 거짓말은 안 해."
+   }
+  ],
+  "note": "draw the line at + 한계."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dropping like flies",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "픽픽 쓰러지는",
+  "meaning_en": "Getting sick or failing in large numbers quickly.",
+  "examples": [
+   {
+    "en": "Everyone at work is <b>dropping like flies</b> with the flu.",
+    "ko": "회사 사람들이 독감으로 픽픽 쓰러지고 있어."
+   }
+  ],
+  "note": "병·탈락이 연달아 생길 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dyed-in-the-wool",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "골수의, 뼛속까지",
+  "meaning_en": "Having strong beliefs that won't change.",
+  "examples": [
+   {
+    "en": "He's a <b>dyed-in-the-wool</b> baseball fan.",
+    "ko": "그는 뼛속까지 야구팬이야."
+   }
+  ],
+  "note": "실을 짜기 전에 염색했다는 뜻에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Eat crow",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "굴욕적으로 잘못을 인정하다",
+  "meaning_en": "To admit you were wrong, humiliatingly.",
+  "examples": [
+   {
+    "en": "He said they'd lose. Now he has to <b>eat crow</b>.",
+    "ko": "걔네가 진다더니 이제 체면 구기게 됐네."
+   }
+  ],
+  "note": "미국 영어 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Eat your words",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "했던 말을 취소하다",
+  "meaning_en": "To admit that what you said was wrong.",
+  "examples": [
+   {
+    "en": "You said I'd never finish. Now <b>eat your words</b>!",
+    "ko": "내가 못 끝낼 거라며. 그 말 취소해!"
+   }
+  ],
+  "note": "Eat crow와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Egg on your face",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "망신을 당한",
+  "meaning_en": "Embarrassed because of a mistake.",
+  "examples": [
+   {
+    "en": "The company was left with <b>egg on its face</b> after the recall.",
+    "ko": "리콜 이후 회사는 망신을 당했어."
+   }
+  ],
+  "note": "have egg on your face 형태로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Elbow grease",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "힘든 노동, 열심히 문지르기",
+  "meaning_en": "Hard physical work.",
+  "examples": [
+   {
+    "en": "It just needs a little <b>elbow grease</b> to clean.",
+    "ko": "좀만 힘줘서 닦으면 깨끗해져."
+   }
+  ],
+  "note": "청소할 때 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Every Tom, Dick and Harry",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아무나, 개나 소나",
+  "meaning_en": "Any ordinary person.",
+  "examples": [
+   {
+    "en": "I don't want <b>every Tom, Dick and Harry</b> knowing my business.",
+    "ko": "내 일을 아무나 알게 되는 건 싫어."
+   }
+  ],
+  "note": "약간 무시하는 뉘앙스가 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fall on deaf ears",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "무시당하다, 귀담아듣지 않다",
+  "meaning_en": "To be ignored.",
+  "examples": [
+   {
+    "en": "My warnings <b>fell on deaf ears</b>.",
+    "ko": "내 경고는 아무도 귀담아듣지 않았어."
+   }
+  ],
+  "note": "조언·부탁이 무시될 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fall from grace",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "몰락하다, 신망을 잃다",
+  "meaning_en": "To lose your good reputation.",
+  "examples": [
+   {
+    "en": "His <b>fall from grace</b> was very public.",
+    "ko": "그의 몰락은 공개적으로 벌어졌어."
+   }
+  ],
+  "note": "명사로도 동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Famous last words",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "그렇게 말했다가 큰코다친다",
+  "meaning_en": "Said when someone's confident statement may turn out wrong.",
+  "examples": [
+   {
+    "en": "\"This will be easy.\" <b>Famous last words</b>.",
+    "ko": "\"이거 쉬울 거야.\" 그렇게 말했다가 큰코다친다."
+   }
+  ],
+  "note": "반어적인 농담이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A feather in your cap",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "자랑거리, 업적",
+  "meaning_en": "An achievement to be proud of.",
+  "examples": [
+   {
+    "en": "Winning the award was <b>a feather in her cap</b>.",
+    "ko": "그 상을 받은 건 그녀에게 큰 자랑거리였어."
+   }
+  ],
+  "note": "모자에 깃털을 꽂던 풍습에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fight fire with fire",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "이에는 이, 맞불을 놓다",
+  "meaning_en": "To respond with the same method used against you.",
+  "examples": [
+   {
+    "en": "They went negative, so we <b>fought fire with fire</b>.",
+    "ko": "저쪽이 네거티브로 나와서 우리도 맞불을 놨어."
+   }
+  ],
+  "note": "공격적으로 대응할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fit the bill",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "딱 맞다, 조건에 부합하다",
+  "meaning_en": "To be suitable for a purpose.",
+  "examples": [
+   {
+    "en": "This apartment <b>fits the bill</b> perfectly.",
+    "ko": "이 아파트가 딱 조건에 맞아."
+   }
+  ],
+  "note": "fill the bill이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Flash in the pan",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "반짝 인기, 일시적 성공",
+  "meaning_en": "A sudden success that doesn't last.",
+  "examples": [
+   {
+    "en": "Critics thought the band was a <b>flash in the pan</b>.",
+    "ko": "평론가들은 그 밴드를 반짝 스타라고 생각했어."
+   }
+  ],
+  "note": "옛 총의 화약 불발에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fly by the seat of your pants",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "즉흥적으로 하다, 감으로 하다",
+  "meaning_en": "To do something without a plan or experience.",
+  "examples": [
+   {
+    "en": "I had no training. I was <b>flying by the seat of my pants</b>.",
+    "ko": "교육도 없이 그냥 감으로 했어."
+   }
+  ],
+  "note": "초기 비행사들이 계기 없이 날던 데서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fly off the handle",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "버럭 화내다",
+  "meaning_en": "To suddenly become very angry.",
+  "examples": [
+   {
+    "en": "He <b>flew off the handle</b> over a parking ticket.",
+    "ko": "주차 딱지 하나에 버럭 화를 냈어."
+   }
+  ],
+  "note": "도끼 머리가 자루에서 빠지는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Foot the bill",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "비용을 부담하다",
+  "meaning_en": "To pay for something.",
+  "examples": [
+   {
+    "en": "Who's going to <b>foot the bill</b> for the party?",
+    "ko": "파티 비용은 누가 내?"
+   }
+  ],
+  "note": "pick up the tab과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "For a song",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "헐값에",
+  "meaning_en": "Very cheaply.",
+  "examples": [
+   {
+    "en": "I bought this guitar <b>for a song</b>.",
+    "ko": "이 기타 헐값에 샀어."
+   }
+  ],
+  "note": "go for a song(헐값에 팔리다)도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "For good measure",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "덤으로, 확실히 하려고",
+  "meaning_en": "As an extra amount.",
+  "examples": [
+   {
+    "en": "I added a little more salt <b>for good measure</b>.",
+    "ko": "혹시 몰라서 소금을 조금 더 넣었어."
+   }
+  ],
+  "note": "확실하게 하려고 더한다는 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get off on the wrong foot",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "첫 단추를 잘못 끼우다",
+  "meaning_en": "To start a relationship badly.",
+  "examples": [
+   {
+    "en": "We <b>got off on the wrong foot</b>, but now we're friends.",
+    "ko": "처음엔 사이가 안 좋았지만 지금은 친구야."
+   }
+  ],
+  "note": "반대는 get off on the right foot."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get your foot in the door",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "첫발을 들여놓다",
+  "meaning_en": "To get a first opportunity in an organization.",
+  "examples": [
+   {
+    "en": "An internship is a great way to <b>get your foot in the door</b>.",
+    "ko": "인턴십은 첫발을 들여놓기 좋은 방법이야."
+   }
+  ],
+  "note": "취업 상담에서 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Give someone a run for their money",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~와 막상막하로 겨루다",
+  "meaning_en": "To compete strongly against someone.",
+  "examples": [
+   {
+    "en": "The new team <b>gave the champions a run for their money</b>.",
+    "ko": "신생 팀이 챔피언과 대등하게 싸웠어."
+   }
+  ],
+  "note": "이기진 못해도 위협적이었다는 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go against the grain",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "시류를 거스르다",
+  "meaning_en": "To do something different from what is normal.",
+  "examples": [
+   {
+    "en": "Her style <b>goes against the grain</b>.",
+    "ko": "그녀의 스타일은 흐름을 거슬러."
+   }
+  ],
+  "note": "나뭇결(grain)을 거스르는 이미지예요."
+ }
+]

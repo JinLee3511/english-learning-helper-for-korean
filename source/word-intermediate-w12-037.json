@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "demographics",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인구 통계, 인구 구성",
+  "meaning_en": "Data about a population's age, income, etc.",
+  "examples": [
+   {
+    "en": "Our <b>demographics</b> skew young.",
+    "ko": "우리 고객층은 젊은 편이다."
+   }
+  ],
+  "note": "마케팅에서 타깃층 의미로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "birth rate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "출산율",
+  "meaning_en": "The number of births in a population.",
+  "examples": [
+   {
+    "en": "Korea's <b>birth rate</b> is the lowest in the world.",
+    "ko": "한국의 출산율은 세계 최저다."
+   }
+  ],
+  "note": "fertility rate라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "aging population",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "고령화 인구",
+  "meaning_en": "A population with a growing share of old people.",
+  "examples": [
+   {
+    "en": "An <b>aging population</b> strains pensions.",
+    "ko": "고령화는 연금에 부담을 준다."
+   }
+  ],
+  "note": "aging society는 고령화 사회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "urbanization",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "도시화",
+  "meaning_en": "The growth of cities.",
+  "examples": [
+   {
+    "en": "Rapid <b>urbanization</b> emptied rural villages.",
+    "ko": "급격한 도시화로 농촌 마을이 비었다."
+   }
+  ],
+  "note": "urban은 도시의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gentrification",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "젠트리피케이션",
+  "meaning_en": "Rich people moving in and pushing out locals.",
+  "examples": [
+   {
+    "en": "<b>Gentrification</b> raised rents in the neighborhood.",
+    "ko": "젠트리피케이션으로 동네 월세가 올랐다."
+   }
+  ],
+  "note": "한국 뉴스에서도 그대로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "homelessness",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "노숙, 홈리스 문제",
+  "meaning_en": "The state of having no home.",
+  "examples": [
+   {
+    "en": "The city is tackling <b>homelessness</b>.",
+    "ko": "시는 노숙 문제에 대처하고 있다."
+   }
+  ],
+  "note": "the homeless는 노숙인들이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "poverty line",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "빈곤선",
+  "meaning_en": "The income level below which people are poor.",
+  "examples": [
+   {
+    "en": "Millions live below the <b>poverty line</b>.",
+    "ko": "수백만 명이 빈곤선 아래에서 산다."
+   }
+  ],
+  "note": "poverty threshold라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "minimum wage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "최저 임금",
+  "meaning_en": "The lowest legal pay.",
+  "examples": [
+   {
+    "en": "The <b>minimum wage</b> went up this year.",
+    "ko": "올해 최저 임금이 올랐다."
+   }
+  ],
+  "note": "알바 얘기에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "labor union",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "노동조합",
+  "meaning_en": "An organization of workers.",
+  "examples": [
+   {
+    "en": "She joined the <b>labor union</b>.",
+    "ko": "그녀는 노동조합에 가입했다."
+   }
+  ],
+  "note": "영국은 trade union이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strike",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "파업",
+  "meaning_en": "Workers refusing to work as protest.",
+  "examples": [
+   {
+    "en": "The subway workers went on <b>strike</b>.",
+    "ko": "지하철 노동자들이 파업에 들어갔다."
+   }
+  ],
+  "note": "go on strike가 기본 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "social security",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사회 보장 (제도)",
+  "meaning_en": "Government support for retired or disabled people.",
+  "examples": [
+   {
+    "en": "He lives on <b>social security</b>.",
+    "ko": "그는 사회 보장 연금으로 산다."
+   }
+  ],
+  "note": "미국에서는 연금 제도를 가리켜요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "health insurance",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "건강 보험",
+  "meaning_en": "Insurance that pays for medical care.",
+  "examples": [
+   {
+    "en": "Does your job offer <b>health insurance</b>?",
+    "ko": "네 직장은 건강 보험을 제공해?"
+   }
+  ],
+  "note": "미국에선 큰 화제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "public health",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공중 보건",
+  "meaning_en": "The health of the whole population.",
+  "examples": [
+   {
+    "en": "Smoking is a <b>public health</b> issue.",
+    "ko": "흡연은 공중 보건 문제다."
+   }
+  ],
+  "note": "팬데믹 이후 자주 들려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "welfare state",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "복지 국가",
+  "meaning_en": "A country that provides wide social support.",
+  "examples": [
+   {
+    "en": "Sweden is a classic <b>welfare state</b>.",
+    "ko": "스웨덴은 전형적인 복지 국가다."
+   }
+  ],
+  "note": "welfare는 복지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tax cut",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "감세",
+  "meaning_en": "A reduction in taxes.",
+  "examples": [
+   {
+    "en": "The government announced a <b>tax cut</b>.",
+    "ko": "정부가 감세를 발표했다."
+   }
+  ],
+  "note": "반대는 tax hike예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tax hike",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "증세",
+  "meaning_en": "An increase in taxes.",
+  "examples": [
+   {
+    "en": "Nobody likes a <b>tax hike</b>.",
+    "ko": "증세를 좋아하는 사람은 없다."
+   }
+  ],
+  "note": "hike는 급등이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "national debt",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국가 부채",
+  "meaning_en": "Money a government owes.",
+  "examples": [
+   {
+    "en": "The <b>national debt</b> keeps growing.",
+    "ko": "국가 부채가 계속 늘고 있다."
+   }
+  ],
+  "note": "public debt라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "GDP",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국내 총생산",
+  "meaning_en": "Gross domestic product.",
+  "examples": [
+   {
+    "en": "<b>GDP</b> grew by 2% last year.",
+    "ko": "작년 GDP가 2% 성장했다."
+   }
+  ],
+  "note": "지-디-피로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "economic growth",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경제 성장",
+  "meaning_en": "An increase in a country's economy.",
+  "examples": [
+   {
+    "en": "<b>Economic growth</b> slowed this quarter.",
+    "ko": "이번 분기 경제 성장이 둔화됐다."
+   }
+  ],
+  "note": "뉴스 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consumption",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소비",
+  "meaning_en": "Using goods or resources.",
+  "examples": [
+   {
+    "en": "Energy <b>consumption</b> peaks in summer.",
+    "ko": "에너지 소비는 여름에 정점이다."
+   }
+  ],
+  "note": "consume은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "supply and demand",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수요와 공급",
+  "meaning_en": "The basic economic rule of prices.",
+  "examples": [
+   {
+    "en": "It's just <b>supply and demand</b>.",
+    "ko": "그냥 수요와 공급의 문제야."
+   }
+  ],
+  "note": "영어는 공급을 먼저 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monopoly",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "독점",
+  "meaning_en": "Complete control of a market by one company.",
+  "examples": [
+   {
+    "en": "The company has a <b>monopoly</b> on the market.",
+    "ko": "그 회사가 시장을 독점하고 있다."
+   }
+  ],
+  "note": "보드게임 이름이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "small business",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소상공인, 중소기업",
+  "meaning_en": "A business with few employees.",
+  "examples": [
+   {
+    "en": "<b>Small businesses</b> were hit hard.",
+    "ko": "소상공인들이 큰 타격을 입었다."
+   }
+  ],
+  "note": "SME는 중소기업이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boom",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "호황, 붐",
+  "meaning_en": "A period of fast growth.",
+  "examples": [
+   {
+    "en": "There's a housing <b>boom</b>.",
+    "ko": "부동산 호황이다."
+   }
+  ],
+  "note": "baby boom은 출산 붐이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bust",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "불황, 실패작",
+  "meaning_en": "A sudden collapse; a failure.",
+  "examples": [
+   {
+    "en": "The party was a <b>bust</b>.",
+    "ko": "파티는 망했다."
+   }
+  ],
+  "note": "boom and bust는 호황과 불황이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ballot box",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "투표함",
+  "meaning_en": "A box for votes; elections in general.",
+  "examples": [
+   {
+    "en": "Let the <b>ballot box</b> decide.",
+    "ko": "선거로 결정하자."
+   }
+  ],
+  "note": "선거 자체를 비유하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "search warrant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수색 영장",
+  "meaning_en": "Legal permission to search a place.",
+  "examples": [
+   {
+    "en": "Do you have a <b>search warrant</b>?",
+    "ko": "수색 영장 있어요?"
+   }
+  ],
+  "note": "드라마 단골 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "probation officer",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보호 관찰관",
+  "meaning_en": "An official who supervises offenders.",
+  "examples": [
+   {
+    "en": "He reports to his <b>probation officer</b> weekly.",
+    "ko": "그는 매주 보호 관찰관에게 보고한다."
+   }
+  ],
+  "note": "probation은 보호 관찰, 수습 기간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "DNA test",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "DNA 검사",
+  "meaning_en": "A test using genetic material.",
+  "examples": [
+   {
+    "en": "The <b>DNA test</b> proved he was the father.",
+    "ko": "DNA 검사로 그가 아버지임이 밝혀졌다."
+   }
+  ],
+  "note": "paternity test는 친자 확인 검사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "councilor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "(지방) 의원",
+  "meaning_en": "A member of a council.",
+  "examples": [
+   {
+    "en": "She was elected as a city <b>councilor</b>.",
+    "ko": "그녀는 시의원으로 선출됐다."
+   }
+  ],
+  "note": "미국은 councilman이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "awareness campaign",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인식 개선 캠페인",
+  "meaning_en": "A campaign to inform the public.",
+  "examples": [
+   {
+    "en": "They launched an <b>awareness campaign</b> on bullying.",
+    "ko": "그들은 괴롭힘 인식 개선 캠페인을 시작했다."
+   }
+  ],
+  "note": "raise awareness는 인식을 높이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fundraising",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "모금",
+  "meaning_en": "Collecting money for a cause.",
+  "examples": [
+   {
+    "en": "The school is doing <b>fundraising</b> for a new gym.",
+    "ko": "학교가 새 체육관 모금을 하고 있다."
+   }
+  ],
+  "note": "fundraiser는 모금 행사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inconsiderate",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "배려 없는",
+  "meaning_en": "Not thinking of others.",
+  "examples": [
+   {
+    "en": "It's <b>inconsiderate</b> to play music so loud.",
+    "ko": "음악을 그렇게 크게 트는 건 배려가 없어."
+   }
+  ],
+  "note": "considerate의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "narrow-minded",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "편협한",
+  "meaning_en": "Unwilling to accept new ideas.",
+  "examples": [
+   {
+    "en": "Don't be so <b>narrow-minded</b>.",
+    "ko": "그렇게 속 좁게 굴지 마."
+   }
+  ],
+  "note": "반대는 open-minded예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "two-faced",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "겉과 속이 다른",
+  "meaning_en": "Saying different things to different people.",
+  "examples": [
+   {
+    "en": "She's so <b>two-faced</b>.",
+    "ko": "걔 진짜 앞뒤가 달라."
+   }
+  ],
+  "note": "강한 비난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "workaholic",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "일 중독자",
+  "meaning_en": "Someone who works too much.",
+  "examples": [
+   {
+    "en": "My dad is a total <b>workaholic</b>.",
+    "ko": "우리 아빠는 완전 일 중독자야."
+   }
+  ],
+  "note": "-aholic은 중독자 접미사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perfectionist",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "완벽주의자",
+  "meaning_en": "Someone who wants everything perfect.",
+  "examples": [
+   {
+    "en": "I'm a bit of a <b>perfectionist</b>.",
+    "ko": "나는 약간 완벽주의자야."
+   }
+  ],
+  "note": "면접 단골 답변이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "procrastinator",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "미루는 사람",
+  "meaning_en": "Someone who delays things.",
+  "examples": [
+   {
+    "en": "I'm a chronic <b>procrastinator</b>.",
+    "ko": "나는 만성적으로 일을 미뤄."
+   }
+  ],
+  "note": "procrastinate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "optimist",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "낙관론자",
+  "meaning_en": "Someone who expects good things.",
+  "examples": [
+   {
+    "en": "She's an eternal <b>optimist</b>.",
+    "ko": "그녀는 영원한 낙관론자다."
+   }
+  ],
+  "note": "optimistic은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pessimist",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "비관론자",
+  "meaning_en": "Someone who expects bad things.",
+  "examples": [
+   {
+    "en": "Don't be such a <b>pessimist</b>.",
+    "ko": "그렇게 비관적으로 굴지 마."
+   }
+  ],
+  "note": "pessimistic은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "realist",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "현실주의자",
+  "meaning_en": "Someone who sees things as they are.",
+  "examples": [
+   {
+    "en": "I'm not negative, I'm a <b>realist</b>.",
+    "ko": "나 부정적인 게 아니라 현실적인 거야."
+   }
+  ],
+  "note": "자기 변명으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "daydreamer",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "공상가",
+  "meaning_en": "Someone who often daydreams.",
+  "examples": [
+   {
+    "en": "He's a <b>daydreamer</b> who forgets everything.",
+    "ko": "그는 다 잊어버리는 몽상가다."
+   }
+  ],
+  "note": "daydream은 백일몽이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "troublemaker",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "말썽꾸러기",
+  "meaning_en": "Someone who causes problems.",
+  "examples": [
+   {
+    "en": "He was the class <b>troublemaker</b>.",
+    "ko": "그는 반의 말썽꾸러기였다."
+   }
+  ],
+  "note": "가볍게 놀리듯 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "people person",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "사교적인 사람",
+  "meaning_en": "Someone who enjoys being with people.",
+  "examples": [
+   {
+    "en": "I'm a <b>people person</b>, so sales suits me.",
+    "ko": "난 사람 만나는 걸 좋아해서 영업이 잘 맞아."
+   }
+  ],
+  "note": "자기소개에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "night owl",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "올빼미형 인간",
+  "meaning_en": "Someone who stays up late.",
+  "examples": [
+   {
+    "en": "I'm a <b>night owl</b>; I work best after midnight.",
+    "ko": "난 올빼미형이라 자정 넘어 일이 잘돼."
+   }
+  ],
+  "note": "반대는 early bird예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "early bird",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "아침형 인간",
+  "meaning_en": "Someone who gets up early.",
+  "examples": [
+   {
+    "en": "She's an <b>early bird</b>, up at 5.",
+    "ko": "그녀는 아침형이라 5시에 일어난다."
+   }
+  ],
+  "note": "early bird discount는 조기 할인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bookworm",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "책벌레",
+  "meaning_en": "Someone who loves reading.",
+  "examples": [
+   {
+    "en": "He was a <b>bookworm</b> as a kid.",
+    "ko": "그는 어릴 때 책벌레였다."
+   }
+  ],
+  "note": "한국어 표현과 똑같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tightwad",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "구두쇠",
+  "meaning_en": "A stingy person.",
+  "examples": [
+   {
+    "en": "Don't be a <b>tightwad</b>; leave a tip.",
+    "ko": "구두쇠처럼 굴지 말고 팁 줘."
+   }
+  ],
+  "note": "cheapskate와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slob",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "지저분한 사람",
+  "meaning_en": "A messy, lazy person.",
+  "examples": [
+   {
+    "en": "My roommate is a total <b>slob</b>.",
+    "ko": "내 룸메는 완전 지저분해."
+   }
+  ],
+  "note": "반대는 neat freak예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "neat freak",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "깔끔쟁이",
+  "meaning_en": "Someone obsessed with tidiness.",
+  "examples": [
+   {
+    "en": "She's a <b>neat freak</b> about her desk.",
+    "ko": "그녀는 책상에 관해선 결벽이 있다."
+   }
+  ],
+  "note": "freak은 광이라는 뜻이에요."
+ }
+]

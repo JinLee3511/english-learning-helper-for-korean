@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "delivery fee",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "배달비",
+  "meaning_en": "A charge for delivery.",
+  "examples": [
+   {
+    "en": "The <b>delivery fee</b> is more than the food!",
+    "ko": "배달비가 음식값보다 비싸!"
+   }
+  ],
+  "note": "free delivery는 무료 배송이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "food truck",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "푸드트럭",
+  "meaning_en": "A truck that sells food.",
+  "examples": [
+   {
+    "en": "There's a taco <b>food truck</b> outside.",
+    "ko": "밖에 타코 푸드트럭이 있어."
+   }
+  ],
+  "note": "한국어와 똑같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "condiment",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "양념, 소스류",
+  "meaning_en": "Sauce like ketchup or mustard.",
+  "examples": [
+   {
+    "en": "The <b>condiments</b> are on the counter.",
+    "ko": "소스류는 카운터에 있어요."
+   }
+  ],
+  "note": "seasoning은 조미료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "marinade",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "양념장, 마리네이드",
+  "meaning_en": "A sauce for soaking meat.",
+  "examples": [
+   {
+    "en": "Leave the meat in the <b>marinade</b> overnight.",
+    "ko": "고기를 양념장에 하룻밤 재워 둬."
+   }
+  ],
+  "note": "marinate는 재우다(동사)예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sprinkles",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "스프링클 (토핑)",
+  "meaning_en": "Tiny colored candy for desserts.",
+  "examples": [
+   {
+    "en": "Can I get <b>sprinkles</b> on that?",
+    "ko": "그 위에 스프링클 뿌려 주실래요?"
+   }
+  ],
+  "note": "영국은 hundreds and thousands예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grocery list",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "장보기 목록",
+  "meaning_en": "A list of food to buy.",
+  "examples": [
+   {
+    "en": "Add eggs to the <b>grocery list</b>.",
+    "ko": "장보기 목록에 계란 추가해."
+   }
+  ],
+  "note": "shopping list라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "expiration date",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "유통기한",
+  "meaning_en": "The date when food goes bad.",
+  "examples": [
+   {
+    "en": "Check the <b>expiration date</b> on the milk.",
+    "ko": "우유 유통기한 확인해 봐."
+   }
+  ],
+  "note": "영국은 expiry date, 'best before'도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freezer burn",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "냉동 화상(냉동실 성에로 상한 것)",
+  "meaning_en": "Damage to frozen food from air.",
+  "examples": [
+   {
+    "en": "This ice cream has <b>freezer burn</b>.",
+    "ko": "이 아이스크림 냉동실에서 상했어."
+   }
+  ],
+  "note": "먹어도 되지만 맛이 떨어져요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "laundry basket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "빨래 바구니",
+  "meaning_en": "A basket for dirty clothes.",
+  "examples": [
+   {
+    "en": "Put your socks in the <b>laundry basket</b>.",
+    "ko": "양말은 빨래 바구니에 넣어."
+   }
+  ],
+  "note": "hamper라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clothespin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "빨래집게",
+  "meaning_en": "A clip for hanging clothes.",
+  "examples": [
+   {
+    "en": "I need more <b>clothespins</b>.",
+    "ko": "빨래집게가 더 필요해."
+   }
+  ],
+  "note": "영국은 clothes peg예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mildew",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "곰팡이 (습기로 인한)",
+  "meaning_en": "A thin mold in damp places.",
+  "examples": [
+   {
+    "en": "There's <b>mildew</b> in the shower.",
+    "ko": "샤워실에 곰팡이가 폈어."
+   }
+  ],
+  "note": "mold보다 얇고 하얀 곰팡이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mosquito bite",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "모기 물린 자국",
+  "meaning_en": "A bite from a mosquito.",
+  "examples": [
+   {
+    "en": "Stop scratching your <b>mosquito bites</b>.",
+    "ko": "모기 물린 데 그만 긁어."
+   }
+  ],
+  "note": "itchy는 가려운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "termite",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "흰개미",
+  "meaning_en": "An insect that eats wood.",
+  "examples": [
+   {
+    "en": "The house has <b>termites</b>.",
+    "ko": "그 집엔 흰개미가 있다."
+   }
+  ],
+  "note": "집 매매 시 주요 점검 항목이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mousetrap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쥐덫",
+  "meaning_en": "A trap for catching mice.",
+  "examples": [
+   {
+    "en": "We set a <b>mousetrap</b> in the kitchen.",
+    "ko": "부엌에 쥐덫을 놓았다."
+   }
+  ],
+  "note": "비유적으로 함정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "utility bill",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "공과금 고지서",
+  "meaning_en": "A bill for water, gas or electricity.",
+  "examples": [
+   {
+    "en": "The <b>utility bill</b> doubled this winter.",
+    "ko": "이번 겨울 공과금이 두 배가 됐다."
+   }
+  ],
+  "note": "utilities는 수도·전기·가스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rent hike",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "월세 인상",
+  "meaning_en": "A rise in rent.",
+  "examples": [
+   {
+    "en": "Another <b>rent hike</b>? I'm moving out.",
+    "ko": "또 월세 인상? 나 이사 간다."
+   }
+  ],
+  "note": "rent increase라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "studio apartment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원룸",
+  "meaning_en": "A one-room apartment.",
+  "examples": [
+   {
+    "en": "I live in a tiny <b>studio apartment</b>.",
+    "ko": "나는 작은 원룸에 산다."
+   }
+  ],
+  "note": "'one room'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "duplex",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "복층 주택, 2세대 주택",
+  "meaning_en": "A house divided into two homes; a two-floor apartment.",
+  "examples": [
+   {
+    "en": "They rent half of a <b>duplex</b>.",
+    "ko": "그들은 2세대 주택의 한쪽을 빌려 산다."
+   }
+  ],
+  "note": "지역마다 뜻이 조금 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "intercom",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인터폰",
+  "meaning_en": "A two-way speaker system at a door.",
+  "examples": [
+   {
+    "en": "Buzz me on the <b>intercom</b>.",
+    "ko": "인터폰으로 불러."
+   }
+  ],
+  "note": "'interphone'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stairwell",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "계단통, 계단실",
+  "meaning_en": "The space containing a staircase.",
+  "examples": [
+   {
+    "en": "The <b>stairwell</b> was dark.",
+    "ko": "계단실이 어두웠다."
+   }
+  ],
+  "note": "staircase는 계단 자체예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lamp shade",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전등갓",
+  "meaning_en": "A cover for a lamp bulb.",
+  "examples": [
+   {
+    "en": "The <b>lamp shade</b> is dusty.",
+    "ko": "전등갓에 먼지가 쌓였어."
+   }
+  ],
+  "note": "lampshade로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "circuit breaker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "차단기",
+  "meaning_en": "A switch that stops electric overload.",
+  "examples": [
+   {
+    "en": "The <b>circuit breaker</b> tripped again.",
+    "ko": "차단기가 또 내려갔다."
+   }
+  ],
+  "note": "trip은 차단기가 떨어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "space heater",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전기 난로",
+  "meaning_en": "A small portable heater.",
+  "examples": [
+   {
+    "en": "I use a <b>space heater</b> under my desk.",
+    "ko": "책상 밑에 전기 난로를 쓴다."
+   }
+  ],
+  "note": "radiator는 방열기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "air purifier",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공기청정기",
+  "meaning_en": "A machine that cleans the air.",
+  "examples": [
+   {
+    "en": "We run the <b>air purifier</b> on dusty days.",
+    "ko": "미세먼지 많은 날엔 공기청정기를 켠다."
+   }
+  ],
+  "note": "fine dust는 미세먼지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first-aid kit",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "구급상자",
+  "meaning_en": "A box of medical supplies.",
+  "examples": [
+   {
+    "en": "Where's the <b>first-aid kit</b>?",
+    "ko": "구급상자 어디 있어?"
+   }
+  ],
+  "note": "first aid는 응급 처치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "duct tape",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "덕트 테이프, 청테이프",
+  "meaning_en": "Strong silver tape.",
+  "examples": [
+   {
+    "en": "Fix it with <b>duct tape</b> for now.",
+    "ko": "일단 청테이프로 고쳐 둬."
+   }
+  ],
+  "note": "만능 수리 도구 농담에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "return label",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "반품 라벨",
+  "meaning_en": "A shipping label for sending items back.",
+  "examples": [
+   {
+    "en": "Print the <b>return label</b> and drop it off.",
+    "ko": "반품 라벨 출력해서 맡겨."
+   }
+  ],
+  "note": "온라인 쇼핑 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bubble wrap",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "뽁뽁이, 에어캡",
+  "meaning_en": "Plastic with air bubbles for packing.",
+  "examples": [
+   {
+    "en": "Popping <b>bubble wrap</b> is so satisfying.",
+    "ko": "뽁뽁이 터뜨리는 거 너무 시원해."
+   }
+  ],
+  "note": "창문 단열용도 bubble wrap이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gift card",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "기프트 카드, 상품권",
+  "meaning_en": "A prepaid card for a store.",
+  "examples": [
+   {
+    "en": "I got a coffee <b>gift card</b> for my birthday.",
+    "ko": "생일에 커피 기프트 카드를 받았다."
+   }
+  ],
+  "note": "gift certificate는 종이 상품권이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loyalty card",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "적립 카드, 멤버십 카드",
+  "meaning_en": "A card that earns rewards.",
+  "examples": [
+   {
+    "en": "Do you have a <b>loyalty card</b>?",
+    "ko": "적립 카드 있으세요?"
+   }
+  ],
+  "note": "rewards card라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "layaway",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "할부 예약 구매",
+  "meaning_en": "Paying in parts before taking an item home.",
+  "examples": [
+   {
+    "en": "She put the coat on <b>layaway</b>.",
+    "ko": "그녀는 코트를 할부 예약 구매로 맡겨 뒀다."
+   }
+  ],
+  "note": "미국 매장에서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "window shopping",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "아이쇼핑",
+  "meaning_en": "Looking at shops without buying.",
+  "examples": [
+   {
+    "en": "We just went <b>window shopping</b>.",
+    "ko": "우리 그냥 아이쇼핑만 했어."
+   }
+  ],
+  "note": "'eye shopping'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "markup",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "이윤 폭, 가격 인상분",
+  "meaning_en": "The extra added to cost to make profit.",
+  "examples": [
+   {
+    "en": "The <b>markup</b> on bottled water is huge.",
+    "ko": "생수의 마진은 엄청나다."
+   }
+  ],
+  "note": "mark up은 값을 올리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of stock",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "품절된",
+  "meaning_en": "Not available in the store.",
+  "examples": [
+   {
+    "en": "That size is <b>out of stock</b>.",
+    "ko": "그 사이즈는 품절이에요."
+   }
+  ],
+  "note": "sold out과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "back order",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "입고 대기 주문",
+  "meaning_en": "An order waiting for new stock.",
+  "examples": [
+   {
+    "en": "Your item is on <b>back order</b>.",
+    "ko": "주문하신 상품은 입고 대기 중이에요."
+   }
+  ],
+  "note": "backorder로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pre-order",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "예약 주문",
+  "meaning_en": "An order before a product is released.",
+  "examples": [
+   {
+    "en": "<b>Pre-orders</b> open on Friday.",
+    "ko": "예약 주문은 금요일에 열려요."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crocheting",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "코바늘 뜨개질",
+  "meaning_en": "Making fabric with a hooked needle.",
+  "examples": [
+   {
+    "en": "She learned <b>crocheting</b> from YouTube.",
+    "ko": "그녀는 유튜브로 코바늘 뜨개질을 배웠다."
+   }
+  ],
+  "note": "t는 묵음이에요(크로셰이)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "origami",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "종이접기",
+  "meaning_en": "The art of folding paper.",
+  "examples": [
+   {
+    "en": "My kid loves <b>origami</b>.",
+    "ko": "우리 애는 종이접기를 좋아해."
+   }
+  ],
+  "note": "일본어에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scrapbooking",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스크랩북 꾸미기",
+  "meaning_en": "Decorating albums with photos and notes.",
+  "examples": [
+   {
+    "en": "<b>Scrapbooking</b> is her favorite hobby.",
+    "ko": "스크랩북 꾸미기가 그녀의 최애 취미다."
+   }
+  ],
+  "note": "scrapbook은 앨범이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "birdwatching",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "새 관찰, 탐조",
+  "meaning_en": "Watching birds in nature as a hobby.",
+  "examples": [
+   {
+    "en": "Bring binoculars for <b>birdwatching</b>.",
+    "ko": "탐조하려면 쌍안경 챙겨."
+   }
+  ],
+  "note": "birding이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stargazing",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "별 보기",
+  "meaning_en": "Looking at the stars.",
+  "examples": [
+   {
+    "en": "The desert is perfect for <b>stargazing</b>.",
+    "ko": "사막은 별 보기에 딱이다."
+   }
+  ],
+  "note": "stargazer는 별을 보는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fishing rod",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "낚싯대",
+  "meaning_en": "A pole used for fishing.",
+  "examples": [
+   {
+    "en": "He packed his <b>fishing rod</b>.",
+    "ko": "그는 낚싯대를 챙겼다."
+   }
+  ],
+  "note": "fishing pole이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "campfire",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "캠프파이어, 모닥불",
+  "meaning_en": "An outdoor fire at a camp.",
+  "examples": [
+   {
+    "en": "We roasted marshmallows over the <b>campfire</b>.",
+    "ko": "모닥불에 마시멜로를 구웠다."
+   }
+  ],
+  "note": "bonfire는 큰 모닥불이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sleeping bag",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "침낭",
+  "meaning_en": "A padded bag for sleeping outdoors.",
+  "examples": [
+   {
+    "en": "Don't forget your <b>sleeping bag</b>.",
+    "ko": "침낭 잊지 마."
+   }
+  ],
+  "note": "캠핑 필수품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hiking boots",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "등산화",
+  "meaning_en": "Sturdy boots for walking on trails.",
+  "examples": [
+   {
+    "en": "Break in your <b>hiking boots</b> before the trip.",
+    "ko": "여행 전에 등산화를 길들여 둬."
+   }
+  ],
+  "note": "break in은 새 신발을 길들이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gardening",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정원 가꾸기",
+  "meaning_en": "Growing plants as a hobby.",
+  "examples": [
+   {
+    "en": "My mom spends weekends <b>gardening</b>.",
+    "ko": "엄마는 주말을 정원 가꾸기로 보내신다."
+   }
+  ],
+  "note": "green thumb은 식물을 잘 키우는 재주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crybaby",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "울보",
+  "meaning_en": "Someone who cries or complains easily.",
+  "examples": [
+   {
+    "en": "Stop being such a <b>crybaby</b>.",
+    "ko": "울보처럼 굴지 마."
+   }
+  ],
+  "note": "놀리는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coward",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "겁쟁이",
+  "meaning_en": "Someone who lacks courage.",
+  "examples": [
+   {
+    "en": "Don't be a <b>coward</b>; tell her the truth.",
+    "ko": "겁쟁이처럼 굴지 말고 사실대로 말해."
+   }
+  ],
+  "note": "cowardly는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loner",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "외톨이, 혼자 지내는 사람",
+  "meaning_en": "Someone who prefers being alone.",
+  "examples": [
+   {
+    "en": "He's a bit of a <b>loner</b>.",
+    "ko": "그는 좀 혼자 지내는 편이야."
+   }
+  ],
+  "note": "부정적일 수도, 중립적일 수도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "role model",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "롤모델, 본보기",
+  "meaning_en": "A person others look up to.",
+  "examples": [
+   {
+    "en": "My sister is my <b>role model</b>.",
+    "ko": "언니가 내 롤모델이야."
+   }
+  ],
+  "note": "look up to는 존경하다예요."
+ }
+]

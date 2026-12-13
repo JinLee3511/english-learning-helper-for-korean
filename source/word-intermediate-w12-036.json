@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "plaintiff",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "원고",
+  "meaning_en": "The person who brings a case to court.",
+  "examples": [
+   {
+    "en": "The <b>plaintiff</b> asked for $1 million.",
+    "ko": "원고는 100만 달러를 청구했다."
+   }
+  ],
+  "note": "피고는 defendant예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "litigation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소송",
+  "meaning_en": "The process of taking legal action.",
+  "examples": [
+   {
+    "en": "The company is facing <b>litigation</b>.",
+    "ko": "그 회사는 소송에 직면해 있다."
+   }
+  ],
+  "note": "lawsuit보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "affidavit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선서 진술서",
+  "meaning_en": "A written statement sworn to be true.",
+  "examples": [
+   {
+    "en": "She signed an <b>affidavit</b>.",
+    "ko": "그녀는 선서 진술서에 서명했다."
+   }
+  ],
+  "note": "법률 드라마에 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subpoena",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소환장",
+  "meaning_en": "An order to appear in court.",
+  "examples": [
+   {
+    "en": "He received a <b>subpoena</b> to testify.",
+    "ko": "그는 증언하라는 소환장을 받았다."
+   }
+  ],
+  "note": "발음은 서피나예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "warrant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "영장",
+  "meaning_en": "A legal document allowing arrest or search.",
+  "examples": [
+   {
+    "en": "The police have a <b>warrant</b> for his arrest.",
+    "ko": "경찰은 그의 체포 영장을 갖고 있다."
+   }
+  ],
+  "note": "동사로 정당화하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parole",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가석방",
+  "meaning_en": "Early release from prison.",
+  "examples": [
+   {
+    "en": "He was released on <b>parole</b>.",
+    "ko": "그는 가석방됐다."
+   }
+  ],
+  "note": "parole officer는 보호 관찰관이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "felony",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "중죄",
+  "meaning_en": "A serious crime.",
+  "examples": [
+   {
+    "en": "Robbery is a <b>felony</b>.",
+    "ko": "강도는 중죄다."
+   }
+  ],
+  "note": "felon은 중범죄자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "misdemeanor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경범죄",
+  "meaning_en": "A minor crime.",
+  "examples": [
+   {
+    "en": "Jaywalking is a <b>misdemeanor</b>.",
+    "ko": "무단 횡단은 경범죄다."
+   }
+  ],
+  "note": "felony보다 가벼워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offense",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "범죄, 위반, 불쾌",
+  "meaning_en": "A crime; hurt feelings.",
+  "examples": [
+   {
+    "en": "It's his first <b>offense</b>.",
+    "ko": "그건 그의 초범이다."
+   }
+  ],
+  "note": "No offense는 기분 나쁘게 듣지 마예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offender",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "범죄자, 위반자",
+  "meaning_en": "A person who breaks the law.",
+  "examples": [
+   {
+    "en": "Repeat <b>offenders</b> get longer sentences.",
+    "ko": "상습범은 더 긴 형을 받는다."
+   }
+  ],
+  "note": "first-time offender는 초범이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forensics",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법의학, 과학 수사",
+  "meaning_en": "Scientific methods for solving crimes.",
+  "examples": [
+   {
+    "en": "<b>Forensics</b> found his DNA at the scene.",
+    "ko": "과학 수사로 현장에서 그의 DNA가 나왔다."
+   }
+  ],
+  "note": "forensic은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mugshot",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "범인 식별용 사진",
+  "meaning_en": "A police photo of an arrested person.",
+  "examples": [
+   {
+    "en": "His <b>mugshot</b> went viral.",
+    "ko": "그의 머그샷이 화제가 됐다."
+   }
+  ],
+  "note": "mug는 속어로 얼굴이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interrogation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "심문",
+  "meaning_en": "Questioning, often by police.",
+  "examples": [
+   {
+    "en": "The suspect confessed during <b>interrogation</b>.",
+    "ko": "용의자는 심문 중에 자백했다."
+   }
+  ],
+  "note": "interrogate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "acquittal",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무죄 판결",
+  "meaning_en": "A verdict of not guilty.",
+  "examples": [
+   {
+    "en": "The jury's <b>acquittal</b> shocked everyone.",
+    "ko": "배심원단의 무죄 판결에 모두 놀랐다."
+   }
+  ],
+  "note": "acquit은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "legislature",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "입법부, 의회",
+  "meaning_en": "A law-making body.",
+  "examples": [
+   {
+    "en": "The state <b>legislature</b> passed the bill.",
+    "ko": "주 의회가 법안을 통과시켰다."
+   }
+  ],
+  "note": "legislation은 법률이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "senate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "상원",
+  "meaning_en": "The upper house of parliament.",
+  "examples": [
+   {
+    "en": "The <b>Senate</b> rejected the proposal.",
+    "ko": "상원이 그 제안을 부결했다."
+   }
+  ],
+  "note": "senator는 상원 의원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "council",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "의회, 위원회",
+  "meaning_en": "An elected group that makes decisions.",
+  "examples": [
+   {
+    "en": "The city <b>council</b> voted on the budget.",
+    "ko": "시의회가 예산안을 표결했다."
+   }
+  ],
+  "note": "counsel(조언)과 철자가 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "diplomacy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외교, 수완",
+  "meaning_en": "Managing relations between countries; tact.",
+  "examples": [
+   {
+    "en": "Handle it with some <b>diplomacy</b>.",
+    "ko": "좀 요령 있게 처리해."
+   }
+  ],
+  "note": "diplomat은 외교관이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consulate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "영사관",
+  "meaning_en": "An office of a foreign government in a city.",
+  "examples": [
+   {
+    "en": "Apply for a visa at the <b>consulate</b>.",
+    "ko": "영사관에서 비자를 신청해."
+   }
+  ],
+  "note": "embassy는 대사관이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deportation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "추방",
+  "meaning_en": "Forcing someone to leave a country.",
+  "examples": [
+   {
+    "en": "He faces <b>deportation</b>.",
+    "ko": "그는 추방될 처지다."
+   }
+  ],
+  "note": "deport는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "naturalization",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "귀화",
+  "meaning_en": "Becoming a citizen of another country.",
+  "examples": [
+   {
+    "en": "She passed her <b>naturalization</b> test.",
+    "ko": "그녀는 귀화 시험에 합격했다."
+   }
+  ],
+  "note": "naturalize는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "polling station",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "투표소",
+  "meaning_en": "A place where people vote.",
+  "examples": [
+   {
+    "en": "Long lines formed at the <b>polling station</b>.",
+    "ko": "투표소에 긴 줄이 생겼다."
+   }
+  ],
+  "note": "polling place라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "constituency",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선거구, 유권자",
+  "meaning_en": "An area that elects a representative.",
+  "examples": [
+   {
+    "en": "He visits his <b>constituency</b> every week.",
+    "ko": "그는 매주 지역구를 방문한다."
+   }
+  ],
+  "note": "constituent는 유권자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incumbent",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "현직자",
+  "meaning_en": "The person currently in office.",
+  "examples": [
+   {
+    "en": "The <b>incumbent</b> won re-election.",
+    "ko": "현직자가 재선에 성공했다."
+   }
+  ],
+  "note": "선거 뉴스 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "running mate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "러닝메이트, 부통령 후보",
+  "meaning_en": "A candidate's partner in an election.",
+  "examples": [
+   {
+    "en": "He chose a woman as his <b>running mate</b>.",
+    "ko": "그는 여성을 러닝메이트로 골랐다."
+   }
+  ],
+  "note": "미국 대선 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swing voter",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "부동층 유권자",
+  "meaning_en": "A voter who may vote for either side.",
+  "examples": [
+   {
+    "en": "Both parties are chasing <b>swing voters</b>.",
+    "ko": "양당 모두 부동층을 잡으려 한다."
+   }
+  ],
+  "note": "swing state는 경합 주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "approval rating",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "지지율",
+  "meaning_en": "Percentage of people who approve.",
+  "examples": [
+   {
+    "en": "The president's <b>approval rating</b> fell.",
+    "ko": "대통령 지지율이 떨어졌다."
+   }
+  ],
+  "note": "여론 조사 뉴스 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impeachment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄핵",
+  "meaning_en": "Formally charging a leader with misconduct.",
+  "examples": [
+   {
+    "en": "The parliament voted for <b>impeachment</b>.",
+    "ko": "의회가 탄핵을 가결했다."
+   }
+  ],
+  "note": "impeach는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coup",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "쿠데타",
+  "meaning_en": "A sudden illegal seizure of power.",
+  "examples": [
+   {
+    "en": "The army staged a <b>coup</b>.",
+    "ko": "군대가 쿠데타를 일으켰다."
+   }
+  ],
+  "note": "p는 묵음이에요(쿠)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "martial law",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "계엄령",
+  "meaning_en": "Military rule in an emergency.",
+  "examples": [
+   {
+    "en": "The government declared <b>martial law</b>.",
+    "ko": "정부가 계엄령을 선포했다."
+   }
+  ],
+  "note": "martial은 군사의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "civil rights",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시민권, 민권",
+  "meaning_en": "Rights of citizens to equal treatment.",
+  "examples": [
+   {
+    "en": "He fought for <b>civil rights</b>.",
+    "ko": "그는 민권을 위해 싸웠다."
+   }
+  ],
+  "note": "미국 민권 운동이 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "human rights",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인권",
+  "meaning_en": "Basic rights of every person.",
+  "examples": [
+   {
+    "en": "The group monitors <b>human rights</b> abuses.",
+    "ko": "그 단체는 인권 침해를 감시한다."
+   }
+  ],
+  "note": "국제 뉴스 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freedom of speech",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "표현의 자유",
+  "meaning_en": "The right to say what you think.",
+  "examples": [
+   {
+    "en": "<b>Freedom of speech</b> has limits.",
+    "ko": "표현의 자유에도 한계가 있다."
+   }
+  ],
+  "note": "free speech라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "censorship",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "검열",
+  "meaning_en": "Banning or cutting content.",
+  "examples": [
+   {
+    "en": "The film faced <b>censorship</b>.",
+    "ko": "그 영화는 검열을 받았다."
+   }
+  ],
+  "note": "censor는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "propaganda",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선전, 프로파간다",
+  "meaning_en": "Biased information to influence people.",
+  "examples": [
+   {
+    "en": "The posters were pure <b>propaganda</b>.",
+    "ko": "그 포스터는 순전히 선전물이었다."
+   }
+  ],
+  "note": "부정적인 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dictatorship",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "독재 (국가)",
+  "meaning_en": "Rule by one person with total power.",
+  "examples": [
+   {
+    "en": "The country was a <b>dictatorship</b> for decades.",
+    "ko": "그 나라는 수십 년간 독재 국가였다."
+   }
+  ],
+  "note": "dictator는 독재자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monarchy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군주제",
+  "meaning_en": "Rule by a king or queen.",
+  "examples": [
+   {
+    "en": "The UK is a constitutional <b>monarchy</b>.",
+    "ko": "영국은 입헌 군주국이다."
+   }
+  ],
+  "note": "monarch는 군주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "republic",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공화국",
+  "meaning_en": "A country without a king, with elected leaders.",
+  "examples": [
+   {
+    "en": "Korea is a democratic <b>republic</b>.",
+    "ko": "한국은 민주 공화국이다."
+   }
+  ],
+  "note": "Republic of Korea가 정식 국호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "federal",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "연방의",
+  "meaning_en": "Related to central government in a federation.",
+  "examples": [
+   {
+    "en": "It's a <b>federal</b> crime.",
+    "ko": "그건 연방 범죄다."
+   }
+  ],
+  "note": "FBI의 F예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "province",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "지방, 도",
+  "meaning_en": "A large region of a country.",
+  "examples": [
+   {
+    "en": "Jeju is a special self-governing <b>province</b>.",
+    "ko": "제주는 특별자치도다."
+   }
+  ],
+  "note": "the provinces는 지방이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "territory",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "영토, 영역",
+  "meaning_en": "Land controlled by a country; an area.",
+  "examples": [
+   {
+    "en": "That's my <b>territory</b>; stay out.",
+    "ko": "거긴 내 구역이야, 들어오지 마."
+   }
+  ],
+  "note": "comes with the territory는 당연히 따르는 거다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "colony",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "식민지, 군집",
+  "meaning_en": "A land ruled by another country; a group of animals.",
+  "examples": [
+   {
+    "en": "India was once a British <b>colony</b>.",
+    "ko": "인도는 한때 영국 식민지였다."
+   }
+  ],
+  "note": "개미 군집도 colony예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "independence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "독립",
+  "meaning_en": "Freedom from control.",
+  "examples": [
+   {
+    "en": "The country gained <b>independence</b> in 1945.",
+    "ko": "그 나라는 1945년에 독립했다."
+   }
+  ],
+  "note": "Independence Day는 독립 기념일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "uprising",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "봉기",
+  "meaning_en": "A revolt by people.",
+  "examples": [
+   {
+    "en": "The <b>uprising</b> was crushed by the army.",
+    "ko": "봉기는 군대에 진압됐다."
+   }
+  ],
+  "note": "rise up에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "civil war",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "내전",
+  "meaning_en": "A war between groups in one country.",
+  "examples": [
+   {
+    "en": "The <b>civil war</b> lasted four years.",
+    "ko": "내전은 4년간 이어졌다."
+   }
+  ],
+  "note": "the Civil War는 미국 남북 전쟁이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "peace talks",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "평화 회담",
+  "meaning_en": "Negotiations to end a conflict.",
+  "examples": [
+   {
+    "en": "<b>Peace talks</b> resume next week.",
+    "ko": "평화 회담이 다음 주 재개된다."
+   }
+  ],
+  "note": "talks는 회담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "humanitarian aid",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인도적 지원",
+  "meaning_en": "Help for people in crisis.",
+  "examples": [
+   {
+    "en": "The UN sent <b>humanitarian aid</b>.",
+    "ko": "유엔이 인도적 지원을 보냈다."
+   }
+  ],
+  "note": "humanitarian은 인도주의적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "NGO",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "비정부 기구",
+  "meaning_en": "Non-governmental organization.",
+  "examples": [
+   {
+    "en": "She works for an <b>NGO</b> in Africa.",
+    "ko": "그녀는 아프리카에서 NGO 일을 한다."
+   }
+  ],
+  "note": "non-profit과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "activism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "행동주의, 사회 운동",
+  "meaning_en": "Taking action for social change.",
+  "examples": [
+   {
+    "en": "Her <b>activism</b> started in college.",
+    "ko": "그녀의 사회 운동은 대학 때 시작됐다."
+   }
+  ],
+  "note": "activist는 운동가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "public opinion",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "여론",
+  "meaning_en": "What most people think.",
+  "examples": [
+   {
+    "en": "<b>Public opinion</b> has turned against the plan.",
+    "ko": "여론이 그 계획에 등을 돌렸다."
+   }
+  ],
+  "note": "opinion poll은 여론 조사예요."
+ }
+]

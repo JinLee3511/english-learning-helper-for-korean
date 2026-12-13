@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "We have a mole",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "내부 첩자가 있어",
+  "meaning_en": "Someone inside is secretly working for the enemy.",
+  "examples": [
+   {
+    "en": "They knew our every move. <b>We have a mole</b>.",
+    "ko": "우리 움직임을 다 알고 있었어. 내부에 첩자가 있어."
+   }
+  ],
+  "note": "mole(두더지)이 '스파이'라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go dark",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "연락을 끊다, 잠적하다",
+  "meaning_en": "To stop all communication.",
+  "examples": [
+   {
+    "en": "If anything goes wrong, <b>go dark</b>.",
+    "ko": "무슨 일 생기면 바로 연락 끊고 잠적해."
+   }
+  ],
+  "note": "통신을 차단한다는 첩보물 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Eyes on the target",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "목표물 확인",
+  "meaning_en": "I can see the person we're watching.",
+  "examples": [
+   {
+    "en": "<b>Eyes on the target</b>. He's leaving the hotel.",
+    "ko": "목표물 확인. 호텔을 나서고 있다."
+   }
+  ],
+  "note": "무전 교신에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The package is secure",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "물건(사람) 확보 완료",
+  "meaning_en": "The item or person has been safely obtained.",
+  "examples": [
+   {
+    "en": "<b>The package is secure</b>. Heading to extraction.",
+    "ko": "대상 확보 완료. 탈출 지점으로 이동한다."
+   }
+  ],
+  "note": "package는 암호처럼 사람·물건을 가리켜요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Abort the mission",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "작전 중단",
+  "meaning_en": "Stop the operation immediately.",
+  "examples": [
+   {
+    "en": "It's a trap! <b>Abort the mission</b>!",
+    "ko": "함정이야! 작전 중단!"
+   }
+  ],
+  "note": "Abort! 한 단어로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Extraction point",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "탈출 지점",
+  "meaning_en": "The place where a team is picked up.",
+  "examples": [
+   {
+    "en": "Get to the <b>extraction point</b> in five minutes.",
+    "ko": "5분 안에 탈출 지점으로 가."
+   }
+  ],
+  "note": "exfil이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We're blown",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "정체가 탄로 났어",
+  "meaning_en": "Our secret identity has been discovered.",
+  "examples": [
+   {
+    "en": "They recognized me. <b>We're blown</b>.",
+    "ko": "날 알아봤어. 정체가 들통났어."
+   }
+  ],
+  "note": "cover is blown과 같은 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Need-to-know basis",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "알 필요가 있는 사람만",
+  "meaning_en": "Information shared only with those who must know.",
+  "examples": [
+   {
+    "en": "Sorry, it's on a <b>need-to-know basis</b>.",
+    "ko": "미안, 알아야 할 사람만 알 수 있어."
+   }
+  ],
+  "note": "비밀을 지킬 때 농담조로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Wheels up",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "이륙한다, 출발한다",
+  "meaning_en": "The plane is taking off; we're leaving.",
+  "examples": [
+   {
+    "en": "<b>Wheels up</b> in ten minutes.",
+    "ko": "10분 후 이륙이다."
+   }
+  ],
+  "note": "비행기 바퀴가 올라간다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Radio silence",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "무선 침묵, 연락 두절",
+  "meaning_en": "No communication.",
+  "examples": [
+   {
+    "en": "We maintain <b>radio silence</b> until we cross the border.",
+    "ko": "국경을 넘을 때까지 무선 침묵을 유지한다."
+   }
+  ],
+  "note": "일상에서는 '연락 두절'이라는 뜻으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dead drop",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "비밀 접선 장소",
+  "meaning_en": "A hidden place for secretly passing items.",
+  "examples": [
+   {
+    "en": "Leave the files at the <b>dead drop</b>.",
+    "ko": "서류를 비밀 접선 장소에 두고 가."
+   }
+  ],
+  "note": "직접 만나지 않고 전달하는 방법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Safe house",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "은신처",
+  "meaning_en": "A secret place where people can hide safely.",
+  "examples": [
+   {
+    "en": "Take her to the <b>safe house</b>.",
+    "ko": "그녀를 은신처로 데려가."
+   }
+  ],
+  "note": "증인 보호·첩보물에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Plausible deniability",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "그럴듯한 부인 가능성",
+  "meaning_en": "The ability to deny knowing about something.",
+  "examples": [
+   {
+    "en": "Don't tell me the details. I need <b>plausible deniability</b>.",
+    "ko": "자세히 말하지 마. 나중에 모른다고 할 수 있어야 해."
+   }
+  ],
+  "note": "정치 스릴러 단골 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Inside man",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄",
+  "meaning_ko": "내부 협력자",
+  "meaning_en": "A person inside who helps criminals.",
+  "examples": [
+   {
+    "en": "The heist only worked because they had an <b>inside man</b>.",
+    "ko": "내부 협력자가 있어서 그 강도가 성공한 거야."
+   }
+  ],
+  "note": "케이퍼 무비 단골 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "One last job",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄",
+  "meaning_ko": "딱 한 탕만 더",
+  "meaning_en": "A final crime before retiring.",
+  "examples": [
+   {
+    "en": "Just <b>one last job</b>, and then I'm out.",
+    "ko": "딱 한 탕만 더 하고 손 뗄 거야."
+   }
+  ],
+  "note": "대부분 잘못되는 클리셰예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Everyone knows their part",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄",
+  "meaning_ko": "다들 자기 역할 알지?",
+  "meaning_en": "Each person understands their role.",
+  "examples": [
+   {
+    "en": "Okay, <b>everyone knows their part</b>? Let's go.",
+    "ko": "좋아, 다들 자기 역할 알지? 가자."
+   }
+  ],
+  "note": "작전 직전 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Clean getaway",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄",
+  "meaning_ko": "깔끔한 도주",
+  "meaning_en": "Escaping without being caught.",
+  "examples": [
+   {
+    "en": "We made a <b>clean getaway</b>.",
+    "ko": "우리는 깔끔하게 도망쳤어."
+   }
+  ],
+  "note": "getaway car(도주 차량)."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's too quiet",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄",
+  "meaning_ko": "너무 조용한데",
+  "meaning_en": "Something bad is probably about to happen.",
+  "examples": [
+   {
+    "en": "I don't like this. <b>It's too quiet</b>.",
+    "ko": "느낌이 안 좋아. 너무 조용해."
+   }
+  ],
+  "note": "공포·액션 클리셰 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Lie low",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄",
+  "meaning_ko": "몸을 숨기다, 잠잠히 지내다",
+  "meaning_en": "To stay hidden for a while.",
+  "examples": [
+   {
+    "en": "We need to <b>lie low</b> until this blows over.",
+    "ko": "이 일이 잠잠해질 때까지 숨어 지내야 해."
+   }
+  ],
+  "note": "keep a low profile과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Engage!",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "출발! 실행!",
+  "meaning_en": "Start moving (a ship).",
+  "examples": [
+   {
+    "en": "Set a course for the station. <b>Engage!</b>",
+    "ko": "정거장으로 항로 설정. 출발!"
+   }
+  ],
+  "note": "SF 함선 지휘관 대사로 유명해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Shields up!",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "방어막 올려!",
+  "meaning_en": "Activate the protective shields.",
+  "examples": [
+   {
+    "en": "Incoming fire! <b>Shields up!</b>",
+    "ko": "적 포격이다! 방어막 올려!"
+   }
+  ],
+  "note": "SF 우주전 단골 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Set a course for",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "~로 항로를 설정하라",
+  "meaning_en": "Plan the route to a destination.",
+  "examples": [
+   {
+    "en": "<b>Set a course for</b> Mars.",
+    "ko": "화성으로 항로를 설정하라."
+   }
+  ],
+  "note": "항해·우주선 지휘 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hull breach",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "선체 파손",
+  "meaning_en": "A hole in a ship's outer wall.",
+  "examples": [
+   {
+    "en": "<b>Hull breach</b> on deck four!",
+    "ko": "4번 갑판 선체 파손!"
+   }
+  ],
+  "note": "SF·잠수함 영화에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We've lost contact",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "교신이 끊겼다",
+  "meaning_en": "Communication has stopped.",
+  "examples": [
+   {
+    "en": "<b>We've lost contact</b> with the away team.",
+    "ko": "원정대와 교신이 끊겼습니다."
+   }
+  ],
+  "note": "긴장감을 높이는 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Run a diagnostic",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "진단을 돌려",
+  "meaning_en": "Check a system for problems.",
+  "examples": [
+   {
+    "en": "The engine's acting up. <b>Run a diagnostic</b>.",
+    "ko": "엔진이 이상해. 진단 돌려 봐."
+   }
+  ],
+  "note": "SF 기술 장면 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Permission to speak freely",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "솔직하게 말씀드려도 되겠습니까",
+  "meaning_en": "May I say what I really think?",
+  "examples": [
+   {
+    "en": "<b>Permission to speak freely</b>, sir?",
+    "ko": "솔직하게 말씀드려도 되겠습니까?"
+   }
+  ],
+  "note": "군대물에서 상관에게 하는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Permission granted",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "허가한다",
+  "meaning_en": "You may do what you asked.",
+  "examples": [
+   {
+    "en": "\"Permission to come aboard?\" \"<b>Permission granted</b>.\"",
+    "ko": "\"승선해도 되겠습니까?\" \"허가한다.\""
+   }
+  ],
+  "note": "Request denied(요청 거부)와 짝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I yield the floor",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "발언권을 넘기겠습니다",
+  "meaning_en": "I give up my turn to speak.",
+  "examples": [
+   {
+    "en": "Thank you, Madam Speaker. <b>I yield the floor</b>.",
+    "ko": "감사합니다, 의장님. 발언을 마치겠습니다."
+   }
+  ],
+  "note": "의회 장면에 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The ayes have it",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "찬성이 우세합니다",
+  "meaning_en": "The vote passes.",
+  "examples": [
+   {
+    "en": "<b>The ayes have it</b>. The motion carries.",
+    "ko": "찬성이 우세합니다. 안건은 통과됐습니다."
+   }
+  ],
+  "note": "aye = 찬성."
+ },
+ {
+  "level": "advanced",
+  "expression": "No comment",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "노코멘트",
+  "meaning_en": "I won't answer that.",
+  "examples": [
+   {
+    "en": "\"Are you running for president?\" \"<b>No comment</b>.\"",
+    "ko": "\"대통령 출마하시나요?\" \"노코멘트.\""
+   }
+  ],
+  "note": "기자 질문을 피할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Leak the story",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "언론에 흘리다",
+  "meaning_en": "To secretly give information to the press.",
+  "examples": [
+   {
+    "en": "Someone <b>leaked the story</b> to the Times.",
+    "ko": "누가 그 얘기를 언론에 흘렸어."
+   }
+  ],
+  "note": "명사 leak(유출)."
+ },
+ {
+  "level": "advanced",
+  "expression": "Spin it",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "포장하다, 유리하게 해석하다",
+  "meaning_en": "To present information in a favorable way.",
+  "examples": [
+   {
+    "en": "It's bad news. How do we <b>spin it</b>?",
+    "ko": "악재야. 어떻게 포장하지?"
+   }
+  ],
+  "note": "spin doctor(홍보 전문가)."
+ },
+ {
+  "level": "advanced",
+  "expression": "Damage control",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "사태 수습",
+  "meaning_en": "Actions to limit harm after a mistake.",
+  "examples": [
+   {
+    "en": "We're in full <b>damage control</b> mode.",
+    "ko": "지금 완전 사태 수습 모드야."
+   }
+  ],
+  "note": "PR 위기 대응을 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Talking points",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "핵심 발언 요지",
+  "meaning_en": "Prepared key points to say.",
+  "examples": [
+   {
+    "en": "Stick to the <b>talking points</b>.",
+    "ko": "준비한 요지에서 벗어나지 마."
+   }
+  ],
+  "note": "정치·홍보에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We need a statement",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "공식 입장이 필요해",
+  "meaning_en": "We must publicly respond.",
+  "examples": [
+   {
+    "en": "The press is outside. <b>We need a statement</b>.",
+    "ko": "기자들이 밖에 있어. 공식 입장이 필요해."
+   }
+  ],
+  "note": "위기 대응 장면 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Concede the race",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "패배를 인정하다",
+  "meaning_en": "To admit losing an election.",
+  "examples": [
+   {
+    "en": "He refused to <b>concede the race</b>.",
+    "ko": "그는 선거 패배를 인정하지 않았어."
+   }
+  ],
+  "note": "concession speech(패배 승복 연설)."
+ },
+ {
+  "level": "advanced",
+  "expression": "Your Majesty",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 사극",
+  "meaning_ko": "폐하",
+  "meaning_en": "A formal title for a king or queen.",
+  "examples": [
+   {
+    "en": "<b>Your Majesty</b>, the ambassador has arrived.",
+    "ko": "폐하, 대사가 도착했습니다."
+   }
+  ],
+  "note": "Your Highness는 왕자·공주에게 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Long live the king!",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 사극",
+  "meaning_ko": "국왕 만세!",
+  "meaning_en": "A cheer for the king.",
+  "examples": [
+   {
+    "en": "The crowd shouted, \"<b>Long live the king!</b>\"",
+    "ko": "군중이 \"국왕 만세!\"라고 외쳤어."
+   }
+  ],
+  "note": "새 왕이 즉위할 때 외쳐요."
+ },
+ {
+  "level": "advanced",
+  "expression": "By order of the king",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 사극",
+  "meaning_ko": "왕명에 따라",
+  "meaning_en": "Because the king commanded it.",
+  "examples": [
+   {
+    "en": "<b>By order of the king</b>, the gates are closed.",
+    "ko": "왕명에 따라 성문을 닫는다."
+   }
+  ],
+  "note": "포고문 형식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I demand satisfaction",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 사극",
+  "meaning_ko": "결투를 신청하오",
+  "meaning_en": "I challenge you to a duel.",
+  "examples": [
+   {
+    "en": "You've insulted my honor. <b>I demand satisfaction</b>.",
+    "ko": "내 명예를 모욕했으니 결투를 신청하오."
+   }
+  ],
+  "note": "옛 결투 문화에서 온 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "You rang?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "부르셨습니까?",
+  "meaning_en": "Did you call for me?",
+  "examples": [
+   {
+    "en": "*appears suddenly* \"<b>You rang?</b>\"",
+    "ko": "*갑자기 나타나며* \"부르셨습니까?\""
+   }
+  ],
+  "note": "집사 캐릭터의 단골 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Did I say that out loud?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "내가 그걸 소리 내서 말했어?",
+  "meaning_en": "I didn't mean for you to hear that.",
+  "examples": [
+   {
+    "en": "\"You think I'm weird?\" \"<b>Did I say that out loud?</b>\"",
+    "ko": "\"내가 이상하다고?\" \"그걸 내가 입 밖으로 냈어?\""
+   }
+  ],
+  "note": "시트콤 단골 개그예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "And scene",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "자, 컷 (연기 끝)",
+  "meaning_en": "Used to mark the end of a dramatic moment.",
+  "examples": [
+   {
+    "en": "\"I'm leaving forever!\" *slams door* <b>And scene</b>.",
+    "ko": "\"영원히 떠날 거야!\" *문 쾅* 자, 컷."
+   }
+  ],
+  "note": "과장된 상황을 장난스럽게 마무리해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Previously on",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "지난 이야기",
+  "meaning_en": "The recap at the start of an episode.",
+  "examples": [
+   {
+    "en": "<b>Previously on</b> the show: Jake lost his job.",
+    "ko": "지난 이야기: 제이크가 직장을 잃었다."
+   }
+  ],
+  "note": "일상 대화에서 농담으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "To be continued",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "다음 회에 계속",
+  "meaning_en": "The story will continue later.",
+  "examples": [
+   {
+    "en": "And then the door opened... <b>to be continued</b>!",
+    "ko": "그리고 문이 열렸는데... 다음 회에 계속!"
+   }
+  ],
+  "note": "궁금하게 만들 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Plot twist",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "반전",
+  "meaning_en": "An unexpected development.",
+  "examples": [
+   {
+    "en": "<b>Plot twist</b>: the new boss is my ex.",
+    "ko": "반전: 새 상사가 내 전 애인이야."
+   }
+  ],
+  "note": "일상에서 놀라운 일을 말할 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Spoiler alert",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "스포 주의",
+  "meaning_en": "Warning that you'll reveal the ending.",
+  "examples": [
+   {
+    "en": "<b>Spoiler alert</b>: everyone dies.",
+    "ko": "스포 주의: 다 죽어."
+   }
+  ],
+  "note": "재미있게 과장할 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Wait for it",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "잠깐만, 기다려 봐",
+  "meaning_en": "Something good or funny is coming.",
+  "examples": [
+   {
+    "en": "Watch the dog... <b>wait for it</b>...",
+    "ko": "저 개 봐... 잠깐만 기다려 봐..."
+   }
+  ],
+  "note": "결정적 순간 직전에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Not the face!",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "얼굴은 안 돼!",
+  "meaning_en": "Please don't hit me in the face.",
+  "examples": [
+   {
+    "en": "\"I'm going to throw this pillow!\" \"<b>Not the face!</b>\"",
+    "ko": "\"베개 던진다!\" \"얼굴은 안 돼!\""
+   }
+  ],
+  "note": "코미디에서 과장해서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Roll credits",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시트콤",
+  "meaning_ko": "엔딩 크레딧 올려",
+  "meaning_en": "The end; that's the perfect ending.",
+  "examples": [
+   {
+    "en": "He fell in the pool. <b>Roll credits</b>.",
+    "ko": "그가 수영장에 빠졌어. 엔딩 크레딧 올려."
+   }
+  ],
+  "note": "완벽한 마무리를 농담처럼 표현해요."
+ }
+]

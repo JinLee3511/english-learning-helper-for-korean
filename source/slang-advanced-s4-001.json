@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "copacetic",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "괜찮은, 문제없는",
+  "meaning_en": "Fine; in good order.",
+  "examples": [
+   {
+    "en": "Everything's <b>copacetic</b> between us now.",
+    "ko": "이제 우리 사이 아무 문제 없어."
+   }
+  ],
+  "note": "약간 옛날 느낌의 미국 구어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gnarly",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "끝내주는; 끔찍한",
+  "meaning_en": "Excellent, or very bad/gross.",
+  "examples": [
+   {
+    "en": "That wave was <b>gnarly</b>, dude!",
+    "ko": "방금 그 파도 끝내줬어!"
+   }
+  ],
+  "note": "서퍼 슬랭에서 왔어요. 상처 같은 걸 보고 '끔찍하다'로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "janky",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "허접한, 엉성한",
+  "meaning_en": "Poor quality or unreliable.",
+  "examples": [
+   {
+    "en": "This app is so <b>janky</b>. It keeps crashing.",
+    "ko": "이 앱 진짜 허접해. 계속 튕겨."
+   }
+  ],
+  "note": "게임·IT 대화에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wonky",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "삐뚤어진, 이상한",
+  "meaning_en": "Crooked or not working right.",
+  "examples": [
+   {
+    "en": "The table leg is a bit <b>wonky</b>.",
+    "ko": "테이블 다리가 좀 삐뚤어."
+   }
+  ],
+  "note": "영국에서 특히 많이 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bonkers",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "미친, 정신 나간",
+  "meaning_en": "Crazy.",
+  "examples": [
+   {
+    "en": "The price of rent here is <b>bonkers</b>.",
+    "ko": "여기 월세 진짜 미쳤어."
+   }
+  ],
+  "note": "가볍고 유쾌한 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "schmooze",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "(인맥 쌓으려고) 친한 척하다",
+  "meaning_en": "To chat in a friendly way to gain an advantage.",
+  "examples": [
+   {
+    "en": "He spent the party <b>schmoozing</b> with investors.",
+    "ko": "그는 파티 내내 투자자들한테 싹싹하게 굴었어."
+   }
+  ],
+  "note": "이디시어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "schlep",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "(힘들게) 끌고 가다",
+  "meaning_en": "To carry something heavy or travel with effort.",
+  "examples": [
+   {
+    "en": "I had to <b>schlep</b> my bags across the city.",
+    "ko": "가방을 끌고 도시를 가로질러야 했어."
+   }
+  ],
+  "note": "뉴욕 쪽 구어에서 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "kvetch",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "투덜대다",
+  "meaning_en": "To complain a lot.",
+  "examples": [
+   {
+    "en": "Stop <b>kvetching</b> about the weather.",
+    "ko": "날씨 가지고 그만 투덜대."
+   }
+  ],
+  "note": "이디시어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chutzpah",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "뻔뻔함, 배짱",
+  "meaning_en": "Shameless boldness.",
+  "examples": [
+   {
+    "en": "He had the <b>chutzpah</b> to ask for a raise on his first day.",
+    "ko": "첫 출근 날 월급 올려 달라는 배짱이 있더라."
+   }
+  ],
+  "note": "긍정·부정 모두로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spiel",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "(장황한) 판매 멘트",
+  "meaning_en": "A long, rehearsed speech, often to sell something.",
+  "examples": [
+   {
+    "en": "The salesman gave me his whole <b>spiel</b>.",
+    "ko": "영업사원이 준비된 멘트를 다 늘어놓더라."
+   }
+  ],
+  "note": "'슈필'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "zhuzh",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "살짝 손봐서 멋을 내다",
+  "meaning_en": "To make something more stylish.",
+  "examples": [
+   {
+    "en": "Let me <b>zhuzh</b> your hair a little.",
+    "ko": "머리 좀 살짝 만져 줄게."
+   }
+  ],
+  "note": "'주즈'로 읽어요. 패션·인테리어에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "jonesing",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "몹시 당기는",
+  "meaning_en": "Craving something.",
+  "examples": [
+   {
+    "en": "I'm <b>jonesing</b> for a coffee.",
+    "ko": "커피가 너무 당겨."
+   }
+  ],
+  "note": "jonesing for + 대상."
+ },
+ {
+  "level": "advanced",
+  "expression": "hella",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "엄청, 완전",
+  "meaning_en": "Very; a lot.",
+  "examples": [
+   {
+    "en": "That concert was <b>hella</b> fun.",
+    "ko": "그 콘서트 완전 재밌었어."
+   }
+  ],
+  "note": "캘리포니아 북부에서 퍼진 슬랭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wicked",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "엄청, 끝내주는",
+  "meaning_en": "Very; excellent.",
+  "examples": [
+   {
+    "en": "That pizza was <b>wicked</b> good.",
+    "ko": "그 피자 완전 맛있었어."
+   }
+  ],
+  "note": "보스턴 지역 슬랭으로 유명해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "knackered",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "녹초가 된",
+  "meaning_en": "Extremely tired.",
+  "examples": [
+   {
+    "en": "I'm absolutely <b>knackered</b> after that hike.",
+    "ko": "등산하고 완전 녹초가 됐어."
+   }
+  ],
+  "note": "영국 슬랭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gutted",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "완전 실망한",
+  "meaning_en": "Very disappointed.",
+  "examples": [
+   {
+    "en": "I was <b>gutted</b> when they lost the final.",
+    "ko": "결승에서 져서 완전 속상했어."
+   }
+  ],
+  "note": "영국 슬랭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chuffed",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "아주 기쁜",
+  "meaning_en": "Very pleased.",
+  "examples": [
+   {
+    "en": "She was <b>chuffed</b> with her exam results.",
+    "ko": "그녀는 시험 결과에 완전 기뻐했어."
+   }
+  ],
+  "note": "chuffed to bits(엄청 기쁜)."
+ },
+ {
+  "level": "advanced",
+  "expression": "skint",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "빈털터리인",
+  "meaning_en": "Having no money.",
+  "examples": [
+   {
+    "en": "I can't go out. I'm <b>skint</b>.",
+    "ko": "못 나가. 나 빈털터리야."
+   }
+  ],
+  "note": "broke의 영국식 슬랭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gobsmacked",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "너무 놀라 말문이 막힌",
+  "meaning_en": "Extremely surprised.",
+  "examples": [
+   {
+    "en": "I was <b>gobsmacked</b> by the news.",
+    "ko": "그 소식에 말문이 막혔어."
+   }
+  ],
+  "note": "gob은 '입'이라는 영국 속어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "faff",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "꾸물거리다, 시간 낭비하다",
+  "meaning_en": "To waste time doing unimportant things.",
+  "examples": [
+   {
+    "en": "Stop <b>faffing</b> about and get ready!",
+    "ko": "꾸물대지 말고 준비해!"
+   }
+  ],
+  "note": "faff around/about 형태로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "naff",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "촌스러운, 구린",
+  "meaning_en": "Uncool or tacky.",
+  "examples": [
+   {
+    "en": "That sweater is a bit <b>naff</b>.",
+    "ko": "그 스웨터 좀 촌스럽다."
+   }
+  ],
+  "note": "영국 슬랭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "minted",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "돈 많은",
+  "meaning_en": "Very rich.",
+  "examples": [
+   {
+    "en": "His family is <b>minted</b>.",
+    "ko": "걔네 집 완전 부자야."
+   }
+  ],
+  "note": "영국 슬랭이에요. loaded와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dodgy",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "수상한, 미덥지 않은",
+  "meaning_en": "Suspicious or unreliable.",
+  "examples": [
+   {
+    "en": "That website looks a bit <b>dodgy</b>.",
+    "ko": "그 사이트 좀 수상해 보여."
+   }
+  ],
+  "note": "sketchy의 영국식 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quid",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "파운드 (돈)",
+  "meaning_en": "Pound (money).",
+  "examples": [
+   {
+    "en": "Can you lend me ten <b>quid</b>?",
+    "ko": "10파운드만 빌려줄래?"
+   }
+  ],
+  "note": "복수형도 quid예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "innit",
+  "type": "슬랭",
+  "context": "일상 · 영국 슬랭",
+  "meaning_ko": "그렇지 않아?",
+  "meaning_en": "Isn't it? (used for emphasis)",
+  "examples": [
+   {
+    "en": "It's cold today, <b>innit</b>?",
+    "ko": "오늘 춥다, 그치?"
+   }
+  ],
+  "note": "isn't it의 줄임말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "throw hands",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "주먹다짐하다",
+  "meaning_en": "To get into a physical fight.",
+  "examples": [
+   {
+    "en": "They almost <b>threw hands</b> over a parking spot.",
+    "ko": "주차 자리 때문에 거의 주먹다짐할 뻔했어."
+   }
+  ],
+  "note": "미국 젊은 층 슬랭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "finna",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "~하려고 해",
+  "meaning_en": "Going to; about to.",
+  "examples": [
+   {
+    "en": "I'm <b>finna</b> head out.",
+    "ko": "나 이제 나가려고."
+   }
+  ],
+  "note": "fixing to에서 줄었어요. 남부·흑인 영어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "glazing",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "과하게 칭찬하기, 빨아 주기",
+  "meaning_en": "Praising someone excessively.",
+  "examples": [
+   {
+    "en": "Stop <b>glazing</b> him. He's not that good.",
+    "ko": "걔 그만 띄워. 그렇게 잘하진 않아."
+   }
+  ],
+  "note": "SNS에서 2024년 전후로 유행했어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "aura",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "아우라, 분위기 점수",
+  "meaning_en": "Cool presence or vibe (online slang).",
+  "examples": [
+   {
+    "en": "Tripping on stage? That's minus 1,000 <b>aura</b>.",
+    "ko": "무대에서 넘어졌어? 아우라 천 점 깎였다."
+   }
+  ],
+  "note": "점수처럼 장난스럽게 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "yap",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "나불대다",
+  "meaning_en": "To talk too much.",
+  "examples": [
+   {
+    "en": "He <b>yapped</b> for an hour about crypto.",
+    "ko": "그가 한 시간 동안 코인 얘기를 나불댔어."
+   }
+  ],
+  "note": "stop yapping(그만 떠들어)."
+ },
+ {
+  "level": "advanced",
+  "expression": "opp",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "적, 상대",
+  "meaning_en": "An enemy or rival.",
+  "examples": [
+   {
+    "en": "Don't trust him. He's an <b>opp</b>.",
+    "ko": "걔 믿지 마. 적이야."
+   }
+  ],
+  "note": "opposition에서 왔어요. 장난으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "let him cook",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "(끝까지) 하게 놔둬",
+  "meaning_en": "Let him do his thing; trust his process.",
+  "examples": [
+   {
+    "en": "His idea sounds weird, but <b>let him cook</b>.",
+    "ko": "아이디어가 이상해 보여도 일단 하게 둬 봐."
+   }
+  ],
+  "note": "대상에 따라 let her cook 등으로 바꿔요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fumble the bag",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "(좋은 기회를) 날리다",
+  "meaning_en": "To waste a great opportunity.",
+  "examples": [
+   {
+    "en": "He quit before the IPO. He <b>fumbled the bag</b>.",
+    "ko": "상장 직전에 그만뒀대. 기회 날렸지."
+   }
+  ],
+  "note": "bag은 돈·기회를 뜻해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gassed up",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "(칭찬에) 우쭐해진",
+  "meaning_en": "Overly confident or hyped up.",
+  "examples": [
+   {
+    "en": "Don't get too <b>gassed up</b> over one compliment.",
+    "ko": "칭찬 하나에 너무 우쭐하지 마."
+   }
+  ],
+  "note": "gas someone up(치켜세우다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "side-eye",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "곁눈질, 못마땅한 눈빛",
+  "meaning_en": "A look of suspicion or disapproval.",
+  "examples": [
+   {
+    "en": "She gave me major <b>side-eye</b> when I took the last slice.",
+    "ko": "마지막 조각 먹으니까 그녀가 엄청 째려봤어."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pick-me",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "(이성에게) 잘 보이려고 남 깎아내리는 사람",
+  "meaning_en": "Someone who seeks approval by putting others down.",
+  "examples": [
+   {
+    "en": "She's such a <b>pick-me</b>.",
+    "ko": "걔 완전 관심 구걸 스타일이야."
+   }
+  ],
+  "note": "비하적인 표현이라 조심해서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "beige flag",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "살짝 특이한 점 (빨간 신호도 초록 신호도 아닌)",
+  "meaning_en": "A quirky but harmless trait in a partner.",
+  "examples": [
+   {
+    "en": "He names all his plants. It's a <b>beige flag</b>.",
+    "ko": "그 사람 화분마다 이름 붙여. 무해한 특이점이야."
+   }
+  ],
+  "note": "red/green flag에서 파생됐어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brain rot",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "(쓸데없는 영상으로) 뇌가 썩는 것",
+  "meaning_en": "Mental decline from too much low-quality content.",
+  "examples": [
+   {
+    "en": "Three hours of short videos? That's pure <b>brain rot</b>.",
+    "ko": "숏폼 세 시간? 완전 뇌 썩는 거야."
+   }
+  ],
+  "note": "옥스퍼드 올해의 단어로도 뽑혔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cheugy",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "한물간, 촌스러운",
+  "meaning_en": "Outdated and trying too hard.",
+  "examples": [
+   {
+    "en": "Minion memes are kind of <b>cheugy</b> now.",
+    "ko": "미니언 밈은 이제 좀 한물갔어."
+   }
+  ],
+  "note": "'츄기'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "periodt",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "끝, 더 말할 것도 없어",
+  "meaning_en": "End of discussion (emphatic).",
+  "examples": [
+   {
+    "en": "She's the best singer of our generation, <b>periodt</b>.",
+    "ko": "그녀가 우리 세대 최고의 가수야. 끝."
+   }
+  ],
+  "note": "period(마침표)를 강조한 형태예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "snatched",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "완벽하게 멋진, 핏이 미친",
+  "meaning_en": "Looking amazing, especially well-fitted.",
+  "examples": [
+   {
+    "en": "Your outfit is <b>snatched</b>!",
+    "ko": "오늘 옷 핏 미쳤다!"
+   }
+  ],
+  "note": "허리가 잘록해 보일 때 특히 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deadass",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "진짜로, 진심으로",
+  "meaning_en": "Seriously; for real.",
+  "examples": [
+   {
+    "en": "I'm <b>deadass</b> not going.",
+    "ko": "나 진심 안 가."
+   }
+  ],
+  "note": "뉴욕 슬랭에서 왔어요. ass가 들어가 거친 편이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "left on read",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "읽씹당한",
+  "meaning_en": "When someone reads your message but doesn't reply.",
+  "examples": [
+   {
+    "en": "I texted her yesterday and got <b>left on read</b>.",
+    "ko": "어제 문자 보냈는데 읽씹당했어."
+   }
+  ],
+  "note": "leave someone on read(읽씹하다)."
+ },
+ {
+  "level": "advanced",
+  "expression": "soft launch",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "(연애를) 살짝 공개하다",
+  "meaning_en": "To hint at a new relationship online.",
+  "examples": [
+   {
+    "en": "She <b>soft launched</b> her boyfriend with a photo of his hand.",
+    "ko": "그녀는 남친 손만 나온 사진으로 연애를 슬쩍 공개했어."
+   }
+  ],
+  "note": "얼굴까지 공개하면 hard launch예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quiet quitting",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "조용한 사직 (최소한만 일하기)",
+  "meaning_en": "Doing only the minimum required at work.",
+  "examples": [
+   {
+    "en": "He's not lazy. He's <b>quiet quitting</b>.",
+    "ko": "그는 게으른 게 아니라 딱 필요한 만큼만 일하는 거야."
+   }
+  ],
+  "note": "실제로 퇴사하는 건 아니에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rage-bait",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "분노 유발 콘텐츠",
+  "meaning_en": "Content made to make people angry for engagement.",
+  "examples": [
+   {
+    "en": "Don't reply. That post is <b>rage-bait</b>.",
+    "ko": "답하지 마. 그거 어그로성 글이야."
+   }
+  ],
+  "note": "clickbait에서 파생됐어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chronically online",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "인터넷에 절어 사는",
+  "meaning_en": "Spending so much time online that it affects your views.",
+  "examples": [
+   {
+    "en": "Only someone <b>chronically online</b> would argue about that.",
+    "ko": "그걸로 싸우는 건 인터넷에 절어 사는 사람뿐이야."
+   }
+  ],
+  "note": "touch grass와 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "the math ain't mathing",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "말이 안 맞아, 계산이 안 나와",
+  "meaning_en": "Something doesn't add up.",
+  "examples": [
+   {
+    "en": "He says he's broke but just bought a car? <b>The math ain't mathing</b>.",
+    "ko": "돈 없다더니 차를 샀다고? 말이 안 맞잖아."
+   }
+  ],
+  "note": "앞뒤가 안 맞는 상황을 비꼬아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rizzler",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "작업의 달인",
+  "meaning_en": "Someone with great charm.",
+  "examples": [
+   {
+    "en": "He's the ultimate <b>rizzler</b>.",
+    "ko": "걔는 최고의 작업남이야."
+   }
+  ],
+  "note": "rizz에서 파생됐어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "big back",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "(먹는 걸 좋아하는) 대식가",
+  "meaning_en": "A person who loves eating a lot.",
+  "examples": [
+   {
+    "en": "Ordering three desserts? Such a <b>big back</b>.",
+    "ko": "디저트 세 개 시킨다고? 완전 먹보네."
+   }
+  ],
+  "note": "친구끼리 장난으로 써요."
+ }
+]

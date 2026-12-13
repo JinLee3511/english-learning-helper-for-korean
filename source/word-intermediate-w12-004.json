@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "wildlife",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "야생 동물",
+  "meaning_en": "Animals living in nature.",
+  "examples": [
+   {
+    "en": "The park is full of <b>wildlife</b>.",
+    "ko": "그 공원엔 야생 동물이 가득하다."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "habitat",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "서식지",
+  "meaning_en": "The natural home of an animal.",
+  "examples": [
+   {
+    "en": "Pollution is destroying their <b>habitat</b>.",
+    "ko": "오염이 그들의 서식지를 파괴하고 있다."
+   }
+  ],
+  "note": "natural habitat로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "conservation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보존, 보호",
+  "meaning_en": "Protecting nature or resources.",
+  "examples": [
+   {
+    "en": "Water <b>conservation</b> is important in summer.",
+    "ko": "여름엔 물 절약이 중요하다."
+   }
+  ],
+  "note": "conserve는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reporter",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기자",
+  "meaning_en": "A person who reports news.",
+  "examples": [
+   {
+    "en": "A <b>reporter</b> asked the mayor a tough question.",
+    "ko": "한 기자가 시장에게 날카로운 질문을 했다."
+   }
+  ],
+  "note": "journalist와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "correspondent",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "특파원",
+  "meaning_en": "A reporter in another place.",
+  "examples": [
+   {
+    "en": "Our <b>correspondent</b> in Tokyo has more.",
+    "ko": "도쿄 특파원이 자세히 전해 드립니다."
+   }
+  ],
+  "note": "뉴스 진행자가 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "editor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "편집자",
+  "meaning_en": "A person who checks and changes writing.",
+  "examples": [
+   {
+    "en": "The <b>editor</b> cut half my article.",
+    "ko": "편집자가 내 기사 절반을 잘랐다."
+   }
+  ],
+  "note": "edit은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "media",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "언론, 매체",
+  "meaning_en": "News organizations as a group.",
+  "examples": [
+   {
+    "en": "The <b>media</b> loves a scandal.",
+    "ko": "언론은 스캔들을 좋아한다."
+   }
+  ],
+  "note": "social media는 SNS예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "broadcast",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "방송",
+  "meaning_en": "A TV or radio program.",
+  "examples": [
+   {
+    "en": "The live <b>broadcast</b> starts at eight.",
+    "ko": "생방송은 8시에 시작한다."
+   }
+  ],
+  "note": "동사로 방송하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "statistics",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "통계",
+  "meaning_en": "Numbers that show facts.",
+  "examples": [
+   {
+    "en": "<b>Statistics</b> show crime is falling.",
+    "ko": "통계에 따르면 범죄가 줄고 있다."
+   }
+  ],
+  "note": "stats로 줄여 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "announcement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "발표, 공지",
+  "meaning_en": "A public statement of news.",
+  "examples": [
+   {
+    "en": "The company made a big <b>announcement</b>.",
+    "ko": "회사가 중대 발표를 했다."
+   }
+  ],
+  "note": "announce는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "statement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "성명, 진술",
+  "meaning_en": "A formal written or spoken message.",
+  "examples": [
+   {
+    "en": "The police released a <b>statement</b>.",
+    "ko": "경찰이 성명을 발표했다."
+   }
+  ],
+  "note": "bank statement는 은행 거래 내역서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spokesperson",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대변인",
+  "meaning_en": "A person who speaks for a group.",
+  "examples": [
+   {
+    "en": "A <b>spokesperson</b> denied the rumors.",
+    "ko": "대변인이 소문을 부인했다."
+   }
+  ],
+  "note": "성별 중립 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "press conference",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기자 회견",
+  "meaning_en": "A meeting where reporters ask questions.",
+  "examples": [
+   {
+    "en": "The coach held a <b>press conference</b>.",
+    "ko": "감독이 기자 회견을 열었다."
+   }
+  ],
+  "note": "press는 언론이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "controversy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "논란",
+  "meaning_en": "Public disagreement.",
+  "examples": [
+   {
+    "en": "The ad caused a lot of <b>controversy</b>.",
+    "ko": "그 광고는 큰 논란을 일으켰다."
+   }
+  ],
+  "note": "controversial은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "opposition",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반대, 야당",
+  "meaning_en": "Disagreement; the political party not in power.",
+  "examples": [
+   {
+    "en": "The plan faced strong <b>opposition</b>.",
+    "ko": "그 계획은 강한 반대에 부딪혔다."
+   }
+  ],
+  "note": "the opposition은 야당이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coalition",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "연합",
+  "meaning_en": "A group joined for a purpose.",
+  "examples": [
+   {
+    "en": "They formed a <b>coalition</b> government.",
+    "ko": "그들은 연립 정부를 구성했다."
+   }
+  ],
+  "note": "정당·국가 연합에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reform",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "개혁",
+  "meaning_en": "A change to improve a system.",
+  "examples": [
+   {
+    "en": "The school needs <b>reform</b>.",
+    "ko": "그 학교는 개혁이 필요하다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "regulation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "규제, 규정",
+  "meaning_en": "An official rule.",
+  "examples": [
+   {
+    "en": "New safety <b>regulations</b> start next month.",
+    "ko": "새 안전 규정이 다음 달 시행된다."
+   }
+  ],
+  "note": "regulate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surplus",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "흑자, 잉여",
+  "meaning_en": "An extra amount.",
+  "examples": [
+   {
+    "en": "The country had a trade <b>surplus</b>.",
+    "ko": "그 나라는 무역 흑자를 냈다."
+   }
+  ],
+  "note": "deficit의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bankruptcy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "파산",
+  "meaning_en": "Being unable to pay debts.",
+  "examples": [
+   {
+    "en": "The airline filed for <b>bankruptcy</b>.",
+    "ko": "그 항공사는 파산 신청을 했다."
+   }
+  ],
+  "note": "go bankrupt는 파산하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "merger",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "합병",
+  "meaning_en": "Two companies joining into one.",
+  "examples": [
+   {
+    "en": "The <b>merger</b> created a giant company.",
+    "ko": "합병으로 거대 기업이 탄생했다."
+   }
+  ],
+  "note": "M&A의 M이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "acquisition",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인수, 습득",
+  "meaning_en": "Buying a company; gaining something.",
+  "examples": [
+   {
+    "en": "The <b>acquisition</b> cost $2 billion.",
+    "ko": "그 인수엔 20억 달러가 들었다."
+   }
+  ],
+  "note": "language acquisition은 언어 습득이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "layoff",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정리 해고",
+  "meaning_en": "Ending jobs to cut costs.",
+  "examples": [
+   {
+    "en": "There were big <b>layoffs</b> at the factory.",
+    "ko": "공장에서 대규모 정리 해고가 있었다."
+   }
+  ],
+  "note": "lay off는 동사구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compensation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보상(금)",
+  "meaning_en": "Money for loss or work.",
+  "examples": [
+   {
+    "en": "Victims will receive <b>compensation</b>.",
+    "ko": "피해자들은 보상금을 받는다."
+   }
+  ],
+  "note": "연봉 포함 보수를 말하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "donation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기부",
+  "meaning_en": "Money or goods given to help.",
+  "examples": [
+   {
+    "en": "Thank you for your generous <b>donation</b>.",
+    "ko": "후한 기부에 감사드립니다."
+   }
+  ],
+  "note": "donate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "campaigner",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "운동가",
+  "meaning_en": "A person working for a cause.",
+  "examples": [
+   {
+    "en": "Environmental <b>campaigners</b> protested outside.",
+    "ko": "환경 운동가들이 밖에서 시위했다."
+   }
+  ],
+  "note": "activist와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "protester",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시위자",
+  "meaning_en": "A person who protests.",
+  "examples": [
+   {
+    "en": "<b>Protesters</b> blocked the road.",
+    "ko": "시위대가 도로를 막았다."
+   }
+  ],
+  "note": "protestor로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "troops",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군대, 병력",
+  "meaning_en": "Soldiers.",
+  "examples": [
+   {
+    "en": "The government sent <b>troops</b> to the border.",
+    "ko": "정부가 국경에 병력을 보냈다."
+   }
+  ],
+  "note": "항상 복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weapon",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무기",
+  "meaning_en": "Something used to hurt or fight.",
+  "examples": [
+   {
+    "en": "He was carrying a <b>weapon</b>.",
+    "ko": "그는 무기를 소지하고 있었다."
+   }
+  ],
+  "note": "weapons of mass destruction은 대량 살상 무기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "missile",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "미사일",
+  "meaning_en": "A flying explosive weapon.",
+  "examples": [
+   {
+    "en": "They tested a new <b>missile</b>.",
+    "ko": "그들은 새 미사일을 시험했다."
+   }
+  ],
+  "note": "미국식 발음은 미썰이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nuclear",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "핵의, 원자력의",
+  "meaning_en": "Related to atomic energy.",
+  "examples": [
+   {
+    "en": "The country has a <b>nuclear</b> power plant.",
+    "ko": "그 나라엔 원자력 발전소가 있다."
+   }
+  ],
+  "note": "nuclear family는 핵가족이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "summit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정상 회담, 산꼭대기",
+  "meaning_en": "A meeting of leaders; mountain top.",
+  "examples": [
+   {
+    "en": "The leaders met at the <b>summit</b>.",
+    "ko": "정상들이 회담에서 만났다."
+   }
+  ],
+  "note": "산 정상이라는 원래 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "negotiation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "협상",
+  "meaning_en": "Discussion to reach agreement.",
+  "examples": [
+   {
+    "en": "<b>Negotiations</b> broke down last night.",
+    "ko": "어젯밤 협상이 결렬됐다."
+   }
+  ],
+  "note": "negotiate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tariff",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "관세",
+  "meaning_en": "A tax on imported goods.",
+  "examples": [
+   {
+    "en": "The US raised <b>tariffs</b> on steel.",
+    "ko": "미국이 철강 관세를 올렸다."
+   }
+  ],
+  "note": "무역 뉴스 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exchange rate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "환율",
+  "meaning_en": "The value of one currency in another.",
+  "examples": [
+   {
+    "en": "The <b>exchange rate</b> is bad right now.",
+    "ko": "지금 환율이 안 좋아."
+   }
+  ],
+  "note": "여행 전 꼭 확인하죠."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stock market",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주식 시장",
+  "meaning_en": "Where shares are bought and sold.",
+  "examples": [
+   {
+    "en": "The <b>stock market</b> crashed today.",
+    "ko": "오늘 주식 시장이 폭락했다."
+   }
+  ],
+  "note": "주가 지수 뉴스에 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shares",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주식",
+  "meaning_en": "Parts of a company you can own.",
+  "examples": [
+   {
+    "en": "I bought <b>shares</b> in a tech company.",
+    "ko": "IT 회사 주식을 샀어."
+   }
+  ],
+  "note": "stocks와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "investor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "투자자",
+  "meaning_en": "A person who invests money.",
+  "examples": [
+   {
+    "en": "<b>Investors</b> are worried about inflation.",
+    "ko": "투자자들이 인플레이션을 걱정한다."
+   }
+  ],
+  "note": "invest는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interest rate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "금리",
+  "meaning_en": "The cost of borrowing money.",
+  "examples": [
+   {
+    "en": "The bank raised <b>interest rates</b>.",
+    "ko": "은행이 금리를 올렸다."
+   }
+  ],
+  "note": "경제 뉴스 필수 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mortgage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주택 담보 대출",
+  "meaning_en": "A loan to buy a house.",
+  "examples": [
+   {
+    "en": "We'll pay off the <b>mortgage</b> in 20 years.",
+    "ko": "20년 뒤 주택 대출을 다 갚는다."
+   }
+  ],
+  "note": "t는 발음하지 않아요(모기지)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "infrastructure",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기반 시설",
+  "meaning_en": "Roads, bridges, power and so on.",
+  "examples": [
+   {
+    "en": "The city is investing in <b>infrastructure</b>.",
+    "ko": "시는 기반 시설에 투자하고 있다."
+   }
+  ],
+  "note": "인프라의 원어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "traffic jam",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "교통 체증",
+  "meaning_en": "Many cars stuck on the road.",
+  "examples": [
+   {
+    "en": "I was stuck in a <b>traffic jam</b> for an hour.",
+    "ko": "한 시간 동안 차가 막혔어."
+   }
+  ],
+  "note": "jam은 꽉 막힌 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "commuter",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "통근자",
+  "meaning_en": "A person who travels to work daily.",
+  "examples": [
+   {
+    "en": "The train was packed with <b>commuters</b>.",
+    "ko": "기차가 출근하는 사람들로 꽉 찼다."
+   }
+  ],
+  "note": "commute는 통근하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fatality",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사망자",
+  "meaning_en": "A death from an accident or disaster.",
+  "examples": [
+   {
+    "en": "There were no <b>fatalities</b> in the crash.",
+    "ko": "충돌 사고에서 사망자는 없었다."
+   }
+  ],
+  "note": "뉴스에서 death 대신 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "survivor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "생존자",
+  "meaning_en": "A person who stays alive after danger.",
+  "examples": [
+   {
+    "en": "Rescuers found two <b>survivors</b>.",
+    "ko": "구조대가 생존자 두 명을 찾았다."
+   }
+  ],
+  "note": "survive는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "evacuation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대피",
+  "meaning_en": "Moving people from danger.",
+  "examples": [
+   {
+    "en": "The <b>evacuation</b> took three hours.",
+    "ko": "대피에 세 시간이 걸렸다."
+   }
+  ],
+  "note": "evacuate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vaccine",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "백신",
+  "meaning_en": "A substance that protects from disease.",
+  "examples": [
+   {
+    "en": "The <b>vaccine</b> is free for children.",
+    "ko": "그 백신은 아이들에게 무료다."
+   }
+  ],
+  "note": "vaccinate는 접종하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pandemic",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "세계적 유행병",
+  "meaning_en": "A disease spreading worldwide.",
+  "examples": [
+   {
+    "en": "Many people worked from home during the <b>pandemic</b>.",
+    "ko": "팬데믹 동안 많은 사람이 재택근무를 했다."
+   }
+  ],
+  "note": "epidemic은 지역적 유행이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tsunami",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "쓰나미, 지진 해일",
+  "meaning_en": "A huge wave after an earthquake.",
+  "examples": [
+   {
+    "en": "A <b>tsunami</b> warning was issued.",
+    "ko": "쓰나미 경보가 발령됐다."
+   }
+  ],
+  "note": "일본어에서 온 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carbon",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄소",
+  "meaning_en": "A chemical element; CO2 in climate talk.",
+  "examples": [
+   {
+    "en": "We must cut <b>carbon</b> emissions.",
+    "ko": "탄소 배출을 줄여야 한다."
+   }
+  ],
+  "note": "carbon footprint는 탄소 발자국이에요."
+ }
+]

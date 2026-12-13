@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "ballot",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "투표용지, 투표",
+  "meaning_en": "A paper or system for voting.",
+  "examples": [
+   {
+    "en": "Voters cast their <b>ballots</b> early.",
+    "ko": "유권자들이 일찍 투표했다."
+   }
+  ],
+  "note": "cast a ballot은 투표하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parliament",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "의회(영국식)",
+  "meaning_en": "A country's law-making body.",
+  "examples": [
+   {
+    "en": "<b>Parliament</b> passed the new law.",
+    "ko": "의회가 새 법을 통과시켰다."
+   }
+  ],
+  "note": "한국 국회도 이렇게 번역해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "congress",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "(미국) 의회",
+  "meaning_en": "The US law-making body.",
+  "examples": [
+   {
+    "en": "<b>Congress</b> will vote next week.",
+    "ko": "의회가 다음 주에 표결한다."
+   }
+  ],
+  "note": "대문자로 쓰면 미국 의회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "senator",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "상원 의원",
+  "meaning_en": "A member of a senate.",
+  "examples": [
+   {
+    "en": "The <b>senator</b> spoke against the bill.",
+    "ko": "그 상원 의원은 법안에 반대 발언을 했다."
+   }
+  ],
+  "note": "senate는 상원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "governor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주지사",
+  "meaning_en": "The leader of a US state.",
+  "examples": [
+   {
+    "en": "The <b>governor</b> declared an emergency.",
+    "ko": "주지사가 비상사태를 선포했다."
+   }
+  ],
+  "note": "도지사로도 번역해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "minister",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "장관, 목사",
+  "meaning_en": "A head of a government department; a priest.",
+  "examples": [
+   {
+    "en": "The finance <b>minister</b> resigned.",
+    "ko": "재무 장관이 사임했다."
+   }
+  ],
+  "note": "prime minister는 총리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "regime",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정권, 체제",
+  "meaning_en": "A government, often a strict one.",
+  "examples": [
+   {
+    "en": "The <b>regime</b> controls the media.",
+    "ko": "그 정권은 언론을 통제한다."
+   }
+  ],
+  "note": "부정적 뉘앙스가 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "demonstration",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시위, 시연",
+  "meaning_en": "A public protest; showing how something works.",
+  "examples": [
+   {
+    "en": "Thousands joined the <b>demonstration</b>.",
+    "ko": "수천 명이 시위에 참여했다."
+   }
+  ],
+  "note": "제품 시연에도 써요(demo)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "riot",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "폭동",
+  "meaning_en": "A violent public disturbance.",
+  "examples": [
+   {
+    "en": "The protest turned into a <b>riot</b>.",
+    "ko": "시위가 폭동으로 번졌다."
+   }
+  ],
+  "note": "riot police는 진압 경찰이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boycott",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "불매 운동, 보이콧",
+  "meaning_en": "Refusing to buy or take part as protest.",
+  "examples": [
+   {
+    "en": "Fans called for a <b>boycott</b> of the brand.",
+    "ko": "팬들이 그 브랜드 불매를 촉구했다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "petition",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "청원",
+  "meaning_en": "A written request signed by many people.",
+  "examples": [
+   {
+    "en": "Over 10,000 people signed the <b>petition</b>.",
+    "ko": "만 명 넘게 청원에 서명했다."
+   }
+  ],
+  "note": "sign a petition으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "referendum",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국민 투표",
+  "meaning_en": "A public vote on one issue.",
+  "examples": [
+   {
+    "en": "The country held a <b>referendum</b> on independence.",
+    "ko": "그 나라는 독립에 관한 국민 투표를 했다."
+   }
+  ],
+  "note": "선거(election)와 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "legislation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법률, 입법",
+  "meaning_en": "Laws as a group.",
+  "examples": [
+   {
+    "en": "New <b>legislation</b> bans plastic bags.",
+    "ko": "새 법이 비닐봉지를 금지한다."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "amendment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수정 조항, 개정",
+  "meaning_en": "A change to a law or document.",
+  "examples": [
+   {
+    "en": "They proposed an <b>amendment</b> to the bill.",
+    "ko": "그들은 법안 수정안을 제안했다."
+   }
+  ],
+  "note": "미국 수정 헌법 조항도 Amendment예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "constitution",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "헌법, 체질",
+  "meaning_en": "A country's basic laws; body health.",
+  "examples": [
+   {
+    "en": "Free speech is protected by the <b>constitution</b>.",
+    "ko": "표현의 자유는 헌법으로 보호된다."
+   }
+  ],
+  "note": "튼튼한 체질에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sentence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "형벌, 선고",
+  "meaning_en": "Punishment given by a court.",
+  "examples": [
+   {
+    "en": "He got a five-year <b>sentence</b>.",
+    "ko": "그는 징역 5년을 선고받았다."
+   }
+  ],
+  "note": "문장이라는 뜻과 구별하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prosecutor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "검사",
+  "meaning_en": "A lawyer who accuses someone in court.",
+  "examples": [
+   {
+    "en": "The <b>prosecutor</b> asked for a heavy penalty.",
+    "ko": "검사는 중형을 구형했다."
+   }
+  ],
+  "note": "prosecute는 기소하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "defendant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "피고",
+  "meaning_en": "The person accused in court.",
+  "examples": [
+   {
+    "en": "The <b>defendant</b> pleaded not guilty.",
+    "ko": "피고는 무죄를 주장했다."
+   }
+  ],
+  "note": "원고는 plaintiff예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "theft",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "절도",
+  "meaning_en": "The crime of stealing.",
+  "examples": [
+   {
+    "en": "He was arrested for <b>theft</b>.",
+    "ko": "그는 절도로 체포됐다."
+   }
+  ],
+  "note": "identity theft는 신원 도용이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "burglary",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "빈집털이, 주거 침입 절도",
+  "meaning_en": "Breaking into a building to steal.",
+  "examples": [
+   {
+    "en": "There's been a <b>burglary</b> next door.",
+    "ko": "옆집에 도둑이 들었어."
+   }
+  ],
+  "note": "burglar는 도둑이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fraud",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사기",
+  "meaning_en": "Cheating to get money.",
+  "examples": [
+   {
+    "en": "The company was charged with <b>fraud</b>.",
+    "ko": "그 회사는 사기 혐의로 기소됐다."
+   }
+  ],
+  "note": "scam보다 법률적인 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bribery",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "뇌물 수수",
+  "meaning_en": "Giving money to influence someone.",
+  "examples": [
+   {
+    "en": "The official was jailed for <b>bribery</b>.",
+    "ko": "그 공무원은 뇌물죄로 수감됐다."
+   }
+  ],
+  "note": "bribe는 뇌물·뇌물을 주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "corruption",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "부패",
+  "meaning_en": "Dishonest use of power.",
+  "examples": [
+   {
+    "en": "Voters are tired of <b>corruption</b>.",
+    "ko": "유권자들은 부패에 지쳤다."
+   }
+  ],
+  "note": "corrupt는 부패한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "investigation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "조사, 수사",
+  "meaning_en": "A careful search for facts.",
+  "examples": [
+   {
+    "en": "The <b>investigation</b> is still ongoing.",
+    "ko": "수사는 아직 진행 중이다."
+   }
+  ],
+  "note": "under investigation은 조사 중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "custody",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "구금, 양육권",
+  "meaning_en": "Being held by police; legal care of a child.",
+  "examples": [
+   {
+    "en": "The suspect is in <b>custody</b>.",
+    "ko": "용의자는 구금돼 있다."
+   }
+  ],
+  "note": "이혼 뉴스에선 양육권이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kidnapping",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "납치",
+  "meaning_en": "Taking someone by force.",
+  "examples": [
+   {
+    "en": "Police solved the <b>kidnapping</b> case.",
+    "ko": "경찰이 납치 사건을 해결했다."
+   }
+  ],
+  "note": "kidnapper는 납치범이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hostage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인질",
+  "meaning_en": "A person held captive for demands.",
+  "examples": [
+   {
+    "en": "The <b>hostages</b> were released safely.",
+    "ko": "인질들은 무사히 풀려났다."
+   }
+  ],
+  "note": "take hostage는 인질로 잡다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "treaty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "조약",
+  "meaning_en": "A formal agreement between countries.",
+  "examples": [
+   {
+    "en": "The two nations signed a peace <b>treaty</b>.",
+    "ko": "두 나라는 평화 조약에 서명했다."
+   }
+  ],
+  "note": "agreement보다 공식적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sanction",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "제재",
+  "meaning_en": "A penalty on a country.",
+  "examples": [
+   {
+    "en": "The UN imposed <b>sanctions</b>.",
+    "ko": "유엔이 제재를 가했다."
+   }
+  ],
+  "note": "주로 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "immigration",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이민, 출입국 심사",
+  "meaning_en": "Moving into a new country.",
+  "examples": [
+   {
+    "en": "We waited an hour at <b>immigration</b>.",
+    "ko": "출입국 심사에서 한 시간 기다렸다."
+   }
+  ],
+  "note": "emigration은 이민 나가기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "citizenship",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시민권",
+  "meaning_en": "Being a legal citizen.",
+  "examples": [
+   {
+    "en": "She applied for Canadian <b>citizenship</b>.",
+    "ko": "그녀는 캐나다 시민권을 신청했다."
+   }
+  ],
+  "note": "dual citizenship은 이중 국적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "census",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인구 조사",
+  "meaning_en": "An official count of people.",
+  "examples": [
+   {
+    "en": "The <b>census</b> is taken every five years.",
+    "ko": "인구 조사는 5년마다 한다."
+   }
+  ],
+  "note": "정부 통계 뉴스에 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inequality",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "불평등",
+  "meaning_en": "Unfair difference.",
+  "examples": [
+   {
+    "en": "Income <b>inequality</b> is growing.",
+    "ko": "소득 불평등이 커지고 있다."
+   }
+  ],
+  "note": "equality의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unemployment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "실업",
+  "meaning_en": "Not having a job.",
+  "examples": [
+   {
+    "en": "<b>Unemployment</b> fell to 3 percent.",
+    "ko": "실업률이 3%로 떨어졌다."
+   }
+  ],
+  "note": "unemployed는 실직한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recession",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경기 침체",
+  "meaning_en": "A period of economic decline.",
+  "examples": [
+   {
+    "en": "Many shops closed during the <b>recession</b>.",
+    "ko": "경기 침체 동안 많은 가게가 문을 닫았다."
+   }
+  ],
+  "note": "depression은 더 심한 불황이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "taxpayer",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "납세자",
+  "meaning_en": "A person who pays taxes.",
+  "examples": [
+   {
+    "en": "It's <b>taxpayers</b>' money, not yours.",
+    "ko": "그건 네 돈이 아니라 세금이야."
+   }
+  ],
+  "note": "세금 낭비 비판에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deficit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "적자",
+  "meaning_en": "A shortage of money.",
+  "examples": [
+   {
+    "en": "The country has a huge budget <b>deficit</b>.",
+    "ko": "그 나라는 재정 적자가 엄청나다."
+   }
+  ],
+  "note": "surplus의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subsidy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보조금",
+  "meaning_en": "Money from the government to help.",
+  "examples": [
+   {
+    "en": "Farmers receive a <b>subsidy</b>.",
+    "ko": "농민들은 보조금을 받는다."
+   }
+  ],
+  "note": "subsidize는 보조하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "welfare",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "복지",
+  "meaning_en": "Help for people in need; well-being.",
+  "examples": [
+   {
+    "en": "The government spends a lot on <b>welfare</b>.",
+    "ko": "정부는 복지에 많은 돈을 쓴다."
+   }
+  ],
+  "note": "animal welfare는 동물 복지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wildfire",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "산불",
+  "meaning_en": "A large, uncontrolled fire in nature.",
+  "examples": [
+   {
+    "en": "The <b>wildfire</b> spread quickly.",
+    "ko": "산불이 빠르게 번졌다."
+   }
+  ],
+  "note": "forest fire와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "typhoon",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "태풍",
+  "meaning_en": "A tropical storm in Asia.",
+  "examples": [
+   {
+    "en": "Schools closed because of the <b>typhoon</b>.",
+    "ko": "태풍 때문에 학교가 휴교했다."
+   }
+  ],
+  "note": "미주 쪽은 hurricane이라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "landslide",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "산사태, 압승",
+  "meaning_en": "Earth sliding down a hill; a huge win.",
+  "examples": [
+   {
+    "en": "Heavy rain caused a <b>landslide</b>.",
+    "ko": "폭우로 산사태가 났다."
+   }
+  ],
+  "note": "선거 압승도 landslide예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "famine",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기근",
+  "meaning_en": "Extreme lack of food.",
+  "examples": [
+   {
+    "en": "Millions died in the <b>famine</b>.",
+    "ko": "수백만 명이 기근으로 죽었다."
+   }
+  ],
+  "note": "hunger보다 대규모예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "outbreak",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "발생, 발발",
+  "meaning_en": "A sudden start of disease or war.",
+  "examples": [
+   {
+    "en": "There's been an <b>outbreak</b> of flu.",
+    "ko": "독감이 발생했다."
+   }
+  ],
+  "note": "break out은 동사구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quarantine",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "격리",
+  "meaning_en": "Keeping people apart to stop disease.",
+  "examples": [
+   {
+    "en": "Travelers had to stay in <b>quarantine</b>.",
+    "ko": "여행객들은 격리돼야 했다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "greenhouse gas",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "온실가스",
+  "meaning_en": "Gas that traps heat in the air.",
+  "examples": [
+   {
+    "en": "Cars produce <b>greenhouse gases</b>.",
+    "ko": "자동차는 온실가스를 배출한다."
+   }
+  ],
+  "note": "CO2가 대표적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "renewable",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "재생 가능한",
+  "meaning_en": "Able to be replaced naturally.",
+  "examples": [
+   {
+    "en": "Solar is a <b>renewable</b> energy source.",
+    "ko": "태양광은 재생 가능 에너지다."
+   }
+  ],
+  "note": "구독 갱신 가능하다는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fossil fuel",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "화석 연료",
+  "meaning_en": "Coal, oil or gas.",
+  "examples": [
+   {
+    "en": "We need to reduce our use of <b>fossil fuels</b>.",
+    "ko": "화석 연료 사용을 줄여야 한다."
+   }
+  ],
+  "note": "기후 뉴스 필수 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deforestation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "삼림 벌채",
+  "meaning_en": "Cutting down forests.",
+  "examples": [
+   {
+    "en": "<b>Deforestation</b> threatens many animals.",
+    "ko": "삼림 벌채가 많은 동물을 위협한다."
+   }
+  ],
+  "note": "forest + de-예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extinction",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "멸종",
+  "meaning_en": "No longer existing.",
+  "examples": [
+   {
+    "en": "The tiger is in danger of <b>extinction</b>.",
+    "ko": "호랑이는 멸종 위기에 있다."
+   }
+  ],
+  "note": "extinct는 멸종된이에요."
+ }
+]

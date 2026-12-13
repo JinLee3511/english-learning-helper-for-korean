@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "grief",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "깊은 슬픔, 비탄",
+  "meaning_en": "Deep sadness, especially after a death.",
+  "examples": [
+   {
+    "en": "She was overwhelmed with <b>grief</b> after her grandma died.",
+    "ko": "할머니가 돌아가신 뒤 그녀는 깊은 슬픔에 빠졌다."
+   }
+  ],
+  "note": "sadness보다 훨씬 깊어요. grieve는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guilt",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "죄책감",
+  "meaning_en": "A bad feeling about doing something wrong.",
+  "examples": [
+   {
+    "en": "I felt a lot of <b>guilt</b> for missing her birthday.",
+    "ko": "그녀 생일을 놓쳐서 죄책감이 컸어."
+   }
+  ],
+  "note": "guilty는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "resentment",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "원망, 분개",
+  "meaning_en": "Anger about being treated unfairly.",
+  "examples": [
+   {
+    "en": "He still holds <b>resentment</b> toward his old boss.",
+    "ko": "그는 아직도 전 상사를 원망한다."
+   }
+  ],
+  "note": "오래 쌓인 불만이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nostalgia",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "향수, 그리움",
+  "meaning_en": "A warm longing for the past.",
+  "examples": [
+   {
+    "en": "This song fills me with <b>nostalgia</b>.",
+    "ko": "이 노래를 들으면 옛날이 그리워져."
+   }
+  ],
+  "note": "nostalgic은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loneliness",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "외로움",
+  "meaning_en": "The feeling of being alone and sad.",
+  "examples": [
+   {
+    "en": "Moving abroad brought a lot of <b>loneliness</b>.",
+    "ko": "해외로 이사하니 많이 외로웠다."
+   }
+  ],
+  "note": "lonely의 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boredom",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "지루함",
+  "meaning_en": "The feeling of being bored.",
+  "examples": [
+   {
+    "en": "I started drawing out of <b>boredom</b>.",
+    "ko": "심심해서 그림을 그리기 시작했어."
+   }
+  ],
+  "note": "out of boredom은 심심해서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "embarrassment",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "당혹감, 창피함",
+  "meaning_en": "Feeling awkward or ashamed.",
+  "examples": [
+   {
+    "en": "His face turned red with <b>embarrassment</b>.",
+    "ko": "그는 창피해서 얼굴이 빨개졌다."
+   }
+  ],
+  "note": "embarrassed는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "disgust",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "혐오감, 역겨움",
+  "meaning_en": "A strong feeling of dislike.",
+  "examples": [
+   {
+    "en": "She looked at the dirty kitchen in <b>disgust</b>.",
+    "ko": "그녀는 더러운 부엌을 보고 역겨워했다."
+   }
+  ],
+  "note": "disgusting은 역겨운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sympathy",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "동정, 위로",
+  "meaning_en": "Feeling sorry for someone's trouble.",
+  "examples": [
+   {
+    "en": "You have my deepest <b>sympathy</b>.",
+    "ko": "깊은 위로를 전합니다."
+   }
+  ],
+  "note": "조문할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "admiration",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "감탄, 존경",
+  "meaning_en": "Respect and approval.",
+  "examples": [
+   {
+    "en": "I have great <b>admiration</b> for nurses.",
+    "ko": "간호사분들을 정말 존경해요."
+   }
+  ],
+  "note": "admire는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "contempt",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "경멸",
+  "meaning_en": "A feeling that someone is worthless.",
+  "examples": [
+   {
+    "en": "He spoke about them with <b>contempt</b>.",
+    "ko": "그는 그들을 경멸하듯 말했다."
+   }
+  ],
+  "note": "아주 강한 부정 감정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "despair",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "절망",
+  "meaning_en": "Complete loss of hope.",
+  "examples": [
+   {
+    "en": "In <b>despair</b>, he gave up the search.",
+    "ko": "절망 속에 그는 수색을 포기했다."
+   }
+  ],
+  "note": "in despair로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sorrow",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "슬픔",
+  "meaning_en": "Deep sadness.",
+  "examples": [
+   {
+    "en": "Her eyes were full of <b>sorrow</b>.",
+    "ko": "그녀의 눈은 슬픔으로 가득했다."
+   }
+  ],
+  "note": "문학적인 느낌이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rage",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "격분",
+  "meaning_en": "Extreme anger.",
+  "examples": [
+   {
+    "en": "He flew into a <b>rage</b> over nothing.",
+    "ko": "그는 별것 아닌 일에 격분했다."
+   }
+  ],
+  "note": "road rage는 난폭 운전 분노예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fury",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "분노",
+  "meaning_en": "Wild, strong anger.",
+  "examples": [
+   {
+    "en": "She slammed the door in <b>fury</b>.",
+    "ko": "그녀는 분노해서 문을 쾅 닫았다."
+   }
+  ],
+  "note": "furious는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "irritation",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "짜증, 자극",
+  "meaning_en": "Annoyance; mild pain on skin.",
+  "examples": [
+   {
+    "en": "The noise caused a lot of <b>irritation</b>.",
+    "ko": "소음 때문에 짜증이 많이 났다."
+   }
+  ],
+  "note": "피부 자극에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "annoyance",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "성가심",
+  "meaning_en": "A feeling of being slightly angry.",
+  "examples": [
+   {
+    "en": "To my <b>annoyance</b>, the bus was late again.",
+    "ko": "짜증 나게도 버스가 또 늦었다."
+   }
+  ],
+  "note": "to my annoyance는 짜증 나게도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bliss",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "더없는 행복",
+  "meaning_en": "Perfect happiness.",
+  "examples": [
+   {
+    "en": "A lazy Sunday in bed is pure <b>bliss</b>.",
+    "ko": "침대에서 뒹구는 일요일은 완전 천국이야."
+   }
+  ],
+  "note": "Ignorance is bliss는 모르는 게 약이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "contentment",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "만족감",
+  "meaning_en": "A calm feeling of being satisfied.",
+  "examples": [
+   {
+    "en": "He smiled with quiet <b>contentment</b>.",
+    "ko": "그는 조용히 만족스러운 미소를 지었다."
+   }
+  ],
+  "note": "content는 형용사로 만족한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insecurity",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "불안감, 자신 없음",
+  "meaning_en": "Lack of confidence.",
+  "examples": [
+   {
+    "en": "Her <b>insecurity</b> makes her check her phone constantly.",
+    "ko": "자신감이 없어서 그녀는 계속 폰을 확인한다."
+   }
+  ],
+  "note": "insecure는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jealousy",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "질투",
+  "meaning_en": "Unhappiness about someone else's advantage.",
+  "examples": [
+   {
+    "en": "<b>Jealousy</b> ruined their friendship.",
+    "ko": "질투가 그들의 우정을 망쳤다."
+   }
+  ],
+  "note": "jealous는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remorse",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "깊은 후회, 양심의 가책",
+  "meaning_en": "Deep regret for doing wrong.",
+  "examples": [
+   {
+    "en": "He showed no <b>remorse</b> for lying.",
+    "ko": "그는 거짓말에 대해 전혀 뉘우치지 않았다."
+   }
+  ],
+  "note": "regret보다 도덕적 무게가 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tension",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "긴장, 갈등",
+  "meaning_en": "Nervous feeling or conflict.",
+  "examples": [
+   {
+    "en": "You could feel the <b>tension</b> in the room.",
+    "ko": "방 안의 긴장감이 느껴졌다."
+   }
+  ],
+  "note": "근육의 긴장에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vulnerability",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "취약함",
+  "meaning_en": "Being easily hurt.",
+  "examples": [
+   {
+    "en": "Showing <b>vulnerability</b> takes courage.",
+    "ko": "약한 모습을 보이는 것도 용기가 필요하다."
+   }
+  ],
+  "note": "vulnerable은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "optimism",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "낙관론",
+  "meaning_en": "Hopefulness about the future.",
+  "examples": [
+   {
+    "en": "Her <b>optimism</b> keeps the team going.",
+    "ko": "그녀의 긍정적인 태도가 팀을 버티게 한다."
+   }
+  ],
+  "note": "optimist는 낙관주의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pessimism",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "비관론",
+  "meaning_en": "Expecting bad things to happen.",
+  "examples": [
+   {
+    "en": "His <b>pessimism</b> brings everyone down.",
+    "ko": "그의 비관적인 태도가 다들 기운 빠지게 한다."
+   }
+  ],
+  "note": "pessimist는 비관주의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mood swing",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "기분 변화, 감정 기복",
+  "meaning_en": "A sudden change of mood.",
+  "examples": [
+   {
+    "en": "Lack of sleep gives me <b>mood swings</b>.",
+    "ko": "잠을 못 자면 감정 기복이 심해져."
+   }
+  ],
+  "note": "주로 복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "downcast",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "풀 죽은",
+  "meaning_en": "Sad and discouraged.",
+  "examples": [
+   {
+    "en": "He looked <b>downcast</b> after the game.",
+    "ko": "경기 후 그는 풀이 죽어 보였다."
+   }
+  ],
+  "note": "눈을 내리깐 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "startled",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "깜짝 놀란",
+  "meaning_en": "Suddenly surprised or frightened.",
+  "examples": [
+   {
+    "en": "The cat was <b>startled</b> by the doorbell.",
+    "ko": "고양이가 초인종 소리에 깜짝 놀랐다."
+   }
+  ],
+  "note": "갑작스러운 소리에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stunned",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "어안이 벙벙한",
+  "meaning_en": "Too shocked to react.",
+  "examples": [
+   {
+    "en": "We were <b>stunned</b> by the news.",
+    "ko": "우리는 그 소식에 할 말을 잃었다."
+   }
+  ],
+  "note": "shocked보다 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "baffled",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "당황한, 어리둥절한",
+  "meaning_en": "Completely confused.",
+  "examples": [
+   {
+    "en": "I'm <b>baffled</b> by these instructions.",
+    "ko": "이 설명서 보고 완전 어리둥절해."
+   }
+  ],
+  "note": "puzzled와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bewildered",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "어리둥절한",
+  "meaning_en": "Very confused and unsure.",
+  "examples": [
+   {
+    "en": "The tourists looked <b>bewildered</b> at the station.",
+    "ko": "관광객들이 역에서 어리둥절해 보였다."
+   }
+  ],
+  "note": "낯선 상황에서의 혼란이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "disgusted",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "역겨워하는, 넌더리 난",
+  "meaning_en": "Feeling strong dislike.",
+  "examples": [
+   {
+    "en": "I was <b>disgusted</b> by his behavior.",
+    "ko": "그의 행동에 넌더리가 났다."
+   }
+  ],
+  "note": "disgusting과 구별하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offended",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "기분 상한",
+  "meaning_en": "Upset by something rude.",
+  "examples": [
+   {
+    "en": "I hope you're not <b>offended</b>.",
+    "ko": "기분 상하지 않으셨으면 해요."
+   }
+  ],
+  "note": "offensive는 불쾌한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insulted",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "모욕당한",
+  "meaning_en": "Feeling disrespected.",
+  "examples": [
+   {
+    "en": "She felt <b>insulted</b> by the low offer.",
+    "ko": "그녀는 낮은 제시액에 모욕감을 느꼈다."
+   }
+  ],
+  "note": "insult는 동사·명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flattered",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "으쓱한, 기분 좋은",
+  "meaning_en": "Pleased by praise.",
+  "examples": [
+   {
+    "en": "I'm <b>flattered</b> you asked me.",
+    "ko": "저한테 부탁해 주셔서 영광이에요."
+   }
+  ],
+  "note": "거절 전에 쓰는 완곡한 말이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moved",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "감동한",
+  "meaning_en": "Emotionally touched.",
+  "examples": [
+   {
+    "en": "I was deeply <b>moved</b> by her speech.",
+    "ko": "그녀의 연설에 깊이 감동했다."
+   }
+  ],
+  "note": "touched와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "devastated",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "망연자실한",
+  "meaning_en": "Extremely shocked and sad.",
+  "examples": [
+   {
+    "en": "He was <b>devastated</b> when the shop closed.",
+    "ko": "가게가 문 닫았을 때 그는 망연자실했다."
+   }
+  ],
+  "note": "가장 강한 슬픔 표현 중 하나예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ecstatic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "황홀한, 날아갈 듯한",
+  "meaning_en": "Extremely happy.",
+  "examples": [
+   {
+    "en": "She was <b>ecstatic</b> about the scholarship.",
+    "ko": "그녀는 장학금 소식에 날아갈 듯 기뻐했다."
+   }
+  ],
+  "note": "very happy보다 훨씬 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "elated",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "의기양양한, 신난",
+  "meaning_en": "Very happy and excited.",
+  "examples": [
+   {
+    "en": "The fans were <b>elated</b> after the win.",
+    "ko": "승리 후 팬들은 신이 났다."
+   }
+  ],
+  "note": "ecstatic보다 조금 약해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "livid",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "격노한",
+  "meaning_en": "Extremely angry.",
+  "examples": [
+   {
+    "en": "Dad was <b>livid</b> when he saw the car.",
+    "ko": "아빠가 차를 보고 노발대발했다."
+   }
+  ],
+  "note": "furious와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "annoyed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "짜증 난",
+  "meaning_en": "Slightly angry.",
+  "examples": [
+   {
+    "en": "I'm <b>annoyed</b> that he didn't call.",
+    "ko": "걔가 전화 안 해서 짜증 나."
+   }
+  ],
+  "note": "annoying은 짜증 나게 하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "discouraged",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "낙담한",
+  "meaning_en": "Having lost confidence.",
+  "examples": [
+   {
+    "en": "Don't get <b>discouraged</b> by one bad score.",
+    "ko": "점수 한 번 나쁘다고 낙담하지 마."
+   }
+  ],
+  "note": "get discouraged로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "resentful",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "분개한, 억울한",
+  "meaning_en": "Feeling bitter about unfair treatment.",
+  "examples": [
+   {
+    "en": "She felt <b>resentful</b> about doing all the chores.",
+    "ko": "그녀는 집안일을 혼자 다 해서 억울했다."
+   }
+  ],
+  "note": "resentment의 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nostalgic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "향수에 젖은",
+  "meaning_en": "Missing the past fondly.",
+  "examples": [
+   {
+    "en": "Old photos make me <b>nostalgic</b>.",
+    "ko": "옛날 사진을 보면 추억에 젖어."
+   }
+  ],
+  "note": "feel nostalgic으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "confusion",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "혼란",
+  "meaning_en": "A state of not understanding.",
+  "examples": [
+   {
+    "en": "There was some <b>confusion</b> about the time.",
+    "ko": "시간에 대해 혼선이 좀 있었어."
+   }
+  ],
+  "note": "confuse는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cynical",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "냉소적인",
+  "meaning_en": "Believing people are selfish.",
+  "examples": [
+   {
+    "en": "He's <b>cynical</b> about politicians.",
+    "ko": "그는 정치인들에게 냉소적이다."
+   }
+  ],
+  "note": "cynic은 냉소적인 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skeptical",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "회의적인",
+  "meaning_en": "Doubting that something is true.",
+  "examples": [
+   {
+    "en": "I'm <b>skeptical</b> about these diet pills.",
+    "ko": "이 다이어트 약은 좀 의심스러워."
+   }
+  ],
+  "note": "영국식은 sceptical이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "humility",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "겸손",
+  "meaning_en": "Not thinking you're better than others.",
+  "examples": [
+   {
+    "en": "She accepted the award with <b>humility</b>.",
+    "ko": "그녀는 겸손하게 상을 받았다."
+   }
+  ],
+  "note": "humble은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dignity",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "존엄, 품위",
+  "meaning_en": "Self-respect and worth.",
+  "examples": [
+   {
+    "en": "He handled the defeat with <b>dignity</b>.",
+    "ko": "그는 패배를 품위 있게 받아들였다."
+   }
+  ],
+  "note": "with dignity로 자주 써요."
+ }
+]

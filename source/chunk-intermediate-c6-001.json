@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "I'd go with",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나라면 ~로 하겠어",
+  "meaning_en": "I would choose.",
+  "examples": [
+   {
+    "en": "If I were you, <b>I'd go with</b> the blue one.",
+    "ko": "나라면 파란 걸로 하겠어."
+   }
+  ],
+  "note": "추천할 때 자연스러워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "If I were you",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 너라면",
+  "meaning_en": "Used to give advice.",
+  "examples": [
+   {
+    "en": "<b>If I were you</b>, I'd call her.",
+    "ko": "내가 너라면 그녀한테 전화하겠어."
+   }
+  ],
+  "note": "가정법 조언의 기본 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm leaning toward",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "~쪽으로 기울고 있어",
+  "meaning_en": "I'm starting to prefer.",
+  "examples": [
+   {
+    "en": "<b>I'm leaning toward</b> the cheaper option.",
+    "ko": "더 싼 쪽으로 마음이 기울고 있어."
+   }
+  ],
+  "note": "결정 직전 상태를 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I can see both sides",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "양쪽 다 이해가 돼",
+  "meaning_en": "I understand both opinions.",
+  "examples": [
+   {
+    "en": "Honestly, <b>I can see both sides</b>.",
+    "ko": "솔직히 양쪽 다 이해가 돼."
+   }
+  ],
+  "note": "중립을 지킬 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's debatable",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그건 논란의 여지가 있지",
+  "meaning_en": "That's not certain; people disagree.",
+  "examples": [
+   {
+    "en": "He's the best player? <b>That's debatable</b>.",
+    "ko": "걔가 최고 선수라고? 그건 좀 따져 봐야지."
+   }
+  ],
+  "note": "부드러운 반대 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's hard to say",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뭐라고 말하기 어렵네",
+  "meaning_en": "I'm not sure.",
+  "examples": [
+   {
+    "en": "Will it work? <b>It's hard to say</b>.",
+    "ko": "될까? 뭐라 말하기 어렵네."
+   }
+  ],
+  "note": "확답을 피할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's too early to tell",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "아직 판단하긴 일러",
+  "meaning_en": "We can't know yet.",
+  "examples": [
+   {
+    "en": "Is the new manager good? <b>It's too early to tell</b>.",
+    "ko": "새 매니저 괜찮냐고? 아직 판단하긴 일러."
+   }
+  ],
+  "note": "결과를 기다려야 할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's a toss-up",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "반반이야, 막상막하야",
+  "meaning_en": "It's equally likely either way.",
+  "examples": [
+   {
+    "en": "Pizza or tacos? <b>It's a toss-up</b>.",
+    "ko": "피자냐 타코냐? 반반이야."
+   }
+  ],
+  "note": "동전 던지기에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's not that simple",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그렇게 간단하지 않아",
+  "meaning_en": "It's more complicated.",
+  "examples": [
+   {
+    "en": "Just quit? <b>It's not that simple</b>.",
+    "ko": "그냥 그만두라고? 그렇게 간단하지 않아."
+   }
+  ],
+  "note": "복잡한 사정을 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "There's more to it than that",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그게 다가 아니야",
+  "meaning_en": "The situation is more complex.",
+  "examples": [
+   {
+    "en": "He didn't leave just for money. <b>There's more to it than that</b>.",
+    "ko": "그가 돈 때문에만 떠난 건 아니야. 그게 다가 아니야."
+   }
+  ],
+  "note": "숨은 사정이 있을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's not the issue",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그게 문제가 아니야",
+  "meaning_en": "That's not the real problem.",
+  "examples": [
+   {
+    "en": "The price? <b>That's not the issue</b>. It's the quality.",
+    "ko": "가격? 그게 문제가 아니야. 품질이 문제지."
+   }
+  ],
+  "note": "논점을 바로잡을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The thing is",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "문제는 말이야, 사실은",
+  "meaning_en": "Used to introduce the main point or a problem.",
+  "examples": [
+   {
+    "en": "I'd love to come. <b>The thing is</b>, I have to work.",
+    "ko": "가고 싶은데 사실은 일해야 해."
+   }
+  ],
+  "note": "변명·핵심을 꺼낼 때 아주 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What I'm trying to say is",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 하려는 말은",
+  "meaning_en": "Used to clarify your point.",
+  "examples": [
+   {
+    "en": "<b>What I'm trying to say is</b>, I need more time.",
+    "ko": "내가 하려는 말은 시간이 더 필요하다는 거야."
+   }
+  ],
+  "note": "말이 꼬였을 때 정리해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me put it another way",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "다르게 말해 볼게",
+  "meaning_en": "I'll explain it differently.",
+  "examples": [
+   {
+    "en": "You don't get it? <b>Let me put it another way</b>.",
+    "ko": "이해 안 돼? 다르게 말해 볼게."
+   }
+  ],
+  "note": "설명을 바꿀 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In other words",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "다시 말해",
+  "meaning_en": "Said differently.",
+  "examples": [
+   {
+    "en": "He's \"between jobs.\" <b>In other words</b>, unemployed.",
+    "ko": "그는 '구직 중'이래. 다시 말해 백수지."
+   }
+  ],
+  "note": "요약·재진술에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Bottom line is",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "결론은",
+  "meaning_en": "The most important point is.",
+  "examples": [
+   {
+    "en": "<b>Bottom line is</b>, we can't afford it.",
+    "ko": "결론은, 우리 형편으로는 안 돼."
+   }
+  ],
+  "note": "The bottom line is로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "At this point",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "지금 상황에서는, 이쯤 되면",
+  "meaning_en": "Now; given the situation.",
+  "examples": [
+   {
+    "en": "<b>At this point</b>, I don't even care.",
+    "ko": "이쯤 되니 이제 상관도 없어."
+   }
+  ],
+  "note": "지친 감정을 드러낼 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "At least",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "적어도",
+  "meaning_en": "Used to point out something positive.",
+  "examples": [
+   {
+    "en": "We lost, but <b>at least</b> we tried.",
+    "ko": "졌지만 적어도 시도는 했잖아."
+   }
+  ],
+  "note": "위로할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Either way",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어느 쪽이든",
+  "meaning_en": "Whatever happens.",
+  "examples": [
+   {
+    "en": "Win or lose, I'm proud of you <b>either way</b>.",
+    "ko": "이기든 지든 난 네가 자랑스러워."
+   }
+  ],
+  "note": "결과와 상관없음을 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Even so",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그렇다 해도",
+  "meaning_en": "Despite that.",
+  "examples": [
+   {
+    "en": "It's expensive. <b>Even so</b>, I want it.",
+    "ko": "비싸. 그렇다 해도 갖고 싶어."
+   }
+  ],
+  "note": "still과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "All the same",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그래도",
+  "meaning_en": "Nevertheless.",
+  "examples": [
+   {
+    "en": "Thanks <b>all the same</b>.",
+    "ko": "그래도 고마워."
+   }
+  ],
+  "note": "거절 후 감사할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On the other hand",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "반면에",
+  "meaning_en": "Used to give a contrasting point.",
+  "examples": [
+   {
+    "en": "The city is exciting. <b>On the other hand</b>, it's expensive.",
+    "ko": "도시는 재밌어. 반면에 비싸."
+   }
+  ],
+  "note": "장단점 비교에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On top of that",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "게다가",
+  "meaning_en": "In addition, often something bad.",
+  "examples": [
+   {
+    "en": "I'm tired, and <b>on top of that</b>, I'm hungry.",
+    "ko": "피곤한데 게다가 배도 고파."
+   }
+  ],
+  "note": "불만을 쌓을 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "To make matters worse",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "설상가상으로",
+  "meaning_en": "Making the situation even worse.",
+  "examples": [
+   {
+    "en": "It rained, and <b>to make matters worse</b>, I lost my umbrella.",
+    "ko": "비가 왔는데 설상가상으로 우산도 잃어버렸어."
+   }
+  ],
+  "note": "이야기에서 긴장을 높여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "As a matter of fact",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "사실은",
+  "meaning_en": "Actually; in fact.",
+  "examples": [
+   {
+    "en": "<b>As a matter of fact</b>, I've been there twice.",
+    "ko": "사실 나 거기 두 번 가 봤어."
+   }
+  ],
+  "note": "의외의 사실을 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Believe it or not",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "믿기 힘들겠지만",
+  "meaning_en": "Surprisingly.",
+  "examples": [
+   {
+    "en": "<b>Believe it or not</b>, I used to be shy.",
+    "ko": "믿기 힘들겠지만 나 예전엔 수줍음 많았어."
+   }
+  ],
+  "note": "놀라운 사실 앞에 붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Funnily enough",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "재밌게도, 묘하게도",
+  "meaning_en": "Strangely or surprisingly.",
+  "examples": [
+   {
+    "en": "<b>Funnily enough</b>, I was just thinking about you.",
+    "ko": "묘하게도 방금 네 생각하고 있었어."
+   }
+  ],
+  "note": "영국에서 더 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Sure enough",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "아니나 다를까",
+  "meaning_en": "As expected.",
+  "examples": [
+   {
+    "en": "I said it would rain, and <b>sure enough</b>, it did.",
+    "ko": "비 온다고 했는데 아니나 다를까 왔어."
+   }
+  ],
+  "note": "예상이 맞았을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lo and behold",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "아니 글쎄, 놀랍게도",
+  "meaning_en": "Used to introduce a surprising result.",
+  "examples": [
+   {
+    "en": "I opened the box and, <b>lo and behold</b>, it was empty.",
+    "ko": "상자를 열었더니 아니 글쎄 비어 있었어."
+   }
+  ],
+  "note": "장난스러운 예스러운 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It turns out",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "알고 보니",
+  "meaning_en": "It was discovered that.",
+  "examples": [
+   {
+    "en": "<b>It turns out</b> he was right all along.",
+    "ko": "알고 보니 그가 처음부터 맞았어."
+   }
+  ],
+  "note": "As it turns out도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Word on the street is",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "소문에 따르면",
+  "meaning_en": "People are saying that.",
+  "examples": [
+   {
+    "en": "<b>Word on the street is</b> they're hiring.",
+    "ko": "소문에 거기 사람 뽑는대."
+   }
+  ],
+  "note": "rumor has it과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Rumor has it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "소문에 의하면",
+  "meaning_en": "People are saying.",
+  "examples": [
+   {
+    "en": "<b>Rumor has it</b> they're getting married.",
+    "ko": "소문에 걔네 결혼한대."
+   }
+  ],
+  "note": "가십을 시작할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "From what I hear",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 듣기로는",
+  "meaning_en": "Based on what I've been told.",
+  "examples": [
+   {
+    "en": "<b>From what I hear</b>, the food is amazing.",
+    "ko": "듣기로는 음식이 끝내준대."
+   }
+  ],
+  "note": "from what I've heard도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "As far as I know",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 알기로는",
+  "meaning_en": "According to my knowledge.",
+  "examples": [
+   {
+    "en": "<b>As far as I know</b>, the meeting is still on.",
+    "ko": "내가 알기로는 회의는 그대로 해."
+   }
+  ],
+  "note": "AFAIK로 줄여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Last I heard",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "마지막으로 들은 바로는",
+  "meaning_en": "The latest information I have.",
+  "examples": [
+   {
+    "en": "<b>Last I heard</b>, he moved to Canada.",
+    "ko": "마지막으로 들었을 땐 캐나다로 이사 갔대."
+   }
+  ],
+  "note": "오래된 소식임을 암시해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "If I remember correctly",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 기억이 맞다면",
+  "meaning_en": "If my memory is right.",
+  "examples": [
+   {
+    "en": "<b>If I remember correctly</b>, we met in 2019.",
+    "ko": "내 기억이 맞다면 우리 2019년에 만났어."
+   }
+  ],
+  "note": "If I recall correctly도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I could have sworn",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "분명히 ~인 줄 알았는데",
+  "meaning_en": "I was sure (but I was wrong).",
+  "examples": [
+   {
+    "en": "<b>I could have sworn</b> I left my keys here.",
+    "ko": "분명히 열쇠 여기 뒀는데."
+   }
+  ],
+  "note": "확신했는데 틀렸을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm pretty sure",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "거의 확실해",
+  "meaning_en": "I'm almost certain.",
+  "examples": [
+   {
+    "en": "<b>I'm pretty sure</b> the shop closes at nine.",
+    "ko": "가게 9시에 닫는 거 거의 확실해."
+   }
+  ],
+  "note": "pretty가 '꽤'라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm positive",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "확실해",
+  "meaning_en": "I'm completely sure.",
+  "examples": [
+   {
+    "en": "Are you sure? Yes, <b>I'm positive</b>.",
+    "ko": "확실해? 응, 확실해."
+   }
+  ],
+  "note": "positive = 확신하는."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You never know",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "혹시 모르잖아",
+  "meaning_en": "Something unexpected might happen.",
+  "examples": [
+   {
+    "en": "Buy a lottery ticket. <b>You never know</b>.",
+    "ko": "복권 하나 사. 혹시 모르잖아."
+   }
+  ],
+  "note": "가능성을 열어 둘 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You'd be surprised",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "의외일걸",
+  "meaning_en": "It's more than you'd expect.",
+  "examples": [
+   {
+    "en": "Lots of people hate chocolate. <b>You'd be surprised</b>.",
+    "ko": "초콜릿 싫어하는 사람 많아. 의외일걸."
+   }
+  ],
+  "note": "통념과 다를 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not only that, but",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그뿐만 아니라",
+  "meaning_en": "In addition.",
+  "examples": [
+   {
+    "en": "He's late. <b>Not only that, but</b> he forgot the cake.",
+    "ko": "늦었어. 그뿐만 아니라 케이크도 까먹었어."
+   }
+  ],
+  "note": "강조하며 덧붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Ironically",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "아이러니하게도",
+  "meaning_en": "In an unexpected, opposite way.",
+  "examples": [
+   {
+    "en": "<b>Ironically</b>, the fire station burned down.",
+    "ko": "아이러니하게도 소방서가 불탔어."
+   }
+  ],
+  "note": "예상과 반대일 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's not a big deal either way",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어느 쪽이든 큰 상관 없어",
+  "meaning_en": "It doesn't matter much.",
+  "examples": [
+   {
+    "en": "Sushi or pasta? <b>It's not a big deal either way</b>.",
+    "ko": "초밥이든 파스타든 상관없어."
+   }
+  ],
+  "note": "선택을 맡길 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's the problem",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그게 문제야",
+  "meaning_en": "That's exactly what's wrong.",
+  "examples": [
+   {
+    "en": "He never listens. <b>That's the problem</b>.",
+    "ko": "걔는 절대 안 들어. 그게 문제야."
+   }
+  ],
+  "note": "핵심을 짚을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "By the way",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그런데, 그건 그렇고",
+  "meaning_en": "Used to introduce a new topic.",
+  "examples": [
+   {
+    "en": "<b>By the way</b>, did you call your mom?",
+    "ko": "그건 그렇고, 엄마한테 전화했어?"
+   }
+  ],
+  "note": "BTW로 줄여 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "No way of knowing",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "알 길이 없어",
+  "meaning_en": "It's impossible to know.",
+  "examples": [
+   {
+    "en": "There's <b>no way of knowing</b> who sent it.",
+    "ko": "누가 보냈는지 알 길이 없어."
+   }
+  ],
+  "note": "There's no way to know도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "When you think about it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "생각해 보면",
+  "meaning_en": "If you consider it carefully.",
+  "examples": [
+   {
+    "en": "<b>When you think about it</b>, it's kind of funny.",
+    "ko": "생각해 보면 좀 웃기네."
+   }
+  ],
+  "note": "come to think of it과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Now that I think about it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이제 생각해 보니",
+  "meaning_en": "After considering it.",
+  "examples": [
+   {
+    "en": "<b>Now that I think about it</b>, she did seem upset.",
+    "ko": "이제 생각해 보니 그녀가 속상해 보이긴 했어."
+   }
+  ],
+  "note": "뒤늦게 깨달았을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "For one thing",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "우선 첫째로",
+  "meaning_en": "As a first reason.",
+  "examples": [
+   {
+    "en": "I can't go. <b>For one thing</b>, I have no money.",
+    "ko": "못 가. 우선 돈이 없어."
+   }
+  ],
+  "note": "이유를 나열할 때 써요."
+ }
+]

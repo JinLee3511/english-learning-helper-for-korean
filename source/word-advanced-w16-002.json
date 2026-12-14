@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "appellate",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "항소의",
+  "meaning_en": "Relating to appeals.",
+  "examples": [
+   {
+    "en": "The case went to the <b>appellate</b> court.",
+    "ko": "사건이 항소 법원으로 갔다."
+   }
+  ],
+  "note": "appeal은 항소하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "arraignment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기소 인부 절차",
+  "meaning_en": "A court hearing where charges are read.",
+  "examples": [
+   {
+    "en": "His <b>arraignment</b> is set for Monday.",
+    "ko": "그의 기소 인부 절차는 월요일이다."
+   }
+  ],
+  "note": "arraign은 법정에 소환하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "binding contract",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "구속력 있는 계약",
+  "meaning_en": "An agreement enforceable by law.",
+  "examples": [
+   {
+    "en": "A handshake isn't a <b>binding contract</b>.",
+    "ko": "악수는 구속력 있는 계약이 아니다."
+   }
+  ],
+  "note": "bind는 묶다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "breach of contract",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "계약 위반",
+  "meaning_en": "Failing to do what a contract requires.",
+  "examples": [
+   {
+    "en": "They sued for <b>breach of contract</b>.",
+    "ko": "그들은 계약 위반으로 소송을 냈다."
+   }
+  ],
+  "note": "breach는 위반이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "case law",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "판례법",
+  "meaning_en": "Law based on past court decisions.",
+  "examples": [
+   {
+    "en": "Lawyers study <b>case law</b>.",
+    "ko": "변호사들은 판례법을 공부한다."
+   }
+  ],
+  "note": "statute law는 성문법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cease and desist",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "중지 명령",
+  "meaning_en": "A legal demand to stop an activity.",
+  "examples": [
+   {
+    "en": "They received a <b>cease and desist</b> letter.",
+    "ko": "그들은 중지 요청서를 받았다."
+   }
+  ],
+  "note": "cease와 desist 모두 멈추다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "civil suit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "민사 소송",
+  "meaning_en": "A lawsuit between private parties.",
+  "examples": [
+   {
+    "en": "She filed a <b>civil suit</b> against the driver.",
+    "ko": "그녀는 운전자를 상대로 민사 소송을 냈다."
+   }
+  ],
+  "note": "criminal case는 형사 사건이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "class action",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "집단 소송",
+  "meaning_en": "A lawsuit filed for a large group.",
+  "examples": [
+   {
+    "en": "Customers joined a <b>class action</b>.",
+    "ko": "고객들이 집단 소송에 참여했다."
+   }
+  ],
+  "note": "class는 집단이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "common law",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "관습법",
+  "meaning_en": "Law based on custom and court rulings.",
+  "examples": [
+   {
+    "en": "<b>Common law</b> marriage isn't recognized here.",
+    "ko": "여기선 사실혼이 인정되지 않는다."
+   }
+  ],
+  "note": "영미법 전통이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "counterclaim",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반소",
+  "meaning_en": "A claim made in response to a lawsuit.",
+  "examples": [
+   {
+    "en": "The defendant filed a <b>counterclaim</b>.",
+    "ko": "피고가 반소를 제기했다."
+   }
+  ],
+  "note": "counter-는 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cross-examination",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반대 신문",
+  "meaning_en": "Questioning the other side's witness.",
+  "examples": [
+   {
+    "en": "Under <b>cross-examination</b>, the witness hesitated.",
+    "ko": "반대 신문에서 증인이 머뭇거렸다."
+   }
+  ],
+  "note": "법정 드라마 핵심 장면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "damages",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "손해 배상금",
+  "meaning_en": "Money awarded for harm.",
+  "examples": [
+   {
+    "en": "The court awarded $1 million in <b>damages</b>.",
+    "ko": "법원은 100만 달러의 배상금을 판결했다."
+   }
+  ],
+  "note": "복수형이면 배상금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deposition",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선서 증언, 진술 녹취",
+  "meaning_en": "Sworn testimony taken outside court.",
+  "examples": [
+   {
+    "en": "The CEO gave a <b>deposition</b>.",
+    "ko": "CEO가 선서 증언을 했다."
+   }
+  ],
+  "note": "depose는 증언하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "eminent domain",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "토지 수용권",
+  "meaning_en": "A government's right to take private land.",
+  "examples": [
+   {
+    "en": "The city used <b>eminent domain</b> to build the road.",
+    "ko": "시는 도로를 짓기 위해 토지 수용권을 행사했다."
+   }
+  ],
+  "note": "미국 법률 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grand jury",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대배심",
+  "meaning_en": "A jury deciding whether to indict.",
+  "examples": [
+   {
+    "en": "A <b>grand jury</b> will hear the evidence.",
+    "ko": "대배심이 증거를 검토할 것이다."
+   }
+  ],
+  "note": "grand는 큰이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "habeas corpus",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인신 보호 영장",
+  "meaning_en": "The right not to be held without trial.",
+  "examples": [
+   {
+    "en": "He filed a writ of <b>habeas corpus</b>.",
+    "ko": "그는 인신 보호 영장을 청구했다."
+   }
+  ],
+  "note": "라틴어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "indictment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기소(장), 고발",
+  "meaning_en": "A formal charge of a crime.",
+  "examples": [
+   {
+    "en": "The <b>indictment</b> listed ten charges.",
+    "ko": "기소장에 10개 혐의가 올랐다."
+   }
+  ],
+  "note": "c는 발음하지 않아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "injunction",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "금지 명령",
+  "meaning_en": "A court order to stop something.",
+  "examples": [
+   {
+    "en": "A judge issued an <b>injunction</b> against the strike.",
+    "ko": "판사가 파업 금지 명령을 내렸다."
+   }
+  ],
+  "note": "가처분과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intellectual property",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "지식 재산",
+  "meaning_en": "Creations of the mind protected by law.",
+  "examples": [
+   {
+    "en": "Patents protect <b>intellectual property</b>.",
+    "ko": "특허는 지식 재산을 보호한다."
+   }
+  ],
+  "note": "IP로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "jurisdiction",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "관할권",
+  "meaning_en": "Official authority over an area.",
+  "examples": [
+   {
+    "en": "This case is outside our <b>jurisdiction</b>.",
+    "ko": "이 사건은 우리 관할 밖이다."
+   }
+  ],
+  "note": "juris는 법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "jurisprudence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법학, 법 이론",
+  "meaning_en": "The theory of law.",
+  "examples": [
+   {
+    "en": "She studied <b>jurisprudence</b> at Oxford.",
+    "ko": "그녀는 옥스퍼드에서 법학을 공부했다."
+   }
+  ],
+  "note": "prudence는 지혜예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "legal precedent",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법적 선례",
+  "meaning_en": "A past ruling guiding future cases.",
+  "examples": [
+   {
+    "en": "The ruling set a <b>legal precedent</b>.",
+    "ko": "그 판결은 법적 선례가 됐다."
+   }
+  ],
+  "note": "precedent는 선례예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "libel",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "명예 훼손 (글)",
+  "meaning_en": "A false written statement that harms reputation.",
+  "examples": [
+   {
+    "en": "The paper was sued for <b>libel</b>.",
+    "ko": "그 신문은 명예 훼손으로 고소당했다."
+   }
+  ],
+  "note": "slander는 말로 하는 명예 훼손이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "malpractice",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "의료 과실, 업무상 과실",
+  "meaning_en": "Professional negligence.",
+  "examples": [
+   {
+    "en": "The surgeon faced a <b>malpractice</b> suit.",
+    "ko": "그 외과의는 의료 과실 소송을 당했다."
+   }
+  ],
+  "note": "mal-은 나쁜이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "manslaughter",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "과실 치사",
+  "meaning_en": "Killing someone without intent.",
+  "examples": [
+   {
+    "en": "He was convicted of <b>manslaughter</b>.",
+    "ko": "그는 과실 치사로 유죄 판결을 받았다."
+   }
+  ],
+  "note": "murder는 살인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "negligence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "과실, 태만",
+  "meaning_en": "Failure to take proper care.",
+  "examples": [
+   {
+    "en": "The crash was caused by <b>negligence</b>.",
+    "ko": "사고는 과실 때문이었다."
+   }
+  ],
+  "note": "negligent는 태만한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "non-disclosure agreement",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "비밀 유지 계약",
+  "meaning_en": "A contract to keep information secret.",
+  "examples": [
+   {
+    "en": "Employees sign a <b>non-disclosure agreement</b>.",
+    "ko": "직원들은 비밀 유지 계약에 서명한다."
+   }
+  ],
+  "note": "NDA로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "notary",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공증인",
+  "meaning_en": "An official who certifies documents.",
+  "examples": [
+   {
+    "en": "Get the form signed by a <b>notary</b>.",
+    "ko": "그 서류는 공증인 서명을 받아."
+   }
+  ],
+  "note": "notary public이 정식 명칭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ordinance",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "조례",
+  "meaning_en": "A local law.",
+  "examples": [
+   {
+    "en": "A city <b>ordinance</b> bans fireworks.",
+    "ko": "시 조례가 불꽃놀이를 금지한다."
+   }
+  ],
+  "note": "ordinary와 혼동하지 마세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "power of attorney",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "위임장, 대리권",
+  "meaning_en": "Legal authority to act for someone.",
+  "examples": [
+   {
+    "en": "She has <b>power of attorney</b> for her father.",
+    "ko": "그녀는 아버지의 법적 대리권을 갖고 있다."
+   }
+  ],
+  "note": "attorney는 대리인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "probate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "유언 검인",
+  "meaning_en": "The legal process of proving a will.",
+  "examples": [
+   {
+    "en": "The estate is still in <b>probate</b>.",
+    "ko": "유산은 아직 검인 절차 중이다."
+   }
+  ],
+  "note": "prove와 같은 어원이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public defender",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국선 변호인",
+  "meaning_en": "A lawyer paid by the state.",
+  "examples": [
+   {
+    "en": "He couldn't afford a lawyer, so he got a <b>public defender</b>.",
+    "ko": "변호사를 살 수 없어 국선 변호인이 배정됐다."
+   }
+  ],
+  "note": "defend는 변호하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reasonable doubt",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "합리적 의심",
+  "meaning_en": "Doubt that prevents a guilty verdict.",
+  "examples": [
+   {
+    "en": "Guilt must be proven beyond <b>reasonable doubt</b>.",
+    "ko": "유죄는 합리적 의심의 여지 없이 입증돼야 한다."
+   }
+  ],
+  "note": "형사 재판 기준이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "restraining order",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "접근 금지 명령",
+  "meaning_en": "A court order to stay away from someone.",
+  "examples": [
+   {
+    "en": "She got a <b>restraining order</b> against him.",
+    "ko": "그녀는 그에 대한 접근 금지 명령을 받았다."
+   }
+  ],
+  "note": "restrain은 제지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "small claims court",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소액 재판소",
+  "meaning_en": "A court for minor money disputes.",
+  "examples": [
+   {
+    "en": "I took my landlord to <b>small claims court</b>.",
+    "ko": "집주인을 소액 재판소에 고소했다."
+   }
+  ],
+  "note": "claim은 청구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "summons",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소환장",
+  "meaning_en": "An order to appear in court.",
+  "examples": [
+   {
+    "en": "He received a <b>summons</b> for jury duty.",
+    "ko": "그는 배심원 소환장을 받았다."
+   }
+  ],
+  "note": "단수인데 s로 끝나요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tort",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "불법 행위",
+  "meaning_en": "A wrongful act causing harm, leading to a civil suit.",
+  "examples": [
+   {
+    "en": "Negligence is a type of <b>tort</b>.",
+    "ko": "과실은 불법 행위의 한 종류다."
+   }
+  ],
+  "note": "법학 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trademark",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "상표",
+  "meaning_en": "A registered brand symbol or name.",
+  "examples": [
+   {
+    "en": "That logo is a <b>trademark</b>.",
+    "ko": "그 로고는 등록 상표다."
+   }
+  ],
+  "note": "TM으로 표시해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trustee",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수탁자, 이사",
+  "meaning_en": "Someone managing property for others.",
+  "examples": [
+   {
+    "en": "The bank acts as <b>trustee</b>.",
+    "ko": "은행이 수탁자 역할을 한다."
+   }
+  ],
+  "note": "board of trustees는 이사회예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "will and testament",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "유언장",
+  "meaning_en": "A legal document stating wishes after death.",
+  "examples": [
+   {
+    "en": "He changed his <b>will and testament</b>.",
+    "ko": "그는 유언장을 바꿨다."
+   }
+  ],
+  "note": "last will and testament가 정식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incarcerate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "투옥하다",
+  "meaning_en": "To put in prison.",
+  "examples": [
+   {
+    "en": "He was <b>incarcerated</b> for five years.",
+    "ko": "그는 5년간 투옥됐다."
+   }
+  ],
+  "note": "incarceration은 수감이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "litigate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "소송하다",
+  "meaning_en": "To take legal action.",
+  "examples": [
+   {
+    "en": "They decided not to <b>litigate</b>.",
+    "ko": "그들은 소송하지 않기로 했다."
+   }
+  ],
+  "note": "litigation은 소송이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "testify",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "증언하다",
+  "meaning_en": "To give evidence in court.",
+  "examples": [
+   {
+    "en": "She agreed to <b>testify</b> against him.",
+    "ko": "그녀는 그에게 불리한 증언을 하기로 했다."
+   }
+  ],
+  "note": "testimony는 증언이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impugn",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "이의를 제기하다, 비난하다",
+  "meaning_en": "To question the honesty of.",
+  "examples": [
+   {
+    "en": "Don't <b>impugn</b> my motives.",
+    "ko": "내 동기를 의심하지 마."
+   }
+  ],
+  "note": "격식 있는 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "construe",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "해석하다",
+  "meaning_en": "To interpret.",
+  "examples": [
+   {
+    "en": "His silence was <b>construed</b> as agreement.",
+    "ko": "그의 침묵은 동의로 해석됐다."
+   }
+  ],
+  "note": "misconstrue는 오해하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "probity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "청렴, 정직",
+  "meaning_en": "Strong moral honesty.",
+  "examples": [
+   {
+    "en": "His <b>probity</b> is beyond question.",
+    "ko": "그의 청렴함은 의심의 여지가 없다."
+   }
+  ],
+  "note": "integrity와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "equivocate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "얼버무리다",
+  "meaning_en": "To speak vaguely to avoid committing.",
+  "examples": [
+   {
+    "en": "Stop <b>equivocating</b> and answer.",
+    "ko": "얼버무리지 말고 대답해."
+   }
+  ],
+  "note": "equivocal은 모호한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fallacious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잘못된, 오류가 있는",
+  "meaning_en": "Based on false reasoning.",
+  "examples": [
+   {
+    "en": "That argument is <b>fallacious</b>.",
+    "ko": "그 주장은 오류가 있다."
+   }
+  ],
+  "note": "fallacy는 오류예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prescient",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "선견지명이 있는",
+  "meaning_en": "Knowing about events before they happen.",
+  "examples": [
+   {
+    "en": "Her warning proved <b>prescient</b>.",
+    "ko": "그녀의 경고는 선견지명이 있었다."
+   }
+  ],
+  "note": "science와 같은 어원이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "propitious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "좋은 징조의, 유리한",
+  "meaning_en": "Favorable.",
+  "examples": [
+   {
+    "en": "It's not a <b>propitious</b> time to invest.",
+    "ko": "투자하기 좋은 때가 아니다."
+   }
+  ],
+  "note": "auspicious와 비슷해요."
+ }
+]

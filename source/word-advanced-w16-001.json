@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "consolidation",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "통합, 합병, 강화",
+  "meaning_en": "Combining things into one; strengthening.",
+  "examples": [
+   {
+    "en": "The industry is going through <b>consolidation</b>.",
+    "ko": "업계가 통합 과정을 겪고 있다."
+   }
+  ],
+  "note": "consolidate는 통합하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hedge fund",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "헤지 펀드",
+  "meaning_en": "An investment fund using risky strategies.",
+  "examples": [
+   {
+    "en": "He made millions running a <b>hedge fund</b>.",
+    "ko": "그는 헤지 펀드를 운용해 수백만 달러를 벌었다."
+   }
+  ],
+  "note": "hedge는 위험을 분산하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hyperinflation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "초인플레이션",
+  "meaning_en": "Extremely rapid price increases.",
+  "examples": [
+   {
+    "en": "<b>Hyperinflation</b> made the money worthless.",
+    "ko": "초인플레이션으로 돈이 휴지 조각이 됐다."
+   }
+  ],
+  "note": "hyper-는 과도한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "macroeconomics",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "거시 경제학",
+  "meaning_en": "The study of whole economies.",
+  "examples": [
+   {
+    "en": "She teaches <b>macroeconomics</b>.",
+    "ko": "그녀는 거시 경제학을 가르친다."
+   }
+  ],
+  "note": "macro는 큰이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "microeconomics",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "미시 경제학",
+  "meaning_en": "The study of individual markets and choices.",
+  "examples": [
+   {
+    "en": "<b>Microeconomics</b> looks at households and firms.",
+    "ko": "미시 경제학은 가계와 기업을 다룬다."
+   }
+  ],
+  "note": "micro는 작은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "monetary policy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "통화 정책",
+  "meaning_en": "Central bank decisions about money and rates.",
+  "examples": [
+   {
+    "en": "The central bank tightened <b>monetary policy</b>.",
+    "ko": "중앙은행이 통화 정책을 긴축했다."
+   }
+  ],
+  "note": "fiscal policy는 재정 정책이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oligopoly",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "과점",
+  "meaning_en": "A market controlled by a few firms.",
+  "examples": [
+   {
+    "en": "Three companies form an <b>oligopoly</b>.",
+    "ko": "세 회사가 과점을 형성한다."
+   }
+  ],
+  "note": "monopoly는 독점이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "protectionism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보호 무역주의",
+  "meaning_en": "Protecting local industry with trade barriers.",
+  "examples": [
+   {
+    "en": "<b>Protectionism</b> is rising worldwide.",
+    "ko": "보호 무역주의가 전 세계적으로 확산되고 있다."
+   }
+  ],
+  "note": "protect는 보호하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quantitative easing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "양적 완화",
+  "meaning_en": "A central bank buying assets to add money.",
+  "examples": [
+   {
+    "en": "<b>Quantitative easing</b> pushed asset prices up.",
+    "ko": "양적 완화가 자산 가격을 끌어올렸다."
+   }
+  ],
+  "note": "QE로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "securities",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "유가 증권",
+  "meaning_en": "Tradable financial assets like stocks and bonds.",
+  "examples": [
+   {
+    "en": "He works in <b>securities</b> trading.",
+    "ko": "그는 증권 거래 일을 한다."
+   }
+  ],
+  "note": "security는 안전, 담보예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stimulus package",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경기 부양책",
+  "meaning_en": "Government spending to boost the economy.",
+  "examples": [
+   {
+    "en": "Congress passed a <b>stimulus package</b>.",
+    "ko": "의회가 경기 부양책을 통과시켰다."
+   }
+  ],
+  "note": "stimulus는 자극이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade deficit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무역 적자",
+  "meaning_en": "Importing more than exporting.",
+  "examples": [
+   {
+    "en": "The <b>trade deficit</b> widened last month.",
+    "ko": "지난달 무역 적자가 확대됐다."
+   }
+  ],
+  "note": "deficit은 적자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade surplus",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무역 흑자",
+  "meaning_en": "Exporting more than importing.",
+  "examples": [
+   {
+    "en": "Korea posted a <b>trade surplus</b>.",
+    "ko": "한국은 무역 흑자를 기록했다."
+   }
+  ],
+  "note": "surplus는 흑자, 잉여예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "underwriter",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "보험 인수자, 증권 인수 회사",
+  "meaning_en": "A firm that assesses risk or guarantees an offering.",
+  "examples": [
+   {
+    "en": "The bank was the <b>underwriter</b> for the IPO.",
+    "ko": "그 은행이 상장 주관사였다."
+   }
+  ],
+  "note": "underwrite는 인수하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sovereign debt",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국가 부채",
+  "meaning_en": "Money a government owes.",
+  "examples": [
+   {
+    "en": "Greece's <b>sovereign debt</b> crisis shook Europe.",
+    "ko": "그리스 국가 부채 위기가 유럽을 흔들었다."
+   }
+  ],
+  "note": "sovereign은 주권의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fiat currency",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "명목 화폐",
+  "meaning_en": "Money not backed by gold.",
+  "examples": [
+   {
+    "en": "The dollar is a <b>fiat currency</b>.",
+    "ko": "달러는 명목 화폐다."
+   }
+  ],
+  "note": "fiat는 명령이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gross domestic product",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국내 총생산",
+  "meaning_en": "The total value of a country's output.",
+  "examples": [
+   {
+    "en": "<b>Gross domestic product</b> grew 2%.",
+    "ko": "국내 총생산이 2% 성장했다."
+   }
+  ],
+  "note": "GDP로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "purchasing power",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "구매력",
+  "meaning_en": "How much money can buy.",
+  "examples": [
+   {
+    "en": "Inflation reduces <b>purchasing power</b>.",
+    "ko": "인플레이션은 구매력을 떨어뜨린다."
+   }
+  ],
+  "note": "purchase는 구매예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "supply chain",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공급망",
+  "meaning_en": "The network that makes and delivers goods.",
+  "examples": [
+   {
+    "en": "The pandemic disrupted <b>supply chains</b>.",
+    "ko": "팬데믹이 공급망을 교란했다."
+   }
+  ],
+  "note": "chain은 사슬이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "offshoring",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "해외 이전",
+  "meaning_en": "Moving business operations abroad.",
+  "examples": [
+   {
+    "en": "<b>Offshoring</b> cut costs but cost jobs.",
+    "ko": "해외 이전으로 비용은 줄었지만 일자리가 사라졌다."
+   }
+  ],
+  "note": "outsourcing과 구분돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "antitrust",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "독점 금지의",
+  "meaning_en": "Against monopolies.",
+  "examples": [
+   {
+    "en": "Regulators filed an <b>antitrust</b> lawsuit.",
+    "ko": "규제 당국이 반독점 소송을 냈다."
+   }
+  ],
+  "note": "trust는 기업 합동이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cartel",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "카르텔, 담합 조직",
+  "meaning_en": "Firms or groups fixing prices together.",
+  "examples": [
+   {
+    "en": "An oil <b>cartel</b> controls supply.",
+    "ko": "석유 카르텔이 공급을 통제한다."
+   }
+  ],
+  "note": "마약 조직도 cartel이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sanctions",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "제재",
+  "meaning_en": "Penalties placed on a country.",
+  "examples": [
+   {
+    "en": "New <b>sanctions</b> hit the country's banks.",
+    "ko": "새 제재가 그 나라 은행들을 강타했다."
+   }
+  ],
+  "note": "동사 sanction은 승인하다도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "foreclosure",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "압류, 담보권 실행",
+  "meaning_en": "A lender taking a home for unpaid loans.",
+  "examples": [
+   {
+    "en": "The house went into <b>foreclosure</b>.",
+    "ko": "그 집은 압류에 들어갔다."
+   }
+  ],
+  "note": "foreclose는 압류하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "repossession",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "(물건의) 회수, 압류",
+  "meaning_en": "Taking back goods for unpaid debt.",
+  "examples": [
+   {
+    "en": "He faces car <b>repossession</b>.",
+    "ko": "그는 차를 압류당할 처지다."
+   }
+  ],
+  "note": "repo로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "creditor",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "채권자",
+  "meaning_en": "Someone owed money.",
+  "examples": [
+   {
+    "en": "<b>Creditors</b> are demanding payment.",
+    "ko": "채권자들이 상환을 요구하고 있다."
+   }
+  ],
+  "note": "debtor는 채무자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debtor",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "채무자",
+  "meaning_en": "Someone who owes money.",
+  "examples": [
+   {
+    "en": "The <b>debtor</b> couldn't pay on time.",
+    "ko": "채무자가 기한 내에 갚지 못했다."
+   }
+  ],
+  "note": "b는 발음하지 않아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lien",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "유치권, 담보권",
+  "meaning_en": "A legal claim on property for a debt.",
+  "examples": [
+   {
+    "en": "The bank has a <b>lien</b> on the car.",
+    "ko": "은행이 그 차에 담보권을 갖고 있다."
+   }
+  ],
+  "note": "발음은 린이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "escrow",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "에스크로, 제3자 예치",
+  "meaning_en": "Money held by a third party until a deal closes.",
+  "examples": [
+   {
+    "en": "The deposit is held in <b>escrow</b>.",
+    "ko": "계약금은 제3자에게 예치돼 있다."
+   }
+  ],
+  "note": "부동산 거래 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shareholder value",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "주주 가치",
+  "meaning_en": "The value delivered to company owners.",
+  "examples": [
+   {
+    "en": "The CEO focused on <b>shareholder value</b>.",
+    "ko": "CEO는 주주 가치에 집중했다."
+   }
+  ],
+  "note": "shareholder는 주주예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market capitalization",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "시가 총액",
+  "meaning_en": "A company's total stock value.",
+  "examples": [
+   {
+    "en": "Its <b>market capitalization</b> passed $1 trillion.",
+    "ko": "그 회사 시가 총액이 1조 달러를 넘었다."
+   }
+  ],
+  "note": "market cap으로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blue-chip",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "우량의",
+  "meaning_en": "Of a large, stable company.",
+  "examples": [
+   {
+    "en": "She invests in <b>blue-chip</b> stocks.",
+    "ko": "그녀는 우량주에 투자한다."
+   }
+  ],
+  "note": "포커의 고액 칩에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "penny stock",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "동전주, 저가 주식",
+  "meaning_en": "A very cheap, risky stock.",
+  "examples": [
+   {
+    "en": "He lost money on <b>penny stocks</b>.",
+    "ko": "그는 동전주로 돈을 잃었다."
+   }
+  ],
+  "note": "penny는 1센트예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "short selling",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "공매도",
+  "meaning_en": "Betting that a stock will fall.",
+  "examples": [
+   {
+    "en": "<b>Short selling</b> was temporarily banned.",
+    "ko": "공매도가 일시적으로 금지됐다."
+   }
+  ],
+  "note": "go short라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "margin call",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "마진콜, 추가 증거금 요구",
+  "meaning_en": "A demand to add money to a trading account.",
+  "examples": [
+   {
+    "en": "The crash triggered a <b>margin call</b>.",
+    "ko": "폭락으로 마진콜이 발생했다."
+   }
+  ],
+  "note": "투자 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "headwind",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "역풍, 악재",
+  "meaning_en": "A factor that slows progress.",
+  "examples": [
+   {
+    "en": "Rising rates are a <b>headwind</b> for housing.",
+    "ko": "금리 상승은 주택 시장에 악재다."
+   }
+  ],
+  "note": "원래 맞바람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tailwind",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "순풍, 호재",
+  "meaning_en": "A factor that helps progress.",
+  "examples": [
+   {
+    "en": "Low oil prices are a <b>tailwind</b> for airlines.",
+    "ko": "저유가는 항공사에 호재다."
+   }
+  ],
+  "note": "원래 뒷바람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "index fund",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "인덱스 펀드",
+  "meaning_en": "A fund tracking a market index.",
+  "examples": [
+   {
+    "en": "Experts recommend low-cost <b>index funds</b>.",
+    "ko": "전문가들은 저비용 인덱스 펀드를 권한다."
+   }
+  ],
+  "note": "패시브 투자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mutual fund",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "뮤추얼 펀드",
+  "meaning_en": "A pooled investment managed by professionals.",
+  "examples": [
+   {
+    "en": "Her savings are in a <b>mutual fund</b>.",
+    "ko": "그녀의 저축은 뮤추얼 펀드에 있다."
+   }
+  ],
+  "note": "mutual은 상호의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pension fund",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "연금 기금",
+  "meaning_en": "Money invested to pay retirement benefits.",
+  "examples": [
+   {
+    "en": "The <b>pension fund</b> invests in real estate.",
+    "ko": "연금 기금이 부동산에 투자한다."
+   }
+  ],
+  "note": "pension은 연금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "actuary",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "보험 계리사",
+  "meaning_en": "An expert who calculates insurance risks.",
+  "examples": [
+   {
+    "en": "The <b>actuary</b> estimated life expectancy.",
+    "ko": "보험 계리사가 기대 수명을 산출했다."
+   }
+  ],
+  "note": "숫자에 강한 직업이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fiduciary",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "수탁자",
+  "meaning_en": "Someone trusted to manage another's money.",
+  "examples": [
+   {
+    "en": "As a <b>fiduciary</b>, he must act in your interest.",
+    "ko": "수탁자로서 그는 당신의 이익을 위해 행동해야 한다."
+   }
+  ],
+  "note": "형용사로 신탁의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "audit trail",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "감사 추적 기록",
+  "meaning_en": "A record showing every step of a transaction.",
+  "examples": [
+   {
+    "en": "The software keeps an <b>audit trail</b>.",
+    "ko": "그 소프트웨어는 감사 기록을 남긴다."
+   }
+  ],
+  "note": "audit은 회계 감사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax bracket",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "과세 구간",
+  "meaning_en": "The income range taxed at a certain rate.",
+  "examples": [
+   {
+    "en": "The raise moved me into a higher <b>tax bracket</b>.",
+    "ko": "월급이 올라 더 높은 과세 구간에 들어갔다."
+   }
+  ],
+  "note": "bracket은 괄호, 구간이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax haven",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "조세 피난처",
+  "meaning_en": "A country with very low taxes.",
+  "examples": [
+   {
+    "en": "Billions sit in <b>tax havens</b>.",
+    "ko": "수십억 달러가 조세 피난처에 있다."
+   }
+  ],
+  "note": "haven은 피난처예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax evasion",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탈세",
+  "meaning_en": "Illegally avoiding taxes.",
+  "examples": [
+   {
+    "en": "He was jailed for <b>tax evasion</b>.",
+    "ko": "그는 탈세로 수감됐다."
+   }
+  ],
+  "note": "불법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax avoidance",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "절세, 조세 회피",
+  "meaning_en": "Legally reducing taxes.",
+  "examples": [
+   {
+    "en": "<b>Tax avoidance</b> is legal but controversial.",
+    "ko": "조세 회피는 합법이지만 논란이 있다."
+   }
+  ],
+  "note": "evasion과 달리 합법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "progressive tax",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "누진세",
+  "meaning_en": "A tax that rises with income.",
+  "examples": [
+   {
+    "en": "Income tax here is a <b>progressive tax</b>.",
+    "ko": "여기 소득세는 누진세다."
+   }
+  ],
+  "note": "progressive는 진보적인, 점진적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "regressive tax",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "역진세",
+  "meaning_en": "A tax that hits the poor harder.",
+  "examples": [
+   {
+    "en": "Sales tax is often called a <b>regressive tax</b>.",
+    "ko": "판매세는 흔히 역진세라 불린다."
+   }
+  ],
+  "note": "regressive는 퇴보하는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "value-added tax",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "부가 가치세",
+  "meaning_en": "A tax added at each production stage.",
+  "examples": [
+   {
+    "en": "Prices include <b>value-added tax</b>.",
+    "ko": "가격에 부가세가 포함돼 있다."
+   }
+  ],
+  "note": "VAT로 줄여요."
+ }
+]

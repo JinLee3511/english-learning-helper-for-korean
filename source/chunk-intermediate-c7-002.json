@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Can I get this to go?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "이거 포장해 주실래요?",
+  "meaning_en": "Can I take this away?",
+  "examples": [
+   {
+    "en": "<b>Can I get this to go?</b> I'm in a hurry.",
+    "ko": "이거 포장해 주실래요? 좀 급해서요."
+   }
+  ],
+  "note": "to go는 포장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could we get the check?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "계산서 주시겠어요?",
+  "meaning_en": "Can we have the bill?",
+  "examples": [
+   {
+    "en": "We're done. <b>Could we get the check?</b>",
+    "ko": "다 먹었어요. 계산서 주시겠어요?"
+   }
+  ],
+  "note": "영국은 bill이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can we get some more napkins?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "냅킨 좀 더 주실래요?",
+  "meaning_en": "May we have extra napkins?",
+  "examples": [
+   {
+    "en": "This is messy. <b>Can we get some more napkins?</b>",
+    "ko": "좀 지저분하네요. 냅킨 좀 더 주실래요?"
+   }
+  ],
+  "note": "식당 기본 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you mind if I sit here?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여기 앉아도 될까요?",
+  "meaning_en": "May I sit here?",
+  "examples": [
+   {
+    "en": "<b>Do you mind if I sit here?</b> Everywhere else is full.",
+    "ko": "여기 앉아도 될까요? 다른 데가 다 찼어요."
+   }
+  ],
+  "note": "대답 Not at all은 괜찮다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Would you mind taking our picture?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "사진 좀 찍어 주실래요?",
+  "meaning_en": "Could you take a photo of us?",
+  "examples": [
+   {
+    "en": "<b>Would you mind taking our picture?</b> Just press here.",
+    "ko": "사진 좀 찍어 주실래요? 여기만 누르시면 돼요."
+   }
+  ],
+  "note": "여행지 필수 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Coming through",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "좀 지나갈게요",
+  "meaning_en": "Please let me pass.",
+  "examples": [
+   {
+    "en": "Hot coffee! <b>Coming through</b>!",
+    "ko": "뜨거운 커피예요! 좀 지나갈게요!"
+   }
+  ],
+  "note": "붐비는 곳에서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is this the right line?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이 줄 맞아요?",
+  "meaning_en": "Am I in the correct queue?",
+  "examples": [
+   {
+    "en": "<b>Is this the right line?</b> For tickets?",
+    "ko": "이 줄 맞아요? 표 사는 줄이요?"
+   }
+  ],
+  "note": "영국은 queue예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll have what she's having",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "저도 저분 거랑 같은 걸로요",
+  "meaning_en": "I'll order the same as her.",
+  "examples": [
+   {
+    "en": "That looks good. <b>I'll have what she's having</b>.",
+    "ko": "맛있어 보이네요. 저도 같은 걸로 주세요."
+   }
+  ],
+  "note": "he's having으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can I get the dressing on the side?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "드레싱은 따로 주실래요?",
+  "meaning_en": "Please serve the dressing separately.",
+  "examples": [
+   {
+    "en": "<b>Can I get the dressing on the side?</b>",
+    "ko": "드레싱은 따로 주실래요?"
+   }
+  ],
+  "note": "on the side는 따로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you make it less spicy?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "덜 맵게 해 주실 수 있나요?",
+  "meaning_en": "Can you reduce the spice?",
+  "examples": [
+   {
+    "en": "<b>Could you make it less spicy?</b> I'm sensitive.",
+    "ko": "덜 맵게 해 주실 수 있나요? 매운 거에 약해서요."
+   }
+  ],
+  "note": "mild로 해 달라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you take cash?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "현금 받으세요?",
+  "meaning_en": "Can I pay with cash?",
+  "examples": [
+   {
+    "en": "<b>Do you take cash?</b> My card isn't working.",
+    "ko": "현금 받으세요? 카드가 안 돼서요."
+   }
+  ],
+  "note": "take는 받다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is tax included?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "세금 포함인가요?",
+  "meaning_en": "Does the price include tax?",
+  "examples": [
+   {
+    "en": "<b>Is tax included</b> in this price?",
+    "ko": "이 가격에 세금 포함인가요?"
+   }
+  ],
+  "note": "미국은 보통 별도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is there a student discount?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "학생 할인 있어요?",
+  "meaning_en": "Do students pay less?",
+  "examples": [
+   {
+    "en": "<b>Is there a student discount?</b> Here's my ID.",
+    "ko": "학생 할인 있어요? 여기 학생증이요."
+   }
+  ],
+  "note": "senior discount는 경로 할인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you gift wrap it?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "선물 포장 돼요?",
+  "meaning_en": "Can you wrap it as a gift?",
+  "examples": [
+   {
+    "en": "It's a present. <b>Can you gift wrap it?</b>",
+    "ko": "선물이라서요. 선물 포장 되나요?"
+   }
+  ],
+  "note": "gift-wrap은 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I think I'm lost",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "길을 잃은 것 같아요",
+  "meaning_en": "I don't know where I am.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>I think I'm lost</b>.",
+    "ko": "실례합니다, 길을 잃은 것 같아요."
+   }
+  ],
+  "note": "도움 요청의 시작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Which stop do I get off at?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "어느 정류장에서 내려야 해요?",
+  "meaning_en": "Where should I leave the bus or train?",
+  "examples": [
+   {
+    "en": "<b>Which stop do I get off at</b> for the museum?",
+    "ko": "박물관 가려면 어느 정류장에서 내려야 해요?"
+   }
+  ],
+  "note": "get off는 내리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Does this bus go downtown?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "이 버스 시내 가요?",
+  "meaning_en": "Will this bus take me downtown?",
+  "examples": [
+   {
+    "en": "<b>Does this bus go downtown?</b>",
+    "ko": "이 버스 시내 가요?"
+   }
+  ],
+  "note": "downtown은 시내예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The train is delayed again",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "기차가 또 지연됐어",
+  "meaning_en": "The train is late again.",
+  "examples": [
+   {
+    "en": "Ugh, <b>the train is delayed again</b>.",
+    "ko": "아, 기차가 또 지연됐어."
+   }
+  ],
+  "note": "delay는 지연이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I missed my stop",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "내릴 곳을 지나쳤어",
+  "meaning_en": "I didn't get off at the right stop.",
+  "examples": [
+   {
+    "en": "I fell asleep and <b>missed my stop</b>.",
+    "ko": "잠들어서 내릴 곳을 지나쳤어."
+   }
+  ],
+  "note": "miss는 놓치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's grab a cab",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "택시 타자",
+  "meaning_en": "Let's take a taxi.",
+  "examples": [
+   {
+    "en": "It's raining. <b>Let's grab a cab</b>.",
+    "ko": "비 온다. 택시 타자."
+   }
+  ],
+  "note": "grab은 잡다, 이용하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's call an Uber",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "우버 부르자",
+  "meaning_en": "Let's book a ride with an app.",
+  "examples": [
+   {
+    "en": "It's late. <b>Let's call an Uber</b>.",
+    "ko": "늦었네. 우버 부르자."
+   }
+  ],
+  "note": "한국에선 카카오T 같은 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I need to charge my phone",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "폰 충전해야 해",
+  "meaning_en": "My phone needs power.",
+  "examples": [
+   {
+    "en": "Is there an outlet? <b>I need to charge my phone</b>.",
+    "ko": "콘센트 있어? 폰 충전해야 해."
+   }
+  ],
+  "note": "outlet은 콘센트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The signal is terrible here",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여기 신호가 너무 안 잡혀",
+  "meaning_en": "Phone reception is bad here.",
+  "examples": [
+   {
+    "en": "I'll call you outside. <b>The signal is terrible here</b>.",
+    "ko": "밖에서 전화할게. 여기 신호가 너무 안 잡혀."
+   }
+  ],
+  "note": "no signal은 안 터지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll call you right back",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "바로 다시 전화할게",
+  "meaning_en": "I'll return your call soon.",
+  "examples": [
+   {
+    "en": "I'm driving. <b>I'll call you right back</b>.",
+    "ko": "운전 중이야. 바로 다시 전화할게."
+   }
+  ],
+  "note": "call back은 다시 전화하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hold on a sec",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "잠깐만",
+  "meaning_en": "Wait a moment.",
+  "examples": [
+   {
+    "en": "<b>Hold on a sec</b>, someone's at the door.",
+    "ko": "잠깐만, 누가 왔어."
+   }
+  ],
+  "note": "sec은 second의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "There you are",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여기 있었구나",
+  "meaning_en": "I've been looking for you.",
+  "examples": [
+   {
+    "en": "<b>There you are</b>! I've been looking everywhere.",
+    "ko": "여기 있었구나! 계속 찾았잖아."
+   }
+  ],
+  "note": "물건을 건넬 때는 '여기요'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What brings you here?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여긴 어쩐 일이야?",
+  "meaning_en": "Why are you here?",
+  "examples": [
+   {
+    "en": "Hey! <b>What brings you here?</b>",
+    "ko": "어! 여긴 어쩐 일이야?"
+   }
+  ],
+  "note": "자연스럽게 이유를 묻는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Have we met before?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "우리 전에 만난 적 있나요?",
+  "meaning_en": "Do we know each other?",
+  "examples": [
+   {
+    "en": "Sorry, <b>have we met before?</b>",
+    "ko": "죄송한데, 우리 전에 만난 적 있나요?"
+   }
+  ],
+  "note": "작업 멘트로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You look familiar",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "어디서 본 것 같아요",
+  "meaning_en": "I think I've seen you before.",
+  "examples": [
+   {
+    "en": "<b>You look familiar</b>. Did you go to Seoul High?",
+    "ko": "어디서 본 것 같은데. 서울고 나왔어요?"
+   }
+  ],
+  "note": "familiar는 낯익은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I didn't recognize you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "못 알아봤어",
+  "meaning_en": "I didn't know it was you.",
+  "examples": [
+   {
+    "en": "Wow, <b>I didn't recognize you</b> with short hair!",
+    "ko": "와, 단발이라 못 알아봤어!"
+   }
+  ],
+  "note": "recognize는 알아보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You haven't changed a bit",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "하나도 안 변했네",
+  "meaning_en": "You look the same as before.",
+  "examples": [
+   {
+    "en": "Ten years later, and <b>you haven't changed a bit</b>!",
+    "ko": "10년이 지났는데 하나도 안 변했네!"
+   }
+  ],
+  "note": "칭찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You look different",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "뭔가 달라 보인다",
+  "meaning_en": "Something about you has changed.",
+  "examples": [
+   {
+    "en": "<b>You look different</b>. New glasses?",
+    "ko": "뭔가 달라 보인다. 안경 새로 했어?"
+   }
+  ],
+  "note": "긍정·중립 모두 가능해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Did you cut your hair?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "머리 잘랐어?",
+  "meaning_en": "Is your hair shorter?",
+  "examples": [
+   {
+    "en": "<b>Did you cut your hair?</b> It looks nice.",
+    "ko": "머리 잘랐어? 예쁘다."
+   }
+  ],
+  "note": "미용실에선 get a haircut이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That color looks great on you",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "그 색 너한테 잘 어울린다",
+  "meaning_en": "That color suits you.",
+  "examples": [
+   {
+    "en": "<b>That color looks great on you</b>.",
+    "ko": "그 색 너한테 진짜 잘 어울린다."
+   }
+  ],
+  "note": "looks good on은 어울리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Where did you get that?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "그거 어디서 샀어?",
+  "meaning_en": "Where did you buy it?",
+  "examples": [
+   {
+    "en": "Cute bag! <b>Where did you get that?</b>",
+    "ko": "가방 예쁘다! 어디서 샀어?"
+   }
+  ],
+  "note": "get은 사다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I love your shoes",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "신발 예쁘다",
+  "meaning_en": "Your shoes look great.",
+  "examples": [
+   {
+    "en": "<b>I love your shoes</b>! Are they new?",
+    "ko": "신발 예쁘다! 새로 산 거야?"
+   }
+  ],
+  "note": "가벼운 칭찬 인사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's nothing fancy",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "별거 아니야",
+  "meaning_en": "It's simple, not special.",
+  "examples": [
+   {
+    "en": "I made dinner. <b>It's nothing fancy</b>.",
+    "ko": "저녁 했어. 별거 아니야."
+   }
+  ],
+  "note": "겸손하게 말할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can I get you anything?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뭐 좀 갖다 줄까?",
+  "meaning_en": "Would you like something?",
+  "examples": [
+   {
+    "en": "Have a seat. <b>Can I get you anything?</b>",
+    "ko": "앉아. 뭐 좀 갖다 줄까?"
+   }
+  ],
+  "note": "손님 맞을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd better head home",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이제 집에 가 봐야겠어",
+  "meaning_en": "I should go home now.",
+  "examples": [
+   {
+    "en": "It's almost midnight. <b>I'd better head home</b>.",
+    "ko": "거의 자정이네. 이제 집에 가 봐야겠어."
+   }
+  ],
+  "note": "head는 향하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me walk you out",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "배웅해 줄게",
+  "meaning_en": "I'll go with you to the door.",
+  "examples": [
+   {
+    "en": "<b>Let me walk you out</b>.",
+    "ko": "문까지 배웅해 줄게."
+   }
+  ],
+  "note": "walk someone out은 배웅하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Say hi to your mom for me",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "어머니께 안부 전해 줘",
+  "meaning_en": "Give your mom my regards.",
+  "examples": [
+   {
+    "en": "<b>Say hi to your mom for me</b>.",
+    "ko": "어머니께 안부 전해 줘."
+   }
+  ],
+  "note": "say hello to로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It was great seeing you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "만나서 정말 반가웠어",
+  "meaning_en": "I enjoyed seeing you.",
+  "examples": [
+   {
+    "en": "<b>It was great seeing you</b>. Let's keep in touch.",
+    "ko": "만나서 정말 반가웠어. 연락하고 지내자."
+   }
+  ],
+  "note": "헤어질 때 쓰는 인사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Don't be a stranger",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "자주 연락해",
+  "meaning_en": "Keep in touch.",
+  "examples": [
+   {
+    "en": "<b>Don't be a stranger</b>, okay?",
+    "ko": "자주 연락해, 알았지?"
+   }
+  ],
+  "note": "낯선 사람 되지 말라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Thanks for the heads-up",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "미리 알려 줘서 고마워",
+  "meaning_en": "Thanks for warning me.",
+  "examples": [
+   {
+    "en": "The road is closed? <b>Thanks for the heads-up</b>.",
+    "ko": "길이 막혔어? 미리 알려 줘서 고마워."
+   }
+  ],
+  "note": "heads-up은 사전 경고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Mind if I open the window?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "창문 좀 열어도 될까?",
+  "meaning_en": "May I open the window?",
+  "examples": [
+   {
+    "en": "It's stuffy. <b>Mind if I open the window?</b>",
+    "ko": "답답하네. 창문 좀 열어도 될까?"
+   }
+  ],
+  "note": "Do you mind if의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's freezing in here",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여기 완전 춥다",
+  "meaning_en": "It's very cold in this room.",
+  "examples": [
+   {
+    "en": "Can we turn up the heat? <b>It's freezing in here</b>.",
+    "ko": "난방 좀 올려도 돼? 여기 완전 춥다."
+   }
+  ],
+  "note": "freezing은 꽁꽁 어는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you turn the music down?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "음악 소리 좀 줄여 줄래?",
+  "meaning_en": "Please lower the music volume.",
+  "examples": [
+   {
+    "en": "I'm on the phone. <b>Can you turn the music down?</b>",
+    "ko": "나 통화 중이야. 음악 소리 좀 줄여 줄래?"
+   }
+  ],
+  "note": "turn down은 소리를 줄이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That smells amazing",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "냄새 끝내준다",
+  "meaning_en": "It smells really good.",
+  "examples": [
+   {
+    "en": "What are you cooking? <b>That smells amazing</b>.",
+    "ko": "뭐 요리해? 냄새 끝내준다."
+   }
+  ],
+  "note": "음식 칭찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's call it even",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "이제 우리 퉁치자",
+  "meaning_en": "Let's agree neither owes the other.",
+  "examples": [
+   {
+    "en": "You bought lunch, I paid for coffee. <b>Let's call it even</b>.",
+    "ko": "네가 점심 샀고 내가 커피 샀으니 퉁치자."
+   }
+  ],
+  "note": "even은 비긴이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you save my seat?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 자리 좀 맡아 줄래?",
+  "meaning_en": "Please keep my seat for me.",
+  "examples": [
+   {
+    "en": "I'm getting popcorn. <b>Can you save my seat?</b>",
+    "ko": "팝콘 사 올게. 내 자리 좀 맡아 줄래?"
+   }
+  ],
+  "note": "save는 맡아 두다예요."
+ }
+]

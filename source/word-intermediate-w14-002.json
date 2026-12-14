@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "sauté",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "볶다, 소테하다",
+  "meaning_en": "To fry quickly in a little oil.",
+  "examples": [
+   {
+    "en": "<b>Sauté</b> the onions until soft.",
+    "ko": "양파를 부드러워질 때까지 볶아."
+   }
+  ],
+  "note": "프랑스어에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "poach",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "(물에) 데치다, 밀렵하다",
+  "meaning_en": "To cook gently in water; to hunt illegally.",
+  "examples": [
+   {
+    "en": "I like my eggs <b>poached</b>.",
+    "ko": "나는 수란이 좋아."
+   }
+  ],
+  "note": "poached egg는 수란이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "steam",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "찌다",
+  "meaning_en": "To cook with steam.",
+  "examples": [
+   {
+    "en": "<b>Steam</b> the dumplings for ten minutes.",
+    "ko": "만두를 10분간 쪄."
+   }
+  ],
+  "note": "명사로 김이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mince",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "잘게 다지다",
+  "meaning_en": "To chop very finely.",
+  "examples": [
+   {
+    "en": "<b>Mince</b> the garlic and add it to the pan.",
+    "ko": "마늘을 다져서 팬에 넣어."
+   }
+  ],
+  "note": "minced meat은 다진 고기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deep-fry",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "튀기다",
+  "meaning_en": "To cook in a lot of hot oil.",
+  "examples": [
+   {
+    "en": "They <b>deep-fry</b> the chicken twice.",
+    "ko": "그들은 치킨을 두 번 튀긴다."
+   }
+  ],
+  "note": "stir-fry는 볶다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "medium-rare",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "미디엄 레어",
+  "meaning_en": "Cooked lightly so the center is pink.",
+  "examples": [
+   {
+    "en": "I'd like my steak <b>medium-rare</b>.",
+    "ko": "스테이크는 미디엄 레어로 주세요."
+   }
+  ],
+  "note": "익힘 정도는 rare, medium-rare, medium, well-done 순이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vending machine",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "자판기",
+  "meaning_en": "A machine that sells snacks or drinks.",
+  "examples": [
+   {
+    "en": "I got a soda from the <b>vending machine</b>.",
+    "ko": "자판기에서 탄산음료를 뽑았다."
+   }
+  ],
+  "note": "'자판기'를 그대로 영어로 말하면 이거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "veal",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "송아지 고기",
+  "meaning_en": "Meat from a young cow.",
+  "examples": [
+   {
+    "en": "The restaurant is famous for its <b>veal</b>.",
+    "ko": "그 식당은 송아지 고기 요리로 유명하다."
+   }
+  ],
+  "note": "beef는 소고기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tofu",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "두부",
+  "meaning_en": "Food made from soybeans.",
+  "examples": [
+   {
+    "en": "Add some <b>tofu</b> to the soup.",
+    "ko": "국에 두부를 좀 넣어."
+   }
+  ],
+  "note": "bean curd라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bagel",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "베이글",
+  "meaning_en": "A ring-shaped bread roll.",
+  "examples": [
+   {
+    "en": "I had a <b>bagel</b> with cream cheese.",
+    "ko": "크림치즈 베이글을 먹었다."
+   }
+  ],
+  "note": "뉴욕 명물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "croissant",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "크루아상",
+  "meaning_en": "A flaky crescent-shaped pastry.",
+  "examples": [
+   {
+    "en": "A <b>croissant</b> and coffee, please.",
+    "ko": "크루아상이랑 커피 주세요."
+   }
+  ],
+  "note": "발음은 크루아상/크러산트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scone",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "스콘",
+  "meaning_en": "A small British baked cake.",
+  "examples": [
+   {
+    "en": "We had <b>scones</b> with jam and cream.",
+    "ko": "잼과 크림을 곁들인 스콘을 먹었다."
+   }
+  ],
+  "note": "영국 애프터눈 티 메뉴예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tart",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "타르트",
+  "meaning_en": "A pastry with a filling and no top.",
+  "examples": [
+   {
+    "en": "She baked a lemon <b>tart</b>.",
+    "ko": "그녀는 레몬 타르트를 구웠다."
+   }
+  ],
+  "note": "형용사로 시큼한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "custard",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "커스터드",
+  "meaning_en": "A sweet sauce of milk and eggs.",
+  "examples": [
+   {
+    "en": "The pie is filled with <b>custard</b>.",
+    "ko": "그 파이엔 커스터드가 들어 있다."
+   }
+  ],
+  "note": "에그타르트 속이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "syrup",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "시럽",
+  "meaning_en": "A thick sweet liquid.",
+  "examples": [
+   {
+    "en": "Pour maple <b>syrup</b> on your pancakes.",
+    "ko": "팬케이크에 메이플 시럽을 부어."
+   }
+  ],
+  "note": "cough syrup은 기침 시럽이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soy sauce",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "간장",
+  "meaning_en": "A salty sauce made from soybeans.",
+  "examples": [
+   {
+    "en": "Dip the sushi in <b>soy sauce</b>.",
+    "ko": "초밥을 간장에 찍어."
+   }
+  ],
+  "note": "soya sauce(영국)라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mayonnaise",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "마요네즈",
+  "meaning_en": "A thick white sauce.",
+  "examples": [
+   {
+    "en": "No <b>mayonnaise</b> on my sandwich, please.",
+    "ko": "제 샌드위치엔 마요네즈 빼 주세요."
+   }
+  ],
+  "note": "mayo로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cinnamon",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "계피, 시나몬",
+  "meaning_en": "A brown spice from tree bark.",
+  "examples": [
+   {
+    "en": "Sprinkle <b>cinnamon</b> on the latte.",
+    "ko": "라테 위에 시나몬을 뿌려."
+   }
+  ],
+  "note": "cinnamon roll은 시나몬 롤이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cabbage",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "양배추, 배추",
+  "meaning_en": "A leafy round vegetable.",
+  "examples": [
+   {
+    "en": "Kimchi is usually made with napa <b>cabbage</b>.",
+    "ko": "김치는 보통 배추로 만든다."
+   }
+  ],
+  "note": "napa cabbage는 배추예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lettuce",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "상추, 양상추",
+  "meaning_en": "A green leafy vegetable for salads.",
+  "examples": [
+   {
+    "en": "Wrap the meat in <b>lettuce</b>.",
+    "ko": "고기를 상추에 싸."
+   }
+  ],
+  "note": "발음은 레터스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spinach",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "시금치",
+  "meaning_en": "A dark green leafy vegetable.",
+  "examples": [
+   {
+    "en": "Popeye loves <b>spinach</b>.",
+    "ko": "뽀빠이는 시금치를 좋아한다."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "broccoli",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "브로콜리",
+  "meaning_en": "A green vegetable like a small tree.",
+  "examples": [
+   {
+    "en": "Kids often hate <b>broccoli</b>.",
+    "ko": "아이들은 흔히 브로콜리를 싫어한다."
+   }
+  ],
+  "note": "c를 두 번 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cauliflower",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "콜리플라워",
+  "meaning_en": "A white vegetable like broccoli.",
+  "examples": [
+   {
+    "en": "<b>Cauliflower</b> rice is a low-carb option.",
+    "ko": "콜리플라워 라이스는 저탄수 메뉴다."
+   }
+  ],
+  "note": "cauli + flower예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "celery",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "셀러리",
+  "meaning_en": "A green vegetable with long stalks.",
+  "examples": [
+   {
+    "en": "Add <b>celery</b> to the soup for crunch.",
+    "ko": "아삭함을 위해 수프에 셀러리를 넣어."
+   }
+  ],
+  "note": "salary(급여)와 발음이 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "zucchini",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "애호박, 주키니",
+  "meaning_en": "A long green squash.",
+  "examples": [
+   {
+    "en": "Grill the <b>zucchini</b> with olive oil.",
+    "ko": "올리브유로 애호박을 구워."
+   }
+  ],
+  "note": "영국은 courgette예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eggplant",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "가지",
+  "meaning_en": "A purple vegetable.",
+  "examples": [
+   {
+    "en": "I made grilled <b>eggplant</b>.",
+    "ko": "가지구이를 만들었다."
+   }
+  ],
+  "note": "영국은 aubergine이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sweet potato",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "고구마",
+  "meaning_en": "An orange root vegetable.",
+  "examples": [
+   {
+    "en": "Roasted <b>sweet potatoes</b> are perfect in winter.",
+    "ko": "군고구마는 겨울에 딱이다."
+   }
+  ],
+  "note": "potato는 감자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "radish",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "무",
+  "meaning_en": "A crunchy root vegetable.",
+  "examples": [
+   {
+    "en": "Pickled <b>radish</b> goes well with chicken.",
+    "ko": "치킨무는 치킨이랑 잘 어울린다."
+   }
+  ],
+  "note": "Korean radish는 무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bean sprouts",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "콩나물, 숙주",
+  "meaning_en": "Young shoots of beans.",
+  "examples": [
+   {
+    "en": "<b>Bean sprouts</b> make a clear, refreshing soup.",
+    "ko": "콩나물로 맑고 시원한 국을 끓인다."
+   }
+  ],
+  "note": "보통 복수로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chickpea",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "병아리콩",
+  "meaning_en": "A round beige legume.",
+  "examples": [
+   {
+    "en": "Hummus is made from <b>chickpeas</b>.",
+    "ko": "후무스는 병아리콩으로 만든다."
+   }
+  ],
+  "note": "garbanzo bean이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "almond",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "아몬드",
+  "meaning_en": "A flat oval nut.",
+  "examples": [
+   {
+    "en": "I snack on <b>almonds</b> at work.",
+    "ko": "회사에서 아몬드를 간식으로 먹는다."
+   }
+  ],
+  "note": "almond milk도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "walnut",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "호두",
+  "meaning_en": "A wrinkled nut.",
+  "examples": [
+   {
+    "en": "<b>Walnuts</b> are good for your brain.",
+    "ko": "호두는 뇌에 좋다."
+   }
+  ],
+  "note": "모양이 뇌 같다고들 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cashew",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "캐슈너트",
+  "meaning_en": "A curved nut.",
+  "examples": [
+   {
+    "en": "Roasted <b>cashews</b> are my favorite.",
+    "ko": "구운 캐슈너트를 제일 좋아한다."
+   }
+  ],
+  "note": "발음은 캐슈예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raisin",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "건포도",
+  "meaning_en": "A dried grape.",
+  "examples": [
+   {
+    "en": "There are <b>raisins</b> in this bread.",
+    "ko": "이 빵엔 건포도가 들어 있다."
+   }
+  ],
+  "note": "grape는 포도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plum",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "자두",
+  "meaning_en": "A soft round purple fruit.",
+  "examples": [
+   {
+    "en": "These <b>plums</b> are so juicy.",
+    "ko": "이 자두들 정말 즙이 많다."
+   }
+  ],
+  "note": "plum job은 꿀직장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apricot",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "살구",
+  "meaning_en": "A small orange fruit.",
+  "examples": [
+   {
+    "en": "Dried <b>apricots</b> are a healthy snack.",
+    "ko": "말린 살구는 건강한 간식이다."
+   }
+  ],
+  "note": "apricot color는 살구색이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fig",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "무화과",
+  "meaning_en": "A sweet fruit with many seeds.",
+  "examples": [
+   {
+    "en": "Fresh <b>figs</b> are only in season briefly.",
+    "ko": "생무화과는 제철이 짧다."
+   }
+  ],
+  "note": "not care a fig는 전혀 신경 안 쓰다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coconut",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "코코넛",
+  "meaning_en": "A large hard tropical nut.",
+  "examples": [
+   {
+    "en": "I drank <b>coconut</b> water on the beach.",
+    "ko": "해변에서 코코넛 워터를 마셨다."
+   }
+  ],
+  "note": "coconut oil도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lime",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "라임",
+  "meaning_en": "A small green citrus fruit.",
+  "examples": [
+   {
+    "en": "Squeeze some <b>lime</b> on the taco.",
+    "ko": "타코에 라임을 좀 짜."
+   }
+  ],
+  "note": "lemon보다 작고 초록색이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grapefruit",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "자몽",
+  "meaning_en": "A large sour citrus fruit.",
+  "examples": [
+   {
+    "en": "I had <b>grapefruit</b> juice for breakfast.",
+    "ko": "아침으로 자몽 주스를 마셨다."
+   }
+  ],
+  "note": "grape와 관계없어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raspberry",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "산딸기",
+  "meaning_en": "A small red berry.",
+  "examples": [
+   {
+    "en": "<b>Raspberry</b> jam is my favorite.",
+    "ko": "산딸기 잼을 제일 좋아한다."
+   }
+  ],
+  "note": "p는 묵음이에요(래즈베리)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cranberry",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "크랜베리",
+  "meaning_en": "A sour red berry.",
+  "examples": [
+   {
+    "en": "We eat <b>cranberry</b> sauce at Thanksgiving.",
+    "ko": "추수감사절에 크랜베리 소스를 먹는다."
+   }
+  ],
+  "note": "미국 명절 음식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blueberry",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "블루베리",
+  "meaning_en": "A small blue berry.",
+  "examples": [
+   {
+    "en": "Add <b>blueberries</b> to your yogurt.",
+    "ko": "요거트에 블루베리를 넣어."
+   }
+  ],
+  "note": "blueberry muffin이 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "garlic",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "마늘",
+  "meaning_en": "A strong-smelling bulb used in cooking.",
+  "examples": [
+   {
+    "en": "Korean food uses a lot of <b>garlic</b>.",
+    "ko": "한식은 마늘을 많이 쓴다."
+   }
+  ],
+  "note": "garlic breath는 마늘 냄새 나는 입김이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mushroom",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "버섯",
+  "meaning_en": "A fungus eaten as food.",
+  "examples": [
+   {
+    "en": "I'll have the <b>mushroom</b> risotto.",
+    "ko": "버섯 리소토로 할게요."
+   }
+  ],
+  "note": "동사로 급증하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lamb",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "양고기, 어린 양",
+  "meaning_en": "Meat from a young sheep.",
+  "examples": [
+   {
+    "en": "Have you tried <b>lamb</b> skewers?",
+    "ko": "양꼬치 먹어 봤어?"
+   }
+  ],
+  "note": "mutton은 다 자란 양고기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seafood",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "해산물",
+  "meaning_en": "Fish and shellfish as food.",
+  "examples": [
+   {
+    "en": "Busan is famous for <b>seafood</b>.",
+    "ko": "부산은 해산물로 유명하다."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "waffle",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "와플",
+  "meaning_en": "A crisp batter cake with a grid pattern.",
+  "examples": [
+   {
+    "en": "We had <b>waffles</b> for brunch.",
+    "ko": "브런치로 와플을 먹었다."
+   }
+  ],
+  "note": "동사로 횡설수설하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "muffin",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "머핀",
+  "meaning_en": "A small cup-shaped cake.",
+  "examples": [
+   {
+    "en": "I grabbed a blueberry <b>muffin</b>.",
+    "ko": "블루베리 머핀을 하나 샀다."
+   }
+  ],
+  "note": "muffin top은 뱃살이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cucumber",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "오이",
+  "meaning_en": "A long green vegetable.",
+  "examples": [
+   {
+    "en": "Slice the <b>cucumber</b> thinly.",
+    "ko": "오이를 얇게 썰어."
+   }
+  ],
+  "note": "cool as a cucumber는 침착한이에요."
+ }
+]

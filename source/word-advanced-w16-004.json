@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "abstention",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기권",
+  "meaning_en": "Choosing not to vote.",
+  "examples": [
+   {
+    "en": "The motion passed with two <b>abstentions</b>.",
+    "ko": "그 안건은 기권 두 표로 통과됐다."
+   }
+  ],
+  "note": "abstain은 기권하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "absentee ballot",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "부재자 투표",
+  "meaning_en": "A vote cast by mail.",
+  "examples": [
+   {
+    "en": "I sent in my <b>absentee ballot</b>.",
+    "ko": "부재자 투표 용지를 우편으로 보냈다."
+   }
+  ],
+  "note": "absentee는 부재자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bicameral",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "양원제의",
+  "meaning_en": "Having two legislative chambers.",
+  "examples": [
+   {
+    "en": "The US has a <b>bicameral</b> legislature.",
+    "ko": "미국은 양원제 의회를 갖고 있다."
+   }
+  ],
+  "note": "camera는 방이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "by-election",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보궐 선거",
+  "meaning_en": "An election to fill a vacant seat.",
+  "examples": [
+   {
+    "en": "A <b>by-election</b> will be held in May.",
+    "ko": "5월에 보궐 선거가 열린다."
+   }
+  ],
+  "note": "미국은 special election이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "checks and balances",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "견제와 균형",
+  "meaning_en": "A system where branches limit each other.",
+  "examples": [
+   {
+    "en": "<b>Checks and balances</b> prevent abuse of power.",
+    "ko": "견제와 균형은 권력 남용을 막는다."
+   }
+  ],
+  "note": "민주주의 원칙이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "civil liberties",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시민적 자유",
+  "meaning_en": "Basic freedoms protected by law.",
+  "examples": [
+   {
+    "en": "The law threatens <b>civil liberties</b>.",
+    "ko": "그 법은 시민의 자유를 위협한다."
+   }
+  ],
+  "note": "liberty는 자유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coalition government",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "연립 정부",
+  "meaning_en": "A government formed by several parties.",
+  "examples": [
+   {
+    "en": "They formed a <b>coalition government</b>.",
+    "ko": "그들은 연립 정부를 구성했다."
+   }
+  ],
+  "note": "coalition은 연합이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "constitutional amendment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "헌법 개정",
+  "meaning_en": "A formal change to a constitution.",
+  "examples": [
+   {
+    "en": "The <b>constitutional amendment</b> needs public approval.",
+    "ko": "헌법 개정에는 국민 승인이 필요하다."
+   }
+  ],
+  "note": "amend는 수정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "demagoguery",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선동 정치",
+  "meaning_en": "Gaining power by stirring emotions and prejudice.",
+  "examples": [
+   {
+    "en": "His speech was pure <b>demagoguery</b>.",
+    "ko": "그의 연설은 순전한 선동이었다."
+   }
+  ],
+  "note": "demagogue는 선동가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "devolution",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "권한 이양",
+  "meaning_en": "Transferring power to regional governments.",
+  "examples": [
+   {
+    "en": "Scotland gained powers through <b>devolution</b>.",
+    "ko": "스코틀랜드는 권한 이양으로 권력을 얻었다."
+   }
+  ],
+  "note": "devolve는 넘기다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diplomatic immunity",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외교관 면책 특권",
+  "meaning_en": "Legal protection for diplomats abroad.",
+  "examples": [
+   {
+    "en": "He couldn't be arrested due to <b>diplomatic immunity</b>.",
+    "ko": "그는 외교관 면책 특권 때문에 체포될 수 없었다."
+   }
+  ],
+  "note": "immunity는 면제예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "electoral college",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선거인단",
+  "meaning_en": "The body that formally elects the US president.",
+  "examples": [
+   {
+    "en": "He lost the popular vote but won the <b>electoral college</b>.",
+    "ko": "그는 득표수에서 졌지만 선거인단에서 이겼다."
+   }
+  ],
+  "note": "미국 대선 제도예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enfranchise",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "선거권을 주다",
+  "meaning_en": "To give the right to vote.",
+  "examples": [
+   {
+    "en": "The law <b>enfranchised</b> women.",
+    "ko": "그 법이 여성에게 투표권을 줬다."
+   }
+  ],
+  "note": "disenfranchise는 박탈하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "executive order",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "행정 명령",
+  "meaning_en": "A directive issued by a president.",
+  "examples": [
+   {
+    "en": "The president signed an <b>executive order</b>.",
+    "ko": "대통령이 행정 명령에 서명했다."
+   }
+  ],
+  "note": "executive는 행정부예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "front-runner",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선두 주자",
+  "meaning_en": "The leading candidate.",
+  "examples": [
+   {
+    "en": "She's the <b>front-runner</b> in the race.",
+    "ko": "그녀가 이번 선거의 선두 주자다."
+   }
+  ],
+  "note": "경주에서 앞서 달리는 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "head of state",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국가 원수",
+  "meaning_en": "The official leader of a country.",
+  "examples": [
+   {
+    "en": "The king is the <b>head of state</b>.",
+    "ko": "왕이 국가 원수다."
+   }
+  ],
+  "note": "head of government는 정부 수반이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inauguration",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "취임식",
+  "meaning_en": "A ceremony starting a term of office.",
+  "examples": [
+   {
+    "en": "Crowds gathered for the <b>inauguration</b>.",
+    "ko": "취임식에 군중이 모였다."
+   }
+  ],
+  "note": "inaugurate는 취임시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lame-duck session",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "레임덕 회기",
+  "meaning_en": "A legislative session after an election, before new members start.",
+  "examples": [
+   {
+    "en": "The bill passed in the <b>lame-duck session</b>.",
+    "ko": "그 법안은 레임덕 회기에 통과됐다."
+   }
+  ],
+  "note": "lame duck은 임기 말 권력 누수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "majority leader",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "원내 대표",
+  "meaning_en": "The leader of the majority party in a legislature.",
+  "examples": [
+   {
+    "en": "The <b>majority leader</b> scheduled the vote.",
+    "ko": "원내 대표가 표결 일정을 잡았다."
+   }
+  ],
+  "note": "minority leader는 소수당 대표예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "midterm election",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "중간 선거",
+  "meaning_en": "An election held midway through a president's term.",
+  "examples": [
+   {
+    "en": "The party lost seats in the <b>midterm election</b>.",
+    "ko": "그 당은 중간 선거에서 의석을 잃었다."
+   }
+  ],
+  "note": "midterms로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opposition party",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "야당",
+  "meaning_en": "The party not in power.",
+  "examples": [
+   {
+    "en": "The <b>opposition party</b> criticized the budget.",
+    "ko": "야당이 예산안을 비판했다."
+   }
+  ],
+  "note": "ruling party는 여당이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plebiscite",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국민 투표",
+  "meaning_en": "A direct vote by all citizens on an issue.",
+  "examples": [
+   {
+    "en": "A <b>plebiscite</b> decided the border.",
+    "ko": "국민 투표로 국경이 결정됐다."
+   }
+  ],
+  "note": "referendum과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "political asylum",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정치적 망명",
+  "meaning_en": "Protection given to someone fleeing persecution.",
+  "examples": [
+   {
+    "en": "He sought <b>political asylum</b> in France.",
+    "ko": "그는 프랑스에 정치적 망명을 신청했다."
+   }
+  ],
+  "note": "asylum은 보호소예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "primary election",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "예비 선거",
+  "meaning_en": "A vote to choose a party's candidate.",
+  "examples": [
+   {
+    "en": "She won the Democratic <b>primary election</b>.",
+    "ko": "그녀는 민주당 예비 선거에서 이겼다."
+   }
+  ],
+  "note": "primaries로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "regime change",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정권 교체",
+  "meaning_en": "Replacing a government, often by force.",
+  "examples": [
+   {
+    "en": "They called for <b>regime change</b>.",
+    "ko": "그들은 정권 교체를 요구했다."
+   }
+  ],
+  "note": "regime은 정권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "secession",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "분리 독립",
+  "meaning_en": "Formally leaving a nation.",
+  "examples": [
+   {
+    "en": "The region voted on <b>secession</b>.",
+    "ko": "그 지역은 분리 독립을 투표에 부쳤다."
+   }
+  ],
+  "note": "secede는 탈퇴하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "separation of powers",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "권력 분립",
+  "meaning_en": "Dividing government into separate branches.",
+  "examples": [
+   {
+    "en": "The <b>separation of powers</b> protects democracy.",
+    "ko": "권력 분립은 민주주의를 보호한다."
+   }
+  ],
+  "note": "삼권 분립이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "superpower",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "초강대국",
+  "meaning_en": "An extremely powerful nation.",
+  "examples": [
+   {
+    "en": "The two <b>superpowers</b> competed for influence.",
+    "ko": "두 초강대국이 영향력을 다퉜다."
+   }
+  ],
+  "note": "초능력이란 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "swing state",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경합 주",
+  "meaning_en": "A state where either party could win.",
+  "examples": [
+   {
+    "en": "Candidates spend most time in <b>swing states</b>.",
+    "ko": "후보들은 경합 주에서 가장 많은 시간을 보낸다."
+   }
+  ],
+  "note": "battleground state라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "think tank",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "싱크탱크, 정책 연구소",
+  "meaning_en": "A research group advising on policy.",
+  "examples": [
+   {
+    "en": "She works for a Washington <b>think tank</b>.",
+    "ko": "그녀는 워싱턴의 싱크탱크에서 일한다."
+   }
+  ],
+  "note": "두뇌 집단이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "voter suppression",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "투표 방해",
+  "meaning_en": "Efforts to stop people from voting.",
+  "examples": [
+   {
+    "en": "Critics called the law <b>voter suppression</b>.",
+    "ko": "비판자들은 그 법을 투표 방해라 불렀다."
+   }
+  ],
+  "note": "suppress는 억누르다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "détente",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "긴장 완화",
+  "meaning_en": "Easing of hostility between nations.",
+  "examples": [
+   {
+    "en": "The summit led to a <b>détente</b>.",
+    "ko": "정상 회담이 긴장 완화로 이어졌다."
+   }
+  ],
+  "note": "프랑스어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "envoy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "특사",
+  "meaning_en": "A diplomatic messenger.",
+  "examples": [
+   {
+    "en": "The UN sent a special <b>envoy</b>.",
+    "ko": "유엔이 특사를 보냈다."
+   }
+  ],
+  "note": "send an envoy로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "geopolitics",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "지정학",
+  "meaning_en": "Politics shaped by geography.",
+  "examples": [
+   {
+    "en": "Oil is central to <b>geopolitics</b>.",
+    "ko": "석유는 지정학의 핵심이다."
+   }
+  ],
+  "note": "geo는 땅이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peacekeeping",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "평화 유지 (활동)",
+  "meaning_en": "Military efforts to maintain peace.",
+  "examples": [
+   {
+    "en": "<b>Peacekeeping</b> troops arrived in the region.",
+    "ko": "평화 유지군이 그 지역에 도착했다."
+   }
+  ],
+  "note": "UN PKO와 관련돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "arms race",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군비 경쟁",
+  "meaning_en": "Competition to build more weapons.",
+  "examples": [
+   {
+    "en": "The Cold War <b>arms race</b> cost billions.",
+    "ko": "냉전 시대 군비 경쟁에 막대한 돈이 들었다."
+   }
+  ],
+  "note": "arms는 무기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deterrence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "억지력",
+  "meaning_en": "Preventing attack through fear of response.",
+  "examples": [
+   {
+    "en": "Nuclear <b>deterrence</b> kept the peace.",
+    "ko": "핵 억지력이 평화를 유지했다."
+   }
+  ],
+  "note": "deter는 단념시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "foreign minister",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외무 장관",
+  "meaning_en": "The minister in charge of foreign affairs.",
+  "examples": [
+   {
+    "en": "The <b>foreign minister</b> flew to Tokyo.",
+    "ko": "외무 장관이 도쿄로 갔다."
+   }
+  ],
+  "note": "미국은 Secretary of State예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "state visit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국빈 방문",
+  "meaning_en": "An official visit by a head of state.",
+  "examples": [
+   {
+    "en": "The king made a <b>state visit</b> to Seoul.",
+    "ko": "국왕이 서울을 국빈 방문했다."
+   }
+  ],
+  "note": "state는 국가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "large language model",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "거대 언어 모델",
+  "meaning_en": "An AI trained on huge amounts of text.",
+  "examples": [
+   {
+    "en": "Chatbots run on <b>large language models</b>.",
+    "ko": "챗봇은 거대 언어 모델로 작동한다."
+   }
+  ],
+  "note": "LLM으로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cloud computing",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "클라우드 컴퓨팅",
+  "meaning_en": "Using remote servers over the internet.",
+  "examples": [
+   {
+    "en": "<b>Cloud computing</b> cut our IT costs.",
+    "ko": "클라우드 컴퓨팅으로 IT 비용이 줄었다."
+   }
+  ],
+  "note": "cloud는 원격 서버예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "encryption key",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "암호 키",
+  "meaning_en": "A code used to encrypt or decrypt data.",
+  "examples": [
+   {
+    "en": "Never share your <b>encryption key</b>.",
+    "ko": "암호 키를 절대 공유하지 마."
+   }
+  ],
+  "note": "key는 열쇠예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "open source",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "오픈 소스의",
+  "meaning_en": "With code that anyone can use and change.",
+  "examples": [
+   {
+    "en": "The software is <b>open source</b>.",
+    "ko": "그 소프트웨어는 오픈 소스다."
+   }
+  ],
+  "note": "명사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "data center",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "데이터 센터",
+  "meaning_en": "A facility housing many servers.",
+  "examples": [
+   {
+    "en": "A new <b>data center</b> uses huge amounts of power.",
+    "ko": "새 데이터 센터는 막대한 전력을 쓴다."
+   }
+  ],
+  "note": "server farm이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "algorithmic bias",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "알고리즘 편향",
+  "meaning_en": "Unfair results from biased algorithms.",
+  "examples": [
+   {
+    "en": "<b>Algorithmic bias</b> affected loan approvals.",
+    "ko": "알고리즘 편향이 대출 승인에 영향을 줬다."
+   }
+  ],
+  "note": "bias는 편향이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "digital footprint",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "디지털 발자국",
+  "meaning_en": "The trail of data you leave online.",
+  "examples": [
+   {
+    "en": "Employers check your <b>digital footprint</b>.",
+    "ko": "고용주들은 디지털 흔적을 확인한다."
+   }
+  ],
+  "note": "footprint는 발자국이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "internet of things",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "사물 인터넷",
+  "meaning_en": "Everyday devices connected to the internet.",
+  "examples": [
+   {
+    "en": "The <b>internet of things</b> includes smart fridges.",
+    "ko": "사물 인터넷에는 스마트 냉장고도 포함된다."
+   }
+  ],
+  "note": "IoT로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "herd immunity",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "집단 면역",
+  "meaning_en": "Protection when most of a population is immune.",
+  "examples": [
+   {
+    "en": "Vaccines help reach <b>herd immunity</b>.",
+    "ko": "백신은 집단 면역 도달에 도움이 된다."
+   }
+  ],
+  "note": "herd는 무리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "asymptomatic",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "무증상의",
+  "meaning_en": "Showing no symptoms.",
+  "examples": [
+   {
+    "en": "Many infected people are <b>asymptomatic</b>.",
+    "ko": "감염자 다수가 무증상이다."
+   }
+  ],
+  "note": "symptom은 증상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intensive care",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "집중 치료, 중환자실",
+  "meaning_en": "Special treatment for seriously ill patients.",
+  "examples": [
+   {
+    "en": "He's still in <b>intensive care</b>.",
+    "ko": "그는 아직 중환자실에 있다."
+   }
+  ],
+  "note": "ICU로 줄여요."
+ }
+]

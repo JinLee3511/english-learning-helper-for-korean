@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "antigen",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "항원",
+  "meaning_en": "A substance that triggers an immune response.",
+  "examples": [
+   {
+    "en": "The test detects a viral <b>antigen</b>.",
+    "ko": "그 검사는 바이러스 항원을 검출한다."
+   }
+  ],
+  "note": "antibody는 항체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "asteroid belt",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "소행성대",
+  "meaning_en": "The region of asteroids between Mars and Jupiter.",
+  "examples": [
+   {
+    "en": "The probe passed through the <b>asteroid belt</b>.",
+    "ko": "탐사선이 소행성대를 통과했다."
+   }
+  ],
+  "note": "asteroid는 소행성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bacterium",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "세균 (한 개)",
+  "meaning_en": "A single-celled microorganism.",
+  "examples": [
+   {
+    "en": "Each <b>bacterium</b> divides every 20 minutes.",
+    "ko": "각 세균은 20분마다 분열한다."
+   }
+  ],
+  "note": "복수형은 bacteria예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "biomass",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "바이오매스",
+  "meaning_en": "Plant or animal material used as fuel.",
+  "examples": [
+   {
+    "en": "The plant burns <b>biomass</b> for power.",
+    "ko": "그 발전소는 바이오매스를 태워 전기를 만든다."
+   }
+  ],
+  "note": "bio + mass예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cell membrane",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "세포막",
+  "meaning_en": "The outer layer of a cell.",
+  "examples": [
+   {
+    "en": "Nutrients pass through the <b>cell membrane</b>.",
+    "ko": "영양분이 세포막을 통과한다."
+   }
+  ],
+  "note": "membrane은 막이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "climate model",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기후 모델",
+  "meaning_en": "A computer simulation of climate.",
+  "examples": [
+   {
+    "en": "<b>Climate models</b> predict more heat waves.",
+    "ko": "기후 모델은 폭염 증가를 예측한다."
+   }
+  ],
+  "note": "model은 모형이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "DNA sequencing",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "DNA 염기 서열 분석",
+  "meaning_en": "Reading the order of DNA bases.",
+  "examples": [
+   {
+    "en": "<b>DNA sequencing</b> is now cheap and fast.",
+    "ko": "DNA 서열 분석은 이제 싸고 빠르다."
+   }
+  ],
+  "note": "sequence는 순서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dark matter",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "암흑 물질",
+  "meaning_en": "Invisible matter detected by its gravity.",
+  "examples": [
+   {
+    "en": "Most of the universe is <b>dark matter</b>.",
+    "ko": "우주의 대부분은 암흑 물질이다."
+   }
+  ],
+  "note": "dark energy는 암흑 에너지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "electron",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "전자",
+  "meaning_en": "A negatively charged particle.",
+  "examples": [
+   {
+    "en": "<b>Electrons</b> orbit the nucleus.",
+    "ko": "전자는 원자핵 주위를 돈다."
+   }
+  ],
+  "note": "electronic의 어원이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "equilibrium",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "평형, 균형",
+  "meaning_en": "A state of balance.",
+  "examples": [
+   {
+    "en": "The market returned to <b>equilibrium</b>.",
+    "ko": "시장이 균형을 되찾았다."
+   }
+  ],
+  "note": "마음의 평정에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gene editing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "유전자 편집",
+  "meaning_en": "Changing DNA in living things.",
+  "examples": [
+   {
+    "en": "<b>Gene editing</b> could cure some diseases.",
+    "ko": "유전자 편집이 일부 질병을 치료할 수 있다."
+   }
+  ],
+  "note": "CRISPR가 대표 기술이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "half-life",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "반감기",
+  "meaning_en": "Time for half of a substance to decay.",
+  "examples": [
+   {
+    "en": "This isotope has a <b>half-life</b> of eight days.",
+    "ko": "이 동위 원소의 반감기는 8일이다."
+   }
+  ],
+  "note": "약물에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hormone",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "호르몬",
+  "meaning_en": "A chemical messenger in the body.",
+  "examples": [
+   {
+    "en": "Stress raises the <b>hormone</b> cortisol.",
+    "ko": "스트레스는 코르티솔 호르몬을 높인다."
+   }
+  ],
+  "note": "발음은 홀몬이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "isotope",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "동위 원소",
+  "meaning_en": "A form of an element with different neutrons.",
+  "examples": [
+   {
+    "en": "Carbon-14 is a radioactive <b>isotope</b>.",
+    "ko": "탄소-14는 방사성 동위 원소다."
+   }
+  ],
+  "note": "iso-는 같은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "kinetic energy",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "운동 에너지",
+  "meaning_en": "Energy of movement.",
+  "examples": [
+   {
+    "en": "A moving car has <b>kinetic energy</b>.",
+    "ko": "움직이는 차는 운동 에너지를 갖는다."
+   }
+  ],
+  "note": "kinetic은 운동의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "magnetic field",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "자기장",
+  "meaning_en": "The area of magnetic force.",
+  "examples": [
+   {
+    "en": "Earth's <b>magnetic field</b> protects us.",
+    "ko": "지구의 자기장이 우리를 보호한다."
+   }
+  ],
+  "note": "magnet은 자석이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "microbe",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "미생물",
+  "meaning_en": "A tiny living organism.",
+  "examples": [
+   {
+    "en": "Your gut is full of <b>microbes</b>.",
+    "ko": "장에는 미생물이 가득하다."
+   }
+  ],
+  "note": "microorganism의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "natural selection",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "자연 선택",
+  "meaning_en": "Survival of organisms best adapted to their environment.",
+  "examples": [
+   {
+    "en": "Darwin described <b>natural selection</b>.",
+    "ko": "다윈이 자연 선택을 설명했다."
+   }
+  ],
+  "note": "진화론 핵심 개념이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "neuron",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "뉴런, 신경 세포",
+  "meaning_en": "A nerve cell.",
+  "examples": [
+   {
+    "en": "<b>Neurons</b> send signals in the brain.",
+    "ko": "뉴런은 뇌에서 신호를 보낸다."
+   }
+  ],
+  "note": "neural은 신경의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nuclear fusion",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "핵융합",
+  "meaning_en": "Joining atoms to release energy.",
+  "examples": [
+   {
+    "en": "The sun is powered by <b>nuclear fusion</b>.",
+    "ko": "태양은 핵융합으로 에너지를 낸다."
+   }
+  ],
+  "note": "fission은 핵분열이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "periodic table",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "주기율표",
+  "meaning_en": "The chart of chemical elements.",
+  "examples": [
+   {
+    "en": "Gold is Au on the <b>periodic table</b>.",
+    "ko": "주기율표에서 금은 Au다."
+   }
+  ],
+  "note": "period는 주기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plate tectonics",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "판 구조론",
+  "meaning_en": "The theory of moving plates of Earth's crust.",
+  "examples": [
+   {
+    "en": "<b>Plate tectonics</b> explains earthquakes.",
+    "ko": "판 구조론은 지진을 설명한다."
+   }
+  ],
+  "note": "tectonic은 지각의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "potential energy",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "위치 에너지",
+  "meaning_en": "Stored energy from position.",
+  "examples": [
+   {
+    "en": "A raised weight has <b>potential energy</b>.",
+    "ko": "들어 올린 추는 위치 에너지를 갖는다."
+   }
+  ],
+  "note": "potential은 잠재적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "respiration",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "호흡",
+  "meaning_en": "Breathing; cells releasing energy.",
+  "examples": [
+   {
+    "en": "<b>Respiration</b> rate rose during exercise.",
+    "ko": "운동 중에 호흡수가 올랐다."
+   }
+  ],
+  "note": "respiratory는 호흡기의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stem cell",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "줄기세포",
+  "meaning_en": "A cell that can become other cell types.",
+  "examples": [
+   {
+    "en": "<b>Stem cell</b> research is advancing.",
+    "ko": "줄기세포 연구가 발전하고 있다."
+   }
+  ],
+  "note": "stem은 줄기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "subatomic",
+  "type": "단어 · 형용사",
+  "context": "학교",
+  "meaning_ko": "원자보다 작은",
+  "meaning_en": "Smaller than an atom.",
+  "examples": [
+   {
+    "en": "Quarks are <b>subatomic</b> particles.",
+    "ko": "쿼크는 원자보다 작은 입자다."
+   }
+  ],
+  "note": "sub-는 아래예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "thermodynamics",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "열역학",
+  "meaning_en": "The science of heat and energy.",
+  "examples": [
+   {
+    "en": "The laws of <b>thermodynamics</b> apply everywhere.",
+    "ko": "열역학 법칙은 어디서나 적용된다."
+   }
+  ],
+  "note": "thermo는 열이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "black hole",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "블랙홀",
+  "meaning_en": "A region where gravity traps even light.",
+  "examples": [
+   {
+    "en": "Scientists photographed a <b>black hole</b>.",
+    "ko": "과학자들이 블랙홀을 촬영했다."
+   }
+  ],
+  "note": "비유로 돈 먹는 하마예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "the Big Bang",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "빅뱅",
+  "meaning_en": "The event that started the universe.",
+  "examples": [
+   {
+    "en": "<b>The Big Bang</b> happened about 13.8 billion years ago.",
+    "ko": "빅뱅은 약 138억 년 전에 일어났다."
+   }
+  ],
+  "note": "우주 기원 이론이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exoplanet",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외계 행성",
+  "meaning_en": "A planet outside our solar system.",
+  "examples": [
+   {
+    "en": "They found an <b>exoplanet</b> that may have water.",
+    "ko": "물이 있을지 모를 외계 행성을 발견했다."
+   }
+  ],
+  "note": "exo-는 바깥이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "light-year",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "광년",
+  "meaning_en": "The distance light travels in a year.",
+  "examples": [
+   {
+    "en": "The star is ten <b>light-years</b> away.",
+    "ko": "그 별은 10광년 떨어져 있다."
+   }
+  ],
+  "note": "시간이 아니라 거리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "space probe",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "우주 탐사선",
+  "meaning_en": "An unmanned spacecraft for exploration.",
+  "examples": [
+   {
+    "en": "The <b>space probe</b> reached Jupiter.",
+    "ko": "우주 탐사선이 목성에 도달했다."
+   }
+  ],
+  "note": "probe는 탐사하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carbon capture",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄소 포집",
+  "meaning_en": "Trapping carbon dioxide emissions.",
+  "examples": [
+   {
+    "en": "The plant uses <b>carbon capture</b> technology.",
+    "ko": "그 공장은 탄소 포집 기술을 쓴다."
+   }
+  ],
+  "note": "capture는 포획하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hydroelectric",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "수력 발전의",
+  "meaning_en": "Producing electricity from water.",
+  "examples": [
+   {
+    "en": "The dam is a <b>hydroelectric</b> plant.",
+    "ko": "그 댐은 수력 발전소다."
+   }
+  ],
+  "note": "hydro는 물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "permafrost",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "영구 동토층",
+  "meaning_en": "Permanently frozen ground.",
+  "examples": [
+   {
+    "en": "Melting <b>permafrost</b> releases methane.",
+    "ko": "녹는 영구 동토층이 메탄을 방출한다."
+   }
+  ],
+  "note": "perma는 영구의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sea level rise",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "해수면 상승",
+  "meaning_en": "The increase in ocean levels.",
+  "examples": [
+   {
+    "en": "<b>Sea level rise</b> threatens coastal cities.",
+    "ko": "해수면 상승이 해안 도시를 위협한다."
+   }
+  ],
+  "note": "기후 변화 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ocean acidification",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "해양 산성화",
+  "meaning_en": "Oceans becoming more acidic from CO2.",
+  "examples": [
+   {
+    "en": "<b>Ocean acidification</b> harms coral reefs.",
+    "ko": "해양 산성화가 산호초를 해친다."
+   }
+  ],
+  "note": "acid는 산이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "acid rain",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "산성비",
+  "meaning_en": "Rain polluted with acids.",
+  "examples": [
+   {
+    "en": "<b>Acid rain</b> damaged the forests.",
+    "ko": "산성비가 숲을 훼손했다."
+   }
+  ],
+  "note": "공장 배출가스가 원인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "microplastics",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "미세 플라스틱",
+  "meaning_en": "Tiny plastic particles.",
+  "examples": [
+   {
+    "en": "<b>Microplastics</b> were found in drinking water.",
+    "ko": "식수에서 미세 플라스틱이 발견됐다."
+   }
+  ],
+  "note": "micro는 작은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "invasive species",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "침입종, 외래종",
+  "meaning_en": "A non-native species that spreads harmfully.",
+  "examples": [
+   {
+    "en": "The snail is an <b>invasive species</b>.",
+    "ko": "그 달팽이는 침입종이다."
+   }
+  ],
+  "note": "invade는 침입하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "keystone species",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "핵심종",
+  "meaning_en": "A species an ecosystem depends on.",
+  "examples": [
+   {
+    "en": "Wolves are a <b>keystone species</b>.",
+    "ko": "늑대는 핵심종이다."
+   }
+  ],
+  "note": "keystone은 쐐기돌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "symbiosis",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "공생",
+  "meaning_en": "A close relationship benefiting both sides.",
+  "examples": [
+   {
+    "en": "The fish and the shark live in <b>symbiosis</b>.",
+    "ko": "그 물고기와 상어는 공생한다."
+   }
+  ],
+  "note": "비유로 상생 관계에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vaccine trial",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "백신 임상 시험",
+  "meaning_en": "A study testing a vaccine.",
+  "examples": [
+   {
+    "en": "Thousands joined the <b>vaccine trial</b>.",
+    "ko": "수천 명이 백신 임상 시험에 참여했다."
+   }
+  ],
+  "note": "trial은 시험이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "double-blind study",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "이중 맹검 연구",
+  "meaning_en": "A study where neither side knows who gets what.",
+  "examples": [
+   {
+    "en": "A <b>double-blind study</b> reduces bias.",
+    "ko": "이중 맹검 연구는 편향을 줄인다."
+   }
+  ],
+  "note": "blind는 모르는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "control group",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "대조군",
+  "meaning_en": "The group that doesn't get the treatment.",
+  "examples": [
+   {
+    "en": "The <b>control group</b> got a placebo.",
+    "ko": "대조군은 위약을 받았다."
+   }
+  ],
+  "note": "실험 설계 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sample size",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "표본 크기",
+  "meaning_en": "The number of subjects in a study.",
+  "examples": [
+   {
+    "en": "The <b>sample size</b> was too small.",
+    "ko": "표본 크기가 너무 작았다."
+   }
+  ],
+  "note": "통계 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "margin of error",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "오차 범위",
+  "meaning_en": "The possible range of error in a result.",
+  "examples": [
+   {
+    "en": "The poll has a 3% <b>margin of error</b>.",
+    "ko": "그 여론 조사의 오차 범위는 3%다."
+   }
+  ],
+  "note": "여론 조사 기사 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "statistical significance",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "통계적 유의성",
+  "meaning_en": "Evidence that a result isn't due to chance.",
+  "examples": [
+   {
+    "en": "The results lacked <b>statistical significance</b>.",
+    "ko": "결과는 통계적으로 유의하지 않았다."
+   }
+  ],
+  "note": "significant는 유의미한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "outlier",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "이상치, 예외적인 존재",
+  "meaning_en": "A data point far from the rest.",
+  "examples": [
+   {
+    "en": "Remove the <b>outliers</b> before averaging.",
+    "ko": "평균 내기 전에 이상치를 빼."
+   }
+  ],
+  "note": "사람에게도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "correlation coefficient",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "상관 계수",
+  "meaning_en": "A number measuring how two variables relate.",
+  "examples": [
+   {
+    "en": "The <b>correlation coefficient</b> was 0.8.",
+    "ko": "상관 계수는 0.8이었다."
+   }
+  ],
+  "note": "coefficient는 계수예요."
+ }
+]

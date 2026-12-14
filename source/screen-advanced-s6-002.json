@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "This meeting never took place",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "이 만남은 없었던 거야",
+  "meaning_en": "Keep this meeting secret.",
+  "examples": [
+   {
+    "en": "Remember, <b>this meeting never took place</b>.",
+    "ko": "명심해, 이 만남은 없었던 거야."
+   }
+  ],
+  "note": "take place는 일어나다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The vault is on a timer",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "금고는 타이머로 잠겨 있어",
+  "meaning_en": "The safe opens only at set times.",
+  "examples": [
+   {
+    "en": "We can't force it. <b>The vault is on a timer</b>.",
+    "ko": "억지로 못 열어. 금고가 타이머로 돼 있어."
+   }
+  ],
+  "note": "하이스트물 단골 설정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We have ninety seconds",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "90초 남았어",
+  "meaning_en": "Only 90 seconds left.",
+  "examples": [
+   {
+    "en": "Alarm's tripped. <b>We have ninety seconds</b>!",
+    "ko": "경보 울렸어. 90초 남았어!"
+   }
+  ],
+  "note": "시간 압박 장면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cut the feed",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "영상 신호 끊어",
+  "meaning_en": "Stop the camera transmission.",
+  "examples": [
+   {
+    "en": "Guard's coming. <b>Cut the feed</b>!",
+    "ko": "경비 온다. 영상 끊어!"
+   }
+  ],
+  "note": "feed는 송출 신호예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Loop the cameras",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "카메라 영상 반복 재생시켜",
+  "meaning_en": "Replay old footage so guards see nothing.",
+  "examples": [
+   {
+    "en": "<b>Loop the cameras</b> for five minutes.",
+    "ko": "5분간 카메라 영상을 돌려 놔."
+   }
+  ],
+  "note": "loop은 반복하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Nobody improvises",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "아무도 즉흥적으로 움직이지 마",
+  "meaning_en": "Stick to the plan exactly.",
+  "examples": [
+   {
+    "en": "Follow the plan. <b>Nobody improvises</b>.",
+    "ko": "계획대로 해. 아무도 즉흥 행동하지 마."
+   }
+  ],
+  "note": "improvise는 즉흥으로 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The buyer is getting nervous",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "구매자가 초조해하고 있어",
+  "meaning_en": "The client is worried.",
+  "examples": [
+   {
+    "en": "Hurry up. <b>The buyer is getting nervous</b>.",
+    "ko": "서둘러. 구매자가 초조해하고 있어."
+   }
+  ],
+  "note": "거래 장면 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's a setup",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "함정이야",
+  "meaning_en": "It's a trap.",
+  "examples": [
+   {
+    "en": "Get out! <b>It's a setup</b>!",
+    "ko": "빠져! 함정이야!"
+   }
+  ],
+  "note": "set up은 함정에 빠뜨리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Somebody talked",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "누군가 불었어",
+  "meaning_en": "Someone revealed our secret.",
+  "examples": [
+   {
+    "en": "The cops were waiting. <b>Somebody talked</b>.",
+    "ko": "경찰이 기다리고 있었어. 누가 불었어."
+   }
+  ],
+  "note": "talk는 자백하다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We have a rat",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "우리 중에 쥐새끼가 있어",
+  "meaning_en": "There's an informer among us.",
+  "examples": [
+   {
+    "en": "They knew everything. <b>We have a rat</b>.",
+    "ko": "다 알고 있었어. 우리 중에 배신자가 있어."
+   }
+  ],
+  "note": "rat은 밀고자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Stop the presses",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "인쇄 멈춰",
+  "meaning_en": "Halt printing because of breaking news.",
+  "examples": [
+   {
+    "en": "<b>Stop the presses</b>! We have a new lead.",
+    "ko": "인쇄 멈춰! 새 단서가 나왔어."
+   }
+  ],
+  "note": "신문사 클리셰예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We go live in thirty",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "30초 후 생방송이야",
+  "meaning_en": "The broadcast starts in 30 seconds.",
+  "examples": [
+   {
+    "en": "Places! <b>We go live in thirty</b>.",
+    "ko": "자리로! 30초 후 생방송이야."
+   }
+  ],
+  "note": "live는 생방송이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Who's your source?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "제보자가 누구야?",
+  "meaning_en": "Who gave you the information?",
+  "examples": [
+   {
+    "en": "This is huge. <b>Who's your source?</b>",
+    "ko": "이거 엄청난데. 제보자가 누구야?"
+   }
+  ],
+  "note": "source는 취재원이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I can't reveal my source",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "취재원은 밝힐 수 없어요",
+  "meaning_en": "I must protect my informant.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I can't reveal my source</b>.",
+    "ko": "죄송해요, 취재원은 밝힐 수 없어요."
+   }
+  ],
+  "note": "기자 윤리 장면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get me a quote",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "발언 하나 따 와",
+  "meaning_en": "Get a statement from someone.",
+  "examples": [
+   {
+    "en": "Call the mayor's office and <b>get me a quote</b>.",
+    "ko": "시장실에 전화해서 코멘트 받아 와."
+   }
+  ],
+  "note": "quote는 인용문이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Run the story",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "기사 내보내",
+  "meaning_en": "Publish the article.",
+  "examples": [
+   {
+    "en": "We've confirmed it. <b>Run the story</b>.",
+    "ko": "확인됐어. 기사 내보내."
+   }
+  ],
+  "note": "run은 게재하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Kill the story",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "기사 빼",
+  "meaning_en": "Don't publish the article.",
+  "examples": [
+   {
+    "en": "Legal says no. <b>Kill the story</b>.",
+    "ko": "법무팀이 안 된대. 기사 빼."
+   }
+  ],
+  "note": "kill은 없애다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's front-page news",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "1면 기사감이야",
+  "meaning_en": "It's major headline news.",
+  "examples": [
+   {
+    "en": "A mayor arrested? <b>It's front-page news</b>.",
+    "ko": "시장이 체포됐다고? 1면감이야."
+   }
+  ],
+  "note": "front page는 신문 1면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We're being sued",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 언론",
+  "meaning_ko": "우리 소송당했어",
+  "meaning_en": "Someone has taken legal action against us.",
+  "examples": [
+   {
+    "en": "Bad news. <b>We're being sued</b>.",
+    "ko": "나쁜 소식이야. 우리 소송당했어."
+   }
+  ],
+  "note": "sue는 고소하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Roll camera",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 영화 제작",
+  "meaning_ko": "카메라 돌려",
+  "meaning_en": "Start recording.",
+  "examples": [
+   {
+    "en": "Quiet, please. <b>Roll camera</b>.",
+    "ko": "조용히 해 주세요. 카메라 돌려."
+   }
+  ],
+  "note": "촬영장 구호예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cut! Back to one",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 영화 제작",
+  "meaning_ko": "컷! 처음 위치로",
+  "meaning_en": "Stop; return to starting positions.",
+  "examples": [
+   {
+    "en": "<b>Cut! Back to one</b>, everybody.",
+    "ko": "컷! 다들 처음 위치로."
+   }
+  ],
+  "note": "one은 첫 위치예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Reset for another take",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 영화 제작",
+  "meaning_ko": "한 번 더 가게 세팅해",
+  "meaning_en": "Prepare to film the scene again.",
+  "examples": [
+   {
+    "en": "Good, but <b>reset for another take</b>.",
+    "ko": "좋은데, 한 번 더 가게 세팅해."
+   }
+  ],
+  "note": "take는 한 번의 촬영이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "That's a wrap on her",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 영화 제작",
+  "meaning_ko": "그 배우 촬영 종료입니다",
+  "meaning_en": "She has finished filming.",
+  "examples": [
+   {
+    "en": "Everyone, <b>that's a wrap on her</b>!",
+    "ko": "여러분, 그 배우 분량 촬영 끝났습니다!"
+   }
+  ],
+  "note": "배우의 마지막 촬영 날 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Quiet on set",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 영화 제작",
+  "meaning_ko": "현장 조용히",
+  "meaning_en": "Everyone be silent for filming.",
+  "examples": [
+   {
+    "en": "<b>Quiet on set</b>! Rolling!",
+    "ko": "현장 조용히! 돌아갑니다!"
+   }
+  ],
+  "note": "set은 촬영장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hot pan!",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 요리",
+  "meaning_ko": "뜨거운 팬 지나가요!",
+  "meaning_en": "Warning: I'm carrying a hot pan.",
+  "examples": [
+   {
+    "en": "<b>Hot pan</b>! Coming through!",
+    "ko": "뜨거운 팬! 지나갑니다!"
+   }
+  ],
+  "note": "주방 안전 구호예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Plates up in two",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 요리",
+  "meaning_ko": "2분 후 플레이팅",
+  "meaning_en": "Food will be plated in two minutes.",
+  "examples": [
+   {
+    "en": "Table four, <b>plates up in two</b>!",
+    "ko": "4번 테이블, 2분 후 접시 나간다!"
+   }
+  ],
+  "note": "레스토랑 주방 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Where's my garnish?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 요리",
+  "meaning_ko": "가니시 어디 있어?",
+  "meaning_en": "Where's the decoration for the dish?",
+  "examples": [
+   {
+    "en": "This plate's bare. <b>Where's my garnish?</b>",
+    "ko": "접시가 휑하잖아. 가니시 어디 있어?"
+   }
+  ],
+  "note": "garnish는 장식 재료예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The pass is full",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 요리",
+  "meaning_ko": "패스에 음식이 밀렸어",
+  "meaning_en": "Finished dishes are waiting to be served.",
+  "examples": [
+   {
+    "en": "Servers, move it! <b>The pass is full</b>!",
+    "ko": "서버들 서둘러! 패스에 음식 밀렸어!"
+   }
+  ],
+  "note": "pass는 음식 내보내는 곳이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Engines are failing",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 군대",
+  "meaning_ko": "엔진이 꺼져 가",
+  "meaning_en": "The engines are breaking down.",
+  "examples": [
+   {
+    "en": "Hold on, <b>engines are failing</b>!",
+    "ko": "꽉 잡아, 엔진이 나가고 있어!"
+   }
+  ],
+  "note": "항공 재난 장면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Eject!",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 군대",
+  "meaning_ko": "탈출해!",
+  "meaning_en": "Leave the aircraft now!",
+  "examples": [
+   {
+    "en": "She's going down! <b>Eject</b>!",
+    "ko": "추락한다! 탈출해!"
+   }
+  ],
+  "note": "전투기 사출 탈출이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Target acquired",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 군대",
+  "meaning_ko": "목표 포착",
+  "meaning_en": "The target has been located.",
+  "examples": [
+   {
+    "en": "<b>Target acquired</b>. Awaiting orders.",
+    "ko": "목표 포착. 명령 대기 중."
+   }
+  ],
+  "note": "acquire는 획득하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We're pinned down",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 군대",
+  "meaning_ko": "꼼짝 못 하고 있어",
+  "meaning_en": "We can't move because of enemy fire.",
+  "examples": [
+   {
+    "en": "<b>We're pinned down</b>! Need support!",
+    "ko": "움직일 수가 없어! 지원 바람!"
+   }
+  ],
+  "note": "pin down은 꼼짝 못 하게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Atten-hut!",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 군대",
+  "meaning_ko": "차렷!",
+  "meaning_en": "Stand at attention!",
+  "examples": [
+   {
+    "en": "The general's here. <b>Atten-hut</b>!",
+    "ko": "장군님 오셨다. 차렷!"
+   }
+  ],
+  "note": "attention을 줄여 외치는 구령이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We leave no one behind",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 군대",
+  "meaning_ko": "아무도 두고 가지 않는다",
+  "meaning_en": "We bring everyone back.",
+  "examples": [
+   {
+    "en": "Go back for him. <b>We leave no one behind</b>.",
+    "ko": "그를 데리러 가. 아무도 두고 가지 않아."
+   }
+  ],
+  "note": "군 드라마 핵심 가치예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Rendezvous at dawn",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 군대",
+  "meaning_ko": "새벽에 합류 지점에서 만나",
+  "meaning_en": "Meet at the agreed spot at sunrise.",
+  "examples": [
+   {
+    "en": "Split up. <b>Rendezvous at dawn</b>.",
+    "ko": "흩어져. 새벽에 합류 지점에서 만나."
+   }
+  ],
+  "note": "rendezvous는 랑데부예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Come in, base",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 군대",
+  "meaning_ko": "본부 응답하라",
+  "meaning_en": "Base, please respond.",
+  "examples": [
+   {
+    "en": "<b>Come in, base</b>. Do you copy?",
+    "ko": "본부 응답하라. 들리나?"
+   }
+  ],
+  "note": "무전 호출이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Something's in the walls",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 공포",
+  "meaning_ko": "벽 안에 뭔가 있어",
+  "meaning_en": "There's a creature inside the walls.",
+  "examples": [
+   {
+    "en": "Listen. <b>Something's in the walls</b>.",
+    "ko": "들어 봐. 벽 안에 뭔가 있어."
+   }
+  ],
+  "note": "공포물 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Don't go down there",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 공포",
+  "meaning_ko": "거기 내려가지 마",
+  "meaning_en": "Don't go into the basement.",
+  "examples": [
+   {
+    "en": "Please, <b>don't go down there</b>.",
+    "ko": "제발, 거기 내려가지 마."
+   }
+  ],
+  "note": "공포물 지하실 클리셰예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The lights are flickering",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 공포",
+  "meaning_ko": "불이 깜빡거려",
+  "meaning_en": "The lights keep going on and off.",
+  "examples": [
+   {
+    "en": "Uh oh, <b>the lights are flickering</b>.",
+    "ko": "어, 불이 깜빡거려."
+   }
+  ],
+  "note": "flicker는 깜빡이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We should split up",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 공포",
+  "meaning_ko": "흩어지는 게 좋겠어",
+  "meaning_en": "Let's separate to search.",
+  "examples": [
+   {
+    "en": "<b>We should split up</b> and look for her.",
+    "ko": "흩어져서 그녀를 찾자."
+   }
+  ],
+  "note": "공포물에서 최악의 선택이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It followed us home",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 공포",
+  "meaning_ko": "그게 집까지 따라왔어",
+  "meaning_en": "It came back with us.",
+  "examples": [
+   {
+    "en": "Footprints by the door... <b>it followed us home</b>.",
+    "ko": "문 옆 발자국... 그게 집까지 따라왔어."
+   }
+  ],
+  "note": "공포물 반전 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The door was locked from the inside",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 공포",
+  "meaning_ko": "문은 안에서 잠겨 있었어",
+  "meaning_en": "No one could have left.",
+  "examples": [
+   {
+    "en": "Impossible. <b>The door was locked from the inside</b>.",
+    "ko": "불가능해. 문은 안에서 잠겨 있었어."
+   }
+  ],
+  "note": "밀실 미스터리 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Initiate docking sequence",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "도킹 절차 개시",
+  "meaning_en": "Start the procedure to connect the ships.",
+  "examples": [
+   {
+    "en": "<b>Initiate docking sequence</b>.",
+    "ko": "도킹 절차를 개시하라."
+   }
+  ],
+  "note": "initiate는 개시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Oxygen levels critical",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "산소 수치 위험",
+  "meaning_en": "Oxygen is dangerously low.",
+  "examples": [
+   {
+    "en": "Warning: <b>oxygen levels critical</b>.",
+    "ko": "경고: 산소 수치 위험."
+   }
+  ],
+  "note": "우주선 경보 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Life support is failing",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "생명 유지 장치가 고장 나고 있어",
+  "meaning_en": "The systems keeping us alive are breaking.",
+  "examples": [
+   {
+    "en": "We have hours. <b>Life support is failing</b>.",
+    "ko": "몇 시간밖에 없어. 생명 유지 장치가 꺼져 가."
+   }
+  ],
+  "note": "SF 위기 장면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Warp drive is offline",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "워프 엔진이 멈췄어",
+  "meaning_en": "The faster-than-light engine isn't working.",
+  "examples": [
+   {
+    "en": "We can't jump. <b>Warp drive is offline</b>.",
+    "ko": "도약 못 해. 워프 엔진이 멈췄어."
+   }
+  ],
+  "note": "SF 설정 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hull breach on deck four",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "4번 갑판 선체 파손",
+  "meaning_en": "There's a hole in the ship on deck four.",
+  "examples": [
+   {
+    "en": "Alert! <b>Hull breach on deck four</b>!",
+    "ko": "경보! 4번 갑판 선체 파손!"
+   }
+  ],
+  "note": "hull은 선체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Saddle up",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 서부극",
+  "meaning_ko": "말에 올라",
+  "meaning_en": "Get on your horses; let's go.",
+  "examples": [
+   {
+    "en": "Posse's ready. <b>Saddle up</b>!",
+    "ko": "추격대 준비됐다. 말에 올라!"
+   }
+  ],
+  "note": "비유로 출발하자는 뜻도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get off my land",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 서부극",
+  "meaning_ko": "내 땅에서 나가",
+  "meaning_en": "Leave my property.",
+  "examples": [
+   {
+    "en": "<b>Get off my land</b>, stranger.",
+    "ko": "이방인, 내 땅에서 나가."
+   }
+  ],
+  "note": "서부극 목장주 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Head 'em off at the pass",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 서부극",
+  "meaning_ko": "길목에서 막아",
+  "meaning_en": "Intercept them at the narrow route.",
+  "examples": [
+   {
+    "en": "Ride ahead and <b>head 'em off at the pass</b>.",
+    "ko": "앞질러 가서 길목에서 막아."
+   }
+  ],
+  "note": "비유로 미리 막다라는 뜻도 돼요."
+ }
+]

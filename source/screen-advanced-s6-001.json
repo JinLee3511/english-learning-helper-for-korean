@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "Counsel is testifying",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "변호인이 증언을 하고 있습니다",
+  "meaning_en": "The lawyer is stating facts instead of asking questions.",
+  "examples": [
+   {
+    "en": "Objection, <b>counsel is testifying</b>.",
+    "ko": "이의 있습니다, 변호인이 질문 대신 증언하고 있어요."
+   }
+  ],
+  "note": "법정 이의 제기 사유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Asked and answered",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "이미 묻고 답한 질문입니다",
+  "meaning_en": "That question was already answered.",
+  "examples": [
+   {
+    "en": "Objection, Your Honor. <b>Asked and answered</b>.",
+    "ko": "이의 있습니다. 이미 답한 질문입니다."
+   }
+  ],
+  "note": "같은 질문 반복에 대한 이의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Has the jury reached a verdict?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "배심원단은 평결에 이르렀습니까?",
+  "meaning_en": "Has the jury decided?",
+  "examples": [
+   {
+    "en": "<b>Has the jury reached a verdict?</b>",
+    "ko": "배심원단은 평결에 도달했습니까?"
+   }
+  ],
+  "note": "판결 직전 판사의 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll allow it, but tread carefully",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "허용하겠지만 신중하세요",
+  "meaning_en": "You may continue, but be careful.",
+  "examples": [
+   {
+    "en": "<b>I'll allow it, but tread carefully</b>, counselor.",
+    "ko": "허용하지만 신중하세요, 변호인."
+   }
+  ],
+  "note": "tread carefully는 조심스럽게 가다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The prosecution calls its first witness",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "검찰 측 첫 번째 증인을 부르겠습니다",
+  "meaning_en": "The prosecutor brings the first witness.",
+  "examples": [
+   {
+    "en": "<b>The prosecution calls its first witness</b>, Dr. Lee.",
+    "ko": "검찰은 첫 증인으로 리 박사를 부릅니다."
+   }
+  ],
+  "note": "재판 시작 단골 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "He's lawyering up",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "변호사부터 부르겠대",
+  "meaning_en": "He's refusing to talk without a lawyer.",
+  "examples": [
+   {
+    "en": "Forget it. <b>He's lawyering up</b>.",
+    "ko": "틀렸어. 변호사 부르겠대."
+   }
+  ],
+  "note": "lawyer up은 변호사를 선임하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I want my phone call",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "전화 한 통 할 권리를 달라",
+  "meaning_en": "I demand my right to make a call.",
+  "examples": [
+   {
+    "en": "I'm not saying anything. <b>I want my phone call</b>.",
+    "ko": "아무 말 안 해. 전화 한 통 하게 해 줘."
+   }
+  ],
+  "note": "체포 후 장면 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "You have nothing on me",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "나한테 아무 증거도 없잖아",
+  "meaning_en": "You have no evidence against me.",
+  "examples": [
+   {
+    "en": "Let me go. <b>You have nothing on me</b>.",
+    "ko": "풀어 줘. 나한테 증거 하나 없잖아."
+   }
+  ],
+  "note": "have something on someone은 약점을 쥐다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We'll see what the judge says",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "판사가 뭐라는지 보자고",
+  "meaning_en": "Let the judge decide.",
+  "examples": [
+   {
+    "en": "Confident, are we? <b>We'll see what the judge says</b>.",
+    "ko": "자신만만하네? 판사가 뭐라는지 보자고."
+   }
+  ],
+  "note": "기싸움 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "This is entrapment",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "이건 함정 수사야",
+  "meaning_en": "You tricked me into committing a crime.",
+  "examples": [
+   {
+    "en": "You set me up! <b>This is entrapment</b>!",
+    "ko": "날 함정에 빠뜨렸어! 이건 함정 수사야!"
+   }
+  ],
+  "note": "entrap은 함정에 빠뜨리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "He's a flight risk",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "도주 우려가 있습니다",
+  "meaning_en": "He may run away before trial.",
+  "examples": [
+   {
+    "en": "Deny bail, Your Honor. <b>He's a flight risk</b>.",
+    "ko": "보석을 기각해 주십시오. 도주 우려가 있습니다."
+   }
+  ],
+  "note": "flight는 도주예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Bail is denied",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "보석은 기각합니다",
+  "meaning_en": "The court refuses to release him.",
+  "examples": [
+   {
+    "en": "Given the evidence, <b>bail is denied</b>.",
+    "ko": "증거를 고려해 보석을 기각합니다."
+   }
+  ],
+  "note": "bail은 보석이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I'll remind you you're under oath",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "선서했다는 걸 상기시켜 드리죠",
+  "meaning_en": "Remember you promised to tell the truth.",
+  "examples": [
+   {
+    "en": "Think carefully. <b>I'll remind you you're under oath</b>.",
+    "ko": "잘 생각하세요. 선서한 상태입니다."
+   }
+  ],
+  "note": "위증을 경고하는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The witness may step down",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "증인은 내려가셔도 됩니다",
+  "meaning_en": "The witness can leave the stand.",
+  "examples": [
+   {
+    "en": "Thank you. <b>The witness may step down</b>.",
+    "ko": "감사합니다. 증인은 내려가셔도 됩니다."
+   }
+  ],
+  "note": "step down은 물러나다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We've got a pulse",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 의학",
+  "meaning_ko": "맥박 돌아왔어",
+  "meaning_en": "The heart is beating again.",
+  "examples": [
+   {
+    "en": "Wait... <b>we've got a pulse</b>!",
+    "ko": "잠깐... 맥박 돌아왔어!"
+   }
+  ],
+  "note": "소생 성공 장면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get him to the OR",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 의학",
+  "meaning_ko": "수술실로 옮겨",
+  "meaning_en": "Take him to the operating room.",
+  "examples": [
+   {
+    "en": "He's bleeding internally. <b>Get him to the OR</b>!",
+    "ko": "내출혈이야. 수술실로 옮겨!"
+   }
+  ],
+  "note": "OR은 operating room이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Page the attending",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 의학",
+  "meaning_ko": "담당 전문의 호출해",
+  "meaning_en": "Call the senior doctor.",
+  "examples": [
+   {
+    "en": "This is beyond me. <b>Page the attending</b>.",
+    "ko": "내 선을 넘어. 담당 전문의 호출해."
+   }
+  ],
+  "note": "attending은 전담 전문의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Let's get a CT",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 의학",
+  "meaning_ko": "CT 찍어 보자",
+  "meaning_en": "Order a CT scan.",
+  "examples": [
+   {
+    "en": "Possible head injury. <b>Let's get a CT</b>.",
+    "ko": "머리 부상 가능성 있어. CT 찍자."
+   }
+  ],
+  "note": "의학 드라마 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Start compressions",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 의학",
+  "meaning_ko": "흉부 압박 시작해",
+  "meaning_en": "Begin CPR chest pushes.",
+  "examples": [
+   {
+    "en": "No pulse! <b>Start compressions</b>!",
+    "ko": "맥박 없어! 흉부 압박 시작해!"
+   }
+  ],
+  "note": "compression은 압박이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Prep for surgery",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 의학",
+  "meaning_ko": "수술 준비해",
+  "meaning_en": "Get ready for an operation.",
+  "examples": [
+   {
+    "en": "<b>Prep for surgery</b>, we go in ten.",
+    "ko": "수술 준비해, 10분 뒤 들어간다."
+   }
+  ],
+  "note": "prep은 prepare의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "There were complications",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 의학",
+  "meaning_ko": "합병증이 있었습니다",
+  "meaning_en": "Something went wrong during treatment.",
+  "examples": [
+   {
+    "en": "I'm sorry. <b>There were complications</b>.",
+    "ko": "유감입니다. 합병증이 있었습니다."
+   }
+  ],
+  "note": "나쁜 소식을 전하는 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Who's on call tonight?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 의학",
+  "meaning_ko": "오늘 밤 당직 누구야?",
+  "meaning_en": "Which doctor is on duty tonight?",
+  "examples": [
+   {
+    "en": "<b>Who's on call tonight?</b> We need a surgeon.",
+    "ko": "오늘 밤 당직 누구야? 외과의가 필요해."
+   }
+  ],
+  "note": "on call은 호출 대기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The board will never approve this",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "이사회가 절대 승인 안 할 거야",
+  "meaning_en": "The directors won't agree.",
+  "examples": [
+   {
+    "en": "It's too risky. <b>The board will never approve this</b>.",
+    "ko": "너무 위험해. 이사회가 절대 승인 안 해."
+   }
+  ],
+  "note": "board는 이사회예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "This could sink the company",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "이러다 회사가 망할 수 있어",
+  "meaning_en": "This might destroy the business.",
+  "examples": [
+   {
+    "en": "If it gets out, <b>this could sink the company</b>.",
+    "ko": "이게 새어 나가면 회사가 망할 수 있어."
+   }
+  ],
+  "note": "sink는 침몰시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Leak it to the press",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "언론에 흘려",
+  "meaning_en": "Secretly give it to journalists.",
+  "examples": [
+   {
+    "en": "We can't go public. <b>Leak it to the press</b>.",
+    "ko": "공식 발표는 못 해. 언론에 흘려."
+   }
+  ],
+  "note": "leak은 유출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We need to get ahead of this story",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "기사 나오기 전에 선수 쳐야 해",
+  "meaning_en": "We must respond before the news spreads.",
+  "examples": [
+   {
+    "en": "Call PR. <b>We need to get ahead of this story</b>.",
+    "ko": "홍보팀 불러. 보도 전에 선수 쳐야 해."
+   }
+  ],
+  "note": "get ahead of는 앞지르다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Who authorized this?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "누가 이걸 허가했어?",
+  "meaning_en": "Who gave permission?",
+  "examples": [
+   {
+    "en": "Fifty million dollars? <b>Who authorized this?</b>",
+    "ko": "5천만 달러? 누가 허가했어?"
+   }
+  ],
+  "note": "authorize는 승인하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Heads will roll",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "누군가는 목이 날아갈 거다",
+  "meaning_en": "People will be fired for this.",
+  "examples": [
+   {
+    "en": "If this is true, <b>heads will roll</b>.",
+    "ko": "이게 사실이면 누군가 목이 날아갈 거야."
+   }
+  ],
+  "note": "문책을 예고하는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Make it go away",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "이 일 없던 걸로 만들어",
+  "meaning_en": "Make the problem disappear.",
+  "examples": [
+   {
+    "en": "I don't care how. <b>Make it go away</b>.",
+    "ko": "어떻게든 좋아. 없던 일로 만들어."
+   }
+  ],
+  "note": "해결사에게 하는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Everyone has a price",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "누구에게나 값은 있어",
+  "meaning_en": "Anyone can be bribed.",
+  "examples": [
+   {
+    "en": "He'll say no at first, but <b>everyone has a price</b>.",
+    "ko": "처음엔 거절하겠지만 누구나 값이 있어."
+   }
+  ],
+  "note": "냉소적인 악역 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "He's a liability",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "그 사람은 짐이야, 위험 요소야",
+  "meaning_en": "He is a risk to us.",
+  "examples": [
+   {
+    "en": "Cut him loose. <b>He's a liability</b>.",
+    "ko": "그를 내쳐. 위험 요소야."
+   }
+  ],
+  "note": "liability는 부채, 짐이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I want his resignation on my desk",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "그의 사표를 내 책상에 올려놔",
+  "meaning_en": "I want him to resign.",
+  "examples": [
+   {
+    "en": "By Monday, <b>I want his resignation on my desk</b>.",
+    "ko": "월요일까지 그의 사표를 받아 와."
+   }
+  ],
+  "note": "문책 장면 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The shareholders are restless",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 기업",
+  "meaning_ko": "주주들이 동요하고 있어",
+  "meaning_en": "Investors are getting impatient.",
+  "examples": [
+   {
+    "en": "Stock's down again. <b>The shareholders are restless</b>.",
+    "ko": "주가가 또 떨어졌어. 주주들이 동요해."
+   }
+  ],
+  "note": "restless는 들썩이는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The vote is tomorrow",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "표결은 내일이야",
+  "meaning_en": "The vote happens tomorrow.",
+  "examples": [
+   {
+    "en": "Get some sleep. <b>The vote is tomorrow</b>.",
+    "ko": "좀 자. 표결은 내일이야."
+   }
+  ],
+  "note": "정치 드라마 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We have the numbers",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "표는 확보했어",
+  "meaning_en": "We have enough votes.",
+  "examples": [
+   {
+    "en": "Relax, <b>we have the numbers</b>.",
+    "ko": "진정해, 표는 확보했어."
+   }
+  ],
+  "note": "numbers는 표 수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We're short three votes",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "세 표가 모자라",
+  "meaning_en": "We need three more votes.",
+  "examples": [
+   {
+    "en": "Bad news, <b>we're short three votes</b>.",
+    "ko": "안 좋은 소식, 세 표 모자라."
+   }
+  ],
+  "note": "short는 부족한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Whip the votes",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "표 단속해",
+  "meaning_en": "Make sure party members vote as planned.",
+  "examples": [
+   {
+    "en": "Get on the phones and <b>whip the votes</b>.",
+    "ko": "전화 돌려서 표 단속해."
+   }
+  ],
+  "note": "whip은 원내 총무예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "That's above your clearance",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 정치",
+  "meaning_ko": "네 보안 등급으론 볼 수 없어",
+  "meaning_en": "You're not authorized to see that.",
+  "examples": [
+   {
+    "en": "Sorry, <b>that's above your clearance</b>.",
+    "ko": "미안, 네 등급으론 볼 수 없어."
+   }
+  ],
+  "note": "security clearance는 보안 인가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Your Grace",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "각하, 공작님",
+  "meaning_en": "A formal address for a duke or bishop.",
+  "examples": [
+   {
+    "en": "<b>Your Grace</b>, the guests have arrived.",
+    "ko": "공작님, 손님들이 도착하셨습니다."
+   }
+  ],
+  "note": "시대극 호칭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "My lord",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "나리, 주인님",
+  "meaning_en": "A formal address for a nobleman.",
+  "examples": [
+   {
+    "en": "Forgive me, <b>my lord</b>.",
+    "ko": "용서하십시오, 나리."
+   }
+  ],
+  "note": "여성은 my lady예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The carriage awaits",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "마차가 기다리고 있습니다",
+  "meaning_en": "The coach is ready to leave.",
+  "examples": [
+   {
+    "en": "Madam, <b>the carriage awaits</b>.",
+    "ko": "마님, 마차가 기다리고 있습니다."
+   }
+  ],
+  "note": "await는 기다리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "You forget your place",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "분수를 잊었구나",
+  "meaning_en": "You're acting above your social position.",
+  "examples": [
+   {
+    "en": "Watch your tone. <b>You forget your place</b>.",
+    "ko": "말조심해. 분수를 잊었구나."
+   }
+  ],
+  "note": "신분제 드라마 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I shall not be spoken to like that",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "그런 식으로 말하는 건 용납 못 해요",
+  "meaning_en": "I won't accept being addressed rudely.",
+  "examples": [
+   {
+    "en": "Sir, <b>I shall not be spoken to like that</b>.",
+    "ko": "선생, 그런 식으로 말씀하시면 곤란합니다."
+   }
+  ],
+  "note": "shall은 격식 있는 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A word, if you please",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "잠시 말씀 좀 나눌까요",
+  "meaning_en": "May I speak with you privately?",
+  "examples": [
+   {
+    "en": "Mr. Hart, <b>a word, if you please</b>.",
+    "ko": "하트 씨, 잠시 말씀 좀."
+   }
+  ],
+  "note": "if you please는 정중한 부탁이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "We are ruined",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "우린 끝장났어",
+  "meaning_en": "We have lost everything.",
+  "examples": [
+   {
+    "en": "The bank has failed. <b>We are ruined</b>!",
+    "ko": "은행이 망했어. 우린 끝장이야!"
+   }
+  ],
+  "note": "ruin은 파멸이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The scandal will be the talk of the season",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "그 추문은 이번 사교 시즌의 화젯거리가 될 거예요",
+  "meaning_en": "Everyone in society will gossip about it.",
+  "examples": [
+   {
+    "en": "Oh dear, <b>the scandal will be the talk of the season</b>.",
+    "ko": "어머나, 그 추문은 이번 시즌 화제가 되겠군요."
+   }
+  ],
+  "note": "사교계 드라마 대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Is that a proposal?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "그거 청혼인가요?",
+  "meaning_en": "Are you asking me to marry you?",
+  "examples": [
+   {
+    "en": "Mr. Gray, <b>is that a proposal?</b>",
+    "ko": "그레이 씨, 그거 청혼인가요?"
+   }
+  ],
+  "note": "proposal은 청혼, 제안이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "I must decline",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "사양하겠습니다",
+  "meaning_en": "I have to refuse.",
+  "examples": [
+   {
+    "en": "I'm honored, but <b>I must decline</b>.",
+    "ko": "영광이지만 사양하겠습니다."
+   }
+  ],
+  "note": "격식 있는 거절이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Then I bid you good day",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 시대극",
+  "meaning_ko": "그럼 이만 가 보겠습니다",
+  "meaning_en": "Then I'll say goodbye.",
+  "examples": [
+   {
+    "en": "If that is your answer, <b>then I bid you good day</b>.",
+    "ko": "그게 답이라면 이만 가 보겠소."
+   }
+  ],
+  "note": "bid는 인사를 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The court will take a short recess",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 법정",
+  "meaning_ko": "잠시 휴정하겠습니다",
+  "meaning_en": "The court will pause briefly.",
+  "examples": [
+   {
+    "en": "<b>The court will take a short recess</b>.",
+    "ko": "잠시 휴정하겠습니다."
+   }
+  ],
+  "note": "recess는 휴정이에요."
+ }
+]

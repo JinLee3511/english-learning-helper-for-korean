@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "narrative arc",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "서사 구조",
+  "meaning_en": "The shape of a story from start to end.",
+  "examples": [
+   {
+    "en": "The show has a strong <b>narrative arc</b>.",
+    "ko": "그 드라마는 서사 구조가 탄탄하다."
+   }
+  ],
+  "note": "arc는 호, 곡선이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "onomatopoeia",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "의성어",
+  "meaning_en": "A word that imitates a sound.",
+  "examples": [
+   {
+    "en": "\"Buzz\" is an example of <b>onomatopoeia</b>.",
+    "ko": "\"buzz\"는 의성어의 예다."
+   }
+  ],
+  "note": "철자가 어려운 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oxymoron",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모순 어법",
+  "meaning_en": "Two contradictory words together.",
+  "examples": [
+   {
+    "en": "\"Jumbo shrimp\" is an <b>oxymoron</b>.",
+    "ko": "\"점보 새우\"는 모순 어법이다."
+   }
+  ],
+  "note": "농담으로 모순된 말에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pathos",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "비애감, 감정 호소",
+  "meaning_en": "A quality that evokes pity or sadness.",
+  "examples": [
+   {
+    "en": "The film's ending is full of <b>pathos</b>.",
+    "ko": "그 영화의 결말은 비애감으로 가득하다."
+   }
+  ],
+  "note": "ethos, logos와 함께 수사학 3요소예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "personification",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "의인화",
+  "meaning_en": "Giving human traits to non-human things.",
+  "examples": [
+   {
+    "en": "\"The wind whispered\" is <b>personification</b>.",
+    "ko": "\"바람이 속삭였다\"는 의인화다."
+   }
+  ],
+  "note": "person은 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rhetorical question",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수사 의문문",
+  "meaning_en": "A question asked for effect, not an answer.",
+  "examples": [
+   {
+    "en": "\"Who cares?\" is a <b>rhetorical question</b>.",
+    "ko": "\"누가 신경 써?\"는 수사 의문문이다."
+   }
+  ],
+  "note": "답을 기대하지 않아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "satire",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "풍자",
+  "meaning_en": "Using humor to criticize.",
+  "examples": [
+   {
+    "en": "The show is a political <b>satire</b>.",
+    "ko": "그 쇼는 정치 풍자물이다."
+   }
+  ],
+  "note": "satirical은 풍자적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "simile",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "직유",
+  "meaning_en": "A comparison using \"like\" or \"as\".",
+  "examples": [
+   {
+    "en": "\"Brave as a lion\" is a <b>simile</b>.",
+    "ko": "\"사자처럼 용감한\"은 직유다."
+   }
+  ],
+  "note": "metaphor는 은유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "soliloquy",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "독백",
+  "meaning_en": "A speech to oneself on stage.",
+  "examples": [
+   {
+    "en": "Hamlet's <b>soliloquy</b> is famous.",
+    "ko": "햄릿의 독백은 유명하다."
+   }
+  ],
+  "note": "monologue와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "subtext",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "숨은 의미",
+  "meaning_en": "An underlying meaning not stated directly.",
+  "examples": [
+   {
+    "en": "The <b>subtext</b> of the conversation was clear.",
+    "ko": "대화의 숨은 의미는 분명했다."
+   }
+  ],
+  "note": "text 아래의 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "symbolism",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "상징주의, 상징성",
+  "meaning_en": "The use of symbols to represent ideas.",
+  "examples": [
+   {
+    "en": "The red door is full of <b>symbolism</b>.",
+    "ko": "빨간 문에는 상징이 가득하다."
+   }
+  ],
+  "note": "symbol은 상징이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "synopsis",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "줄거리, 개요",
+  "meaning_en": "A brief summary.",
+  "examples": [
+   {
+    "en": "Read the <b>synopsis</b> before the movie.",
+    "ko": "영화 보기 전에 줄거리를 읽어."
+   }
+  ],
+  "note": "복수형은 synopses예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tautology",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "동어 반복",
+  "meaning_en": "Saying the same thing twice in different words.",
+  "examples": [
+   {
+    "en": "\"Free gift\" is a <b>tautology</b>.",
+    "ko": "\"무료 선물\"은 동어 반복이다."
+   }
+  ],
+  "note": "논리학 용어이기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unreliable narrator",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "믿을 수 없는 화자",
+  "meaning_en": "A storyteller whose account can't be trusted.",
+  "examples": [
+   {
+    "en": "The twist reveals an <b>unreliable narrator</b>.",
+    "ko": "반전으로 화자를 믿을 수 없음이 드러난다."
+   }
+  ],
+  "note": "스릴러 소설 기법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vignette",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "짧은 묘사, 소품",
+  "meaning_en": "A short scene or description.",
+  "examples": [
+   {
+    "en": "The book is a series of <b>vignettes</b>.",
+    "ko": "그 책은 짧은 장면들의 연속이다."
+   }
+  ],
+  "note": "사진의 비네팅도 같은 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "imagery",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "심상, 이미지",
+  "meaning_en": "Descriptive language that creates pictures.",
+  "examples": [
+   {
+    "en": "The poem's <b>imagery</b> is vivid.",
+    "ko": "그 시의 심상이 생생하다."
+   }
+  ],
+  "note": "image의 집합 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "magnum opus",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대표작, 걸작",
+  "meaning_en": "An artist's greatest work.",
+  "examples": [
+   {
+    "en": "This novel is her <b>magnum opus</b>.",
+    "ko": "이 소설은 그녀의 대표작이다."
+   }
+  ],
+  "note": "라틴어로 큰 작품이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pièce de résistance",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "백미, 압권",
+  "meaning_en": "The best part or item.",
+  "examples": [
+   {
+    "en": "The dessert was the <b>pièce de résistance</b>.",
+    "ko": "디저트가 그 식사의 백미였다."
+   }
+  ],
+  "note": "프랑스어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "en route",
+  "type": "단어 · 부사",
+  "context": "여행",
+  "meaning_ko": "가는 도중에",
+  "meaning_en": "On the way.",
+  "examples": [
+   {
+    "en": "We stopped for lunch <b>en route</b> to Busan.",
+    "ko": "부산 가는 길에 점심을 먹었다."
+   }
+  ],
+  "note": "프랑스어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "joie de vivre",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "삶의 기쁨",
+  "meaning_en": "Cheerful enjoyment of life.",
+  "examples": [
+   {
+    "en": "She's full of <b>joie de vivre</b>.",
+    "ko": "그녀는 삶의 기쁨으로 가득하다."
+   }
+  ],
+  "note": "프랑스어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nouveau riche",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "벼락부자",
+  "meaning_en": "People who recently became rich, often showy.",
+  "examples": [
+   {
+    "en": "The <b>nouveau riche</b> bought huge mansions.",
+    "ko": "벼락부자들이 거대한 저택을 샀다."
+   }
+  ],
+  "note": "약간 비꼬는 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "savoir-faire",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세련된 처세술",
+  "meaning_en": "The ability to act well in social situations.",
+  "examples": [
+   {
+    "en": "He handled the crisis with <b>savoir-faire</b>.",
+    "ko": "그는 노련하게 위기를 처리했다."
+   }
+  ],
+  "note": "프랑스어로 알다, 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carpe diem",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현재를 즐겨라",
+  "meaning_en": "Seize the day.",
+  "examples": [
+   {
+    "en": "Life is short. <b>Carpe diem</b>!",
+    "ko": "인생은 짧아. 오늘을 즐겨!"
+   }
+  ],
+  "note": "라틴어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vice versa",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "반대로도 마찬가지",
+  "meaning_en": "The other way around too.",
+  "examples": [
+   {
+    "en": "I help her and <b>vice versa</b>.",
+    "ko": "내가 그녀를 돕고 그녀도 날 돕는다."
+   }
+  ],
+  "note": "라틴어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "alter ego",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "또 다른 자아",
+  "meaning_en": "A second self or persona.",
+  "examples": [
+   {
+    "en": "On stage, she becomes her <b>alter ego</b>.",
+    "ko": "무대에서 그녀는 또 다른 자아가 된다."
+   }
+  ],
+  "note": "라틴어로 다른 나예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "persona non grata",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기피 인물",
+  "meaning_en": "An unwelcome person.",
+  "examples": [
+   {
+    "en": "After the scandal, he's <b>persona non grata</b> here.",
+    "ko": "스캔들 이후 그는 여기서 기피 인물이다."
+   }
+  ],
+  "note": "외교 용어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "modus operandi",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "수법, 방식",
+  "meaning_en": "A usual way of doing something.",
+  "examples": [
+   {
+    "en": "Late-night calls are his <b>modus operandi</b>.",
+    "ko": "밤늦게 전화하는 게 그의 방식이다."
+   }
+  ],
+  "note": "MO로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in lieu of",
+  "type": "단어 · 전치사",
+  "context": "직장",
+  "meaning_ko": "~ 대신에",
+  "meaning_en": "Instead of.",
+  "examples": [
+   {
+    "en": "We got vouchers <b>in lieu of</b> a refund.",
+    "ko": "환불 대신 상품권을 받았다."
+   }
+  ],
+  "note": "lieu는 장소예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ad nauseam",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "지겹도록",
+  "meaning_en": "To a sickening degree.",
+  "examples": [
+   {
+    "en": "He talked about his car <b>ad nauseam</b>.",
+    "ko": "그는 자기 차 얘기를 지겹도록 했다."
+   }
+  ],
+  "note": "라틴어로 구역질 날 때까지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mea culpa",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "내 탓이오, 잘못 인정",
+  "meaning_en": "An admission of fault.",
+  "examples": [
+   {
+    "en": "The CEO issued a public <b>mea culpa</b>.",
+    "ko": "CEO가 공개적으로 잘못을 인정했다."
+   }
+  ],
+  "note": "라틴어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "schadenfreude",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "남의 불행을 즐기는 마음",
+  "meaning_en": "Pleasure at someone else's misfortune.",
+  "examples": [
+   {
+    "en": "I felt a bit of <b>schadenfreude</b> when he failed.",
+    "ko": "그가 실패했을 때 조금 고소했다."
+   }
+  ],
+  "note": "독일어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "kitsch",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "키치, 저속한 장식품",
+  "meaning_en": "Tasteless art enjoyed ironically.",
+  "examples": [
+   {
+    "en": "Her room is full of retro <b>kitsch</b>.",
+    "ko": "그녀의 방은 레트로 키치로 가득하다."
+   }
+  ],
+  "note": "독일어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "doppelgänger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도플갱어, 꼭 닮은 사람",
+  "meaning_en": "A double of a living person.",
+  "examples": [
+   {
+    "en": "I saw your <b>doppelgänger</b> at the mall.",
+    "ko": "쇼핑몰에서 너랑 똑같은 사람을 봤어."
+   }
+  ],
+  "note": "독일어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hinterland",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오지, 배후지",
+  "meaning_en": "A remote inland area.",
+  "examples": [
+   {
+    "en": "They moved to the rural <b>hinterland</b>.",
+    "ko": "그들은 시골 오지로 이사했다."
+   }
+  ],
+  "note": "독일어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wunderkind",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신동",
+  "meaning_en": "A young person who succeeds early.",
+  "examples": [
+   {
+    "en": "The tech <b>wunderkind</b> founded three companies.",
+    "ko": "그 기술 신동은 회사를 세 개 세웠다."
+   }
+  ],
+  "note": "독일어로 기적의 아이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abstract expressionism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "추상 표현주의",
+  "meaning_en": "An art movement of emotional abstract painting.",
+  "examples": [
+   {
+    "en": "Pollock is linked to <b>abstract expressionism</b>.",
+    "ko": "폴록은 추상 표현주의와 연관된다."
+   }
+  ],
+  "note": "미술사 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "aqueduct",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "수로, 수도교",
+  "meaning_en": "A structure carrying water.",
+  "examples": [
+   {
+    "en": "The Romans built huge <b>aqueducts</b>.",
+    "ko": "로마인들은 거대한 수도교를 지었다."
+   }
+  ],
+  "note": "aqua는 물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "atrium",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아트리움, 중앙 홀",
+  "meaning_en": "A large open hall in a building.",
+  "examples": [
+   {
+    "en": "The hotel has a glass <b>atrium</b>.",
+    "ko": "그 호텔엔 유리 아트리움이 있다."
+   }
+  ],
+  "note": "심장의 심방도 atrium이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "baroque",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "바로크풍의, 화려한",
+  "meaning_en": "Highly ornate in style.",
+  "examples": [
+   {
+    "en": "The church has a <b>baroque</b> interior.",
+    "ko": "그 교회는 바로크풍 실내를 갖고 있다."
+   }
+  ],
+  "note": "음악 시대명도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cathedral",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "대성당",
+  "meaning_en": "A large main church.",
+  "examples": [
+   {
+    "en": "We visited the old <b>cathedral</b>.",
+    "ko": "우리는 오래된 대성당을 방문했다."
+   }
+  ],
+  "note": "church보다 크고 주교좌예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ceramics",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도예",
+  "meaning_en": "The art of making pottery.",
+  "examples": [
+   {
+    "en": "She took a <b>ceramics</b> class.",
+    "ko": "그녀는 도예 수업을 들었다."
+   }
+  ],
+  "note": "ceramic은 도자기의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chiaroscuro",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "명암법",
+  "meaning_en": "Strong contrast of light and dark in art.",
+  "examples": [
+   {
+    "en": "The painting uses dramatic <b>chiaroscuro</b>.",
+    "ko": "그 그림은 극적인 명암법을 쓴다."
+   }
+  ],
+  "note": "이탈리아어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "choreography",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안무",
+  "meaning_en": "The art of designing dance moves.",
+  "examples": [
+   {
+    "en": "The <b>choreography</b> was stunning.",
+    "ko": "안무가 굉장했다."
+   }
+  ],
+  "note": "choreographer는 안무가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crescendo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "크레셴도, 절정",
+  "meaning_en": "A gradual increase in loudness; a peak.",
+  "examples": [
+   {
+    "en": "The music rose to a <b>crescendo</b>.",
+    "ko": "음악이 절정으로 치달았다."
+   }
+  ],
+  "note": "비유적으로 최고조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "engraving",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조각, 판화",
+  "meaning_en": "A design cut into metal or wood.",
+  "examples": [
+   {
+    "en": "The ring has a small <b>engraving</b>.",
+    "ko": "그 반지엔 작은 각인이 있다."
+   }
+  ],
+  "note": "engrave는 새기다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "etching",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "에칭, 동판화",
+  "meaning_en": "A print made from an acid-cut plate.",
+  "examples": [
+   {
+    "en": "He collects old <b>etchings</b>.",
+    "ko": "그는 옛 동판화를 모은다."
+   }
+  ],
+  "note": "etch는 새기다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fresco",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "프레스코화",
+  "meaning_en": "A painting on wet plaster.",
+  "examples": [
+   {
+    "en": "The chapel ceiling has a famous <b>fresco</b>.",
+    "ko": "그 예배당 천장엔 유명한 프레스코화가 있다."
+   }
+  ],
+  "note": "이탈리아어로 신선한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gothic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "고딕풍의",
+  "meaning_en": "In a medieval style with pointed arches; dark and mysterious.",
+  "examples": [
+   {
+    "en": "The novel has a <b>gothic</b> atmosphere.",
+    "ko": "그 소설은 고딕풍의 분위기를 띤다."
+   }
+  ],
+  "note": "고딕 건축, 고딕 소설 모두 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impressionism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인상주의",
+  "meaning_en": "An art style capturing light and moments.",
+  "examples": [
+   {
+    "en": "Monet is famous for <b>impressionism</b>.",
+    "ko": "모네는 인상주의로 유명하다."
+   }
+  ],
+  "note": "impression은 인상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "installation art",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "설치 미술",
+  "meaning_en": "Large artworks built in a space.",
+  "examples": [
+   {
+    "en": "The gallery shows <b>installation art</b>.",
+    "ko": "그 갤러리는 설치 미술을 전시한다."
+   }
+  ],
+  "note": "install은 설치하다예요."
+ }
+]

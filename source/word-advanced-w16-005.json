@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "cognitive bias",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인지 편향",
+  "meaning_en": "A systematic error in thinking.",
+  "examples": [
+   {
+    "en": "Everyone has <b>cognitive biases</b>.",
+    "ko": "누구에게나 인지 편향이 있다."
+   }
+  ],
+  "note": "cognitive는 인지의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "confirmation bias",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "확증 편향",
+  "meaning_en": "Favoring information that fits your beliefs.",
+  "examples": [
+   {
+    "en": "<b>Confirmation bias</b> makes us ignore facts.",
+    "ko": "확증 편향은 사실을 무시하게 만든다."
+   }
+  ],
+  "note": "confirm은 확인하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sunk cost fallacy",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "매몰 비용 오류",
+  "meaning_en": "Continuing because of what you've already spent.",
+  "examples": [
+   {
+    "en": "Finishing a bad movie is the <b>sunk cost fallacy</b>.",
+    "ko": "재미없는 영화를 끝까지 보는 건 매몰 비용 오류다."
+   }
+  ],
+  "note": "sunk cost는 매몰 비용이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impostor syndrome",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "가면 증후군",
+  "meaning_en": "Feeling like a fraud despite success.",
+  "examples": [
+   {
+    "en": "Many new managers have <b>impostor syndrome</b>.",
+    "ko": "많은 신임 관리자가 가면 증후군을 겪는다."
+   }
+  ],
+  "note": "impostor는 사기꾼이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cognitive dissonance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인지 부조화",
+  "meaning_en": "Discomfort from holding conflicting beliefs.",
+  "examples": [
+   {
+    "en": "Smokers often feel <b>cognitive dissonance</b>.",
+    "ko": "흡연자들은 종종 인지 부조화를 느낀다."
+   }
+  ],
+  "note": "dissonance는 불협화음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "groupthink",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "집단 사고",
+  "meaning_en": "Bad decisions caused by wanting group agreement.",
+  "examples": [
+   {
+    "en": "<b>Groupthink</b> led to the failed plan.",
+    "ko": "집단 사고가 실패한 계획으로 이어졌다."
+   }
+  ],
+  "note": "조지 오웰식 조어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bystander effect",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방관자 효과",
+  "meaning_en": "People are less likely to help when others are present.",
+  "examples": [
+   {
+    "en": "The <b>bystander effect</b> explains why no one called.",
+    "ko": "방관자 효과로 아무도 신고하지 않은 이유가 설명된다."
+   }
+  ],
+  "note": "bystander는 구경꾼이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "halo effect",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "후광 효과",
+  "meaning_en": "Letting one good trait shape your whole opinion.",
+  "examples": [
+   {
+    "en": "Good looks create a <b>halo effect</b>.",
+    "ko": "외모가 후광 효과를 만든다."
+   }
+  ],
+  "note": "halo는 후광이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "placebo effect",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "위약 효과",
+  "meaning_en": "Feeling better from a fake treatment.",
+  "examples": [
+   {
+    "en": "The improvement may be the <b>placebo effect</b>.",
+    "ko": "그 호전은 위약 효과일 수도 있다."
+   }
+  ],
+  "note": "placebo는 가짜 약이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dunning-Kruger effect",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "더닝 크루거 효과",
+  "meaning_en": "Unskilled people overrating their ability.",
+  "examples": [
+   {
+    "en": "His confidence is the <b>Dunning-Kruger effect</b>.",
+    "ko": "그의 자신감은 더닝 크루거 효과다."
+   }
+  ],
+  "note": "두 심리학자 이름이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "learned helplessness",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "학습된 무력감",
+  "meaning_en": "Giving up after repeated failure.",
+  "examples": [
+   {
+    "en": "Constant criticism caused <b>learned helplessness</b>.",
+    "ko": "계속된 비판이 학습된 무력감을 낳았다."
+   }
+  ],
+  "note": "심리학 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "codependency",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "공동 의존",
+  "meaning_en": "An unhealthy reliance on a partner.",
+  "examples": [
+   {
+    "en": "Their relationship shows <b>codependency</b>.",
+    "ko": "그들의 관계는 공동 의존을 보인다."
+   }
+  ],
+  "note": "co-는 함께예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "attachment theory",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "애착 이론",
+  "meaning_en": "A theory about early emotional bonds.",
+  "examples": [
+   {
+    "en": "<b>Attachment theory</b> explains adult relationships.",
+    "ko": "애착 이론은 성인의 관계를 설명한다."
+   }
+  ],
+  "note": "attachment는 애착이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emotional intelligence",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "감성 지능",
+  "meaning_en": "Ability to understand and manage emotions.",
+  "examples": [
+   {
+    "en": "Good leaders have high <b>emotional intelligence</b>.",
+    "ko": "좋은 리더는 감성 지능이 높다."
+   }
+  ],
+  "note": "EQ라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "introspection",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자기 성찰",
+  "meaning_en": "Examining your own thoughts.",
+  "examples": [
+   {
+    "en": "The trip led to some <b>introspection</b>.",
+    "ko": "그 여행이 자기 성찰로 이어졌다."
+   }
+  ],
+  "note": "introspective는 성찰하는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "self-actualization",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자아실현",
+  "meaning_en": "Reaching your full potential.",
+  "examples": [
+   {
+    "en": "Maslow placed <b>self-actualization</b> at the top.",
+    "ko": "매슬로는 자아실현을 맨 위에 뒀다."
+   }
+  ],
+  "note": "actualize는 실현하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rumination",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "반추, 곱씹기",
+  "meaning_en": "Repeatedly thinking about something negative.",
+  "examples": [
+   {
+    "en": "<b>Rumination</b> can worsen depression.",
+    "ko": "부정적 생각을 곱씹으면 우울이 심해질 수 있다."
+   }
+  ],
+  "note": "소가 되새김하는 데서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "catastrophizing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "파국화",
+  "meaning_en": "Imagining the worst possible outcome.",
+  "examples": [
+   {
+    "en": "Stop <b>catastrophizing</b>; it's one bad grade.",
+    "ko": "최악만 상상하지 마. 성적 하나 나쁜 거야."
+   }
+  ],
+  "note": "catastrophe는 재앙이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "projection",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "투사",
+  "meaning_en": "Attributing your feelings to someone else.",
+  "examples": [
+   {
+    "en": "Calling me jealous is pure <b>projection</b>.",
+    "ko": "날 질투한다고 하는 건 순전히 투사다."
+   }
+  ],
+  "note": "영사, 예측이란 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "repression",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "억압",
+  "meaning_en": "Pushing painful memories out of mind.",
+  "examples": [
+   {
+    "en": "<b>Repression</b> can cause anxiety.",
+    "ko": "억압은 불안을 유발할 수 있다."
+   }
+  ],
+  "note": "정치적 탄압도 repression이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sublimation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "승화",
+  "meaning_en": "Turning urges into socially acceptable actions.",
+  "examples": [
+   {
+    "en": "Art can be a form of <b>sublimation</b>.",
+    "ko": "예술은 승화의 한 형태일 수 있다."
+   }
+  ],
+  "note": "화학의 승화도 같은 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "defense mechanism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방어 기제",
+  "meaning_en": "An unconscious way to protect yourself.",
+  "examples": [
+   {
+    "en": "Humor is his <b>defense mechanism</b>.",
+    "ko": "유머는 그의 방어 기제다."
+   }
+  ],
+  "note": "프로이트 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intrinsic motivation",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "내재적 동기",
+  "meaning_en": "Doing something because you enjoy it.",
+  "examples": [
+   {
+    "en": "Kids learn best with <b>intrinsic motivation</b>.",
+    "ko": "아이들은 내재적 동기가 있을 때 가장 잘 배운다."
+   }
+  ],
+  "note": "intrinsic은 본질적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "extrinsic motivation",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "외재적 동기",
+  "meaning_en": "Doing something for rewards.",
+  "examples": [
+   {
+    "en": "Grades are <b>extrinsic motivation</b>.",
+    "ko": "성적은 외재적 동기다."
+   }
+  ],
+  "note": "extrinsic은 외부의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "delayed gratification",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "만족 지연",
+  "meaning_en": "Waiting for a bigger reward later.",
+  "examples": [
+   {
+    "en": "<b>Delayed gratification</b> predicts success.",
+    "ko": "만족 지연 능력은 성공을 예측한다."
+   }
+  ],
+  "note": "마시멜로 실험으로 유명해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "growth mindset",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "성장형 사고방식",
+  "meaning_en": "Believing abilities can improve.",
+  "examples": [
+   {
+    "en": "Teachers encourage a <b>growth mindset</b>.",
+    "ko": "교사들은 성장형 사고방식을 장려한다."
+   }
+  ],
+  "note": "mindset은 사고방식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fixed mindset",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "고정형 사고방식",
+  "meaning_en": "Believing abilities can't change.",
+  "examples": [
+   {
+    "en": "A <b>fixed mindset</b> fears failure.",
+    "ko": "고정형 사고방식은 실패를 두려워한다."
+   }
+  ],
+  "note": "growth mindset의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "neuroplasticity",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "신경 가소성",
+  "meaning_en": "The brain's ability to change.",
+  "examples": [
+   {
+    "en": "<b>Neuroplasticity</b> allows recovery after injury.",
+    "ko": "신경 가소성 덕분에 부상 후 회복이 가능하다."
+   }
+  ],
+  "note": "plastic은 변형 가능한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "circadian rhythm",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "생체 리듬",
+  "meaning_en": "The body's 24-hour cycle.",
+  "examples": [
+   {
+    "en": "Night shifts disrupt your <b>circadian rhythm</b>.",
+    "ko": "야간 근무는 생체 리듬을 깨뜨린다."
+   }
+  ],
+  "note": "circa는 약, diem은 날이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sleep apnea",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "수면 무호흡증",
+  "meaning_en": "Breathing stopping during sleep.",
+  "examples": [
+   {
+    "en": "Loud snoring can signal <b>sleep apnea</b>.",
+    "ko": "심한 코골이는 수면 무호흡증의 신호일 수 있다."
+   }
+  ],
+  "note": "apnea는 무호흡이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "anaphylaxis",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "아나필락시스, 급성 알레르기 반응",
+  "meaning_en": "A severe allergic reaction.",
+  "examples": [
+   {
+    "en": "Peanuts can cause <b>anaphylaxis</b>.",
+    "ko": "땅콩은 아나필락시스를 일으킬 수 있다."
+   }
+  ],
+  "note": "에피펜으로 응급 처치해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "arrhythmia",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "부정맥",
+  "meaning_en": "An irregular heartbeat.",
+  "examples": [
+   {
+    "en": "He was treated for <b>arrhythmia</b>.",
+    "ko": "그는 부정맥 치료를 받았다."
+   }
+  ],
+  "note": "rhythm에 a-가 붙었어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "autoimmune disease",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "자가 면역 질환",
+  "meaning_en": "A disease where the body attacks itself.",
+  "examples": [
+   {
+    "en": "Lupus is an <b>autoimmune disease</b>.",
+    "ko": "루푸스는 자가 면역 질환이다."
+   }
+  ],
+  "note": "auto는 스스로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chemotherapy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "항암 화학 요법",
+  "meaning_en": "Cancer treatment with drugs.",
+  "examples": [
+   {
+    "en": "She's undergoing <b>chemotherapy</b>.",
+    "ko": "그녀는 항암 치료를 받고 있다."
+   }
+  ],
+  "note": "chemo로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dialysis",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "투석",
+  "meaning_en": "Filtering blood when kidneys fail.",
+  "examples": [
+   {
+    "en": "He needs <b>dialysis</b> three times a week.",
+    "ko": "그는 일주일에 세 번 투석이 필요하다."
+   }
+  ],
+  "note": "신장 질환 치료예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hypertension",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "고혈압",
+  "meaning_en": "High blood pressure.",
+  "examples": [
+   {
+    "en": "<b>Hypertension</b> raises the risk of stroke.",
+    "ko": "고혈압은 뇌졸중 위험을 높인다."
+   }
+  ],
+  "note": "hyper는 과도한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hypothermia",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "저체온증",
+  "meaning_en": "Dangerously low body temperature.",
+  "examples": [
+   {
+    "en": "The hiker was treated for <b>hypothermia</b>.",
+    "ko": "그 등산객은 저체온증 치료를 받았다."
+   }
+  ],
+  "note": "hypo는 낮은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "metastasis",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "(암의) 전이",
+  "meaning_en": "The spread of cancer to other organs.",
+  "examples": [
+   {
+    "en": "The scan showed no <b>metastasis</b>.",
+    "ko": "검사 결과 전이는 없었다."
+   }
+  ],
+  "note": "복수형은 metastases예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "palliative care",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "완화 치료",
+  "meaning_en": "Care to relieve pain in serious illness.",
+  "examples": [
+   {
+    "en": "He moved to <b>palliative care</b>.",
+    "ko": "그는 완화 치료로 옮겼다."
+   }
+  ],
+  "note": "palliate는 완화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pathology",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "병리학",
+  "meaning_en": "The study of diseases.",
+  "examples": [
+   {
+    "en": "The <b>pathology</b> report came back clear.",
+    "ko": "병리 검사 결과는 이상 없었다."
+   }
+  ],
+  "note": "path는 질병이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sepsis",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "패혈증",
+  "meaning_en": "A life-threatening response to infection.",
+  "examples": [
+   {
+    "en": "<b>Sepsis</b> requires immediate treatment.",
+    "ko": "패혈증은 즉각 치료가 필요하다."
+   }
+  ],
+  "note": "septic은 감염된이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "alliteration",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "두운",
+  "meaning_en": "Repeating the first sound in nearby words.",
+  "examples": [
+   {
+    "en": "\"Peter Piper picked\" uses <b>alliteration</b>.",
+    "ko": "\"Peter Piper picked\"는 두운을 쓴다."
+   }
+  ],
+  "note": "시와 광고에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "colloquialism",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "구어체 표현",
+  "meaning_en": "An informal word or phrase.",
+  "examples": [
+   {
+    "en": "\"Gonna\" is a <b>colloquialism</b>.",
+    "ko": "\"gonna\"는 구어체 표현이다."
+   }
+  ],
+  "note": "colloquial은 구어의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "connotation",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "함축된 의미, 뉘앙스",
+  "meaning_en": "An implied feeling a word carries.",
+  "examples": [
+   {
+    "en": "\"Cheap\" has a negative <b>connotation</b>.",
+    "ko": "\"cheap\"은 부정적인 뉘앙스가 있다."
+   }
+  ],
+  "note": "denotation은 사전적 의미예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "denouement",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "대단원, 결말",
+  "meaning_en": "The final resolution of a story.",
+  "examples": [
+   {
+    "en": "The <b>denouement</b> was surprisingly calm.",
+    "ko": "결말은 의외로 잔잔했다."
+   }
+  ],
+  "note": "프랑스어로 데누망이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "epiphany",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "깨달음의 순간",
+  "meaning_en": "A sudden realization.",
+  "examples": [
+   {
+    "en": "I had an <b>epiphany</b> in the shower.",
+    "ko": "샤워하다 번뜩 깨달았다."
+   }
+  ],
+  "note": "원래 종교적 계시예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "euphemistic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "완곡한",
+  "meaning_en": "Using mild words for unpleasant things.",
+  "examples": [
+   {
+    "en": "\"Let go\" is <b>euphemistic</b> for \"fired\".",
+    "ko": "\"let go\"는 \"해고\"의 완곡한 표현이다."
+   }
+  ],
+  "note": "euphemism은 완곡어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "foreshadowing",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "복선",
+  "meaning_en": "Hints about what will happen later.",
+  "examples": [
+   {
+    "en": "The broken mirror is <b>foreshadowing</b>.",
+    "ko": "깨진 거울은 복선이다."
+   }
+  ],
+  "note": "shadow는 그림자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "juxtaposition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "병치, 대비",
+  "meaning_en": "Placing two things side by side for contrast.",
+  "examples": [
+   {
+    "en": "The photo shows a <b>juxtaposition</b> of wealth and poverty.",
+    "ko": "그 사진은 부와 가난을 대비시킨다."
+   }
+  ],
+  "note": "juxtapose는 나란히 놓다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "motif",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "모티프, 반복되는 주제",
+  "meaning_en": "A recurring idea or image.",
+  "examples": [
+   {
+    "en": "Water is a <b>motif</b> in her novels.",
+    "ko": "물은 그녀 소설의 반복 모티프다."
+   }
+  ],
+  "note": "패턴 무늬도 motif예요."
+ }
+]

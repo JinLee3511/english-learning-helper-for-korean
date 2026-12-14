@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "A cog in the machine",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "조직의 부속품",
+  "meaning_en": "A small, unimportant part of a big system.",
+  "examples": [
+   {
+    "en": "At that company I felt like <b>a cog in the machine</b>.",
+    "ko": "그 회사에서 나는 부속품 같았다."
+   }
+  ],
+  "note": "cog는 톱니예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A different kettle of fish",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "전혀 다른 문제",
+  "meaning_en": "A completely different situation.",
+  "examples": [
+   {
+    "en": "Teaching adults is <b>a different kettle of fish</b>.",
+    "ko": "성인을 가르치는 건 전혀 다른 문제다."
+   }
+  ],
+  "note": "영국식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A hostage to fortune",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "화근이 될 약속",
+  "meaning_en": "A commitment that may cause trouble later.",
+  "examples": [
+   {
+    "en": "Promising no tax rises is <b>a hostage to fortune</b>.",
+    "ko": "증세 없다는 약속은 나중에 발목 잡힐 수 있다."
+   }
+  ],
+  "note": "정치 발언에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A load off my mind",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "한시름 놓음",
+  "meaning_en": "A relief from worry.",
+  "examples": [
+   {
+    "en": "Hearing you're safe is <b>a load off my mind</b>.",
+    "ko": "네가 무사하다니 한시름 놨다."
+   }
+  ],
+  "note": "load는 짐이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A millstone around your neck",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "무거운 짐, 족쇄",
+  "meaning_en": "A heavy burden.",
+  "examples": [
+   {
+    "en": "That loan became <b>a millstone around his neck</b>.",
+    "ko": "그 대출이 그에게 족쇄가 됐다."
+   }
+  ],
+  "note": "millstone은 맷돌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A sacred cow",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "성역, 건드릴 수 없는 것",
+  "meaning_en": "Something no one dares criticize.",
+  "examples": [
+   {
+    "en": "The old policy is <b>a sacred cow</b> in this office.",
+    "ko": "그 옛 정책은 이 사무실의 성역이다."
+   }
+  ],
+  "note": "힌두교의 신성한 소에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A snake in the grass",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "숨은 배신자",
+  "meaning_en": "A hidden enemy pretending to be a friend.",
+  "examples": [
+   {
+    "en": "I trusted him, but he was <b>a snake in the grass</b>.",
+    "ko": "그를 믿었는데 숨은 배신자였다."
+   }
+  ],
+  "note": "풀숲의 뱀이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "An albatross around your neck",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "떨쳐 낼 수 없는 짐",
+  "meaning_en": "A burden you can't escape, often guilt.",
+  "examples": [
+   {
+    "en": "That old scandal is <b>an albatross around his neck</b>.",
+    "ko": "그 옛 스캔들은 그가 떨칠 수 없는 짐이다."
+   }
+  ],
+  "note": "시 노수부의 노래에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "An ivory tower",
+  "type": "관용구",
+  "context": "학교",
+  "meaning_ko": "상아탑, 현실과 동떨어진 곳",
+  "meaning_en": "A place cut off from real life.",
+  "examples": [
+   {
+    "en": "Professors in <b>an ivory tower</b> don't get it.",
+    "ko": "상아탑의 교수들은 현실을 몰라."
+   }
+  ],
+  "note": "학계를 비판할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hobson's choice",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "선택의 여지가 없는 선택",
+  "meaning_en": "A choice with only one real option.",
+  "examples": [
+   {
+    "en": "Take this job or nothing; it's <b>Hobson's choice</b>.",
+    "ko": "이 일 아니면 없다니, 선택의 여지가 없다."
+   }
+  ],
+  "note": "마구간 주인 홉슨의 일화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "At sixes and sevens",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "뒤죽박죽인",
+  "meaning_en": "In total confusion.",
+  "examples": [
+   {
+    "en": "After the move, everything is <b>at sixes and sevens</b>.",
+    "ko": "이사 후 모든 게 뒤죽박죽이다."
+   }
+  ],
+  "note": "영국식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Bear fruit",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "결실을 맺다",
+  "meaning_en": "To produce good results.",
+  "examples": [
+   {
+    "en": "Our hard work finally <b>bore fruit</b>.",
+    "ko": "우리의 노력이 마침내 결실을 맺었다."
+   }
+  ],
+  "note": "나무가 열매 맺는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Born with a silver spoon in your mouth",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "금수저로 태어난",
+  "meaning_en": "Born into wealth.",
+  "examples": [
+   {
+    "en": "He was <b>born with a silver spoon in his mouth</b>.",
+    "ko": "그는 금수저로 태어났다."
+   }
+  ],
+  "note": "한국어 금수저와 같은 발상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "By fair means or foul",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "수단과 방법을 가리지 않고",
+  "meaning_en": "By any method, honest or not.",
+  "examples": [
+   {
+    "en": "He'll win <b>by fair means or foul</b>.",
+    "ko": "그는 수단과 방법을 가리지 않고 이길 거다."
+   }
+  ],
+  "note": "foul은 부정한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "By hook or by crook",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "어떻게 해서든",
+  "meaning_en": "By any possible means.",
+  "examples": [
+   {
+    "en": "I'll get there <b>by hook or by crook</b>.",
+    "ko": "어떻게든 거기 갈 거야."
+   }
+  ],
+  "note": "운율이 있는 관용구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Change tack",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "방향을 바꾸다, 전략을 바꾸다",
+  "meaning_en": "To try a different approach.",
+  "examples": [
+   {
+    "en": "Sales were down, so we <b>changed tack</b>.",
+    "ko": "매출이 떨어져서 전략을 바꿨다."
+   }
+  ],
+  "note": "요트 항해 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Cheek by jowl",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "바싹 붙어서",
+  "meaning_en": "Very close together.",
+  "examples": [
+   {
+    "en": "People lived <b>cheek by jowl</b> in tiny flats.",
+    "ko": "사람들은 좁은 집에 다닥다닥 붙어 살았다."
+   }
+  ],
+  "note": "jowl은 턱살이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Child's play",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "식은 죽 먹기",
+  "meaning_en": "Something very easy.",
+  "examples": [
+   {
+    "en": "For her, this puzzle is <b>child's play</b>.",
+    "ko": "그녀에게 이 퍼즐은 식은 죽 먹기다."
+   }
+  ],
+  "note": "piece of cake와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Close ranks",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "똘똘 뭉치다",
+  "meaning_en": "To unite to defend each other.",
+  "examples": [
+   {
+    "en": "The doctors <b>closed ranks</b> after the complaint.",
+    "ko": "민원이 들어오자 의사들이 똘똘 뭉쳤다."
+   }
+  ],
+  "note": "군대 대열에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Come up roses",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "잘 풀리다",
+  "meaning_en": "To turn out well.",
+  "examples": [
+   {
+    "en": "Despite the rain, the wedding <b>came up roses</b>.",
+    "ko": "비가 왔지만 결혼식은 잘 끝났다."
+   }
+  ],
+  "note": "everything's coming up roses로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Curry favor",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "비위를 맞추다",
+  "meaning_en": "To flatter to gain approval.",
+  "examples": [
+   {
+    "en": "He brings donuts to <b>curry favor</b> with the boss.",
+    "ko": "그는 상사 비위 맞추려고 도넛을 사 온다."
+   }
+  ],
+  "note": "영국은 favour예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Damn with faint praise",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "미적지근하게 칭찬해 깎아내리다",
+  "meaning_en": "To criticize by giving weak praise.",
+  "examples": [
+   {
+    "en": "\"It was fine\" <b>damned</b> the film <b>with faint praise</b>.",
+    "ko": "\"괜찮았어\"라는 말은 영화를 은근히 깎아내렸다."
+   }
+  ],
+  "note": "애매한 칭찬이 비판이 되는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Dot the i's and cross the t's",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "세세한 부분까지 챙기다",
+  "meaning_en": "To check every small detail.",
+  "examples": [
+   {
+    "en": "Before signing, <b>dot the i's and cross the t's</b>.",
+    "ko": "서명 전에 세세한 것까지 확인해."
+   }
+  ],
+  "note": "철자 마무리에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Down at heel",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "초라한, 궁색한",
+  "meaning_en": "Shabby from lack of money.",
+  "examples": [
+   {
+    "en": "The hotel looked a bit <b>down at heel</b>.",
+    "ko": "그 호텔은 좀 초라해 보였다."
+   }
+  ],
+  "note": "닳은 구두 뒤축에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Feather your nest",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "사리사욕을 채우다",
+  "meaning_en": "To make money for yourself, often dishonestly.",
+  "examples": [
+   {
+    "en": "The mayor was <b>feathering his nest</b>.",
+    "ko": "시장은 사리사욕을 채우고 있었다."
+   }
+  ],
+  "note": "둥지에 깃털을 까는 모습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Fish in troubled waters",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "혼란을 틈타 이득을 보다",
+  "meaning_en": "To profit from a confused situation.",
+  "examples": [
+   {
+    "en": "Scammers love to <b>fish in troubled waters</b>.",
+    "ko": "사기꾼들은 혼란을 틈타 한몫 챙긴다."
+   }
+  ],
+  "note": "흙탕물에서 고기 잡기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Follow suit",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "따라 하다",
+  "meaning_en": "To do the same as someone else.",
+  "examples": [
+   {
+    "en": "One bank cut rates, and others <b>followed suit</b>.",
+    "ko": "한 은행이 금리를 내리자 다른 은행도 따랐다."
+   }
+  ],
+  "note": "카드 게임에서 같은 무늬를 내는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Give a wide berth",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "멀찍이 피하다",
+  "meaning_en": "To stay away from.",
+  "examples": [
+   {
+    "en": "I <b>give</b> that angry dog <b>a wide berth</b>.",
+    "ko": "나는 그 사나운 개를 멀찍이 피한다."
+   }
+  ],
+  "note": "berth는 정박 공간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Go to the wall",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "파산하다",
+  "meaning_en": "To fail financially.",
+  "examples": [
+   {
+    "en": "Many small shops <b>went to the wall</b>.",
+    "ko": "많은 작은 가게가 문을 닫았다."
+   }
+  ],
+  "note": "영국식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hang fire",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "보류되다, 지연되다",
+  "meaning_en": "To be delayed.",
+  "examples": [
+   {
+    "en": "The project is <b>hanging fire</b> until funding arrives.",
+    "ko": "자금이 올 때까지 프로젝트는 보류 중이다."
+   }
+  ],
+  "note": "총이 늦게 발사되는 데서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hit the skids",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "내리막길을 걷다",
+  "meaning_en": "To start to fail.",
+  "examples": [
+   {
+    "en": "His career <b>hit the skids</b> after the scandal.",
+    "ko": "그의 경력은 스캔들 후 내리막길을 걸었다."
+   }
+  ],
+  "note": "skid는 미끄럼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "In the teeth of",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "~에도 불구하고, ~에 맞서",
+  "meaning_en": "Despite strong opposition.",
+  "examples": [
+   {
+    "en": "They built it <b>in the teeth of</b> local protests.",
+    "ko": "지역 반대에도 그들은 그걸 지었다."
+   }
+  ],
+  "note": "맞바람을 정면으로 받는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lead by the nose",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "마음대로 휘두르다",
+  "meaning_en": "To control someone completely.",
+  "examples": [
+   {
+    "en": "Don't let him <b>lead</b> you <b>by the nose</b>.",
+    "ko": "그에게 휘둘리지 마."
+   }
+  ],
+  "note": "코뚜레 꿴 소 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Make a rod for your own back",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "화를 자초하다",
+  "meaning_en": "To create trouble for yourself.",
+  "examples": [
+   {
+    "en": "Answering emails at midnight is <b>making a rod for your own back</b>.",
+    "ko": "한밤중에 메일 답하는 건 화를 자초하는 거다."
+   }
+  ],
+  "note": "rod는 매예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Mark time",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "제자리걸음하다",
+  "meaning_en": "To wait without progress.",
+  "examples": [
+   {
+    "en": "I'm just <b>marking time</b> until the new job starts.",
+    "ko": "새 일 시작 전까지 그냥 시간 보내는 중이다."
+   }
+  ],
+  "note": "군대 제자리걸음에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Nail your colors to the mast",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "입장을 분명히 밝히다",
+  "meaning_en": "To declare your position publicly.",
+  "examples": [
+   {
+    "en": "The senator <b>nailed her colors to the mast</b> on the issue.",
+    "ko": "그 상원의원은 그 문제에 입장을 분명히 했다."
+   }
+  ],
+  "note": "배 깃발에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not see the wood for the trees",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "나무만 보고 숲을 못 보다",
+  "meaning_en": "To miss the big picture due to details.",
+  "examples": [
+   {
+    "en": "He's so focused on fonts he <b>can't see the wood for the trees</b>.",
+    "ko": "그는 글꼴에만 집중해서 숲을 못 본다."
+   }
+  ],
+  "note": "미국은 forest를 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On the horns of a dilemma",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "진퇴양난에 빠진",
+  "meaning_en": "Facing two bad choices.",
+  "examples": [
+   {
+    "en": "I'm <b>on the horns of a dilemma</b>: stay or quit?",
+    "ko": "남을지 그만둘지 진퇴양난이다."
+   }
+  ],
+  "note": "황소 뿔 두 개 사이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On the wagon",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "술을 끊은",
+  "meaning_en": "Not drinking alcohol.",
+  "examples": [
+   {
+    "en": "He's been <b>on the wagon</b> for a year.",
+    "ko": "그는 1년째 금주 중이다."
+   }
+  ],
+  "note": "fall off the wagon은 다시 마시다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Play fast and loose",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "무책임하게 굴다",
+  "meaning_en": "To act carelessly or dishonestly.",
+  "examples": [
+   {
+    "en": "Don't <b>play fast and loose</b> with the facts.",
+    "ko": "사실을 함부로 다루지 마."
+   }
+  ],
+  "note": "with와 함께 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Put a spoke in someone's wheel",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "훼방 놓다",
+  "meaning_en": "To block someone's plans.",
+  "examples": [
+   {
+    "en": "His veto <b>put a spoke in our wheel</b>.",
+    "ko": "그의 거부권이 우리 계획에 훼방을 놓았다."
+   }
+  ],
+  "note": "바퀴살에 막대를 끼우는 모습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Put paid to",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "끝장내다",
+  "meaning_en": "To end something completely.",
+  "examples": [
+   {
+    "en": "The injury <b>put paid to</b> his career.",
+    "ko": "그 부상이 그의 경력을 끝장냈다."
+   }
+  ],
+  "note": "영국식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Rake over old coals",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "지난 일을 들추다",
+  "meaning_en": "To bring up old problems.",
+  "examples": [
+   {
+    "en": "Let's not <b>rake over old coals</b>.",
+    "ko": "지난 일 들추지 말자."
+   }
+  ],
+  "note": "rake over the ashes라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Rattle someone's cage",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "심기를 건드리다",
+  "meaning_en": "To annoy or upset someone.",
+  "examples": [
+   {
+    "en": "What <b>rattled your cage</b> this morning?",
+    "ko": "오늘 아침에 뭐가 심기를 건드렸어?"
+   }
+  ],
+  "note": "우리 속 동물을 자극하는 모습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Run rings around",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "압도하다",
+  "meaning_en": "To be far better than someone.",
+  "examples": [
+   {
+    "en": "The young player <b>ran rings around</b> the veterans.",
+    "ko": "젊은 선수가 베테랑들을 압도했다."
+   }
+  ],
+  "note": "주위를 빙빙 돌 만큼 빠르다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Set the cat among the pigeons",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "평지풍파를 일으키다",
+  "meaning_en": "To cause trouble or alarm.",
+  "examples": [
+   {
+    "en": "His resignation <b>set the cat among the pigeons</b>.",
+    "ko": "그의 사임이 평지풍파를 일으켰다."
+   }
+  ],
+  "note": "비둘기 사이에 고양이를 넣는 모습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Shut the stable door after the horse has bolted",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "소 잃고 외양간 고치다",
+  "meaning_en": "To act too late.",
+  "examples": [
+   {
+    "en": "Adding locks now is <b>shutting the stable door after the horse has bolted</b>.",
+    "ko": "이제 자물쇠 다는 건 소 잃고 외양간 고치기다."
+   }
+  ],
+  "note": "한국 속담과 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Sing for your supper",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "밥값을 하다",
+  "meaning_en": "To work for what you receive.",
+  "examples": [
+   {
+    "en": "At my aunt's house, you <b>sing for your supper</b>.",
+    "ko": "이모 댁에선 밥값을 해야 한다."
+   }
+  ],
+  "note": "노래로 저녁을 얻던 데서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Stick in your craw",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "두고두고 거슬리다",
+  "meaning_en": "To be hard to accept.",
+  "examples": [
+   {
+    "en": "Losing to them really <b>sticks in my craw</b>.",
+    "ko": "그들에게 진 게 두고두고 거슬린다."
+   }
+  ],
+  "note": "craw는 모이주머니예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take the biscuit",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "기가 막히다, 최악이다",
+  "meaning_en": "To be the most annoying or surprising.",
+  "examples": [
+   {
+    "en": "I've heard excuses, but this <b>takes the biscuit</b>.",
+    "ko": "변명 많이 들었지만 이건 기가 막힌다."
+   }
+  ],
+  "note": "미국은 take the cake예요."
+ }
+]

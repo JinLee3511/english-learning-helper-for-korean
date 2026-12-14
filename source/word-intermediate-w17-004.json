@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "finger food",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "핑거 푸드, 손으로 집어 먹는 음식",
+  "meaning_en": "Small food you eat with your hands.",
+  "examples": [
+   {
+    "en": "We'll serve <b>finger food</b> at the party.",
+    "ko": "파티에선 핑거 푸드를 낼 거야."
+   }
+  ],
+  "note": "포크 없이 먹는 음식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "street food",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "길거리 음식",
+  "meaning_en": "Food sold from stalls on the street.",
+  "examples": [
+   {
+    "en": "Bangkok is famous for <b>street food</b>.",
+    "ko": "방콕은 길거리 음식으로 유명하다."
+   }
+  ],
+  "note": "stall은 노점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "food court",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "푸드 코트",
+  "meaning_en": "An area in a mall with many food stands.",
+  "examples": [
+   {
+    "en": "Let's grab lunch at the <b>food court</b>.",
+    "ko": "푸드 코트에서 점심 먹자."
+   }
+  ],
+  "note": "쇼핑몰에 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "food coma",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "식곤증",
+  "meaning_en": "Sleepiness after a big meal.",
+  "examples": [
+   {
+    "en": "I'm in a total <b>food coma</b>.",
+    "ko": "배불러서 완전 졸려."
+   }
+  ],
+  "note": "coma는 혼수상태예요. 농담조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "food allergy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "음식 알레르기",
+  "meaning_en": "A bad reaction to a certain food.",
+  "examples": [
+   {
+    "en": "Do you have any <b>food allergies</b>?",
+    "ko": "음식 알레르기 있어요?"
+   }
+  ],
+  "note": "식당에서 자주 묻는 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plant-based diet",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "식물성 식단",
+  "meaning_en": "A diet mostly of plants.",
+  "examples": [
+   {
+    "en": "She switched to a <b>plant-based diet</b>.",
+    "ko": "그녀는 식물성 식단으로 바꿨다."
+   }
+  ],
+  "note": "vegan보다 넓은 개념이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meal kit",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "밀키트",
+  "meaning_en": "A box of ingredients with a recipe.",
+  "examples": [
+   {
+    "en": "The <b>meal kit</b> comes with everything you need.",
+    "ko": "밀키트엔 필요한 게 다 들어 있다."
+   }
+  ],
+  "note": "한국어 '밀키트'와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "portion size",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "1인분 양",
+  "meaning_en": "How much food is served at once.",
+  "examples": [
+   {
+    "en": "American <b>portion sizes</b> are huge.",
+    "ko": "미국 음식은 1인분 양이 엄청나다."
+   }
+  ],
+  "note": "portion은 몫이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "calorie count",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "칼로리 수치",
+  "meaning_en": "The number of calories in food.",
+  "examples": [
+   {
+    "en": "Check the <b>calorie count</b> on the menu.",
+    "ko": "메뉴에 적힌 칼로리를 확인해."
+   }
+  ],
+  "note": "count는 수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nutrition label",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "영양 성분표",
+  "meaning_en": "A label showing what's in food.",
+  "examples": [
+   {
+    "en": "Read the <b>nutrition label</b> for sugar.",
+    "ko": "영양 성분표에서 당 함량을 봐."
+   }
+  ],
+  "note": "nutrition facts라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "best-before date",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "품질 유지 기한",
+  "meaning_en": "The date until food is at its best.",
+  "examples": [
+   {
+    "en": "It's past the <b>best-before date</b>, but still fine.",
+    "ko": "품질 유지 기한은 지났지만 아직 괜찮다."
+   }
+  ],
+  "note": "use-by date는 소비 기한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "main course",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "메인 요리",
+  "meaning_en": "The biggest dish of a meal.",
+  "examples": [
+   {
+    "en": "For the <b>main course</b>, I'll have the steak.",
+    "ko": "메인 요리는 스테이크로 할게요."
+   }
+  ],
+  "note": "미국에선 entrée라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set menu",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "세트 메뉴, 코스 메뉴",
+  "meaning_en": "A fixed meal at a fixed price.",
+  "examples": [
+   {
+    "en": "The <b>set menu</b> includes dessert.",
+    "ko": "세트 메뉴엔 디저트가 포함된다."
+   }
+  ],
+  "note": "prix fixe라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kids' menu",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "어린이 메뉴",
+  "meaning_en": "A menu for children.",
+  "examples": [
+   {
+    "en": "Do you have a <b>kids' menu</b>?",
+    "ko": "어린이 메뉴 있어요?"
+   }
+  ],
+  "note": "children's menu라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "house special",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "이 집 대표 메뉴",
+  "meaning_en": "A dish a restaurant is known for.",
+  "examples": [
+   {
+    "en": "Try the <b>house special</b>.",
+    "ko": "이 집 대표 메뉴를 먹어 봐."
+   }
+  ],
+  "note": "specialty of the house라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "happy hour",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "해피 아워, 할인 시간대",
+  "meaning_en": "A time when drinks are cheaper.",
+  "examples": [
+   {
+    "en": "<b>Happy hour</b> ends at seven.",
+    "ko": "할인 시간은 7시에 끝난다."
+   }
+  ],
+  "note": "퇴근 후 술자리 뜻으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "all-you-can-eat buffet",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "무한 리필 뷔페",
+  "meaning_en": "A buffet where you eat as much as you like.",
+  "examples": [
+   {
+    "en": "We went to an <b>all-you-can-eat buffet</b>.",
+    "ko": "무한 리필 뷔페에 갔다."
+   }
+  ],
+  "note": "AYCE로 줄이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "doggy bag",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "남은 음식 포장 용기",
+  "meaning_en": "A container for taking leftovers home.",
+  "examples": [
+   {
+    "en": "Can I get a <b>doggy bag</b>?",
+    "ko": "남은 거 싸 갈 수 있을까요?"
+   }
+  ],
+  "note": "개 주려고 싸 간다는 데서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cover charge",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "입장료, 자릿세",
+  "meaning_en": "A fee to enter a bar or club.",
+  "examples": [
+   {
+    "en": "There's a $10 <b>cover charge</b> tonight.",
+    "ko": "오늘 밤엔 입장료가 10달러다."
+   }
+  ],
+  "note": "cover는 비용을 충당하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "service charge",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "봉사료",
+  "meaning_en": "A fee added to a restaurant bill.",
+  "examples": [
+   {
+    "en": "A 10% <b>service charge</b> is included.",
+    "ko": "10% 봉사료가 포함돼 있다."
+   }
+  ],
+  "note": "팁과 따로 받는 곳도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "table for two",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "두 명 자리",
+  "meaning_en": "A table for two people.",
+  "examples": [
+   {
+    "en": "<b>Table for two</b>, please.",
+    "ko": "두 명이요."
+   }
+  ],
+  "note": "식당 입구에서 쓰는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wine list",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "와인 목록",
+  "meaning_en": "A list of wines a restaurant sells.",
+  "examples": [
+   {
+    "en": "Could we see the <b>wine list</b>?",
+    "ko": "와인 목록 좀 볼 수 있을까요?"
+   }
+  ],
+  "note": "list는 목록이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bar tab",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "술값 외상 계산서",
+  "meaning_en": "A running bill at a bar.",
+  "examples": [
+   {
+    "en": "Put it on my <b>bar tab</b>.",
+    "ko": "내 계산서에 달아 줘."
+   }
+  ],
+  "note": "open a tab이 '외상을 달다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "designated driver",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "술 안 마시고 운전할 사람",
+  "meaning_en": "The person who stays sober to drive.",
+  "examples": [
+   {
+    "en": "I'm the <b>designated driver</b> tonight.",
+    "ko": "오늘 밤엔 내가 운전 담당이야."
+   }
+  ],
+  "note": "DD로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hangover cure",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "해장 음식, 숙취 해소법",
+  "meaning_en": "Something that eases a hangover.",
+  "examples": [
+   {
+    "en": "Spicy soup is my <b>hangover cure</b>.",
+    "ko": "매운 국물이 내 해장법이다."
+   }
+  ],
+  "note": "hangover는 숙취예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "barbecue grill",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "바비큐 그릴",
+  "meaning_en": "A grill for cooking food outdoors.",
+  "examples": [
+   {
+    "en": "Dad fired up the <b>barbecue grill</b>.",
+    "ko": "아빠가 바비큐 그릴에 불을 붙였다."
+   }
+  ],
+  "note": "fire up은 불을 붙이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "picnic blanket",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "돗자리",
+  "meaning_en": "A blanket for sitting outside.",
+  "examples": [
+   {
+    "en": "Spread the <b>picnic blanket</b> under the tree.",
+    "ko": "나무 아래에 돗자리를 펴."
+   }
+  ],
+  "note": "spread는 펴다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cooler box",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "아이스박스",
+  "meaning_en": "An insulated box for keeping drinks cold.",
+  "examples": [
+   {
+    "en": "The drinks are in the <b>cooler box</b>.",
+    "ko": "음료는 아이스박스에 있다."
+   }
+  ],
+  "note": "'아이스박스'는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cast-iron skillet",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "무쇠 프라이팬",
+  "meaning_en": "A heavy iron frying pan.",
+  "examples": [
+   {
+    "en": "A <b>cast-iron skillet</b> lasts forever.",
+    "ko": "무쇠 팬은 평생 간다."
+   }
+  ],
+  "note": "cast iron은 주철이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nonstick pan",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "코팅 프라이팬",
+  "meaning_en": "A pan that food doesn't stick to.",
+  "examples": [
+   {
+    "en": "Eggs are easier in a <b>nonstick pan</b>.",
+    "ko": "계란은 코팅 팬이 편하다."
+   }
+  ],
+  "note": "stick은 들러붙다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "baking soda",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "베이킹 소다",
+  "meaning_en": "A white powder for baking and cleaning.",
+  "examples": [
+   {
+    "en": "Clean the sink with <b>baking soda</b>.",
+    "ko": "베이킹 소다로 싱크대를 닦아."
+   }
+  ],
+  "note": "bicarbonate of soda라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brown sugar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "황설탕",
+  "meaning_en": "Sugar with a brown color and rich taste.",
+  "examples": [
+   {
+    "en": "Add a spoon of <b>brown sugar</b>.",
+    "ko": "황설탕 한 숟가락 넣어."
+   }
+  ],
+  "note": "흑설탕도 brown sugar라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "powdered sugar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "슈거 파우더",
+  "meaning_en": "Very fine sugar for decorating.",
+  "examples": [
+   {
+    "en": "Dust the cake with <b>powdered sugar</b>.",
+    "ko": "케이크에 슈거 파우더를 뿌려."
+   }
+  ],
+  "note": "영국은 icing sugar예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fish sauce",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "액젓, 피시 소스",
+  "meaning_en": "A salty sauce made from fish.",
+  "examples": [
+   {
+    "en": "<b>Fish sauce</b> gives it that taste.",
+    "ko": "피시 소스가 그 맛을 낸다."
+   }
+  ],
+  "note": "동남아 요리의 기본이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chili flakes",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "고춧가루, 칠리 플레이크",
+  "meaning_en": "Dried, crushed chili peppers.",
+  "examples": [
+   {
+    "en": "Sprinkle <b>chili flakes</b> on the pizza.",
+    "ko": "피자에 칠리 플레이크를 뿌려."
+   }
+  ],
+  "note": "한국 고춧가루는 gochugaru로 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sesame oil",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "참기름",
+  "meaning_en": "Oil made from sesame seeds.",
+  "examples": [
+   {
+    "en": "Finish with a drop of <b>sesame oil</b>.",
+    "ko": "참기름 한 방울로 마무리해."
+   }
+  ],
+  "note": "들기름은 perilla oil이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cooking spray",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "식용유 스프레이",
+  "meaning_en": "Oil in a spray can.",
+  "examples": [
+   {
+    "en": "Coat the pan with <b>cooking spray</b>.",
+    "ko": "팬에 식용유 스프레이를 뿌려."
+   }
+  ],
+  "note": "spray는 분사하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breadcrumbs",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "빵가루",
+  "meaning_en": "Tiny pieces of dried bread.",
+  "examples": [
+   {
+    "en": "Roll the chicken in <b>breadcrumbs</b>.",
+    "ko": "닭고기에 빵가루를 묻혀."
+   }
+  ],
+  "note": "panko는 일본식 빵가루예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whipped cream",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "휘핑크림",
+  "meaning_en": "Cream beaten until thick and fluffy.",
+  "examples": [
+   {
+    "en": "Top it with <b>whipped cream</b>.",
+    "ko": "위에 휘핑크림을 올려."
+   }
+  ],
+  "note": "whip은 휘젓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sour cream",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "사워크림",
+  "meaning_en": "Thick, slightly sour cream.",
+  "examples": [
+   {
+    "en": "Nachos with <b>sour cream</b>, please.",
+    "ko": "나초에 사워크림 주세요."
+   }
+  ],
+  "note": "sour는 신맛이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cream cheese",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "크림치즈",
+  "meaning_en": "Soft, smooth white cheese.",
+  "examples": [
+   {
+    "en": "A bagel with <b>cream cheese</b>.",
+    "ko": "크림치즈 바른 베이글."
+   }
+  ],
+  "note": "schmear라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heavy cream",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "생크림",
+  "meaning_en": "Thick cream with a lot of fat.",
+  "examples": [
+   {
+    "en": "The sauce needs <b>heavy cream</b>.",
+    "ko": "소스엔 생크림이 필요하다."
+   }
+  ],
+  "note": "영국은 double cream이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "condensed milk",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "연유",
+  "meaning_en": "Thick, sweet canned milk.",
+  "examples": [
+   {
+    "en": "Vietnamese coffee uses <b>condensed milk</b>.",
+    "ko": "베트남 커피엔 연유가 들어간다."
+   }
+  ],
+  "note": "condense는 농축하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "oat milk",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "귀리 우유, 오트 밀크",
+  "meaning_en": "A milk made from oats.",
+  "examples": [
+   {
+    "en": "Can I get that with <b>oat milk</b>?",
+    "ko": "오트 밀크로 바꿀 수 있나요?"
+   }
+  ],
+  "note": "카페 주문에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "instant noodles",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "라면, 인스턴트 국수",
+  "meaning_en": "Quick noodles cooked in minutes.",
+  "examples": [
+   {
+    "en": "I lived on <b>instant noodles</b> in college.",
+    "ko": "대학 때 라면으로 버텼다."
+   }
+  ],
+  "note": "ramyeon으로 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frozen dinner",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "냉동식품 한 끼",
+  "meaning_en": "A ready meal you heat up.",
+  "examples": [
+   {
+    "en": "I had a <b>frozen dinner</b> again.",
+    "ko": "또 냉동식품으로 저녁을 때웠다."
+   }
+  ],
+  "note": "TV dinner라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "takeout menu",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "포장 메뉴판",
+  "meaning_en": "A menu for food you take away.",
+  "examples": [
+   {
+    "en": "There's a drawer full of <b>takeout menus</b>.",
+    "ko": "포장 메뉴판이 서랍 한가득이다."
+   }
+  ],
+  "note": "영국은 takeaway menu예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "delivery app",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "배달 앱",
+  "meaning_en": "A phone app for ordering food delivery.",
+  "examples": [
+   {
+    "en": "Let's just order on the <b>delivery app</b>.",
+    "ko": "그냥 배달 앱으로 시키자."
+   }
+  ],
+  "note": "delivery fee는 배달비예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "home cooking",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "집밥",
+  "meaning_en": "Food cooked at home.",
+  "examples": [
+   {
+    "en": "I miss my mom's <b>home cooking</b>.",
+    "ko": "엄마 집밥이 그립다."
+   }
+  ],
+  "note": "home-cooked meal도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tasting menu",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "코스 요리, 시식 메뉴",
+  "meaning_en": "Many small dishes chosen by the chef.",
+  "examples": [
+   {
+    "en": "The <b>tasting menu</b> had twelve courses.",
+    "ko": "코스 요리는 12가지였다."
+   }
+  ],
+  "note": "고급 식당에서 써요."
+ }
+]

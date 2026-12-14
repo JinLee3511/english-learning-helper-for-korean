@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "no-parking zone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주차 금지 구역",
+  "meaning_en": "An area where parking isn't allowed.",
+  "examples": [
+   {
+    "en": "I got a ticket in a <b>no-parking zone</b>.",
+    "ko": "주차 금지 구역에서 딱지를 뗐다."
+   }
+  ],
+  "note": "ticket은 위반 딱지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "handicap parking",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장애인 주차 구역",
+  "meaning_en": "Parking spaces for disabled drivers.",
+  "examples": [
+   {
+    "en": "Don't park in <b>handicap parking</b>.",
+    "ko": "장애인 주차 구역에 대지 마."
+   }
+  ],
+  "note": "accessible parking이 더 공손한 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lane closure",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "차선 통제",
+  "meaning_en": "When a lane of a road is closed.",
+  "examples": [
+   {
+    "en": "There's a <b>lane closure</b> on the bridge.",
+    "ko": "다리에 차선 통제가 있다."
+   }
+  ],
+  "note": "lane은 차선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "median strip",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "중앙 분리대",
+  "meaning_en": "The strip in the middle of a highway.",
+  "examples": [
+   {
+    "en": "The car crossed the <b>median strip</b>.",
+    "ko": "차가 중앙 분리대를 넘었다."
+   }
+  ],
+  "note": "median은 중앙의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "highway exit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고속도로 출구",
+  "meaning_en": "A place where you leave a highway.",
+  "examples": [
+   {
+    "en": "Take the next <b>highway exit</b>.",
+    "ko": "다음 고속도로 출구로 나가."
+   }
+  ],
+  "note": "exit은 출구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "off-ramp",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고속도로 진출로",
+  "meaning_en": "A road for leaving a highway.",
+  "examples": [
+   {
+    "en": "I missed the <b>off-ramp</b>.",
+    "ko": "진출로를 놓쳤다."
+   }
+  ],
+  "note": "반대는 on-ramp예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bike rack",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자전거 거치대",
+  "meaning_en": "A frame for parking bicycles.",
+  "examples": [
+   {
+    "en": "Lock your bike to the <b>bike rack</b>.",
+    "ko": "자전거를 거치대에 묶어 둬."
+   }
+  ],
+  "note": "rack은 걸이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "local train",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "완행열차",
+  "meaning_en": "A train that stops at every station.",
+  "examples": [
+   {
+    "en": "The <b>local train</b> takes twice as long.",
+    "ko": "완행열차는 두 배나 걸린다."
+   }
+  ],
+  "note": "express train은 급행이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bus pass",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "버스 정기권",
+  "meaning_en": "A card for riding buses.",
+  "examples": [
+   {
+    "en": "Show your <b>bus pass</b> to the driver.",
+    "ko": "기사님께 버스 정기권을 보여 드려."
+   }
+  ],
+  "note": "pass는 이용권이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fare evasion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무임승차",
+  "meaning_en": "Riding transit without paying.",
+  "examples": [
+   {
+    "en": "<b>Fare evasion</b> comes with a big fine.",
+    "ko": "무임승차는 벌금이 크다."
+   }
+  ],
+  "note": "evade는 회피하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rush-hour crowd",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "출퇴근 인파",
+  "meaning_en": "The crowd during peak commuting time.",
+  "examples": [
+   {
+    "en": "I avoid the <b>rush-hour crowd</b>.",
+    "ko": "출퇴근 인파를 피한다."
+   }
+  ],
+  "note": "crowd는 인파예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dining car",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "식당칸",
+  "meaning_en": "A train car where meals are served.",
+  "examples": [
+   {
+    "en": "Let's eat in the <b>dining car</b>.",
+    "ko": "식당칸에서 먹자."
+   }
+  ],
+  "note": "car는 객차예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "platform number",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "승강장 번호",
+  "meaning_en": "The number of a train platform.",
+  "examples": [
+   {
+    "en": "What's the <b>platform number</b>?",
+    "ko": "승강장 몇 번이야?"
+   }
+  ],
+  "note": "track number라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancelled flight",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "결항된 항공편",
+  "meaning_en": "A flight that won't happen.",
+  "examples": [
+   {
+    "en": "Our <b>cancelled flight</b> ruined the trip.",
+    "ko": "결항으로 여행을 망쳤다."
+   }
+  ],
+  "note": "미국은 canceled로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "life vest",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "구명조끼",
+  "meaning_en": "A jacket that keeps you floating.",
+  "examples": [
+   {
+    "en": "Your <b>life vest</b> is under your seat.",
+    "ko": "구명조끼는 좌석 아래에 있습니다."
+   }
+  ],
+  "note": "life jacket이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emergency exit",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "비상구",
+  "meaning_en": "A door used to escape in an emergency.",
+  "examples": [
+   {
+    "en": "I asked for a seat by the <b>emergency exit</b>.",
+    "ko": "비상구 옆 좌석을 요청했다."
+   }
+  ],
+  "note": "비상구 좌석은 다리 공간이 넓어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "visa application",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "비자 신청",
+  "meaning_en": "A request for permission to enter a country.",
+  "examples": [
+   {
+    "en": "My <b>visa application</b> was approved.",
+    "ko": "비자 신청이 승인됐다."
+   }
+  ],
+  "note": "apply for a visa가 동사 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "listing price",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "매물 가격",
+  "meaning_en": "The price at which a home is listed.",
+  "examples": [
+   {
+    "en": "The <b>listing price</b> dropped twice.",
+    "ko": "매물 가격이 두 번 내렸다."
+   }
+  ],
+  "note": "list는 매물로 내놓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wall-to-wall carpet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바닥 전체 카펫",
+  "meaning_en": "Carpet covering a whole floor.",
+  "examples": [
+   {
+    "en": "The old house had <b>wall-to-wall carpet</b>.",
+    "ko": "옛날 집엔 바닥 전체에 카펫이 깔려 있었다."
+   }
+  ],
+  "note": "벽에서 벽까지라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "yard sale",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "마당 세일",
+  "meaning_en": "Selling used things in your yard.",
+  "examples": [
+   {
+    "en": "We found a bike at a <b>yard sale</b>.",
+    "ko": "마당 세일에서 자전거를 샀다."
+   }
+  ],
+  "note": "garage sale과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "V-neck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "브이넥",
+  "meaning_en": "A neckline shaped like a V.",
+  "examples": [
+   {
+    "en": "He always wears a <b>V-neck</b>.",
+    "ko": "그는 늘 브이넥을 입는다."
+   }
+  ],
+  "note": "V-neck sweater처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flats",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "플랫 슈즈",
+  "meaning_en": "Shoes with no heel.",
+  "examples": [
+   {
+    "en": "I changed into <b>flats</b> after the party.",
+    "ko": "파티 끝나고 플랫 슈즈로 갈아 신었다."
+   }
+  ],
+  "note": "ballet flats라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slip-ons",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "슬립온",
+  "meaning_en": "Shoes without laces.",
+  "examples": [
+   {
+    "en": "<b>Slip-ons</b> are easy at airport security.",
+    "ko": "공항 검색대에선 슬립온이 편하다."
+   }
+  ],
+  "note": "slip on은 쑥 신다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "belt buckle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벨트 버클",
+  "meaning_en": "The metal fastener on a belt.",
+  "examples": [
+   {
+    "en": "The <b>belt buckle</b> set off the metal detector.",
+    "ko": "벨트 버클 때문에 금속 탐지기가 울렸다."
+   }
+  ],
+  "note": "buckle은 잠금 장치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pocket square",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "행커치프, 포켓 스퀘어",
+  "meaning_en": "A cloth in a suit's breast pocket.",
+  "examples": [
+   {
+    "en": "A red <b>pocket square</b> finishes the look.",
+    "ko": "빨간 포켓 스퀘어로 스타일을 마무리해."
+   }
+  ],
+  "note": "square는 네모 천이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crossbody bag",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "크로스백",
+  "meaning_en": "A bag worn across the body.",
+  "examples": [
+   {
+    "en": "A <b>crossbody bag</b> is safer for travel.",
+    "ko": "여행엔 크로스백이 더 안전하다."
+   }
+  ],
+  "note": "'크로스백'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "garment bag",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "양복 커버",
+  "meaning_en": "A bag for carrying suits without wrinkles.",
+  "examples": [
+   {
+    "en": "Hang the suit in a <b>garment bag</b>.",
+    "ko": "양복을 커버에 넣어 걸어."
+   }
+  ],
+  "note": "garment는 의복이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "color run",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이염",
+  "meaning_en": "When dye from one item stains others.",
+  "examples": [
+   {
+    "en": "A red sock caused a <b>color run</b>.",
+    "ko": "빨간 양말 때문에 이염됐다."
+   }
+  ],
+  "note": "dye는 염료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eye cream",
+  "type": "단어 · 명사",
+  "context": "일상 · 뷰티",
+  "meaning_ko": "아이크림",
+  "meaning_en": "A cream for the skin around the eyes.",
+  "examples": [
+   {
+    "en": "I put on <b>eye cream</b> every night.",
+    "ko": "매일 밤 아이크림을 바른다."
+   }
+  ],
+  "note": "eye area는 눈가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toner",
+  "type": "단어 · 명사",
+  "context": "일상 · 뷰티",
+  "meaning_ko": "토너, 스킨",
+  "meaning_en": "A liquid applied after washing your face.",
+  "examples": [
+   {
+    "en": "Use <b>toner</b> after cleansing.",
+    "ko": "세안 후 토너를 발라."
+   }
+  ],
+  "note": "'스킨'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serum",
+  "type": "단어 · 명사",
+  "context": "일상 · 뷰티",
+  "meaning_ko": "세럼, 에센스",
+  "meaning_en": "A concentrated skincare liquid.",
+  "examples": [
+   {
+    "en": "This <b>serum</b> is great for dry skin.",
+    "ko": "이 세럼은 건성 피부에 좋다."
+   }
+  ],
+  "note": "의학 용어로는 혈청이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eyeliner",
+  "type": "단어 · 명사",
+  "context": "일상 · 뷰티",
+  "meaning_ko": "아이라이너",
+  "meaning_en": "Makeup for outlining the eyes.",
+  "examples": [
+   {
+    "en": "Her <b>eyeliner</b> was perfect.",
+    "ko": "그녀의 아이라인이 완벽했다."
+   }
+  ],
+  "note": "eyeliner는 화장품, 그린 선도 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lipstick",
+  "type": "단어 · 명사",
+  "context": "일상 · 뷰티",
+  "meaning_ko": "립스틱",
+  "meaning_en": "Color applied to the lips.",
+  "examples": [
+   {
+    "en": "You have <b>lipstick</b> on your teeth.",
+    "ko": "이에 립스틱 묻었어."
+   }
+  ],
+  "note": "lip gloss는 립글로스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hair salon",
+  "type": "단어 · 명사",
+  "context": "일상 · 뷰티",
+  "meaning_ko": "미용실",
+  "meaning_en": "A place where hair is cut and styled.",
+  "examples": [
+   {
+    "en": "I booked the <b>hair salon</b> for Saturday.",
+    "ko": "토요일로 미용실 예약했다."
+   }
+  ],
+  "note": "salon만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "barbershop",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이발소",
+  "meaning_en": "A shop where men get haircuts.",
+  "examples": [
+   {
+    "en": "He's gone to the same <b>barbershop</b> for years.",
+    "ko": "그는 몇 년째 같은 이발소에 다닌다."
+   }
+  ],
+  "note": "barber는 이발사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buzz cut",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "짧게 민 머리",
+  "meaning_en": "A very short haircut made with clippers.",
+  "examples": [
+   {
+    "en": "He got a <b>buzz cut</b> for summer.",
+    "ko": "그는 여름이라 머리를 짧게 밀었다."
+   }
+  ],
+  "note": "buzz는 기계 소리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hair dye",
+  "type": "단어 · 명사",
+  "context": "일상 · 뷰티",
+  "meaning_ko": "염색약",
+  "meaning_en": "A product that changes hair color.",
+  "examples": [
+   {
+    "en": "The <b>hair dye</b> stained the towel.",
+    "ko": "염색약이 수건에 묻었다."
+   }
+  ],
+  "note": "dye one's hair는 염색하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "service station",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주유소 겸 휴게소",
+  "meaning_en": "A place selling fuel and snacks.",
+  "examples": [
+   {
+    "en": "Stop at the next <b>service station</b>.",
+    "ko": "다음 주유소에서 세워."
+   }
+  ],
+  "note": "gas station과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "yellow card",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "옐로카드, 경고",
+  "meaning_en": "A card giving a player a warning.",
+  "examples": [
+   {
+    "en": "He got a <b>yellow card</b> for diving.",
+    "ko": "그는 할리우드 액션으로 경고를 받았다."
+   }
+  ],
+  "note": "diving은 반칙 유도 동작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offside rule",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오프사이드 규칙",
+  "meaning_en": "A soccer rule about player position.",
+  "examples": [
+   {
+    "en": "Nobody understands the <b>offside rule</b>.",
+    "ko": "아무도 오프사이드 규칙을 이해 못 한다."
+   }
+  ],
+  "note": "offside만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overtime period",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연장전",
+  "meaning_en": "Extra playing time after a tie.",
+  "examples": [
+   {
+    "en": "The game went into an <b>overtime period</b>.",
+    "ko": "경기가 연장전에 들어갔다."
+   }
+  ],
+  "note": "overtime만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "marathon runner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마라톤 선수",
+  "meaning_en": "A person who runs marathons.",
+  "examples": [
+   {
+    "en": "She's a serious <b>marathon runner</b>.",
+    "ko": "그녀는 진지한 마라톤 주자다."
+   }
+  ],
+  "note": "runner는 달리는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spectator sport",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관람 스포츠",
+  "meaning_en": "A sport people enjoy watching.",
+  "examples": [
+   {
+    "en": "Baseball is a great <b>spectator sport</b>.",
+    "ko": "야구는 보는 재미가 큰 스포츠다."
+   }
+  ],
+  "note": "spectator는 관중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "closing ceremony",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폐막식",
+  "meaning_en": "The event that ends a big competition.",
+  "examples": [
+   {
+    "en": "The <b>closing ceremony</b> had fireworks.",
+    "ko": "폐막식엔 불꽃놀이가 있었다."
+   }
+  ],
+  "note": "opening ceremony는 개막식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "olive oil",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "올리브유",
+  "meaning_en": "Oil from olives.",
+  "examples": [
+   {
+    "en": "Drizzle <b>olive oil</b> on the salad.",
+    "ko": "샐러드에 올리브유를 둘러."
+   }
+  ],
+  "note": "drizzle은 조금씩 뿌리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "almond milk",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "아몬드 우유",
+  "meaning_en": "A milk made from almonds.",
+  "examples": [
+   {
+    "en": "I switched to <b>almond milk</b>.",
+    "ko": "아몬드 우유로 바꿨다."
+   }
+  ],
+  "note": "plant milk의 한 종류예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cottage cheese",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "코티지 치즈",
+  "meaning_en": "Soft, lumpy white cheese.",
+  "examples": [
+   {
+    "en": "<b>Cottage cheese</b> is high in protein.",
+    "ko": "코티지 치즈는 단백질이 많다."
+   }
+  ],
+  "note": "curds는 덩어리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serving size",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "1회 제공량",
+  "meaning_en": "The amount of food in one serving.",
+  "examples": [
+   {
+    "en": "The <b>serving size</b> is just ten chips.",
+    "ko": "1회 제공량이 칩 열 개뿐이다."
+   }
+  ],
+  "note": "영양 성분표에 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sell-by date",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "판매 기한",
+  "meaning_en": "The last date a store should sell a product.",
+  "examples": [
+   {
+    "en": "The milk is past its <b>sell-by date</b>.",
+    "ko": "우유가 판매 기한을 넘겼다."
+   }
+  ],
+  "note": "소비 기한과는 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chef's special",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "오늘의 추천 요리",
+  "meaning_en": "A dish the chef recommends today.",
+  "examples": [
+   {
+    "en": "I'll have the <b>chef's special</b>.",
+    "ko": "오늘의 추천 요리로 할게요."
+   }
+  ],
+  "note": "daily special이라고도 해요."
+ }
+]

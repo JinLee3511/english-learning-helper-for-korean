@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "screen protector",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "액정 보호 필름",
+  "meaning_en": "A clear film that protects a phone screen.",
+  "examples": [
+   {
+    "en": "The <b>screen protector</b> cracked, not the screen.",
+    "ko": "화면이 아니라 보호 필름이 깨졌다."
+   }
+  ],
+  "note": "protector는 보호대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wireless earbuds",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무선 이어폰",
+  "meaning_en": "Small earphones without a cord.",
+  "examples": [
+   {
+    "en": "I lost one of my <b>wireless earbuds</b>.",
+    "ko": "무선 이어폰 한쪽을 잃어버렸다."
+   }
+  ],
+  "note": "earbuds는 귀에 꽂는 이어폰이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "password manager",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "비밀번호 관리 앱",
+  "meaning_en": "An app that stores your passwords safely.",
+  "examples": [
+   {
+    "en": "A <b>password manager</b> remembers them for me.",
+    "ko": "비밀번호 관리 앱이 대신 기억해 준다."
+   }
+  ],
+  "note": "manager는 관리 도구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spam folder",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스팸 메일함",
+  "meaning_en": "The email folder for junk mail.",
+  "examples": [
+   {
+    "en": "Your email went to my <b>spam folder</b>.",
+    "ko": "네 메일이 내 스팸함에 들어갔어."
+   }
+  ],
+  "note": "junk folder라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reply-all",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "전체 답장",
+  "meaning_en": "A reply sent to everyone on an email.",
+  "examples": [
+   {
+    "en": "Please don't hit <b>reply-all</b> for that.",
+    "ko": "그런 건 전체 답장 누르지 마세요."
+   }
+  ],
+  "note": "동사로도 써요. Don't reply-all."
+ },
+ {
+  "level": "advanced",
+  "expression": "airplane mode",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "비행기 모드",
+  "meaning_en": "A phone setting that turns off signals.",
+  "examples": [
+   {
+    "en": "Switch to <b>airplane mode</b> during takeoff.",
+    "ko": "이륙할 때 비행기 모드로 바꿔 주세요."
+   }
+  ],
+  "note": "영국은 flight mode예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "software update",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "소프트웨어 업데이트",
+  "meaning_en": "A new version that fixes or improves a program.",
+  "examples": [
+   {
+    "en": "My phone restarted for a <b>software update</b>.",
+    "ko": "소프트웨어 업데이트 때문에 폰이 재시작됐다."
+   }
+  ],
+  "note": "update만 써도 통해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "free trial",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "무료 체험",
+  "meaning_en": "A period when you can use something for free.",
+  "examples": [
+   {
+    "en": "Cancel before the <b>free trial</b> ends.",
+    "ko": "무료 체험이 끝나기 전에 해지해."
+   }
+  ],
+  "note": "trial은 시험 사용이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "subscription fee",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "구독료",
+  "meaning_en": "Money paid regularly for a service.",
+  "examples": [
+   {
+    "en": "The <b>subscription fee</b> went up again.",
+    "ko": "구독료가 또 올랐다."
+   }
+  ],
+  "note": "subscribe는 구독하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "auto-renewal",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자동 갱신",
+  "meaning_en": "When a subscription renews without asking.",
+  "examples": [
+   {
+    "en": "Turn off <b>auto-renewal</b> in settings.",
+    "ko": "설정에서 자동 갱신을 꺼."
+   }
+  ],
+  "note": "renew는 갱신하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "streaming service",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "스트리밍 서비스",
+  "meaning_en": "A service for watching shows online.",
+  "examples": [
+   {
+    "en": "We pay for three <b>streaming services</b>.",
+    "ko": "우리는 스트리밍 서비스를 세 개나 결제한다."
+   }
+  ],
+  "note": "stream은 실시간 전송이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "podcast",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "팟캐스트",
+  "meaning_en": "An audio show you can download or stream.",
+  "examples": [
+   {
+    "en": "I listen to a <b>podcast</b> on my commute.",
+    "ko": "출퇴근길에 팟캐스트를 듣는다."
+   }
+  ],
+  "note": "iPod + broadcast에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "livestream",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "라이브 방송, 생중계",
+  "meaning_en": "A video broadcast shown in real time.",
+  "examples": [
+   {
+    "en": "Thousands watched the <b>livestream</b>.",
+    "ko": "수천 명이 라이브 방송을 봤다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "comment section",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "댓글란",
+  "meaning_en": "The area under a post for comments.",
+  "examples": [
+   {
+    "en": "Never read the <b>comment section</b>.",
+    "ko": "댓글창은 절대 읽지 마."
+   }
+  ],
+  "note": "comments라고만 해도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "follower count",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "팔로워 수",
+  "meaning_en": "The number of people following an account.",
+  "examples": [
+   {
+    "en": "Her <b>follower count</b> doubled overnight.",
+    "ko": "그녀의 팔로워 수가 하룻밤 새 두 배가 됐다."
+   }
+  ],
+  "note": "count는 수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profile picture",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "프로필 사진",
+  "meaning_en": "The photo shown on your account.",
+  "examples": [
+   {
+    "en": "Nice new <b>profile picture</b>!",
+    "ko": "새 프로필 사진 멋지다!"
+   }
+  ],
+  "note": "줄여서 profile pic, pfp라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bio",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "자기소개란, 약력",
+  "meaning_en": "A short description about yourself on a profile.",
+  "examples": [
+   {
+    "en": "The link is in my <b>bio</b>.",
+    "ko": "링크는 프로필 소개에 있어."
+   }
+  ],
+  "note": "biography의 줄임말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "direct message",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "개인 메시지, DM",
+  "meaning_en": "A private message on social media.",
+  "examples": [
+   {
+    "en": "Send me a <b>direct message</b>.",
+    "ko": "개인 메시지 보내 줘."
+   }
+  ],
+  "note": "줄여서 DM, 동사로 DM me도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mute button",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "음소거 버튼",
+  "meaning_en": "A button that turns off sound.",
+  "examples": [
+   {
+    "en": "You're still on the <b>mute button</b>.",
+    "ko": "아직 음소거 상태예요."
+   }
+  ],
+  "note": "You're on mute가 회의 단골 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cloud storage",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "클라우드 저장 공간",
+  "meaning_en": "Online space for storing files.",
+  "examples": [
+   {
+    "en": "I'm running out of <b>cloud storage</b>.",
+    "ko": "클라우드 용량이 부족하다."
+   }
+  ],
+  "note": "storage는 저장 공간이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "file name",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "파일 이름",
+  "meaning_en": "The name of a computer file.",
+  "examples": [
+   {
+    "en": "Change the <b>file name</b> to today's date.",
+    "ko": "파일 이름을 오늘 날짜로 바꿔."
+   }
+  ],
+  "note": "filename으로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "desktop shortcut",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "바탕화면 바로 가기",
+  "meaning_en": "An icon that opens a program quickly.",
+  "examples": [
+   {
+    "en": "I made a <b>desktop shortcut</b> for the app.",
+    "ko": "그 앱 바로 가기를 바탕화면에 만들었다."
+   }
+  ],
+  "note": "shortcut은 지름길이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spell check",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "맞춤법 검사",
+  "meaning_en": "A tool that finds spelling mistakes.",
+  "examples": [
+   {
+    "en": "Always run <b>spell check</b> before sending.",
+    "ko": "보내기 전에 꼭 맞춤법 검사를 해."
+   }
+  ],
+  "note": "spell-checker는 도구 이름이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "caps lock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대문자 고정 키",
+  "meaning_en": "A key that makes all letters capital.",
+  "examples": [
+   {
+    "en": "Your <b>caps lock</b> is on.",
+    "ko": "캡스록 켜져 있어."
+   }
+  ],
+  "note": "대문자 글은 소리치는 느낌을 줘요."
+ },
+ {
+  "level": "advanced",
+  "expression": "search bar",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "검색창",
+  "meaning_en": "A box where you type to search.",
+  "examples": [
+   {
+    "en": "Type the name into the <b>search bar</b>.",
+    "ko": "검색창에 이름을 입력해."
+   }
+  ],
+  "note": "search box라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "browser tab",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "브라우저 탭",
+  "meaning_en": "A separate page open in a web browser.",
+  "examples": [
+   {
+    "en": "I have forty <b>browser tabs</b> open.",
+    "ko": "브라우저 탭을 마흔 개나 열어 놨다."
+   }
+  ],
+  "note": "tab만 써도 통해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cookie banner",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "쿠키 동의 배너",
+  "meaning_en": "A pop-up asking to accept website cookies.",
+  "examples": [
+   {
+    "en": "I just click away the <b>cookie banner</b>.",
+    "ko": "쿠키 배너는 그냥 눌러서 닫는다."
+   }
+  ],
+  "note": "cookie는 웹사이트 기록 파일이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "login page",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "로그인 화면",
+  "meaning_en": "The page where you enter your account details.",
+  "examples": [
+   {
+    "en": "The <b>login page</b> won't load.",
+    "ko": "로그인 화면이 안 뜬다."
+   }
+  ],
+  "note": "sign-in page라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "error message",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "오류 메시지",
+  "meaning_en": "A message saying something went wrong.",
+  "examples": [
+   {
+    "en": "I keep getting this <b>error message</b>.",
+    "ko": "이 오류 메시지가 계속 뜬다."
+   }
+  ],
+  "note": "pop up과 자주 같이 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "loading screen",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "로딩 화면",
+  "meaning_en": "The screen shown while something loads.",
+  "examples": [
+   {
+    "en": "It's stuck on the <b>loading screen</b>.",
+    "ko": "로딩 화면에서 멈췄다."
+   }
+  ],
+  "note": "stuck on이 '~에서 멈춘'이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Wi-Fi password",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "와이파이 비밀번호",
+  "meaning_en": "The code for joining a wireless network.",
+  "examples": [
+   {
+    "en": "What's the <b>Wi-Fi password</b>?",
+    "ko": "와이파이 비번이 뭐예요?"
+   }
+  ],
+  "note": "카페에서 가장 많이 묻는 질문이죠."
+ },
+ {
+  "level": "advanced",
+  "expression": "data plan",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "데이터 요금제",
+  "meaning_en": "A phone plan for mobile internet.",
+  "examples": [
+   {
+    "en": "I need a bigger <b>data plan</b>.",
+    "ko": "더 큰 데이터 요금제가 필요하다."
+   }
+  ],
+  "note": "plan은 요금제예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "roaming charge",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "로밍 요금",
+  "meaning_en": "Extra fees for using your phone abroad.",
+  "examples": [
+   {
+    "en": "I got hit with huge <b>roaming charges</b>.",
+    "ko": "로밍 요금 폭탄을 맞았다."
+   }
+  ],
+  "note": "get hit with는 (요금을) 맞다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "moving day",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이삿날",
+  "meaning_en": "The day you move to a new home.",
+  "examples": [
+   {
+    "en": "<b>Moving day</b> is always chaos.",
+    "ko": "이삿날은 늘 난장판이다."
+   }
+  ],
+  "note": "move는 이사하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "storage unit",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "창고 대여 공간",
+  "meaning_en": "A rented room for storing belongings.",
+  "examples": [
+   {
+    "en": "We put the old furniture in a <b>storage unit</b>.",
+    "ko": "옛 가구를 대여 창고에 넣었다."
+   }
+  ],
+  "note": "self-storage라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "apartment complex",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아파트 단지",
+  "meaning_en": "A group of apartment buildings.",
+  "examples": [
+   {
+    "en": "They live in a huge <b>apartment complex</b>.",
+    "ko": "그들은 큰 아파트 단지에 산다."
+   }
+  ],
+  "note": "complex는 복합 건물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fire escape",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화재 비상계단",
+  "meaning_en": "Outside stairs used to escape a fire.",
+  "examples": [
+   {
+    "en": "They sat on the <b>fire escape</b> and talked.",
+    "ko": "그들은 비상계단에 앉아 이야기했다."
+   }
+  ],
+  "note": "뉴욕 영화에 자주 나오는 철제 계단이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "laundry room",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세탁실",
+  "meaning_en": "A room with washing machines.",
+  "examples": [
+   {
+    "en": "The <b>laundry room</b> is in the basement.",
+    "ko": "세탁실은 지하에 있다."
+   }
+  ],
+  "note": "laundromat은 빨래방이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "parking garage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주차 건물",
+  "meaning_en": "A building with several floors for parking.",
+  "examples": [
+   {
+    "en": "I parked on level 3 of the <b>parking garage</b>.",
+    "ko": "주차 건물 3층에 차를 댔다."
+   }
+  ],
+  "note": "영국은 car park예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "building manager",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관리인, 관리소장",
+  "meaning_en": "The person who runs an apartment building.",
+  "examples": [
+   {
+    "en": "Call the <b>building manager</b> about the leak.",
+    "ko": "물 새는 건 관리인에게 전화해."
+   }
+  ],
+  "note": "super(superintendent)라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "maintenance request",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수리 요청",
+  "meaning_en": "A request to fix something in a building.",
+  "examples": [
+   {
+    "en": "I sent a <b>maintenance request</b> for the heater.",
+    "ko": "난방기 수리 요청을 넣었다."
+   }
+  ],
+  "note": "maintenance는 유지 보수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "noise complaint",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소음 민원",
+  "meaning_en": "A report that someone is too loud.",
+  "examples": [
+   {
+    "en": "The neighbors filed a <b>noise complaint</b>.",
+    "ko": "이웃들이 소음 민원을 넣었다."
+   }
+  ],
+  "note": "file a complaint가 '민원을 넣다'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "house rules",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집 규칙, 이용 규칙",
+  "meaning_en": "Rules for people living in or visiting a place.",
+  "examples": [
+   {
+    "en": "No shoes inside; <b>house rules</b>.",
+    "ko": "실내에선 신발 금지. 우리 집 규칙이야."
+   }
+  ],
+  "note": "숙소 안내문에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dog walker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반려견 산책 도우미",
+  "meaning_en": "A person paid to walk dogs.",
+  "examples": [
+   {
+    "en": "We hired a <b>dog walker</b> for weekdays.",
+    "ko": "평일엔 산책 도우미를 고용했다."
+   }
+  ],
+  "note": "walk a dog는 개를 산책시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "roommate agreement",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "룸메이트 생활 규칙 합의",
+  "meaning_en": "A written deal between roommates.",
+  "examples": [
+   {
+    "en": "Our <b>roommate agreement</b> covers dishes and guests.",
+    "ko": "우리 룸메이트 합의엔 설거지와 손님 규칙이 있다."
+   }
+  ],
+  "note": "agreement는 합의서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deadline extension",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "마감 연장",
+  "meaning_en": "Extra time to finish work.",
+  "examples": [
+   {
+    "en": "Can I ask for a <b>deadline extension</b>?",
+    "ko": "마감 연장을 요청해도 될까요?"
+   }
+  ],
+  "note": "extension은 연장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "graduation ceremony",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "졸업식",
+  "meaning_en": "An event where students receive diplomas.",
+  "examples": [
+   {
+    "en": "My parents flew in for my <b>graduation ceremony</b>.",
+    "ko": "부모님이 졸업식에 비행기 타고 오셨다."
+   }
+  ],
+  "note": "graduation만 써도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "customs declaration",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "세관 신고서",
+  "meaning_en": "A form listing items you bring into a country.",
+  "examples": [
+   {
+    "en": "Fill out the <b>customs declaration</b> on the plane.",
+    "ko": "기내에서 세관 신고서를 작성하세요."
+   }
+  ],
+  "note": "declare는 신고하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fender bender",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가벼운 접촉 사고",
+  "meaning_en": "A minor car accident.",
+  "examples": [
+   {
+    "en": "It was just a <b>fender bender</b>; no one was hurt.",
+    "ko": "가벼운 접촉 사고였어. 다친 사람은 없어."
+   }
+  ],
+  "note": "fender는 차 펜더예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "garbage disposal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음식물 분쇄기",
+  "meaning_en": "A machine in a sink that grinds food waste.",
+  "examples": [
+   {
+    "en": "Don't put bones in the <b>garbage disposal</b>.",
+    "ko": "음식물 분쇄기에 뼈 넣지 마."
+   }
+  ],
+  "note": "미국 주방에 흔해요."
+ }
+]

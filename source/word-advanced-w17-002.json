@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "self-awareness",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "자기 인식",
+  "meaning_en": "Understanding your own feelings and behavior.",
+  "examples": [
+   {
+    "en": "Good leaders have strong <b>self-awareness</b>.",
+    "ko": "좋은 리더는 자기 인식이 뛰어나다."
+   }
+  ],
+  "note": "aware는 알고 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "instant gratification",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "즉각적 만족",
+  "meaning_en": "Wanting pleasure right away.",
+  "examples": [
+   {
+    "en": "Social media feeds on <b>instant gratification</b>.",
+    "ko": "SNS는 즉각적 만족을 먹고 자란다."
+   }
+  ],
+  "note": "반대는 delayed gratification이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "decision fatigue",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "결정 피로",
+  "meaning_en": "Tiredness from making too many choices.",
+  "examples": [
+   {
+    "en": "By evening, <b>decision fatigue</b> sets in.",
+    "ko": "저녁이 되면 결정 피로가 몰려온다."
+   }
+  ],
+  "note": "fatigue는 피로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "analysis paralysis",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "분석 마비, 생각만 하다 결정을 못 함",
+  "meaning_en": "Overthinking so much you can't act.",
+  "examples": [
+   {
+    "en": "Too many options caused <b>analysis paralysis</b>.",
+    "ko": "선택지가 너무 많아 결정을 못 했다."
+   }
+  ],
+  "note": "paralysis는 마비예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fight-or-flight response",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "투쟁-도피 반응",
+  "meaning_en": "The body's automatic reaction to danger.",
+  "examples": [
+   {
+    "en": "Public speaking triggers my <b>fight-or-flight response</b>.",
+    "ko": "발표만 하면 몸이 위기 반응을 보인다."
+   }
+  ],
+  "note": "심리학 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coping mechanism",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "대처 방식",
+  "meaning_en": "A way of dealing with stress.",
+  "examples": [
+   {
+    "en": "Humor is his <b>coping mechanism</b>.",
+    "ko": "유머가 그의 대처 방식이다."
+   }
+  ],
+  "note": "cope는 대처하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "attention span",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집중력 지속 시간",
+  "meaning_en": "How long someone can focus.",
+  "examples": [
+   {
+    "en": "Kids have a short <b>attention span</b>.",
+    "ko": "아이들은 집중 시간이 짧다."
+   }
+  ],
+  "note": "span은 기간, 폭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "short-term memory",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "단기 기억",
+  "meaning_en": "Memory of recent things.",
+  "examples": [
+   {
+    "en": "My <b>short-term memory</b> is terrible.",
+    "ko": "내 단기 기억력은 형편없다."
+   }
+  ],
+  "note": "long-term memory는 장기 기억이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "muscle memory",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "근육 기억, 몸이 기억함",
+  "meaning_en": "A skill your body remembers without thinking.",
+  "examples": [
+   {
+    "en": "I type the password from <b>muscle memory</b>.",
+    "ko": "비밀번호는 손이 기억해서 친다."
+   }
+  ],
+  "note": "생각 없이 몸이 하는 동작이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "body clock",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "생체 시계",
+  "meaning_en": "The body's natural daily rhythm.",
+  "examples": [
+   {
+    "en": "Night shifts mess up your <b>body clock</b>.",
+    "ko": "야간 근무는 생체 시계를 망친다."
+   }
+  ],
+  "note": "biological clock은 출산 시기 의미도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quarter-life crisis",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "20대 중반의 방황",
+  "meaning_en": "Anxiety about direction in your mid-twenties.",
+  "examples": [
+   {
+    "en": "He quit his job in a <b>quarter-life crisis</b>.",
+    "ko": "그는 20대 방황 끝에 직장을 그만뒀다."
+   }
+  ],
+  "note": "midlife crisis를 비튼 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "empty nest syndrome",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "빈 둥지 증후군",
+  "meaning_en": "Sadness when grown children leave home.",
+  "examples": [
+   {
+    "en": "Mom has <b>empty nest syndrome</b>.",
+    "ko": "엄마가 빈 둥지 증후군을 겪고 있다."
+   }
+  ],
+  "note": "nest는 둥지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "separation anxiety",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "분리 불안",
+  "meaning_en": "Fear of being apart from someone.",
+  "examples": [
+   {
+    "en": "Our puppy has <b>separation anxiety</b>.",
+    "ko": "우리 강아지는 분리 불안이 있다."
+   }
+  ],
+  "note": "반려동물에도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social anxiety",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "사회 불안",
+  "meaning_en": "Fear of social situations.",
+  "examples": [
+   {
+    "en": "<b>Social anxiety</b> makes parties hard for her.",
+    "ko": "사회 불안 때문에 그녀는 파티가 힘들다."
+   }
+  ],
+  "note": "anxiety는 불안이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "attachment style",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "애착 유형",
+  "meaning_en": "How a person bonds in relationships.",
+  "examples": [
+   {
+    "en": "Your <b>attachment style</b> affects how you date.",
+    "ko": "애착 유형은 연애 방식에 영향을 준다."
+   }
+  ],
+  "note": "anxious, avoidant 등이 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emotional baggage",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "마음의 짐, 상처",
+  "meaning_en": "Unresolved feelings from the past.",
+  "examples": [
+   {
+    "en": "He carries a lot of <b>emotional baggage</b>.",
+    "ko": "그는 과거의 상처를 많이 안고 있다."
+   }
+  ],
+  "note": "baggage는 짐이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "toxic positivity",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "강요된 긍정",
+  "meaning_en": "Insisting on being positive no matter what.",
+  "examples": [
+   {
+    "en": "\"Just smile\" is <b>toxic positivity</b>.",
+    "ko": "\"그냥 웃어\"는 강요된 긍정이다."
+   }
+  ],
+  "note": "toxic은 해로운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "survivor's guilt",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "생존자 죄책감",
+  "meaning_en": "Guilt about surviving when others didn't.",
+  "examples": [
+   {
+    "en": "He felt <b>survivor's guilt</b> after the layoffs.",
+    "ko": "정리해고 후 그는 남은 자의 죄책감을 느꼈다."
+   }
+  ],
+  "note": "guilt는 죄책감이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "digital divide",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "디지털 격차",
+  "meaning_en": "The gap between people with and without technology.",
+  "examples": [
+   {
+    "en": "The pandemic widened the <b>digital divide</b>.",
+    "ko": "팬데믹이 디지털 격차를 넓혔다."
+   }
+  ],
+  "note": "divide는 격차, 분열이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "generation gap",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "세대 차이",
+  "meaning_en": "Differences between older and younger people.",
+  "examples": [
+   {
+    "en": "There's a big <b>generation gap</b> in our office.",
+    "ko": "우리 사무실은 세대 차이가 크다."
+   }
+  ],
+  "note": "gap은 틈이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "baby boomer",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "베이비붐 세대",
+  "meaning_en": "Someone born from 1946 to 1964.",
+  "examples": [
+   {
+    "en": "My parents are <b>baby boomers</b>.",
+    "ko": "부모님은 베이비붐 세대다."
+   }
+  ],
+  "note": "줄여서 boomer라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Gen Z",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "Z세대",
+  "meaning_en": "People born from the late 1990s to early 2010s.",
+  "examples": [
+   {
+    "en": "<b>Gen Z</b> grew up with smartphones.",
+    "ko": "Z세대는 스마트폰과 함께 자랐다."
+   }
+  ],
+  "note": "zee 또는 zed로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "millennial",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "밀레니얼 세대",
+  "meaning_en": "Someone born from the early 1980s to mid-1990s.",
+  "examples": [
+   {
+    "en": "<b>Millennials</b> are buying homes later.",
+    "ko": "밀레니얼은 집을 더 늦게 산다."
+   }
+  ],
+  "note": "Gen Y라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "housing crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주택난",
+  "meaning_en": "A severe shortage of affordable homes.",
+  "examples": [
+   {
+    "en": "The city's <b>housing crisis</b> is getting worse.",
+    "ko": "그 도시의 주택난이 심해지고 있다."
+   }
+  ],
+  "note": "crisis는 위기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rent control",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "임대료 상한제",
+  "meaning_en": "Laws limiting how much rent can rise.",
+  "examples": [
+   {
+    "en": "<b>Rent control</b> keeps prices stable.",
+    "ko": "임대료 상한제가 가격을 안정시킨다."
+   }
+  ],
+  "note": "control은 규제예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public housing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공공 주택",
+  "meaning_en": "Homes provided by the government.",
+  "examples": [
+   {
+    "en": "They applied for <b>public housing</b>.",
+    "ko": "그들은 공공 주택에 신청했다."
+   }
+  ],
+  "note": "council housing은 영국식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "homeless shelter",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "노숙인 쉼터",
+  "meaning_en": "A place where homeless people can stay.",
+  "examples": [
+   {
+    "en": "She volunteers at a <b>homeless shelter</b>.",
+    "ko": "그녀는 노숙인 쉼터에서 봉사한다."
+   }
+  ],
+  "note": "shelter는 쉼터예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "food bank",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "푸드뱅크",
+  "meaning_en": "A charity that gives food to people in need.",
+  "examples": [
+   {
+    "en": "We donated cans to the <b>food bank</b>.",
+    "ko": "푸드뱅크에 통조림을 기부했다."
+   }
+  ],
+  "note": "bank는 저장소 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social safety net",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사회 안전망",
+  "meaning_en": "Government programs that protect the poor.",
+  "examples": [
+   {
+    "en": "The crisis exposed holes in the <b>social safety net</b>.",
+    "ko": "위기로 사회 안전망의 구멍이 드러났다."
+   }
+  ],
+  "note": "safety net은 안전 그물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "retirement age",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정년, 은퇴 연령",
+  "meaning_en": "The age when people stop working.",
+  "examples": [
+   {
+    "en": "They raised the <b>retirement age</b> to 65.",
+    "ko": "정년을 65세로 올렸다."
+   }
+  ],
+  "note": "retire는 은퇴하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "assisted living",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "생활 보조 시설",
+  "meaning_en": "Housing where older people get daily help.",
+  "examples": [
+   {
+    "en": "Grandpa moved into <b>assisted living</b>.",
+    "ko": "할아버지는 생활 보조 시설로 옮기셨다."
+   }
+  ],
+  "note": "nursing home보다 자립도가 높아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "political correctness",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정치적 올바름",
+  "meaning_en": "Avoiding language that may offend groups.",
+  "examples": [
+   {
+    "en": "He complains about <b>political correctness</b>.",
+    "ko": "그는 정치적 올바름에 불만이 많다."
+   }
+  ],
+  "note": "PC로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "identity politics",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정체성 정치",
+  "meaning_en": "Politics based on group identity.",
+  "examples": [
+   {
+    "en": "The debate turned to <b>identity politics</b>.",
+    "ko": "논쟁이 정체성 정치로 흘렀다."
+   }
+  ],
+  "note": "identity는 정체성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "culture war",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "문화 전쟁",
+  "meaning_en": "A conflict over social values.",
+  "examples": [
+   {
+    "en": "Schools became a front in the <b>culture war</b>.",
+    "ko": "학교가 문화 전쟁의 전선이 됐다."
+   }
+  ],
+  "note": "front는 전선이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grassroots movement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "풀뿌리 운동",
+  "meaning_en": "A movement started by ordinary people.",
+  "examples": [
+   {
+    "en": "It began as a <b>grassroots movement</b>.",
+    "ko": "그건 풀뿌리 운동으로 시작됐다."
+   }
+  ],
+  "note": "grassroots는 일반 대중이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "civil disobedience",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시민 불복종",
+  "meaning_en": "Peacefully refusing to obey unjust laws.",
+  "examples": [
+   {
+    "en": "They practiced <b>civil disobedience</b>.",
+    "ko": "그들은 시민 불복종을 실천했다."
+   }
+  ],
+  "note": "disobey는 불복종하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hunger strike",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "단식 투쟁",
+  "meaning_en": "Refusing food as a protest.",
+  "examples": [
+   {
+    "en": "The prisoners went on a <b>hunger strike</b>.",
+    "ko": "수감자들이 단식 투쟁에 들어갔다."
+   }
+  ],
+  "note": "go on strike가 짝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "town hall meeting",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주민 공청회, 타운홀 미팅",
+  "meaning_en": "A public meeting where people ask leaders questions.",
+  "examples": [
+   {
+    "en": "The mayor held a <b>town hall meeting</b>.",
+    "ko": "시장이 주민 공청회를 열었다."
+   }
+  ],
+  "note": "회사의 전체 회의도 town hall이라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "term limit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "임기 제한",
+  "meaning_en": "A cap on how long someone can hold office.",
+  "examples": [
+   {
+    "en": "Presidents face a two-<b>term limit</b>.",
+    "ko": "대통령은 두 번 임기 제한이 있다."
+   }
+  ],
+  "note": "term은 임기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rule of law",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법치주의",
+  "meaning_en": "The principle that everyone obeys the law.",
+  "examples": [
+   {
+    "en": "Democracy depends on the <b>rule of law</b>.",
+    "ko": "민주주의는 법치에 달려 있다."
+   }
+  ],
+  "note": "rule은 지배예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "presumption of innocence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무죄 추정",
+  "meaning_en": "The idea that you're innocent until proven guilty.",
+  "examples": [
+   {
+    "en": "The <b>presumption of innocence</b> protects defendants.",
+    "ko": "무죄 추정 원칙이 피고인을 보호한다."
+   }
+  ],
+  "note": "presume은 추정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "death penalty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사형 제도",
+  "meaning_en": "Execution as a legal punishment.",
+  "examples": [
+   {
+    "en": "The country abolished the <b>death penalty</b>.",
+    "ko": "그 나라는 사형제를 폐지했다."
+   }
+  ],
+  "note": "capital punishment라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "life sentence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무기징역",
+  "meaning_en": "A prison sentence for life.",
+  "examples": [
+   {
+    "en": "He got a <b>life sentence</b>.",
+    "ko": "그는 무기징역을 선고받았다."
+   }
+  ],
+  "note": "sentence는 형벌, 선고예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "custody battle",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "양육권 다툼",
+  "meaning_en": "A legal fight over who raises a child.",
+  "examples": [
+   {
+    "en": "The divorce turned into a <b>custody battle</b>.",
+    "ko": "이혼이 양육권 다툼으로 번졌다."
+   }
+  ],
+  "note": "custody는 양육권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prenuptial agreement",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "혼전 계약서",
+  "meaning_en": "A contract signed before marriage about money.",
+  "examples": [
+   {
+    "en": "They signed a <b>prenuptial agreement</b>.",
+    "ko": "그들은 혼전 계약서에 서명했다."
+   }
+  ],
+  "note": "줄여서 prenup이라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "child support",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "양육비",
+  "meaning_en": "Money paid to help raise a child after divorce.",
+  "examples": [
+   {
+    "en": "He pays <b>child support</b> every month.",
+    "ko": "그는 매달 양육비를 낸다."
+   }
+  ],
+  "note": "support는 부양이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "algorithm bias",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "알고리즘 편향",
+  "meaning_en": "Unfair results built into a computer system.",
+  "examples": [
+   {
+    "en": "<b>Algorithm bias</b> affected loan approvals.",
+    "ko": "알고리즘 편향이 대출 승인에 영향을 줬다."
+   }
+  ],
+  "note": "algorithmic bias라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "facial recognition",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "안면 인식",
+  "meaning_en": "Technology that identifies faces.",
+  "examples": [
+   {
+    "en": "The airport uses <b>facial recognition</b>.",
+    "ko": "공항이 안면 인식을 쓴다."
+   }
+  ],
+  "note": "recognition은 인식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vaccine hesitancy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "백신 접종 망설임",
+  "meaning_en": "Reluctance to get vaccinated.",
+  "examples": [
+   {
+    "en": "<b>Vaccine hesitancy</b> slowed the rollout.",
+    "ko": "백신 기피가 접종 속도를 늦췄다."
+   }
+  ],
+  "note": "hesitant는 망설이는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "antibiotic resistance",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "항생제 내성",
+  "meaning_en": "When bacteria stop responding to antibiotics.",
+  "examples": [
+   {
+    "en": "Overuse leads to <b>antibiotic resistance</b>.",
+    "ko": "남용은 항생제 내성으로 이어진다."
+   }
+  ],
+  "note": "resistance는 저항이에요."
+ }
+]

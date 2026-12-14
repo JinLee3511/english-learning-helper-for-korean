@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "wedding planner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "웨딩 플래너",
+  "meaning_en": "A person who organizes weddings.",
+  "examples": [
+   {
+    "en": "Our <b>wedding planner</b> handled everything.",
+    "ko": "웨딩 플래너가 다 처리해 줬다."
+   }
+  ],
+  "note": "planner는 기획자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wedding venue",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "결혼식장",
+  "meaning_en": "The place where a wedding is held.",
+  "examples": [
+   {
+    "en": "We're still looking for a <b>wedding venue</b>.",
+    "ko": "아직 결혼식장을 찾고 있다."
+   }
+  ],
+  "note": "venue는 장소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "groomsman",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신랑 들러리",
+  "meaning_en": "A friend who stands with the groom.",
+  "examples": [
+   {
+    "en": "I'm a <b>groomsman</b> at my cousin's wedding.",
+    "ko": "사촌 결혼식에서 신랑 들러리를 선다."
+   }
+  ],
+  "note": "bridesmaid는 신부 들러리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wedding vows",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "혼인 서약",
+  "meaning_en": "Promises made during a wedding.",
+  "examples": [
+   {
+    "en": "They wrote their own <b>wedding vows</b>.",
+    "ko": "그들은 혼인 서약을 직접 썼다."
+   }
+  ],
+  "note": "vow는 맹세예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "honeymoon suite",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "신혼부부 객실",
+  "meaning_en": "A special hotel room for newlyweds.",
+  "examples": [
+   {
+    "en": "The hotel upgraded us to the <b>honeymoon suite</b>.",
+    "ko": "호텔이 신혼부부 객실로 업그레이드해 줬다."
+   }
+  ],
+  "note": "suite는 큰 객실이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "save-the-date card",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "결혼 날짜 미리 알림 카드",
+  "meaning_en": "A card telling guests to keep a date free.",
+  "examples": [
+   {
+    "en": "We got their <b>save-the-date card</b>.",
+    "ko": "그들의 결혼 날짜 알림 카드를 받았다."
+   }
+  ],
+  "note": "청첩장 전에 보내요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wedding registry",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "결혼 선물 목록",
+  "meaning_en": "A list of gifts a couple wants.",
+  "examples": [
+   {
+    "en": "I bought a toaster from their <b>wedding registry</b>.",
+    "ko": "결혼 선물 목록에서 토스터를 샀다."
+   }
+  ],
+  "note": "register는 등록하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gender reveal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "성별 공개 파티",
+  "meaning_en": "An event announcing a baby's sex.",
+  "examples": [
+   {
+    "en": "They threw a <b>gender reveal</b> party.",
+    "ko": "그들은 성별 공개 파티를 열었다."
+   }
+  ],
+  "note": "reveal은 공개하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "due date",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "출산 예정일, 마감일",
+  "meaning_en": "The expected birth date; a deadline.",
+  "examples": [
+   {
+    "en": "My <b>due date</b> is in March.",
+    "ko": "출산 예정일이 3월이다."
+   }
+  ],
+  "note": "과제 마감일에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "morning sickness",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "입덧",
+  "meaning_en": "Nausea in early pregnancy.",
+  "examples": [
+   {
+    "en": "Her <b>morning sickness</b> lasted all day.",
+    "ko": "그녀는 하루 종일 입덧을 했다."
+   }
+  ],
+  "note": "아침에만 오는 건 아니에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "baby bump",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "불러 온 배",
+  "meaning_en": "A pregnant woman's rounded belly.",
+  "examples": [
+   {
+    "en": "She's showing a little <b>baby bump</b>.",
+    "ko": "그녀의 배가 조금 불러 보인다."
+   }
+  ],
+  "note": "bump는 혹, 볼록한 부분이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "birth certificate",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "출생 증명서",
+  "meaning_en": "An official record of birth.",
+  "examples": [
+   {
+    "en": "You need a <b>birth certificate</b> for a passport.",
+    "ko": "여권 만들려면 출생 증명서가 필요하다."
+   }
+  ],
+  "note": "certificate는 증명서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first steps",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "첫걸음마",
+  "meaning_en": "A baby's first time walking.",
+  "examples": [
+   {
+    "en": "We filmed his <b>first steps</b>.",
+    "ko": "아기의 첫걸음마를 찍었다."
+   }
+  ],
+  "note": "비유로 시작 단계도 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "potty training",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배변 훈련",
+  "meaning_en": "Teaching a child to use the toilet.",
+  "examples": [
+   {
+    "en": "<b>Potty training</b> is going slowly.",
+    "ko": "배변 훈련이 더디다."
+   }
+  ],
+  "note": "potty는 아기 변기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "growth spurt",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "급성장기",
+  "meaning_en": "A short period of fast growth.",
+  "examples": [
+   {
+    "en": "He had a <b>growth spurt</b> this summer.",
+    "ko": "그는 이번 여름에 키가 훌쩍 컸다."
+   }
+  ],
+  "note": "spurt는 분출이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "terrible twos",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미운 두 살",
+  "meaning_en": "The difficult stage around age two.",
+  "examples": [
+   {
+    "en": "We're in the <b>terrible twos</b> now.",
+    "ko": "지금 미운 두 살 시기야."
+   }
+  ],
+  "note": "한국의 '미운 일곱 살'과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screen time limit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화면 사용 시간 제한",
+  "meaning_en": "A rule on how long kids use devices.",
+  "examples": [
+   {
+    "en": "We set a <b>screen time limit</b> of one hour.",
+    "ko": "화면 사용 시간을 한 시간으로 제한했다."
+   }
+  ],
+  "note": "screen time은 기기 사용 시간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parent-teacher conference",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학부모 상담",
+  "meaning_en": "A meeting between parents and a teacher.",
+  "examples": [
+   {
+    "en": "The <b>parent-teacher conference</b> is Thursday.",
+    "ko": "학부모 상담은 목요일이다."
+   }
+  ],
+  "note": "conference는 면담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "PTA meeting",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학부모회 모임",
+  "meaning_en": "A meeting of the parent-teacher association.",
+  "examples": [
+   {
+    "en": "Mom ran the <b>PTA meeting</b>.",
+    "ko": "엄마가 학부모회 모임을 진행했다."
+   }
+  ],
+  "note": "PTA는 학부모-교사 연합이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "school run",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "등하교 픽업",
+  "meaning_en": "Driving children to and from school.",
+  "examples": [
+   {
+    "en": "I do the <b>school run</b> every morning.",
+    "ko": "매일 아침 아이들 등교를 시킨다."
+   }
+  ],
+  "note": "영국식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "homeschooling",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "홈스쿨링",
+  "meaning_en": "Teaching children at home instead of school.",
+  "examples": [
+   {
+    "en": "They chose <b>homeschooling</b> for their kids.",
+    "ko": "그들은 아이들을 홈스쿨링하기로 했다."
+   }
+  ],
+  "note": "homeschool은 동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "only child",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "외동",
+  "meaning_en": "A child with no brothers or sisters.",
+  "examples": [
+   {
+    "en": "As an <b>only child</b>, I got all the attention.",
+    "ko": "외동이라 관심을 독차지했다."
+   }
+  ],
+  "note": "only는 유일한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "middle child",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "둘째, 중간 자식",
+  "meaning_en": "A child between the oldest and youngest.",
+  "examples": [
+   {
+    "en": "<b>Middle children</b> often feel ignored.",
+    "ko": "중간 자식은 소외감을 느끼기 쉽다."
+   }
+  ],
+  "note": "middle child syndrome이란 말도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "firstborn",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "첫째, 맏이",
+  "meaning_en": "The oldest child in a family.",
+  "examples": [
+   {
+    "en": "Their <b>firstborn</b> just started college.",
+    "ko": "그들의 첫째가 막 대학에 들어갔다."
+   }
+  ],
+  "note": "형용사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "twin sister",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "쌍둥이 자매",
+  "meaning_en": "A sister born at the same time as you.",
+  "examples": [
+   {
+    "en": "Everyone confuses me with my <b>twin sister</b>.",
+    "ko": "다들 나를 쌍둥이 동생과 헷갈린다."
+   }
+  ],
+  "note": "identical twin은 일란성이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "half brother",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "이복(이부) 형제",
+  "meaning_en": "A brother who shares one parent with you.",
+  "examples": [
+   {
+    "en": "I met my <b>half brother</b> for the first time.",
+    "ko": "이복형제를 처음 만났다."
+   }
+  ],
+  "note": "step-brother는 의붓형제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extended family",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "친척, 대가족",
+  "meaning_en": "Relatives beyond parents and children.",
+  "examples": [
+   {
+    "en": "My <b>extended family</b> gathers at New Year.",
+    "ko": "설날엔 친척들이 모인다."
+   }
+  ],
+  "note": "nuclear family는 핵가족이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family reunion",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "가족 모임, 친척 모임",
+  "meaning_en": "A gathering of relatives.",
+  "examples": [
+   {
+    "en": "We have a <b>family reunion</b> every summer.",
+    "ko": "매년 여름 친척 모임을 한다."
+   }
+  ],
+  "note": "reunion은 재회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family tree",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "가계도, 족보",
+  "meaning_en": "A chart of a family's ancestors.",
+  "examples": [
+   {
+    "en": "I traced our <b>family tree</b> back 200 years.",
+    "ko": "우리 가계도를 200년 전까지 추적했다."
+   }
+  ],
+  "note": "trace는 거슬러 찾다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family heirloom",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "가보",
+  "meaning_en": "A valuable item passed down in a family.",
+  "examples": [
+   {
+    "en": "This ring is a <b>family heirloom</b>.",
+    "ko": "이 반지는 집안의 가보다."
+   }
+  ],
+  "note": "heir는 상속인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family business",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "가업",
+  "meaning_en": "A business owned and run by a family.",
+  "examples": [
+   {
+    "en": "He joined the <b>family business</b> after college.",
+    "ko": "그는 대학 졸업 후 가업에 합류했다."
+   }
+  ],
+  "note": "take over the family business는 가업을 잇다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "joint account",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "공동 계좌",
+  "meaning_en": "A bank account shared by two people.",
+  "examples": [
+   {
+    "en": "We opened a <b>joint account</b> after the wedding.",
+    "ko": "결혼 후 공동 계좌를 열었다."
+   }
+  ],
+  "note": "joint는 공동의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "account number",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "계좌 번호",
+  "meaning_en": "The number that identifies a bank account.",
+  "examples": [
+   {
+    "en": "Double-check the <b>account number</b>.",
+    "ko": "계좌 번호를 다시 확인해."
+   }
+  ],
+  "note": "bank account number라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "PIN number",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "비밀번호(PIN)",
+  "meaning_en": "A secret code for a card.",
+  "examples": [
+   {
+    "en": "Never share your <b>PIN number</b>.",
+    "ko": "비밀번호는 절대 알려 주지 마."
+   }
+  ],
+  "note": "PIN에 이미 number가 들어 있지만 흔히 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "credit card bill",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "카드 대금 청구서",
+  "meaning_en": "The monthly bill for credit card spending.",
+  "examples": [
+   {
+    "en": "My <b>credit card bill</b> scared me.",
+    "ko": "카드 대금을 보고 깜짝 놀랐다."
+   }
+  ],
+  "note": "statement라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "minimum payment",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "최소 결제액",
+  "meaning_en": "The smallest amount you must pay on a card.",
+  "examples": [
+   {
+    "en": "Only paying the <b>minimum payment</b> is a trap.",
+    "ko": "최소 결제만 하는 건 함정이다."
+   }
+  ],
+  "note": "이자가 쌓여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reward points",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "적립 포인트",
+  "meaning_en": "Points earned when you spend.",
+  "examples": [
+   {
+    "en": "I paid for the flight with <b>reward points</b>.",
+    "ko": "적립 포인트로 항공권을 샀다."
+   }
+  ],
+  "note": "reward는 보상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interest-free",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "무이자의",
+  "meaning_en": "With no interest charged.",
+  "examples": [
+   {
+    "en": "It's an <b>interest-free</b> loan from my parents.",
+    "ko": "부모님께 무이자로 빌린 돈이다."
+   }
+  ],
+  "note": "-free는 ~없는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "installment plan",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "할부",
+  "meaning_en": "Paying for something in parts over time.",
+  "examples": [
+   {
+    "en": "I bought the laptop on an <b>installment plan</b>.",
+    "ko": "노트북을 할부로 샀다."
+   }
+  ],
+  "note": "installment는 할부금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buy now pay later",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "후불 결제",
+  "meaning_en": "A service to pay for purchases later in parts.",
+  "examples": [
+   {
+    "en": "<b>Buy now pay later</b> makes overspending easy.",
+    "ko": "후불 결제는 과소비를 쉽게 만든다."
+   }
+  ],
+  "note": "BNPL로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "payday loan",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "초단기 고금리 대출",
+  "meaning_en": "A short, high-interest loan until payday.",
+  "examples": [
+   {
+    "en": "Avoid <b>payday loans</b> at all costs.",
+    "ko": "고금리 단기 대출은 무슨 일이 있어도 피해."
+   }
+  ],
+  "note": "payday는 월급날이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "credit report",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "신용 보고서",
+  "meaning_en": "A record of how you've handled debt.",
+  "examples": [
+   {
+    "en": "Check your <b>credit report</b> once a year.",
+    "ko": "1년에 한 번 신용 보고서를 확인해."
+   }
+  ],
+  "note": "credit score는 신용 점수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "safe deposit box",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "대여 금고",
+  "meaning_en": "A locked box rented at a bank.",
+  "examples": [
+   {
+    "en": "The documents are in a <b>safe deposit box</b>.",
+    "ko": "서류는 은행 대여 금고에 있다."
+   }
+  ],
+  "note": "safety deposit box라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bargain bin",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "떨이 상품 바구니",
+  "meaning_en": "A box of cheap, discounted items.",
+  "examples": [
+   {
+    "en": "I found this DVD in the <b>bargain bin</b>.",
+    "ko": "이 DVD는 떨이 바구니에서 찾았다."
+   }
+  ],
+  "note": "bargain은 싼 물건이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Black Friday",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "블랙 프라이데이",
+  "meaning_en": "The big sale day after Thanksgiving.",
+  "examples": [
+   {
+    "en": "I bought my TV on <b>Black Friday</b>.",
+    "ko": "블랙 프라이데이에 TV를 샀다."
+   }
+  ],
+  "note": "미국 최대 쇼핑일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buyer's remorse",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "구매 후회",
+  "meaning_en": "Regret after buying something.",
+  "examples": [
+   {
+    "en": "I had <b>buyer's remorse</b> after that jacket.",
+    "ko": "그 재킷 사고 후회했다."
+   }
+  ],
+  "note": "remorse는 후회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "retail therapy",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "쇼핑으로 기분 풀기",
+  "meaning_en": "Shopping to feel better.",
+  "examples": [
+   {
+    "en": "Bad day? Time for some <b>retail therapy</b>.",
+    "ko": "힘든 하루였어? 쇼핑으로 풀 시간이야."
+   }
+  ],
+  "note": "therapy는 치료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brand name",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "유명 상표, 브랜드",
+  "meaning_en": "A well-known product name.",
+  "examples": [
+   {
+    "en": "You pay extra for the <b>brand name</b>.",
+    "ko": "상표값을 더 내는 거야."
+   }
+  ],
+  "note": "name brand라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "limited edition",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "한정판",
+  "meaning_en": "A product made in small numbers.",
+  "examples": [
+   {
+    "en": "These sneakers are a <b>limited edition</b>.",
+    "ko": "이 운동화는 한정판이다."
+   }
+  ],
+  "note": "limited는 제한된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "free shipping",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "무료 배송",
+  "meaning_en": "Delivery at no cost.",
+  "examples": [
+   {
+    "en": "Orders over $50 get <b>free shipping</b>.",
+    "ko": "50달러 이상 주문하면 무료 배송이다."
+   }
+  ],
+  "note": "shipping은 배송이에요."
+ }
+]

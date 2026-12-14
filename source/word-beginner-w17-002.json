@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "bus stop",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "버스 정류장",
+  "meaning_en": "A place where buses stop for passengers.",
+  "examples": [
+   {
+    "en": "I'll wait at the <b>bus stop</b>.",
+    "ko": "버스 정류장에서 기다릴게."
+   }
+  ],
+  "note": "stop만 써도 문맥상 통해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "traffic light",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신호등",
+  "meaning_en": "Lights that control traffic.",
+  "examples": [
+   {
+    "en": "Turn left at the next <b>traffic light</b>.",
+    "ko": "다음 신호등에서 좌회전해."
+   }
+  ],
+  "note": "stoplight라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "driver's license",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "운전면허증",
+  "meaning_en": "A card that lets you drive.",
+  "examples": [
+   {
+    "en": "Can I see your <b>driver's license</b>?",
+    "ko": "운전면허증 좀 보여 주시겠어요?"
+   }
+  ],
+  "note": "영국은 driving licence예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "one-way ticket",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "편도 티켓",
+  "meaning_en": "A ticket for going but not returning.",
+  "examples": [
+   {
+    "en": "I bought a <b>one-way ticket</b> to Paris.",
+    "ko": "파리행 편도 티켓을 샀다."
+   }
+  ],
+  "note": "왕복은 round-trip ticket이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "transit card",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "교통카드",
+  "meaning_en": "A card for paying bus and subway fares.",
+  "examples": [
+   {
+    "en": "Tap your <b>transit card</b> here.",
+    "ko": "여기에 교통카드를 찍으세요."
+   }
+  ],
+  "note": "tap은 가볍게 대다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "side mirror",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사이드 미러",
+  "meaning_en": "The mirror on the side of a car.",
+  "examples": [
+   {
+    "en": "Check your <b>side mirror</b> before you turn.",
+    "ko": "돌기 전에 사이드 미러를 확인해."
+   }
+  ],
+  "note": "wing mirror라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "windshield wiper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "와이퍼",
+  "meaning_en": "A blade that wipes rain off a car window.",
+  "examples": [
+   {
+    "en": "The <b>windshield wipers</b> squeak.",
+    "ko": "와이퍼에서 끽끽 소리가 난다."
+   }
+  ],
+  "note": "영국은 windscreen wiper예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "glove compartment",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조수석 앞 수납함, 글로브 박스",
+  "meaning_en": "A small storage space in a car dashboard.",
+  "examples": [
+   {
+    "en": "The map is in the <b>glove compartment</b>.",
+    "ko": "지도는 조수석 수납함에 있다."
+   }
+  ],
+  "note": "glove box라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "scooter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스쿠터, 킥보드",
+  "meaning_en": "A small two-wheeled vehicle.",
+  "examples": [
+   {
+    "en": "He rides a <b>scooter</b> to school.",
+    "ko": "그는 킥보드를 타고 학교에 간다."
+   }
+  ],
+  "note": "전동 킥보드는 e-scooter예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tunnel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "터널",
+  "meaning_en": "A passage under the ground or through a mountain.",
+  "examples": [
+   {
+    "en": "The phone lost signal in the <b>tunnel</b>.",
+    "ko": "터널에서 휴대폰 신호가 끊겼다."
+   }
+  ],
+  "note": "강세는 첫 음절이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "guidebook",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여행 안내서",
+  "meaning_en": "A book with information for tourists.",
+  "examples": [
+   {
+    "en": "The <b>guidebook</b> recommends this café.",
+    "ko": "여행 안내서가 이 카페를 추천한다."
+   }
+  ],
+  "note": "guide는 안내예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tent",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "텐트",
+  "meaning_en": "A cloth shelter for camping.",
+  "examples": [
+   {
+    "en": "We put up the <b>tent</b> before dark.",
+    "ko": "어두워지기 전에 텐트를 쳤다."
+   }
+  ],
+  "note": "put up a tent가 '텐트를 치다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rainbow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무지개",
+  "meaning_en": "An arc of colors in the sky after rain.",
+  "examples": [
+   {
+    "en": "Look, there's a <b>rainbow</b>!",
+    "ko": "봐, 무지개야!"
+   }
+  ],
+  "note": "rain + bow(활)예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sunrise",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "일출, 해돋이",
+  "meaning_en": "The time when the sun comes up.",
+  "examples": [
+   {
+    "en": "We climbed the hill to see the <b>sunrise</b>.",
+    "ko": "해돋이를 보려고 언덕에 올랐다."
+   }
+  ],
+  "note": "반대는 sunset이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "seashell",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "조개껍데기",
+  "meaning_en": "The shell of a sea animal.",
+  "examples": [
+   {
+    "en": "The kids collected <b>seashells</b> on the beach.",
+    "ko": "아이들이 해변에서 조개껍데기를 모았다."
+   }
+  ],
+  "note": "shell만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sand castle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모래성",
+  "meaning_en": "A castle made of sand.",
+  "examples": [
+   {
+    "en": "The wave knocked down our <b>sand castle</b>.",
+    "ko": "파도가 우리 모래성을 무너뜨렸다."
+   }
+  ],
+  "note": "sandcastle로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "snorkel",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "스노클",
+  "meaning_en": "A tube for breathing underwater.",
+  "examples": [
+   {
+    "en": "Don't forget your <b>snorkel</b> and mask.",
+    "ko": "스노클이랑 마스크 잊지 마."
+   }
+  ],
+  "note": "동사로 snorkel(스노클링하다)도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "diving board",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다이빙대",
+  "meaning_en": "A board for jumping into a pool.",
+  "examples": [
+   {
+    "en": "He jumped off the <b>diving board</b>.",
+    "ko": "그는 다이빙대에서 뛰어내렸다."
+   }
+  ],
+  "note": "dive는 뛰어들다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "playground",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "놀이터",
+  "meaning_en": "An outdoor area where children play.",
+  "examples": [
+   {
+    "en": "Let's go to the <b>playground</b>.",
+    "ko": "놀이터 가자."
+   }
+  ],
+  "note": "운동장 의미도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "homework",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "숙제",
+  "meaning_en": "School work you do at home.",
+  "examples": [
+   {
+    "en": "Did you finish your <b>homework</b>?",
+    "ko": "숙제 다 했어?"
+   }
+  ],
+  "note": "셀 수 없는 명사라 homeworks는 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "eraser",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "지우개",
+  "meaning_en": "A tool for removing pencil marks.",
+  "examples": [
+   {
+    "en": "Can I borrow your <b>eraser</b>?",
+    "ko": "지우개 좀 빌려도 돼?"
+   }
+  ],
+  "note": "영국은 rubber예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ruler",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "자",
+  "meaning_en": "A strip for measuring and drawing lines.",
+  "examples": [
+   {
+    "en": "Draw a line with a <b>ruler</b>.",
+    "ko": "자로 선을 그어."
+   }
+  ],
+  "note": "통치자라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "calculator",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "계산기",
+  "meaning_en": "A device that does math.",
+  "examples": [
+   {
+    "en": "You can use a <b>calculator</b> on the test.",
+    "ko": "시험에 계산기를 써도 된다."
+   }
+  ],
+  "note": "calculate는 계산하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "textbook",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "교과서",
+  "meaning_en": "A book used for studying a subject.",
+  "examples": [
+   {
+    "en": "Open your <b>textbook</b> to page 40.",
+    "ko": "교과서 40쪽을 펴세요."
+   }
+  ],
+  "note": "text + book이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "elevator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "엘리베이터",
+  "meaning_en": "A machine that carries people between floors.",
+  "examples": [
+   {
+    "en": "The <b>elevator</b> is out of order.",
+    "ko": "엘리베이터가 고장 났다."
+   }
+  ],
+  "note": "영국은 lift예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slide",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미끄럼틀",
+  "meaning_en": "A playground structure you slide down.",
+  "examples": [
+   {
+    "en": "The little boy went down the <b>slide</b>.",
+    "ko": "꼬마가 미끄럼틀을 내려왔다."
+   }
+  ],
+  "note": "발표 슬라이드 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "water heater",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "온수기",
+  "meaning_en": "A machine that heats water for a home.",
+  "examples": [
+   {
+    "en": "The <b>water heater</b> broke, so no hot showers.",
+    "ko": "온수기가 고장 나서 뜨거운 물로 못 씻는다."
+   }
+  ],
+  "note": "boiler라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "step stool",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발판",
+  "meaning_en": "A small stool for reaching high places.",
+  "examples": [
+   {
+    "en": "Use the <b>step stool</b> to reach the top shelf.",
+    "ko": "맨 위 선반은 발판을 딛고 꺼내."
+   }
+  ],
+  "note": "stool은 등받이 없는 의자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "file folder",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "서류철, 파일 폴더",
+  "meaning_en": "A folded cover for keeping papers.",
+  "examples": [
+   {
+    "en": "Put the receipts in this <b>file folder</b>.",
+    "ko": "영수증을 이 파일 폴더에 넣어."
+   }
+  ],
+  "note": "컴퓨터 폴더도 folder예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "postage stamp",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우표",
+  "meaning_en": "A small sticker you pay for to send mail.",
+  "examples": [
+   {
+    "en": "You need a <b>postage stamp</b> for this letter.",
+    "ko": "이 편지엔 우표가 필요하다."
+   }
+  ],
+  "note": "stamp만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chest of drawers",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "서랍장",
+  "meaning_en": "Furniture with several drawers.",
+  "examples": [
+   {
+    "en": "My socks are in the <b>chest of drawers</b>.",
+    "ko": "양말은 서랍장에 있다."
+   }
+  ],
+  "note": "미국은 dresser라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peephole",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현관문 구멍, 도어 뷰어",
+  "meaning_en": "A small hole in a door to see outside.",
+  "examples": [
+   {
+    "en": "Look through the <b>peephole</b> before opening.",
+    "ko": "열기 전에 문 구멍으로 확인해."
+   }
+  ],
+  "note": "peep은 엿보다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "toothbrush holder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "칫솔꽂이",
+  "meaning_en": "A cup or rack for toothbrushes.",
+  "examples": [
+   {
+    "en": "The <b>toothbrush holder</b> needs cleaning.",
+    "ko": "칫솔꽂이를 닦아야 한다."
+   }
+  ],
+  "note": "holder는 꽂이, 받침이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bobby pin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "실핀",
+  "meaning_en": "A small metal hairpin.",
+  "examples": [
+   {
+    "en": "She held her bangs back with a <b>bobby pin</b>.",
+    "ko": "그녀는 실핀으로 앞머리를 고정했다."
+   }
+  ],
+  "note": "영국은 hair grip이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cough syrup",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "기침 시럽",
+  "meaning_en": "Liquid medicine for coughs.",
+  "examples": [
+   {
+    "en": "Take a spoonful of <b>cough syrup</b>.",
+    "ko": "기침 시럽 한 숟가락 먹어."
+   }
+  ],
+  "note": "syrup은 시럽이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pot holder",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "냄비 장갑, 냄비 받침",
+  "meaning_en": "A thick cloth for holding hot pots.",
+  "examples": [
+   {
+    "en": "Use a <b>pot holder</b>; it's hot!",
+    "ko": "냄비 장갑 써, 뜨거워!"
+   }
+  ],
+  "note": "oven mitt은 장갑 모양이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slow cooker",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "슬로 쿠커",
+  "meaning_en": "A pot that cooks food slowly for hours.",
+  "examples": [
+   {
+    "en": "I left the stew in the <b>slow cooker</b>.",
+    "ko": "스튜를 슬로 쿠커에 넣어 두었다."
+   }
+  ],
+  "note": "Crock-Pot이라는 상표명도 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pressure cooker",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "압력솥",
+  "meaning_en": "A sealed pot that cooks fast with steam.",
+  "examples": [
+   {
+    "en": "The rice is done in the <b>pressure cooker</b>.",
+    "ko": "압력솥에서 밥이 다 됐다."
+   }
+  ],
+  "note": "비유로 압박감 큰 상황도 뜻해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "air fryer",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "에어프라이어",
+  "meaning_en": "A machine that fries food with hot air.",
+  "examples": [
+   {
+    "en": "I made fries in the <b>air fryer</b>.",
+    "ko": "에어프라이어로 감자튀김을 만들었다."
+   }
+  ],
+  "note": "한국어와 거의 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ice tray",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "얼음틀",
+  "meaning_en": "A tray for making ice cubes.",
+  "examples": [
+   {
+    "en": "Fill the <b>ice tray</b> with water.",
+    "ko": "얼음틀에 물을 채워."
+   }
+  ],
+  "note": "ice cube tray라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spice rack",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "양념통 선반",
+  "meaning_en": "A shelf for spice jars.",
+  "examples": [
+   {
+    "en": "The salt is on the <b>spice rack</b>.",
+    "ko": "소금은 양념통 선반에 있다."
+   }
+  ],
+  "note": "spice는 향신료예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shopping basket",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "장바구니",
+  "meaning_en": "A basket you carry in a store.",
+  "examples": [
+   {
+    "en": "Grab a <b>shopping basket</b> at the door.",
+    "ko": "입구에서 장바구니 하나 챙겨."
+   }
+  ],
+  "note": "cart는 바퀴 달린 카트예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "checkout counter",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "계산대",
+  "meaning_en": "The place in a store where you pay.",
+  "examples": [
+   {
+    "en": "Pay at the <b>checkout counter</b>.",
+    "ko": "계산대에서 계산하세요."
+   }
+  ],
+  "note": "checkout만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "changing room",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "탈의실",
+  "meaning_en": "A room for trying on or changing clothes.",
+  "examples": [
+   {
+    "en": "The <b>changing room</b> is in the back.",
+    "ko": "탈의실은 뒤쪽에 있다."
+   }
+  ],
+  "note": "fitting room이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "trash can",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쓰레기통",
+  "meaning_en": "A container for garbage.",
+  "examples": [
+   {
+    "en": "Throw it in the <b>trash can</b>.",
+    "ko": "쓰레기통에 버려."
+   }
+  ],
+  "note": "영국은 bin이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stretching",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "스트레칭",
+  "meaning_en": "Pulling your muscles long to warm up.",
+  "examples": [
+   {
+    "en": "Do some <b>stretching</b> before you run.",
+    "ko": "달리기 전에 스트레칭 좀 해."
+   }
+  ],
+  "note": "stretch는 늘이다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sore muscles",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "근육통",
+  "meaning_en": "Muscles that hurt after exercise.",
+  "examples": [
+   {
+    "en": "I have <b>sore muscles</b> from yesterday's workout.",
+    "ko": "어제 운동 때문에 근육통이 있다."
+   }
+  ],
+  "note": "sore는 아픈, 쑤시는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fuse box",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "두꺼비집, 퓨즈 박스",
+  "meaning_en": "A box that controls a building's electricity.",
+  "examples": [
+   {
+    "en": "The power is out; check the <b>fuse box</b>.",
+    "ko": "정전이야, 두꺼비집 확인해 봐."
+   }
+  ],
+  "note": "요즘은 breaker box라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "blackout curtains",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "암막 커튼",
+  "meaning_en": "Thick curtains that block light.",
+  "examples": [
+   {
+    "en": "I can't sleep without <b>blackout curtains</b>.",
+    "ko": "암막 커튼 없으면 못 자."
+   }
+  ],
+  "note": "blackout은 정전이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pill organizer",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "요일별 약통",
+  "meaning_en": "A box with sections for daily pills.",
+  "examples": [
+   {
+    "en": "Grandma uses a <b>pill organizer</b>.",
+    "ko": "할머니는 요일별 약통을 쓰신다."
+   }
+  ],
+  "note": "pill box라고도 해요."
+ }
+]

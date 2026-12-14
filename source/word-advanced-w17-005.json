@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "radiation therapy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "방사선 치료",
+  "meaning_en": "Treating cancer with high-energy rays.",
+  "examples": [
+   {
+    "en": "She finished her <b>radiation therapy</b>.",
+    "ko": "그녀는 방사선 치료를 마쳤다."
+   }
+  ],
+  "note": "radiation은 방사선이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "organ transplant",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "장기 이식",
+  "meaning_en": "Moving an organ from one person to another.",
+  "examples": [
+   {
+    "en": "He's waiting for an <b>organ transplant</b>.",
+    "ko": "그는 장기 이식을 기다리고 있다."
+   }
+  ],
+  "note": "transplant는 이식하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bone marrow",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "골수",
+  "meaning_en": "Soft tissue inside bones that makes blood.",
+  "examples": [
+   {
+    "en": "She donated <b>bone marrow</b> to a stranger.",
+    "ko": "그녀는 모르는 사람에게 골수를 기증했다."
+   }
+  ],
+  "note": "marrow는 골수, 핵심이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cardiac arrest",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "심정지",
+  "meaning_en": "When the heart suddenly stops.",
+  "examples": [
+   {
+    "en": "He went into <b>cardiac arrest</b> on the field.",
+    "ko": "그는 경기장에서 심정지가 왔다."
+   }
+  ],
+  "note": "cardiac은 심장의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quarantine period",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "격리 기간",
+  "meaning_en": "Time spent isolated to stop disease spread.",
+  "examples": [
+   {
+    "en": "The <b>quarantine period</b> was fourteen days.",
+    "ko": "격리 기간은 14일이었다."
+   }
+  ],
+  "note": "quarantine은 격리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "isolation ward",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "격리 병동",
+  "meaning_en": "A hospital area for infectious patients.",
+  "examples": [
+   {
+    "en": "She was moved to the <b>isolation ward</b>.",
+    "ko": "그녀는 격리 병동으로 옮겨졌다."
+   }
+  ],
+  "note": "ward는 병동이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "specialist referral",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "전문의 의뢰서",
+  "meaning_en": "A doctor sending you to a specialist.",
+  "examples": [
+   {
+    "en": "You need a <b>specialist referral</b> first.",
+    "ko": "먼저 전문의 의뢰가 필요해요."
+   }
+  ],
+  "note": "refer는 보내다, 의뢰하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scrub nurse",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "수술 간호사",
+  "meaning_en": "A nurse who assists in surgery.",
+  "examples": [
+   {
+    "en": "The <b>scrub nurse</b> handed over the tools.",
+    "ko": "수술 간호사가 기구를 건넸다."
+   }
+  ],
+  "note": "scrubs는 수술복이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mortality rate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사망률",
+  "meaning_en": "The rate of deaths in a group.",
+  "examples": [
+   {
+    "en": "The disease has a low <b>mortality rate</b>.",
+    "ko": "그 질병은 사망률이 낮다."
+   }
+  ],
+  "note": "mortal은 죽을 운명의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "infant mortality",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "영아 사망률",
+  "meaning_en": "Deaths of babies under one year old.",
+  "examples": [
+   {
+    "en": "<b>Infant mortality</b> has dropped sharply.",
+    "ko": "영아 사망률이 크게 줄었다."
+   }
+  ],
+  "note": "infant는 영아예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public health crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공중 보건 위기",
+  "meaning_en": "A health threat affecting a whole population.",
+  "examples": [
+   {
+    "en": "Obesity is a <b>public health crisis</b>.",
+    "ko": "비만은 공중 보건 위기다."
+   }
+  ],
+  "note": "public health는 공중 보건이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opioid crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "마약성 진통제 위기",
+  "meaning_en": "Widespread addiction to opioid painkillers.",
+  "examples": [
+   {
+    "en": "The <b>opioid crisis</b> hit small towns hard.",
+    "ko": "오피오이드 사태가 소도시를 강타했다."
+   }
+  ],
+  "note": "opioid는 마약성 진통제예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "addiction treatment",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "중독 치료",
+  "meaning_en": "Medical help for overcoming addiction.",
+  "examples": [
+   {
+    "en": "<b>Addiction treatment</b> should be affordable.",
+    "ko": "중독 치료는 비용 부담이 적어야 한다."
+   }
+  ],
+  "note": "addiction은 중독이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "withdrawal symptoms",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "금단 증상",
+  "meaning_en": "Physical effects of stopping a drug.",
+  "examples": [
+   {
+    "en": "Quitting caffeine gave me <b>withdrawal symptoms</b>.",
+    "ko": "카페인을 끊었더니 금단 증상이 왔다."
+   }
+  ],
+  "note": "withdraw는 끊다, 물러나다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "harm reduction",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "위해 감소 정책",
+  "meaning_en": "Reducing the damage of risky behavior.",
+  "examples": [
+   {
+    "en": "Needle exchanges are a <b>harm reduction</b> strategy.",
+    "ko": "주사기 교환은 위해 감소 전략이다."
+   }
+  ],
+  "note": "reduction은 감소예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "talk therapy",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "대화 치료, 상담 치료",
+  "meaning_en": "Treatment by talking with a therapist.",
+  "examples": [
+   {
+    "en": "<b>Talk therapy</b> helped more than pills.",
+    "ko": "상담 치료가 약보다 도움이 됐다."
+   }
+  ],
+  "note": "psychotherapy라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "antidepressant",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "항우울제",
+  "meaning_en": "A medicine that treats depression.",
+  "examples": [
+   {
+    "en": "She takes an <b>antidepressant</b>.",
+    "ko": "그녀는 항우울제를 먹는다."
+   }
+  ],
+  "note": "anti-는 반대, 대항이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nervous breakdown",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "신경 쇠약",
+  "meaning_en": "A sudden mental collapse from stress.",
+  "examples": [
+   {
+    "en": "He nearly had a <b>nervous breakdown</b>.",
+    "ko": "그는 신경 쇠약 직전까지 갔다."
+   }
+  ],
+  "note": "breakdown은 붕괴예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "eating disorder",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "섭식 장애",
+  "meaning_en": "An illness involving unhealthy eating.",
+  "examples": [
+   {
+    "en": "She recovered from an <b>eating disorder</b>.",
+    "ko": "그녀는 섭식 장애에서 회복했다."
+   }
+  ],
+  "note": "disorder는 장애예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "body image",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "신체 이미지, 외모 인식",
+  "meaning_en": "How you feel about your appearance.",
+  "examples": [
+   {
+    "en": "Social media hurts teens' <b>body image</b>.",
+    "ko": "SNS는 10대의 외모 인식을 해친다."
+   }
+  ],
+  "note": "body positivity와 함께 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cosmetic surgery",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "미용 성형",
+  "meaning_en": "Surgery to improve appearance.",
+  "examples": [
+   {
+    "en": "<b>Cosmetic surgery</b> is popular in Seoul.",
+    "ko": "서울에서 미용 성형이 인기다."
+   }
+  ],
+  "note": "cosmetic은 미용의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "liposuction",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "지방 흡입술",
+  "meaning_en": "Surgery that removes body fat.",
+  "examples": [
+   {
+    "en": "<b>Liposuction</b> isn't a weight-loss plan.",
+    "ko": "지방 흡입은 다이어트 방법이 아니다."
+   }
+  ],
+  "note": "suction은 흡입이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "screen addiction",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "스마트폰·화면 중독",
+  "meaning_en": "Compulsive use of screens.",
+  "examples": [
+   {
+    "en": "Parents worry about <b>screen addiction</b>.",
+    "ko": "부모들은 화면 중독을 걱정한다."
+   }
+  ],
+  "note": "addiction은 중독이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "information overload",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "정보 과부하",
+  "meaning_en": "Too much information to process.",
+  "examples": [
+   {
+    "en": "<b>Information overload</b> makes decisions harder.",
+    "ko": "정보 과부하는 결정을 어렵게 한다."
+   }
+  ],
+  "note": "overload는 과부하예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "state media",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국영 언론",
+  "meaning_en": "News outlets controlled by a government.",
+  "examples": [
+   {
+    "en": "<b>State media</b> praised the leader.",
+    "ko": "국영 언론이 지도자를 찬양했다."
+   }
+  ],
+  "note": "state는 국가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "press freedom",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "언론의 자유",
+  "meaning_en": "The right of media to report freely.",
+  "examples": [
+   {
+    "en": "<b>Press freedom</b> is under threat.",
+    "ko": "언론의 자유가 위협받고 있다."
+   }
+  ],
+  "note": "freedom of the press라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "investigative journalism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탐사 보도",
+  "meaning_en": "Reporting that uncovers hidden wrongdoing.",
+  "examples": [
+   {
+    "en": "<b>Investigative journalism</b> exposed the fraud.",
+    "ko": "탐사 보도가 사기를 폭로했다."
+   }
+  ],
+  "note": "investigate는 조사하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "anonymous source",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "익명의 취재원",
+  "meaning_en": "A person who gives information secretly.",
+  "examples": [
+   {
+    "en": "An <b>anonymous source</b> confirmed the story.",
+    "ko": "익명의 취재원이 그 내용을 확인해 줬다."
+   }
+  ],
+  "note": "anonymous는 익명의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "leaked documents",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "유출 문서",
+  "meaning_en": "Secret papers given to the public.",
+  "examples": [
+   {
+    "en": "<b>Leaked documents</b> revealed the plan.",
+    "ko": "유출 문서로 그 계획이 드러났다."
+   }
+  ],
+  "note": "leak은 새다, 유출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "whistleblower protection",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "내부 고발자 보호",
+  "meaning_en": "Laws protecting people who report wrongdoing.",
+  "examples": [
+   {
+    "en": "<b>Whistleblower protection</b> encourages honesty.",
+    "ko": "내부 고발자 보호는 정직을 장려한다."
+   }
+  ],
+  "note": "whistleblower는 내부 고발자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "freedom of information",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정보 공개 제도",
+  "meaning_en": "The right to access government records.",
+  "examples": [
+   {
+    "en": "They filed a <b>freedom of information</b> request.",
+    "ko": "그들은 정보 공개 청구를 했다."
+   }
+  ],
+  "note": "FOI로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public records",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공공 기록",
+  "meaning_en": "Government documents anyone can see.",
+  "examples": [
+   {
+    "en": "Property sales are <b>public records</b>.",
+    "ko": "부동산 거래는 공공 기록이다."
+   }
+  ],
+  "note": "record는 기록이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "open data",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공공 데이터 개방",
+  "meaning_en": "Data free for anyone to use.",
+  "examples": [
+   {
+    "en": "The city publishes <b>open data</b> on traffic.",
+    "ko": "시는 교통 공공 데이터를 공개한다."
+   }
+  ],
+  "note": "open은 공개된이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crime rate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "범죄율",
+  "meaning_en": "The amount of crime in an area.",
+  "examples": [
+   {
+    "en": "The <b>crime rate</b> fell last year.",
+    "ko": "작년에 범죄율이 떨어졌다."
+   }
+  ],
+  "note": "rate는 비율이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "petty crime",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경범죄",
+  "meaning_en": "Minor crimes like small theft.",
+  "examples": [
+   {
+    "en": "<b>Petty crime</b> is common near the station.",
+    "ko": "역 근처엔 경범죄가 흔하다."
+   }
+  ],
+  "note": "petty는 사소한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "white-collar crime",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "화이트칼라 범죄",
+  "meaning_en": "Financial crime by professionals.",
+  "examples": [
+   {
+    "en": "Fraud is a typical <b>white-collar crime</b>.",
+    "ko": "사기는 대표적인 화이트칼라 범죄다."
+   }
+  ],
+  "note": "white-collar는 사무직의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hate crime",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "증오 범죄",
+  "meaning_en": "A crime motivated by prejudice.",
+  "examples": [
+   {
+    "en": "Police are treating it as a <b>hate crime</b>.",
+    "ko": "경찰은 증오 범죄로 보고 있다."
+   }
+  ],
+  "note": "prejudice는 편견이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "copycat crime",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "모방 범죄",
+  "meaning_en": "A crime that imitates an earlier one.",
+  "examples": [
+   {
+    "en": "Experts fear <b>copycat crimes</b>.",
+    "ko": "전문가들은 모방 범죄를 우려한다."
+   }
+  ],
+  "note": "copycat은 흉내쟁이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "armed robbery",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무장 강도",
+  "meaning_en": "Stealing with a weapon.",
+  "examples": [
+   {
+    "en": "He was arrested for <b>armed robbery</b>.",
+    "ko": "그는 무장 강도 혐의로 체포됐다."
+   }
+  ],
+  "note": "robbery는 강도예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bank heist",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "은행 털이",
+  "meaning_en": "A planned robbery of a bank.",
+  "examples": [
+   {
+    "en": "The <b>bank heist</b> was planned for months.",
+    "ko": "은행 털이는 몇 달간 계획됐다."
+   }
+  ],
+  "note": "heist는 대담한 강도예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "car theft",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "차량 절도",
+  "meaning_en": "Stealing a car.",
+  "examples": [
+   {
+    "en": "<b>Car theft</b> is rising in the city.",
+    "ko": "도시에서 차량 절도가 늘고 있다."
+   }
+  ],
+  "note": "theft는 절도예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "graffiti artist",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "그라피티 예술가",
+  "meaning_en": "Someone who paints on public walls.",
+  "examples": [
+   {
+    "en": "A famous <b>graffiti artist</b> painted the mural.",
+    "ko": "유명 그라피티 작가가 벽화를 그렸다."
+   }
+  ],
+  "note": "mural은 벽화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gang violence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "조직 폭력",
+  "meaning_en": "Violence between criminal gangs.",
+  "examples": [
+   {
+    "en": "<b>Gang violence</b> left three dead.",
+    "ko": "조직 폭력으로 세 명이 숨졌다."
+   }
+  ],
+  "note": "gang은 범죄 조직이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "drug bust",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "마약 단속, 마약 적발",
+  "meaning_en": "A police raid that seizes drugs.",
+  "examples": [
+   {
+    "en": "The <b>drug bust</b> made headlines.",
+    "ko": "마약 적발이 대서특필됐다."
+   }
+  ],
+  "note": "bust는 단속, 체포예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "undercover cop",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "잠복 경찰, 위장 경찰",
+  "meaning_en": "A police officer hiding their identity.",
+  "examples": [
+   {
+    "en": "An <b>undercover cop</b> joined the gang.",
+    "ko": "위장 경찰이 그 조직에 잠입했다."
+   }
+  ],
+  "note": "undercover는 신분을 숨긴이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "police brutality",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경찰 폭력",
+  "meaning_en": "Excessive force used by police.",
+  "examples": [
+   {
+    "en": "Protesters marched against <b>police brutality</b>.",
+    "ko": "시위대가 경찰 폭력에 항의하며 행진했다."
+   }
+  ],
+  "note": "brutality는 잔혹함이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "body camera",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보디캠",
+  "meaning_en": "A camera worn by police officers.",
+  "examples": [
+   {
+    "en": "The <b>body camera</b> recorded the arrest.",
+    "ko": "보디캠에 체포 장면이 찍혔다."
+   }
+  ],
+  "note": "bodycam으로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mug shot",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "범인 식별용 얼굴 사진",
+  "meaning_en": "A police photo of an arrested person.",
+  "examples": [
+   {
+    "en": "His <b>mug shot</b> went viral.",
+    "ko": "그의 머그샷이 화제가 됐다."
+   }
+  ],
+  "note": "mug는 얼굴을 뜻하는 속어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "criminal record",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전과 기록",
+  "meaning_en": "A record of past crimes.",
+  "examples": [
+   {
+    "en": "He has no <b>criminal record</b>.",
+    "ko": "그는 전과가 없다."
+   }
+  ],
+  "note": "record는 기록이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "false confession",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "허위 자백",
+  "meaning_en": "Admitting to a crime you didn't commit.",
+  "examples": [
+   {
+    "en": "The <b>false confession</b> sent him to prison.",
+    "ko": "허위 자백으로 그는 감옥에 갔다."
+   }
+  ],
+  "note": "confess는 자백하다예요."
+ }
+]

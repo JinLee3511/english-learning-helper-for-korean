@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "inflation rate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "물가 상승률",
+  "meaning_en": "How fast prices are rising.",
+  "examples": [
+   {
+    "en": "The <b>inflation rate</b> hit 4%.",
+    "ko": "물가 상승률이 4%에 달했다."
+   }
+  ],
+  "note": "inflation은 물가 상승이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mortgage rate",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "주택 담보 대출 금리",
+  "meaning_en": "The interest rate on a home loan.",
+  "examples": [
+   {
+    "en": "<b>Mortgage rates</b> rose again.",
+    "ko": "주담대 금리가 또 올랐다."
+   }
+  ],
+  "note": "mortgage는 주택 담보 대출이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "closing costs",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "부동산 거래 부대비용",
+  "meaning_en": "Fees paid when buying a home.",
+  "examples": [
+   {
+    "en": "Don't forget the <b>closing costs</b>.",
+    "ko": "부대비용도 잊지 마."
+   }
+  ],
+  "note": "closing은 계약 마무리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "property tax",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "재산세",
+  "meaning_en": "A yearly tax on land and buildings.",
+  "examples": [
+   {
+    "en": "Our <b>property tax</b> bill arrived.",
+    "ko": "재산세 고지서가 왔다."
+   }
+  ],
+  "note": "property는 재산, 부동산이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quarterly report",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "분기 보고서",
+  "meaning_en": "A company report every three months.",
+  "examples": [
+   {
+    "en": "The <b>quarterly report</b> is due Friday.",
+    "ko": "분기 보고서는 금요일까지다."
+   }
+  ],
+  "note": "quarter는 분기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "balance sheet",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "대차대조표",
+  "meaning_en": "A record of what a company owns and owes.",
+  "examples": [
+   {
+    "en": "Check the <b>balance sheet</b> first.",
+    "ko": "대차대조표부터 확인해."
+   }
+  ],
+  "note": "재무 기본 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "target audience",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "목표 고객층, 타깃층",
+  "meaning_en": "The group you want to reach.",
+  "examples": [
+   {
+    "en": "Who's our <b>target audience</b>?",
+    "ko": "우리 타깃층이 누구야?"
+   }
+  ],
+  "note": "audience는 청중이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brand awareness",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "브랜드 인지도",
+  "meaning_en": "How well people know a brand.",
+  "examples": [
+   {
+    "en": "The ad boosted <b>brand awareness</b>.",
+    "ko": "광고로 브랜드 인지도가 올랐다."
+   }
+  ],
+  "note": "awareness는 인식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "customer retention",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "고객 유지",
+  "meaning_en": "Keeping customers coming back.",
+  "examples": [
+   {
+    "en": "<b>Customer retention</b> matters more than ads.",
+    "ko": "광고보다 고객 유지가 중요하다."
+   }
+  ],
+  "note": "retain은 유지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conversion rate",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "전환율",
+  "meaning_en": "The share of visitors who buy or sign up.",
+  "examples": [
+   {
+    "en": "Our <b>conversion rate</b> doubled.",
+    "ko": "전환율이 두 배가 됐다."
+   }
+  ],
+  "note": "마케팅 핵심 지표예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "job description",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직무 기술서, 업무 설명",
+  "meaning_en": "A list of duties for a job.",
+  "examples": [
+   {
+    "en": "That's not in my <b>job description</b>.",
+    "ko": "그건 제 업무 범위가 아니에요."
+   }
+  ],
+  "note": "줄여서 JD라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "signing bonus",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "입사 보너스",
+  "meaning_en": "Extra money for joining a company.",
+  "examples": [
+   {
+    "en": "They offered a <b>signing bonus</b>.",
+    "ko": "입사 보너스를 제안했다."
+   }
+  ],
+  "note": "sign은 계약서에 서명하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stock options",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스톡옵션",
+  "meaning_en": "The right to buy company shares cheaply.",
+  "examples": [
+   {
+    "en": "Startups often pay in <b>stock options</b>.",
+    "ko": "스타트업은 흔히 스톡옵션으로 보상한다."
+   }
+  ],
+  "note": "option은 선택권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "probation period",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "수습 기간",
+  "meaning_en": "A trial period at a new job.",
+  "examples": [
+   {
+    "en": "My <b>probation period</b> is three months.",
+    "ko": "수습 기간은 석 달이다."
+   }
+  ],
+  "note": "probation은 보호관찰 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "notice period",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "퇴사 통보 기간",
+  "meaning_en": "Time you must work after resigning.",
+  "examples": [
+   {
+    "en": "I have a one-month <b>notice period</b>.",
+    "ko": "퇴사 통보 기간이 한 달이다."
+   }
+  ],
+  "note": "give notice는 사직을 통보하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "team building",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "팀워크 다지기 활동",
+  "meaning_en": "Activities that help a team bond.",
+  "examples": [
+   {
+    "en": "We went bowling for <b>team building</b>.",
+    "ko": "팀워크 다지기로 볼링을 쳤다."
+   }
+  ],
+  "note": "워크숍 행사를 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "office politics",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사내 정치",
+  "meaning_en": "Power games between coworkers.",
+  "examples": [
+   {
+    "en": "I hate <b>office politics</b>.",
+    "ko": "사내 정치가 싫다."
+   }
+  ],
+  "note": "politics는 정치예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chain of command",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "지휘 계통, 보고 체계",
+  "meaning_en": "The order of who reports to whom.",
+  "examples": [
+   {
+    "en": "Follow the <b>chain of command</b>.",
+    "ko": "보고 체계를 따르세요."
+   }
+  ],
+  "note": "군대에서 온 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "middle management",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "중간 관리자층",
+  "meaning_en": "Managers between top bosses and staff.",
+  "examples": [
+   {
+    "en": "<b>Middle management</b> gets squeezed.",
+    "ko": "중간 관리자는 위아래로 치인다."
+   }
+  ],
+  "note": "middle manager는 개인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hybrid schedule",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "하이브리드 근무",
+  "meaning_en": "Working some days at home, some at the office.",
+  "examples": [
+   {
+    "en": "I'm on a <b>hybrid schedule</b>.",
+    "ko": "난 하이브리드 근무야."
+   }
+  ],
+  "note": "hybrid work라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flextime",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "유연 근무제",
+  "meaning_en": "Flexible start and end times at work.",
+  "examples": [
+   {
+    "en": "<b>Flextime</b> lets me pick up my kids.",
+    "ko": "유연 근무 덕분에 아이들을 데리러 간다."
+   }
+  ],
+  "note": "flexitime이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "parental leave",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "육아 휴직",
+  "meaning_en": "Time off to care for a new baby.",
+  "examples": [
+   {
+    "en": "He's on <b>parental leave</b>.",
+    "ko": "그는 육아 휴직 중이다."
+   }
+  ],
+  "note": "maternity, paternity leave도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bereavement leave",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "경조 휴가(상조)",
+  "meaning_en": "Time off after a family death.",
+  "examples": [
+   {
+    "en": "She took <b>bereavement leave</b>.",
+    "ko": "그녀는 상을 당해 휴가를 냈다."
+   }
+  ],
+  "note": "bereavement는 사별이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "jury duty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "배심원 의무",
+  "meaning_en": "Being required to serve on a jury.",
+  "examples": [
+   {
+    "en": "I got called for <b>jury duty</b>.",
+    "ko": "배심원으로 소환됐다."
+   }
+  ],
+  "note": "미국 생활에서 흔한 의무예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "living wage",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "생활 임금",
+  "meaning_en": "Pay high enough to live decently.",
+  "examples": [
+   {
+    "en": "They're fighting for a <b>living wage</b>.",
+    "ko": "그들은 생활 임금을 위해 싸우고 있다."
+   }
+  ],
+  "note": "minimum wage보다 높은 개념이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "purchase order",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "구매 주문서",
+  "meaning_en": "An official order to buy goods.",
+  "examples": [
+   {
+    "en": "Send me the <b>purchase order</b>.",
+    "ko": "구매 주문서 보내 주세요."
+   }
+  ],
+  "note": "줄여서 PO라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "expense report",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "경비 보고서",
+  "meaning_en": "A form to get work costs paid back.",
+  "examples": [
+   {
+    "en": "Submit your <b>expense report</b> by Monday.",
+    "ko": "월요일까지 경비 보고서를 내세요."
+   }
+  ],
+  "note": "expense는 비용이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "business trip",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "출장",
+  "meaning_en": "Travel for work.",
+  "examples": [
+   {
+    "en": "I'm on a <b>business trip</b> in Tokyo.",
+    "ko": "도쿄 출장 중이다."
+   }
+  ],
+  "note": "go on a business trip이 짝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conference call",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "전화 회의",
+  "meaning_en": "A phone meeting with several people.",
+  "examples": [
+   {
+    "en": "I have a <b>conference call</b> at nine.",
+    "ko": "9시에 전화 회의가 있다."
+   }
+  ],
+  "note": "call만 써도 회의를 뜻해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "breakout room",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "소회의실, 소그룹방",
+  "meaning_en": "A small group space during a meeting.",
+  "examples": [
+   {
+    "en": "We'll split into <b>breakout rooms</b>.",
+    "ko": "소그룹방으로 나눌게요."
+   }
+  ],
+  "note": "화상 회의에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "action item",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "실행 과제",
+  "meaning_en": "A task agreed on in a meeting.",
+  "examples": [
+   {
+    "en": "Let's review the <b>action items</b>.",
+    "ko": "실행 과제를 정리합시다."
+   }
+  ],
+  "note": "회의 끝에 꼭 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "meeting minutes",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회의록",
+  "meaning_en": "A written record of a meeting.",
+  "examples": [
+   {
+    "en": "Who's taking the <b>meeting minutes</b>?",
+    "ko": "회의록은 누가 쓰나요?"
+   }
+  ],
+  "note": "take minutes가 '회의록을 쓰다'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "follow-up email",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "후속 이메일",
+  "meaning_en": "An email sent after a meeting or call.",
+  "examples": [
+   {
+    "en": "I'll send a <b>follow-up email</b>.",
+    "ko": "후속 메일 보낼게요."
+   }
+  ],
+  "note": "follow up은 후속 조치하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "out-of-office reply",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부재중 자동 응답",
+  "meaning_en": "An automatic email reply when you're away.",
+  "examples": [
+   {
+    "en": "Set your <b>out-of-office reply</b>.",
+    "ko": "부재중 자동 응답을 설정해."
+   }
+  ],
+  "note": "줄여서 OOO라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reference letter",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "추천서",
+  "meaning_en": "A letter supporting someone's application.",
+  "examples": [
+   {
+    "en": "My old boss wrote a <b>reference letter</b>.",
+    "ko": "전 상사가 추천서를 써 줬다."
+   }
+  ],
+  "note": "recommendation letter라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "background check",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "신원 조회",
+  "meaning_en": "A check of someone's history before hiring.",
+  "examples": [
+   {
+    "en": "The <b>background check</b> took two weeks.",
+    "ko": "신원 조회에 2주 걸렸다."
+   }
+  ],
+  "note": "run a background check가 짝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "open-plan office",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "칸막이 없는 사무실",
+  "meaning_en": "An office without walls between desks.",
+  "examples": [
+   {
+    "en": "An <b>open-plan office</b> is noisy.",
+    "ko": "칸막이 없는 사무실은 시끄럽다."
+   }
+  ],
+  "note": "open office라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hot desk",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "자율 좌석",
+  "meaning_en": "A desk anyone can use, not assigned.",
+  "examples": [
+   {
+    "en": "We use <b>hot desks</b> now.",
+    "ko": "이제 자율 좌석제야."
+   }
+  ],
+  "note": "동사 hot-desk도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "water cooler",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "정수기, (사내) 잡담 장소",
+  "meaning_en": "A water dispenser where coworkers chat.",
+  "examples": [
+   {
+    "en": "I heard it at the <b>water cooler</b>.",
+    "ko": "정수기 앞 잡담에서 들었어."
+   }
+  ],
+  "note": "water cooler talk는 사내 수다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "badge reader",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "출입증 리더기",
+  "meaning_en": "A device that scans ID badges.",
+  "examples": [
+   {
+    "en": "The <b>badge reader</b> isn't working.",
+    "ko": "출입증 리더기가 안 된다."
+   }
+  ],
+  "note": "badge는 사원증이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "phishing email",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "피싱 메일",
+  "meaning_en": "A fake email trying to steal information.",
+  "examples": [
+   {
+    "en": "Don't click that; it's a <b>phishing email</b>.",
+    "ko": "누르지 마, 피싱 메일이야."
+   }
+  ],
+  "note": "fishing에서 철자만 바꾼 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "server outage",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "서버 장애",
+  "meaning_en": "When a server stops working.",
+  "examples": [
+   {
+    "en": "A <b>server outage</b> took the site down.",
+    "ko": "서버 장애로 사이트가 멈췄다."
+   }
+  ],
+  "note": "outage는 정전, 중단이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bug fix",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "버그 수정",
+  "meaning_en": "A change that fixes a software error.",
+  "examples": [
+   {
+    "en": "The update is just <b>bug fixes</b>.",
+    "ko": "이번 업데이트는 버그 수정뿐이다."
+   }
+  ],
+  "note": "fix는 고침이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "beta version",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "베타 버전",
+  "meaning_en": "An early test version of software.",
+  "examples": [
+   {
+    "en": "Try the <b>beta version</b> first.",
+    "ko": "베타 버전부터 써 봐."
+   }
+  ],
+  "note": "beta tester는 테스터예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "product launch",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "제품 출시",
+  "meaning_en": "The release of a new product.",
+  "examples": [
+   {
+    "en": "The <b>product launch</b> is next month.",
+    "ko": "제품 출시는 다음 달이다."
+   }
+  ],
+  "note": "launch는 출시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stand-up meeting",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스탠드업 미팅, 짧은 아침 회의",
+  "meaning_en": "A short daily team meeting.",
+  "examples": [
+   {
+    "en": "We have a <b>stand-up meeting</b> at 9:15.",
+    "ko": "9시 15분에 짧은 회의가 있다."
+   }
+  ],
+  "note": "stand-up만 써도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "game plan",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "작전, 계획",
+  "meaning_en": "A plan for reaching a goal.",
+  "examples": [
+   {
+    "en": "What's the <b>game plan</b> for tomorrow?",
+    "ko": "내일 작전이 뭐야?"
+   }
+  ],
+  "note": "스포츠에서 온 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contingency plan",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "비상 계획, 플랜 B",
+  "meaning_en": "A backup plan if things go wrong.",
+  "examples": [
+   {
+    "en": "Do we have a <b>contingency plan</b>?",
+    "ko": "비상 계획 있어?"
+   }
+  ],
+  "note": "contingency는 만일의 사태예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fine print",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "깨알 같은 약관",
+  "meaning_en": "Small text with important conditions.",
+  "examples": [
+   {
+    "en": "Read the <b>fine print</b> before signing.",
+    "ko": "서명 전에 깨알 약관을 읽어."
+   }
+  ],
+  "note": "small print라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "terms and conditions",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "이용 약관",
+  "meaning_en": "The rules of a service or contract.",
+  "examples": [
+   {
+    "en": "Nobody reads the <b>terms and conditions</b>.",
+    "ko": "아무도 이용 약관을 안 읽는다."
+   }
+  ],
+  "note": "T&C로 줄여요."
+ }
+]

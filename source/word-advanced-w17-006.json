@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "wrongful conviction",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "억울한 유죄 판결",
+  "meaning_en": "Being found guilty of a crime you didn't commit.",
+  "examples": [
+   {
+    "en": "DNA evidence overturned his <b>wrongful conviction</b>.",
+    "ko": "DNA 증거로 그의 억울한 유죄 판결이 뒤집혔다."
+   }
+  ],
+  "note": "overturn은 뒤집다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "jury selection",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "배심원 선정",
+  "meaning_en": "Choosing the jurors for a trial.",
+  "examples": [
+   {
+    "en": "<b>Jury selection</b> took three days.",
+    "ko": "배심원 선정에 사흘이 걸렸다."
+   }
+  ],
+  "note": "juror는 배심원 한 명이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "closing argument",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "최종 변론",
+  "meaning_en": "A lawyer's final speech to the jury.",
+  "examples": [
+   {
+    "en": "Her <b>closing argument</b> moved the jury.",
+    "ko": "그녀의 최종 변론이 배심원을 움직였다."
+   }
+  ],
+  "note": "closing은 마지막의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opening statement",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "모두 진술",
+  "meaning_en": "A lawyer's first speech in a trial.",
+  "examples": [
+   {
+    "en": "The prosecutor gave a strong <b>opening statement</b>.",
+    "ko": "검사가 강렬한 모두 진술을 했다."
+   }
+  ],
+  "note": "statement는 진술이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "legal fees",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "변호사 비용",
+  "meaning_en": "Money paid to lawyers.",
+  "examples": [
+   {
+    "en": "The <b>legal fees</b> cost more than the settlement.",
+    "ko": "변호사 비용이 합의금보다 많이 들었다."
+   }
+  ],
+  "note": "fee는 수수료예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "legal aid",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법률 구조",
+  "meaning_en": "Free legal help for people who can't pay.",
+  "examples": [
+   {
+    "en": "She qualified for <b>legal aid</b>.",
+    "ko": "그녀는 법률 구조 대상이 됐다."
+   }
+  ],
+  "note": "aid는 지원이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "defense attorney",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "피고 측 변호사",
+  "meaning_en": "A lawyer who represents the accused.",
+  "examples": [
+   {
+    "en": "The <b>defense attorney</b> objected.",
+    "ko": "피고 측 변호사가 이의를 제기했다."
+   }
+  ],
+  "note": "object는 이의를 제기하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "district attorney",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "지방 검사장",
+  "meaning_en": "The chief prosecutor of a district in the US.",
+  "examples": [
+   {
+    "en": "The <b>district attorney</b> filed charges.",
+    "ko": "지방 검사장이 기소했다."
+   }
+  ],
+  "note": "DA로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "court date",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "재판 날짜, 출석일",
+  "meaning_en": "The scheduled day of a court hearing.",
+  "examples": [
+   {
+    "en": "His <b>court date</b> is next month.",
+    "ko": "그의 재판 날짜는 다음 달이다."
+   }
+  ],
+  "note": "hearing은 심리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "court order",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법원 명령",
+  "meaning_en": "An official instruction from a judge.",
+  "examples": [
+   {
+    "en": "The company ignored a <b>court order</b>.",
+    "ko": "회사가 법원 명령을 무시했다."
+   }
+  ],
+  "note": "order는 명령이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "landmark ruling",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "획기적 판결",
+  "meaning_en": "A court decision that changes the law.",
+  "examples": [
+   {
+    "en": "It was a <b>landmark ruling</b> on privacy.",
+    "ko": "사생활에 관한 획기적 판결이었다."
+   }
+  ],
+  "note": "landmark는 획기적인 사건이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "constitutional right",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "헌법상 권리",
+  "meaning_en": "A right protected by the constitution.",
+  "examples": [
+   {
+    "en": "Voting is a <b>constitutional right</b>.",
+    "ko": "투표는 헌법상 권리다."
+   }
+  ],
+  "note": "constitution은 헌법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ankle monitor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전자 발찌",
+  "meaning_en": "A tracking device worn on the ankle.",
+  "examples": [
+   {
+    "en": "He wore an <b>ankle monitor</b> during house arrest.",
+    "ko": "그는 가택 연금 중 전자 발찌를 찼다."
+   }
+  ],
+  "note": "monitor는 감시 장치예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "community policing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "지역 밀착형 치안",
+  "meaning_en": "Police working closely with local residents.",
+  "examples": [
+   {
+    "en": "<b>Community policing</b> built trust.",
+    "ko": "지역 밀착 치안이 신뢰를 쌓았다."
+   }
+  ],
+  "note": "police는 동사로 치안을 유지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "neighborhood watch",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자율 방범대",
+  "meaning_en": "Residents watching for crime together.",
+  "examples": [
+   {
+    "en": "Our street started a <b>neighborhood watch</b>.",
+    "ko": "우리 동네가 자율 방범대를 만들었다."
+   }
+  ],
+  "note": "watch는 감시예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "CCTV footage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "CCTV 영상",
+  "meaning_en": "Video from security cameras.",
+  "examples": [
+   {
+    "en": "Police reviewed the <b>CCTV footage</b>.",
+    "ko": "경찰이 CCTV 영상을 확인했다."
+   }
+  ],
+  "note": "footage는 영상 자료예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "solar farm",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "태양광 발전 단지",
+  "meaning_en": "A large area of solar panels.",
+  "examples": [
+   {
+    "en": "The <b>solar farm</b> powers 10,000 homes.",
+    "ko": "그 태양광 단지가 만 가구에 전기를 댄다."
+   }
+  ],
+  "note": "farm은 대규모 시설이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wind farm",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "풍력 발전 단지",
+  "meaning_en": "A group of wind turbines.",
+  "examples": [
+   {
+    "en": "An offshore <b>wind farm</b> was approved.",
+    "ko": "해상 풍력 단지가 승인됐다."
+   }
+  ],
+  "note": "offshore는 해상의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "power grid",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전력망",
+  "meaning_en": "The network that delivers electricity.",
+  "examples": [
+   {
+    "en": "The heat wave strained the <b>power grid</b>.",
+    "ko": "폭염으로 전력망이 압박을 받았다."
+   }
+  ],
+  "note": "strain은 부담을 주다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nuclear power plant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "원자력 발전소",
+  "meaning_en": "A plant generating electricity from nuclear energy.",
+  "examples": [
+   {
+    "en": "The <b>nuclear power plant</b> was shut down.",
+    "ko": "원자력 발전소가 가동 중단됐다."
+   }
+  ],
+  "note": "reactor는 원자로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "energy crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "에너지 위기",
+  "meaning_en": "A severe shortage of energy supplies.",
+  "examples": [
+   {
+    "en": "The <b>energy crisis</b> sent bills soaring.",
+    "ko": "에너지 위기로 요금이 치솟았다."
+   }
+  ],
+  "note": "soar는 치솟다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "energy efficiency",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "에너지 효율",
+  "meaning_en": "Using less energy for the same result.",
+  "examples": [
+   {
+    "en": "New windows improved <b>energy efficiency</b>.",
+    "ko": "새 창문으로 에너지 효율이 좋아졌다."
+   }
+  ],
+  "note": "efficient는 효율적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heat pump",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "히트 펌프",
+  "meaning_en": "A device that moves heat to warm or cool a home.",
+  "examples": [
+   {
+    "en": "We replaced the boiler with a <b>heat pump</b>.",
+    "ko": "보일러를 히트 펌프로 바꿨다."
+   }
+  ],
+  "note": "친환경 난방 기기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "smart meter",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "스마트 계량기",
+  "meaning_en": "A device that tracks energy use in real time.",
+  "examples": [
+   {
+    "en": "The <b>smart meter</b> shows our daily usage.",
+    "ko": "스마트 계량기가 일일 사용량을 보여 준다."
+   }
+  ],
+  "note": "meter는 계량기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carbon emissions",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄소 배출량",
+  "meaning_en": "Carbon dioxide released into the air.",
+  "examples": [
+   {
+    "en": "Cars produce most <b>carbon emissions</b> here.",
+    "ko": "이곳 탄소 배출은 대부분 자동차에서 나온다."
+   }
+  ],
+  "note": "emit은 배출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emission standards",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "배출 가스 기준",
+  "meaning_en": "Legal limits on pollution from vehicles.",
+  "examples": [
+   {
+    "en": "The car failed <b>emission standards</b>.",
+    "ko": "그 차는 배출 가스 기준을 통과하지 못했다."
+   }
+  ],
+  "note": "standard는 기준이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clean energy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "청정 에너지",
+  "meaning_en": "Energy that doesn't pollute.",
+  "examples": [
+   {
+    "en": "The country is investing in <b>clean energy</b>.",
+    "ko": "그 나라는 청정 에너지에 투자하고 있다."
+   }
+  ],
+  "note": "green energy도 같은 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "battery storage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "배터리 저장 장치",
+  "meaning_en": "Storing electricity in large batteries.",
+  "examples": [
+   {
+    "en": "<b>Battery storage</b> keeps solar power available at night.",
+    "ko": "배터리 저장으로 밤에도 태양광 전력을 쓴다."
+   }
+  ],
+  "note": "storage는 저장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oil spill",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기름 유출 사고",
+  "meaning_en": "Oil leaking into the sea.",
+  "examples": [
+   {
+    "en": "The <b>oil spill</b> killed thousands of birds.",
+    "ko": "기름 유출로 새 수천 마리가 죽었다."
+   }
+  ],
+  "note": "spill은 쏟다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fracking",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수압 파쇄법",
+  "meaning_en": "Breaking rock with water to extract gas.",
+  "examples": [
+   {
+    "en": "Residents protested against <b>fracking</b>.",
+    "ko": "주민들이 수압 파쇄에 반대하는 시위를 했다."
+   }
+  ],
+  "note": "hydraulic fracturing의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coal mine",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄광",
+  "meaning_en": "A mine where coal is dug.",
+  "examples": [
+   {
+    "en": "The town grew around a <b>coal mine</b>.",
+    "ko": "그 마을은 탄광을 중심으로 생겨났다."
+   }
+  ],
+  "note": "miner는 광부예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "water treatment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수질 정화, 정수 처리",
+  "meaning_en": "Cleaning water to make it safe.",
+  "examples": [
+   {
+    "en": "The <b>water treatment</b> plant serves the whole city.",
+    "ko": "정수장이 도시 전체에 물을 공급한다."
+   }
+  ],
+  "note": "treatment는 처리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sewage system",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "하수도",
+  "meaning_en": "Pipes that carry away waste water.",
+  "examples": [
+   {
+    "en": "Heavy rain overwhelmed the <b>sewage system</b>.",
+    "ko": "폭우로 하수도가 넘쳤다."
+   }
+  ],
+  "note": "sewage는 하수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "landfill site",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "쓰레기 매립지",
+  "meaning_en": "A place where waste is buried.",
+  "examples": [
+   {
+    "en": "The <b>landfill site</b> is almost full.",
+    "ko": "쓰레기 매립지가 거의 찼다."
+   }
+  ],
+  "note": "fill은 채우다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "waste management",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "폐기물 관리",
+  "meaning_en": "Collecting and disposing of garbage.",
+  "examples": [
+   {
+    "en": "The city improved <b>waste management</b>.",
+    "ko": "시가 폐기물 관리를 개선했다."
+   }
+  ],
+  "note": "dispose of는 처리하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "e-waste",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전자 폐기물",
+  "meaning_en": "Thrown-away electronics.",
+  "examples": [
+   {
+    "en": "Old phones become <b>e-waste</b>.",
+    "ko": "옛 휴대폰은 전자 폐기물이 된다."
+   }
+  ],
+  "note": "electronic waste의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fast fashion",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "패스트 패션",
+  "meaning_en": "Cheap, trendy clothing made quickly.",
+  "examples": [
+   {
+    "en": "<b>Fast fashion</b> creates mountains of waste.",
+    "ko": "패스트 패션은 산더미 같은 쓰레기를 만든다."
+   }
+  ],
+  "note": "SPA 브랜드를 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ethical consumption",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "윤리적 소비",
+  "meaning_en": "Buying with concern for people and the planet.",
+  "examples": [
+   {
+    "en": "<b>Ethical consumption</b> is a growing trend.",
+    "ko": "윤리적 소비가 늘어나는 추세다."
+   }
+  ],
+  "note": "consume은 소비하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fair trade",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "공정 무역",
+  "meaning_en": "Trade that pays producers fairly.",
+  "examples": [
+   {
+    "en": "I buy <b>fair trade</b> coffee.",
+    "ko": "나는 공정 무역 커피를 산다."
+   }
+  ],
+  "note": "fair는 공정한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "organic farming",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "유기농법",
+  "meaning_en": "Farming without chemical pesticides.",
+  "examples": [
+   {
+    "en": "<b>Organic farming</b> costs more.",
+    "ko": "유기농법은 비용이 더 든다."
+   }
+  ],
+  "note": "pesticide는 농약이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "factory farming",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공장식 축산",
+  "meaning_en": "Raising animals in crowded industrial conditions.",
+  "examples": [
+   {
+    "en": "The film exposed <b>factory farming</b>.",
+    "ko": "그 영화가 공장식 축산을 고발했다."
+   }
+  ],
+  "note": "factory는 공장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "animal welfare",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "동물 복지",
+  "meaning_en": "The well-being of animals.",
+  "examples": [
+   {
+    "en": "The law improves <b>animal welfare</b>.",
+    "ko": "그 법은 동물 복지를 개선한다."
+   }
+  ],
+  "note": "welfare는 복지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "animal testing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "동물 실험",
+  "meaning_en": "Testing products on animals.",
+  "examples": [
+   {
+    "en": "The brand doesn't do <b>animal testing</b>.",
+    "ko": "그 브랜드는 동물 실험을 안 한다."
+   }
+  ],
+  "note": "cruelty-free와 연결돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wildlife reserve",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "야생 동물 보호 구역",
+  "meaning_en": "A protected area for wild animals.",
+  "examples": [
+   {
+    "en": "We saw elephants at the <b>wildlife reserve</b>.",
+    "ko": "야생 동물 보호 구역에서 코끼리를 봤다."
+   }
+  ],
+  "note": "reserve는 보호 구역이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "marine life",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "해양 생물",
+  "meaning_en": "Animals and plants living in the sea.",
+  "examples": [
+   {
+    "en": "Plastic threatens <b>marine life</b>.",
+    "ko": "플라스틱이 해양 생물을 위협한다."
+   }
+  ],
+  "note": "marine은 바다의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heat dome",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "열돔",
+  "meaning_en": "A high-pressure system trapping hot air.",
+  "examples": [
+   {
+    "en": "A <b>heat dome</b> broke temperature records.",
+    "ko": "열돔 현상으로 기온 기록이 깨졌다."
+   }
+  ],
+  "note": "dome은 반구형 지붕이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "polar vortex",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "극소용돌이",
+  "meaning_en": "A mass of cold air from the Arctic.",
+  "examples": [
+   {
+    "en": "The <b>polar vortex</b> brought record cold.",
+    "ko": "극소용돌이가 기록적인 한파를 몰고 왔다."
+   }
+  ],
+  "note": "vortex는 소용돌이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "monsoon season",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "장마철, 우기",
+  "meaning_en": "The season of heavy rains.",
+  "examples": [
+   {
+    "en": "Flights are often delayed in <b>monsoon season</b>.",
+    "ko": "장마철엔 비행기가 자주 지연된다."
+   }
+  ],
+  "note": "monsoon은 계절풍이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "storm surge",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "폭풍 해일",
+  "meaning_en": "A rise in sea level caused by a storm.",
+  "examples": [
+   {
+    "en": "The <b>storm surge</b> flooded the coast.",
+    "ko": "폭풍 해일이 해안을 덮쳤다."
+   }
+  ],
+  "note": "surge는 급증이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tornado warning",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "토네이도 경보",
+  "meaning_en": "An alert that a tornado is near.",
+  "examples": [
+   {
+    "en": "A <b>tornado warning</b> sent us to the basement.",
+    "ko": "토네이도 경보로 지하실로 대피했다."
+   }
+  ],
+  "note": "watch는 주의보, warning은 경보예요."
+ }
+]

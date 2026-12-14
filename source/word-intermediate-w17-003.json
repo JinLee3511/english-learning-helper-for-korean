@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "trade deal",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무역 협정",
+  "meaning_en": "An agreement on trade between countries.",
+  "examples": [
+   {
+    "en": "The two countries signed a <b>trade deal</b>.",
+    "ko": "두 나라가 무역 협정에 서명했다."
+   }
+  ],
+  "note": "trade agreement라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "summit meeting",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정상 회담",
+  "meaning_en": "A meeting of national leaders.",
+  "examples": [
+   {
+    "en": "The <b>summit meeting</b> ended without a deal.",
+    "ko": "정상 회담은 합의 없이 끝났다."
+   }
+  ],
+  "note": "summit만 써도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "foreign aid",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "해외 원조",
+  "meaning_en": "Help given by one country to another.",
+  "examples": [
+   {
+    "en": "The country depends on <b>foreign aid</b>.",
+    "ko": "그 나라는 해외 원조에 의존한다."
+   }
+  ],
+  "note": "aid는 원조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax return",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "세금 신고서",
+  "meaning_en": "A form reporting income for taxes.",
+  "examples": [
+   {
+    "en": "Did you file your <b>tax return</b>?",
+    "ko": "세금 신고 했어?"
+   }
+  ],
+  "note": "file a tax return이 '신고하다'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "press release",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보도 자료",
+  "meaning_en": "An official statement given to the media.",
+  "examples": [
+   {
+    "en": "The company issued a <b>press release</b>.",
+    "ko": "회사가 보도 자료를 냈다."
+   }
+  ],
+  "note": "issue는 발표하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "breaking news",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "속보",
+  "meaning_en": "News about something happening right now.",
+  "examples": [
+   {
+    "en": "<b>Breaking news</b>: the bridge has closed.",
+    "ko": "속보입니다. 다리가 폐쇄됐습니다."
+   }
+  ],
+  "note": "breaking은 막 터진이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "news anchor",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "뉴스 앵커",
+  "meaning_en": "The main presenter of a news program.",
+  "examples": [
+   {
+    "en": "The <b>news anchor</b> read the headlines.",
+    "ko": "앵커가 주요 뉴스를 읽었다."
+   }
+  ],
+  "note": "newsreader라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "side effects",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "부작용",
+  "meaning_en": "Unwanted effects of a medicine.",
+  "examples": [
+   {
+    "en": "Drowsiness is one of the <b>side effects</b>.",
+    "ko": "졸음은 부작용 중 하나다."
+   }
+  ],
+  "note": "보통 복수로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prescription drug",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "전문 의약품, 처방약",
+  "meaning_en": "Medicine you can only get with a prescription.",
+  "examples": [
+   {
+    "en": "This is a <b>prescription drug</b>.",
+    "ko": "이건 처방이 필요한 약이다."
+   }
+  ],
+  "note": "반대는 over-the-counter 약이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "organ donor",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "장기 기증자",
+  "meaning_en": "A person who gives organs after death.",
+  "examples": [
+   {
+    "en": "I signed up as an <b>organ donor</b>.",
+    "ko": "장기 기증자로 등록했다."
+   }
+  ],
+  "note": "donor는 기증자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blood donation",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "헌혈",
+  "meaning_en": "Giving blood for others.",
+  "examples": [
+   {
+    "en": "The school held a <b>blood donation</b> drive.",
+    "ko": "학교에서 헌혈 행사를 열었다."
+   }
+  ],
+  "note": "give blood가 동사 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "CPR",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "심폐 소생술",
+  "meaning_en": "Emergency chest pressing and breathing.",
+  "examples": [
+   {
+    "en": "She gave him <b>CPR</b> until help came.",
+    "ko": "그녀는 구조대가 올 때까지 심폐 소생술을 했다."
+   }
+  ],
+  "note": "cardiopulmonary resuscitation의 약자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "panic attack",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "공황 발작",
+  "meaning_en": "A sudden attack of extreme fear.",
+  "examples": [
+   {
+    "en": "He had a <b>panic attack</b> on the subway.",
+    "ko": "그는 지하철에서 공황 발작을 겪었다."
+   }
+  ],
+  "note": "panic disorder는 공황 장애예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "eating habits",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "식습관",
+  "meaning_en": "The way someone usually eats.",
+  "examples": [
+   {
+    "en": "My <b>eating habits</b> got worse during exams.",
+    "ko": "시험 기간에 식습관이 나빠졌다."
+   }
+  ],
+  "note": "habit은 습관이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blood sugar",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "혈당",
+  "meaning_en": "The amount of sugar in the blood.",
+  "examples": [
+   {
+    "en": "Check your <b>blood sugar</b> before meals.",
+    "ko": "식전에 혈당을 재세요."
+   }
+  ],
+  "note": "blood glucose라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cholesterol level",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "콜레스테롤 수치",
+  "meaning_en": "The amount of cholesterol in the blood.",
+  "examples": [
+   {
+    "en": "My <b>cholesterol level</b> is a bit high.",
+    "ko": "콜레스테롤 수치가 조금 높다."
+   }
+  ],
+  "note": "level은 수치예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "body mass index",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "체질량 지수",
+  "meaning_en": "A number based on weight and height.",
+  "examples": [
+   {
+    "en": "His <b>body mass index</b> is normal.",
+    "ko": "그의 체질량 지수는 정상이다."
+   }
+  ],
+  "note": "BMI로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fossil fuels",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "화석 연료",
+  "meaning_en": "Coal, oil and gas.",
+  "examples": [
+   {
+    "en": "We need to move away from <b>fossil fuels</b>.",
+    "ko": "화석 연료에서 벗어나야 한다."
+   }
+  ],
+  "note": "fossil은 화석이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "charging station",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "충전소",
+  "meaning_en": "A place to charge electric cars.",
+  "examples": [
+   {
+    "en": "Is there a <b>charging station</b> nearby?",
+    "ko": "근처에 충전소 있어?"
+   }
+  ],
+  "note": "EV charger라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carbon tax",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄소세",
+  "meaning_en": "A tax on carbon emissions.",
+  "examples": [
+   {
+    "en": "The government proposed a <b>carbon tax</b>.",
+    "ko": "정부가 탄소세를 제안했다."
+   }
+  ],
+  "note": "carbon은 탄소예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "climate change",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기후 변화",
+  "meaning_en": "Long-term changes in the Earth's climate.",
+  "examples": [
+   {
+    "en": "<b>Climate change</b> affects everyone.",
+    "ko": "기후 변화는 모두에게 영향을 준다."
+   }
+  ],
+  "note": "climate crisis라는 말도 늘었어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "global warming",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "지구 온난화",
+  "meaning_en": "The rise in Earth's average temperature.",
+  "examples": [
+   {
+    "en": "<b>Global warming</b> is melting the ice.",
+    "ko": "지구 온난화로 얼음이 녹고 있다."
+   }
+  ],
+  "note": "warming은 따뜻해짐이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "extreme weather",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이상 기후",
+  "meaning_en": "Unusually severe weather.",
+  "examples": [
+   {
+    "en": "<b>Extreme weather</b> is getting more common.",
+    "ko": "이상 기후가 잦아지고 있다."
+   }
+  ],
+  "note": "extreme은 극단적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plastic pollution",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "플라스틱 오염",
+  "meaning_en": "Harm from plastic waste in nature.",
+  "examples": [
+   {
+    "en": "<b>Plastic pollution</b> is choking the oceans.",
+    "ko": "플라스틱 오염이 바다를 질식시키고 있다."
+   }
+  ],
+  "note": "pollution은 오염이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "food waste",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음식물 쓰레기",
+  "meaning_en": "Food that is thrown away.",
+  "examples": [
+   {
+    "en": "Plan meals to cut <b>food waste</b>.",
+    "ko": "식단을 계획해서 음식물 쓰레기를 줄여."
+   }
+  ],
+  "note": "waste는 쓰레기, 낭비예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "compost heap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "퇴비 더미",
+  "meaning_en": "A pile of food scraps that turns into soil.",
+  "examples": [
+   {
+    "en": "Throw the peels on the <b>compost heap</b>.",
+    "ko": "껍질은 퇴비 더미에 버려."
+   }
+  ],
+  "note": "compost bin은 통이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "recycling program",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재활용 프로그램",
+  "meaning_en": "A system for collecting things to reuse.",
+  "examples": [
+   {
+    "en": "Our town started a new <b>recycling program</b>.",
+    "ko": "우리 동네가 새 재활용 제도를 시작했다."
+   }
+  ],
+  "note": "recycle은 재활용하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "single-use plastic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "일회용 플라스틱",
+  "meaning_en": "Plastic used once and thrown away.",
+  "examples": [
+   {
+    "en": "The café banned <b>single-use plastic</b>.",
+    "ko": "그 카페는 일회용 플라스틱을 금지했다."
+   }
+  ],
+  "note": "single-use는 일회용의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reusable bag",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "장바구니, 재사용 가방",
+  "meaning_en": "A bag you can use many times.",
+  "examples": [
+   {
+    "en": "Bring a <b>reusable bag</b> to the store.",
+    "ko": "가게 갈 때 장바구니 챙겨."
+   }
+  ],
+  "note": "reuse는 재사용하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "water shortage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "물 부족",
+  "meaning_en": "Not having enough water.",
+  "examples": [
+   {
+    "en": "The city faces a <b>water shortage</b>.",
+    "ko": "그 도시는 물 부족을 겪고 있다."
+   }
+  ],
+  "note": "shortage는 부족이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "air quality",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대기 질",
+  "meaning_en": "How clean or dirty the air is.",
+  "examples": [
+   {
+    "en": "<b>Air quality</b> is poor today.",
+    "ko": "오늘 대기 질이 나쁘다."
+   }
+  ],
+  "note": "AQI는 대기질 지수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "smog alert",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스모그 경보",
+  "meaning_en": "A warning about polluted air.",
+  "examples": [
+   {
+    "en": "There's a <b>smog alert</b>; stay inside.",
+    "ko": "스모그 경보야. 실내에 있어."
+   }
+  ],
+  "note": "smog는 smoke + fog예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fine dust",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미세먼지",
+  "meaning_en": "Tiny particles of dust in the air.",
+  "examples": [
+   {
+    "en": "<b>Fine dust</b> levels are high today.",
+    "ko": "오늘 미세먼지 수치가 높다."
+   }
+  ],
+  "note": "영어권에선 particulate matter(PM)가 더 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "natural disaster",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자연재해",
+  "meaning_en": "A disaster caused by nature.",
+  "examples": [
+   {
+    "en": "Floods are the most common <b>natural disaster</b> here.",
+    "ko": "이곳에선 홍수가 가장 흔한 자연재해다."
+   }
+  ],
+  "note": "disaster는 재난이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "evacuation order",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대피 명령",
+  "meaning_en": "An official order to leave an area.",
+  "examples": [
+   {
+    "en": "An <b>evacuation order</b> was issued for the coast.",
+    "ko": "해안 지역에 대피 명령이 내려졌다."
+   }
+  ],
+  "note": "evacuate는 대피하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emergency kit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비상 키트",
+  "meaning_en": "A bag of supplies for emergencies.",
+  "examples": [
+   {
+    "en": "Keep an <b>emergency kit</b> in your car.",
+    "ko": "차에 비상 키트를 둬."
+   }
+  ],
+  "note": "kit는 장비 세트예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wind chill",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "체감 온도",
+  "meaning_en": "How cold it feels because of wind.",
+  "examples": [
+   {
+    "en": "With the <b>wind chill</b>, it feels like minus 20.",
+    "ko": "체감 온도는 영하 20도다."
+   }
+  ],
+  "note": "chill은 냉기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weather advisory",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기상 주의보",
+  "meaning_en": "An official weather warning.",
+  "examples": [
+   {
+    "en": "There's a <b>weather advisory</b> for snow.",
+    "ko": "눈 때문에 기상 주의보가 있다."
+   }
+  ],
+  "note": "warning은 경보로 더 강해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "drug test",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "약물 검사",
+  "meaning_en": "A test for illegal drugs.",
+  "examples": [
+   {
+    "en": "The job requires a <b>drug test</b>.",
+    "ko": "그 일자리는 약물 검사가 필요하다."
+   }
+  ],
+  "note": "drug는 약, 마약 둘 다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "invoice number",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "송장 번호, 청구서 번호",
+  "meaning_en": "The ID number on a bill.",
+  "examples": [
+   {
+    "en": "Please include the <b>invoice number</b>.",
+    "ko": "청구서 번호를 꼭 적어 주세요."
+   }
+  ],
+  "note": "invoice는 청구서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "freelance contract",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "프리랜서 계약",
+  "meaning_en": "A work agreement for an independent worker.",
+  "examples": [
+   {
+    "en": "I signed a six-month <b>freelance contract</b>.",
+    "ko": "6개월 프리랜서 계약을 맺었다."
+   }
+  ],
+  "note": "freelancer는 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deadline crunch",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "마감 압박",
+  "meaning_en": "A stressful rush before a deadline.",
+  "examples": [
+   {
+    "en": "We're in a <b>deadline crunch</b> this week.",
+    "ko": "이번 주는 마감에 쫓기고 있다."
+   }
+  ],
+  "note": "crunch는 위기, 압박이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lint roller",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "돌돌이, 먼지 제거 롤러",
+  "meaning_en": "A sticky roller for removing fluff.",
+  "examples": [
+   {
+    "en": "Use a <b>lint roller</b> on your coat.",
+    "ko": "코트에 돌돌이 좀 밀어."
+   }
+  ],
+  "note": "lint는 보풀이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "potting soil",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화분용 흙, 분갈이 흙",
+  "meaning_en": "Soil for growing plants in pots.",
+  "examples": [
+   {
+    "en": "Buy a bag of <b>potting soil</b>.",
+    "ko": "분갈이 흙 한 포대 사 와."
+   }
+  ],
+  "note": "pot은 화분이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sink drain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "싱크대 배수구",
+  "meaning_en": "The hole where water leaves a sink.",
+  "examples": [
+   {
+    "en": "Hair clogged the <b>sink drain</b>.",
+    "ko": "머리카락이 배수구를 막았다."
+   }
+  ],
+  "note": "drain은 배수구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chef's knife",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "식칼, 셰프 나이프",
+  "meaning_en": "A large all-purpose kitchen knife.",
+  "examples": [
+   {
+    "en": "A good <b>chef's knife</b> makes cooking easier.",
+    "ko": "좋은 식칼이 있으면 요리가 쉬워진다."
+   }
+  ],
+  "note": "chef's는 요리사의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "zip-top bag",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "지퍼백",
+  "meaning_en": "A plastic bag that seals with a zipper.",
+  "examples": [
+   {
+    "en": "Put the leftovers in a <b>zip-top bag</b>.",
+    "ko": "남은 음식은 지퍼백에 넣어."
+   }
+  ],
+  "note": "상표명 Ziploc도 흔히 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mop bucket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "걸레 물통",
+  "meaning_en": "A bucket for a wet mop.",
+  "examples": [
+   {
+    "en": "Fill the <b>mop bucket</b> with warm water.",
+    "ko": "걸레 물통에 따뜻한 물을 채워."
+   }
+  ],
+  "note": "mop은 대걸레예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "masking tape",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마스킹 테이프",
+  "meaning_en": "Paper tape that peels off easily.",
+  "examples": [
+   {
+    "en": "Use <b>masking tape</b> before painting.",
+    "ko": "칠하기 전에 마스킹 테이프를 붙여."
+   }
+  ],
+  "note": "mask는 가리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "return address",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보내는 사람 주소",
+  "meaning_en": "The sender's address on mail.",
+  "examples": [
+   {
+    "en": "Write your <b>return address</b> on the envelope.",
+    "ko": "봉투에 보내는 사람 주소를 써."
+   }
+  ],
+  "note": "반송될 때 쓰는 주소라는 뜻이에요."
+ }
+]

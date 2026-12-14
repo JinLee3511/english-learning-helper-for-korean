@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "open-source software",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "오픈 소스 소프트웨어",
+  "meaning_en": "Software whose code anyone can use and change.",
+  "examples": [
+   {
+    "en": "Linux is <b>open-source software</b>.",
+    "ko": "리눅스는 오픈 소스 소프트웨어다."
+   }
+  ],
+  "note": "source는 원본이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "source code",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "소스 코드",
+  "meaning_en": "The original code of a program.",
+  "examples": [
+   {
+    "en": "They leaked the game's <b>source code</b>.",
+    "ko": "그들이 게임 소스 코드를 유출했다."
+   }
+  ],
+  "note": "code는 프로그램 명령어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "web developer",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "웹 개발자",
+  "meaning_en": "A person who builds websites.",
+  "examples": [
+   {
+    "en": "She works as a freelance <b>web developer</b>.",
+    "ko": "그녀는 프리랜서 웹 개발자로 일한다."
+   }
+  ],
+  "note": "front-end, back-end로 나뉘어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "data scientist",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "데이터 과학자",
+  "meaning_en": "A person who analyzes large data sets.",
+  "examples": [
+   {
+    "en": "The <b>data scientist</b> found a pattern.",
+    "ko": "데이터 과학자가 패턴을 찾아냈다."
+   }
+  ],
+  "note": "analyze는 분석하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tech support",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "기술 지원팀",
+  "meaning_en": "Help for computer and software problems.",
+  "examples": [
+   {
+    "en": "I spent an hour on the phone with <b>tech support</b>.",
+    "ko": "기술 지원팀과 한 시간 통화했다."
+   }
+  ],
+  "note": "Have you tried turning it off and on?이 단골 질문이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "help desk",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "헬프 데스크, 지원 창구",
+  "meaning_en": "A service that answers users' problems.",
+  "examples": [
+   {
+    "en": "Send a ticket to the <b>help desk</b>.",
+    "ko": "헬프 데스크에 요청을 넣어."
+   }
+  ],
+  "note": "ticket은 문의 건이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "password reset",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "비밀번호 재설정",
+  "meaning_en": "Creating a new password after forgetting one.",
+  "examples": [
+   {
+    "en": "Click here for a <b>password reset</b>.",
+    "ko": "비밀번호 재설정은 여기를 누르세요."
+   }
+  ],
+  "note": "reset은 초기화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cyber attack",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사이버 공격",
+  "meaning_en": "An attack on computer systems.",
+  "examples": [
+   {
+    "en": "The hospital was hit by a <b>cyber attack</b>.",
+    "ko": "병원이 사이버 공격을 당했다."
+   }
+  ],
+  "note": "cyberattack으로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "computer virus",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "컴퓨터 바이러스",
+  "meaning_en": "Harmful code that spreads between computers.",
+  "examples": [
+   {
+    "en": "The attachment contained a <b>computer virus</b>.",
+    "ko": "첨부 파일에 바이러스가 있었다."
+   }
+  ],
+  "note": "malware는 악성 프로그램 전체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spam filter",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스팸 필터",
+  "meaning_en": "A tool that blocks junk email.",
+  "examples": [
+   {
+    "en": "The invitation got caught in my <b>spam filter</b>.",
+    "ko": "초대장이 스팸 필터에 걸렸다."
+   }
+  ],
+  "note": "filter는 거르는 장치예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bot account",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "봇 계정",
+  "meaning_en": "A social media account run by software.",
+  "examples": [
+   {
+    "en": "Half the followers are <b>bot accounts</b>.",
+    "ko": "팔로워 절반이 봇 계정이다."
+   }
+  ],
+  "note": "bot은 robot의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "troll farm",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "여론 조작 집단",
+  "meaning_en": "A group paid to post divisive content online.",
+  "examples": [
+   {
+    "en": "A <b>troll farm</b> spread the rumors.",
+    "ko": "여론 조작 집단이 소문을 퍼뜨렸다."
+   }
+  ],
+  "note": "troll은 악성 게시자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "content moderation",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "콘텐츠 검열·관리",
+  "meaning_en": "Reviewing and removing harmful posts.",
+  "examples": [
+   {
+    "en": "<b>Content moderation</b> is a tough job.",
+    "ko": "콘텐츠 관리는 힘든 일이다."
+   }
+  ],
+  "note": "moderate는 조정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "privacy policy",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "개인정보 처리방침",
+  "meaning_en": "A document explaining how data is used.",
+  "examples": [
+   {
+    "en": "The app updated its <b>privacy policy</b>.",
+    "ko": "앱이 개인정보 처리방침을 바꿨다."
+   }
+  ],
+  "note": "policy는 방침이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "push notification",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "푸시 알림",
+  "meaning_en": "An alert sent by an app to your phone.",
+  "examples": [
+   {
+    "en": "I turned off <b>push notifications</b>.",
+    "ko": "푸시 알림을 껐다."
+   }
+  ],
+  "note": "push는 밀어 보내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "app permissions",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "앱 권한",
+  "meaning_en": "Access an app has to your phone's features.",
+  "examples": [
+   {
+    "en": "Check the <b>app permissions</b> before installing.",
+    "ko": "설치 전에 앱 권한을 확인해."
+   }
+  ],
+  "note": "permission은 허가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "location tracking",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "위치 추적",
+  "meaning_en": "Recording where a device is.",
+  "examples": [
+   {
+    "en": "Turn off <b>location tracking</b> for privacy.",
+    "ko": "사생활 보호를 위해 위치 추적을 꺼."
+   }
+  ],
+  "note": "track은 추적하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "screen reader",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "화면 낭독기",
+  "meaning_en": "Software that reads screen text aloud.",
+  "examples": [
+   {
+    "en": "Blind users rely on <b>screen readers</b>.",
+    "ko": "시각 장애인은 화면 낭독기에 의존한다."
+   }
+  ],
+  "note": "접근성 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "smart speaker",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스마트 스피커, AI 스피커",
+  "meaning_en": "A speaker you control by voice.",
+  "examples": [
+   {
+    "en": "I ask the <b>smart speaker</b> for the weather.",
+    "ko": "AI 스피커에게 날씨를 묻는다."
+   }
+  ],
+  "note": "voice assistant가 들어 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "search history",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "검색 기록",
+  "meaning_en": "A list of things you searched online.",
+  "examples": [
+   {
+    "en": "Clear your <b>search history</b>.",
+    "ko": "검색 기록을 지워."
+   }
+  ],
+  "note": "clear는 지우다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "server farm",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "서버 팜, 대규모 서버 시설",
+  "meaning_en": "A large group of servers in one place.",
+  "examples": [
+   {
+    "en": "The <b>server farm</b> uses huge amounts of power.",
+    "ko": "서버 팜은 막대한 전력을 쓴다."
+   }
+  ],
+  "note": "data center와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tech giant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "거대 IT 기업, 빅테크",
+  "meaning_en": "A very large technology company.",
+  "examples": [
+   {
+    "en": "Regulators are targeting <b>tech giants</b>.",
+    "ko": "규제 당국이 빅테크를 겨냥하고 있다."
+   }
+  ],
+  "note": "Big Tech라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "startup founder",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스타트업 창업자",
+  "meaning_en": "A person who starts a new company.",
+  "examples": [
+   {
+    "en": "The <b>startup founder</b> dropped out of college.",
+    "ko": "그 스타트업 창업자는 대학을 중퇴했다."
+   }
+  ],
+  "note": "found는 설립하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unicorn startup",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "유니콘 기업",
+  "meaning_en": "A startup valued at over $1 billion.",
+  "examples": [
+   {
+    "en": "Only a few become <b>unicorn startups</b>.",
+    "ko": "유니콘 기업이 되는 곳은 극소수다."
+   }
+  ],
+  "note": "unicorn만 써도 통해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tech bubble",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기술주 거품",
+  "meaning_en": "Overvaluation of technology companies.",
+  "examples": [
+   {
+    "en": "Some fear another <b>tech bubble</b>.",
+    "ko": "또 다른 기술주 거품을 우려하는 사람들이 있다."
+   }
+  ],
+  "note": "dot-com bubble이 유명해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "product manager",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "제품 관리자, PM",
+  "meaning_en": "A person who guides a product's development.",
+  "examples": [
+   {
+    "en": "The <b>product manager</b> set the priorities.",
+    "ko": "PM이 우선순위를 정했다."
+   }
+  ],
+  "note": "PM으로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bug report",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "버그 신고",
+  "meaning_en": "A report describing a software error.",
+  "examples": [
+   {
+    "en": "Please file a <b>bug report</b> with screenshots.",
+    "ko": "스크린샷과 함께 버그를 신고해 주세요."
+   }
+  ],
+  "note": "file은 제출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "feature request",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "기능 요청",
+  "meaning_en": "A suggestion for a new function.",
+  "examples": [
+   {
+    "en": "We got hundreds of <b>feature requests</b>.",
+    "ko": "기능 요청이 수백 건 들어왔다."
+   }
+  ],
+  "note": "feature는 기능이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "version control",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "버전 관리",
+  "meaning_en": "Tracking changes to code over time.",
+  "examples": [
+   {
+    "en": "Git is a <b>version control</b> system.",
+    "ko": "깃은 버전 관리 시스템이다."
+   }
+  ],
+  "note": "version은 판이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "code review",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "코드 리뷰",
+  "meaning_en": "Checking someone's code before it's used.",
+  "examples": [
+   {
+    "en": "My pull request is waiting for <b>code review</b>.",
+    "ko": "내 PR이 코드 리뷰를 기다리고 있다."
+   }
+  ],
+  "note": "review는 검토예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tech debt",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "기술 부채",
+  "meaning_en": "Future work caused by quick, messy solutions.",
+  "examples": [
+   {
+    "en": "Rushing created a lot of <b>tech debt</b>.",
+    "ko": "서두른 탓에 기술 부채가 쌓였다."
+   }
+  ],
+  "note": "technical debt의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "user agreement",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "이용자 동의서",
+  "meaning_en": "The contract you accept to use a service.",
+  "examples": [
+   {
+    "en": "By clicking, you accept the <b>user agreement</b>.",
+    "ko": "클릭하면 이용자 동의서에 동의하게 됩니다."
+   }
+  ],
+  "note": "agreement는 합의서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "patent pending",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "특허 출원 중",
+  "meaning_en": "A patent has been applied for but not granted.",
+  "examples": [
+   {
+    "en": "The design is <b>patent pending</b>.",
+    "ko": "그 디자인은 특허 출원 중이다."
+   }
+  ],
+  "note": "pending은 미결의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inventory turnover",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "재고 회전율",
+  "meaning_en": "How quickly stock is sold and replaced.",
+  "examples": [
+   {
+    "en": "High <b>inventory turnover</b> means strong sales.",
+    "ko": "재고 회전율이 높으면 판매가 좋다는 뜻이다."
+   }
+  ],
+  "note": "inventory는 재고예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dress code policy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "복장 규정",
+  "meaning_en": "Rules about what to wear at work.",
+  "examples": [
+   {
+    "en": "The <b>dress code policy</b> bans shorts.",
+    "ko": "복장 규정상 반바지는 금지다."
+   }
+  ],
+  "note": "dress code만 써도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "travel ban",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "여행 금지 조치, 입국 금지",
+  "meaning_en": "An order stopping travel to or from a place.",
+  "examples": [
+   {
+    "en": "The <b>travel ban</b> was lifted in June.",
+    "ko": "입국 금지 조치가 6월에 해제됐다."
+   }
+  ],
+  "note": "ban은 금지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clean sheet",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "무실점 경기",
+  "meaning_en": "A game where a team concedes no goals.",
+  "examples": [
+   {
+    "en": "The goalkeeper kept a <b>clean sheet</b>.",
+    "ko": "골키퍼가 무실점으로 막았다."
+   }
+  ],
+  "note": "미국은 shutout이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "color commentary",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "해설",
+  "meaning_en": "Expert analysis during a sports broadcast.",
+  "examples": [
+   {
+    "en": "The former player provides <b>color commentary</b>.",
+    "ko": "전직 선수가 해설을 맡는다."
+   }
+  ],
+  "note": "play-by-play는 중계예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "play-by-play",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "경기 중계, 실황",
+  "meaning_en": "A detailed description of each moment.",
+  "examples": [
+   {
+    "en": "He did the radio <b>play-by-play</b> for decades.",
+    "ko": "그는 수십 년간 라디오 중계를 했다."
+   }
+  ],
+  "note": "비유로 자세한 설명도 뜻해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "transfer window",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "이적 시장 기간",
+  "meaning_en": "The period when soccer clubs can sign players.",
+  "examples": [
+   {
+    "en": "The club was busy in the <b>transfer window</b>.",
+    "ko": "그 구단은 이적 시장에서 바빴다."
+   }
+  ],
+  "note": "window는 기간이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "salary cap",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "샐러리 캡, 연봉 총액 상한",
+  "meaning_en": "A limit on a team's total player pay.",
+  "examples": [
+   {
+    "en": "The <b>salary cap</b> keeps teams competitive.",
+    "ko": "샐러리 캡이 팀 간 균형을 유지한다."
+   }
+  ],
+  "note": "cap은 상한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "draft pick",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "드래프트 지명권, 지명 선수",
+  "meaning_en": "A player chosen in a league draft.",
+  "examples": [
+   {
+    "en": "He was the first <b>draft pick</b>.",
+    "ko": "그는 드래프트 1순위였다."
+   }
+  ],
+  "note": "draft는 신인 선발이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "free agent",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "자유 계약 선수, FA",
+  "meaning_en": "A player free to sign with any team.",
+  "examples": [
+   {
+    "en": "She became a <b>free agent</b> this year.",
+    "ko": "그녀는 올해 FA가 됐다."
+   }
+  ],
+  "note": "FA로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rookie season",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "데뷔 시즌, 신인 시즌",
+  "meaning_en": "A player's first season.",
+  "examples": [
+   {
+    "en": "He won an award in his <b>rookie season</b>.",
+    "ko": "그는 신인 시즌에 상을 받았다."
+   }
+  ],
+  "note": "rookie는 신인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade deadline",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "트레이드 마감일",
+  "meaning_en": "The last day teams can trade players.",
+  "examples": [
+   {
+    "en": "They made a deal before the <b>trade deadline</b>.",
+    "ko": "트레이드 마감일 전에 거래를 성사시켰다."
+   }
+  ],
+  "note": "deadline은 마감 기한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "doping scandal",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "도핑 스캔들",
+  "meaning_en": "A scandal involving banned drugs in sport.",
+  "examples": [
+   {
+    "en": "The <b>doping scandal</b> cost him his medals.",
+    "ko": "도핑 스캔들로 그는 메달을 박탈당했다."
+   }
+  ],
+  "note": "doping은 금지 약물 사용이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "upset victory",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "이변의 승리",
+  "meaning_en": "A surprising win by the weaker side.",
+  "examples": [
+   {
+    "en": "It was the biggest <b>upset victory</b> of the tournament.",
+    "ko": "대회 최대 이변이었다."
+   }
+  ],
+  "note": "upset은 이변이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "underdog story",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "약자의 반란 이야기",
+  "meaning_en": "A story where the weaker side succeeds.",
+  "examples": [
+   {
+    "en": "Everyone loves an <b>underdog story</b>.",
+    "ko": "누구나 약자의 반란을 좋아한다."
+   }
+  ],
+  "note": "underdog은 약자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "video referee",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "비디오 판독 심판",
+  "meaning_en": "An official who reviews plays on video.",
+  "examples": [
+   {
+    "en": "The <b>video referee</b> overturned the goal.",
+    "ko": "비디오 판독으로 골이 취소됐다."
+   }
+  ],
+  "note": "VAR이 대표적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sprint finish",
+  "type": "단어 · 명사",
+  "context": "일상 · 스포츠",
+  "meaning_ko": "막판 스퍼트",
+  "meaning_en": "A burst of speed at the end of a race.",
+  "examples": [
+   {
+    "en": "She won with a <b>sprint finish</b>.",
+    "ko": "그녀는 막판 스퍼트로 이겼다."
+   }
+  ],
+  "note": "sprint는 전력 질주예요."
+ }
+]

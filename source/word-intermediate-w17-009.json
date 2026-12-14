@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "home renovation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집 리모델링",
+  "meaning_en": "Repairing and improving a house.",
+  "examples": [
+   {
+    "en": "The <b>home renovation</b> took six months.",
+    "ko": "집 리모델링에 여섯 달이 걸렸다."
+   }
+  ],
+  "note": "'리모델링'보다 renovation이 자연스러워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fixer-upper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수리가 필요한 싼 집",
+  "meaning_en": "A cheap house that needs a lot of work.",
+  "examples": [
+   {
+    "en": "We bought a <b>fixer-upper</b> and fixed it ourselves.",
+    "ko": "수리할 게 많은 집을 사서 직접 고쳤다."
+   }
+  ],
+  "note": "fix up은 손보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "open house",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집 공개 관람, 학교 공개 행사",
+  "meaning_en": "A time when a home for sale is open to visitors.",
+  "examples": [
+   {
+    "en": "There's an <b>open house</b> on Sunday.",
+    "ko": "일요일에 집 공개 관람이 있다."
+   }
+  ],
+  "note": "학교 행사 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "real estate agent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부동산 중개인",
+  "meaning_en": "A person who helps buy or sell homes.",
+  "examples": [
+   {
+    "en": "Our <b>real estate agent</b> found us a great place.",
+    "ko": "부동산 중개인이 좋은 집을 찾아 줬다."
+   }
+  ],
+  "note": "realtor라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "asking price",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "호가, 판매 희망가",
+  "meaning_en": "The price a seller wants.",
+  "examples": [
+   {
+    "en": "They paid above the <b>asking price</b>.",
+    "ko": "그들은 호가보다 더 주고 샀다."
+   }
+  ],
+  "note": "ask는 요구하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bidding war",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "입찰 경쟁",
+  "meaning_en": "Buyers competing by raising offers.",
+  "examples": [
+   {
+    "en": "A <b>bidding war</b> pushed the price up.",
+    "ko": "입찰 경쟁으로 가격이 치솟았다."
+   }
+  ],
+  "note": "bid는 입찰하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "home inspection",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주택 점검",
+  "meaning_en": "A check of a house's condition before buying.",
+  "examples": [
+   {
+    "en": "The <b>home inspection</b> found a roof leak.",
+    "ko": "주택 점검에서 지붕 누수가 발견됐다."
+   }
+  ],
+  "note": "inspect는 점검하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "floor plan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "평면도",
+  "meaning_en": "A drawing of a home's layout.",
+  "examples": [
+   {
+    "en": "I love the <b>floor plan</b> of this apartment.",
+    "ko": "이 아파트 평면도가 마음에 든다."
+   }
+  ],
+  "note": "layout이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "square footage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "평수, 면적",
+  "meaning_en": "The size of a space in square feet.",
+  "examples": [
+   {
+    "en": "What's the <b>square footage</b>?",
+    "ko": "면적이 어떻게 돼요?"
+   }
+  ],
+  "note": "한국의 '평'과 같은 쓰임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "walk-in closet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "드레스룸",
+  "meaning_en": "A closet big enough to walk into.",
+  "examples": [
+   {
+    "en": "The bedroom has a <b>walk-in closet</b>.",
+    "ko": "침실에 드레스룸이 있다."
+   }
+  ],
+  "note": "'드레스룸'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "en suite bathroom",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방에 딸린 욕실",
+  "meaning_en": "A bathroom attached to a bedroom.",
+  "examples": [
+   {
+    "en": "The master bedroom has an <b>en suite bathroom</b>.",
+    "ko": "안방에 욕실이 딸려 있다."
+   }
+  ],
+  "note": "프랑스어에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hardwood floor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원목 마루",
+  "meaning_en": "A floor made of solid wood.",
+  "examples": [
+   {
+    "en": "Take off your shoes; it's a <b>hardwood floor</b>.",
+    "ko": "원목 마루니까 신발 벗어."
+   }
+  ],
+  "note": "hardwood는 단단한 나무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "central heating",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "중앙 난방",
+  "meaning_en": "A system heating a whole building.",
+  "examples": [
+   {
+    "en": "The apartment has <b>central heating</b>.",
+    "ko": "그 아파트는 중앙 난방이다."
+   }
+  ],
+  "note": "central은 중앙의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underfloor heating",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바닥 난방",
+  "meaning_en": "Heating under the floor.",
+  "examples": [
+   {
+    "en": "Korean homes have <b>underfloor heating</b>.",
+    "ko": "한국 집은 바닥 난방을 한다."
+   }
+  ],
+  "note": "ondol을 설명할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "double glazing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이중창",
+  "meaning_en": "Windows with two layers of glass.",
+  "examples": [
+   {
+    "en": "<b>Double glazing</b> keeps the noise out.",
+    "ko": "이중창이 소음을 막아 준다."
+   }
+  ],
+  "note": "glaze는 유리를 끼우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leaky faucet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "물 새는 수도꼭지",
+  "meaning_en": "A tap that drips.",
+  "examples": [
+   {
+    "en": "The <b>leaky faucet</b> kept me up all night.",
+    "ko": "물 새는 소리에 밤새 잠을 못 잤다."
+   }
+  ],
+  "note": "leak은 새다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mold problem",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "곰팡이 문제",
+  "meaning_en": "Harmful mold growing in a home.",
+  "examples": [
+   {
+    "en": "The bathroom has a <b>mold problem</b>.",
+    "ko": "욕실에 곰팡이 문제가 있다."
+   }
+  ],
+  "note": "영국은 mould예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pest control",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해충 방제",
+  "meaning_en": "Removing insects or rodents from a building.",
+  "examples": [
+   {
+    "en": "We called <b>pest control</b> about the mice.",
+    "ko": "쥐 때문에 방역 업체를 불렀다."
+   }
+  ],
+  "note": "pest는 해충이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "power tool",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전동 공구",
+  "meaning_en": "A tool that runs on electricity.",
+  "examples": [
+   {
+    "en": "Be careful with <b>power tools</b>.",
+    "ko": "전동 공구는 조심해서 써."
+   }
+  ],
+  "note": "power는 동력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cordless drill",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무선 드릴",
+  "meaning_en": "A battery-powered drill.",
+  "examples": [
+   {
+    "en": "Hand me the <b>cordless drill</b>.",
+    "ko": "무선 드릴 좀 줘."
+   }
+  ],
+  "note": "cord는 전선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paint roller",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "페인트 롤러",
+  "meaning_en": "A roller for painting walls.",
+  "examples": [
+   {
+    "en": "A <b>paint roller</b> is faster than a brush.",
+    "ko": "롤러가 붓보다 빠르다."
+   }
+  ],
+  "note": "roll은 굴리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paintbrush",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "붓, 페인트 붓",
+  "meaning_en": "A brush for painting.",
+  "examples": [
+   {
+    "en": "Wash the <b>paintbrush</b> right away.",
+    "ko": "붓은 바로 씻어."
+   }
+  ],
+  "note": "brush는 솔이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop cloth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바닥 보호 천",
+  "meaning_en": "A sheet that protects floors while painting.",
+  "examples": [
+   {
+    "en": "Lay down a <b>drop cloth</b> first.",
+    "ko": "먼저 바닥에 보호 천을 깔아."
+   }
+  ],
+  "note": "drop sheet라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "light fixture",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조명 기구",
+  "meaning_en": "A lamp attached to a wall or ceiling.",
+  "examples": [
+   {
+    "en": "We replaced the old <b>light fixtures</b>.",
+    "ko": "낡은 조명 기구를 바꿨다."
+   }
+  ],
+  "note": "fixture는 붙박이 설비예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smoke alarm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화재 경보기",
+  "meaning_en": "A device that beeps when it detects smoke.",
+  "examples": [
+   {
+    "en": "The <b>smoke alarm</b> went off when I made toast.",
+    "ko": "토스트 굽는데 화재 경보기가 울렸다."
+   }
+  ],
+  "note": "smoke detector라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carbon monoxide detector",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "일산화탄소 감지기",
+  "meaning_en": "A device that detects a deadly gas.",
+  "examples": [
+   {
+    "en": "Every home needs a <b>carbon monoxide detector</b>.",
+    "ko": "모든 집엔 일산화탄소 감지기가 필요하다."
+   }
+  ],
+  "note": "CO detector로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "home security system",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "홈 보안 시스템",
+  "meaning_en": "Alarms and cameras that protect a house.",
+  "examples": [
+   {
+    "en": "They installed a <b>home security system</b>.",
+    "ko": "그들은 홈 보안 시스템을 설치했다."
+   }
+  ],
+  "note": "security는 보안이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "motion sensor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "동작 감지 센서",
+  "meaning_en": "A device that detects movement.",
+  "examples": [
+   {
+    "en": "The light has a <b>motion sensor</b>.",
+    "ko": "그 조명엔 동작 감지 센서가 있다."
+   }
+  ],
+  "note": "motion은 움직임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "garage sale",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "차고 세일",
+  "meaning_en": "Selling used things from your garage.",
+  "examples": [
+   {
+    "en": "We sold old toys at a <b>garage sale</b>.",
+    "ko": "차고 세일에서 옛날 장난감을 팔았다."
+   }
+  ],
+  "note": "yard sale도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flea market",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "벼룩시장",
+  "meaning_en": "An outdoor market for used goods.",
+  "examples": [
+   {
+    "en": "I found this lamp at a <b>flea market</b>.",
+    "ko": "이 램프는 벼룩시장에서 찾았다."
+   }
+  ],
+  "note": "flea는 벼룩이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "secondhand clothes",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "중고 옷",
+  "meaning_en": "Clothes that someone else owned before.",
+  "examples": [
+   {
+    "en": "I mostly buy <b>secondhand clothes</b>.",
+    "ko": "나는 주로 중고 옷을 산다."
+   }
+  ],
+  "note": "secondhand는 중고의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vintage shop",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "빈티지 가게",
+  "meaning_en": "A shop selling old, stylish items.",
+  "examples": [
+   {
+    "en": "She found a leather jacket at a <b>vintage shop</b>.",
+    "ko": "그녀는 빈티지 가게에서 가죽 재킷을 찾았다."
+   }
+  ],
+  "note": "vintage는 오래되고 멋스러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hand-me-downs",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "물려받은 옷",
+  "meaning_en": "Clothes passed down from older siblings.",
+  "examples": [
+   {
+    "en": "I grew up wearing <b>hand-me-downs</b>.",
+    "ko": "나는 물려받은 옷을 입고 자랐다."
+   }
+  ],
+  "note": "hand down은 물려주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dry cleaning",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "드라이클리닝",
+  "meaning_en": "Cleaning clothes with chemicals, not water.",
+  "examples": [
+   {
+    "en": "Pick up the <b>dry cleaning</b> on your way home.",
+    "ko": "오는 길에 세탁소 옷 찾아 와."
+   }
+  ],
+  "note": "dry cleaner's는 세탁소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stain remover",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "얼룩 제거제",
+  "meaning_en": "A product that removes stains.",
+  "examples": [
+   {
+    "en": "Spray some <b>stain remover</b> on it.",
+    "ko": "얼룩 제거제를 좀 뿌려."
+   }
+  ],
+  "note": "stain은 얼룩이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "laundry detergent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세탁 세제",
+  "meaning_en": "Soap for washing clothes.",
+  "examples": [
+   {
+    "en": "We're out of <b>laundry detergent</b>.",
+    "ko": "세탁 세제가 떨어졌다."
+   }
+  ],
+  "note": "detergent는 세제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "machine washable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "세탁기 사용 가능한",
+  "meaning_en": "Safe to wash in a washing machine.",
+  "examples": [
+   {
+    "en": "Is this sweater <b>machine washable</b>?",
+    "ko": "이 스웨터 세탁기 돌려도 돼?"
+   }
+  ],
+  "note": "-able은 ~할 수 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hand wash only",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손세탁 전용",
+  "meaning_en": "A label meaning wash by hand.",
+  "examples": [
+   {
+    "en": "The tag says <b>hand wash only</b>.",
+    "ko": "라벨에 손세탁 전용이라고 적혀 있다."
+   }
+  ],
+  "note": "세탁 라벨 문구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shrinkage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "줄어듦, 수축",
+  "meaning_en": "Clothes getting smaller after washing.",
+  "examples": [
+   {
+    "en": "Expect some <b>shrinkage</b> with cotton.",
+    "ko": "면은 좀 줄어들 수 있어."
+   }
+  ],
+  "note": "shrink는 줄어들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dress shirt",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "와이셔츠",
+  "meaning_en": "A formal shirt with a collar.",
+  "examples": [
+   {
+    "en": "Wear a <b>dress shirt</b> to the interview.",
+    "ko": "면접엔 와이셔츠를 입어."
+   }
+  ],
+  "note": "'와이셔츠'는 white shirt에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "button-down shirt",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "버튼다운 셔츠",
+  "meaning_en": "A shirt with buttons down the front.",
+  "examples": [
+   {
+    "en": "A <b>button-down shirt</b> looks neat.",
+    "ko": "버튼다운 셔츠가 단정해 보인다."
+   }
+  ],
+  "note": "칼라 끝을 단추로 고정한 셔츠예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crew neck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라운드넥",
+  "meaning_en": "A round, close-fitting neckline.",
+  "examples": [
+   {
+    "en": "I prefer a <b>crew neck</b> sweater.",
+    "ko": "나는 라운드넥 스웨터가 좋다."
+   }
+  ],
+  "note": "'라운드넥'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cargo pants",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "카고 바지",
+  "meaning_en": "Loose pants with large side pockets.",
+  "examples": [
+   {
+    "en": "<b>Cargo pants</b> are back in style.",
+    "ko": "카고 바지가 다시 유행이다."
+   }
+  ],
+  "note": "cargo는 화물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skinny jeans",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스키니진",
+  "meaning_en": "Very tight jeans.",
+  "examples": [
+   {
+    "en": "I can't sit in these <b>skinny jeans</b>.",
+    "ko": "이 스키니진 입고는 못 앉겠어."
+   }
+  ],
+  "note": "skinny는 깡마른이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ankle boots",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "앵클부츠",
+  "meaning_en": "Boots that reach the ankle.",
+  "examples": [
+   {
+    "en": "<b>Ankle boots</b> go with everything.",
+    "ko": "앵클부츠는 어디에나 어울린다."
+   }
+  ],
+  "note": "ankle은 발목이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high heels",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "하이힐",
+  "meaning_en": "Shoes with tall heels.",
+  "examples": [
+   {
+    "en": "My feet hurt from these <b>high heels</b>.",
+    "ko": "이 하이힐 때문에 발이 아프다."
+   }
+  ],
+  "note": "heels만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carry-on suitcase",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "기내용 캐리어",
+  "meaning_en": "A small suitcase you can take on a plane.",
+  "examples": [
+   {
+    "en": "Everything fits in my <b>carry-on suitcase</b>.",
+    "ko": "기내용 캐리어에 다 들어간다."
+   }
+  ],
+  "note": "'캐리어'는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skincare routine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "피부 관리 루틴",
+  "meaning_en": "The steps you follow to care for your skin.",
+  "examples": [
+   {
+    "en": "My <b>skincare routine</b> has ten steps.",
+    "ko": "내 피부 관리 루틴은 10단계다."
+   }
+  ],
+  "note": "routine은 일과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sheet mask",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마스크팩",
+  "meaning_en": "A face mask soaked in serum.",
+  "examples": [
+   {
+    "en": "I use a <b>sheet mask</b> before bed.",
+    "ko": "자기 전에 마스크팩을 한다."
+   }
+  ],
+  "note": "'마스크팩'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nail salon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "네일 숍",
+  "meaning_en": "A shop for manicures.",
+  "examples": [
+   {
+    "en": "Let's go to the <b>nail salon</b> together.",
+    "ko": "같이 네일 숍 가자."
+   }
+  ],
+  "note": "'네일숍'과 같아요."
+ }
+]

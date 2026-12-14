@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "oil change",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "엔진 오일 교체",
+  "meaning_en": "Replacing a car's engine oil.",
+  "examples": [
+   {
+    "en": "My car is due for an <b>oil change</b>.",
+    "ko": "차 엔진 오일 갈 때가 됐다."
+   }
+  ],
+  "note": "due for는 ~할 때가 된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tire pressure",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "타이어 공기압",
+  "meaning_en": "How much air is in a tire.",
+  "examples": [
+   {
+    "en": "Check the <b>tire pressure</b> before a long drive.",
+    "ko": "장거리 운전 전에 타이어 공기압을 확인해."
+   }
+  ],
+  "note": "영국은 tyre예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check engine light",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "엔진 경고등",
+  "meaning_en": "A dashboard light warning of engine trouble.",
+  "examples": [
+   {
+    "en": "The <b>check engine light</b> came on.",
+    "ko": "엔진 경고등이 켜졌다."
+   }
+  ],
+  "note": "come on은 켜지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dashboard camera",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "블랙박스",
+  "meaning_en": "A camera on a car's dashboard.",
+  "examples": [
+   {
+    "en": "My <b>dashboard camera</b> recorded the crash.",
+    "ko": "블랙박스에 사고가 찍혔다."
+   }
+  ],
+  "note": "dashcam으로 줄여요. '블랙박스'는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cruise control",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "정속 주행 장치, 크루즈 컨트롤",
+  "meaning_en": "A system that keeps a car at a set speed.",
+  "examples": [
+   {
+    "en": "I use <b>cruise control</b> on the highway.",
+    "ko": "고속도로에선 크루즈 컨트롤을 쓴다."
+   }
+  ],
+  "note": "on cruise control은 비유로 '자동 모드로'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parallel parking",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "평행 주차",
+  "meaning_en": "Parking in a line between two cars.",
+  "examples": [
+   {
+    "en": "I'm terrible at <b>parallel parking</b>.",
+    "ko": "나는 평행 주차를 정말 못한다."
+   }
+  ],
+  "note": "parallel은 평행한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "three-point turn",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "세 번 꺾어 방향 전환",
+  "meaning_en": "Turning a car around in three moves.",
+  "examples": [
+   {
+    "en": "Do a <b>three-point turn</b> here.",
+    "ko": "여기서 세 번 꺾어 돌아."
+   }
+  ],
+  "note": "운전면허 시험 항목이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speed camera",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "과속 단속 카메라",
+  "meaning_en": "A camera that catches speeding cars.",
+  "examples": [
+   {
+    "en": "Slow down; there's a <b>speed camera</b>.",
+    "ko": "속도 줄여, 단속 카메라 있어."
+   }
+  ],
+  "note": "speed trap은 단속 지점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drunk driving",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "음주 운전",
+  "meaning_en": "Driving after drinking alcohol.",
+  "examples": [
+   {
+    "en": "He lost his license for <b>drunk driving</b>.",
+    "ko": "그는 음주 운전으로 면허를 잃었다."
+   }
+  ],
+  "note": "DUI라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "road rage",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "난폭 운전, 보복 운전",
+  "meaning_en": "Violent anger while driving.",
+  "examples": [
+   {
+    "en": "That was pure <b>road rage</b>.",
+    "ko": "그건 완전 보복 운전이었다."
+   }
+  ],
+  "note": "rage는 분노예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carpool lane",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "다인승 차로",
+  "meaning_en": "A lane for cars with several passengers.",
+  "examples": [
+   {
+    "en": "We can use the <b>carpool lane</b> with three people.",
+    "ko": "세 명이면 다인승 차로를 탈 수 있다."
+   }
+  ],
+  "note": "HOV lane이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toll road",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "유료 도로",
+  "meaning_en": "A road you pay to use.",
+  "examples": [
+   {
+    "en": "Take the <b>toll road</b>; it's faster.",
+    "ko": "유료 도로 타, 그게 더 빨라."
+   }
+  ],
+  "note": "toll은 통행료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "car wash",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "세차장",
+  "meaning_en": "A place where cars are washed.",
+  "examples": [
+   {
+    "en": "Let's stop by the <b>car wash</b>.",
+    "ko": "세차장 잠깐 들르자."
+   }
+  ],
+  "note": "동사구 wash the car도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rental agreement",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "임대 계약서",
+  "meaning_en": "A contract for renting something.",
+  "examples": [
+   {
+    "en": "Read the <b>rental agreement</b> carefully.",
+    "ko": "임대 계약서를 꼼꼼히 읽어."
+   }
+  ],
+  "note": "렌터카와 집 모두에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "used car",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "중고차",
+  "meaning_en": "A car that has had a previous owner.",
+  "examples": [
+   {
+    "en": "We bought a <b>used car</b> to save money.",
+    "ko": "돈을 아끼려고 중고차를 샀다."
+   }
+  ],
+  "note": "pre-owned car라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "test drive",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "시승",
+  "meaning_en": "A short drive to try a car before buying.",
+  "examples": [
+   {
+    "en": "Can I take it for a <b>test drive</b>?",
+    "ko": "시승해 볼 수 있을까요?"
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "car dealership",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "자동차 대리점",
+  "meaning_en": "A business that sells cars.",
+  "examples": [
+   {
+    "en": "The <b>car dealership</b> offered a discount.",
+    "ko": "자동차 대리점이 할인을 제안했다."
+   }
+  ],
+  "note": "dealer는 판매상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trade-in value",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "보상 판매 가격",
+  "meaning_en": "What a dealer pays for your old car.",
+  "examples": [
+   {
+    "en": "The <b>trade-in value</b> was lower than expected.",
+    "ko": "보상 판매 가격이 예상보다 낮았다."
+   }
+  ],
+  "note": "trade in은 보상 판매하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "car insurance",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "자동차 보험",
+  "meaning_en": "Insurance that covers car accidents.",
+  "examples": [
+   {
+    "en": "<b>Car insurance</b> is expensive for young drivers.",
+    "ko": "젊은 운전자는 자동차 보험료가 비싸다."
+   }
+  ],
+  "note": "auto insurance라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insurance claim",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "보험금 청구",
+  "meaning_en": "A request for money from an insurer.",
+  "examples": [
+   {
+    "en": "I filed an <b>insurance claim</b> after the accident.",
+    "ko": "사고 후 보험금 청구를 했다."
+   }
+  ],
+  "note": "file a claim이 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roadside assistance",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "긴급 출동 서비스",
+  "meaning_en": "Help for drivers whose cars break down.",
+  "examples": [
+   {
+    "en": "I called <b>roadside assistance</b> for a flat tire.",
+    "ko": "펑크 나서 긴급 출동을 불렀다."
+   }
+  ],
+  "note": "roadside는 길가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jumper cables",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "점프 케이블",
+  "meaning_en": "Cables for starting a car with a dead battery.",
+  "examples": [
+   {
+    "en": "Do you have <b>jumper cables</b>?",
+    "ko": "점프 케이블 있어?"
+   }
+  ],
+  "note": "영국은 jump leads예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dead battery",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "방전된 배터리",
+  "meaning_en": "A battery with no power left.",
+  "examples": [
+   {
+    "en": "The car won't start; it's a <b>dead battery</b>.",
+    "ko": "차가 안 켜져. 배터리 방전이야."
+   }
+  ],
+  "note": "폰 배터리에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tow-away zone",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "견인 지역",
+  "meaning_en": "An area where parked cars get towed.",
+  "examples": [
+   {
+    "en": "Don't park here; it's a <b>tow-away zone</b>.",
+    "ko": "여기 주차하지 마, 견인 지역이야."
+   }
+  ],
+  "note": "tow는 견인하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loading zone",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "화물 하차 구역",
+  "meaning_en": "A space for loading and unloading only.",
+  "examples": [
+   {
+    "en": "You can't park in the <b>loading zone</b>.",
+    "ko": "하차 구역엔 주차 못 해."
+   }
+  ],
+  "note": "load는 싣다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parking permit",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "주차 허가증",
+  "meaning_en": "A pass that lets you park in an area.",
+  "examples": [
+   {
+    "en": "Residents need a <b>parking permit</b>.",
+    "ko": "주민은 주차 허가증이 필요하다."
+   }
+  ],
+  "note": "permit은 허가증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "street parking",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "노상 주차",
+  "meaning_en": "Parking on the side of a street.",
+  "examples": [
+   {
+    "en": "There's no <b>street parking</b> downtown.",
+    "ko": "시내엔 노상 주차 자리가 없다."
+   }
+  ],
+  "note": "off-street parking은 주차장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "valet parking",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "발레 파킹, 대리 주차",
+  "meaning_en": "A service where staff park your car.",
+  "examples": [
+   {
+    "en": "The restaurant offers <b>valet parking</b>.",
+    "ko": "그 식당은 발레 파킹을 해 준다."
+   }
+  ],
+  "note": "valet는 시종이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "traffic cone",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "라바콘, 교통 고깔",
+  "meaning_en": "An orange cone used on roads.",
+  "examples": [
+   {
+    "en": "Workers set out <b>traffic cones</b>.",
+    "ko": "작업자들이 고깔을 세워 놓았다."
+   }
+  ],
+  "note": "'라바콘'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "construction zone",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "공사 구간",
+  "meaning_en": "An area where road work is happening.",
+  "examples": [
+   {
+    "en": "Slow down in the <b>construction zone</b>.",
+    "ko": "공사 구간에선 속도를 줄여."
+   }
+  ],
+  "note": "work zone이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "road closure",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "도로 통제",
+  "meaning_en": "When a road is shut to traffic.",
+  "examples": [
+   {
+    "en": "There's a <b>road closure</b> for the marathon.",
+    "ko": "마라톤 때문에 도로가 통제된다."
+   }
+  ],
+  "note": "closure는 폐쇄예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guardrail",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "가드레일",
+  "meaning_en": "A barrier along the edge of a road.",
+  "examples": [
+   {
+    "en": "The car hit the <b>guardrail</b>.",
+    "ko": "차가 가드레일을 들이받았다."
+   }
+  ],
+  "note": "guard는 보호하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on-ramp",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "고속도로 진입로",
+  "meaning_en": "A road for entering a highway.",
+  "examples": [
+   {
+    "en": "Take the next <b>on-ramp</b>.",
+    "ko": "다음 진입로로 들어가."
+   }
+  ],
+  "note": "나가는 길은 off-ramp예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rest area",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "휴게소",
+  "meaning_en": "A stop beside a highway with toilets and food.",
+  "examples": [
+   {
+    "en": "Let's take a break at the next <b>rest area</b>.",
+    "ko": "다음 휴게소에서 쉬자."
+   }
+  ],
+  "note": "rest stop이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scenic route",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "경치 좋은 길",
+  "meaning_en": "A slower road with nice views.",
+  "examples": [
+   {
+    "en": "We took the <b>scenic route</b> along the coast.",
+    "ko": "해안을 따라 경치 좋은 길로 갔다."
+   }
+  ],
+  "note": "scenic은 경치 좋은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bike share",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "공유 자전거",
+  "meaning_en": "A system for renting bikes around a city.",
+  "examples": [
+   {
+    "en": "I use the <b>bike share</b> to get to work.",
+    "ko": "출근할 때 공유 자전거를 탄다."
+   }
+  ],
+  "note": "bike-sharing이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "e-bike",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "전기 자전거",
+  "meaning_en": "A bicycle with an electric motor.",
+  "examples": [
+   {
+    "en": "My <b>e-bike</b> makes hills easy.",
+    "ko": "전기 자전거 덕분에 언덕이 쉽다."
+   }
+  ],
+  "note": "electric bike의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subway line",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "지하철 노선",
+  "meaning_en": "One route of a subway system.",
+  "examples": [
+   {
+    "en": "Take <b>subway line</b> 2.",
+    "ko": "지하철 2호선을 타."
+   }
+  ],
+  "note": "line만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "night bus",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "심야 버스",
+  "meaning_en": "A bus that runs late at night.",
+  "examples": [
+   {
+    "en": "I took the <b>night bus</b> home.",
+    "ko": "심야 버스를 타고 집에 왔다."
+   }
+  ],
+  "note": "owl bus라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bus route",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "버스 노선",
+  "meaning_en": "The path a bus follows.",
+  "examples": [
+   {
+    "en": "This <b>bus route</b> goes past the museum.",
+    "ko": "이 버스 노선은 박물관을 지나간다."
+   }
+  ],
+  "note": "route는 노선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monthly pass",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "월 정기권",
+  "meaning_en": "A ticket for unlimited rides for a month.",
+  "examples": [
+   {
+    "en": "A <b>monthly pass</b> saves me money.",
+    "ko": "월 정기권으로 돈을 아낀다."
+   }
+  ],
+  "note": "pass는 이용권이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "priority seat",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "노약자석, 교통약자석",
+  "meaning_en": "A seat for elderly or pregnant passengers.",
+  "examples": [
+   {
+    "en": "Please give up the <b>priority seat</b>.",
+    "ko": "교통약자석은 양보해 주세요."
+   }
+  ],
+  "note": "priority는 우선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "standing room only",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "입석만 남음",
+  "meaning_en": "No seats left, only space to stand.",
+  "examples": [
+   {
+    "en": "The train was <b>standing room only</b>.",
+    "ko": "기차는 입석만 남았다."
+   }
+  ],
+  "note": "공연장에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "commuter train",
+  "type": "단어 · 명사",
+  "context": "일상 · 교통",
+  "meaning_ko": "통근 열차",
+  "meaning_en": "A train for people traveling to work.",
+  "examples": [
+   {
+    "en": "The <b>commuter train</b> was packed.",
+    "ko": "통근 열차는 꽉 찼다."
+   }
+  ],
+  "note": "commuter는 통근자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high-speed rail",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "고속 철도",
+  "meaning_en": "Very fast passenger trains.",
+  "examples": [
+   {
+    "en": "<b>High-speed rail</b> links the two cities.",
+    "ko": "고속 철도가 두 도시를 잇는다."
+   }
+  ],
+  "note": "KTX 같은 열차예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sleeper train",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "침대 열차",
+  "meaning_en": "An overnight train with beds.",
+  "examples": [
+   {
+    "en": "We took a <b>sleeper train</b> to Vienna.",
+    "ko": "빈까지 침대 열차를 탔다."
+   }
+  ],
+  "note": "sleeper car는 침대칸이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "departure board",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "출발 안내 전광판",
+  "meaning_en": "A screen showing departure times.",
+  "examples": [
+   {
+    "en": "Check the <b>departure board</b> for your gate.",
+    "ko": "출발 전광판에서 게이트를 확인해."
+   }
+  ],
+  "note": "arrivals board는 도착 안내예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "delayed flight",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "지연된 항공편",
+  "meaning_en": "A flight that leaves later than planned.",
+  "examples": [
+   {
+    "en": "Our <b>delayed flight</b> finally boarded at midnight.",
+    "ko": "지연된 비행기가 자정에야 탑승을 시작했다."
+   }
+  ],
+  "note": "delay는 지연이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "red-eye flight",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "야간 항공편",
+  "meaning_en": "An overnight flight arriving early morning.",
+  "examples": [
+   {
+    "en": "I took the <b>red-eye flight</b> to New York.",
+    "ko": "뉴욕행 야간 비행기를 탔다."
+   }
+  ],
+  "note": "잠을 못 자 눈이 빨개진다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cabin crew",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "객실 승무원",
+  "meaning_en": "The flight attendants on a plane.",
+  "examples": [
+   {
+    "en": "The <b>cabin crew</b> served drinks.",
+    "ko": "승무원들이 음료를 나눠 줬다."
+   }
+  ],
+  "note": "crew는 승무원단이에요."
+ }
+]

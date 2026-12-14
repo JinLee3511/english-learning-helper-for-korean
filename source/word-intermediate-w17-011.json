@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "MRI scan",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "MRI 검사",
+  "meaning_en": "A scan that makes detailed images of the body.",
+  "examples": [
+   {
+    "en": "The doctor ordered an <b>MRI scan</b> of my knee.",
+    "ko": "의사가 무릎 MRI를 찍자고 했다."
+   }
+  ],
+  "note": "order a scan은 검사를 지시하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "CT scan",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "CT 촬영",
+  "meaning_en": "An X-ray scan showing slices of the body.",
+  "examples": [
+   {
+    "en": "The <b>CT scan</b> showed nothing serious.",
+    "ko": "CT상으론 심각한 게 없었다."
+   }
+  ],
+  "note": "CAT scan이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ultrasound",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "초음파 검사",
+  "meaning_en": "A scan using sound waves.",
+  "examples": [
+   {
+    "en": "We saw the baby on the <b>ultrasound</b>.",
+    "ko": "초음파로 아기를 봤다."
+   }
+  ],
+  "note": "sonogram이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heart attack",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "심장마비, 심근경색",
+  "meaning_en": "When blood stops flowing to the heart.",
+  "examples": [
+   {
+    "en": "He had a <b>heart attack</b> at fifty.",
+    "ko": "그는 쉰 살에 심장마비를 겪었다."
+   }
+  ],
+  "note": "비유로 깜짝 놀람에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blood clot",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "혈전, 피떡",
+  "meaning_en": "A lump of thickened blood.",
+  "examples": [
+   {
+    "en": "Long flights can cause a <b>blood clot</b>.",
+    "ko": "장거리 비행은 혈전을 유발할 수 있다."
+   }
+  ],
+  "note": "clot은 덩어리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high blood pressure",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "고혈압",
+  "meaning_en": "Blood pressure that is too high.",
+  "examples": [
+   {
+    "en": "Salt raises <b>high blood pressure</b> risk.",
+    "ko": "소금은 고혈압 위험을 높인다."
+   }
+  ],
+  "note": "hypertension이 의학 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chronic pain",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "만성 통증",
+  "meaning_en": "Pain that lasts a long time.",
+  "examples": [
+   {
+    "en": "She lives with <b>chronic pain</b>.",
+    "ko": "그녀는 만성 통증을 안고 산다."
+   }
+  ],
+  "note": "chronic은 만성의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "infectious disease",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "감염병",
+  "meaning_en": "A disease that spreads between people.",
+  "examples": [
+   {
+    "en": "Measles is a highly <b>infectious disease</b>.",
+    "ko": "홍역은 전염성이 강한 감염병이다."
+   }
+  ],
+  "note": "infect는 감염시키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hospital bed",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "병상",
+  "meaning_en": "A bed in a hospital.",
+  "examples": [
+   {
+    "en": "There are no <b>hospital beds</b> left.",
+    "ko": "남은 병상이 없다."
+   }
+  ],
+  "note": "병상 수를 말할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "general practitioner",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "일반의, 동네 의사",
+  "meaning_en": "A family doctor who treats common problems.",
+  "examples": [
+   {
+    "en": "See your <b>general practitioner</b> first.",
+    "ko": "먼저 동네 의사한테 가 봐."
+   }
+  ],
+  "note": "GP로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "medical history",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "병력",
+  "meaning_en": "A record of past illnesses and treatments.",
+  "examples": [
+   {
+    "en": "The nurse asked about my <b>medical history</b>.",
+    "ko": "간호사가 내 병력을 물었다."
+   }
+  ],
+  "note": "history는 이력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family history",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "가족력",
+  "meaning_en": "Illnesses that run in your family.",
+  "examples": [
+   {
+    "en": "I have a <b>family history</b> of diabetes.",
+    "ko": "당뇨 가족력이 있다."
+   }
+  ],
+  "note": "run in the family는 집안 내력이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pre-existing condition",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "기존 질환",
+  "meaning_en": "An illness you had before getting insurance.",
+  "examples": [
+   {
+    "en": "The policy excludes <b>pre-existing conditions</b>.",
+    "ko": "그 보험은 기존 질환을 보장하지 않는다."
+   }
+  ],
+  "note": "exclude는 제외하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "copay",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "본인 부담금",
+  "meaning_en": "The part of a medical bill you pay yourself.",
+  "examples": [
+   {
+    "en": "My <b>copay</b> is twenty dollars.",
+    "ko": "본인 부담금이 20달러다."
+   }
+  ],
+  "note": "co-payment의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out-of-pocket costs",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자비 부담 비용",
+  "meaning_en": "Money you pay yourself, not insurance.",
+  "examples": [
+   {
+    "en": "The <b>out-of-pocket costs</b> were huge.",
+    "ko": "자비 부담이 엄청났다."
+   }
+  ],
+  "note": "주머니에서 나가는 돈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "doctor's note",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "진단서, 진료 확인서",
+  "meaning_en": "A note from a doctor excusing absence.",
+  "examples": [
+   {
+    "en": "Bring a <b>doctor's note</b> if you're sick.",
+    "ko": "아프면 진료 확인서를 가져와."
+   }
+  ],
+  "note": "sick note라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "medical leave",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "병가",
+  "meaning_en": "Time off work for health reasons.",
+  "examples": [
+   {
+    "en": "She's on <b>medical leave</b> after surgery.",
+    "ko": "그녀는 수술 후 병가 중이다."
+   }
+  ],
+  "note": "sick leave와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recovery time",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "회복 기간",
+  "meaning_en": "How long it takes to get better.",
+  "examples": [
+   {
+    "en": "The <b>recovery time</b> is about six weeks.",
+    "ko": "회복 기간은 약 6주다."
+   }
+  ],
+  "note": "recover는 회복하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bed rest",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "침상 안정",
+  "meaning_en": "Staying in bed to recover.",
+  "examples": [
+   {
+    "en": "The doctor prescribed a week of <b>bed rest</b>.",
+    "ko": "의사가 일주일 침상 안정을 처방했다."
+   }
+  ],
+  "note": "rest는 휴식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "physical exam",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "건강 검진",
+  "meaning_en": "A doctor's check of your body.",
+  "examples": [
+   {
+    "en": "I have a <b>physical exam</b> every year.",
+    "ko": "매년 건강 검진을 받는다."
+   }
+  ],
+  "note": "physical만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eye exam",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "시력 검사, 안과 검진",
+  "meaning_en": "A check of your eyesight.",
+  "examples": [
+   {
+    "en": "I need an <b>eye exam</b> for new glasses.",
+    "ko": "새 안경 맞추려면 시력 검사가 필요하다."
+   }
+  ],
+  "note": "eye test라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hearing aid",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "보청기",
+  "meaning_en": "A device that helps people hear.",
+  "examples": [
+   {
+    "en": "Grandpa finally got a <b>hearing aid</b>.",
+    "ko": "할아버지가 드디어 보청기를 하셨다."
+   }
+  ],
+  "note": "aid는 보조 기구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "contact lenses",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "콘택트렌즈",
+  "meaning_en": "Thin lenses worn on the eyes.",
+  "examples": [
+   {
+    "en": "I wear <b>contact lenses</b> for sports.",
+    "ko": "운동할 땐 렌즈를 낀다."
+   }
+  ],
+  "note": "contacts로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "laser eye surgery",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "라식·라섹 수술",
+  "meaning_en": "Surgery that corrects eyesight with a laser.",
+  "examples": [
+   {
+    "en": "After <b>laser eye surgery</b>, I don't need glasses.",
+    "ko": "라식 후 안경이 필요 없어졌다."
+   }
+  ],
+  "note": "LASIK이 대표적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "root canal",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "신경 치료",
+  "meaning_en": "A dental treatment inside a tooth.",
+  "examples": [
+   {
+    "en": "I need a <b>root canal</b>.",
+    "ko": "신경 치료를 받아야 한다."
+   }
+  ],
+  "note": "canal은 관이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wisdom tooth",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "사랑니",
+  "meaning_en": "A back tooth that grows in late.",
+  "examples": [
+   {
+    "en": "I had my <b>wisdom tooth</b> pulled.",
+    "ko": "사랑니를 뽑았다."
+   }
+  ],
+  "note": "복수는 wisdom teeth예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dental cleaning",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "스케일링",
+  "meaning_en": "Professional cleaning of teeth.",
+  "examples": [
+   {
+    "en": "Book a <b>dental cleaning</b> twice a year.",
+    "ko": "1년에 두 번 스케일링 예약해."
+   }
+  ],
+  "note": "'스케일링'은 한국식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plastic surgery",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "성형 수술",
+  "meaning_en": "Surgery that changes appearance.",
+  "examples": [
+   {
+    "en": "She denied having <b>plastic surgery</b>.",
+    "ko": "그녀는 성형 수술을 부인했다."
+   }
+  ],
+  "note": "plastic은 형태를 만드는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nose job",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "코 성형",
+  "meaning_en": "Surgery to change the shape of the nose.",
+  "examples": [
+   {
+    "en": "Rumor says he had a <b>nose job</b>.",
+    "ko": "그가 코 성형을 했다는 소문이다."
+   }
+  ],
+  "note": "구어체 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "operating room",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "수술실",
+  "meaning_en": "A room where surgery is done.",
+  "examples": [
+   {
+    "en": "The patient is in the <b>operating room</b>.",
+    "ko": "환자는 수술실에 있다."
+   }
+  ],
+  "note": "OR로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recovery room",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "회복실",
+  "meaning_en": "A room where patients wake after surgery.",
+  "examples": [
+   {
+    "en": "You'll wake up in the <b>recovery room</b>.",
+    "ko": "회복실에서 깨어나실 거예요."
+   }
+  ],
+  "note": "recovery는 회복이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ambulance ride",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "구급차 이송",
+  "meaning_en": "A trip in an ambulance.",
+  "examples": [
+   {
+    "en": "The <b>ambulance ride</b> cost a thousand dollars.",
+    "ko": "구급차 이송비가 천 달러였다."
+   }
+  ],
+  "note": "미국 의료비 이야기에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rehab center",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "재활 센터, 중독 치료 시설",
+  "meaning_en": "A place for recovery from injury or addiction.",
+  "examples": [
+   {
+    "en": "He spent a month in a <b>rehab center</b>.",
+    "ko": "그는 재활 센터에서 한 달을 보냈다."
+   }
+  ],
+  "note": "rehab은 rehabilitation의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "support group",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "자조 모임",
+  "meaning_en": "A group of people sharing a similar problem.",
+  "examples": [
+   {
+    "en": "She joined a grief <b>support group</b>.",
+    "ko": "그녀는 상실을 겪은 사람들의 모임에 들어갔다."
+   }
+  ],
+  "note": "grief는 깊은 슬픔이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "therapy session",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "상담 회기",
+  "meaning_en": "One meeting with a therapist.",
+  "examples": [
+   {
+    "en": "I have a <b>therapy session</b> on Tuesdays.",
+    "ko": "화요일마다 상담을 받는다."
+   }
+  ],
+  "note": "session은 회기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "self-care",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "자기 돌봄",
+  "meaning_en": "Taking care of your own health and mood.",
+  "examples": [
+   {
+    "en": "A bath is my <b>self-care</b> on Sundays.",
+    "ko": "일요일 목욕은 나만의 자기 돌봄이다."
+   }
+  ],
+  "note": "care는 돌봄이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meditation app",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "명상 앱",
+  "meaning_en": "An app that guides meditation.",
+  "examples": [
+   {
+    "en": "I use a <b>meditation app</b> before bed.",
+    "ko": "자기 전에 명상 앱을 쓴다."
+   }
+  ],
+  "note": "meditate는 명상하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breathing exercise",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "호흡 운동",
+  "meaning_en": "A practice of slow, controlled breathing.",
+  "examples": [
+   {
+    "en": "Try a <b>breathing exercise</b> when you're nervous.",
+    "ko": "긴장될 땐 호흡 운동을 해 봐."
+   }
+  ],
+  "note": "deep breath는 심호흡이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gratitude journal",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "감사 일기",
+  "meaning_en": "A notebook of things you're thankful for.",
+  "examples": [
+   {
+    "en": "I write three lines in my <b>gratitude journal</b>.",
+    "ko": "감사 일기에 세 줄씩 쓴다."
+   }
+  ],
+  "note": "gratitude는 감사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vision board",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "비전 보드",
+  "meaning_en": "A board of pictures showing your goals.",
+  "examples": [
+   {
+    "en": "Her <b>vision board</b> has a beach house on it.",
+    "ko": "그녀의 비전 보드엔 해변 집이 붙어 있다."
+   }
+  ],
+  "note": "목표를 시각화한 판이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "life coach",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "라이프 코치",
+  "meaning_en": "A person who helps you reach personal goals.",
+  "examples": [
+   {
+    "en": "He hired a <b>life coach</b> to change careers.",
+    "ko": "그는 이직하려고 라이프 코치를 고용했다."
+   }
+  ],
+  "note": "coach는 지도자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "personal growth",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "자기 계발, 개인적 성장",
+  "meaning_en": "Becoming a better version of yourself.",
+  "examples": [
+   {
+    "en": "Travel helped my <b>personal growth</b>.",
+    "ko": "여행이 내 성장에 도움이 됐다."
+   }
+  ],
+  "note": "growth는 성장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "self-help book",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "자기 계발서",
+  "meaning_en": "A book giving advice on improving yourself.",
+  "examples": [
+   {
+    "en": "She reads a <b>self-help book</b> every month.",
+    "ko": "그녀는 매달 자기 계발서를 읽는다."
+   }
+  ],
+  "note": "self-help는 자조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "morning routine",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "아침 루틴",
+  "meaning_en": "The things you do every morning.",
+  "examples": [
+   {
+    "en": "My <b>morning routine</b> starts with a run.",
+    "ko": "내 아침 루틴은 달리기로 시작한다."
+   }
+  ],
+  "note": "routine은 일과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "power nap",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "짧은 낮잠",
+  "meaning_en": "A short nap that refreshes you.",
+  "examples": [
+   {
+    "en": "A twenty-minute <b>power nap</b> saves my afternoon.",
+    "ko": "20분 낮잠이 내 오후를 살린다."
+   }
+  ],
+  "note": "power는 힘을 주는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "digital detox",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "디지털 디톡스",
+  "meaning_en": "A break from phones and screens.",
+  "examples": [
+   {
+    "en": "I'm doing a weekend <b>digital detox</b>.",
+    "ko": "주말 동안 디지털 디톡스 중이다."
+   }
+  ],
+  "note": "detox는 해독이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fake news",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가짜 뉴스",
+  "meaning_en": "False information presented as news.",
+  "examples": [
+   {
+    "en": "Don't share <b>fake news</b>.",
+    "ko": "가짜 뉴스는 공유하지 마."
+   }
+  ],
+  "note": "misinformation과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "conspiracy theory",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "음모론",
+  "meaning_en": "A belief that a secret group caused events.",
+  "examples": [
+   {
+    "en": "He believes every <b>conspiracy theory</b>.",
+    "ko": "그는 모든 음모론을 믿는다."
+   }
+  ],
+  "note": "conspiracy는 음모예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job market",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "취업 시장",
+  "meaning_en": "Conditions for finding work.",
+  "examples": [
+   {
+    "en": "The <b>job market</b> is tough right now.",
+    "ko": "지금 취업 시장이 어렵다."
+   }
+  ],
+  "note": "labor market이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "entry-level job",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "신입 일자리",
+  "meaning_en": "A job for people with little experience.",
+  "examples": [
+   {
+    "en": "<b>Entry-level jobs</b> now ask for experience.",
+    "ko": "요즘은 신입 일자리도 경력을 요구한다."
+   }
+  ],
+  "note": "entry는 진입이에요."
+ }
+]

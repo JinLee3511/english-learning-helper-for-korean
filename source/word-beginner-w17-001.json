@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "light switch",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전등 스위치",
+  "meaning_en": "A switch that turns a light on or off.",
+  "examples": [
+   {
+    "en": "The <b>light switch</b> is next to the door.",
+    "ko": "전등 스위치는 문 옆에 있다."
+   }
+  ],
+  "note": "switch만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mailbox",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우편함",
+  "meaning_en": "A box where mail is delivered.",
+  "examples": [
+   {
+    "en": "Check the <b>mailbox</b> on your way in.",
+    "ko": "들어오는 길에 우편함 좀 확인해 줘."
+   }
+  ],
+  "note": "영국은 letterbox라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "alarm clock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "알람 시계, 자명종",
+  "meaning_en": "A clock that makes a sound to wake you.",
+  "examples": [
+   {
+    "en": "My <b>alarm clock</b> didn't go off.",
+    "ko": "알람 시계가 안 울렸다."
+   }
+  ],
+  "note": "alarm만 써도 통해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "doorbell",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "초인종",
+  "meaning_en": "A bell you ring at someone's door.",
+  "examples": [
+   {
+    "en": "Someone rang the <b>doorbell</b>.",
+    "ko": "누가 초인종을 눌렀다."
+   }
+  ],
+  "note": "ring the doorbell이 기본 짝이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "toilet paper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화장지, 휴지",
+  "meaning_en": "Paper used in the bathroom.",
+  "examples": [
+   {
+    "en": "We're out of <b>toilet paper</b>.",
+    "ko": "휴지가 다 떨어졌다."
+   }
+  ],
+  "note": "미국은 TP라고 줄여 말하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "frying pan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "프라이팬",
+  "meaning_en": "A flat pan for frying food.",
+  "examples": [
+   {
+    "en": "Heat the <b>frying pan</b> first.",
+    "ko": "프라이팬을 먼저 달궈."
+   }
+  ],
+  "note": "pan만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rice cooker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전기밥솥",
+  "meaning_en": "A machine that cooks rice.",
+  "examples": [
+   {
+    "en": "Just press start on the <b>rice cooker</b>.",
+    "ko": "밥솥 시작 버튼만 눌러."
+   }
+  ],
+  "note": "한국 가정의 필수품이죠."
+ },
+ {
+  "level": "beginner",
+  "expression": "blender",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "믹서기",
+  "meaning_en": "A machine that mixes food into liquid.",
+  "examples": [
+   {
+    "en": "I make smoothies in the <b>blender</b>.",
+    "ko": "나는 믹서기로 스무디를 만든다."
+   }
+  ],
+  "note": "한국어 '믹서기'는 영어로 blender예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "toaster",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "토스터",
+  "meaning_en": "A machine that toasts bread.",
+  "examples": [
+   {
+    "en": "The <b>toaster</b> burned my bread.",
+    "ko": "토스터가 빵을 태웠다."
+   }
+  ],
+  "note": "toast는 굽다, 구운 빵이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "coffee maker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "커피 메이커",
+  "meaning_en": "A machine that brews coffee.",
+  "examples": [
+   {
+    "en": "I set the <b>coffee maker</b> the night before.",
+    "ko": "전날 밤에 커피 메이커를 맞춰 둔다."
+   }
+  ],
+  "note": "coffee machine이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "thermometer",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "체온계, 온도계",
+  "meaning_en": "A tool that measures temperature.",
+  "examples": [
+   {
+    "en": "Use the <b>thermometer</b> to check his fever.",
+    "ko": "체온계로 그의 열을 재 봐."
+   }
+  ],
+  "note": "thermo는 열이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "band-aid",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "반창고, 밴드",
+  "meaning_en": "A small sticky bandage.",
+  "examples": [
+   {
+    "en": "Do you have a <b>band-aid</b>?",
+    "ko": "밴드 있어?"
+   }
+  ],
+  "note": "원래 상표명인데 일반 명사처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hair tie",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "머리끈",
+  "meaning_en": "An elastic band for tying hair.",
+  "examples": [
+   {
+    "en": "Can I borrow a <b>hair tie</b>?",
+    "ko": "머리끈 하나 빌려도 돼?"
+   }
+  ],
+  "note": "hair elastic이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nail clippers",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손톱깎이",
+  "meaning_en": "A tool for cutting nails.",
+  "examples": [
+   {
+    "en": "Where are the <b>nail clippers</b>?",
+    "ko": "손톱깎이 어디 있어?"
+   }
+  ],
+  "note": "항상 복수형으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "zip code",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우편번호",
+  "meaning_en": "Numbers that show a mail area.",
+  "examples": [
+   {
+    "en": "What's your <b>zip code</b>?",
+    "ko": "우편번호가 뭐예요?"
+   }
+  ],
+  "note": "영국은 postcode예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "trash bag",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쓰레기봉투",
+  "meaning_en": "A bag for garbage.",
+  "examples": [
+   {
+    "en": "Tie up the <b>trash bag</b>.",
+    "ko": "쓰레기봉투 묶어 줘."
+   }
+  ],
+  "note": "영국은 bin bag이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flowerpot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화분",
+  "meaning_en": "A pot for growing plants.",
+  "examples": [
+   {
+    "en": "She painted the <b>flowerpot</b> blue.",
+    "ko": "그녀는 화분을 파란색으로 칠했다."
+   }
+  ],
+  "note": "plant pot이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "garden hose",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정원용 호스",
+  "meaning_en": "A long tube for watering plants.",
+  "examples": [
+   {
+    "en": "Turn on the <b>garden hose</b>.",
+    "ko": "호스 물 좀 틀어."
+   }
+  ],
+  "note": "hose만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lawn mower",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잔디 깎는 기계",
+  "meaning_en": "A machine for cutting grass.",
+  "examples": [
+   {
+    "en": "The <b>lawn mower</b> is too loud.",
+    "ko": "잔디 깎는 기계가 너무 시끄럽다."
+   }
+  ],
+  "note": "mow는 깎다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shower head",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "샤워기 헤드",
+  "meaning_en": "The part of a shower that sprays water.",
+  "examples": [
+   {
+    "en": "The <b>shower head</b> is clogged.",
+    "ko": "샤워기 헤드가 막혔다."
+   }
+  ],
+  "note": "한 단어로 showerhead라고도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bath mat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "욕실 매트",
+  "meaning_en": "A mat you step on after a bath.",
+  "examples": [
+   {
+    "en": "The <b>bath mat</b> is soaking wet.",
+    "ko": "욕실 매트가 흠뻑 젖었다."
+   }
+  ],
+  "note": "mat은 깔개예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dental floss",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "치실",
+  "meaning_en": "Thin string for cleaning between teeth.",
+  "examples": [
+   {
+    "en": "Use <b>dental floss</b> every night.",
+    "ko": "매일 밤 치실을 써."
+   }
+  ],
+  "note": "floss만 써도 되고 동사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cotton swab",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "면봉",
+  "meaning_en": "A small stick with cotton on the ends.",
+  "examples": [
+   {
+    "en": "Clean it with a <b>cotton swab</b>.",
+    "ko": "면봉으로 닦아."
+   }
+  ],
+  "note": "미국에서는 상표명 Q-tip도 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tweezers",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "족집게, 핀셋",
+  "meaning_en": "A small tool for picking up tiny things.",
+  "examples": [
+   {
+    "en": "I pulled out the splinter with <b>tweezers</b>.",
+    "ko": "핀셋으로 가시를 뺐다."
+   }
+  ],
+  "note": "항상 복수형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lip balm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "립밤",
+  "meaning_en": "A cream that protects your lips.",
+  "examples": [
+   {
+    "en": "My lips are dry; got any <b>lip balm</b>?",
+    "ko": "입술이 건조해. 립밤 있어?"
+   }
+  ],
+  "note": "chapstick이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hand sanitizer",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "손 소독제",
+  "meaning_en": "Liquid that kills germs on hands.",
+  "examples": [
+   {
+    "en": "There's <b>hand sanitizer</b> by the door.",
+    "ko": "문 옆에 손 소독제가 있다."
+   }
+  ],
+  "note": "sanitize는 소독하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shaving cream",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "면도 크림",
+  "meaning_en": "Foam you put on before shaving.",
+  "examples": [
+   {
+    "en": "I ran out of <b>shaving cream</b>.",
+    "ko": "면도 크림이 다 떨어졌다."
+   }
+  ],
+  "note": "shave는 면도하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "key ring",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "열쇠고리",
+  "meaning_en": "A ring that holds keys.",
+  "examples": [
+   {
+    "en": "I keep five keys on my <b>key ring</b>.",
+    "ko": "열쇠고리에 열쇠 다섯 개를 달고 다닌다."
+   }
+  ],
+  "note": "keychain은 장식까지 포함한 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "porch light",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현관 등",
+  "meaning_en": "A light outside the front door.",
+  "examples": [
+   {
+    "en": "Leave the <b>porch light</b> on for me.",
+    "ko": "현관 등 켜 둬."
+   }
+  ],
+  "note": "porch는 현관 앞 공간이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "garage door",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "차고 문",
+  "meaning_en": "The large door of a garage.",
+  "examples": [
+   {
+    "en": "The <b>garage door</b> is stuck.",
+    "ko": "차고 문이 안 움직인다."
+   }
+  ],
+  "note": "garage는 차고예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pencil case",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "필통",
+  "meaning_en": "A small case for pens and pencils.",
+  "examples": [
+   {
+    "en": "My <b>pencil case</b> is full of pens.",
+    "ko": "내 필통엔 펜이 가득하다."
+   }
+  ],
+  "note": "pencil pouch라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "school uniform",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "교복",
+  "meaning_en": "Clothes students must wear at school.",
+  "examples": [
+   {
+    "en": "I hated my <b>school uniform</b>.",
+    "ko": "나는 교복이 싫었다."
+   }
+  ],
+  "note": "uniform은 제복이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "school bus",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "스쿨버스",
+  "meaning_en": "A bus that takes students to school.",
+  "examples": [
+   {
+    "en": "The <b>school bus</b> comes at 7:30.",
+    "ko": "스쿨버스는 7시 30분에 온다."
+   }
+  ],
+  "note": "미국 스쿨버스는 노란색이 상징이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gym class",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "체육 시간",
+  "meaning_en": "A school class for exercise.",
+  "examples": [
+   {
+    "en": "We played dodgeball in <b>gym class</b>.",
+    "ko": "체육 시간에 피구를 했다."
+   }
+  ],
+  "note": "영국은 PE라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "library card",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "도서관 카드",
+  "meaning_en": "A card that lets you borrow books.",
+  "examples": [
+   {
+    "en": "You need a <b>library card</b> to borrow books.",
+    "ko": "책을 빌리려면 도서관 카드가 필요하다."
+   }
+  ],
+  "note": "borrow books가 짝이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fish tank",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어항",
+  "meaning_en": "A glass tank for keeping fish.",
+  "examples": [
+   {
+    "en": "Clean the <b>fish tank</b> every week.",
+    "ko": "어항을 매주 청소해."
+   }
+  ],
+  "note": "aquarium은 수족관이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "birdcage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "새장",
+  "meaning_en": "A cage for a pet bird.",
+  "examples": [
+   {
+    "en": "The parrot escaped from its <b>birdcage</b>.",
+    "ko": "앵무새가 새장에서 탈출했다."
+   }
+  ],
+  "note": "cage는 우리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pet food",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반려동물 사료",
+  "meaning_en": "Food made for pets.",
+  "examples": [
+   {
+    "en": "<b>Pet food</b> is on aisle 9.",
+    "ko": "반려동물 사료는 9번 통로에 있다."
+   }
+  ],
+  "note": "dog food, cat food처럼 구체적으로도 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chew toy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "씹는 장난감",
+  "meaning_en": "A toy a dog can bite.",
+  "examples": [
+   {
+    "en": "The puppy loves its <b>chew toy</b>.",
+    "ko": "강아지는 씹는 장난감을 좋아한다."
+   }
+  ],
+  "note": "chew는 씹다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "swing set",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "그네 세트",
+  "meaning_en": "A frame with swings for children.",
+  "examples": [
+   {
+    "en": "We put a <b>swing set</b> in the backyard.",
+    "ko": "뒷마당에 그네 세트를 놓았다."
+   }
+  ],
+  "note": "swing 하나는 그네예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "seesaw",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시소",
+  "meaning_en": "A playground board that goes up and down.",
+  "examples": [
+   {
+    "en": "The kids are on the <b>seesaw</b>.",
+    "ko": "아이들이 시소를 타고 있다."
+   }
+  ],
+  "note": "teeter-totter라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sandbox",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모래밭, 모래놀이터",
+  "meaning_en": "A box of sand for children to play in.",
+  "examples": [
+   {
+    "en": "She built a castle in the <b>sandbox</b>.",
+    "ko": "그녀는 모래밭에 성을 쌓았다."
+   }
+  ],
+  "note": "영국은 sandpit이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bedtime story",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잠자리 동화",
+  "meaning_en": "A story read to a child before sleep.",
+  "examples": [
+   {
+    "en": "Read me a <b>bedtime story</b>!",
+    "ko": "잠자기 전에 이야기 읽어 줘!"
+   }
+  ],
+  "note": "bedtime은 잘 시간이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "phone case",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "휴대폰 케이스",
+  "meaning_en": "A cover that protects a phone.",
+  "examples": [
+   {
+    "en": "I dropped it, but the <b>phone case</b> saved it.",
+    "ko": "떨어뜨렸지만 케이스 덕분에 멀쩡했다."
+   }
+  ],
+  "note": "case는 덮개예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "charging cable",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "충전 케이블",
+  "meaning_en": "A cord for charging a device.",
+  "examples": [
+   {
+    "en": "Did you bring a <b>charging cable</b>?",
+    "ko": "충전 케이블 가져왔어?"
+   }
+  ],
+  "note": "charger는 충전기 전체를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "voice message",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음성 메시지",
+  "meaning_en": "A recorded spoken message.",
+  "examples": [
+   {
+    "en": "I left you a <b>voice message</b>.",
+    "ko": "음성 메시지 남겼어."
+   }
+  ],
+  "note": "voicemail은 전화 음성사서함이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "low battery",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배터리 부족",
+  "meaning_en": "When a device has little power left.",
+  "examples": [
+   {
+    "en": "My phone says <b>low battery</b>.",
+    "ko": "휴대폰에 배터리 부족이라고 뜬다."
+   }
+  ],
+  "note": "My battery is low도 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "phone bill",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "휴대폰 요금 고지서",
+  "meaning_en": "A monthly bill for phone service.",
+  "examples": [
+   {
+    "en": "My <b>phone bill</b> went up again.",
+    "ko": "휴대폰 요금이 또 올랐다."
+   }
+  ],
+  "note": "bill은 청구서예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "water bill",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "수도 요금",
+  "meaning_en": "A bill for the water you use.",
+  "examples": [
+   {
+    "en": "The <b>water bill</b> is due Friday.",
+    "ko": "수도 요금은 금요일까지다."
+   }
+  ],
+  "note": "due는 기한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "electricity bill",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "전기 요금",
+  "meaning_en": "A bill for the electricity you use.",
+  "examples": [
+   {
+    "en": "The AC doubled our <b>electricity bill</b>.",
+    "ko": "에어컨 때문에 전기 요금이 두 배가 됐다."
+   }
+  ],
+  "note": "power bill이라고도 해요."
+ }
+]

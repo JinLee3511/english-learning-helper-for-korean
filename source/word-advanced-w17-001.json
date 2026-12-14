@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "bond yield",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "채권 수익률",
+  "meaning_en": "The return an investor earns on a bond.",
+  "examples": [
+   {
+    "en": "<b>Bond yields</b> jumped after the announcement.",
+    "ko": "발표 후 채권 수익률이 급등했다."
+   }
+  ],
+  "note": "yield는 수익, 산출이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stock split",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "주식 분할",
+  "meaning_en": "Dividing shares into more, cheaper shares.",
+  "examples": [
+   {
+    "en": "After the <b>stock split</b>, I owned twice as many shares.",
+    "ko": "주식 분할 후 내 주식 수가 두 배가 됐다."
+   }
+  ],
+  "note": "split은 쪼개다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market cap",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "시가총액",
+  "meaning_en": "The total value of a company's shares.",
+  "examples": [
+   {
+    "en": "Its <b>market cap</b> passed a trillion dollars.",
+    "ko": "그 회사 시가총액이 1조 달러를 넘었다."
+   }
+  ],
+  "note": "market capitalization의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "income statement",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "손익계산서",
+  "meaning_en": "A report of revenue, costs and profit.",
+  "examples": [
+   {
+    "en": "The <b>income statement</b> shows a loss.",
+    "ko": "손익계산서에 손실이 나와 있다."
+   }
+  ],
+  "note": "P&L이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shareholder meeting",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "주주총회",
+  "meaning_en": "A meeting where owners of shares vote.",
+  "examples": [
+   {
+    "en": "The CEO faced angry questions at the <b>shareholder meeting</b>.",
+    "ko": "CEO는 주주총회에서 성난 질문을 받았다."
+   }
+  ],
+  "note": "annual general meeting이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hostile takeover",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "적대적 인수",
+  "meaning_en": "Buying a company against its board's wishes.",
+  "examples": [
+   {
+    "en": "The board fought off a <b>hostile takeover</b>.",
+    "ko": "이사회는 적대적 인수를 막아냈다."
+   }
+  ],
+  "note": "takeover는 인수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "angel investor",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "엔젤 투자자",
+  "meaning_en": "A wealthy person who funds early startups.",
+  "examples": [
+   {
+    "en": "An <b>angel investor</b> gave them their first $100,000.",
+    "ko": "엔젤 투자자가 첫 10만 달러를 댔다."
+   }
+  ],
+  "note": "천사처럼 초기에 돕는다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "seed funding",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "초기 투자금, 시드 투자",
+  "meaning_en": "The first money raised to start a company.",
+  "examples": [
+   {
+    "en": "They raised <b>seed funding</b> from friends.",
+    "ko": "그들은 지인에게서 초기 투자금을 모았다."
+   }
+  ],
+  "note": "seed는 씨앗이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lead time",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "소요 기간, 리드 타임",
+  "meaning_en": "Time between ordering and receiving.",
+  "examples": [
+   {
+    "en": "The <b>lead time</b> for parts is six weeks.",
+    "ko": "부품 리드 타임은 6주다."
+   }
+  ],
+  "note": "준비 기간 뜻으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "economies of scale",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "규모의 경제",
+  "meaning_en": "Lower costs from producing more.",
+  "examples": [
+   {
+    "en": "Big chains benefit from <b>economies of scale</b>.",
+    "ko": "대형 체인은 규모의 경제 덕을 본다."
+   }
+  ],
+  "note": "경제학 기본 개념이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "churn rate",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이탈률",
+  "meaning_en": "The rate at which customers leave.",
+  "examples": [
+   {
+    "en": "Our <b>churn rate</b> is too high.",
+    "ko": "고객 이탈률이 너무 높다."
+   }
+  ],
+  "note": "churn은 휘젓다, 이탈하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "click-through rate",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "클릭률",
+  "meaning_en": "The share of viewers who click a link.",
+  "examples": [
+   {
+    "en": "The new subject line raised the <b>click-through rate</b>.",
+    "ko": "새 제목으로 클릭률이 올랐다."
+   }
+  ],
+  "note": "CTR로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "return on investment",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "투자 수익률",
+  "meaning_en": "Profit compared with what was spent.",
+  "examples": [
+   {
+    "en": "What's the <b>return on investment</b> here?",
+    "ko": "여기 투자 수익률이 어떻게 돼?"
+   }
+  ],
+  "note": "ROI로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "key performance indicator",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "핵심 성과 지표",
+  "meaning_en": "A main number used to measure success.",
+  "examples": [
+   {
+    "en": "Sales calls are one <b>key performance indicator</b>.",
+    "ko": "영업 전화 수가 핵심 성과 지표 중 하나다."
+   }
+  ],
+  "note": "KPI로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pay grade",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "급여 등급, 직급",
+  "meaning_en": "A level in a pay system.",
+  "examples": [
+   {
+    "en": "That decision is above my <b>pay grade</b>.",
+    "ko": "그건 내 직급에서 정할 일이 아니다."
+   }
+  ],
+  "note": "above my pay grade는 관용적으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "salary band",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "연봉 범위",
+  "meaning_en": "The pay range for a job level.",
+  "examples": [
+   {
+    "en": "The offer is at the top of the <b>salary band</b>.",
+    "ko": "제안은 연봉 범위의 최상단이다."
+   }
+  ],
+  "note": "band는 범위, 대역이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "non-compete clause",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "경업 금지 조항",
+  "meaning_en": "A contract rule banning work for rivals.",
+  "examples": [
+   {
+    "en": "My contract has a <b>non-compete clause</b>.",
+    "ko": "내 계약서엔 경업 금지 조항이 있다."
+   }
+  ],
+  "note": "clause는 조항이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flat hierarchy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "수평적 조직 구조",
+  "meaning_en": "An organization with few management levels.",
+  "examples": [
+   {
+    "en": "The startup has a <b>flat hierarchy</b>.",
+    "ko": "그 스타트업은 수평적 구조다."
+   }
+  ],
+  "note": "hierarchy는 위계예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "security clearance",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "보안 인가",
+  "meaning_en": "Official permission to see secret information.",
+  "examples": [
+   {
+    "en": "The job requires <b>security clearance</b>.",
+    "ko": "그 일은 보안 인가가 필요하다."
+   }
+  ],
+  "note": "clearance는 허가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "user experience",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사용자 경험",
+  "meaning_en": "How easy and pleasant a product is to use.",
+  "examples": [
+   {
+    "en": "We redesigned the app for better <b>user experience</b>.",
+    "ko": "사용자 경험을 위해 앱을 다시 디자인했다."
+   }
+  ],
+  "note": "UX로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wireframe",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "와이어프레임, 화면 설계도",
+  "meaning_en": "A simple sketch of a screen layout.",
+  "examples": [
+   {
+    "en": "Show me the <b>wireframe</b> first.",
+    "ko": "화면 설계도부터 보여 줘."
+   }
+  ],
+  "note": "디자인 초기 단계예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "use case",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "활용 사례",
+  "meaning_en": "A specific way a product is used.",
+  "examples": [
+   {
+    "en": "What's the main <b>use case</b>?",
+    "ko": "주요 활용 사례가 뭐야?"
+   }
+  ],
+  "note": "IT 기획에서 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "risk assessment",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "위험 평가",
+  "meaning_en": "An analysis of possible dangers.",
+  "examples": [
+   {
+    "en": "Do a <b>risk assessment</b> before the event.",
+    "ko": "행사 전에 위험 평가를 해."
+   }
+  ],
+  "note": "assess는 평가하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conflict of interest",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이해 충돌",
+  "meaning_en": "When personal gain could affect a decision.",
+  "examples": [
+   {
+    "en": "She stepped aside due to a <b>conflict of interest</b>.",
+    "ko": "그녀는 이해 충돌 때문에 물러났다."
+   }
+  ],
+  "note": "declare a conflict가 짝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insider trading",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "내부자 거래",
+  "meaning_en": "Trading stock using secret company information.",
+  "examples": [
+   {
+    "en": "He was charged with <b>insider trading</b>.",
+    "ko": "그는 내부자 거래로 기소됐다."
+   }
+  ],
+  "note": "불법 행위예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "liability waiver",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "면책 동의서",
+  "meaning_en": "A form saying you accept the risks.",
+  "examples": [
+   {
+    "en": "Sign the <b>liability waiver</b> before climbing.",
+    "ko": "등반 전에 면책 동의서에 서명하세요."
+   }
+  ],
+  "note": "waive는 포기하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "copyright infringement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "저작권 침해",
+  "meaning_en": "Using protected work without permission.",
+  "examples": [
+   {
+    "en": "The video was removed for <b>copyright infringement</b>.",
+    "ko": "저작권 침해로 영상이 삭제됐다."
+   }
+  ],
+  "note": "infringe는 침해하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "forensic evidence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법의학적 증거",
+  "meaning_en": "Scientific evidence used in court.",
+  "examples": [
+   {
+    "en": "<b>Forensic evidence</b> linked him to the scene.",
+    "ko": "법의학 증거가 그를 현장과 연결했다."
+   }
+  ],
+  "note": "forensic은 법의학의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "voter turnout",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "투표율",
+  "meaning_en": "The share of eligible people who vote.",
+  "examples": [
+   {
+    "en": "<b>Voter turnout</b> was unusually high.",
+    "ko": "투표율이 이례적으로 높았다."
+   }
+  ],
+  "note": "turnout은 참가자 수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exit poll",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "출구 조사",
+  "meaning_en": "A survey of voters leaving the polls.",
+  "examples": [
+   {
+    "en": "The <b>exit polls</b> predicted a close race.",
+    "ko": "출구 조사는 접전을 예측했다."
+   }
+  ],
+  "note": "poll은 여론 조사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "campaign trail",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선거 유세 현장",
+  "meaning_en": "The series of events during an election campaign.",
+  "examples": [
+   {
+    "en": "She's back on the <b>campaign trail</b>.",
+    "ko": "그녀는 다시 유세 현장에 나섰다."
+   }
+  ],
+  "note": "on the campaign trail로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "attack ad",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "비방 광고",
+  "meaning_en": "A political ad criticizing an opponent.",
+  "examples": [
+   {
+    "en": "The <b>attack ads</b> got nasty.",
+    "ko": "비방 광고가 험악해졌다."
+   }
+  ],
+  "note": "negative ad라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ruling party",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "여당",
+  "meaning_en": "The party in power.",
+  "examples": [
+   {
+    "en": "The <b>ruling party</b> lost its majority.",
+    "ko": "여당이 과반을 잃었다."
+   }
+  ],
+  "note": "야당은 opposition party예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cabinet reshuffle",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "개각",
+  "meaning_en": "Changing government ministers.",
+  "examples": [
+   {
+    "en": "The president announced a <b>cabinet reshuffle</b>.",
+    "ko": "대통령이 개각을 발표했다."
+   }
+  ],
+  "note": "reshuffle은 카드를 다시 섞다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade war",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무역 전쟁",
+  "meaning_en": "Countries raising tariffs against each other.",
+  "examples": [
+   {
+    "en": "The <b>trade war</b> hurt farmers.",
+    "ko": "무역 전쟁이 농민들에게 타격을 줬다."
+   }
+  ],
+  "note": "tariff는 관세예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tariff hike",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "관세 인상",
+  "meaning_en": "An increase in taxes on imports.",
+  "examples": [
+   {
+    "en": "The <b>tariff hike</b> raised car prices.",
+    "ko": "관세 인상으로 차값이 올랐다."
+   }
+  ],
+  "note": "hike는 인상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "budget deficit",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "재정 적자",
+  "meaning_en": "When a government spends more than it earns.",
+  "examples": [
+   {
+    "en": "The <b>budget deficit</b> keeps growing.",
+    "ko": "재정 적자가 계속 늘고 있다."
+   }
+  ],
+  "note": "deficit은 부족액이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "austerity measures",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "긴축 정책",
+  "meaning_en": "Government cuts to reduce debt.",
+  "examples": [
+   {
+    "en": "<b>Austerity measures</b> sparked protests.",
+    "ko": "긴축 정책이 시위를 촉발했다."
+   }
+  ],
+  "note": "austerity는 긴축이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "money laundering",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "돈세탁",
+  "meaning_en": "Hiding the illegal source of money.",
+  "examples": [
+   {
+    "en": "The bank was fined for <b>money laundering</b>.",
+    "ko": "그 은행은 돈세탁으로 벌금을 냈다."
+   }
+  ],
+  "note": "launder는 세탁하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shell company",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "페이퍼 컴퍼니",
+  "meaning_en": "A company that exists only on paper.",
+  "examples": [
+   {
+    "en": "The money passed through a <b>shell company</b>.",
+    "ko": "돈이 페이퍼 컴퍼니를 거쳐 갔다."
+   }
+  ],
+  "note": "'페이퍼 컴퍼니'는 콩글리시예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bribery scandal",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "뇌물 스캔들",
+  "meaning_en": "A scandal involving illegal payments.",
+  "examples": [
+   {
+    "en": "The mayor resigned over a <b>bribery scandal</b>.",
+    "ko": "시장은 뇌물 스캔들로 사임했다."
+   }
+  ],
+  "note": "bribe는 뇌물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "op-ed",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외부 기고 칼럼",
+  "meaning_en": "An opinion article by an outside writer.",
+  "examples": [
+   {
+    "en": "She wrote an <b>op-ed</b> on housing.",
+    "ko": "그녀는 주거 문제에 대해 기고했다."
+   }
+  ],
+  "note": "opposite the editorial page에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "editorial board",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "논설위원회",
+  "meaning_en": "A group that decides a paper's opinions.",
+  "examples": [
+   {
+    "en": "The <b>editorial board</b> endorsed her.",
+    "ko": "논설위원회가 그녀를 지지했다."
+   }
+  ],
+  "note": "editorial은 사설이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "paywall",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "유료 구독 장벽",
+  "meaning_en": "A block on content until you pay.",
+  "examples": [
+   {
+    "en": "The article is behind a <b>paywall</b>.",
+    "ko": "그 기사는 유료 구독자만 볼 수 있다."
+   }
+  ],
+  "note": "pay + wall이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "citizen journalism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시민 저널리즘",
+  "meaning_en": "News reported by ordinary people.",
+  "examples": [
+   {
+    "en": "Phone videos fueled <b>citizen journalism</b>.",
+    "ko": "휴대폰 영상이 시민 저널리즘을 키웠다."
+   }
+  ],
+  "note": "citizen journalist는 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clinical trial",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "임상 시험",
+  "meaning_en": "A medical test of a new treatment on people.",
+  "examples": [
+   {
+    "en": "The drug is in a <b>clinical trial</b>.",
+    "ko": "그 약은 임상 시험 중이다."
+   }
+  ],
+  "note": "clinical은 임상의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "generic drug",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "복제약",
+  "meaning_en": "A cheaper copy of a brand-name medicine.",
+  "examples": [
+   {
+    "en": "Ask for the <b>generic drug</b>; it's cheaper.",
+    "ko": "복제약으로 달라고 해, 더 싸."
+   }
+  ],
+  "note": "generic은 일반적인, 상표 없는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intensive care unit",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "중환자실",
+  "meaning_en": "A hospital ward for very sick patients.",
+  "examples": [
+   {
+    "en": "He's in the <b>intensive care unit</b>.",
+    "ko": "그는 중환자실에 있다."
+   }
+  ],
+  "note": "ICU로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "life support",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "생명 유지 장치",
+  "meaning_en": "Machines that keep a patient alive.",
+  "examples": [
+   {
+    "en": "She was put on <b>life support</b>.",
+    "ko": "그녀는 생명 유지 장치를 달았다."
+   }
+  ],
+  "note": "비유로 겨우 버티는 상태도 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "defibrillator",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "제세동기",
+  "meaning_en": "A device that shocks a heart back into rhythm.",
+  "examples": [
+   {
+    "en": "There's a <b>defibrillator</b> by the gym entrance.",
+    "ko": "체육관 입구에 제세동기가 있다."
+   }
+  ],
+  "note": "AED로도 불러요."
+ }
+]

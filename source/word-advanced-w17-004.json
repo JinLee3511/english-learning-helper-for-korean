@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "tax loophole",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "세법의 허점",
+  "meaning_en": "A gap in tax law used to pay less.",
+  "examples": [
+   {
+    "en": "The rich exploit every <b>tax loophole</b>.",
+    "ko": "부자들은 세법의 허점을 다 이용한다."
+   }
+  ],
+  "note": "loophole은 빠져나갈 구멍이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax shelter",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "조세 회피 수단",
+  "meaning_en": "A legal way to reduce taxes.",
+  "examples": [
+   {
+    "en": "The account works as a <b>tax shelter</b>.",
+    "ko": "그 계좌는 절세 수단으로 쓰인다."
+   }
+  ],
+  "note": "shelter는 피난처예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "offshore account",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "해외 계좌",
+  "meaning_en": "A bank account in another country, often for tax reasons.",
+  "examples": [
+   {
+    "en": "He hid money in an <b>offshore account</b>.",
+    "ko": "그는 해외 계좌에 돈을 숨겼다."
+   }
+  ],
+  "note": "offshore는 해외의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wealth tax",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "부유세",
+  "meaning_en": "A tax on a person's total assets.",
+  "examples": [
+   {
+    "en": "The party proposed a <b>wealth tax</b>.",
+    "ko": "그 정당은 부유세를 제안했다."
+   }
+  ],
+  "note": "wealth는 재산이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inheritance tax",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "상속세",
+  "meaning_en": "A tax on money received from someone who died.",
+  "examples": [
+   {
+    "en": "The <b>inheritance tax</b> forced them to sell the house.",
+    "ko": "상속세 때문에 그들은 집을 팔아야 했다."
+   }
+  ],
+  "note": "inherit는 상속하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "income tax",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "소득세",
+  "meaning_en": "A tax on money you earn.",
+  "examples": [
+   {
+    "en": "<b>Income tax</b> is taken from my paycheck.",
+    "ko": "소득세가 월급에서 빠져나간다."
+   }
+  ],
+  "note": "paycheck은 급여예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax refund",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "세금 환급",
+  "meaning_en": "Money returned when you overpaid tax.",
+  "examples": [
+   {
+    "en": "I used my <b>tax refund</b> for a vacation.",
+    "ko": "세금 환급금으로 휴가를 갔다."
+   }
+  ],
+  "note": "refund는 환불이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax deduction",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "세금 공제",
+  "meaning_en": "An amount subtracted from taxable income.",
+  "examples": [
+   {
+    "en": "Donations count as a <b>tax deduction</b>.",
+    "ko": "기부금은 세금 공제가 된다."
+   }
+  ],
+  "note": "deduct는 공제하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax credit",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "세액 공제",
+  "meaning_en": "An amount subtracted directly from tax owed.",
+  "examples": [
+   {
+    "en": "Parents get a child <b>tax credit</b>.",
+    "ko": "부모는 자녀 세액 공제를 받는다."
+   }
+  ],
+  "note": "deduction보다 혜택이 직접적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax year",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "과세 연도",
+  "meaning_en": "The yearly period used for taxes.",
+  "examples": [
+   {
+    "en": "The <b>tax year</b> ends in April in the UK.",
+    "ko": "영국의 과세 연도는 4월에 끝난다."
+   }
+  ],
+  "note": "fiscal year와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fiscal policy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "재정 정책",
+  "meaning_en": "Government decisions on spending and taxes.",
+  "examples": [
+   {
+    "en": "<b>Fiscal policy</b> can boost demand.",
+    "ko": "재정 정책은 수요를 끌어올릴 수 있다."
+   }
+  ],
+  "note": "fiscal은 재정의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "central bank",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "중앙은행",
+  "meaning_en": "A nation's main bank that sets interest rates.",
+  "examples": [
+   {
+    "en": "The <b>central bank</b> held rates steady.",
+    "ko": "중앙은행이 금리를 동결했다."
+   }
+  ],
+  "note": "hold steady는 유지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "interest rate hike",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "금리 인상",
+  "meaning_en": "An increase in interest rates.",
+  "examples": [
+   {
+    "en": "Another <b>interest rate hike</b> is expected.",
+    "ko": "추가 금리 인상이 예상된다."
+   }
+  ],
+  "note": "rate hike로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rate cut",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "금리 인하",
+  "meaning_en": "A decrease in interest rates.",
+  "examples": [
+   {
+    "en": "Markets cheered the <b>rate cut</b>.",
+    "ko": "시장이 금리 인하를 반겼다."
+   }
+  ],
+  "note": "cheer는 환호하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "recession fears",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경기 침체 우려",
+  "meaning_en": "Worries that the economy will shrink.",
+  "examples": [
+   {
+    "en": "<b>Recession fears</b> hit stocks.",
+    "ko": "경기 침체 우려가 주가를 끌어내렸다."
+   }
+  ],
+  "note": "recession은 경기 침체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "soft landing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "연착륙",
+  "meaning_en": "Slowing the economy without a recession.",
+  "examples": [
+   {
+    "en": "Experts hope for a <b>soft landing</b>.",
+    "ko": "전문가들은 연착륙을 기대한다."
+   }
+  ],
+  "note": "비행기 착륙에 빗댄 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "currency crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외환 위기",
+  "meaning_en": "A sudden fall in a currency's value.",
+  "examples": [
+   {
+    "en": "The country faced a <b>currency crisis</b> in 1997.",
+    "ko": "그 나라는 1997년 외환 위기를 겪었다."
+   }
+  ],
+  "note": "IMF 사태를 설명할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debt ceiling",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "부채 한도",
+  "meaning_en": "A legal limit on government borrowing.",
+  "examples": [
+   {
+    "en": "Congress argued over the <b>debt ceiling</b>.",
+    "ko": "의회가 부채 한도를 두고 다퉜다."
+   }
+  ],
+  "note": "ceiling은 천장, 상한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "government shutdown",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정부 셧다운, 업무 정지",
+  "meaning_en": "When government offices close for lack of funding.",
+  "examples": [
+   {
+    "en": "The <b>government shutdown</b> closed national parks.",
+    "ko": "정부 셧다운으로 국립공원이 문을 닫았다."
+   }
+  ],
+  "note": "shut down은 폐쇄하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "credit rating",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "신용 등급",
+  "meaning_en": "A score of how likely a borrower is to repay.",
+  "examples": [
+   {
+    "en": "The country's <b>credit rating</b> was downgraded.",
+    "ko": "그 나라의 신용 등급이 강등됐다."
+   }
+  ],
+  "note": "downgrade는 강등하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "junk bond",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "정크 본드, 고위험 채권",
+  "meaning_en": "A risky bond paying high interest.",
+  "examples": [
+   {
+    "en": "He made a fortune on <b>junk bonds</b>.",
+    "ko": "그는 정크 본드로 큰돈을 벌었다."
+   }
+  ],
+  "note": "junk는 쓰레기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "private equity",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "사모 펀드",
+  "meaning_en": "Investment firms that buy private companies.",
+  "examples": [
+   {
+    "en": "A <b>private equity</b> firm bought the chain.",
+    "ko": "사모 펀드가 그 체인을 인수했다."
+   }
+  ],
+  "note": "PE로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "asset bubble",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자산 거품",
+  "meaning_en": "Prices rising far above real value.",
+  "examples": [
+   {
+    "en": "Economists warned of an <b>asset bubble</b>.",
+    "ko": "경제학자들이 자산 거품을 경고했다."
+   }
+  ],
+  "note": "bubble은 거품이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "housing bubble",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "부동산 거품",
+  "meaning_en": "A rapid, unsustainable rise in home prices.",
+  "examples": [
+   {
+    "en": "The <b>housing bubble</b> burst in 2008.",
+    "ko": "2008년 부동산 거품이 꺼졌다."
+   }
+  ],
+  "note": "burst는 터지다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stock market crash",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주가 폭락, 증시 붕괴",
+  "meaning_en": "A sudden steep fall in stock prices.",
+  "examples": [
+   {
+    "en": "He lost everything in the <b>stock market crash</b>.",
+    "ko": "그는 증시 폭락으로 전부 잃었다."
+   }
+  ],
+  "note": "crash는 붕괴예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market correction",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "조정장",
+  "meaning_en": "A drop of about 10% after a rise.",
+  "examples": [
+   {
+    "en": "Analysts call it a healthy <b>market correction</b>.",
+    "ko": "분석가들은 건전한 조정이라고 본다."
+   }
+  ],
+  "note": "correction은 조정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sell-off",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대량 매도",
+  "meaning_en": "A rapid sale of many stocks.",
+  "examples": [
+   {
+    "en": "The news triggered a massive <b>sell-off</b>.",
+    "ko": "그 소식에 대량 매도가 일어났다."
+   }
+  ],
+  "note": "sell off는 팔아 치우다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "panic selling",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "공황 매도, 투매",
+  "meaning_en": "Selling in fear as prices fall.",
+  "examples": [
+   {
+    "en": "<b>Panic selling</b> made things worse.",
+    "ko": "투매가 상황을 악화시켰다."
+   }
+  ],
+  "note": "panic은 공황이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "day trader",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "단타 매매자, 데이 트레이더",
+  "meaning_en": "Someone who buys and sells stocks within a day.",
+  "examples": [
+   {
+    "en": "He quit his job to be a <b>day trader</b>.",
+    "ko": "그는 단타 매매자가 되려고 회사를 그만뒀다."
+   }
+  ],
+  "note": "단타를 day trading이라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "retail investor",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "개인 투자자, 개미",
+  "meaning_en": "An individual who invests their own money.",
+  "examples": [
+   {
+    "en": "<b>Retail investors</b> piled into the stock.",
+    "ko": "개미들이 그 주식에 몰려들었다."
+   }
+  ],
+  "note": "pile into는 몰려들다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diversification",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "분산 투자",
+  "meaning_en": "Spreading investments to reduce risk.",
+  "examples": [
+   {
+    "en": "<b>Diversification</b> protects your savings.",
+    "ko": "분산 투자는 저축을 보호한다."
+   }
+  ],
+  "note": "diverse는 다양한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "compound interest",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "복리",
+  "meaning_en": "Interest earned on interest.",
+  "examples": [
+   {
+    "en": "<b>Compound interest</b> rewards patience.",
+    "ko": "복리는 인내에 보답한다."
+   }
+  ],
+  "note": "compound는 복합의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "net worth",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "순자산",
+  "meaning_en": "Total assets minus debts.",
+  "examples": [
+   {
+    "en": "His <b>net worth</b> is over a billion dollars.",
+    "ko": "그의 순자산은 10억 달러가 넘는다."
+   }
+  ],
+  "note": "net은 순, 공제 후예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "passive income",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "불로 소득, 패시브 인컴",
+  "meaning_en": "Money earned without active work.",
+  "examples": [
+   {
+    "en": "Rent gives her <b>passive income</b>.",
+    "ko": "그녀는 월세로 불로 소득을 얻는다."
+   }
+  ],
+  "note": "passive는 수동적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "financial literacy",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "금융 이해력",
+  "meaning_en": "Knowledge of how to manage money.",
+  "examples": [
+   {
+    "en": "Schools should teach <b>financial literacy</b>.",
+    "ko": "학교는 금융 교육을 해야 한다."
+   }
+  ],
+  "note": "literacy는 문해력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cost-cutting",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "비용 절감",
+  "meaning_en": "Reducing expenses.",
+  "examples": [
+   {
+    "en": "<b>Cost-cutting</b> led to fewer staff.",
+    "ko": "비용 절감으로 직원이 줄었다."
+   }
+  ],
+  "note": "cut costs가 동사 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "layoffs",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "정리 해고",
+  "meaning_en": "Ending jobs to save money.",
+  "examples": [
+   {
+    "en": "The company announced <b>layoffs</b>.",
+    "ko": "회사가 정리 해고를 발표했다."
+   }
+  ],
+  "note": "lay off는 해고하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hiring freeze",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "채용 동결",
+  "meaning_en": "A stop on hiring new workers.",
+  "examples": [
+   {
+    "en": "There's a <b>hiring freeze</b> until next year.",
+    "ko": "내년까지 채용이 동결됐다."
+   }
+  ],
+  "note": "freeze는 동결이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "labor shortage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인력 부족",
+  "meaning_en": "Not enough workers for available jobs.",
+  "examples": [
+   {
+    "en": "Farms face a <b>labor shortage</b>.",
+    "ko": "농장들이 인력 부족을 겪고 있다."
+   }
+  ],
+  "note": "labor는 노동력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unemployment rate",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "실업률",
+  "meaning_en": "The share of people without jobs.",
+  "examples": [
+   {
+    "en": "The <b>unemployment rate</b> fell to 3%.",
+    "ko": "실업률이 3%로 떨어졌다."
+   }
+  ],
+  "note": "unemployed는 실직한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "job security",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "고용 안정성",
+  "meaning_en": "Confidence that you'll keep your job.",
+  "examples": [
+   {
+    "en": "Government jobs offer <b>job security</b>.",
+    "ko": "공무원은 고용이 안정적이다."
+   }
+  ],
+  "note": "security는 안정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "career ladder",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "승진 사다리",
+  "meaning_en": "The steps of promotion in a career.",
+  "examples": [
+   {
+    "en": "She climbed the <b>career ladder</b> quickly.",
+    "ko": "그녀는 빠르게 승진했다."
+   }
+  ],
+  "note": "climb the ladder가 짝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "career change",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이직, 진로 변경",
+  "meaning_en": "Switching to a different kind of work.",
+  "examples": [
+   {
+    "en": "At 40, he made a <b>career change</b>.",
+    "ko": "그는 마흔에 진로를 바꿨다."
+   }
+  ],
+  "note": "switch careers라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "job hopping",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "잦은 이직",
+  "meaning_en": "Changing jobs frequently.",
+  "examples": [
+   {
+    "en": "Recruiters frown on <b>job hopping</b>.",
+    "ko": "채용 담당자들은 잦은 이직을 좋게 보지 않는다."
+   }
+  ],
+  "note": "frown on은 못마땅해하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "four-day week",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "주 4일제",
+  "meaning_en": "A work schedule of four days a week.",
+  "examples": [
+   {
+    "en": "The company tried a <b>four-day week</b>.",
+    "ko": "그 회사가 주 4일제를 시범 도입했다."
+   }
+  ],
+  "note": "four-day workweek라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unpaid internship",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "무급 인턴",
+  "meaning_en": "An internship with no salary.",
+  "examples": [
+   {
+    "en": "Not everyone can afford an <b>unpaid internship</b>.",
+    "ko": "모두가 무급 인턴을 할 여유가 있는 건 아니다."
+   }
+  ],
+  "note": "unpaid는 무급의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "routing number",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "은행 식별 번호",
+  "meaning_en": "A number identifying a US bank for transfers.",
+  "examples": [
+   {
+    "en": "Enter the <b>routing number</b> and account number.",
+    "ko": "은행 식별 번호와 계좌 번호를 입력해."
+   }
+  ],
+  "note": "미국 송금에 필요해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "loan shark",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "사채업자",
+  "meaning_en": "A lender who charges illegal interest.",
+  "examples": [
+   {
+    "en": "He borrowed from a <b>loan shark</b>.",
+    "ko": "그는 사채업자에게 돈을 빌렸다."
+   }
+  ],
+  "note": "shark는 상어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "identity verification",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "본인 인증",
+  "meaning_en": "Confirming someone is who they claim.",
+  "examples": [
+   {
+    "en": "The app requires <b>identity verification</b>.",
+    "ko": "그 앱은 본인 인증이 필요하다."
+   }
+  ],
+  "note": "verify는 확인하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "price war",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가격 전쟁",
+  "meaning_en": "Competitors cutting prices to win customers.",
+  "examples": [
+   {
+    "en": "A <b>price war</b> broke out between airlines.",
+    "ko": "항공사 간 가격 전쟁이 벌어졌다."
+   }
+  ],
+  "note": "break out은 발발하다예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "paddle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "노, 패들",
+  "meaning_en": "A short oar; a table tennis bat.",
+  "examples": [
+   {
+    "en": "Grab a <b>paddle</b> and row.",
+    "ko": "노 잡고 저어."
+   }
+  ],
+  "note": "동사로 노를 젓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shin guard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정강이 보호대",
+  "meaning_en": "Protective pad for the shin.",
+  "examples": [
+   {
+    "en": "Wear <b>shin guards</b> for soccer.",
+    "ko": "축구할 땐 정강이 보호대를 차."
+   }
+  ],
+  "note": "shin은 정강이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hoop",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "농구 골대, 고리",
+  "meaning_en": "A ring, especially a basketball net.",
+  "examples": [
+   {
+    "en": "Let's shoot some <b>hoops</b>.",
+    "ko": "농구 좀 하자."
+   }
+  ],
+  "note": "shoot hoops는 농구하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mitt",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(야구) 미트, 벙어리장갑",
+  "meaning_en": "A thick glove.",
+  "examples": [
+   {
+    "en": "The catcher pounded his <b>mitt</b>.",
+    "ko": "포수가 미트를 툭툭 쳤다."
+   }
+  ],
+  "note": "oven mitt은 오븐 장갑이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cleats",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "축구화, 스파이크",
+  "meaning_en": "Shoes with studs on the bottom.",
+  "examples": [
+   {
+    "en": "Don't wear <b>cleats</b> inside.",
+    "ko": "축구화 신고 실내 들어오지 마."
+   }
+  ],
+  "note": "영국은 boots, studs예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dumbbell",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "아령",
+  "meaning_en": "A short weight for exercise.",
+  "examples": [
+   {
+    "en": "I lift <b>dumbbells</b> at home.",
+    "ko": "집에서 아령을 든다."
+   }
+  ],
+  "note": "바보라는 속어도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "barbell",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "바벨",
+  "meaning_en": "A long bar with weights.",
+  "examples": [
+   {
+    "en": "He can lift a heavy <b>barbell</b>.",
+    "ko": "그는 무거운 바벨을 들 수 있다."
+   }
+  ],
+  "note": "헬스장 필수 기구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "treadmill",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "러닝머신",
+  "meaning_en": "A running machine.",
+  "examples": [
+   {
+    "en": "I run on the <b>treadmill</b> when it rains.",
+    "ko": "비 오면 러닝머신에서 뛴다."
+   }
+  ],
+  "note": "'러닝머신'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "yoga mat",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "요가 매트",
+  "meaning_en": "A mat for doing yoga.",
+  "examples": [
+   {
+    "en": "Roll out your <b>yoga mat</b>.",
+    "ko": "요가 매트를 펴."
+   }
+  ],
+  "note": "홈트 필수품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jump rope",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "줄넘기",
+  "meaning_en": "A rope for skipping.",
+  "examples": [
+   {
+    "en": "<b>Jump rope</b> is great cardio.",
+    "ko": "줄넘기는 좋은 유산소 운동이다."
+   }
+  ],
+  "note": "영국은 skipping rope예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kettlebell",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "케틀벨",
+  "meaning_en": "A round weight with a handle.",
+  "examples": [
+   {
+    "en": "Swing the <b>kettlebell</b> twenty times.",
+    "ko": "케틀벨을 20번 스윙해."
+   }
+  ],
+  "note": "주전자 모양 운동 기구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stopwatch",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스톱워치",
+  "meaning_en": "A watch for timing.",
+  "examples": [
+   {
+    "en": "The coach clicked the <b>stopwatch</b>.",
+    "ko": "코치가 스톱워치를 눌렀다."
+   }
+  ],
+  "note": "타이머와 달리 시간을 재요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trophy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "트로피",
+  "meaning_en": "A prize cup.",
+  "examples": [
+   {
+    "en": "Our team won the <b>trophy</b>.",
+    "ko": "우리 팀이 트로피를 받았다."
+   }
+  ],
+  "note": "trophy wife는 과시용 아내라는 속어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "defender",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수비수, 옹호자",
+  "meaning_en": "A player who defends; a supporter.",
+  "examples": [
+   {
+    "en": "He's the team's best <b>defender</b>.",
+    "ko": "그는 팀 최고의 수비수다."
+   }
+  ],
+  "note": "defend는 지키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pitcher",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "투수, 물주전자",
+  "meaning_en": "A baseball thrower; a jug.",
+  "examples": [
+   {
+    "en": "The <b>pitcher</b> threw a fastball.",
+    "ko": "투수가 빠른 공을 던졌다."
+   }
+  ],
+  "note": "a pitcher of beer는 맥주 피처예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catcher",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "포수",
+  "meaning_en": "The baseball player behind home plate.",
+  "examples": [
+   {
+    "en": "The <b>catcher</b> signaled the pitcher.",
+    "ko": "포수가 투수에게 사인을 보냈다."
+   }
+  ],
+  "note": "catch는 잡다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sprinter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단거리 선수",
+  "meaning_en": "A short-distance runner.",
+  "examples": [
+   {
+    "en": "Usain Bolt is a famous <b>sprinter</b>.",
+    "ko": "우사인 볼트는 유명한 단거리 선수다."
+   }
+  ],
+  "note": "sprint는 전력 질주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "diver",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다이빙 선수, 잠수부",
+  "meaning_en": "Someone who dives.",
+  "examples": [
+   {
+    "en": "The <b>diver</b> found an old ship.",
+    "ko": "잠수부가 오래된 배를 찾았다."
+   }
+  ],
+  "note": "scuba diver는 스쿠버 다이버예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gymnast",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "체조 선수",
+  "meaning_en": "An athlete who does gymnastics.",
+  "examples": [
+   {
+    "en": "The <b>gymnast</b> did a perfect flip.",
+    "ko": "체조 선수가 완벽한 공중제비를 했다."
+   }
+  ],
+  "note": "gym은 체육관이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrestler",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "레슬링 선수",
+  "meaning_en": "An athlete who wrestles.",
+  "examples": [
+   {
+    "en": "The <b>wrestler</b> pinned his opponent.",
+    "ko": "레슬링 선수가 상대를 눌렀다."
+   }
+  ],
+  "note": "w는 묵음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "archer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "궁수, 양궁 선수",
+  "meaning_en": "Someone who shoots arrows.",
+  "examples": [
+   {
+    "en": "Korean <b>archers</b> win many gold medals.",
+    "ko": "한국 양궁 선수들은 금메달을 많이 딴다."
+   }
+  ],
+  "note": "archery는 양궁이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fencer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "펜싱 선수",
+  "meaning_en": "Someone who fences with swords.",
+  "examples": [
+   {
+    "en": "The <b>fencer</b> scored a point.",
+    "ko": "펜싱 선수가 점수를 땄다."
+   }
+  ],
+  "note": "fence는 울타리라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snowboarder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스노보더",
+  "meaning_en": "Someone who snowboards.",
+  "examples": [
+   {
+    "en": "<b>Snowboarders</b> filled the slopes.",
+    "ko": "스노보더들이 슬로프를 메웠다."
+   }
+  ],
+  "note": "slope는 슬로프예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skateboarder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스케이트보더",
+  "meaning_en": "Someone who skateboards.",
+  "examples": [
+   {
+    "en": "<b>Skateboarders</b> gather at the park.",
+    "ko": "스케이트보더들이 공원에 모인다."
+   }
+  ],
+  "note": "skater로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "climber",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "등반가, 덩굴식물",
+  "meaning_en": "Someone who climbs; a climbing plant.",
+  "examples": [
+   {
+    "en": "The <b>climber</b> reached the top.",
+    "ko": "등반가가 정상에 도착했다."
+   }
+  ],
+  "note": "social climber는 출세주의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hiker",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "등산객",
+  "meaning_en": "Someone who walks in nature.",
+  "examples": [
+   {
+    "en": "<b>Hikers</b> should carry water.",
+    "ko": "등산객은 물을 챙겨야 한다."
+   }
+  ],
+  "note": "hike는 도보 여행이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jogger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조깅하는 사람",
+  "meaning_en": "Someone who jogs.",
+  "examples": [
+   {
+    "en": "<b>Joggers</b> fill the park every morning.",
+    "ko": "매일 아침 공원은 조깅하는 사람들로 붐빈다."
+   }
+  ],
+  "note": "joggers는 조거 팬츠도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "marathoner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마라톤 선수",
+  "meaning_en": "Someone who runs marathons.",
+  "examples": [
+   {
+    "en": "She's an experienced <b>marathoner</b>.",
+    "ko": "그녀는 노련한 마라톤 선수다."
+   }
+  ],
+  "note": "marathon runner와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kayak",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "카약",
+  "meaning_en": "A narrow boat with a paddle.",
+  "examples": [
+   {
+    "en": "We rented a <b>kayak</b> on the lake.",
+    "ko": "호수에서 카약을 빌렸다."
+   }
+  ],
+  "note": "앞뒤로 읽어도 같은 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "canoe",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "카누",
+  "meaning_en": "A light narrow boat.",
+  "examples": [
+   {
+    "en": "They paddled a <b>canoe</b> down the river.",
+    "ko": "그들은 카누를 저어 강을 내려갔다."
+   }
+  ],
+  "note": "발음은 커누예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raft",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "뗏목, 고무보트",
+  "meaning_en": "A flat floating platform; a rubber boat.",
+  "examples": [
+   {
+    "en": "We went white-water <b>rafting</b>.",
+    "ko": "우리는 래프팅을 했다."
+   }
+  ],
+  "note": "a raft of는 많은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sailboat",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "돛단배, 요트",
+  "meaning_en": "A boat with sails.",
+  "examples": [
+   {
+    "en": "A <b>sailboat</b> drifted across the bay.",
+    "ko": "돛단배가 만을 가로질러 떠갔다."
+   }
+  ],
+  "note": "sail은 돛이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "yacht",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "요트",
+  "meaning_en": "A luxury boat.",
+  "examples": [
+   {
+    "en": "The billionaire owns a huge <b>yacht</b>.",
+    "ko": "그 억만장자는 거대한 요트를 소유한다."
+   }
+  ],
+  "note": "발음은 야트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cruise ship",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "크루즈선",
+  "meaning_en": "A large ship for vacations.",
+  "examples": [
+   {
+    "en": "We spent a week on a <b>cruise ship</b>.",
+    "ko": "크루즈선에서 일주일을 보냈다."
+   }
+  ],
+  "note": "cruise는 유람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "submarine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잠수함",
+  "meaning_en": "A ship that travels underwater.",
+  "examples": [
+   {
+    "en": "The <b>submarine</b> dived deep.",
+    "ko": "잠수함이 깊이 잠수했다."
+   }
+  ],
+  "note": "sub로 줄여요. 샌드위치 이름이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glider",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "글라이더",
+  "meaning_en": "An aircraft without an engine.",
+  "examples": [
+   {
+    "en": "The <b>glider</b> floated silently.",
+    "ko": "글라이더가 조용히 떠다녔다."
+   }
+  ],
+  "note": "glide는 미끄러지듯 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hot-air balloon",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "열기구",
+  "meaning_en": "A large balloon that carries people.",
+  "examples": [
+   {
+    "en": "We rode a <b>hot-air balloon</b> in Cappadocia.",
+    "ko": "카파도키아에서 열기구를 탔다."
+   }
+  ],
+  "note": "여행 버킷리스트 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jet ski",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "제트스키",
+  "meaning_en": "A small motor water vehicle.",
+  "examples": [
+   {
+    "en": "We rented <b>jet skis</b> at the beach.",
+    "ko": "해변에서 제트스키를 빌렸다."
+   }
+  ],
+  "note": "수상 레저예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moped",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스쿠터, 모페드",
+  "meaning_en": "A small motorbike.",
+  "examples": [
+   {
+    "en": "He delivers food on a <b>moped</b>.",
+    "ko": "그는 스쿠터로 음식을 배달한다."
+   }
+  ],
+  "note": "motor + pedal이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tram",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "트램, 노면 전차",
+  "meaning_en": "A street railway car.",
+  "examples": [
+   {
+    "en": "Take the <b>tram</b> to the old town.",
+    "ko": "구시가지까지 트램을 타."
+   }
+  ],
+  "note": "미국은 streetcar예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cable car",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "케이블카",
+  "meaning_en": "A car pulled by a cable up a mountain.",
+  "examples": [
+   {
+    "en": "We took the <b>cable car</b> to the summit.",
+    "ko": "케이블카를 타고 정상에 갔다."
+   }
+  ],
+  "note": "gondola라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monorail",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "모노레일",
+  "meaning_en": "A train on a single rail.",
+  "examples": [
+   {
+    "en": "The airport has a <b>monorail</b>.",
+    "ko": "그 공항엔 모노레일이 있다."
+   }
+  ],
+  "note": "mono는 하나예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carriage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마차, (기차) 객차",
+  "meaning_en": "A horse-drawn vehicle; a train car.",
+  "examples": [
+   {
+    "en": "They rode in a horse-drawn <b>carriage</b>.",
+    "ko": "그들은 마차를 탔다."
+   }
+  ],
+  "note": "baby carriage는 유모차예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "RV",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "캠핑카",
+  "meaning_en": "Recreational vehicle.",
+  "examples": [
+   {
+    "en": "We traveled across the US in an <b>RV</b>.",
+    "ko": "캠핑카로 미국을 횡단했다."
+   }
+  ],
+  "note": "motorhome이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pickup truck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "픽업트럭",
+  "meaning_en": "A truck with an open back.",
+  "examples": [
+   {
+    "en": "He loaded his bike into the <b>pickup truck</b>.",
+    "ko": "그는 자전거를 픽업트럭에 실었다."
+   }
+  ],
+  "note": "pickup으로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "convertible",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "컨버터블, 오픈카",
+  "meaning_en": "A car with a folding roof.",
+  "examples": [
+   {
+    "en": "We drove a <b>convertible</b> along the coast.",
+    "ko": "오픈카로 해안을 달렸다."
+   }
+  ],
+  "note": "'오픈카'는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sedan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세단",
+  "meaning_en": "A standard car with four doors.",
+  "examples": [
+   {
+    "en": "My dad drives a gray <b>sedan</b>.",
+    "ko": "아빠는 회색 세단을 모신다."
+   }
+  ],
+  "note": "영국은 saloon이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "limousine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "리무진",
+  "meaning_en": "A long luxury car.",
+  "examples": [
+   {
+    "en": "They arrived at prom in a <b>limousine</b>.",
+    "ko": "그들은 리무진을 타고 프롬에 왔다."
+   }
+  ],
+  "note": "limo로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fire engine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소방차",
+  "meaning_en": "A truck used by firefighters.",
+  "examples": [
+   {
+    "en": "A <b>fire engine</b> raced past.",
+    "ko": "소방차가 질주해 지나갔다."
+   }
+  ],
+  "note": "fire truck이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "garbage truck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쓰레기차",
+  "meaning_en": "A truck that collects trash.",
+  "examples": [
+   {
+    "en": "The <b>garbage truck</b> comes on Tuesdays.",
+    "ko": "쓰레기차는 화요일마다 온다."
+   }
+  ],
+  "note": "영국은 bin lorry예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "hedgehog",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고슴도치",
+  "meaning_en": "A small animal covered in spines.",
+  "examples": [
+   {
+    "en": "My friend keeps a <b>hedgehog</b> as a pet.",
+    "ko": "내 친구는 고슴도치를 반려동물로 키운다."
+   }
+  ],
+  "note": "porcupine보다 작아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raccoon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "너구리 (미국너구리)",
+  "meaning_en": "A gray animal with a masked face.",
+  "examples": [
+   {
+    "en": "A <b>raccoon</b> got into our trash.",
+    "ko": "너구리가 우리 쓰레기통을 뒤졌다."
+   }
+  ],
+  "note": "trash panda라는 별명이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skunk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스컹크",
+  "meaning_en": "A black-and-white animal that sprays a bad smell.",
+  "examples": [
+   {
+    "en": "The dog got sprayed by a <b>skunk</b>.",
+    "ko": "개가 스컹크한테 냄새 폭탄을 맞았다."
+   }
+  ],
+  "note": "drunk as a skunk는 곤드레만드레예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beaver",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비버",
+  "meaning_en": "An animal that builds dams.",
+  "examples": [
+   {
+    "en": "<b>Beavers</b> build dams across rivers.",
+    "ko": "비버는 강을 가로질러 댐을 짓는다."
+   }
+  ],
+  "note": "eager beaver는 열성적인 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "otter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수달",
+  "meaning_en": "A playful water animal.",
+  "examples": [
+   {
+    "en": "<b>Otters</b> hold hands while they sleep.",
+    "ko": "수달은 손을 잡고 잔다."
+   }
+  ],
+  "note": "sea otter는 해달이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "badger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오소리",
+  "meaning_en": "A striped burrowing animal.",
+  "examples": [
+   {
+    "en": "A <b>badger</b> dug a hole in the garden.",
+    "ko": "오소리가 정원에 구멍을 팠다."
+   }
+  ],
+  "note": "동사로 조르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guinea pig",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기니피그, 실험 대상",
+  "meaning_en": "A small pet rodent; a test subject.",
+  "examples": [
+   {
+    "en": "I don't want to be your <b>guinea pig</b>.",
+    "ko": "난 네 실험 대상이 되기 싫어."
+   }
+  ],
+  "note": "실험 대상 비유로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ferret",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "페럿, 족제비",
+  "meaning_en": "A small long animal kept as a pet.",
+  "examples": [
+   {
+    "en": "The <b>ferret</b> stole my sock.",
+    "ko": "페럿이 내 양말을 훔쳐 갔다."
+   }
+  ],
+  "note": "ferret out은 찾아내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chipmunk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다람쥐 (줄무늬)",
+  "meaning_en": "A small striped squirrel.",
+  "examples": [
+   {
+    "en": "A <b>chipmunk</b> stuffed nuts in its cheeks.",
+    "ko": "다람쥐가 볼에 도토리를 가득 넣었다."
+   }
+  ],
+  "note": "squirrel은 청설모에 가까워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "porcupine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "호저",
+  "meaning_en": "An animal with long sharp quills.",
+  "examples": [
+   {
+    "en": "Don't touch the <b>porcupine</b>!",
+    "ko": "호저 만지지 마!"
+   }
+  ],
+  "note": "hedgehog보다 크고 가시가 길어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "armadillo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아르마딜로",
+  "meaning_en": "An animal with a hard shell.",
+  "examples": [
+   {
+    "en": "The <b>armadillo</b> rolled into a ball.",
+    "ko": "아르마딜로가 공처럼 몸을 말았다."
+   }
+  ],
+  "note": "스페인어로 갑옷 입은 작은 것이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sloth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나무늘보, 나태",
+  "meaning_en": "A very slow tree animal; laziness.",
+  "examples": [
+   {
+    "en": "I'm as slow as a <b>sloth</b> today.",
+    "ko": "오늘 나 나무늘보처럼 느려."
+   }
+  ],
+  "note": "7대 죄악의 나태도 sloth예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "platypus",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오리너구리",
+  "meaning_en": "An Australian mammal with a duck bill.",
+  "examples": [
+   {
+    "en": "The <b>platypus</b> lays eggs.",
+    "ko": "오리너구리는 알을 낳는다."
+   }
+  ],
+  "note": "신기한 동물 대표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hippo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "하마",
+  "meaning_en": "A large African water animal.",
+  "examples": [
+   {
+    "en": "<b>Hippos</b> are more dangerous than they look.",
+    "ko": "하마는 보기보다 위험하다."
+   }
+  ],
+  "note": "hippopotamus의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rhino",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "코뿔소",
+  "meaning_en": "A large animal with a horn on its nose.",
+  "examples": [
+   {
+    "en": "<b>Rhinos</b> are endangered.",
+    "ko": "코뿔소는 멸종 위기종이다."
+   }
+  ],
+  "note": "rhinoceros의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cheetah",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "치타",
+  "meaning_en": "The fastest land animal.",
+  "examples": [
+   {
+    "en": "A <b>cheetah</b> can run 100 km/h.",
+    "ko": "치타는 시속 100km로 달릴 수 있다."
+   }
+  ],
+  "note": "cheater(사기꾼)와 발음이 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leopard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "표범",
+  "meaning_en": "A big spotted cat.",
+  "examples": [
+   {
+    "en": "A <b>leopard</b> can't change its spots.",
+    "ko": "표범은 반점을 바꿀 수 없다(사람 본성은 안 변한다)."
+   }
+  ],
+  "note": "발음은 레퍼드예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jaguar",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재규어",
+  "meaning_en": "A big spotted cat of South America.",
+  "examples": [
+   {
+    "en": "<b>Jaguars</b> are strong swimmers.",
+    "ko": "재규어는 헤엄을 잘 친다."
+   }
+  ],
+  "note": "자동차 브랜드이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hyena",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "하이에나",
+  "meaning_en": "An African animal that laughs.",
+  "examples": [
+   {
+    "en": "<b>Hyenas</b> make a sound like laughter.",
+    "ko": "하이에나는 웃음소리 같은 소리를 낸다."
+   }
+  ],
+  "note": "비유적으로 기회주의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chimpanzee",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "침팬지",
+  "meaning_en": "An intelligent African ape.",
+  "examples": [
+   {
+    "en": "<b>Chimpanzees</b> use tools.",
+    "ko": "침팬지는 도구를 쓴다."
+   }
+  ],
+  "note": "chimp로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "orangutan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오랑우탄",
+  "meaning_en": "A red-haired ape.",
+  "examples": [
+   {
+    "en": "The <b>orangutan</b> swung from tree to tree.",
+    "ko": "오랑우탄이 나무에서 나무로 건너갔다."
+   }
+  ],
+  "note": "말레이어로 숲의 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "baboon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개코원숭이",
+  "meaning_en": "A large monkey with a dog-like face.",
+  "examples": [
+   {
+    "en": "A <b>baboon</b> stole a tourist's sunglasses.",
+    "ko": "개코원숭이가 관광객의 선글라스를 훔쳤다."
+   }
+  ],
+  "note": "무례한 사람을 비유하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "llama",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라마",
+  "meaning_en": "A South American animal with long neck.",
+  "examples": [
+   {
+    "en": "The <b>llama</b> spat at me!",
+    "ko": "라마가 나한테 침 뱉었어!"
+   }
+  ],
+  "note": "alpaca보다 커요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "alpaca",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "알파카",
+  "meaning_en": "A fluffy South American animal.",
+  "examples": [
+   {
+    "en": "This sweater is made of <b>alpaca</b> wool.",
+    "ko": "이 스웨터는 알파카 털로 만들어졌다."
+   }
+  ],
+  "note": "llama와 비슷하지만 작아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bison",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "들소",
+  "meaning_en": "A large wild ox.",
+  "examples": [
+   {
+    "en": "Herds of <b>bison</b> roam the park.",
+    "ko": "들소 떼가 공원을 돌아다닌다."
+   }
+  ],
+  "note": "buffalo라고도 불러요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moose",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무스, 말코손바닥사슴",
+  "meaning_en": "A very large deer.",
+  "examples": [
+   {
+    "en": "We saw a <b>moose</b> in Canada.",
+    "ko": "캐나다에서 무스를 봤다."
+   }
+  ],
+  "note": "복수형도 moose예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "elk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "엘크",
+  "meaning_en": "A large deer.",
+  "examples": [
+   {
+    "en": "An <b>elk</b> crossed the road.",
+    "ko": "엘크가 길을 건넜다."
+   }
+  ],
+  "note": "지역마다 가리키는 종이 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reindeer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "순록",
+  "meaning_en": "A deer of cold regions.",
+  "examples": [
+   {
+    "en": "Santa's sleigh is pulled by <b>reindeer</b>.",
+    "ko": "산타 썰매는 순록이 끈다."
+   }
+  ],
+  "note": "복수형도 reindeer예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "antelope",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영양",
+  "meaning_en": "A fast deer-like animal of Africa.",
+  "examples": [
+   {
+    "en": "Lions chased the <b>antelope</b>.",
+    "ko": "사자들이 영양을 쫓았다."
+   }
+  ],
+  "note": "gazelle도 영양의 일종이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gazelle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가젤",
+  "meaning_en": "A small graceful antelope.",
+  "examples": [
+   {
+    "en": "She ran like a <b>gazelle</b>.",
+    "ko": "그녀는 가젤처럼 달렸다."
+   }
+  ],
+  "note": "우아하게 달리는 비유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ostrich",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "타조",
+  "meaning_en": "The largest bird.",
+  "examples": [
+   {
+    "en": "An <b>ostrich</b> can't fly.",
+    "ko": "타조는 날 수 없다."
+   }
+  ],
+  "note": "bury your head like an ostrich는 현실 도피예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flamingo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "플라밍고, 홍학",
+  "meaning_en": "A pink wading bird.",
+  "examples": [
+   {
+    "en": "<b>Flamingos</b> stand on one leg.",
+    "ko": "홍학은 한 다리로 선다."
+   }
+  ],
+  "note": "새우를 먹어서 분홍색이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pelican",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "펠리컨",
+  "meaning_en": "A bird with a large throat pouch.",
+  "examples": [
+   {
+    "en": "The <b>pelican</b> scooped up a fish.",
+    "ko": "펠리컨이 물고기를 퍼 올렸다."
+   }
+  ],
+  "note": "부리 주머니가 특징이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seagull",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "갈매기",
+  "meaning_en": "A white sea bird.",
+  "examples": [
+   {
+    "en": "A <b>seagull</b> stole my fries!",
+    "ko": "갈매기가 내 감자튀김을 훔쳤어!"
+   }
+  ],
+  "note": "gull이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "까마귀",
+  "meaning_en": "A large black bird.",
+  "examples": [
+   {
+    "en": "<b>Crows</b> are very smart.",
+    "ko": "까마귀는 매우 똑똑하다."
+   }
+  ],
+  "note": "as the crow flies는 직선거리로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hawk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "매",
+  "meaning_en": "A bird of prey.",
+  "examples": [
+   {
+    "en": "She watched him like a <b>hawk</b>.",
+    "ko": "그녀는 매처럼 그를 지켜봤다."
+   }
+  ],
+  "note": "정치적 강경파도 hawk예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "falcon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "송골매",
+  "meaning_en": "A fast bird of prey.",
+  "examples": [
+   {
+    "en": "The <b>falcon</b> dived at high speed.",
+    "ko": "송골매가 고속으로 급강하했다."
+   }
+  ],
+  "note": "hawk보다 날개가 뾰족해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "peacock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공작",
+  "meaning_en": "A bird with a colorful tail.",
+  "examples": [
+   {
+    "en": "The <b>peacock</b> spread its tail.",
+    "ko": "공작이 꼬리를 펼쳤다."
+   }
+  ],
+  "note": "허세 부리는 사람 비유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "woodpecker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "딱따구리",
+  "meaning_en": "A bird that pecks trees.",
+  "examples": [
+   {
+    "en": "A <b>woodpecker</b> is tapping on the tree.",
+    "ko": "딱따구리가 나무를 쪼고 있다."
+   }
+  ],
+  "note": "peck은 쪼다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hummingbird",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벌새",
+  "meaning_en": "A tiny bird that hovers.",
+  "examples": [
+   {
+    "en": "A <b>hummingbird</b> drank from the flower.",
+    "ko": "벌새가 꽃에서 꿀을 빨았다."
+   }
+  ],
+  "note": "날갯짓 소리가 윙윙(hum)거려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sparrow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "참새",
+  "meaning_en": "A small brown bird.",
+  "examples": [
+   {
+    "en": "<b>Sparrows</b> gathered on the wire.",
+    "ko": "참새들이 전깃줄에 모였다."
+   }
+  ],
+  "note": "흔한 새예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "robin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "울새",
+  "meaning_en": "A small bird with a red chest.",
+  "examples": [
+   {
+    "en": "A <b>robin</b> built a nest in our tree.",
+    "ko": "울새가 우리 나무에 둥지를 틀었다."
+   }
+  ],
+  "note": "봄의 상징이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "puffin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "퍼핀, 바다오리",
+  "meaning_en": "A seabird with a colorful beak.",
+  "examples": [
+   {
+    "en": "We saw <b>puffins</b> in Iceland.",
+    "ko": "아이슬란드에서 퍼핀을 봤다."
+   }
+  ],
+  "note": "귀여운 외모로 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "walrus",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바다코끼리",
+  "meaning_en": "A large sea animal with tusks.",
+  "examples": [
+   {
+    "en": "The <b>walrus</b> lay on the ice.",
+    "ko": "바다코끼리가 얼음 위에 누워 있었다."
+   }
+  ],
+  "note": "tusk는 엄니예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sea lion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바다사자",
+  "meaning_en": "A large seal-like animal.",
+  "examples": [
+   {
+    "en": "<b>Sea lions</b> barked on the rocks.",
+    "ko": "바다사자들이 바위 위에서 울었다."
+   }
+  ],
+  "note": "seal보다 귀가 보여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "squid",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "오징어",
+  "meaning_en": "A sea animal with ten arms.",
+  "examples": [
+   {
+    "en": "Grilled <b>squid</b> is a popular snack.",
+    "ko": "오징어 구이는 인기 간식이다."
+   }
+  ],
+  "note": "octopus는 문어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "starfish",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "불가사리",
+  "meaning_en": "A star-shaped sea animal.",
+  "examples": [
+   {
+    "en": "Kids found a <b>starfish</b> on the beach.",
+    "ko": "아이들이 해변에서 불가사리를 찾았다."
+   }
+  ],
+  "note": "sea star라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seahorse",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해마",
+  "meaning_en": "A small fish with a horse-like head.",
+  "examples": [
+   {
+    "en": "Male <b>seahorses</b> carry the babies.",
+    "ko": "수컷 해마가 새끼를 품는다."
+   }
+  ],
+  "note": "뇌의 해마도 같은 이름에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clam",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "조개",
+  "meaning_en": "A shellfish with two shells.",
+  "examples": [
+   {
+    "en": "We dug for <b>clams</b> at low tide.",
+    "ko": "썰물 때 조개를 캤다."
+   }
+  ],
+  "note": "clam up은 입을 다물다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mussel",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "홍합",
+  "meaning_en": "A dark-shelled shellfish.",
+  "examples": [
+   {
+    "en": "I ordered <b>mussels</b> in white wine.",
+    "ko": "화이트 와인 홍합찜을 주문했다."
+   }
+  ],
+  "note": "muscle(근육)과 발음이 같아요."
+ }
+]

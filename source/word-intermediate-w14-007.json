@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "slug",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "민달팽이",
+  "meaning_en": "A snail without a shell.",
+  "examples": [
+   {
+    "en": "<b>Slugs</b> ate my lettuce.",
+    "ko": "민달팽이가 상추를 갉아먹었다."
+   }
+  ],
+  "note": "동사로 세게 치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "caterpillar",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "애벌레",
+  "meaning_en": "A young butterfly or moth.",
+  "examples": [
+   {
+    "en": "The <b>caterpillar</b> turned into a butterfly.",
+    "ko": "애벌레가 나비가 됐다."
+   }
+  ],
+  "note": "중장비 브랜드로도 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나방",
+  "meaning_en": "An insect like a butterfly that flies at night.",
+  "examples": [
+   {
+    "en": "A <b>moth</b> flew toward the lamp.",
+    "ko": "나방이 램프 쪽으로 날아갔다."
+   }
+  ],
+  "note": "like a moth to a flame은 불나방처럼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ladybug",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무당벌레",
+  "meaning_en": "A small red beetle with black spots.",
+  "examples": [
+   {
+    "en": "A <b>ladybug</b> landed on my hand.",
+    "ko": "무당벌레가 내 손에 앉았다."
+   }
+  ],
+  "note": "영국은 ladybird예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beetle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "딱정벌레",
+  "meaning_en": "An insect with a hard shell.",
+  "examples": [
+   {
+    "en": "A big <b>beetle</b> crawled across the floor.",
+    "ko": "큰 딱정벌레가 바닥을 기어갔다."
+   }
+  ],
+  "note": "폭스바겐 비틀의 이름이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cricket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "귀뚜라미, 크리켓",
+  "meaning_en": "A chirping insect; a bat-and-ball sport.",
+  "examples": [
+   {
+    "en": "<b>Crickets</b> chirp on summer nights.",
+    "ko": "여름밤엔 귀뚜라미가 운다."
+   }
+  ],
+  "note": "(crickets)는 정적, 무반응 밈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grasshopper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "메뚜기",
+  "meaning_en": "A jumping green insect.",
+  "examples": [
+   {
+    "en": "A <b>grasshopper</b> jumped onto my leg.",
+    "ko": "메뚜기가 내 다리에 뛰어올랐다."
+   }
+  ],
+  "note": "locust는 떼 지어 다니는 메뚜기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dragonfly",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잠자리",
+  "meaning_en": "An insect with long wings.",
+  "examples": [
+   {
+    "en": "<b>Dragonflies</b> fly over the pond.",
+    "ko": "잠자리들이 연못 위를 난다."
+   }
+  ],
+  "note": "가을 상징이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "firefly",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반딧불이",
+  "meaning_en": "An insect that glows at night.",
+  "examples": [
+   {
+    "en": "We watched <b>fireflies</b> in the field.",
+    "ko": "들판에서 반딧불이를 봤다."
+   }
+  ],
+  "note": "lightning bug라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wasp",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "말벌",
+  "meaning_en": "A stinging insect with a thin waist.",
+  "examples": [
+   {
+    "en": "A <b>wasp</b> stung me on the arm.",
+    "ko": "말벌이 팔을 쏘았다."
+   }
+  ],
+  "note": "waist(허리)가 가는 벌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hornet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장수말벌",
+  "meaning_en": "A large wasp.",
+  "examples": [
+   {
+    "en": "There's a <b>hornet</b> nest under the roof.",
+    "ko": "지붕 밑에 장수말벌 집이 있다."
+   }
+  ],
+  "note": "stir up a hornet's nest는 벌집을 쑤시다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scorpion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전갈",
+  "meaning_en": "An animal with a poisonous tail.",
+  "examples": [
+   {
+    "en": "Check your shoes for <b>scorpions</b> in the desert.",
+    "ko": "사막에선 신발에 전갈이 있는지 확인해."
+   }
+  ],
+  "note": "별자리 전갈자리는 Scorpio예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lizard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도마뱀",
+  "meaning_en": "A small reptile with four legs.",
+  "examples": [
+   {
+    "en": "A <b>lizard</b> ran up the wall.",
+    "ko": "도마뱀이 벽을 타고 올라갔다."
+   }
+  ],
+  "note": "reptile은 파충류예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gecko",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "게코도마뱀",
+  "meaning_en": "A small lizard that climbs walls.",
+  "examples": [
+   {
+    "en": "<b>Geckos</b> can walk on ceilings.",
+    "ko": "게코도마뱀은 천장도 걸을 수 있다."
+   }
+  ],
+  "note": "반려 파충류로 인기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "iguana",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이구아나",
+  "meaning_en": "A large green lizard.",
+  "examples": [
+   {
+    "en": "An <b>iguana</b> was sunbathing on a rock.",
+    "ko": "이구아나가 바위 위에서 일광욕하고 있었다."
+   }
+  ],
+  "note": "중남미에 살아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chameleon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "카멜레온",
+  "meaning_en": "A lizard that changes color.",
+  "examples": [
+   {
+    "en": "He's a social <b>chameleon</b>.",
+    "ko": "그는 사회적 카멜레온이다(상황마다 변한다)."
+   }
+  ],
+  "note": "비유적으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "alligator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "앨리게이터 (악어)",
+  "meaning_en": "A large reptile like a crocodile.",
+  "examples": [
+   {
+    "en": "Florida has many <b>alligators</b>.",
+    "ko": "플로리다엔 악어가 많다."
+   }
+  ],
+  "note": "crocodile보다 주둥이가 넓어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "salamander",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도롱뇽",
+  "meaning_en": "A small amphibian like a lizard.",
+  "examples": [
+   {
+    "en": "We found a <b>salamander</b> under a rock.",
+    "ko": "바위 밑에서 도롱뇽을 찾았다."
+   }
+  ],
+  "note": "양서류예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cobra",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "코브라",
+  "meaning_en": "A poisonous snake with a hood.",
+  "examples": [
+   {
+    "en": "The <b>cobra</b> raised its head.",
+    "ko": "코브라가 머리를 쳐들었다."
+   }
+  ],
+  "note": "독사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "python",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비단뱀, 파이썬",
+  "meaning_en": "A large snake; a programming language.",
+  "examples": [
+   {
+    "en": "She's learning <b>Python</b> for data work.",
+    "ko": "그녀는 데이터 업무용으로 파이썬을 배우고 있다."
+   }
+  ],
+  "note": "대문자면 프로그래밍 언어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rattlesnake",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방울뱀",
+  "meaning_en": "A snake that rattles its tail.",
+  "examples": [
+   {
+    "en": "We heard a <b>rattlesnake</b> on the trail.",
+    "ko": "등산로에서 방울뱀 소리를 들었다."
+   }
+  ],
+  "note": "rattle은 딸랑거리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "orchid",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "난초",
+  "meaning_en": "An exotic flower.",
+  "examples": [
+   {
+    "en": "He gave her a white <b>orchid</b>.",
+    "ko": "그는 그녀에게 흰 난초를 줬다."
+   }
+  ],
+  "note": "개업 선물로 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lavender",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라벤더",
+  "meaning_en": "A purple fragrant plant.",
+  "examples": [
+   {
+    "en": "<b>Lavender</b> helps me sleep.",
+    "ko": "라벤더는 잠드는 데 도움이 된다."
+   }
+  ],
+  "note": "연보라색도 lavender예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "succulent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다육식물",
+  "meaning_en": "A plant with thick fleshy leaves.",
+  "examples": [
+   {
+    "en": "<b>Succulents</b> are easy to care for.",
+    "ko": "다육식물은 키우기 쉽다."
+   }
+  ],
+  "note": "형용사로 즙이 많은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "willow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "버드나무",
+  "meaning_en": "A tree with long hanging branches.",
+  "examples": [
+   {
+    "en": "A <b>willow</b> grows by the river.",
+    "ko": "강가에 버드나무가 자란다."
+   }
+  ],
+  "note": "weeping willow는 수양버들이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "birch",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자작나무",
+  "meaning_en": "A tree with white bark.",
+  "examples": [
+   {
+    "en": "<b>Birch</b> trees line the road.",
+    "ko": "자작나무가 길을 따라 서 있다."
+   }
+  ],
+  "note": "흰 껍질이 특징이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "evergreen",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "상록의, 시대를 타지 않는",
+  "meaning_en": "Green all year; always popular.",
+  "examples": [
+   {
+    "en": "This song is an <b>evergreen</b> classic.",
+    "ko": "이 노래는 시대를 타지 않는 명곡이다."
+   }
+  ],
+  "note": "명사로 상록수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수액, 바보",
+  "meaning_en": "Liquid inside plants; a foolish person.",
+  "examples": [
+   {
+    "en": "Maple syrup comes from tree <b>sap</b>.",
+    "ko": "메이플 시럽은 나무 수액으로 만든다."
+   }
+  ],
+  "note": "sappy는 감상적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "twig",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잔가지",
+  "meaning_en": "A small thin branch.",
+  "examples": [
+   {
+    "en": "The bird built a nest from <b>twigs</b>.",
+    "ko": "새가 잔가지로 둥지를 지었다."
+   }
+  ],
+  "note": "branch보다 작아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "acorn",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도토리",
+  "meaning_en": "The nut of an oak tree.",
+  "examples": [
+   {
+    "en": "Squirrels bury <b>acorns</b> for winter.",
+    "ko": "다람쥐는 겨울을 대비해 도토리를 묻는다."
+   }
+  ],
+  "note": "도토리묵은 acorn jelly예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pinecone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "솔방울",
+  "meaning_en": "The seed case of a pine tree.",
+  "examples": [
+   {
+    "en": "The kids collected <b>pinecones</b>.",
+    "ko": "아이들이 솔방울을 모았다."
+   }
+  ],
+  "note": "pine cone으로 띄어 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clover",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "클로버, 토끼풀",
+  "meaning_en": "A small three-leaf plant.",
+  "examples": [
+   {
+    "en": "I found a four-leaf <b>clover</b>!",
+    "ko": "네잎클로버 찾았어!"
+   }
+  ],
+  "note": "in clover는 풍족하게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dandelion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "민들레",
+  "meaning_en": "A yellow weed flower.",
+  "examples": [
+   {
+    "en": "Kids blow on <b>dandelion</b> seeds.",
+    "ko": "아이들은 민들레 씨앗을 분다."
+   }
+  ],
+  "note": "프랑스어로 사자의 이빨이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "watering can",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "물뿌리개",
+  "meaning_en": "A container for watering plants.",
+  "examples": [
+   {
+    "en": "Fill the <b>watering can</b> for the plants.",
+    "ko": "화분 물 주게 물뿌리개 채워."
+   }
+  ],
+  "note": "정원 도구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "barley",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "보리",
+  "meaning_en": "A cereal grain.",
+  "examples": [
+   {
+    "en": "Koreans drink roasted <b>barley</b> tea.",
+    "ko": "한국인은 볶은 보리차를 마신다."
+   }
+  ],
+  "note": "맥주 원료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rice paddy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "논",
+  "meaning_en": "A flooded field for growing rice.",
+  "examples": [
+   {
+    "en": "Farmers work in the <b>rice paddies</b>.",
+    "ko": "농부들이 논에서 일한다."
+   }
+  ],
+  "note": "paddy field라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hay",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "건초",
+  "meaning_en": "Dried grass for animals.",
+  "examples": [
+   {
+    "en": "The horses eat <b>hay</b> in winter.",
+    "ko": "말은 겨울에 건초를 먹는다."
+   }
+  ],
+  "note": "hit the hay는 자러 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scarecrow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "허수아비",
+  "meaning_en": "A figure to scare birds away.",
+  "examples": [
+   {
+    "en": "A <b>scarecrow</b> stood in the field.",
+    "ko": "들판에 허수아비가 서 있었다."
+   }
+  ],
+  "note": "scare + crow예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fertilizer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비료",
+  "meaning_en": "A substance that helps plants grow.",
+  "examples": [
+   {
+    "en": "Add <b>fertilizer</b> in spring.",
+    "ko": "봄에 비료를 줘."
+   }
+  ],
+  "note": "fertile은 비옥한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pesticide",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "살충제, 농약",
+  "meaning_en": "A chemical that kills pests.",
+  "examples": [
+   {
+    "en": "Wash fruit to remove <b>pesticides</b>.",
+    "ko": "농약을 없애려면 과일을 씻어."
+   }
+  ],
+  "note": "pest는 해충이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "irrigation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관개, 물 대기",
+  "meaning_en": "Supplying water to land.",
+  "examples": [
+   {
+    "en": "The farm uses drip <b>irrigation</b>.",
+    "ko": "그 농장은 점적 관개를 쓴다."
+   }
+  ],
+  "note": "irrigate는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "livestock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가축",
+  "meaning_en": "Farm animals.",
+  "examples": [
+   {
+    "en": "The flood killed much of the <b>livestock</b>.",
+    "ko": "홍수로 가축 대부분이 죽었다."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cattle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소 (떼)",
+  "meaning_en": "Cows and bulls as a group.",
+  "examples": [
+   {
+    "en": "<b>Cattle</b> graze on the hills.",
+    "ko": "소 떼가 언덕에서 풀을 뜯는다."
+   }
+  ],
+  "note": "항상 복수 취급해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "saddle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안장",
+  "meaning_en": "A seat on a horse or bike.",
+  "examples": [
+   {
+    "en": "Adjust the bike <b>saddle</b>.",
+    "ko": "자전거 안장을 조절해."
+   }
+  ],
+  "note": "saddle with는 짐을 지우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fang",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "송곳니 (동물)",
+  "meaning_en": "A long sharp tooth.",
+  "examples": [
+   {
+    "en": "The snake showed its <b>fangs</b>.",
+    "ko": "뱀이 독니를 드러냈다."
+   }
+  ],
+  "note": "뱀파이어 이빨도 fangs예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "antler",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(사슴) 뿔",
+  "meaning_en": "A branched horn of a deer.",
+  "examples": [
+   {
+    "en": "The deer had huge <b>antlers</b>.",
+    "ko": "그 사슴은 뿔이 엄청 컸다."
+   }
+  ],
+  "note": "horn은 단단한 뿔이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whisker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수염 (동물)",
+  "meaning_en": "A long hair near an animal's mouth.",
+  "examples": [
+   {
+    "en": "The cat's <b>whiskers</b> twitched.",
+    "ko": "고양이 수염이 씰룩거렸다."
+   }
+  ],
+  "note": "by a whisker는 아슬아슬하게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hive",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벌집, 붐비는 곳",
+  "meaning_en": "A home for bees; a busy place.",
+  "examples": [
+   {
+    "en": "The office was a <b>hive</b> of activity.",
+    "ko": "사무실이 북적북적했다."
+   }
+  ],
+  "note": "hives는 두드러기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cocoon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고치",
+  "meaning_en": "A case a caterpillar makes.",
+  "examples": [
+   {
+    "en": "The butterfly came out of its <b>cocoon</b>.",
+    "ko": "나비가 고치에서 나왔다."
+   }
+  ],
+  "note": "동사로 감싸다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "larva",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유충",
+  "meaning_en": "A young form of an insect.",
+  "examples": [
+   {
+    "en": "Mosquito <b>larvae</b> live in water.",
+    "ko": "모기 유충은 물에서 산다."
+   }
+  ],
+  "note": "복수형은 larvae예요."
+ }
+]

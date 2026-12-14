@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Freeze! Hands where I can see them",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄·수사",
+  "meaning_ko": "꼼짝 마! 손 보이게 들어",
+  "meaning_en": "Stop and show your hands.",
+  "examples": [
+   {
+    "en": "\"<b>Freeze! Hands where I can see them</b>!\" the officer shouted.",
+    "ko": "\"꼼짝 마! 손 보이게 들어!\" 경찰이 외쳤다."
+   }
+  ],
+  "note": "경찰물 체포 장면 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lawyer up",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄·수사",
+  "meaning_ko": "변호사를 부르다",
+  "meaning_en": "To get a lawyer and stop talking.",
+  "examples": [
+   {
+    "en": "The suspect <b>lawyered up</b> and said nothing.",
+    "ko": "용의자는 변호사를 부르고 입을 닫았다."
+   }
+  ],
+  "note": "형사들이 싫어하는 상황이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Check the security footage",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄·수사",
+  "meaning_ko": "CCTV 확인해",
+  "meaning_en": "Look at the camera recordings.",
+  "examples": [
+   {
+    "en": "<b>Check the security footage</b> from the lobby.",
+    "ko": "로비 CCTV 확인해."
+   }
+  ],
+  "note": "footage는 영상 자료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "He's got an alibi",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄·수사",
+  "meaning_ko": "그 사람 알리바이가 있어",
+  "meaning_en": "He can prove where he was.",
+  "examples": [
+   {
+    "en": "We can't arrest him. <b>He's got an alibi</b>.",
+    "ko": "체포 못 해. 그 사람 알리바이가 있어."
+   }
+  ],
+  "note": "alibi는 현장 부재 증명이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "There's a mole",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄·수사",
+  "meaning_ko": "내부에 스파이가 있어",
+  "meaning_en": "Someone inside is leaking information.",
+  "examples": [
+   {
+    "en": "They knew our plan. <b>There's a mole</b>.",
+    "ko": "그들이 우리 계획을 알았어. 내부에 스파이가 있어."
+   }
+  ],
+  "note": "mole은 두더지, 첩자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you read me?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄·수사",
+  "meaning_ko": "내 말 들리나?",
+  "meaning_en": "Can you hear me on the radio?",
+  "examples": [
+   {
+    "en": "Base, <b>do you read me</b>? Over.",
+    "ko": "기지, 내 말 들리나? 오버."
+   }
+  ],
+  "note": "무전 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What could possibly go wrong?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "뭐 잘못될 게 있겠어?",
+  "meaning_en": "Nothing can go wrong (said ironically).",
+  "examples": [
+   {
+    "en": "A road trip with no map? <b>What could possibly go wrong?</b>",
+    "ko": "지도 없이 자동차 여행? 뭐 잘못될 게 있겠어?"
+   }
+  ],
+  "note": "복선처럼 쓰이는 반어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Show yourself",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "모습을 드러내",
+  "meaning_en": "Come out where I can see you.",
+  "examples": [
+   {
+    "en": "I know you're there. <b>Show yourself</b>!",
+    "ko": "거기 있는 거 알아. 모습을 드러내!"
+   }
+  ],
+  "note": "공포물 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The power's out",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "전기가 나갔어",
+  "meaning_en": "There's no electricity.",
+  "examples": [
+   {
+    "en": "<b>The power's out</b>. Find a flashlight.",
+    "ko": "전기가 나갔어. 손전등 찾아."
+   }
+  ],
+  "note": "blackout은 정전이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The phone line is dead",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "전화선이 끊겼어",
+  "meaning_en": "The phone doesn't work.",
+  "examples": [
+   {
+    "en": "I tried to call for help, but <b>the phone line is dead</b>.",
+    "ko": "도움을 요청하려 했는데 전화선이 끊겼어."
+   }
+  ],
+  "note": "고립 상황 연출이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Stay close",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "내 옆에 붙어 있어",
+  "meaning_en": "Stay near me.",
+  "examples": [
+   {
+    "en": "It's dark in here. <b>Stay close</b>.",
+    "ko": "여기 어두워. 내 옆에 붙어 있어."
+   }
+  ],
+  "note": "위험한 장면에서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I won't leave you",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "널 두고 가지 않을 거야",
+  "meaning_en": "I'll stay with you.",
+  "examples": [
+   {
+    "en": "Hold on. <b>I won't leave you</b>.",
+    "ko": "버텨. 널 두고 가지 않을 거야."
+   }
+  ],
+  "note": "생존 장면 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll come back for you",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "널 데리러 다시 올게",
+  "meaning_en": "I'll return to rescue you.",
+  "examples": [
+   {
+    "en": "Hide here. <b>I'll come back for you</b>.",
+    "ko": "여기 숨어 있어. 널 데리러 다시 올게."
+   }
+  ],
+  "note": "약속 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's not over yet",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "아직 끝나지 않았어",
+  "meaning_en": "The fight isn't finished.",
+  "examples": [
+   {
+    "en": "He's still breathing. <b>It's not over yet</b>.",
+    "ko": "아직 숨 쉬고 있어. 아직 끝나지 않았어."
+   }
+  ],
+  "note": "클라이맥스 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "This changes everything",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 범죄·수사",
+  "meaning_ko": "이걸로 모든 게 달라져",
+  "meaning_en": "This new fact affects all plans.",
+  "examples": [
+   {
+    "en": "The killer is his brother? <b>This changes everything</b>.",
+    "ko": "범인이 그의 동생이라고? 이걸로 모든 게 달라져."
+   }
+  ],
+  "note": "반전 장면 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We need one more guy for the job",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "이번 일에 한 명이 더 필요해",
+  "meaning_en": "We need another team member.",
+  "examples": [
+   {
+    "en": "<b>We need one more guy for the job</b>: a hacker.",
+    "ko": "이번 일에 한 명이 더 필요해. 해커야."
+   }
+  ],
+  "note": "팀 꾸리는 장면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Here's the plan",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "계획은 이래",
+  "meaning_en": "Let me explain what we'll do.",
+  "examples": [
+   {
+    "en": "Okay, everyone. <b>Here's the plan</b>.",
+    "ko": "자, 모두. 계획은 이래."
+   }
+  ],
+  "note": "작전 설명의 시작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The vault opens at midnight",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "금고는 자정에 열려",
+  "meaning_en": "The safe unlocks at 12 a.m.",
+  "examples": [
+   {
+    "en": "<b>The vault opens at midnight</b>, so we move at 11:55.",
+    "ko": "금고는 자정에 열리니까 11시 55분에 움직인다."
+   }
+  ],
+  "note": "vault는 금고실이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We have exactly ten minutes",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "딱 10분 있어",
+  "meaning_en": "There are only ten minutes.",
+  "examples": [
+   {
+    "en": "Once the alarm's off, <b>we have exactly ten minutes</b>.",
+    "ko": "경보가 꺼지면 딱 10분 있어."
+   }
+  ],
+  "note": "긴박감을 주는 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who's driving the getaway car?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "도주 차량은 누가 몰아?",
+  "meaning_en": "Who drives us away after the crime?",
+  "examples": [
+   {
+    "en": "<b>Who's driving the getaway car?</b>",
+    "ko": "도주 차량은 누가 몰아?"
+   }
+  ],
+  "note": "getaway는 도주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Everybody knows their part?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "다들 자기 역할 알지?",
+  "meaning_en": "Does everyone know their role?",
+  "examples": [
+   {
+    "en": "Last check. <b>Everybody knows their part?</b>",
+    "ko": "마지막 확인. 다들 자기 역할 알지?"
+   }
+  ],
+  "note": "작전 직전 확인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The cameras loop in thirty seconds",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "30초 후에 카메라 영상이 반복 재생돼",
+  "meaning_en": "The cameras will replay old footage soon.",
+  "examples": [
+   {
+    "en": "<b>The cameras loop in thirty seconds</b>. Get ready.",
+    "ko": "30초 후에 카메라가 반복 재생돼. 준비해."
+   }
+  ],
+  "note": "해커 캐릭터 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Something's off",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "뭔가 이상해",
+  "meaning_en": "Something is wrong.",
+  "examples": [
+   {
+    "en": "Wait. <b>Something's off</b>. The guard isn't here.",
+    "ko": "잠깐. 뭔가 이상해. 경비가 없어."
+   }
+  ],
+  "note": "off는 정상이 아닌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Change of plans",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "계획 변경이야",
+  "meaning_en": "We're doing something different.",
+  "examples": [
+   {
+    "en": "<b>Change of plans</b>. We go through the roof.",
+    "ko": "계획 변경이야. 지붕으로 들어간다."
+   }
+  ],
+  "note": "급반전 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We split it five ways",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "다섯 명이 똑같이 나눠",
+  "meaning_en": "We divide the money equally among five.",
+  "examples": [
+   {
+    "en": "After the job, <b>we split it five ways</b>.",
+    "ko": "일 끝나면 다섯이 똑같이 나눈다."
+   }
+  ],
+  "note": "split은 나누다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Nobody gets hurt",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "아무도 다치지 않게 해",
+  "meaning_en": "No one will be injured.",
+  "examples": [
+   {
+    "en": "Do it quietly. <b>Nobody gets hurt</b>.",
+    "ko": "조용히 해. 아무도 다치면 안 돼."
+   }
+  ],
+  "note": "규칙을 정하는 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is everyone in position?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "다들 위치에 있어?",
+  "meaning_en": "Is everyone ready in place?",
+  "examples": [
+   {
+    "en": "<b>Is everyone in position?</b> On my count.",
+    "ko": "다들 위치에 있어? 내 신호에."
+   }
+  ],
+  "note": "in position은 제자리에예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We're in",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 케이퍼",
+  "meaning_ko": "들어왔어",
+  "meaning_en": "We've entered successfully.",
+  "examples": [
+   {
+    "en": "The door clicked open. \"<b>We're in</b>.\"",
+    "ko": "문이 딸깍 열렸다. \"들어왔어.\""
+   }
+  ],
+  "note": "해킹 성공 대사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Initiating launch sequence",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "발사 절차 개시",
+  "meaning_en": "Starting the launch process.",
+  "examples": [
+   {
+    "en": "\"<b>Initiating launch sequence</b>,\" said the computer.",
+    "ko": "\"발사 절차를 개시합니다.\" 컴퓨터가 말했다."
+   }
+  ],
+  "note": "SF 우주선 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "All systems go",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "모든 시스템 이상 없음",
+  "meaning_en": "Everything is ready.",
+  "examples": [
+   {
+    "en": "Engines checked. <b>All systems go</b>.",
+    "ko": "엔진 점검 완료. 모든 시스템 이상 없음."
+   }
+  ],
+  "note": "일상에서도 준비 완료로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The oxygen levels are dropping",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "산소 농도가 떨어지고 있어",
+  "meaning_en": "There's less and less air.",
+  "examples": [
+   {
+    "en": "Hurry! <b>The oxygen levels are dropping</b>.",
+    "ko": "서둘러! 산소 농도가 떨어지고 있어."
+   }
+  ],
+  "note": "우주 재난물 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The ship is going down",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "배가 추락하고 있어",
+  "meaning_en": "The ship is crashing or sinking.",
+  "examples": [
+   {
+    "en": "Hold on! <b>The ship is going down</b>!",
+    "ko": "꽉 잡아! 배가 추락하고 있어!"
+   }
+  ],
+  "note": "go down은 추락하다, 가라앉다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Activate the shields",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "방어막 가동해",
+  "meaning_en": "Turn on the protective field.",
+  "examples": [
+   {
+    "en": "Incoming fire! <b>Activate the shields</b>!",
+    "ko": "공격이 온다! 방어막 가동해!"
+   }
+  ],
+  "note": "SF 전투 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Prepare for hyperspace",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "초공간 도약 준비",
+  "meaning_en": "Get ready for faster-than-light travel.",
+  "examples": [
+   {
+    "en": "Strap in. <b>Prepare for hyperspace</b>.",
+    "ko": "안전벨트 매. 초공간 도약 준비."
+   }
+  ],
+  "note": "SF 우주 이동 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Scanning for life forms",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "생명체 탐색 중",
+  "meaning_en": "Searching for living beings.",
+  "examples": [
+   {
+    "en": "<b>Scanning for life forms</b>... none detected.",
+    "ko": "생명체 탐색 중... 감지되지 않음."
+   }
+  ],
+  "note": "AI 음성 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "They come in peace",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "그들은 평화롭게 왔어",
+  "meaning_en": "They are not here to attack.",
+  "examples": [
+   {
+    "en": "Lower your weapons. <b>They come in peace</b>.",
+    "ko": "무기 내려. 그들은 싸우러 온 게 아니야."
+   }
+  ],
+  "note": "외계인 영화 클리셰예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We've lost contact with Earth",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "지구와 교신이 끊겼어",
+  "meaning_en": "We can't communicate with Earth.",
+  "examples": [
+   {
+    "en": "The radio is silent. <b>We've lost contact with Earth</b>.",
+    "ko": "무전이 잠잠해. 지구와 교신이 끊겼어."
+   }
+  ],
+  "note": "lose contact는 연락이 끊기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Set a course for home",
+  "type": "회화 표현",
+  "context": "영화·드라마 · SF",
+  "meaning_ko": "귀환 항로를 설정해",
+  "meaning_en": "Direct the ship toward home.",
+  "examples": [
+   {
+    "en": "Mission complete. <b>Set a course for home</b>.",
+    "ko": "임무 완료. 귀환 항로를 설정해."
+   }
+  ],
+  "note": "course는 항로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "This is no ordinary storm",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "이건 평범한 폭풍이 아니야",
+  "meaning_en": "This storm is unusual or magical.",
+  "examples": [
+   {
+    "en": "Look at the sky. <b>This is no ordinary storm</b>.",
+    "ko": "하늘을 봐. 이건 평범한 폭풍이 아니야."
+   }
+  ],
+  "note": "no ordinary는 예사롭지 않은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Only you can stop him",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "그를 막을 수 있는 건 너뿐이야",
+  "meaning_en": "You're the only one able to stop him.",
+  "examples": [
+   {
+    "en": "You have the power. <b>Only you can stop him</b>.",
+    "ko": "넌 힘이 있어. 그를 막을 수 있는 건 너뿐이야."
+   }
+  ],
+  "note": "영웅 서사 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The sword chose you",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "검이 너를 선택했어",
+  "meaning_en": "The magic sword picked you.",
+  "examples": [
+   {
+    "en": "You pulled it out. <b>The sword chose you</b>.",
+    "ko": "네가 뽑았잖아. 검이 너를 선택한 거야."
+   }
+  ],
+  "note": "판타지 클리셰예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The kingdom is in danger",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "왕국이 위험에 처했어",
+  "meaning_en": "The realm faces a threat.",
+  "examples": [
+   {
+    "en": "Hurry to the castle. <b>The kingdom is in danger</b>.",
+    "ko": "성으로 서둘러. 왕국이 위험해."
+   }
+  ],
+  "note": "모험의 시작 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Bow before your queen",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "여왕 앞에 무릎 꿇어라",
+  "meaning_en": "Show respect to the queen.",
+  "examples": [
+   {
+    "en": "\"<b>Bow before your queen</b>,\" she commanded.",
+    "ko": "\"여왕 앞에 무릎 꿇어라.\" 그녀가 명령했다."
+   }
+  ],
+  "note": "bow는 절하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I challenge you to a duel",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "너에게 결투를 신청한다",
+  "meaning_en": "I want to fight you one-on-one.",
+  "examples": [
+   {
+    "en": "You insulted my family. <b>I challenge you to a duel</b>.",
+    "ko": "내 가문을 모욕했으니 결투를 신청한다."
+   }
+  ],
+  "note": "duel은 결투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You are banished",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "넌 추방이다",
+  "meaning_en": "You are sent away forever.",
+  "examples": [
+   {
+    "en": "<b>You are banished</b> from this kingdom.",
+    "ko": "너는 이 왕국에서 추방이다."
+   }
+  ],
+  "note": "banish는 추방하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The spell is broken",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "마법이 풀렸어",
+  "meaning_en": "The magic no longer works.",
+  "examples": [
+   {
+    "en": "She opened her eyes. <b>The spell is broken</b>!",
+    "ko": "그녀가 눈을 떴어. 마법이 풀렸어!"
+   }
+  ],
+  "note": "spell은 주문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The curse is lifted",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 판타지",
+  "meaning_ko": "저주가 풀렸어",
+  "meaning_en": "The curse has ended.",
+  "examples": [
+   {
+    "en": "The beast became a man. <b>The curse is lifted</b>.",
+    "ko": "야수가 사람이 됐다. 저주가 풀렸어."
+   }
+  ],
+  "note": "lift는 해제하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You were right all along",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "처음부터 네 말이 맞았어",
+  "meaning_en": "You were correct from the start.",
+  "examples": [
+   {
+    "en": "I'm sorry I doubted you. <b>You were right all along</b>.",
+    "ko": "널 의심해서 미안해. 처음부터 네 말이 맞았어."
+   }
+  ],
+  "note": "all along은 처음부터 줄곧이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You lied to me",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "나한테 거짓말했구나",
+  "meaning_en": "You didn't tell me the truth.",
+  "examples": [
+   {
+    "en": "<b>You lied to me</b>. All this time.",
+    "ko": "나한테 거짓말했구나. 지금까지 내내."
+   }
+  ],
+  "note": "배신 장면 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I trusted you",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 스릴러",
+  "meaning_ko": "난 널 믿었어",
+  "meaning_en": "I believed in you.",
+  "examples": [
+   {
+    "en": "<b>I trusted you</b>, and you betrayed me.",
+    "ko": "난 널 믿었는데 넌 날 배신했어."
+   }
+  ],
+  "note": "배신 장면 짝 대사예요."
+ }
+]

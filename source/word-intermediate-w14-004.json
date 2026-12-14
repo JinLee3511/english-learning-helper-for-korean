@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "creak",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "삐걱거리다",
+  "meaning_en": "To make a long squeaking sound.",
+  "examples": [
+   {
+    "en": "The old floor <b>creaks</b> when you walk.",
+    "ko": "낡은 마루가 걸을 때마다 삐걱거린다."
+   }
+  ],
+  "note": "creaky는 삐걱대는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "squeak",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "찍찍거리다, 끽 소리 나다",
+  "meaning_en": "To make a short high sound.",
+  "examples": [
+   {
+    "en": "My new shoes <b>squeak</b> on the floor.",
+    "ko": "새 신발이 바닥에서 끽끽 소리 난다."
+   }
+  ],
+  "note": "squeaky clean은 아주 깨끗한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buzz",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "윙윙거리다",
+  "meaning_en": "To make a humming sound like a bee.",
+  "examples": [
+   {
+    "en": "My phone keeps <b>buzzing</b>.",
+    "ko": "폰이 계속 진동한다."
+   }
+  ],
+  "note": "명사로 들뜬 기분도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hiss",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쉿 소리를 내다",
+  "meaning_en": "To make a long \"s\" sound.",
+  "examples": [
+   {
+    "en": "The cat <b>hissed</b> at the dog.",
+    "ko": "고양이가 개에게 하악질했다."
+   }
+  ],
+  "note": "뱀 소리에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crackle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "탁탁 소리 나다",
+  "meaning_en": "To make small sharp sounds.",
+  "examples": [
+   {
+    "en": "The fire <b>crackled</b> in the fireplace.",
+    "ko": "벽난로에서 불이 탁탁 소리를 냈다."
+   }
+  ],
+  "note": "라디오 잡음에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rustle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "바스락거리다",
+  "meaning_en": "To make a soft dry sound.",
+  "examples": [
+   {
+    "en": "Leaves <b>rustled</b> in the wind.",
+    "ko": "바람에 나뭇잎이 바스락거렸다."
+   }
+  ],
+  "note": "rustle up은 급히 마련하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thud",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쿵 소리",
+  "meaning_en": "A dull heavy sound.",
+  "examples": [
+   {
+    "en": "The book fell with a <b>thud</b>.",
+    "ko": "책이 쿵 하고 떨어졌다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clatter",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "달그락거리다",
+  "meaning_en": "To make loud hard noises.",
+  "examples": [
+   {
+    "en": "Dishes <b>clattered</b> in the kitchen.",
+    "ko": "부엌에서 접시가 달그락거렸다."
+   }
+  ],
+  "note": "clutter(어수선함)와 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clang",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쨍그랑/땡 하고 울리다",
+  "meaning_en": "To make a loud metallic sound.",
+  "examples": [
+   {
+    "en": "The gate <b>clanged</b> shut.",
+    "ko": "대문이 쾅 하고 닫혔다."
+   }
+  ],
+  "note": "금속 소리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gurgle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꼬르륵거리다, 옹알거리다",
+  "meaning_en": "To make a bubbling sound.",
+  "examples": [
+   {
+    "en": "My stomach <b>gurgled</b> during the meeting.",
+    "ko": "회의 중에 배에서 꼬르륵 소리가 났다."
+   }
+  ],
+  "note": "아기 옹알이에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "howl",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "울부짖다",
+  "meaning_en": "To make a long loud cry.",
+  "examples": [
+   {
+    "en": "Wolves <b>howled</b> at the moon.",
+    "ko": "늑대들이 달을 보고 울부짖었다."
+   }
+  ],
+  "note": "howl with laughter는 배꼽 잡고 웃다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chirp",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "짹짹거리다",
+  "meaning_en": "To make short high bird sounds.",
+  "examples": [
+   {
+    "en": "Birds <b>chirp</b> outside my window.",
+    "ko": "창밖에서 새들이 짹짹거린다."
+   }
+  ],
+  "note": "귀뚜라미 소리에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "purr",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "가르랑거리다",
+  "meaning_en": "To make a low sound of contentment (cats).",
+  "examples": [
+   {
+    "en": "The cat <b>purred</b> on my lap.",
+    "ko": "고양이가 내 무릎에서 가르랑거렸다."
+   }
+  ],
+  "note": "엔진 소리에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "neigh",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "(말이) 울다",
+  "meaning_en": "To make a horse sound.",
+  "examples": [
+   {
+    "en": "The horse <b>neighed</b> loudly.",
+    "ko": "말이 크게 울었다."
+   }
+  ],
+  "note": "발음은 네이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quack",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꽥꽥거리다",
+  "meaning_en": "To make a duck sound.",
+  "examples": [
+   {
+    "en": "Ducks <b>quacked</b> by the pond.",
+    "ko": "오리들이 연못가에서 꽥꽥거렸다."
+   }
+  ],
+  "note": "명사로 돌팔이 의사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "croak",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "개굴개굴 울다, 목쉰 소리를 내다",
+  "meaning_en": "To make a deep rough sound.",
+  "examples": [
+   {
+    "en": "Frogs <b>croaked</b> all night.",
+    "ko": "개구리들이 밤새 울었다."
+   }
+  ],
+  "note": "속어로 죽다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snap",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "딱 부러지다, 버럭하다",
+  "meaning_en": "To break suddenly; to speak angrily.",
+  "examples": [
+   {
+    "en": "Sorry I <b>snapped</b> at you.",
+    "ko": "너한테 버럭해서 미안해."
+   }
+  ],
+  "note": "snap a photo는 사진 찍다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crunch",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "아삭/바삭 소리 내며 씹다",
+  "meaning_en": "To crush noisily.",
+  "examples": [
+   {
+    "en": "Snow <b>crunched</b> under our boots.",
+    "ko": "눈이 부츠 아래서 뽀드득거렸다."
+   }
+  ],
+  "note": "crunch time은 막판 고비예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gag",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "헛구역질하다",
+  "meaning_en": "To almost vomit.",
+  "examples": [
+   {
+    "en": "The smell made me <b>gag</b>.",
+    "ko": "냄새 때문에 헛구역질이 났다."
+   }
+  ],
+  "note": "명사로 개그예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "burp",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "트림하다",
+  "meaning_en": "To let air out of the stomach through the mouth.",
+  "examples": [
+   {
+    "en": "It's rude to <b>burp</b> at the table.",
+    "ko": "식탁에서 트림하는 건 무례하다."
+   }
+  ],
+  "note": "belch보다 가벼워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pant",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "헐떡이다",
+  "meaning_en": "To breathe quickly.",
+  "examples": [
+   {
+    "en": "The dog was <b>panting</b> after the run.",
+    "ko": "개가 달리고 나서 헐떡였다."
+   }
+  ],
+  "note": "pants(바지)와 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whimper",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "훌쩍이다, 낑낑거리다",
+  "meaning_en": "To make small crying sounds.",
+  "examples": [
+   {
+    "en": "The puppy <b>whimpered</b> at the door.",
+    "ko": "강아지가 문 앞에서 낑낑거렸다."
+   }
+  ],
+  "note": "whine보다 약해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snicker",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "킥킥거리다",
+  "meaning_en": "To laugh quietly and rudely.",
+  "examples": [
+   {
+    "en": "The kids <b>snickered</b> behind his back.",
+    "ko": "아이들이 그의 뒤에서 킥킥거렸다."
+   }
+  ],
+  "note": "snigger(영국)와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smirk",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "히죽거리다",
+  "meaning_en": "To smile in a smug way.",
+  "examples": [
+   {
+    "en": "Don't <b>smirk</b> at me.",
+    "ko": "나 보고 히죽거리지 마."
+   }
+  ],
+  "note": "기분 나쁜 웃음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scowl",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "노려보다, 얼굴을 찌푸리다",
+  "meaning_en": "To frown angrily.",
+  "examples": [
+   {
+    "en": "He <b>scowled</b> at the waiter.",
+    "ko": "그는 웨이터를 노려봤다."
+   }
+  ],
+  "note": "frown보다 화난 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snap fingers",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "손가락을 튕기다",
+  "meaning_en": "To make a click with fingers.",
+  "examples": [
+   {
+    "en": "He <b>snapped his fingers</b> to the beat.",
+    "ko": "그는 박자에 맞춰 손가락을 튕겼다."
+   }
+  ],
+  "note": "in a snap은 순식간에예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stroke",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쓰다듬다",
+  "meaning_en": "To gently move your hand over.",
+  "examples": [
+   {
+    "en": "She <b>stroked</b> the cat's back.",
+    "ko": "그녀는 고양이 등을 쓰다듬었다."
+   }
+  ],
+  "note": "명사로 뇌졸중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nudge",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "쿡 찌르다, 슬쩍 유도하다",
+  "meaning_en": "To push gently.",
+  "examples": [
+   {
+    "en": "She <b>nudged</b> me to stop talking.",
+    "ko": "그녀가 그만 말하라고 날 쿡 찔렀다."
+   }
+  ],
+  "note": "nudge theory는 넛지 이론이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "haul",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "끌다, 운반하다",
+  "meaning_en": "To pull or carry with effort.",
+  "examples": [
+   {
+    "en": "We <b>hauled</b> the boxes upstairs.",
+    "ko": "우리는 상자들을 위층으로 낑낑 옮겼다."
+   }
+  ],
+  "note": "haul은 하울(구매품 자랑)도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hoist",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "끌어올리다, 게양하다",
+  "meaning_en": "To raise with ropes.",
+  "examples": [
+   {
+    "en": "They <b>hoisted</b> the flag.",
+    "ko": "그들은 깃발을 게양했다."
+   }
+  ],
+  "note": "크레인 작업에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fling",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "내던지다",
+  "meaning_en": "To throw forcefully.",
+  "examples": [
+   {
+    "en": "He <b>flung</b> his bag on the bed.",
+    "ko": "그는 가방을 침대에 휙 던졌다."
+   }
+  ],
+  "note": "명사로 짧은 연애예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wring",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "짜다, 비틀다",
+  "meaning_en": "To twist to squeeze out water.",
+  "examples": [
+   {
+    "en": "<b>Wring</b> out the towel before hanging it.",
+    "ko": "수건을 널기 전에 짜."
+   }
+  ],
+  "note": "wring one's hands는 안절부절못하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "untie",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "풀다",
+  "meaning_en": "To undo a knot.",
+  "examples": [
+   {
+    "en": "Can you <b>untie</b> this knot?",
+    "ko": "이 매듭 좀 풀어 줄래?"
+   }
+  ],
+  "note": "tie의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spray",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "뿌리다",
+  "meaning_en": "To scatter liquid in drops.",
+  "examples": [
+   {
+    "en": "<b>Spray</b> some water on the plants.",
+    "ko": "식물에 물을 좀 뿌려."
+   }
+  ],
+  "note": "spray paint는 스프레이 페인트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "squirt",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "찍 짜다, 물을 쏘다",
+  "meaning_en": "To force out liquid in a thin stream.",
+  "examples": [
+   {
+    "en": "He <b>squirted</b> ketchup on his fries.",
+    "ko": "그는 감자튀김에 케첩을 짰다."
+   }
+  ],
+  "note": "water gun 장난에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tweet",
+  "type": "단어 · 동사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "트윗하다, 짹짹거리다",
+  "meaning_en": "To post on X/Twitter; to chirp.",
+  "examples": [
+   {
+    "en": "The president <b>tweeted</b> about it.",
+    "ko": "대통령이 그것에 대해 트윗했다."
+   }
+  ],
+  "note": "원래 새소리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deafening",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "귀청이 터질 듯한",
+  "meaning_en": "Extremely loud.",
+  "examples": [
+   {
+    "en": "The music was <b>deafening</b>.",
+    "ko": "음악이 귀청이 떨어질 정도였다."
+   }
+  ],
+  "note": "deafening silence는 숨 막히는 침묵이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "muffled",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "소리가 죽은, 둔탁한",
+  "meaning_en": "Quiet and unclear.",
+  "examples": [
+   {
+    "en": "I heard <b>muffled</b> voices next door.",
+    "ko": "옆집에서 웅얼거리는 소리가 들렸다."
+   }
+  ],
+  "note": "muffler는 머플러예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raspy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "거친, 쉰",
+  "meaning_en": "Rough and harsh in sound.",
+  "examples": [
+   {
+    "en": "He has a <b>raspy</b> voice.",
+    "ko": "그는 목소리가 걸걸하다."
+   }
+  ],
+  "note": "hoarse와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "squeaky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "끽끽거리는, 새된",
+  "meaning_en": "Making a high sound.",
+  "examples": [
+   {
+    "en": "The door is <b>squeaky</b>; oil it.",
+    "ko": "문이 끽끽거리니 기름칠해."
+   }
+  ],
+  "note": "squeaky wheel은 불평하는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mellow",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "부드러운, 느긋한",
+  "meaning_en": "Soft and relaxed.",
+  "examples": [
+   {
+    "en": "I like <b>mellow</b> jazz at night.",
+    "ko": "밤엔 부드러운 재즈가 좋다."
+   }
+  ],
+  "note": "사람이 느긋해졌다는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soothing",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "마음을 달래는",
+  "meaning_en": "Calming.",
+  "examples": [
+   {
+    "en": "Rain makes a <b>soothing</b> sound.",
+    "ko": "빗소리는 마음을 편하게 한다."
+   }
+  ],
+  "note": "soothe는 달래다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jarring",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "귀에 거슬리는, 이질적인",
+  "meaning_en": "Harsh and unpleasant.",
+  "examples": [
+   {
+    "en": "The <b>jarring</b> alarm woke me up.",
+    "ko": "거슬리는 알람 소리에 깼다."
+   }
+  ],
+  "note": "jar는 덜컥거리게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hushed",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "조용한, 숨죽인",
+  "meaning_en": "Quiet and calm.",
+  "examples": [
+   {
+    "en": "They spoke in <b>hushed</b> voices.",
+    "ko": "그들은 숨죽인 목소리로 말했다."
+   }
+  ],
+  "note": "hush는 쉿 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rowdy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "소란스러운",
+  "meaning_en": "Noisy and rough.",
+  "examples": [
+   {
+    "en": "The <b>rowdy</b> fans were kicked out.",
+    "ko": "소란스러운 팬들이 쫓겨났다."
+   }
+  ],
+  "note": "boisterous와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blinding",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "눈부신",
+  "meaning_en": "So bright you can't see.",
+  "examples": [
+   {
+    "en": "The sun was <b>blinding</b>.",
+    "ko": "햇빛이 눈부셨다."
+   }
+  ],
+  "note": "blinding headache는 눈앞이 캄캄한 두통이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glaring",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "눈부신, 명백한",
+  "meaning_en": "Very bright; obvious.",
+  "examples": [
+   {
+    "en": "There's a <b>glaring</b> mistake in the report.",
+    "ko": "보고서에 명백한 실수가 있다."
+   }
+  ],
+  "note": "glare는 노려보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pitch-dark",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "칠흑같이 어두운",
+  "meaning_en": "Completely dark.",
+  "examples": [
+   {
+    "en": "It was <b>pitch-dark</b> in the cave.",
+    "ko": "동굴 안은 칠흑같이 어두웠다."
+   }
+  ],
+  "note": "pitch-black이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moonlit",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "달빛이 비치는",
+  "meaning_en": "Lit by the moon.",
+  "examples": [
+   {
+    "en": "We took a <b>moonlit</b> walk on the beach.",
+    "ko": "우리는 달빛 비치는 해변을 걸었다."
+   }
+  ],
+  "note": "lit은 light의 과거분사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "starry",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "별이 총총한",
+  "meaning_en": "Full of stars.",
+  "examples": [
+   {
+    "en": "We lay under the <b>starry</b> sky.",
+    "ko": "우리는 별이 총총한 하늘 아래 누웠다."
+   }
+  ],
+  "note": "Starry Night은 고흐 작품이에요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "What are your strengths?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "당신의 강점은 무엇인가요?",
+  "meaning_en": "What are you good at?",
+  "examples": [
+   {
+    "en": "Tell us, <b>what are your strengths?</b>",
+    "ko": "말씀해 주세요, 당신의 강점은 무엇인가요?"
+   }
+  ],
+  "note": "면접 단골 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Where do you see yourself in five years?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "5년 후 자신의 모습은 어떨 것 같나요?",
+  "meaning_en": "What are your long-term goals?",
+  "examples": [
+   {
+    "en": "<b>Where do you see yourself in five years?</b>",
+    "ko": "5년 후 자신의 모습은 어떨 것 같나요?"
+   }
+  ],
+  "note": "커리어 목표를 묻는 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Why should we hire you?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "왜 당신을 뽑아야 하죠?",
+  "meaning_en": "What makes you the best choice?",
+  "examples": [
+   {
+    "en": "Last question: <b>why should we hire you?</b>",
+    "ko": "마지막 질문입니다. 왜 당신을 뽑아야 하죠?"
+   }
+  ],
+  "note": "자신을 어필할 기회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What's the salary range?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "연봉 범위가 어떻게 되나요?",
+  "meaning_en": "How much does the job pay?",
+  "examples": [
+   {
+    "en": "<b>What's the salary range</b> for this role?",
+    "ko": "이 직무 연봉 범위가 어떻게 되나요?"
+   }
+  ],
+  "note": "salary expectation은 희망 연봉이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is there room for growth?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "성장할 여지가 있나요?",
+  "meaning_en": "Can I advance in this job?",
+  "examples": [
+   {
+    "en": "<b>Is there room for growth</b> in this position?",
+    "ko": "이 자리에서 성장할 여지가 있나요?"
+   }
+  ],
+  "note": "room은 여지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm a quick learner",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "저는 배우는 속도가 빨라요",
+  "meaning_en": "I learn things fast.",
+  "examples": [
+   {
+    "en": "I haven't used that software, but <b>I'm a quick learner</b>.",
+    "ko": "그 소프트웨어는 안 써 봤지만 배우는 게 빨라요."
+   }
+  ],
+  "note": "면접 자기 어필 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I work well under pressure",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "압박 속에서도 일을 잘해요",
+  "meaning_en": "I perform well when stressed.",
+  "examples": [
+   {
+    "en": "<b>I work well under pressure</b> and meet deadlines.",
+    "ko": "압박 속에서도 일을 잘하고 마감을 지켜요."
+   }
+  ],
+  "note": "흔한 면접 답변이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm a team player",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "저는 팀워크를 잘해요",
+  "meaning_en": "I work well with others.",
+  "examples": [
+   {
+    "en": "<b>I'm a team player</b>, but I can work alone too.",
+    "ko": "팀워크를 잘하지만 혼자서도 일할 수 있어요."
+   }
+  ],
+  "note": "협업 능력 어필이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd like to negotiate the offer",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "제안 조건을 협상하고 싶습니다",
+  "meaning_en": "I want to discuss the terms.",
+  "examples": [
+   {
+    "en": "Thank you. <b>I'd like to negotiate the offer</b> a bit.",
+    "ko": "감사합니다. 제안 조건을 조금 협상하고 싶습니다."
+   }
+  ],
+  "note": "연봉 협상 시작 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I accept the offer",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "제안을 수락합니다",
+  "meaning_en": "I agree to take the job.",
+  "examples": [
+   {
+    "en": "I'm pleased to say <b>I accept the offer</b>.",
+    "ko": "기쁜 마음으로 제안을 수락합니다."
+   }
+  ],
+  "note": "accept는 수락하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm handing in my notice",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "사직서를 냅니다",
+  "meaning_en": "I'm formally resigning.",
+  "examples": [
+   {
+    "en": "<b>I'm handing in my notice</b> today.",
+    "ko": "오늘 사직서를 내요."
+   }
+  ],
+  "note": "two weeks' notice는 2주 전 통보예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Today is my last day",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "오늘이 마지막 출근이에요",
+  "meaning_en": "I'm leaving the job today.",
+  "examples": [
+   {
+    "en": "<b>Today is my last day</b>. Thanks for everything.",
+    "ko": "오늘이 마지막 출근이에요. 다 고마웠어요."
+   }
+  ],
+  "note": "퇴사 인사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've accepted another position",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "다른 회사로 가게 됐어요",
+  "meaning_en": "I've taken a new job elsewhere.",
+  "examples": [
+   {
+    "en": "<b>I've accepted another position</b> in Busan.",
+    "ko": "부산에 있는 다른 회사로 가게 됐어요."
+   }
+  ],
+  "note": "퇴사 이유를 밝힐 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's been a pleasure working with you",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "함께 일해서 즐거웠습니다",
+  "meaning_en": "I enjoyed working together.",
+  "examples": [
+   {
+    "en": "<b>It's been a pleasure working with you</b>.",
+    "ko": "함께 일해서 즐거웠습니다."
+   }
+  ],
+  "note": "작별 메일 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Here's your desk",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "여기가 자리예요",
+  "meaning_en": "This is where you'll sit.",
+  "examples": [
+   {
+    "en": "<b>Here's your desk</b>. Your laptop is in the drawer.",
+    "ko": "여기가 자리예요. 노트북은 서랍에 있어요."
+   }
+  ],
+  "note": "신입 안내 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm still getting up to speed",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "아직 업무 파악 중이에요",
+  "meaning_en": "I'm still learning the job.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I'm still getting up to speed</b>.",
+    "ko": "죄송해요, 아직 업무 파악 중이에요."
+   }
+  ],
+  "note": "up to speed는 최신 상황을 아는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you show me how this works?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이거 어떻게 쓰는지 알려 주실래요?",
+  "meaning_en": "Please demonstrate this.",
+  "examples": [
+   {
+    "en": "<b>Could you show me how this works?</b>",
+    "ko": "이거 어떻게 쓰는지 알려 주실래요?"
+   }
+  ],
+  "note": "신입이 자주 하는 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll shadow you today",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "오늘 옆에서 보고 배울게요",
+  "meaning_en": "I'll follow you to learn your job.",
+  "examples": [
+   {
+    "en": "If that's okay, <b>I'll shadow you today</b>.",
+    "ko": "괜찮으시면 오늘 옆에서 보고 배울게요."
+   }
+  ],
+  "note": "job shadowing은 직무 참관이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is there a team lunch today?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "오늘 팀 점심 있어요?",
+  "meaning_en": "Are we eating lunch together as a team?",
+  "examples": [
+   {
+    "en": "<b>Is there a team lunch today?</b>",
+    "ko": "오늘 팀 점심 있어요?"
+   }
+  ],
+  "note": "회식은 team dinner예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Got a sec?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "잠깐 시간 돼요?",
+  "meaning_en": "Do you have a moment?",
+  "examples": [
+   {
+    "en": "<b>Got a sec?</b> I need your opinion.",
+    "ko": "잠깐 시간 돼요? 의견이 필요해서요."
+   }
+  ],
+  "note": "Got a minute?과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can I run something by you?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이거 좀 봐 줄 수 있어요?",
+  "meaning_en": "Can I get your opinion on something?",
+  "examples": [
+   {
+    "en": "<b>Can I run something by you</b> before I send it?",
+    "ko": "보내기 전에 이거 좀 봐 줄 수 있어요?"
+   }
+  ],
+  "note": "run by는 의견을 구하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The client pushed back",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "고객이 반대했어요",
+  "meaning_en": "The client resisted the idea.",
+  "examples": [
+   {
+    "en": "<b>The client pushed back</b> on the price.",
+    "ko": "고객이 가격에 반대했어요."
+   }
+  ],
+  "note": "push back은 반발하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The client loved it",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "고객이 아주 좋아했어요",
+  "meaning_en": "The client was very happy.",
+  "examples": [
+   {
+    "en": "Great news: <b>the client loved it</b>!",
+    "ko": "좋은 소식이에요. 고객이 아주 좋아했어요!"
+   }
+  ],
+  "note": "loved it은 강한 긍정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We landed the deal",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "계약을 따냈어요",
+  "meaning_en": "We won the contract.",
+  "examples": [
+   {
+    "en": "<b>We landed the deal</b>! Drinks on me.",
+    "ko": "계약 따냈어요! 술은 제가 살게요."
+   }
+  ],
+  "note": "land는 따내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We lost the account",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "거래처를 잃었어요",
+  "meaning_en": "The client left us.",
+  "examples": [
+   {
+    "en": "Bad news: <b>we lost the account</b>.",
+    "ko": "안 좋은 소식이에요. 거래처를 잃었어요."
+   }
+  ],
+  "note": "account는 거래처예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Sales are down this quarter",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이번 분기 매출이 떨어졌어요",
+  "meaning_en": "Sales decreased.",
+  "examples": [
+   {
+    "en": "<b>Sales are down this quarter</b> by 8 percent.",
+    "ko": "이번 분기 매출이 8퍼센트 떨어졌어요."
+   }
+  ],
+  "note": "quarter는 분기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We hit our target",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "목표를 달성했어요",
+  "meaning_en": "We reached our goal.",
+  "examples": [
+   {
+    "en": "<b>We hit our target</b> two weeks early!",
+    "ko": "2주 일찍 목표를 달성했어요!"
+   }
+  ],
+  "note": "hit은 달성하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We missed our target",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "목표를 못 채웠어요",
+  "meaning_en": "We didn't reach our goal.",
+  "examples": [
+   {
+    "en": "<b>We missed our target</b> by a small margin.",
+    "ko": "근소한 차이로 목표를 못 채웠어요."
+   }
+  ],
+  "note": "miss는 놓치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's crunch the numbers",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "숫자 좀 따져 봅시다",
+  "meaning_en": "Let's do the calculations.",
+  "examples": [
+   {
+    "en": "Before deciding, <b>let's crunch the numbers</b>.",
+    "ko": "결정하기 전에 숫자 좀 따져 봅시다."
+   }
+  ],
+  "note": "crunch는 처리하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you pull the data?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "데이터 좀 뽑아 줄래요?",
+  "meaning_en": "Can you get the data?",
+  "examples": [
+   {
+    "en": "<b>Can you pull the data</b> for last month?",
+    "ko": "지난달 데이터 좀 뽑아 줄래요?"
+   }
+  ],
+  "note": "pull은 추출하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll draft a proposal",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "제안서 초안을 쓸게요",
+  "meaning_en": "I'll write a first version of the plan.",
+  "examples": [
+   {
+    "en": "<b>I'll draft a proposal</b> by Thursday.",
+    "ko": "목요일까지 제안서 초안을 쓸게요."
+   }
+  ],
+  "note": "draft는 초안이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm putting out fires all day",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "하루 종일 급한 불 끄느라 바빠요",
+  "meaning_en": "I'm dealing with urgent problems all day.",
+  "examples": [
+   {
+    "en": "No time for lunch. <b>I'm putting out fires all day</b>.",
+    "ko": "점심 먹을 시간도 없어요. 하루 종일 급한 불 끄느라 바빠요."
+   }
+  ],
+  "note": "put out fires는 급한 일을 처리하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's been a hectic week",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "정신없는 한 주였어요",
+  "meaning_en": "This week was very busy.",
+  "examples": [
+   {
+    "en": "<b>It's been a hectic week</b>. I need rest.",
+    "ko": "정신없는 한 주였어요. 좀 쉬어야겠어요."
+   }
+  ],
+  "note": "hectic은 정신없이 바쁜이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Overtime again",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "또 야근이야",
+  "meaning_en": "Working late again.",
+  "examples": [
+   {
+    "en": "Ugh, <b>overtime again</b>.",
+    "ko": "아, 또 야근이야."
+   }
+  ],
+  "note": "overtime은 초과 근무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm burned out",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "번아웃 왔어요",
+  "meaning_en": "I'm exhausted from work.",
+  "examples": [
+   {
+    "en": "I've worked weekends for months. <b>I'm burned out</b>.",
+    "ko": "몇 달째 주말 근무를 했더니 번아웃 왔어요."
+   }
+  ],
+  "note": "burnout은 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Good work today",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "오늘 수고했어요",
+  "meaning_en": "You did well today.",
+  "examples": [
+   {
+    "en": "<b>Good work today</b>, everyone.",
+    "ko": "오늘 다들 수고했어요."
+   }
+  ],
+  "note": "퇴근 인사로 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm excited about this opportunity",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이번 기회가 정말 기대돼요",
+  "meaning_en": "I'm happy to have this chance.",
+  "examples": [
+   {
+    "en": "<b>I'm excited about this opportunity</b> to join your team.",
+    "ko": "팀에 합류할 이번 기회가 정말 기대돼요."
+   }
+  ],
+  "note": "면접 마무리 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me show you around",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "사무실 안내해 드릴게요",
+  "meaning_en": "I'll give you a tour.",
+  "examples": [
+   {
+    "en": "Welcome! <b>Let me show you around</b>.",
+    "ko": "환영해요! 사무실 안내해 드릴게요."
+   }
+  ],
+  "note": "show around는 구경시켜 주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who should I ask if I have questions?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "궁금한 게 있으면 누구한테 물어봐요?",
+  "meaning_en": "Who can help me?",
+  "examples": [
+   {
+    "en": "<b>Who should I ask if I have questions?</b>",
+    "ko": "궁금한 게 있으면 누구한테 물어봐요?"
+   }
+  ],
+  "note": "신입 필수 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What's the dress code here?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "여기 복장 규정이 어떻게 돼요?",
+  "meaning_en": "What should I wear to work?",
+  "examples": [
+   {
+    "en": "<b>What's the dress code here?</b> Is it casual?",
+    "ko": "여기 복장 규정이 어떻게 돼요? 캐주얼인가요?"
+   }
+  ],
+  "note": "business casual이 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Please review and let me know your thoughts",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "검토하시고 의견 주세요",
+  "meaning_en": "Look it over and give feedback.",
+  "examples": [
+   {
+    "en": "Attached is the plan. <b>Please review and let me know your thoughts</b>.",
+    "ko": "계획서 첨부합니다. 검토하시고 의견 주세요."
+   }
+  ],
+  "note": "메일 마무리 문장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "This needs to go through legal",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "법무팀 검토를 거쳐야 해요",
+  "meaning_en": "Lawyers must check this.",
+  "examples": [
+   {
+    "en": "We can't sign yet. <b>This needs to go through legal</b>.",
+    "ko": "아직 서명 못 해요. 법무팀 검토를 거쳐야 해요."
+   }
+  ],
+  "note": "legal은 법무팀이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll put together a deck",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "발표 자료 만들게요",
+  "meaning_en": "I'll create a presentation.",
+  "examples": [
+   {
+    "en": "<b>I'll put together a deck</b> for the client meeting.",
+    "ko": "고객 미팅용 발표 자료 만들게요."
+   }
+  ],
+  "note": "deck은 슬라이드 자료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm taking a mental health day",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "오늘은 정신 건강을 위해 쉴게요",
+  "meaning_en": "I'm taking a day off to rest my mind.",
+  "examples": [
+   {
+    "en": "<b>I'm taking a mental health day</b> tomorrow.",
+    "ko": "내일은 정신 건강을 위해 쉴게요."
+   }
+  ],
+  "note": "요즘 자주 쓰는 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Replying all for visibility",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "모두가 볼 수 있게 전체 답장합니다",
+  "meaning_en": "I'm replying to everyone so all can see.",
+  "examples": [
+   {
+    "en": "<b>Replying all for visibility</b>: the issue is fixed.",
+    "ko": "모두 보시도록 전체 답장합니다. 문제 해결됐어요."
+   }
+  ],
+  "note": "reply all은 전체 답장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you send me the invite?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "초대장 보내 줄래요?",
+  "meaning_en": "Please send the calendar invitation.",
+  "examples": [
+   {
+    "en": "<b>Can you send me the invite</b> for Monday's meeting?",
+    "ko": "월요일 회의 초대장 보내 줄래요?"
+   }
+  ],
+  "note": "캘린더 초대를 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll block off some time",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "시간 좀 비워 둘게요",
+  "meaning_en": "I'll reserve time on my calendar.",
+  "examples": [
+   {
+    "en": "<b>I'll block off some time</b> on Thursday for this.",
+    "ko": "목요일에 이걸 위해 시간 좀 비워 둘게요."
+   }
+  ],
+  "note": "block off는 일정을 막아 두다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "My calendar is open",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "제 일정은 비어 있어요",
+  "meaning_en": "I'm free.",
+  "examples": [
+   {
+    "en": "Pick any time. <b>My calendar is open</b>.",
+    "ko": "아무 때나 정하세요. 제 일정은 비어 있어요."
+   }
+  ],
+  "note": "availability와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can we move it to Thursday?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "목요일로 옮길 수 있을까요?",
+  "meaning_en": "Can we reschedule to Thursday?",
+  "examples": [
+   {
+    "en": "Something came up. <b>Can we move it to Thursday?</b>",
+    "ko": "일이 생겼어요. 목요일로 옮길 수 있을까요?"
+   }
+  ],
+  "note": "move는 일정을 옮기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's reconvene after lunch",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "점심 먹고 다시 모입시다",
+  "meaning_en": "Let's meet again after lunch.",
+  "examples": [
+   {
+    "en": "We're stuck. <b>Let's reconvene after lunch</b>.",
+    "ko": "진척이 없네요. 점심 먹고 다시 모입시다."
+   }
+  ],
+  "note": "reconvene은 다시 모이다예요."
+ }
+]

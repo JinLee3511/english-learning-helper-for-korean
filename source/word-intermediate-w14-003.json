@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "valley",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "계곡, 골짜기",
+  "meaning_en": "Low land between hills.",
+  "examples": [
+   {
+    "en": "The village sits in a green <b>valley</b>.",
+    "ko": "그 마을은 푸른 계곡에 자리 잡고 있다."
+   }
+  ],
+  "note": "Silicon Valley가 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lagoon",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "석호",
+  "meaning_en": "A shallow lake near the sea.",
+  "examples": [
+   {
+    "en": "We swam in a blue <b>lagoon</b>.",
+    "ko": "우리는 파란 석호에서 수영했다."
+   }
+  ],
+  "note": "휴양지 광고에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reef",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "암초, 산호초",
+  "meaning_en": "A ridge of rock or coral in the sea.",
+  "examples": [
+   {
+    "en": "The Great Barrier <b>Reef</b> is in Australia.",
+    "ko": "그레이트 배리어 리프는 호주에 있다."
+   }
+  ],
+  "note": "coral reef는 산호초예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "iceberg",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "빙산",
+  "meaning_en": "A huge floating mass of ice.",
+  "examples": [
+   {
+    "en": "The Titanic hit an <b>iceberg</b>.",
+    "ko": "타이타닉은 빙산에 부딪혔다."
+   }
+  ],
+  "note": "tip of the iceberg는 빙산의 일각이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "geyser",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "간헐천",
+  "meaning_en": "A hot spring that shoots water up.",
+  "examples": [
+   {
+    "en": "The <b>geyser</b> erupts every hour.",
+    "ko": "그 간헐천은 한 시간마다 물을 뿜는다."
+   }
+  ],
+  "note": "아이슬란드에서 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "waterfall",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "폭포",
+  "meaning_en": "Water falling from a height.",
+  "examples": [
+   {
+    "en": "We hiked to a hidden <b>waterfall</b>.",
+    "ko": "우리는 숨겨진 폭포까지 하이킹했다."
+   }
+  ],
+  "note": "falls라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "delta",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "삼각주",
+  "meaning_en": "Land at a river's mouth.",
+  "examples": [
+   {
+    "en": "The Mekong <b>Delta</b> is very fertile.",
+    "ko": "메콩 삼각주는 매우 비옥하다."
+   }
+  ],
+  "note": "그리스 문자 Δ에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tundra",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "툰드라, 동토대",
+  "meaning_en": "Cold treeless land in the Arctic.",
+  "examples": [
+   {
+    "en": "Reindeer live on the <b>tundra</b>.",
+    "ko": "순록은 툰드라에 산다."
+   }
+  ],
+  "note": "러시아어에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "savanna",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사바나, 열대 초원",
+  "meaning_en": "A grassy plain in hot regions.",
+  "examples": [
+   {
+    "en": "Lions hunt on the African <b>savanna</b>.",
+    "ko": "사자는 아프리카 사바나에서 사냥한다."
+   }
+  ],
+  "note": "savannah로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ripple",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잔물결, 파급",
+  "meaning_en": "A small wave; a spreading effect.",
+  "examples": [
+   {
+    "en": "The stone made <b>ripples</b> in the pond.",
+    "ko": "돌이 연못에 잔물결을 일으켰다."
+   }
+  ],
+  "note": "ripple effect는 파급 효과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gravel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자갈",
+  "meaning_en": "Small loose stones.",
+  "examples": [
+   {
+    "en": "The driveway is covered in <b>gravel</b>.",
+    "ko": "진입로가 자갈로 덮여 있다."
+   }
+  ],
+  "note": "pebble보다 작아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "equator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "적도",
+  "meaning_en": "An imaginary line around Earth's middle.",
+  "examples": [
+   {
+    "en": "Singapore is near the <b>equator</b>.",
+    "ko": "싱가포르는 적도 근처에 있다."
+   }
+  ],
+  "note": "equal과 어원이 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hemisphere",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반구",
+  "meaning_en": "Half of the Earth or brain.",
+  "examples": [
+   {
+    "en": "Australia is in the southern <b>hemisphere</b>.",
+    "ko": "호주는 남반구에 있다."
+   }
+  ],
+  "note": "hemi는 반이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "latitude",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "위도, 재량",
+  "meaning_en": "Distance north or south; freedom.",
+  "examples": [
+   {
+    "en": "Seoul is at about 37 degrees <b>latitude</b>.",
+    "ko": "서울은 위도 약 37도에 있다."
+   }
+  ],
+  "note": "재량이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "longitude",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경도",
+  "meaning_en": "Distance east or west.",
+  "examples": [
+   {
+    "en": "Find the <b>longitude</b> on the map.",
+    "ko": "지도에서 경도를 찾아봐."
+   }
+  ],
+  "note": "latitude와 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "archipelago",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "군도",
+  "meaning_en": "A group of islands.",
+  "examples": [
+   {
+    "en": "Indonesia is the largest <b>archipelago</b>.",
+    "ko": "인도네시아는 가장 큰 군도다."
+   }
+  ],
+  "note": "발음은 아키펠라고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mainland",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "본토",
+  "meaning_en": "The main land area, not islands.",
+  "examples": [
+   {
+    "en": "The ferry goes to the <b>mainland</b> twice a day.",
+    "ko": "그 배는 하루 두 번 본토로 간다."
+   }
+  ],
+  "note": "제주에서 육지를 말할 때 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inland",
+  "type": "단어 · 부사",
+  "context": "여행",
+  "meaning_ko": "내륙으로",
+  "meaning_en": "Away from the coast.",
+  "examples": [
+   {
+    "en": "We drove <b>inland</b> to the mountains.",
+    "ko": "우리는 내륙의 산으로 차를 몰았다."
+   }
+  ],
+  "note": "형용사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wilderness",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "황야, 야생",
+  "meaning_en": "Wild natural land.",
+  "examples": [
+   {
+    "en": "They camped in the <b>wilderness</b> for a week.",
+    "ko": "그들은 일주일간 야생에서 캠핑했다."
+   }
+  ],
+  "note": "wild와 관련 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "avenue",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대로, 방안",
+  "meaning_en": "A wide street; a possible way.",
+  "examples": [
+   {
+    "en": "Fifth <b>Avenue</b> is famous for shopping.",
+    "ko": "5번가는 쇼핑으로 유명하다."
+   }
+  ],
+  "note": "explore every avenue는 모든 방법을 찾아보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boulevard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대로",
+  "meaning_en": "A wide street, often with trees.",
+  "examples": [
+   {
+    "en": "We walked down the <b>boulevard</b>.",
+    "ko": "우리는 가로수 대로를 걸었다."
+   }
+  ],
+  "note": "Blvd.로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toll booth",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "톨게이트, 요금소",
+  "meaning_en": "A place where you pay to use a road.",
+  "examples": [
+   {
+    "en": "There's a long line at the <b>toll booth</b>.",
+    "ko": "요금소에 줄이 길다."
+   }
+  ],
+  "note": "'톨게이트'는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parking lot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주차장",
+  "meaning_en": "An area for parking cars.",
+  "examples": [
+   {
+    "en": "The <b>parking lot</b> was full.",
+    "ko": "주차장이 꽉 찼다."
+   }
+  ],
+  "note": "영국은 car park예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speed bump",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "과속 방지턱",
+  "meaning_en": "A raised strip to slow cars.",
+  "examples": [
+   {
+    "en": "Slow down; there's a <b>speed bump</b>.",
+    "ko": "속도 줄여, 과속 방지턱 있어."
+   }
+  ],
+  "note": "비유적으로 작은 장애물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gas station",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주유소",
+  "meaning_en": "A place to buy fuel.",
+  "examples": [
+   {
+    "en": "Let's stop at the next <b>gas station</b>.",
+    "ko": "다음 주유소에서 세우자."
+   }
+  ],
+  "note": "영국은 petrol station이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pliers",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "펜치",
+  "meaning_en": "A tool for gripping and bending.",
+  "examples": [
+   {
+    "en": "Hand me the <b>pliers</b>.",
+    "ko": "펜치 좀 줘."
+   }
+  ],
+  "note": "항상 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chisel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "끌",
+  "meaning_en": "A tool for cutting wood or stone.",
+  "examples": [
+   {
+    "en": "He carved the wood with a <b>chisel</b>.",
+    "ko": "그는 끌로 나무를 조각했다."
+   }
+  ],
+  "note": "chiseled jaw는 각진 턱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shovel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "삽",
+  "meaning_en": "A tool for digging.",
+  "examples": [
+   {
+    "en": "We need a <b>shovel</b> to clear the snow.",
+    "ko": "눈을 치우려면 삽이 필요하다."
+   }
+  ],
+  "note": "spade와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rake",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "갈퀴",
+  "meaning_en": "A tool for gathering leaves.",
+  "examples": [
+   {
+    "en": "I used a <b>rake</b> to gather the leaves.",
+    "ko": "갈퀴로 낙엽을 모았다."
+   }
+  ],
+  "note": "rake in money는 돈을 긁어모으다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wheelbarrow",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "외바퀴 손수레",
+  "meaning_en": "A one-wheeled cart.",
+  "examples": [
+   {
+    "en": "He moved the bricks in a <b>wheelbarrow</b>.",
+    "ko": "그는 손수레로 벽돌을 옮겼다."
+   }
+  ],
+  "note": "공사장 필수품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tape measure",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "줄자",
+  "meaning_en": "A flexible measuring tape.",
+  "examples": [
+   {
+    "en": "Use a <b>tape measure</b> to check the size.",
+    "ko": "줄자로 크기를 재 봐."
+   }
+  ],
+  "note": "ruler는 자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bolt",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "볼트, 번개",
+  "meaning_en": "A metal pin; a flash of lightning.",
+  "examples": [
+   {
+    "en": "Tighten the <b>bolt</b> with a wrench.",
+    "ko": "렌치로 볼트를 조여."
+   }
+  ],
+  "note": "동사로 뛰쳐나가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cork",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "코르크 마개",
+  "meaning_en": "A stopper for bottles.",
+  "examples": [
+   {
+    "en": "The <b>cork</b> popped out of the champagne.",
+    "ko": "샴페인 코르크가 펑 하고 튀었다."
+   }
+  ],
+  "note": "corkscrew는 와인 따개예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "saucer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "받침 접시",
+  "meaning_en": "A small plate under a cup.",
+  "examples": [
+   {
+    "en": "Put the cup on the <b>saucer</b>.",
+    "ko": "컵을 받침 접시에 올려."
+   }
+  ],
+  "note": "flying saucer는 비행접시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cradle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "요람",
+  "meaning_en": "A small bed for a baby.",
+  "examples": [
+   {
+    "en": "The baby is sleeping in the <b>cradle</b>.",
+    "ko": "아기가 요람에서 자고 있다."
+   }
+  ],
+  "note": "from the cradle to the grave는 요람에서 무덤까지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hammock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해먹",
+  "meaning_en": "A hanging bed of fabric or rope.",
+  "examples": [
+   {
+    "en": "I napped in a <b>hammock</b> by the beach.",
+    "ko": "해변 해먹에서 낮잠을 잤다."
+   }
+  ],
+  "note": "캠핑 용품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bathrobe",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "목욕 가운",
+  "meaning_en": "A robe worn after bathing.",
+  "examples": [
+   {
+    "en": "The hotel provides a <b>bathrobe</b>.",
+    "ko": "호텔에서 목욕 가운을 제공한다."
+   }
+  ],
+  "note": "robe로 줄여 말하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "curling iron",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고데기 (컬)",
+  "meaning_en": "A heated tool to curl hair.",
+  "examples": [
+   {
+    "en": "Don't touch the <b>curling iron</b>; it's hot.",
+    "ko": "고데기 만지지 마, 뜨거워."
+   }
+  ],
+  "note": "straightener는 매직기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hair dryer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "헤어드라이어",
+  "meaning_en": "A device for drying hair.",
+  "examples": [
+   {
+    "en": "Is there a <b>hair dryer</b> in the room?",
+    "ko": "방에 드라이어 있어요?"
+   }
+  ],
+  "note": "blow-dryer라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nail polish",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "매니큐어",
+  "meaning_en": "Colored paint for nails.",
+  "examples": [
+   {
+    "en": "She wears red <b>nail polish</b>.",
+    "ko": "그녀는 빨간 매니큐어를 바른다."
+   }
+  ],
+  "note": "'매니큐어'는 원래 손톱 관리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plunger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "뚫어뻥",
+  "meaning_en": "A tool for unblocking toilets.",
+  "examples": [
+   {
+    "en": "The toilet's clogged. Where's the <b>plunger</b>?",
+    "ko": "변기 막혔어. 뚫어뻥 어디 있어?"
+   }
+  ],
+  "note": "plunge는 뛰어들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scrub brush",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수세미 솔",
+  "meaning_en": "A stiff brush for cleaning.",
+  "examples": [
+   {
+    "en": "Use a <b>scrub brush</b> on the tiles.",
+    "ko": "타일은 솔로 문질러."
+   }
+  ],
+  "note": "scrub은 문지르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rubber gloves",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고무장갑",
+  "meaning_en": "Gloves for cleaning or washing dishes.",
+  "examples": [
+   {
+    "en": "Wear <b>rubber gloves</b> when using bleach.",
+    "ko": "락스 쓸 땐 고무장갑을 껴."
+   }
+  ],
+  "note": "주방 필수품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "air freshener",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방향제",
+  "meaning_en": "A product that makes rooms smell nice.",
+  "examples": [
+   {
+    "en": "The car <b>air freshener</b> smells like pine.",
+    "ko": "차 방향제에서 소나무 향이 난다."
+   }
+  ],
+  "note": "freshen은 상쾌하게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compost bin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "퇴비통",
+  "meaning_en": "A container for food waste to make compost.",
+  "examples": [
+   {
+    "en": "Put the peels in the <b>compost bin</b>.",
+    "ko": "껍질은 퇴비통에 넣어."
+   }
+  ],
+  "note": "compost는 퇴비예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dustbin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "(영국) 쓰레기통",
+  "meaning_en": "A trash can (UK).",
+  "examples": [
+   {
+    "en": "Throw it in the <b>dustbin</b>.",
+    "ko": "쓰레기통에 버려."
+   }
+  ],
+  "note": "미국은 trash can이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mouse pad",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "마우스 패드",
+  "meaning_en": "A mat for a computer mouse.",
+  "examples": [
+   {
+    "en": "I got a giant <b>mouse pad</b>.",
+    "ko": "큰 마우스 패드를 샀다."
+   }
+  ],
+  "note": "mousepad로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "USB stick",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "USB 메모리",
+  "meaning_en": "A small portable storage device.",
+  "examples": [
+   {
+    "en": "Save the file on a <b>USB stick</b>.",
+    "ko": "파일을 USB에 저장해."
+   }
+  ],
+  "note": "flash drive라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remote control",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "리모컨",
+  "meaning_en": "A device to control a TV from a distance.",
+  "examples": [
+   {
+    "en": "Where's the <b>remote control</b>?",
+    "ko": "리모컨 어디 있어?"
+   }
+  ],
+  "note": "remote로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "matches",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "성냥",
+  "meaning_en": "Small sticks that make fire.",
+  "examples": [
+   {
+    "en": "Do you have <b>matches</b> to light the candle?",
+    "ko": "초 켤 성냥 있어?"
+   }
+  ],
+  "note": "match는 경기라는 뜻도 있어요."
+ }
+]

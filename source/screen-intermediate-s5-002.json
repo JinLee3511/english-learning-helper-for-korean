@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "The bridge is going to collapse",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "다리가 무너질 거야",
+  "meaning_en": "The bridge will fall down soon.",
+  "examples": [
+   {
+    "en": "Run! <b>The bridge is going to collapse</b>!",
+    "ko": "뛰어! 다리 무너진다!"
+   }
+  ],
+  "note": "collapse는 붕괴하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Head for higher ground",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "높은 곳으로 가",
+  "meaning_en": "Move to a higher place.",
+  "examples": [
+   {
+    "en": "The flood's coming. <b>Head for higher ground</b>!",
+    "ko": "홍수가 온다. 높은 곳으로 가!"
+   }
+  ],
+  "note": "쓰나미, 홍수 장면 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The water's rising fast",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "물이 빠르게 차오르고 있어",
+  "meaning_en": "The water level is going up quickly.",
+  "examples": [
+   {
+    "en": "Hurry, <b>the water's rising fast</b>!",
+    "ko": "서둘러, 물이 빨리 차올라!"
+   }
+  ],
+  "note": "rise는 오르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We have to evacuate now",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "지금 당장 대피해야 해",
+  "meaning_en": "We must leave immediately.",
+  "examples": [
+   {
+    "en": "No time to pack. <b>We have to evacuate now</b>.",
+    "ko": "짐 쌀 시간 없어. 당장 대피해야 해."
+   }
+  ],
+  "note": "evacuate는 대피하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Leave everything",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "다 두고 가",
+  "meaning_en": "Don't take anything with you.",
+  "examples": [
+   {
+    "en": "<b>Leave everything</b>! Just go!",
+    "ko": "다 두고 가! 그냥 가!"
+   }
+  ],
+  "note": "생존이 우선인 장면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Grab the kids",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "애들 데려와",
+  "meaning_en": "Get the children quickly.",
+  "examples": [
+   {
+    "en": "<b>Grab the kids</b>, I'll get the car.",
+    "ko": "애들 데려와, 내가 차 가져올게."
+   }
+  ],
+  "note": "grab은 붙잡다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The roads are blocked",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "도로가 다 막혔어",
+  "meaning_en": "We can't drive out.",
+  "examples": [
+   {
+    "en": "We can't leave; <b>the roads are blocked</b>.",
+    "ko": "못 나가, 도로가 다 막혔어."
+   }
+  ],
+  "note": "block은 막다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We're running out of water",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "물이 떨어져 가",
+  "meaning_en": "We have almost no water left.",
+  "examples": [
+   {
+    "en": "We need help. <b>We're running out of water</b>.",
+    "ko": "도움이 필요해. 물이 떨어져 가."
+   }
+  ],
+  "note": "run out of는 다 떨어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Rescue is on the way",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "구조대가 오고 있어",
+  "meaning_en": "Help is coming soon.",
+  "examples": [
+   {
+    "en": "Hold on! <b>Rescue is on the way</b>!",
+    "ko": "버텨! 구조대가 오고 있어!"
+   }
+  ],
+  "note": "on the way는 오는 중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Signal the helicopter",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "헬기에 신호 보내",
+  "meaning_en": "Wave or flash a light at the helicopter.",
+  "examples": [
+   {
+    "en": "There! <b>Signal the helicopter</b>!",
+    "ko": "저기! 헬기에 신호 보내!"
+   }
+  ],
+  "note": "signal은 신호하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Over here!",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "여기야!",
+  "meaning_en": "We're at this spot!",
+  "examples": [
+   {
+    "en": "<b>Over here</b>! We're over here!",
+    "ko": "여기야! 우리 여기 있어!"
+   }
+  ],
+  "note": "구조 요청 외침이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can anyone hear me?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "내 말 들리는 사람 있어요?",
+  "meaning_en": "Is anybody there?",
+  "examples": [
+   {
+    "en": "Hello? <b>Can anyone hear me?</b>",
+    "ko": "여보세요? 내 말 들리는 사람 있어요?"
+   }
+  ],
+  "note": "잔해 속 장면 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is anyone hurt?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "다친 사람 있어?",
+  "meaning_en": "Is anybody injured?",
+  "examples": [
+   {
+    "en": "Everyone okay? <b>Is anyone hurt?</b>",
+    "ko": "다들 괜찮아? 다친 사람 있어?"
+   }
+  ],
+  "note": "사고 직후 첫 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Help is coming",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "도움이 오고 있어",
+  "meaning_en": "Rescuers will arrive soon.",
+  "examples": [
+   {
+    "en": "Stay with me. <b>Help is coming</b>.",
+    "ko": "정신 차려. 도움이 오고 있어."
+   }
+  ],
+  "note": "부상자를 안심시켜요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Stay low, there's smoke",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "몸 낮춰, 연기야",
+  "meaning_en": "Crouch down because of smoke.",
+  "examples": [
+   {
+    "en": "<b>Stay low, there's smoke</b>! Crawl!",
+    "ko": "몸 낮춰, 연기야! 기어가!"
+   }
+  ],
+  "note": "화재 대피 요령이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The whole building is shaking",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "건물 전체가 흔들려",
+  "meaning_en": "The building is moving violently.",
+  "examples": [
+   {
+    "en": "Earthquake! <b>The whole building is shaking</b>!",
+    "ko": "지진이다! 건물 전체가 흔들려!"
+   }
+  ],
+  "note": "shake는 흔들리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's spreading too fast",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "너무 빨리 번지고 있어",
+  "meaning_en": "It's growing faster than we can handle.",
+  "examples": [
+   {
+    "en": "The fire... <b>it's spreading too fast</b>.",
+    "ko": "불이... 너무 빨리 번지고 있어."
+   }
+  ],
+  "note": "spread는 퍼지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The fire's jumped the road",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "불이 도로를 넘었어",
+  "meaning_en": "The fire crossed the road.",
+  "examples": [
+   {
+    "en": "Bad news, <b>the fire's jumped the road</b>.",
+    "ko": "나쁜 소식이야, 불이 도로를 넘었어."
+   }
+  ],
+  "note": "산불 장면 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We're trapped",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "우리 갇혔어",
+  "meaning_en": "We can't get out.",
+  "examples": [
+   {
+    "en": "The door won't open. <b>We're trapped</b>!",
+    "ko": "문이 안 열려. 갇혔어!"
+   }
+  ],
+  "note": "trap은 가두다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Find another way out",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 재난",
+  "meaning_ko": "다른 출구를 찾아",
+  "meaning_en": "Look for a different exit.",
+  "examples": [
+   {
+    "en": "The stairs are gone. <b>Find another way out</b>!",
+    "ko": "계단이 무너졌어. 다른 출구 찾아!"
+   }
+  ],
+  "note": "way out은 출구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Mission briefing in five",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "5분 후 작전 브리핑",
+  "meaning_en": "The mission meeting starts in five minutes.",
+  "examples": [
+   {
+    "en": "Suit up. <b>Mission briefing in five</b>.",
+    "ko": "장비 챙겨. 5분 후 작전 브리핑이야."
+   }
+  ],
+  "note": "briefing은 간단한 보고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Your cover's been blown",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "네 정체가 탄로 났어",
+  "meaning_en": "They know who you really are.",
+  "examples": [
+   {
+    "en": "Get out now. <b>Your cover's been blown</b>.",
+    "ko": "당장 빠져. 정체가 들켰어."
+   }
+  ],
+  "note": "cover는 위장 신분이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Use the back channel",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "비공식 경로를 써",
+  "meaning_en": "Use a secret way to communicate.",
+  "examples": [
+   {
+    "en": "Don't email. <b>Use the back channel</b>.",
+    "ko": "이메일 말고. 비선을 써."
+   }
+  ],
+  "note": "back channel은 비공식 경로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You were never here",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "넌 여기 온 적 없어",
+  "meaning_en": "Forget this meeting happened.",
+  "examples": [
+   {
+    "en": "Take the file and go. <b>You were never here</b>.",
+    "ko": "파일 갖고 가. 넌 여기 온 적 없어."
+   }
+  ],
+  "note": "비밀 접선 장면 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get me out of here",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "나 좀 여기서 꺼내 줘",
+  "meaning_en": "Help me escape this place.",
+  "examples": [
+   {
+    "en": "They're coming. <b>Get me out of here</b>!",
+    "ko": "놈들이 와. 여기서 꺼내 줘!"
+   }
+  ],
+  "note": "탈출 요청이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We're being watched",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "누가 우릴 감시하고 있어",
+  "meaning_en": "Someone is observing us.",
+  "examples": [
+   {
+    "en": "Don't turn around. <b>We're being watched</b>.",
+    "ko": "돌아보지 마. 감시당하고 있어."
+   }
+  ],
+  "note": "수동태 진행형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Lose the tail",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "미행 따돌려",
+  "meaning_en": "Escape the person following you.",
+  "examples": [
+   {
+    "en": "Take a left. <b>Lose the tail</b>.",
+    "ko": "좌회전해. 미행 따돌려."
+   }
+  ],
+  "note": "tail은 미행이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Check your six",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "뒤를 조심해",
+  "meaning_en": "Watch behind you.",
+  "examples": [
+   {
+    "en": "Movement behind you! <b>Check your six</b>!",
+    "ko": "뒤에 움직임! 뒤 조심해!"
+   }
+  ],
+  "note": "six는 6시 방향, 즉 뒤예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Switch to channel two",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "2번 채널로 바꿔",
+  "meaning_en": "Change the radio frequency.",
+  "examples": [
+   {
+    "en": "They're listening. <b>Switch to channel two</b>.",
+    "ko": "도청당하고 있어. 2번 채널로 바꿔."
+   }
+  ],
+  "note": "무전 교신 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Nobody can know about this",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "이건 아무도 알면 안 돼",
+  "meaning_en": "This must stay secret.",
+  "examples": [
+   {
+    "en": "Promise me. <b>Nobody can know about this</b>.",
+    "ko": "약속해. 이건 아무도 알면 안 돼."
+   }
+  ],
+  "note": "비밀 유지 장면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Walk away and don't look back",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "뒤돌아보지 말고 가",
+  "meaning_en": "Leave without turning around.",
+  "examples": [
+   {
+    "en": "Take the money. <b>Walk away and don't look back</b>.",
+    "ko": "돈 갖고 뒤돌아보지 말고 가."
+   }
+  ],
+  "note": "이별, 탈출 장면 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Dinner's at six, don't be late",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "저녁 6시야, 늦지 마",
+  "meaning_en": "Come home for dinner at six.",
+  "examples": [
+   {
+    "en": "<b>Dinner's at six, don't be late</b>!",
+    "ko": "저녁 6시야, 늦지 마!"
+   }
+  ],
+  "note": "가족 드라마 엄마 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who ate the last cookie?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "마지막 쿠키 누가 먹었어?",
+  "meaning_en": "Who took the final cookie?",
+  "examples": [
+   {
+    "en": "Okay, <b>who ate the last cookie?</b>",
+    "ko": "좋아, 마지막 쿠키 누가 먹었어?"
+   }
+  ],
+  "note": "가족 시트콤 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I call shotgun",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "조수석은 내 거",
+  "meaning_en": "I get the front passenger seat.",
+  "examples": [
+   {
+    "en": "<b>I call shotgun</b>! You're in the back.",
+    "ko": "조수석 내 거! 넌 뒤에 타."
+   }
+  ],
+  "note": "형제간 자리싸움 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Stop touching me",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "나 건드리지 마",
+  "meaning_en": "Don't touch me.",
+  "examples": [
+   {
+    "en": "Mom! <b>Stop touching me</b>!",
+    "ko": "엄마! 건드리지 마!"
+   }
+  ],
+  "note": "차 뒷좌석 남매 싸움이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Mom, he's looking at me",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "엄마, 쟤가 나 쳐다봐",
+  "meaning_en": "My brother is staring at me.",
+  "examples": [
+   {
+    "en": "<b>Mom, he's looking at me</b>!",
+    "ko": "엄마, 쟤가 나 쳐다봐!"
+   }
+  ],
+  "note": "사소한 남매 다툼 클리셰예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Grandma's coming to visit",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "할머니 오신대",
+  "meaning_en": "Grandmother will visit us.",
+  "examples": [
+   {
+    "en": "Clean up! <b>Grandma's coming to visit</b>.",
+    "ko": "치워! 할머니 오신대."
+   }
+  ],
+  "note": "대청소 시작 신호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Clean your room before she gets here",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "오시기 전에 방 치워",
+  "meaning_en": "Tidy your room before she arrives.",
+  "examples": [
+   {
+    "en": "<b>Clean your room before she gets here</b>.",
+    "ko": "오시기 전에 방 치워."
+   }
+  ],
+  "note": "get here는 도착하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who left the milk out?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "누가 우유 밖에 내놨어?",
+  "meaning_en": "Who didn't put the milk back?",
+  "examples": [
+   {
+    "en": "Ugh, <b>who left the milk out?</b>",
+    "ko": "으, 누가 우유 밖에 놔뒀어?"
+   }
+  ],
+  "note": "leave out은 꺼내 놓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Whose turn is it to do the dishes?",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "설거지 누구 차례야?",
+  "meaning_en": "Who should wash the dishes now?",
+  "examples": [
+   {
+    "en": "<b>Whose turn is it to do the dishes?</b>",
+    "ko": "설거지 누구 차례야?"
+   }
+  ],
+  "note": "turn은 차례예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's game night",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "오늘은 게임하는 밤이야",
+  "meaning_en": "We play board games tonight.",
+  "examples": [
+   {
+    "en": "Phones down, <b>it's game night</b>!",
+    "ko": "폰 내려놔, 오늘은 게임 나이트야!"
+   }
+  ],
+  "note": "가족 전통 행사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Family movie night",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "가족 영화의 밤",
+  "meaning_en": "An evening when the family watches a movie.",
+  "examples": [
+   {
+    "en": "Popcorn's ready. <b>Family movie night</b>!",
+    "ko": "팝콘 준비 완료. 가족 영화의 밤이다!"
+   }
+  ],
+  "note": "가족 드라마 정겨운 장면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Pass the potatoes",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "감자 좀 건네줘",
+  "meaning_en": "Hand me the potatoes.",
+  "examples": [
+   {
+    "en": "<b>Pass the potatoes</b>, please.",
+    "ko": "감자 좀 건네줘."
+   }
+  ],
+  "note": "식탁 대화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Say grace",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "식전 기도 해",
+  "meaning_en": "Pray before eating.",
+  "examples": [
+   {
+    "en": "Wait! We haven't <b>said grace</b>.",
+    "ko": "잠깐! 식사 기도 안 했잖아."
+   }
+  ],
+  "note": "grace는 식전 감사 기도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Elbows off the table",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "식탁에 팔꿈치 올리지 마",
+  "meaning_en": "Don't rest your elbows on the table.",
+  "examples": [
+   {
+    "en": "<b>Elbows off the table</b>, young man.",
+    "ko": "얘야, 식탁에서 팔꿈치 내려."
+   }
+  ],
+  "note": "식사 예절 잔소리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "No phones at dinner",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "저녁 먹을 땐 폰 금지",
+  "meaning_en": "Don't use phones while we eat.",
+  "examples": [
+   {
+    "en": "House rule: <b>no phones at dinner</b>.",
+    "ko": "집 규칙: 저녁 먹을 땐 폰 금지."
+   }
+  ],
+  "note": "요즘 가족 드라마 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "This family is a mess",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "우리 가족 엉망이야",
+  "meaning_en": "Our family has many problems.",
+  "examples": [
+   {
+    "en": "Honestly, <b>this family is a mess</b>.",
+    "ko": "솔직히 우리 가족 엉망이야."
+   }
+  ],
+  "note": "mess는 엉망이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We're still family",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "그래도 우린 가족이야",
+  "meaning_en": "Despite everything, we're family.",
+  "examples": [
+   {
+    "en": "I'm angry, but <b>we're still family</b>.",
+    "ko": "화는 나지만 그래도 우린 가족이야."
+   }
+  ],
+  "note": "화해 장면 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Group hug",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 가족",
+  "meaning_ko": "다 같이 안자",
+  "meaning_en": "Let's all hug together.",
+  "examples": [
+   {
+    "en": "Come here, everyone. <b>Group hug</b>!",
+    "ko": "다들 이리 와. 다 같이 안자!"
+   }
+  ],
+  "note": "훈훈한 엔딩 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Memorize it, then destroy it",
+  "type": "회화 표현",
+  "context": "영화·드라마 · 첩보",
+  "meaning_ko": "외운 다음 없애",
+  "meaning_en": "Learn it by heart and get rid of it.",
+  "examples": [
+   {
+    "en": "Here's the code. <b>Memorize it, then destroy it</b>.",
+    "ko": "코드야. 외운 다음 없애."
+   }
+  ],
+  "note": "첩보물 클리셰예요."
+ }
+]

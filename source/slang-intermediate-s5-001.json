@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "simp",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "짝사랑에 쩔쩔매는 사람, 호구",
+  "meaning_en": "Someone who tries too hard for a crush.",
+  "examples": [
+   {
+    "en": "He bought her three gifts this week? Such a <b>simp</b>.",
+    "ko": "이번 주에 선물을 세 개나? 완전 호구네."
+   }
+  ],
+  "note": "놀리는 말이라 조심해서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ghosting",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "잠수 이별",
+  "meaning_en": "Suddenly stopping all contact.",
+  "examples": [
+   {
+    "en": "We dated for a month, then he started <b>ghosting</b> me.",
+    "ko": "한 달 만났는데 갑자기 잠수 탔어."
+   }
+  ],
+  "note": "ghost는 동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breadcrumbing",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "어장 관리",
+  "meaning_en": "Giving small signs of interest without commitment.",
+  "examples": [
+   {
+    "en": "He likes my stories but never asks me out. Classic <b>breadcrumbing</b>.",
+    "ko": "스토리에 좋아요만 누르고 데이트 신청은 안 해. 전형적인 어장 관리야."
+   }
+  ],
+  "note": "빵부스러기를 흘리는 비유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "love bombing",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "러브 바밍, 과도한 애정 공세",
+  "meaning_en": "Overwhelming someone with affection to control them.",
+  "examples": [
+   {
+    "en": "Flowers every day after one date? That's <b>love bombing</b>.",
+    "ko": "한 번 만났는데 매일 꽃을? 그건 러브 바밍이야."
+   }
+  ],
+  "note": "조종의 신호로 봐요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gaslighting",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "가스라이팅",
+  "meaning_en": "Making someone doubt their own memory or sanity.",
+  "examples": [
+   {
+    "en": "Stop <b>gaslighting</b> me; I know what you said.",
+    "ko": "가스라이팅 하지 마. 네가 한 말 기억해."
+   }
+  ],
+  "note": "영화 제목에서 유래했어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bed rotting",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "침대에서 뒹굴며 하루 보내기",
+  "meaning_en": "Staying in bed all day to rest.",
+  "examples": [
+   {
+    "en": "My Sunday plan? Pure <b>bed rotting</b>.",
+    "ko": "일요일 계획? 그냥 침대에서 뒹굴기."
+   }
+  ],
+  "note": "자기 돌봄 밈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bare minimum Monday",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "월요일엔 최소한만 하기",
+  "meaning_en": "Doing only essential work on Mondays.",
+  "examples": [
+   {
+    "en": "It's <b>bare minimum Monday</b>, so no extra tasks.",
+    "ko": "월요일이니까 최소한만 할 거야."
+   }
+  ],
+  "note": "번아웃 방지 트렌드예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lazy girl job",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "편하고 스트레스 적은 직장",
+  "meaning_en": "A low-stress job with decent pay.",
+  "examples": [
+   {
+    "en": "I want a <b>lazy girl job</b> with remote work.",
+    "ko": "재택 되는 편한 직장 갖고 싶어."
+   }
+  ],
+  "note": "틱톡 유행어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "OOTD",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "오늘의 패션",
+  "meaning_en": "Outfit of the day.",
+  "examples": [
+   {
+    "en": "Posting my <b>OOTD</b> before the party.",
+    "ko": "파티 가기 전에 오늘의 패션 올리는 중."
+   }
+  ],
+  "note": "인스타 해시태그예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "GRWM",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "같이 준비해요 (영상)",
+  "meaning_en": "Get ready with me.",
+  "examples": [
+   {
+    "en": "She posts a <b>GRWM</b> video every morning.",
+    "ko": "그녀는 매일 아침 준비하는 영상을 올린다."
+   }
+  ],
+  "note": "메이크업 브이로그 형식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "POV",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "시점 (밈 형식)",
+  "meaning_en": "Point of view; imagine this scenario.",
+  "examples": [
+   {
+    "en": "<b>POV</b>: you forgot your homework again.",
+    "ko": "상황극: 너 또 숙제 까먹음."
+   }
+  ],
+  "note": "틱톡 영상 캡션 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ICYMI",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "못 봤을까 봐",
+  "meaning_en": "In case you missed it.",
+  "examples": [
+   {
+    "en": "<b>ICYMI</b>, the concert date changed.",
+    "ko": "못 봤을까 봐 말하는데, 공연 날짜 바뀌었어."
+   }
+  ],
+  "note": "공지 앞에 붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ong",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "진짜로, 맹세코",
+  "meaning_en": "On God; I swear.",
+  "examples": [
+   {
+    "en": "That was the best burger ever, <b>ong</b>.",
+    "ko": "진짜 인생 버거였어, 맹세코."
+   }
+  ],
+  "note": "fr과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "DM me",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "DM 보내",
+  "meaning_en": "Send me a private message.",
+  "examples": [
+   {
+    "en": "Interested? <b>DM me</b> for details.",
+    "ko": "관심 있으면 자세한 건 DM 줘."
+   }
+  ],
+  "note": "direct message의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slide into DMs",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "DM으로 슬쩍 연락하다",
+  "meaning_en": "To message someone privately, often flirting.",
+  "examples": [
+   {
+    "en": "He <b>slid into my DMs</b> last night.",
+    "ko": "어젯밤 걔가 DM으로 슬쩍 연락했어."
+   }
+  ],
+  "note": "작업 거는 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "terminally online",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "인터넷에 절여진",
+  "meaning_en": "Spending way too much time online.",
+  "examples": [
+   {
+    "en": "You know every meme? You're <b>terminally online</b>.",
+    "ko": "밈을 다 알아? 너 인터넷에 절여졌구나."
+   }
+  ],
+  "note": "chronically online과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "a whole mood",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "완전 내 기분, 공감 그 자체",
+  "meaning_en": "Very relatable.",
+  "examples": [
+   {
+    "en": "That cat sleeping all day is <b>a whole mood</b>.",
+    "ko": "하루 종일 자는 저 고양이 완전 내 상태야."
+   }
+  ],
+  "note": "big mood와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "not me doing",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "나 지금 ~하는 중인 거 실화?",
+  "meaning_en": "Self-mocking: I can't believe I'm doing this.",
+  "examples": [
+   {
+    "en": "<b>Not me doing</b> online shopping at 3 a.m. again.",
+    "ko": "새벽 3시에 또 온라인 쇼핑하는 나, 실화냐."
+   }
+  ],
+  "note": "자조적인 캡션이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "villain era",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "악역 모드, 착한 척 그만하는 시기",
+  "meaning_en": "A phase of putting yourself first.",
+  "examples": [
+   {
+    "en": "I'm entering my <b>villain era</b>: no more favors.",
+    "ko": "나 이제 악역 모드야. 부탁 안 들어줘."
+   }
+  ],
+  "note": "era 시리즈 밈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flop era",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "폭망 시기",
+  "meaning_en": "A period of failure.",
+  "examples": [
+   {
+    "en": "Three rejections this week. I'm in my <b>flop era</b>.",
+    "ko": "이번 주 탈락만 세 번. 나 지금 폭망 시기야."
+   }
+  ],
+  "note": "자조적으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "healing era",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "힐링 시기, 회복 중",
+  "meaning_en": "A period of self-care and recovery.",
+  "examples": [
+   {
+    "en": "No drama. I'm in my <b>healing era</b>.",
+    "ko": "싸움 사양. 나 지금 회복 중이야."
+   }
+  ],
+  "note": "이별 후 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "girlboss",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "걸보스, 당당한 여성 리더",
+  "meaning_en": "An ambitious successful woman.",
+  "examples": [
+   {
+    "en": "She started her company at 22. Total <b>girlboss</b>.",
+    "ko": "22살에 창업했대. 완전 걸보스."
+   }
+  ],
+  "note": "요즘은 비꼬는 뉘앙스도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nepo baby",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "금수저 연예인",
+  "meaning_en": "A celebrity with famous parents.",
+  "examples": [
+   {
+    "en": "Is he talented or just a <b>nepo baby</b>?",
+    "ko": "재능 있는 거야, 그냥 금수저야?"
+   }
+  ],
+  "note": "nepotism에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sigma",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "시그마, 마이웨이형 남자",
+  "meaning_en": "A lone-wolf type (often ironic).",
+  "examples": [
+   {
+    "en": "He eats lunch alone and calls it <b>sigma</b>.",
+    "ko": "혼자 점심 먹으면서 그걸 시그마라고 불러."
+   }
+  ],
+  "note": "주로 농담으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "based",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "소신 있는, 멋진",
+  "meaning_en": "Confidently true to yourself.",
+  "examples": [
+   {
+    "en": "Ordering pineapple pizza in Italy? <b>Based</b>.",
+    "ko": "이탈리아에서 파인애플 피자 주문? 소신 있네."
+   }
+  ],
+  "note": "칭찬하는 인터넷 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "W",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "승리, 잘한 것",
+  "meaning_en": "A win.",
+  "examples": [
+   {
+    "en": "Got a refund without a receipt. Huge <b>W</b>.",
+    "ko": "영수증 없이 환불받았어. 대박 승리."
+   }
+  ],
+  "note": "take the W는 이기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "L",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "패배, 망한 것",
+  "meaning_en": "A loss.",
+  "examples": [
+   {
+    "en": "Missed the bus by one second. Big <b>L</b>.",
+    "ko": "1초 차로 버스 놓쳤어. 완전 망했어."
+   }
+  ],
+  "note": "take the L은 지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low-key obsessed",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "은근 빠져 있는",
+  "meaning_en": "Quietly very into something.",
+  "examples": [
+   {
+    "en": "I'm <b>low-key obsessed</b> with this song.",
+    "ko": "나 이 노래에 은근 빠져 있어."
+   }
+  ],
+  "note": "low-key는 은근히예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch these hands",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "한판 붙자 (농담)",
+  "meaning_en": "I'll fight you (playful threat).",
+  "examples": [
+   {
+    "en": "Say that again and you'll <b>catch these hands</b>.",
+    "ko": "한 번만 더 말하면 한판 붙는다."
+   }
+  ],
+  "note": "대부분 농담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mother",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "여신, 최고 (칭찬)",
+  "meaning_en": "An iconic, admired woman.",
+  "examples": [
+   {
+    "en": "Did you see her performance? <b>Mother</b>.",
+    "ko": "그녀 무대 봤어? 여신이야."
+   }
+  ],
+  "note": "퀴어 문화에서 온 칭찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fam",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "친구들, 우리 편",
+  "meaning_en": "Close friends; family.",
+  "examples": [
+   {
+    "en": "What's up, <b>fam</b>?",
+    "ko": "얘들아, 뭐 해?"
+   }
+  ],
+  "note": "family의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sis",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "자매님, 친구야",
+  "meaning_en": "Friend (usually female).",
+  "examples": [
+   {
+    "en": "<b>Sis</b>, that dress is stunning.",
+    "ko": "자매님, 그 드레스 완전 예뻐."
+   }
+  ],
+  "note": "친한 사이 호칭이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bae",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "자기, 애인",
+  "meaning_en": "Sweetheart.",
+  "examples": [
+   {
+    "en": "Dinner with <b>bae</b> tonight.",
+    "ko": "오늘 밤 자기랑 저녁 데이트."
+   }
+  ],
+  "note": "before anyone else의 약자라는 설도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wifey",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "와이프, 여자친구",
+  "meaning_en": "Wife or serious girlfriend.",
+  "examples": [
+   {
+    "en": "This is my <b>wifey</b>, Jen.",
+    "ko": "얘가 내 와이프 젠이야."
+   }
+  ],
+  "note": "애정 섞인 호칭이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hubby",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "남편",
+  "meaning_en": "Husband (affectionate).",
+  "examples": [
+   {
+    "en": "My <b>hubby</b> made breakfast today.",
+    "ko": "오늘 남편이 아침을 해 줬어."
+   }
+  ],
+  "note": "husband의 애칭이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "girlfriend energy",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "여자친구 같은 다정함",
+  "meaning_en": "Caring, girlfriend-like vibe.",
+  "examples": [
+   {
+    "en": "She checked if I ate. Major <b>girlfriend energy</b>.",
+    "ko": "밥 먹었냐고 챙겨 줬어. 완전 여친 바이브."
+   }
+  ],
+  "note": "-energy 밈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boyfriend material",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "남친감",
+  "meaning_en": "A good potential boyfriend.",
+  "examples": [
+   {
+    "en": "He cooks and listens? Total <b>boyfriend material</b>.",
+    "ko": "요리도 하고 말도 잘 들어 줘? 완전 남친감이네."
+   }
+  ],
+  "note": "material은 ~감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wife material",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "아내감",
+  "meaning_en": "A good potential wife.",
+  "examples": [
+   {
+    "en": "She's kind and funny. Definitely <b>wife material</b>.",
+    "ko": "착하고 재밌어. 확실히 아내감이야."
+   }
+  ],
+  "note": "칭찬이지만 구식이라는 의견도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dad bod",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "아재 몸매",
+  "meaning_en": "A soft, slightly chubby male body.",
+  "examples": [
+   {
+    "en": "He went from six-pack to <b>dad bod</b>.",
+    "ko": "그는 식스팩에서 아재 몸매가 됐다."
+   }
+  ],
+  "note": "오히려 매력으로 보기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mom jeans",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "맘진, 하이웨이스트 청바지",
+  "meaning_en": "High-waisted loose jeans.",
+  "examples": [
+   {
+    "en": "<b>Mom jeans</b> are back in style.",
+    "ko": "맘진이 다시 유행이다."
+   }
+  ],
+  "note": "90년대 패션이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "finsta",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "비밀 계정, 부계정",
+  "meaning_en": "A private second Instagram account.",
+  "examples": [
+   {
+    "en": "She posts her real thoughts on her <b>finsta</b>.",
+    "ko": "그녀는 속마음을 부계정에 올린다."
+   }
+  ],
+  "note": "fake + Instagram이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plandid",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "연출된 자연스러운 사진",
+  "meaning_en": "A planned photo that looks candid.",
+  "examples": [
+   {
+    "en": "That beach photo? Totally a <b>plandid</b>.",
+    "ko": "그 해변 사진? 완전 연출된 자연샷이야."
+   }
+  ],
+  "note": "planned + candid예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vibey",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "분위기 있는",
+  "meaning_en": "Having a cool atmosphere.",
+  "examples": [
+   {
+    "en": "This café is so <b>vibey</b>.",
+    "ko": "이 카페 분위기 진짜 좋다."
+   }
+  ],
+  "note": "vibe의 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cottagecore",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "코티지코어, 전원 감성",
+  "meaning_en": "An aesthetic of cozy country life.",
+  "examples": [
+   {
+    "en": "Her room is full of <b>cottagecore</b> decor.",
+    "ko": "그녀 방은 전원 감성 소품으로 가득하다."
+   }
+  ],
+  "note": "-core는 감성 스타일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Y2K",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "Y2K 패션, 2000년대 감성",
+  "meaning_en": "Early-2000s style.",
+  "examples": [
+   {
+    "en": "Low-rise jeans are part of the <b>Y2K</b> trend.",
+    "ko": "로우라이즈 청바지는 Y2K 트렌드의 일부다."
+   }
+  ],
+  "note": "원래 밀레니엄 버그예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dupe",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "비슷한 저렴이 제품",
+  "meaning_en": "A cheaper copy of a popular product.",
+  "examples": [
+   {
+    "en": "This lipstick is a perfect <b>dupe</b> for the designer one.",
+    "ko": "이 립스틱은 명품 거랑 똑같은 저렴이야."
+   }
+  ],
+  "note": "duplicate의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unboxing",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "언박싱",
+  "meaning_en": "Opening a new product on video.",
+  "examples": [
+   {
+    "en": "He films an <b>unboxing</b> for every new phone.",
+    "ko": "그는 새 폰마다 언박싱 영상을 찍는다."
+   }
+  ],
+  "note": "unbox는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get the bag",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "돈을 벌다",
+  "meaning_en": "To earn money.",
+  "examples": [
+   {
+    "en": "I'm working weekends to <b>get the bag</b>.",
+    "ko": "돈 벌려고 주말에도 일해."
+   }
+  ],
+  "note": "secure the bag과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "broke era",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "거지 시기",
+  "meaning_en": "A period of having no money.",
+  "examples": [
+   {
+    "en": "No eating out; I'm in my <b>broke era</b>.",
+    "ko": "외식 금지. 나 지금 거지 시기야."
+   }
+  ],
+  "note": "era 밈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cozy core",
+  "type": "슬랭",
+  "context": "SNS · 슬랭",
+  "meaning_ko": "아늑 감성",
+  "meaning_en": "An aesthetic of warmth and comfort.",
+  "examples": [
+   {
+    "en": "Candles, blankets, tea—peak <b>cozy core</b>.",
+    "ko": "초, 담요, 차. 완벽한 아늑 감성."
+   }
+  ],
+  "note": "겨울 브이로그에 자주 나와요."
+ }
+]

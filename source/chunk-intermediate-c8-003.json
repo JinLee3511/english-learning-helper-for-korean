@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "I can't afford it right now",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "지금은 그럴 여유가 없어",
+  "meaning_en": "I don't have enough money now.",
+  "examples": [
+   {
+    "en": "I'd love to, but <b>I can't afford it right now</b>.",
+    "ko": "그러고 싶지만 지금은 여유가 없어."
+   }
+  ],
+  "note": "afford는 ~할 여유가 있다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's out of my price range",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "내 예산 밖이야",
+  "meaning_en": "It's too expensive for me.",
+  "examples": [
+   {
+    "en": "Nice car, but <b>that's out of my price range</b>.",
+    "ko": "좋은 차지만 내 예산 밖이야."
+   }
+  ],
+  "note": "price range는 가격대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's worth every penny",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "돈이 하나도 안 아까워",
+  "meaning_en": "It's worth the full price.",
+  "examples": [
+   {
+    "en": "Pricey, but <b>it's worth every penny</b>.",
+    "ko": "비싸지만 돈이 하나도 안 아까워."
+   }
+  ],
+  "note": "penny는 1센트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's not worth the money",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "돈 값을 못 해",
+  "meaning_en": "It's too expensive for what it is.",
+  "examples": [
+   {
+    "en": "Skip that tour. <b>It's not worth the money</b>.",
+    "ko": "그 투어는 빼. 돈 값을 못 해."
+   }
+  ],
+  "note": "worth는 가치가 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you spot me ten bucks?",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "10달러만 빌려줄래?",
+  "meaning_en": "Can you lend me ten dollars?",
+  "examples": [
+   {
+    "en": "I forgot my wallet. <b>Can you spot me ten bucks?</b>",
+    "ko": "지갑을 놓고 왔어. 10달러만 빌려줄래?"
+   }
+  ],
+  "note": "spot은 잠깐 빌려주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll Venmo you",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "송금해 줄게",
+  "meaning_en": "I'll send you money by app.",
+  "examples": [
+   {
+    "en": "You paid? <b>I'll Venmo you</b> later.",
+    "ko": "네가 냈어? 이따 송금할게."
+   }
+  ],
+  "note": "송금 앱 이름이 동사가 됐어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's a rip-off",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "완전 바가지야",
+  "meaning_en": "That's far too expensive.",
+  "examples": [
+   {
+    "en": "$12 for water? <b>That's a rip-off</b>.",
+    "ko": "물 한 병에 12달러? 완전 바가지야."
+   }
+  ],
+  "note": "rip off는 바가지 씌우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I got ripped off",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "나 바가지 썼어",
+  "meaning_en": "I paid too much.",
+  "examples": [
+   {
+    "en": "<b>I got ripped off</b> at that market.",
+    "ko": "그 시장에서 바가지 썼어."
+   }
+  ],
+  "note": "수동형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm treating myself",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "나한테 선물하는 거야",
+  "meaning_en": "I'm buying something nice for me.",
+  "examples": [
+   {
+    "en": "It was a hard week, so <b>I'm treating myself</b>.",
+    "ko": "힘든 한 주였으니 나한테 선물하는 거야."
+   }
+  ],
+  "note": "treat oneself는 스스로에게 한턱내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I deserve this",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이 정도는 누려도 돼",
+  "meaning_en": "I've earned this reward.",
+  "examples": [
+   {
+    "en": "One more slice? <b>I deserve this</b>.",
+    "ko": "한 조각 더? 이 정도는 괜찮아."
+   }
+  ],
+  "note": "자신을 합리화할 때 농담처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm trying to cut back",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "좀 줄이려고 하는 중이야",
+  "meaning_en": "I'm trying to reduce it.",
+  "examples": [
+   {
+    "en": "No more coffee for me; <b>I'm trying to cut back</b>.",
+    "ko": "커피는 그만, 좀 줄이려고 해."
+   }
+  ],
+  "note": "cut back on으로 대상을 붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm on a diet",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "다이어트 중이야",
+  "meaning_en": "I'm eating less to lose weight.",
+  "examples": [
+   {
+    "en": "No cake for me, <b>I'm on a diet</b>.",
+    "ko": "케이크는 됐어, 다이어트 중이야."
+   }
+  ],
+  "note": "diet는 식단이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm cutting carbs",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "탄수화물 줄이는 중이야",
+  "meaning_en": "I'm eating less bread, rice and pasta.",
+  "examples": [
+   {
+    "en": "No rice, thanks. <b>I'm cutting carbs</b>.",
+    "ko": "밥은 됐어. 탄수화물 끊는 중이야."
+   }
+  ],
+  "note": "carbs는 carbohydrates예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm trying to eat healthy",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "건강하게 먹으려고 해",
+  "meaning_en": "I'm trying to eat good food.",
+  "examples": [
+   {
+    "en": "Salad again? <b>I'm trying to eat healthy</b>.",
+    "ko": "또 샐러드? 건강하게 먹으려고."
+   }
+  ],
+  "note": "구어에서 healthily 대신 healthy를 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Just a small portion",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "조금만 주세요",
+  "meaning_en": "Only give me a little.",
+  "examples": [
+   {
+    "en": "<b>Just a small portion</b>, please.",
+    "ko": "조금만 주세요."
+   }
+  ],
+  "note": "portion은 1인분, 몫이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm full, thanks",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "배불러, 고마워",
+  "meaning_en": "I've eaten enough.",
+  "examples": [
+   {
+    "en": "More? No, <b>I'm full, thanks</b>.",
+    "ko": "더? 아니, 배불러. 고마워."
+   }
+  ],
+  "note": "정중하게 사양할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I couldn't eat another bite",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "한 입도 더 못 먹겠어",
+  "meaning_en": "I'm completely full.",
+  "examples": [
+   {
+    "en": "That was amazing, but <b>I couldn't eat another bite</b>.",
+    "ko": "정말 맛있었는데 한 입도 더 못 먹겠어."
+   }
+  ],
+  "note": "bite는 한 입이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Save room for dessert",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "디저트 배는 남겨 둬",
+  "meaning_en": "Don't eat too much before dessert.",
+  "examples": [
+   {
+    "en": "<b>Save room for dessert</b>! I made pie.",
+    "ko": "디저트 배 남겨 둬! 파이 만들었어."
+   }
+  ],
+  "note": "room은 공간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Seconds, anyone?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "더 먹을 사람?",
+  "meaning_en": "Does anyone want another serving?",
+  "examples": [
+   {
+    "en": "There's more pasta. <b>Seconds, anyone?</b>",
+    "ko": "파스타 더 있어. 더 먹을 사람?"
+   }
+  ],
+  "note": "seconds는 두 번째 그릇이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can I have the recipe?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "레시피 좀 알려 줄래?",
+  "meaning_en": "Please share how you made it.",
+  "examples": [
+   {
+    "en": "This is so good! <b>Can I have the recipe?</b>",
+    "ko": "진짜 맛있다! 레시피 좀 알려 줘."
+   }
+  ],
+  "note": "최고의 요리 칭찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "This is to die for",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "이거 진짜 끝내준다",
+  "meaning_en": "This is incredibly good.",
+  "examples": [
+   {
+    "en": "This chocolate cake <b>is to die for</b>.",
+    "ko": "이 초콜릿 케이크 진짜 미쳤다."
+   }
+  ],
+  "note": "과장된 칭찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's a bit bland",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "좀 싱거워",
+  "meaning_en": "It doesn't have much flavor.",
+  "examples": [
+   {
+    "en": "<b>It's a bit bland</b>. Pass the salt?",
+    "ko": "좀 싱겁다. 소금 좀 줄래?"
+   }
+  ],
+  "note": "bland는 밍밍한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It needs more salt",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "소금이 더 필요해",
+  "meaning_en": "It's not salty enough.",
+  "examples": [
+   {
+    "en": "Taste this. <b>It needs more salt</b>.",
+    "ko": "맛 좀 봐. 소금 더 넣어야겠어."
+   }
+  ],
+  "note": "요리 중 간 볼 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's too spicy for me",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "나한텐 너무 매워",
+  "meaning_en": "I can't eat food this hot.",
+  "examples": [
+   {
+    "en": "Sorry, <b>it's too spicy for me</b>.",
+    "ko": "미안, 나한텐 너무 매워."
+   }
+  ],
+  "note": "hot도 맵다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I can't handle spicy food",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "매운 거 잘 못 먹어",
+  "meaning_en": "I'm bad with spicy food.",
+  "examples": [
+   {
+    "en": "Mild, please. <b>I can't handle spicy food</b>.",
+    "ko": "순한 맛으로요. 매운 거 잘 못 먹어요."
+   }
+  ],
+  "note": "handle은 감당하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm not a big fan of seafood",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "해산물은 별로 안 좋아해",
+  "meaning_en": "I don't really like seafood.",
+  "examples": [
+   {
+    "en": "<b>I'm not a big fan of seafood</b>, sorry.",
+    "ko": "미안, 해산물은 별로야."
+   }
+  ],
+  "note": "not a big fan of는 부드러운 거절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll eat anything",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "난 아무거나 잘 먹어",
+  "meaning_en": "I'm not fussy about food.",
+  "examples": [
+   {
+    "en": "Pick any place. <b>I'll eat anything</b>.",
+    "ko": "아무 데나 골라. 난 다 잘 먹어."
+   }
+  ],
+  "note": "식당 고를 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm not picky",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "난 안 까다로워",
+  "meaning_en": "I'm easy to please.",
+  "examples": [
+   {
+    "en": "Any color is fine. <b>I'm not picky</b>.",
+    "ko": "아무 색이나 좋아. 안 까다로워."
+   }
+  ],
+  "note": "picky는 까다로운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Leftovers again?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "또 남은 음식이야?",
+  "meaning_en": "Are we eating yesterday's food again?",
+  "examples": [
+   {
+    "en": "<b>Leftovers again?</b> Let's order something.",
+    "ko": "또 남은 거야? 뭐 시켜 먹자."
+   }
+  ],
+  "note": "leftovers는 남은 음식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's order in",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "배달시켜 먹자",
+  "meaning_en": "Let's get food delivered.",
+  "examples": [
+   {
+    "en": "I'm too tired to cook. <b>Let's order in</b>.",
+    "ko": "요리하기 너무 피곤해. 배달시키자."
+   }
+  ],
+  "note": "eat in은 집에서 먹다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's eat out tonight",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "오늘 저녁은 외식하자",
+  "meaning_en": "Let's go to a restaurant tonight.",
+  "examples": [
+   {
+    "en": "No dishes! <b>Let's eat out tonight</b>.",
+    "ko": "설거지 싫어! 오늘은 외식하자."
+   }
+  ],
+  "note": "eat out은 외식하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I could go for a burger",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "버거 먹고 싶다",
+  "meaning_en": "I'd like a burger.",
+  "examples": [
+   {
+    "en": "<b>I could go for a burger</b> right now.",
+    "ko": "지금 버거 당긴다."
+   }
+  ],
+  "note": "could go for는 ~이 당기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm in the mood for Thai",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "태국 음식이 당겨",
+  "meaning_en": "I feel like eating Thai food.",
+  "examples": [
+   {
+    "en": "<b>I'm in the mood for Thai</b> tonight.",
+    "ko": "오늘 저녁은 태국 음식이 당겨."
+   }
+  ],
+  "note": "in the mood for는 ~하고 싶은 기분이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I skipped breakfast",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "아침 걸렀어",
+  "meaning_en": "I didn't eat breakfast.",
+  "examples": [
+   {
+    "en": "<b>I skipped breakfast</b>, so I'm starving.",
+    "ko": "아침을 걸러서 배고파 죽겠어."
+   }
+  ],
+  "note": "skip은 건너뛰다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I had a late lunch",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "점심을 늦게 먹었어",
+  "meaning_en": "I ate lunch later than usual.",
+  "examples": [
+   {
+    "en": "Not hungry yet; <b>I had a late lunch</b>.",
+    "ko": "아직 배 안 고파. 점심 늦게 먹었거든."
+   }
+  ],
+  "note": "저녁을 사양할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do they deliver?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "거기 배달 돼?",
+  "meaning_en": "Does that place bring food to you?",
+  "examples": [
+   {
+    "en": "That place looks good. <b>Do they deliver?</b>",
+    "ko": "거기 맛있어 보인다. 배달 돼?"
+   }
+  ],
+  "note": "deliver는 배달하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How long's the wait?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "얼마나 기다려야 해요?",
+  "meaning_en": "How long until we get a table?",
+  "examples": [
+   {
+    "en": "Hi, two people. <b>How long's the wait?</b>",
+    "ko": "두 명인데요, 얼마나 기다려요?"
+   }
+  ],
+  "note": "식당 입구에서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can we get a booth?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "칸막이 자리로 주실래요?",
+  "meaning_en": "Can we sit in a booth?",
+  "examples": [
+   {
+    "en": "<b>Can we get a booth</b> by the window?",
+    "ko": "창가 칸막이 자리 될까요?"
+   }
+  ],
+  "note": "booth는 칸막이 좌석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What's the soup of the day?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "오늘의 수프가 뭐예요?",
+  "meaning_en": "What is today's special soup?",
+  "examples": [
+   {
+    "en": "Excuse me, <b>what's the soup of the day?</b>",
+    "ko": "저기요, 오늘의 수프가 뭐예요?"
+   }
+  ],
+  "note": "of the day는 오늘의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What comes with it?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "뭐가 같이 나와요?",
+  "meaning_en": "What side dishes are included?",
+  "examples": [
+   {
+    "en": "The steak? <b>What comes with it?</b>",
+    "ko": "스테이크요? 뭐가 같이 나와요?"
+   }
+  ],
+  "note": "come with는 딸려 나오다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Medium well, please",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "미디엄 웰로 해 주세요",
+  "meaning_en": "Cook it mostly through.",
+  "examples": [
+   {
+    "en": "The steak, <b>medium well, please</b>.",
+    "ko": "스테이크 미디엄 웰로 주세요."
+   }
+  ],
+  "note": "rare, medium, well-done 순이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm so full I could burst",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "배 터질 것 같아",
+  "meaning_en": "I'm extremely full.",
+  "examples": [
+   {
+    "en": "Stop feeding me! <b>I'm so full I could burst</b>.",
+    "ko": "그만 줘! 배 터지겠어."
+   }
+  ],
+  "note": "burst는 터지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's walk it off",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "좀 걸으면서 소화시키자",
+  "meaning_en": "Let's walk to feel better after eating.",
+  "examples": [
+   {
+    "en": "That was a big meal. <b>Let's walk it off</b>.",
+    "ko": "많이 먹었다. 좀 걸으면서 소화시키자."
+   }
+  ],
+  "note": "walk off는 걸어서 없애다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I need a nap after that",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "먹고 나니 낮잠 자야겠어",
+  "meaning_en": "I'm sleepy after eating.",
+  "examples": [
+   {
+    "en": "Great lunch. <b>I need a nap after that</b>.",
+    "ko": "점심 잘 먹었다. 이제 낮잠 각이야."
+   }
+  ],
+  "note": "식곤증을 표현해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What do I owe you?",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "내가 얼마 주면 돼?",
+  "meaning_en": "How much should I pay you?",
+  "examples": [
+   {
+    "en": "Thanks for picking it up. <b>What do I owe you?</b>",
+    "ko": "사다 줘서 고마워. 얼마 주면 돼?"
+   }
+  ],
+  "note": "owe는 빚지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hold that thought",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그 얘기 잠깐만 기다려",
+  "meaning_en": "Remember what you were going to say.",
+  "examples": [
+   {
+    "en": "<b>Hold that thought</b>, I need to grab this call.",
+    "ko": "그 얘기 잠깐만, 이 전화 받아야 해."
+   }
+  ],
+  "note": "말을 잠시 멈추게 할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Sorry, wrong number",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "죄송해요, 잘못 걸었어요",
+  "meaning_en": "I dialed the wrong person.",
+  "examples": [
+   {
+    "en": "Oh, <b>sorry, wrong number</b>.",
+    "ko": "아, 죄송해요. 잘못 걸었어요."
+   }
+  ],
+  "note": "You have the wrong number는 잘못 거셨어요예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll send you a pin",
+  "type": "회화 표현",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "위치 핀 보내 줄게",
+  "meaning_en": "I'll share my location on a map.",
+  "examples": [
+   {
+    "en": "Can't find it? <b>I'll send you a pin</b>.",
+    "ko": "못 찾겠어? 위치 핀 보내 줄게."
+   }
+  ],
+  "note": "지도 앱 위치 공유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm saving for a trip",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "여행 가려고 돈 모으는 중이야",
+  "meaning_en": "I'm putting money aside for travel.",
+  "examples": [
+   {
+    "en": "No shopping for me; <b>I'm saving for a trip</b>.",
+    "ko": "쇼핑은 안 해. 여행 자금 모으는 중이야."
+   }
+  ],
+  "note": "save for는 ~을 위해 저축하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm a bit tight this month",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "이번 달은 좀 빠듯해",
+  "meaning_en": "I don't have much money this month.",
+  "examples": [
+   {
+    "en": "Maybe next time. <b>I'm a bit tight this month</b>.",
+    "ko": "다음에 하자. 이번 달 좀 빠듯해."
+   }
+  ],
+  "note": "tight는 여유가 없는이에요."
+ }
+]

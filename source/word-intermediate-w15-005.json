@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "abbreviate",
+  "type": "단어 · 동사",
+  "context": "학교",
+  "meaning_ko": "줄여 쓰다, 약어로 하다",
+  "meaning_en": "To shorten a word.",
+  "examples": [
+   {
+    "en": "\"Street\" is often <b>abbreviated</b> to \"St.\"",
+    "ko": "street는 흔히 St.로 줄여 쓴다."
+   }
+  ],
+  "note": "abbreviation은 약어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "administer",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "관리하다, 투여하다",
+  "meaning_en": "To manage; to give medicine.",
+  "examples": [
+   {
+    "en": "The nurse <b>administered</b> the vaccine.",
+    "ko": "간호사가 백신을 투여했다."
+   }
+  ],
+  "note": "시험을 시행할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "appraise",
+  "type": "단어 · 동사",
+  "context": "돈",
+  "meaning_ko": "감정하다, 평가하다",
+  "meaning_en": "To judge the value of something.",
+  "examples": [
+   {
+    "en": "We had the ring <b>appraised</b>.",
+    "ko": "반지 감정을 받았다."
+   }
+  ],
+  "note": "appraisal은 평가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "automate",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "자동화하다",
+  "meaning_en": "To make something run by machine.",
+  "examples": [
+   {
+    "en": "We <b>automated</b> the billing process.",
+    "ko": "청구 과정을 자동화했다."
+   }
+  ],
+  "note": "automation은 자동화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bulldoze",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "불도저로 밀다, 밀어붙이다",
+  "meaning_en": "To knock down; to force through.",
+  "examples": [
+   {
+    "en": "They <b>bulldozed</b> the old houses.",
+    "ko": "그들은 낡은 집들을 밀어 버렸다."
+   }
+  ],
+  "note": "의견을 밀어붙일 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "calibrate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "보정하다, 맞추다",
+  "meaning_en": "To adjust a tool to be accurate.",
+  "examples": [
+   {
+    "en": "<b>Calibrate</b> the scale before weighing.",
+    "ko": "무게 재기 전에 저울을 맞춰."
+   }
+  ],
+  "note": "기대치를 조정할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "certify",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "증명하다, 자격을 인정하다",
+  "meaning_en": "To officially confirm.",
+  "examples": [
+   {
+    "en": "She is <b>certified</b> to teach yoga.",
+    "ko": "그녀는 요가 강사 자격증이 있다."
+   }
+  ],
+  "note": "certificate는 자격증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coax",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "구슬리다, 달래서 ~하게 하다",
+  "meaning_en": "To gently persuade.",
+  "examples": [
+   {
+    "en": "I <b>coaxed</b> the cat out from under the bed.",
+    "ko": "고양이를 달래서 침대 밑에서 나오게 했다."
+   }
+  ],
+  "note": "coax someone into는 구슬려 ~하게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compile",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "모으다, 편집하다",
+  "meaning_en": "To collect into one list or book.",
+  "examples": [
+   {
+    "en": "I <b>compiled</b> a list of good cafés.",
+    "ko": "좋은 카페 목록을 정리했다."
+   }
+  ],
+  "note": "프로그래밍의 컴파일도 같은 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "condense",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "압축하다, 응축하다",
+  "meaning_en": "To make shorter or thicker.",
+  "examples": [
+   {
+    "en": "<b>Condense</b> your notes into one page.",
+    "ko": "노트를 한 페이지로 줄여."
+   }
+  ],
+  "note": "condensed milk는 연유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consolidate",
+  "type": "단어 · 동사",
+  "context": "돈",
+  "meaning_ko": "통합하다, 강화하다",
+  "meaning_en": "To combine into one.",
+  "examples": [
+   {
+    "en": "We <b>consolidated</b> our debts into one loan.",
+    "ko": "빚을 하나의 대출로 통합했다."
+   }
+  ],
+  "note": "입지를 굳힐 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dangle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "매달려 흔들리다",
+  "meaning_en": "To hang loosely.",
+  "examples": [
+   {
+    "en": "Keys <b>dangled</b> from his belt.",
+    "ko": "열쇠가 그의 허리띠에 달랑거렸다."
+   }
+  ],
+  "note": "미끼처럼 내걸 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "debug",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "오류를 수정하다",
+  "meaning_en": "To find and fix errors in code.",
+  "examples": [
+   {
+    "en": "I spent all night <b>debugging</b>.",
+    "ko": "밤새 디버깅했다."
+   }
+  ],
+  "note": "bug는 오류예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "decode",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "해독하다",
+  "meaning_en": "To figure out a hidden meaning.",
+  "examples": [
+   {
+    "en": "Can you <b>decode</b> this message?",
+    "ko": "이 메시지 해독할 수 있어?"
+   }
+  ],
+  "note": "encode는 암호화하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deport",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "강제 추방하다",
+  "meaning_en": "To send someone out of a country.",
+  "examples": [
+   {
+    "en": "He was <b>deported</b> for overstaying.",
+    "ko": "그는 체류 초과로 추방됐다."
+   }
+  ],
+  "note": "deportation은 추방이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "detach",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "떼어내다, 분리하다",
+  "meaning_en": "To separate.",
+  "examples": [
+   {
+    "en": "<b>Detach</b> the coupon along the line.",
+    "ko": "선을 따라 쿠폰을 떼어 내세요."
+   }
+  ],
+  "note": "detached house는 단독 주택이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "embroider",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "수놓다, 과장하다",
+  "meaning_en": "To sew designs; to add made-up details.",
+  "examples": [
+   {
+    "en": "She <b>embroidered</b> her initials on it.",
+    "ko": "그녀는 거기에 이니셜을 수놓았다."
+   }
+  ],
+  "note": "이야기를 부풀릴 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "encrypt",
+  "type": "단어 · 동사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "암호화하다",
+  "meaning_en": "To turn data into code.",
+  "examples": [
+   {
+    "en": "All messages are <b>encrypted</b>.",
+    "ko": "모든 메시지는 암호화된다."
+   }
+  ],
+  "note": "decrypt는 복호화하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exfoliate",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "각질을 제거하다",
+  "meaning_en": "To remove dead skin.",
+  "examples": [
+   {
+    "en": "<b>Exfoliate</b> once a week.",
+    "ko": "일주일에 한 번 각질을 제거해."
+   }
+  ],
+  "note": "스킨케어 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "finalize",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "마무리하다, 확정하다",
+  "meaning_en": "To complete the last details.",
+  "examples": [
+   {
+    "en": "Let's <b>finalize</b> the plan today.",
+    "ko": "오늘 계획을 확정하자."
+   }
+  ],
+  "note": "final은 마지막의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glisten",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "반짝이다",
+  "meaning_en": "To shine with wet light.",
+  "examples": [
+   {
+    "en": "Her eyes <b>glistened</b> with tears.",
+    "ko": "그녀의 눈이 눈물로 반짝였다."
+   }
+  ],
+  "note": "젖은 표면의 반짝임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "illuminate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "밝히다, 조명하다",
+  "meaning_en": "To light up; to explain.",
+  "examples": [
+   {
+    "en": "Lanterns <b>illuminated</b> the path.",
+    "ko": "등불이 길을 밝혔다."
+   }
+  ],
+  "note": "문제를 해명할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "immigrate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "(이민) 들어오다",
+  "meaning_en": "To come to live in a new country.",
+  "examples": [
+   {
+    "en": "Her parents <b>immigrated</b> in 1990.",
+    "ko": "그녀의 부모님은 1990년에 이민 왔다."
+   }
+  ],
+  "note": "emigrate는 이민 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insulate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "단열하다, 보호하다",
+  "meaning_en": "To protect from heat, cold or sound.",
+  "examples": [
+   {
+    "en": "We <b>insulated</b> the attic.",
+    "ko": "다락에 단열 공사를 했다."
+   }
+  ],
+  "note": "비유로 보호할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interrogate",
+  "type": "단어 · 동사",
+  "context": "뉴스",
+  "meaning_ko": "심문하다",
+  "meaning_en": "To question formally and aggressively.",
+  "examples": [
+   {
+    "en": "Police <b>interrogated</b> the suspect.",
+    "ko": "경찰이 용의자를 심문했다."
+   }
+  ],
+  "note": "interrogation은 심문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "itemize",
+  "type": "단어 · 동사",
+  "context": "돈",
+  "meaning_ko": "항목별로 적다",
+  "meaning_en": "To list item by item.",
+  "examples": [
+   {
+    "en": "Please <b>itemize</b> the bill.",
+    "ko": "청구서를 항목별로 적어 주세요."
+   }
+  ],
+  "note": "itemized receipt는 상세 영수증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "laminate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "코팅하다",
+  "meaning_en": "To cover with clear plastic.",
+  "examples": [
+   {
+    "en": "I <b>laminated</b> the menu.",
+    "ko": "메뉴판을 코팅했다."
+   }
+  ],
+  "note": "명사로 합판, 라미네이트도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "liquidate",
+  "type": "단어 · 동사",
+  "context": "돈",
+  "meaning_ko": "청산하다, 처분하다",
+  "meaning_en": "To sell everything to pay debts.",
+  "examples": [
+   {
+    "en": "The company was <b>liquidated</b>.",
+    "ko": "그 회사는 청산됐다."
+   }
+  ],
+  "note": "liquid assets는 유동 자산이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loiter",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "어슬렁거리다",
+  "meaning_en": "To stand around without purpose.",
+  "examples": [
+   {
+    "en": "No <b>loitering</b> in front of the store.",
+    "ko": "가게 앞에서 서성이지 마시오."
+   }
+  ],
+  "note": "표지판 문구로 자주 봐요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lubricate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "윤활유를 바르다",
+  "meaning_en": "To make smooth with oil.",
+  "examples": [
+   {
+    "en": "<b>Lubricate</b> the hinge to stop the squeak.",
+    "ko": "삐걱대지 않게 경첩에 기름칠해."
+   }
+  ],
+  "note": "lube로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meddle",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "참견하다",
+  "meaning_en": "To interfere in others' affairs.",
+  "examples": [
+   {
+    "en": "Stop <b>meddling</b> in my life.",
+    "ko": "내 인생에 참견하지 마."
+   }
+  ],
+  "note": "meddle in으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moisturize",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "보습하다",
+  "meaning_en": "To make skin less dry.",
+  "examples": [
+   {
+    "en": "<b>Moisturize</b> after washing your face.",
+    "ko": "세수 후엔 보습해."
+   }
+  ],
+  "note": "moisturizer는 보습제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overbook",
+  "type": "단어 · 동사",
+  "context": "여행",
+  "meaning_ko": "초과 예약하다",
+  "meaning_en": "To sell more seats than exist.",
+  "examples": [
+   {
+    "en": "The flight was <b>overbooked</b>.",
+    "ko": "그 항공편은 초과 예약됐다."
+   }
+  ],
+  "note": "over- 는 지나치게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pawn",
+  "type": "단어 · 동사",
+  "context": "돈",
+  "meaning_ko": "저당 잡히다",
+  "meaning_en": "To leave an item for a loan.",
+  "examples": [
+   {
+    "en": "He <b>pawned</b> his guitar for rent.",
+    "ko": "그는 집세 때문에 기타를 저당 잡혔다."
+   }
+  ],
+  "note": "명사로 체스의 졸이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pester",
+  "type": "단어 · 동사",
+  "context": "관계",
+  "meaning_ko": "조르다, 귀찮게 하다",
+  "meaning_en": "To annoy with repeated requests.",
+  "examples": [
+   {
+    "en": "The kids <b>pestered</b> me for ice cream.",
+    "ko": "아이들이 아이스크림 사 달라고 졸랐다."
+   }
+  ],
+  "note": "nag와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prune",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "가지치기하다, 줄이다",
+  "meaning_en": "To cut back branches; to reduce.",
+  "examples": [
+   {
+    "en": "<b>Prune</b> the roses in spring.",
+    "ko": "봄에 장미 가지를 쳐."
+   }
+  ],
+  "note": "명사로 말린 자두예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ration",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "배급하다, 아껴 쓰다",
+  "meaning_en": "To limit how much is used.",
+  "examples": [
+   {
+    "en": "We had to <b>ration</b> water.",
+    "ko": "물을 아껴 써야 했다."
+   }
+  ],
+  "note": "명사로 배급량이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reimburse",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "(비용을) 갚아 주다",
+  "meaning_en": "To pay back money spent.",
+  "examples": [
+   {
+    "en": "The company will <b>reimburse</b> your travel costs.",
+    "ko": "회사가 출장비를 돌려줄 거야."
+   }
+  ],
+  "note": "reimbursement는 환급이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "repaint",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "다시 칠하다",
+  "meaning_en": "To paint again.",
+  "examples": [
+   {
+    "en": "We <b>repainted</b> the kitchen.",
+    "ko": "부엌을 다시 칠했다."
+   }
+  ],
+  "note": "re-는 다시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sanitize",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "소독하다, 걸러내다",
+  "meaning_en": "To clean of germs; to remove bad parts.",
+  "examples": [
+   {
+    "en": "<b>Sanitize</b> your hands at the door.",
+    "ko": "입구에서 손 소독하세요."
+   }
+  ],
+  "note": "sanitizer는 소독제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shred",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "잘게 찢다, 파쇄하다",
+  "meaning_en": "To tear or cut into strips.",
+  "examples": [
+   {
+    "en": "<b>Shred</b> old bank statements.",
+    "ko": "오래된 은행 내역서는 파쇄해."
+   }
+  ],
+  "note": "shredded cheese는 채 썬 치즈예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smuggle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "밀수하다, 몰래 들여오다",
+  "meaning_en": "To move illegally or secretly.",
+  "examples": [
+   {
+    "en": "They <b>smuggled</b> snacks into the cinema.",
+    "ko": "그들은 극장에 과자를 몰래 갖고 들어갔다."
+   }
+  ],
+  "note": "smuggler는 밀수업자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sterilize",
+  "type": "단어 · 동사",
+  "context": "건강",
+  "meaning_ko": "살균하다",
+  "meaning_en": "To kill all germs.",
+  "examples": [
+   {
+    "en": "<b>Sterilize</b> baby bottles in boiling water.",
+    "ko": "젖병은 끓는 물에 소독해."
+   }
+  ],
+  "note": "불임 수술 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stockpile",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "비축하다",
+  "meaning_en": "To collect a large supply.",
+  "examples": [
+   {
+    "en": "People <b>stockpiled</b> toilet paper.",
+    "ko": "사람들이 화장지를 사재기했다."
+   }
+  ],
+  "note": "명사로 비축량이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thaw",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "녹다, 해동하다",
+  "meaning_en": "To melt; to unfreeze.",
+  "examples": [
+   {
+    "en": "<b>Thaw</b> the chicken overnight.",
+    "ko": "닭고기는 밤새 해동해."
+   }
+  ],
+  "note": "관계가 풀릴 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "transcribe",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "받아 적다",
+  "meaning_en": "To write down spoken words.",
+  "examples": [
+   {
+    "en": "I <b>transcribed</b> the interview.",
+    "ko": "인터뷰를 녹취했다."
+   }
+  ],
+  "note": "transcript는 녹취록이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "troubleshoot",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "문제를 해결하다",
+  "meaning_en": "To find and fix problems.",
+  "examples": [
+   {
+    "en": "Let me <b>troubleshoot</b> your laptop.",
+    "ko": "노트북 문제 좀 봐 줄게."
+   }
+  ],
+  "note": "troubleshooting guide는 문제 해결 안내예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unclog",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "막힌 것을 뚫다",
+  "meaning_en": "To clear a blockage.",
+  "examples": [
+   {
+    "en": "I used a plunger to <b>unclog</b> the sink.",
+    "ko": "뚫어뻥으로 싱크대를 뚫었다."
+   }
+  ],
+  "note": "clog는 막히다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "upload",
+  "type": "단어 · 동사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "업로드하다",
+  "meaning_en": "To send files to the internet.",
+  "examples": [
+   {
+    "en": "<b>Upload</b> your photos here.",
+    "ko": "여기에 사진을 올려."
+   }
+  ],
+  "note": "download의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wiggle",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "꼼지락거리다",
+  "meaning_en": "To move with small quick motions.",
+  "examples": [
+   {
+    "en": "She <b>wiggled</b> her toes in the sand.",
+    "ko": "그녀는 모래 속에서 발가락을 꼼지락거렸다."
+   }
+  ],
+  "note": "wiggle room은 여유 공간이에요."
+ }
+]

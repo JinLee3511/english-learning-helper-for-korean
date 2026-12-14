@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "abruptly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "갑자기, 퉁명스럽게",
+  "meaning_en": "Suddenly and unexpectedly.",
+  "examples": [
+   {
+    "en": "The meeting ended <b>abruptly</b>.",
+    "ko": "회의가 갑자기 끝났다."
+   }
+  ],
+  "note": "abrupt는 갑작스러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accidentally",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "실수로, 우연히",
+  "meaning_en": "By mistake.",
+  "examples": [
+   {
+    "en": "I <b>accidentally</b> deleted the file.",
+    "ko": "실수로 파일을 지웠다."
+   }
+  ],
+  "note": "on purpose의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "alternately",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "번갈아",
+  "meaning_en": "Taking turns one after another.",
+  "examples": [
+   {
+    "en": "The light flashed red and green <b>alternately</b>.",
+    "ko": "불빛이 빨강과 초록으로 번갈아 깜빡였다."
+   }
+  ],
+  "note": "alternatively는 그 대신에예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "anxiously",
+  "type": "단어 · 부사",
+  "context": "감정",
+  "meaning_ko": "불안하게, 초조하게",
+  "meaning_en": "In a worried way.",
+  "examples": [
+   {
+    "en": "We waited <b>anxiously</b> for the results.",
+    "ko": "우리는 초조하게 결과를 기다렸다."
+   }
+  ],
+  "note": "anxious는 불안한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cautiously",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "조심스럽게",
+  "meaning_en": "Carefully, avoiding risk.",
+  "examples": [
+   {
+    "en": "She <b>cautiously</b> opened the door.",
+    "ko": "그녀는 조심스럽게 문을 열었다."
+   }
+  ],
+  "note": "cautiously optimistic은 조심스럽게 낙관하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clumsily",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "서투르게, 어설프게",
+  "meaning_en": "In an awkward, careless way.",
+  "examples": [
+   {
+    "en": "He <b>clumsily</b> knocked over the glass.",
+    "ko": "그는 어설프게 잔을 쓰러뜨렸다."
+   }
+  ],
+  "note": "clumsy는 서투른이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consistently",
+  "type": "단어 · 부사",
+  "context": "학교",
+  "meaning_ko": "일관되게, 꾸준히",
+  "meaning_en": "In the same way every time.",
+  "examples": [
+   {
+    "en": "She <b>consistently</b> gets top grades.",
+    "ko": "그녀는 꾸준히 최고 성적을 받는다."
+   }
+  ],
+  "note": "consistent는 일관된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "effortlessly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "힘들이지 않고",
+  "meaning_en": "Easily, without effort.",
+  "examples": [
+   {
+    "en": "He speaks three languages <b>effortlessly</b>.",
+    "ko": "그는 세 언어를 술술 한다."
+   }
+  ],
+  "note": "effort는 노력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exclusively",
+  "type": "단어 · 부사",
+  "context": "쇼핑",
+  "meaning_ko": "독점적으로, 오로지",
+  "meaning_en": "Only; for one group.",
+  "examples": [
+   {
+    "en": "This deal is <b>exclusively</b> for members.",
+    "ko": "이 할인은 회원 전용이다."
+   }
+  ],
+  "note": "exclusive는 독점의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frantically",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "미친 듯이, 정신없이",
+  "meaning_en": "In a wild, panicked way.",
+  "examples": [
+   {
+    "en": "She searched <b>frantically</b> for her keys.",
+    "ko": "그녀는 정신없이 열쇠를 찾았다."
+   }
+  ],
+  "note": "frantic은 정신없는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "generously",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "후하게, 넉넉하게",
+  "meaning_en": "In a giving way.",
+  "examples": [
+   {
+    "en": "He tipped the waiter <b>generously</b>.",
+    "ko": "그는 웨이터에게 팁을 후하게 줬다."
+   }
+  ],
+  "note": "generous는 관대한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gently",
+  "type": "단어 · 부사",
+  "context": "음식",
+  "meaning_ko": "부드럽게, 살살",
+  "meaning_en": "Softly and carefully.",
+  "examples": [
+   {
+    "en": "Stir the sauce <b>gently</b>.",
+    "ko": "소스를 살살 저어."
+   }
+  ],
+  "note": "gentle은 온화한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grudgingly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "마지못해",
+  "meaning_en": "Unwillingly.",
+  "examples": [
+   {
+    "en": "He <b>grudgingly</b> admitted he was wrong.",
+    "ko": "그는 마지못해 틀렸다고 인정했다."
+   }
+  ],
+  "note": "grudge는 원한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hastily",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "급히, 서둘러",
+  "meaning_en": "Quickly and without care.",
+  "examples": [
+   {
+    "en": "The note was <b>hastily</b> written.",
+    "ko": "쪽지는 급히 휘갈겨 쓴 것이었다."
+   }
+  ],
+  "note": "haste는 서두름이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hesitantly",
+  "type": "단어 · 부사",
+  "context": "학교",
+  "meaning_ko": "머뭇거리며",
+  "meaning_en": "With uncertainty.",
+  "examples": [
+   {
+    "en": "She <b>hesitantly</b> raised her hand.",
+    "ko": "그녀는 머뭇거리며 손을 들었다."
+   }
+  ],
+  "note": "hesitate는 망설이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jokingly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "농담으로",
+  "meaning_en": "As a joke.",
+  "examples": [
+   {
+    "en": "He <b>jokingly</b> called me \"boss\".",
+    "ko": "그는 농담 삼아 나를 사장님이라 불렀다."
+   }
+  ],
+  "note": "half-jokingly는 반농담으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lazily",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "느긋하게, 게으르게",
+  "meaning_en": "In a slow, relaxed way.",
+  "examples": [
+   {
+    "en": "The cat stretched <b>lazily</b>.",
+    "ko": "고양이가 느긋하게 기지개를 켰다."
+   }
+  ],
+  "note": "lazy는 게으른이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mistakenly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "잘못하여, 오해로",
+  "meaning_en": "By error.",
+  "examples": [
+   {
+    "en": "I <b>mistakenly</b> sent it to my boss.",
+    "ko": "실수로 그걸 상사에게 보냈다."
+   }
+  ],
+  "note": "mistaken은 잘못 안이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "momentarily",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "잠시, 곧",
+  "meaning_en": "For a moment; very soon.",
+  "examples": [
+   {
+    "en": "The power went out <b>momentarily</b>.",
+    "ko": "전기가 잠깐 나갔다."
+   }
+  ],
+  "note": "미국에서는 곧이란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "narrowly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "간신히, 아슬아슬하게",
+  "meaning_en": "By a small margin.",
+  "examples": [
+   {
+    "en": "We <b>narrowly</b> missed the train.",
+    "ko": "우리는 아슬아슬하게 기차를 놓쳤다."
+   }
+  ],
+  "note": "narrowly escape는 간신히 피하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "neatly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "깔끔하게",
+  "meaning_en": "In a tidy way.",
+  "examples": [
+   {
+    "en": "Fold your clothes <b>neatly</b>.",
+    "ko": "옷을 깔끔하게 개."
+   }
+  ],
+  "note": "neat는 단정한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nervously",
+  "type": "단어 · 부사",
+  "context": "감정",
+  "meaning_ko": "초조하게",
+  "meaning_en": "In an anxious way.",
+  "examples": [
+   {
+    "en": "He laughed <b>nervously</b>.",
+    "ko": "그는 초조하게 웃었다."
+   }
+  ],
+  "note": "nervous는 긴장한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "optionally",
+  "type": "단어 · 부사",
+  "context": "음식",
+  "meaning_ko": "선택적으로",
+  "meaning_en": "As a choice, not required.",
+  "examples": [
+   {
+    "en": "<b>Optionally</b>, add a pinch of chili.",
+    "ko": "원하면 고추를 조금 넣어."
+   }
+  ],
+  "note": "레시피와 매뉴얼에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "painfully",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "고통스럽게, 몹시",
+  "meaning_en": "With pain; extremely.",
+  "examples": [
+   {
+    "en": "The silence was <b>painfully</b> awkward.",
+    "ko": "침묵이 몹시 어색했다."
+   }
+  ],
+  "note": "painfully slow는 답답할 만큼 느린이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "persistently",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "끈질기게",
+  "meaning_en": "Repeatedly, without giving up.",
+  "examples": [
+   {
+    "en": "He <b>persistently</b> asked for a raise.",
+    "ko": "그는 끈질기게 월급 인상을 요구했다."
+   }
+  ],
+  "note": "persistent는 끈질긴이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "playfully",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "장난스럽게",
+  "meaning_en": "In a fun, teasing way.",
+  "examples": [
+   {
+    "en": "She <b>playfully</b> pushed his arm.",
+    "ko": "그녀는 장난스럽게 그의 팔을 밀었다."
+   }
+  ],
+  "note": "playful은 장난기 많은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "predictably",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "예상대로",
+  "meaning_en": "As expected.",
+  "examples": [
+   {
+    "en": "<b>Predictably</b>, the train was late.",
+    "ko": "예상대로 기차가 늦었다."
+   }
+  ],
+  "note": "문장 앞에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reportedly",
+  "type": "단어 · 부사",
+  "context": "뉴스",
+  "meaning_ko": "전하는 바에 따르면",
+  "meaning_en": "According to reports.",
+  "examples": [
+   {
+    "en": "The singer is <b>reportedly</b> engaged.",
+    "ko": "그 가수는 약혼했다고 한다."
+   }
+  ],
+  "note": "뉴스 단골 부사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rudely",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "무례하게",
+  "meaning_en": "In an impolite way.",
+  "examples": [
+   {
+    "en": "He <b>rudely</b> interrupted her.",
+    "ko": "그는 무례하게 그녀 말을 끊었다."
+   }
+  ],
+  "note": "rude awakening은 불쾌한 깨달음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "selfishly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "이기적으로",
+  "meaning_en": "Caring only about yourself.",
+  "examples": [
+   {
+    "en": "He <b>selfishly</b> took the last slice.",
+    "ko": "그는 이기적으로 마지막 조각을 가져갔다."
+   }
+  ],
+  "note": "selfish는 이기적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sloppily",
+  "type": "단어 · 부사",
+  "context": "직장",
+  "meaning_ko": "엉성하게, 대충",
+  "meaning_en": "In a careless way.",
+  "examples": [
+   {
+    "en": "The report was <b>sloppily</b> written.",
+    "ko": "보고서가 엉성하게 쓰였다."
+   }
+  ],
+  "note": "sloppy는 엉성한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smoothly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "순조롭게",
+  "meaning_en": "Without problems.",
+  "examples": [
+   {
+    "en": "The move went <b>smoothly</b>.",
+    "ko": "이사는 순조롭게 끝났다."
+   }
+  ],
+  "note": "smooth는 매끄러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sternly",
+  "type": "단어 · 부사",
+  "context": "학교",
+  "meaning_ko": "엄하게",
+  "meaning_en": "In a serious, strict way.",
+  "examples": [
+   {
+    "en": "The teacher looked at us <b>sternly</b>.",
+    "ko": "선생님이 우리를 엄하게 바라봤다."
+   }
+  ],
+  "note": "stern은 엄격한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subtly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "미묘하게, 은근히",
+  "meaning_en": "In a quiet, hard-to-notice way.",
+  "examples": [
+   {
+    "en": "She <b>subtly</b> changed the subject.",
+    "ko": "그녀는 은근슬쩍 화제를 바꿨다."
+   }
+  ],
+  "note": "b는 발음하지 않아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tactfully",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "눈치 있게, 요령 있게",
+  "meaning_en": "Carefully, without offending.",
+  "examples": [
+   {
+    "en": "He <b>tactfully</b> avoided the question.",
+    "ko": "그는 요령 있게 질문을 피했다."
+   }
+  ],
+  "note": "tact는 재치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "temporarily",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "일시적으로",
+  "meaning_en": "For a short time.",
+  "examples": [
+   {
+    "en": "The store is <b>temporarily</b> closed.",
+    "ko": "그 가게는 임시 휴업 중이다."
+   }
+  ],
+  "note": "temporary는 임시의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thankfully",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "다행히",
+  "meaning_en": "Luckily; with relief.",
+  "examples": [
+   {
+    "en": "<b>Thankfully</b>, no one was hurt.",
+    "ko": "다행히 아무도 다치지 않았다."
+   }
+  ],
+  "note": "fortunately와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "timidly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "소심하게, 쭈뼛쭈뼛",
+  "meaning_en": "Shyly, without confidence.",
+  "examples": [
+   {
+    "en": "The boy <b>timidly</b> said hello.",
+    "ko": "소년이 쭈뼛거리며 인사했다."
+   }
+  ],
+  "note": "timid는 소심한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unanimously",
+  "type": "단어 · 부사",
+  "context": "직장",
+  "meaning_ko": "만장일치로",
+  "meaning_en": "With everyone agreeing.",
+  "examples": [
+   {
+    "en": "The board voted <b>unanimously</b>.",
+    "ko": "이사회는 만장일치로 가결했다."
+   }
+  ],
+  "note": "unanimous는 만장일치의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "understandably",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "당연하게도, 이해할 만하게",
+  "meaning_en": "In a way that makes sense.",
+  "examples": [
+   {
+    "en": "She was <b>understandably</b> upset.",
+    "ko": "그녀가 화난 것도 당연했다."
+   }
+  ],
+  "note": "문장 전체를 꾸미기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unfairly",
+  "type": "단어 · 부사",
+  "context": "직장",
+  "meaning_ko": "부당하게",
+  "meaning_en": "In an unjust way.",
+  "examples": [
+   {
+    "en": "I think he was <b>unfairly</b> fired.",
+    "ko": "그가 부당하게 해고된 것 같다."
+   }
+  ],
+  "note": "unfair는 불공평한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unintentionally",
+  "type": "단어 · 부사",
+  "context": "관계",
+  "meaning_ko": "본의 아니게",
+  "meaning_en": "Without meaning to.",
+  "examples": [
+   {
+    "en": "I <b>unintentionally</b> hurt her feelings.",
+    "ko": "본의 아니게 그녀 감정을 상하게 했다."
+   }
+  ],
+  "note": "intention은 의도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vividly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "생생하게",
+  "meaning_en": "Very clearly.",
+  "examples": [
+   {
+    "en": "I <b>vividly</b> remember that day.",
+    "ko": "그날이 생생하게 기억난다."
+   }
+  ],
+  "note": "vivid는 생생한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrongly",
+  "type": "단어 · 부사",
+  "context": "뉴스",
+  "meaning_ko": "잘못, 부당하게",
+  "meaning_en": "Incorrectly or unjustly.",
+  "examples": [
+   {
+    "en": "He was <b>wrongly</b> accused.",
+    "ko": "그는 억울하게 누명을 썼다."
+   }
+  ],
+  "note": "wrongly convicted는 억울하게 유죄 판결받은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "curtly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "퉁명스럽게",
+  "meaning_en": "In a short, rude way.",
+  "examples": [
+   {
+    "en": "She answered <b>curtly</b> and left.",
+    "ko": "그녀는 퉁명스럽게 대답하고 나갔다."
+   }
+  ],
+  "note": "curt는 무뚝뚝한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eerily",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "으스스하게, 섬뜩하게",
+  "meaning_en": "In a strange, scary way.",
+  "examples": [
+   {
+    "en": "The street was <b>eerily</b> quiet.",
+    "ko": "거리가 섬뜩할 만큼 조용했다."
+   }
+  ],
+  "note": "eerily similar는 소름 돋게 비슷한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gleefully",
+  "type": "단어 · 부사",
+  "context": "감정",
+  "meaning_ko": "신이 나서",
+  "meaning_en": "With great delight.",
+  "examples": [
+   {
+    "en": "The kids <b>gleefully</b> tore open the gifts.",
+    "ko": "아이들이 신나서 선물을 뜯었다."
+   }
+  ],
+  "note": "glee는 큰 기쁨이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "impatiently",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "조바심 내며",
+  "meaning_en": "Without patience.",
+  "examples": [
+   {
+    "en": "He tapped his foot <b>impatiently</b>.",
+    "ko": "그는 조바심 내며 발을 톡톡 굴렀다."
+   }
+  ],
+  "note": "patient는 참을성 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recklessly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "무모하게",
+  "meaning_en": "Without caring about danger.",
+  "examples": [
+   {
+    "en": "He drove <b>recklessly</b> through the rain.",
+    "ko": "그는 빗속을 무모하게 운전했다."
+   }
+  ],
+  "note": "reckless driving은 난폭 운전이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wearily",
+  "type": "단어 · 부사",
+  "context": "감정",
+  "meaning_ko": "지쳐서",
+  "meaning_en": "In a tired way.",
+  "examples": [
+   {
+    "en": "She sighed <b>wearily</b>.",
+    "ko": "그녀는 지쳐서 한숨을 쉬었다."
+   }
+  ],
+  "note": "weary는 지친이에요."
+ }
+]

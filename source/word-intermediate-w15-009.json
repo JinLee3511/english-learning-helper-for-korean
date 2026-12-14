@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "aftertaste",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "뒷맛",
+  "meaning_en": "A taste that stays after eating.",
+  "examples": [
+   {
+    "en": "This coffee has a bitter <b>aftertaste</b>.",
+    "ko": "이 커피는 뒷맛이 쓰다."
+   }
+  ],
+  "note": "비유로 찜찜한 여운에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "airfare",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "항공 요금",
+  "meaning_en": "The price of a plane ticket.",
+  "examples": [
+   {
+    "en": "<b>Airfare</b> doubles during the holidays.",
+    "ko": "연휴엔 항공료가 두 배가 된다."
+   }
+  ],
+  "note": "fare는 요금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bribe",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "뇌물",
+  "meaning_en": "Money given to influence someone dishonestly.",
+  "examples": [
+   {
+    "en": "The official took a <b>bribe</b>.",
+    "ko": "그 공무원이 뇌물을 받았다."
+   }
+  ],
+  "note": "동사로 매수하다도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bystander",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "구경꾼, 행인",
+  "meaning_en": "Someone who watches but isn't involved.",
+  "examples": [
+   {
+    "en": "A <b>bystander</b> called 911.",
+    "ko": "지나가던 사람이 911에 신고했다."
+   }
+  ],
+  "note": "bystander effect는 방관자 효과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coroner",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "검시관",
+  "meaning_en": "An official who investigates deaths.",
+  "examples": [
+   {
+    "en": "The <b>coroner</b> ruled it an accident.",
+    "ko": "검시관은 사고사로 판정했다."
+   }
+  ],
+  "note": "수사물에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extortion",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "갈취, 강탈",
+  "meaning_en": "Getting money by threats.",
+  "examples": [
+   {
+    "en": "He was arrested for <b>extortion</b>.",
+    "ko": "그는 갈취 혐의로 체포됐다."
+   }
+  ],
+  "note": "extort는 갈취하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forgery",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "위조 (품)",
+  "meaning_en": "A fake copy made to deceive.",
+  "examples": [
+   {
+    "en": "The painting turned out to be a <b>forgery</b>.",
+    "ko": "그 그림은 위작으로 밝혀졌다."
+   }
+  ],
+  "note": "forge는 위조하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fugitive",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "도망자, 탈주범",
+  "meaning_en": "Someone escaping the law.",
+  "examples": [
+   {
+    "en": "The <b>fugitive</b> was caught at the border.",
+    "ko": "탈주범이 국경에서 잡혔다."
+   }
+  ],
+  "note": "형용사로 도망 중인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "getaway car",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "도주 차량",
+  "meaning_en": "A car used to escape a crime.",
+  "examples": [
+   {
+    "en": "The <b>getaway car</b> was found abandoned.",
+    "ko": "도주 차량이 버려진 채 발견됐다."
+   }
+  ],
+  "note": "getaway는 도주, 짧은 휴가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hit-and-run",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "뺑소니",
+  "meaning_en": "A crash where the driver flees.",
+  "examples": [
+   {
+    "en": "He was injured in a <b>hit-and-run</b>.",
+    "ko": "그는 뺑소니 사고로 다쳤다."
+   }
+  ],
+  "note": "형용사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jaywalking",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무단 횡단",
+  "meaning_en": "Crossing the street illegally.",
+  "examples": [
+   {
+    "en": "He got a ticket for <b>jaywalking</b>.",
+    "ko": "그는 무단 횡단으로 딱지를 뗐다."
+   }
+  ],
+  "note": "jaywalk는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "manhunt",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대대적 수색",
+  "meaning_en": "A large search for a person.",
+  "examples": [
+   {
+    "en": "A <b>manhunt</b> is underway for the suspect.",
+    "ko": "용의자에 대한 대대적 수색이 진행 중이다."
+   }
+  ],
+  "note": "뉴스 헤드라인 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mugger",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "노상강도",
+  "meaning_en": "Someone who robs people in the street.",
+  "examples": [
+   {
+    "en": "The <b>mugger</b> grabbed her purse.",
+    "ko": "노상강도가 그녀의 지갑을 낚아챘다."
+   }
+  ],
+  "note": "mug는 강도질하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ransom note",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "몸값 요구 쪽지",
+  "meaning_en": "A message demanding ransom.",
+  "examples": [
+   {
+    "en": "They found a <b>ransom note</b> on the door.",
+    "ko": "문에서 몸값 요구 쪽지가 발견됐다."
+   }
+  ],
+  "note": "ransom은 몸값이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shoplifting",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가게 물건 훔치기",
+  "meaning_en": "Stealing from a store.",
+  "examples": [
+   {
+    "en": "He was caught <b>shoplifting</b>.",
+    "ko": "그는 가게 물건을 훔치다 걸렸다."
+   }
+  ],
+  "note": "shoplifter는 좀도둑이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smuggler",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "밀수업자",
+  "meaning_en": "Someone who moves goods illegally.",
+  "examples": [
+   {
+    "en": "Police arrested two <b>smugglers</b>.",
+    "ko": "경찰이 밀수업자 두 명을 체포했다."
+   }
+  ],
+  "note": "smuggle은 밀수하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stalker",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "스토커",
+  "meaning_en": "Someone who obsessively follows another.",
+  "examples": [
+   {
+    "en": "She reported her <b>stalker</b> to the police.",
+    "ko": "그녀는 스토커를 경찰에 신고했다."
+   }
+  ],
+  "note": "stalk는 몰래 따라가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trespassing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무단 침입",
+  "meaning_en": "Entering private property illegally.",
+  "examples": [
+   {
+    "en": "No <b>trespassing</b>!",
+    "ko": "무단 침입 금지!"
+   }
+  ],
+  "note": "표지판 문구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crime scene",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "범죄 현장",
+  "meaning_en": "The place where a crime happened.",
+  "examples": [
+   {
+    "en": "Don't touch anything at the <b>crime scene</b>.",
+    "ko": "범죄 현장에서 아무것도 만지지 마."
+   }
+  ],
+  "note": "수사물 필수 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "police raid",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경찰의 급습",
+  "meaning_en": "A surprise visit by police.",
+  "examples": [
+   {
+    "en": "Drugs were found in a <b>police raid</b>.",
+    "ko": "경찰 급습에서 마약이 발견됐다."
+   }
+  ],
+  "note": "raid는 습격이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "house arrest",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가택 연금",
+  "meaning_en": "Being forced to stay at home by law.",
+  "examples": [
+   {
+    "en": "He is under <b>house arrest</b>.",
+    "ko": "그는 가택 연금 중이다."
+   }
+  ],
+  "note": "under와 함께 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bail bond",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보석 보증금",
+  "meaning_en": "Money paid to release someone before trial.",
+  "examples": [
+   {
+    "en": "His family paid the <b>bail bond</b>.",
+    "ko": "그의 가족이 보석금을 냈다."
+   }
+  ],
+  "note": "bail은 보석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plea deal",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "플리 바겐, 유죄 협상",
+  "meaning_en": "An agreement to plead guilty for a lighter sentence.",
+  "examples": [
+   {
+    "en": "He took a <b>plea deal</b>.",
+    "ko": "그는 형량 거래에 응했다."
+   }
+  ],
+  "note": "plea bargain이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sting operation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "함정 수사",
+  "meaning_en": "A trap set by police to catch criminals.",
+  "examples": [
+   {
+    "en": "He was caught in a <b>sting operation</b>.",
+    "ko": "그는 함정 수사에 걸렸다."
+   }
+  ],
+  "note": "sting은 침, 속임수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ringleader",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주모자",
+  "meaning_en": "The leader of a group doing wrong.",
+  "examples": [
+   {
+    "en": "The <b>ringleader</b> was sentenced to ten years.",
+    "ko": "주모자는 10년형을 받았다."
+   }
+  ],
+  "note": "ring은 조직이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "break-in",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "침입 절도",
+  "meaning_en": "Entering a building illegally to steal.",
+  "examples": [
+   {
+    "en": "There was a <b>break-in</b> next door.",
+    "ko": "옆집에 도둑이 들었다."
+   }
+  ],
+  "note": "break in은 동사구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carjacking",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "차량 탈취",
+  "meaning_en": "Stealing a car by force from its driver.",
+  "examples": [
+   {
+    "en": "<b>Carjackings</b> rose in the city.",
+    "ko": "그 도시에서 차량 탈취가 늘었다."
+   }
+  ],
+  "note": "hijacking에서 나온 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "identity theft",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "신분 도용",
+  "meaning_en": "Using someone's personal data illegally.",
+  "examples": [
+   {
+    "en": "Shred documents to prevent <b>identity theft</b>.",
+    "ko": "신분 도용을 막으려면 서류를 파쇄해."
+   }
+  ],
+  "note": "identity는 신원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "data breach",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정보 유출",
+  "meaning_en": "A leak of private data.",
+  "examples": [
+   {
+    "en": "The <b>data breach</b> affected millions.",
+    "ko": "정보 유출로 수백만 명이 피해를 봤다."
+   }
+  ],
+  "note": "breach는 위반, 틈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cyberbullying",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "사이버 괴롭힘",
+  "meaning_en": "Bullying online.",
+  "examples": [
+   {
+    "en": "Schools are fighting <b>cyberbullying</b>.",
+    "ko": "학교들이 사이버 괴롭힘에 맞서고 있다."
+   }
+  ],
+  "note": "bully는 괴롭히다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pop-up ad",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "팝업 광고",
+  "meaning_en": "An ad that appears in a new window.",
+  "examples": [
+   {
+    "en": "I hate <b>pop-up ads</b>.",
+    "ko": "팝업 광고 정말 싫어."
+   }
+  ],
+  "note": "ad blocker로 막아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "browser history",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "검색 기록",
+  "meaning_en": "A record of websites you visited.",
+  "examples": [
+   {
+    "en": "Clear your <b>browser history</b>.",
+    "ko": "검색 기록을 지워."
+   }
+  ],
+  "note": "history는 기록이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incognito mode",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "시크릿 모드",
+  "meaning_en": "A private browsing mode.",
+  "examples": [
+   {
+    "en": "I shop in <b>incognito mode</b>.",
+    "ko": "나는 시크릿 모드로 쇼핑한다."
+   }
+  ],
+  "note": "incognito는 익명으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "voice memo",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "음성 메모",
+  "meaning_en": "A short recorded audio note.",
+  "examples": [
+   {
+    "en": "I'll send you a <b>voice memo</b>.",
+    "ko": "음성 메모 보낼게."
+   }
+  ],
+  "note": "voice note라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "read receipt",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "읽음 표시",
+  "meaning_en": "A notice that a message was read.",
+  "examples": [
+   {
+    "en": "I turned off <b>read receipts</b>.",
+    "ko": "읽음 표시를 껐다."
+   }
+  ],
+  "note": "읽씹의 원인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ATM fee",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "ATM 수수료",
+  "meaning_en": "A charge for using a cash machine.",
+  "examples": [
+   {
+    "en": "Avoid <b>ATM fees</b> abroad.",
+    "ko": "해외에서 ATM 수수료를 피해."
+   }
+  ],
+  "note": "fee는 수수료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "annual fee",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "연회비",
+  "meaning_en": "A yearly charge.",
+  "examples": [
+   {
+    "en": "This card has no <b>annual fee</b>.",
+    "ko": "이 카드는 연회비가 없다."
+   }
+  ],
+  "note": "annual은 연간의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "balance transfer",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "잔액 이체",
+  "meaning_en": "Moving credit card debt to another card.",
+  "examples": [
+   {
+    "en": "I did a <b>balance transfer</b> to save on interest.",
+    "ko": "이자를 아끼려고 잔액을 옮겼다."
+   }
+  ],
+  "note": "balance는 잔액이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bank statement",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "은행 거래 내역서",
+  "meaning_en": "A record of your account activity.",
+  "examples": [
+   {
+    "en": "Check your <b>bank statement</b> every month.",
+    "ko": "매달 은행 내역서를 확인해."
+   }
+  ],
+  "note": "statement는 명세서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bounced check",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "부도 수표",
+  "meaning_en": "A check refused for lack of funds.",
+  "examples": [
+   {
+    "en": "He paid me with a <b>bounced check</b>.",
+    "ko": "그는 부도 수표로 내게 줬다."
+   }
+  ],
+  "note": "bounce는 튕겨 나오다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cash back",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "캐시백",
+  "meaning_en": "Money returned on purchases.",
+  "examples": [
+   {
+    "en": "This card gives 2% <b>cash back</b>.",
+    "ko": "이 카드는 2% 캐시백을 준다."
+   }
+  ],
+  "note": "cashback으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "credit limit",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "신용 한도",
+  "meaning_en": "The most you can charge on a card.",
+  "examples": [
+   {
+    "en": "I hit my <b>credit limit</b>.",
+    "ko": "신용 한도를 다 썼다."
+   }
+  ],
+  "note": "limit은 한도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crowdfunding",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "크라우드 펀딩",
+  "meaning_en": "Raising money from many people online.",
+  "examples": [
+   {
+    "en": "They raised $50,000 through <b>crowdfunding</b>.",
+    "ko": "크라우드 펀딩으로 5만 달러를 모았다."
+   }
+  ],
+  "note": "crowd는 군중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "direct deposit",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "급여 자동 입금",
+  "meaning_en": "Pay sent straight to your bank.",
+  "examples": [
+   {
+    "en": "Set up <b>direct deposit</b> with HR.",
+    "ko": "인사팀에 급여 자동 입금을 신청해."
+   }
+  ],
+  "note": "미국 직장 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "early bird discount",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "조기 할인",
+  "meaning_en": "A discount for booking early.",
+  "examples": [
+   {
+    "en": "Get the <b>early bird discount</b> before May.",
+    "ko": "5월 전에 조기 할인을 받아."
+   }
+  ],
+  "note": "early bird는 일찍 일어나는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emergency fund",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "비상금",
+  "meaning_en": "Money saved for emergencies.",
+  "examples": [
+   {
+    "en": "Keep three months' pay in an <b>emergency fund</b>.",
+    "ko": "석 달 치 월급을 비상금으로 둬."
+   }
+  ],
+  "note": "rainy day fund와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hidden fee",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "숨은 수수료",
+  "meaning_en": "A charge not clearly shown.",
+  "examples": [
+   {
+    "en": "Watch out for <b>hidden fees</b>.",
+    "ko": "숨은 수수료를 조심해."
+   }
+  ],
+  "note": "hidden은 숨겨진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "late fee",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "연체료",
+  "meaning_en": "A charge for paying late.",
+  "examples": [
+   {
+    "en": "I paid a <b>late fee</b> on my rent.",
+    "ko": "월세 연체료를 냈다."
+   }
+  ],
+  "note": "late는 늦은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "money order",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "우편환",
+  "meaning_en": "A prepaid payment certificate.",
+  "examples": [
+   {
+    "en": "You can pay by <b>money order</b>.",
+    "ko": "우편환으로 결제할 수 있다."
+   }
+  ],
+  "note": "수표 대신 쓰는 결제 수단이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overdraft fee",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "초과 인출 수수료",
+  "meaning_en": "A charge for spending more than your balance.",
+  "examples": [
+   {
+    "en": "I got hit with an <b>overdraft fee</b>.",
+    "ko": "초과 인출 수수료를 물었다."
+   }
+  ],
+  "note": "overdraft는 당좌 대월이에요."
+ }
+]

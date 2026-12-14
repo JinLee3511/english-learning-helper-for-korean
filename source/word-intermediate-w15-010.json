@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "body language",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "몸짓 언어",
+  "meaning_en": "Communication through gestures and posture.",
+  "examples": [
+   {
+    "en": "His <b>body language</b> said he was nervous.",
+    "ko": "그의 몸짓이 긴장했다고 말해 줬다."
+   }
+  ],
+  "note": "비언어적 소통이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "comfort zone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안전지대, 익숙한 영역",
+  "meaning_en": "A situation where you feel safe.",
+  "examples": [
+   {
+    "en": "Try to step out of your <b>comfort zone</b>.",
+    "ko": "익숙한 영역에서 벗어나 봐."
+   }
+  ],
+  "note": "step out of와 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "peer pressure",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "또래 압력",
+  "meaning_en": "Pressure to act like your friends.",
+  "examples": [
+   {
+    "en": "He started smoking because of <b>peer pressure</b>.",
+    "ko": "그는 친구들 압력 때문에 담배를 시작했다."
+   }
+  ],
+  "note": "peer는 또래예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guilty pleasure",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "남몰래 즐기는 것",
+  "meaning_en": "Something you enjoy but feel a bit embarrassed about.",
+  "examples": [
+   {
+    "en": "Reality TV is my <b>guilty pleasure</b>.",
+    "ko": "리얼리티 쇼는 내 몰래 즐기는 낙이다."
+   }
+  ],
+  "note": "부끄럽지만 좋은 것이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inside joke",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "그들만 아는 농담",
+  "meaning_en": "A joke only a small group understands.",
+  "examples": [
+   {
+    "en": "Sorry, it's an <b>inside joke</b>.",
+    "ko": "미안, 우리끼리만 아는 농담이야."
+   }
+  ],
+  "note": "in-joke라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "midlife crisis",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "중년의 위기",
+  "meaning_en": "Anxiety in middle age, often with sudden changes.",
+  "examples": [
+   {
+    "en": "He bought a sports car in his <b>midlife crisis</b>.",
+    "ko": "그는 중년의 위기에 스포츠카를 샀다."
+   }
+  ],
+  "note": "40~50대 방황을 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go-getter",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "적극적인 사람, 야심가",
+  "meaning_en": "An ambitious, energetic person.",
+  "examples": [
+   {
+    "en": "She's a real <b>go-getter</b>.",
+    "ko": "그녀는 진짜 추진력 있는 사람이다."
+   }
+  ],
+  "note": "go get it에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "busybody",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "오지랖 넓은 사람",
+  "meaning_en": "Someone who meddles in others' business.",
+  "examples": [
+   {
+    "en": "Our neighbor is a nosy <b>busybody</b>.",
+    "ko": "우리 이웃은 참견쟁이다."
+   }
+  ],
+  "note": "nosy와 자주 붙어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smooth talker",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "말발 좋은 사람",
+  "meaning_en": "Someone persuasive and charming.",
+  "examples": [
+   {
+    "en": "Don't trust him; he's a <b>smooth talker</b>.",
+    "ko": "그 사람 믿지 마, 말만 번지르르해."
+   }
+  ],
+  "note": "약간 부정적 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "party animal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "파티광",
+  "meaning_en": "Someone who loves parties.",
+  "examples": [
+   {
+    "en": "He was a <b>party animal</b> in college.",
+    "ko": "그는 대학 때 파티광이었다."
+   }
+  ],
+  "note": "animal은 강조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wallflower",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "(파티 등에서) 수줍어 끼지 못하는 사람",
+  "meaning_en": "A shy person at a social event.",
+  "examples": [
+   {
+    "en": "I was a <b>wallflower</b> at school dances.",
+    "ko": "나는 학교 댄스파티에서 벽에 붙어 있는 쪽이었다."
+   }
+  ],
+  "note": "벽에 핀 꽃처럼 가만히 있는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "early riser",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "일찍 일어나는 사람",
+  "meaning_en": "Someone who wakes up early.",
+  "examples": [
+   {
+    "en": "I'm not an <b>early riser</b>.",
+    "ko": "나는 일찍 일어나는 편이 아니다."
+   }
+  ],
+  "note": "rise는 일어나다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "light sleeper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잠귀 밝은 사람",
+  "meaning_en": "Someone who wakes easily.",
+  "examples": [
+   {
+    "en": "I'm a <b>light sleeper</b>, so be quiet.",
+    "ko": "나 잠귀가 밝으니까 조용히 해."
+   }
+  ],
+  "note": "heavy sleeper의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heavy sleeper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잠이 깊은 사람",
+  "meaning_en": "Someone hard to wake.",
+  "examples": [
+   {
+    "en": "He's a <b>heavy sleeper</b>; nothing wakes him.",
+    "ko": "그는 잠이 깊어서 뭘 해도 안 깬다."
+   }
+  ],
+  "note": "deep sleeper라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "picky eater",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "편식하는 사람",
+  "meaning_en": "Someone who eats only certain foods.",
+  "examples": [
+   {
+    "en": "My son is a <b>picky eater</b>.",
+    "ko": "아들은 편식이 심하다."
+   }
+  ],
+  "note": "picky는 까다로운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "health nut",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "건강 마니아",
+  "meaning_en": "Someone obsessed with healthy living.",
+  "examples": [
+   {
+    "en": "My sister is a total <b>health nut</b>.",
+    "ko": "언니는 완전 건강 마니아다."
+   }
+  ],
+  "note": "nut은 광이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gym rat",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "헬스광",
+  "meaning_en": "Someone who spends a lot of time at the gym.",
+  "examples": [
+   {
+    "en": "He turned into a <b>gym rat</b> this year.",
+    "ko": "그는 올해 헬스광이 됐다."
+   }
+  ],
+  "note": "rat은 자주 출몰하는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "control freak",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "모든 걸 통제하려는 사람",
+  "meaning_en": "Someone who needs to control everything.",
+  "examples": [
+   {
+    "en": "My boss is a <b>control freak</b>.",
+    "ko": "내 상사는 다 자기 맘대로 해야 하는 사람이다."
+   }
+  ],
+  "note": "freak은 광이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scaredy-cat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "겁쟁이",
+  "meaning_en": "A person easily frightened.",
+  "examples": [
+   {
+    "en": "Don't be a <b>scaredy-cat</b>!",
+    "ko": "겁쟁이처럼 굴지 마!"
+   }
+  ],
+  "note": "아이들이 놀릴 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tattletale",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "고자질쟁이",
+  "meaning_en": "Someone who tells on others.",
+  "examples": [
+   {
+    "en": "Nobody likes a <b>tattletale</b>.",
+    "ko": "고자질쟁이는 아무도 안 좋아해."
+   }
+  ],
+  "note": "tattle은 고자질하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "copycat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "따라쟁이, 모방범",
+  "meaning_en": "Someone who copies others.",
+  "examples": [
+   {
+    "en": "Stop being a <b>copycat</b>!",
+    "ko": "따라 하지 마!"
+   }
+  ],
+  "note": "copycat crime은 모방 범죄예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slacker",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "게으름뱅이",
+  "meaning_en": "Someone who avoids work.",
+  "examples": [
+   {
+    "en": "He's a <b>slacker</b> who never finishes anything.",
+    "ko": "그는 뭐든 끝내지 않는 게으름뱅이다."
+   }
+  ],
+  "note": "slack은 느슨한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sore loser",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지면 못 참는 사람",
+  "meaning_en": "Someone who gets angry when they lose.",
+  "examples": [
+   {
+    "en": "Don't be a <b>sore loser</b>.",
+    "ko": "졌다고 삐지지 마."
+   }
+  ],
+  "note": "good sport의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "worrywart",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "걱정이 많은 사람",
+  "meaning_en": "Someone who worries too much.",
+  "examples": [
+   {
+    "en": "Relax, you <b>worrywart</b>.",
+    "ko": "진정해, 걱정 대장아."
+   }
+  ],
+  "note": "wart는 사마귀예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overachiever",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "지나치게 열심인 사람",
+  "meaning_en": "Someone who does more than expected.",
+  "examples": [
+   {
+    "en": "She's an <b>overachiever</b> who sleeps four hours.",
+    "ko": "그녀는 네 시간 자는 노력파다."
+   }
+  ],
+  "note": "underachiever는 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "people pleaser",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "남의 비위를 맞추는 사람",
+  "meaning_en": "Someone who can't say no.",
+  "examples": [
+   {
+    "en": "As a <b>people pleaser</b>, I hate saying no.",
+    "ko": "남 비위 맞추는 성격이라 거절을 못 한다."
+   }
+  ],
+  "note": "please는 기쁘게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "free spirit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자유로운 영혼",
+  "meaning_en": "Someone who lives without conventions.",
+  "examples": [
+   {
+    "en": "She's a <b>free spirit</b> who travels alone.",
+    "ko": "그녀는 혼자 여행하는 자유로운 영혼이다."
+   }
+  ],
+  "note": "spirit은 영혼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lone wolf",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "혼자 행동하는 사람",
+  "meaning_en": "Someone who prefers to work alone.",
+  "examples": [
+   {
+    "en": "He's a <b>lone wolf</b> at work.",
+    "ko": "그는 직장에서 혼자 다니는 사람이다."
+   }
+  ],
+  "note": "lone은 홀로인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hopeless romantic",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "못 말리는 낭만주의자",
+  "meaning_en": "Someone who believes deeply in love.",
+  "examples": [
+   {
+    "en": "I'm a <b>hopeless romantic</b>; I cry at weddings.",
+    "ko": "난 못 말리는 낭만주의자라 결혼식에서 운다."
+   }
+  ],
+  "note": "hopeless는 구제 불능인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "late bloomer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대기만성형 사람",
+  "meaning_en": "Someone who succeeds later in life.",
+  "examples": [
+   {
+    "en": "He was a <b>late bloomer</b> in sports.",
+    "ko": "그는 운동에서 늦게 꽃핀 사람이다."
+   }
+  ],
+  "note": "bloom은 꽃이 피다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "life hack",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "생활 꿀팁",
+  "meaning_en": "A clever trick for daily life.",
+  "examples": [
+   {
+    "en": "Here's a <b>life hack</b> for peeling garlic.",
+    "ko": "마늘 까는 꿀팁이 있어."
+   }
+  ],
+  "note": "hack은 요령이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "comfort food",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "위안이 되는 음식",
+  "meaning_en": "Food that makes you feel better.",
+  "examples": [
+   {
+    "en": "Mom's soup is my <b>comfort food</b>.",
+    "ko": "엄마의 국이 나의 위로 음식이다."
+   }
+  ],
+  "note": "추억과 연결된 음식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sore spot",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "아픈 곳, 민감한 부분",
+  "meaning_en": "A topic that upsets someone.",
+  "examples": [
+   {
+    "en": "His weight is a <b>sore spot</b> for him.",
+    "ko": "체중은 그에게 민감한 문제다."
+   }
+  ],
+  "note": "건드리면 아픈 곳이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tipping point",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "티핑 포인트, 전환점",
+  "meaning_en": "The point where a small change causes a big effect.",
+  "examples": [
+   {
+    "en": "Climate change is near a <b>tipping point</b>.",
+    "ko": "기후 변화가 임계점에 가까워졌다."
+   }
+  ],
+  "note": "tip은 기울다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breaking point",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "한계점",
+  "meaning_en": "The point where you can't take any more.",
+  "examples": [
+   {
+    "en": "I've reached my <b>breaking point</b>.",
+    "ko": "난 한계에 다다랐다."
+   }
+  ],
+  "note": "break는 부서지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turning point",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전환점",
+  "meaning_en": "A moment when things change.",
+  "examples": [
+   {
+    "en": "That trip was a <b>turning point</b> in my life.",
+    "ko": "그 여행은 내 인생의 전환점이었다."
+   }
+  ],
+  "note": "turn은 바꾸다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "piggy bank",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "돼지 저금통",
+  "meaning_en": "A small container for saving coins.",
+  "examples": [
+   {
+    "en": "The kids broke open the <b>piggy bank</b>.",
+    "ko": "아이들이 돼지 저금통을 깼다."
+   }
+  ],
+  "note": "돼지 모양이 아니어도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "price hike",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가격 인상",
+  "meaning_en": "A sudden rise in price.",
+  "examples": [
+   {
+    "en": "Another gas <b>price hike</b> is coming.",
+    "ko": "또 기름값 인상이 온다."
+   }
+  ],
+  "note": "hike는 급등이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rainy day fund",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "비상 자금",
+  "meaning_en": "Money saved for hard times.",
+  "examples": [
+   {
+    "en": "We used our <b>rainy day fund</b> for the repairs.",
+    "ko": "비상 자금으로 수리비를 냈다."
+   }
+  ],
+  "note": "save for a rainy day에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "retirement fund",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "노후 자금",
+  "meaning_en": "Money saved for retirement.",
+  "examples": [
+   {
+    "en": "Start your <b>retirement fund</b> early.",
+    "ko": "노후 자금은 일찍 시작해."
+   }
+  ],
+  "note": "retire는 은퇴하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sales tax",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "판매세",
+  "meaning_en": "A tax added to purchases.",
+  "examples": [
+   {
+    "en": "The price doesn't include <b>sales tax</b>.",
+    "ko": "가격에 판매세는 포함되지 않았다."
+   }
+  ],
+  "note": "미국은 주마다 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "side income",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "부수입",
+  "meaning_en": "Extra money from a second job.",
+  "examples": [
+   {
+    "en": "Tutoring gives me some <b>side income</b>.",
+    "ko": "과외로 부수입을 번다."
+   }
+  ],
+  "note": "side hustle은 부업이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spending money",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "용돈, 쓸 돈",
+  "meaning_en": "Money for small personal purchases.",
+  "examples": [
+   {
+    "en": "Take some <b>spending money</b> for the trip.",
+    "ko": "여행 갈 때 쓸 돈 좀 챙겨."
+   }
+  ],
+  "note": "pocket money와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "student debt",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "학자금 빚",
+  "meaning_en": "Money owed for education.",
+  "examples": [
+   {
+    "en": "He's still paying off <b>student debt</b>.",
+    "ko": "그는 아직 학자금 빚을 갚는 중이다."
+   }
+  ],
+  "note": "student loan은 학자금 대출이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tip jar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "팁 통",
+  "meaning_en": "A jar for customers' tips.",
+  "examples": [
+   {
+    "en": "I put a dollar in the <b>tip jar</b>.",
+    "ko": "팁 통에 1달러를 넣었다."
+   }
+  ],
+  "note": "카페 계산대에서 봐요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "transaction fee",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "거래 수수료",
+  "meaning_en": "A charge for processing a payment.",
+  "examples": [
+   {
+    "en": "There's a small <b>transaction fee</b>.",
+    "ko": "소액의 거래 수수료가 있다."
+   }
+  ],
+  "note": "transaction은 거래예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wire transfer",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "전신 송금, 계좌 이체",
+  "meaning_en": "Sending money electronically between banks.",
+  "examples": [
+   {
+    "en": "I paid the deposit by <b>wire transfer</b>.",
+    "ko": "계약금을 계좌 이체로 냈다."
+   }
+  ],
+  "note": "wire는 전신이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clearance sale",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "재고 정리 세일",
+  "meaning_en": "A sale to get rid of old stock.",
+  "examples": [
+   {
+    "en": "I got this coat at a <b>clearance sale</b>.",
+    "ko": "이 코트는 재고 정리 세일 때 샀다."
+   }
+  ],
+  "note": "clear는 치우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coupon code",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "쿠폰 코드",
+  "meaning_en": "A code for an online discount.",
+  "examples": [
+   {
+    "en": "Enter the <b>coupon code</b> at checkout.",
+    "ko": "결제할 때 쿠폰 코드를 입력해."
+   }
+  ],
+  "note": "promo code라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flash sale",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "반짝 세일",
+  "meaning_en": "A very short sale.",
+  "examples": [
+   {
+    "en": "The <b>flash sale</b> ends at midnight.",
+    "ko": "반짝 세일은 자정에 끝난다."
+   }
+  ],
+  "note": "flash는 번쩍임이에요."
+ }
+]

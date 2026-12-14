@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "window seat",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "창가 좌석",
+  "meaning_en": "A seat next to a window.",
+  "examples": [
+   {
+    "en": "Can I get a <b>window seat</b>?",
+    "ko": "창가 자리로 받을 수 있을까요?"
+   }
+  ],
+  "note": "aisle seat는 통로 좌석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "checked bag",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "위탁 수하물",
+  "meaning_en": "Luggage stored in the plane's hold.",
+  "examples": [
+   {
+    "en": "One <b>checked bag</b> is free.",
+    "ko": "위탁 수하물 하나는 무료다."
+   }
+  ],
+  "note": "carry-on은 기내 수하물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "customs form",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "세관 신고서",
+  "meaning_en": "A form declaring goods you bring in.",
+  "examples": [
+   {
+    "en": "Fill out the <b>customs form</b> on the plane.",
+    "ko": "기내에서 세관 신고서를 작성해."
+   }
+  ],
+  "note": "customs는 세관이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "departure gate",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "탑승구",
+  "meaning_en": "The gate where you board.",
+  "examples": [
+   {
+    "en": "The <b>departure gate</b> changed to B12.",
+    "ko": "탑승구가 B12로 바뀌었다."
+   }
+  ],
+  "note": "gate만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "duty-free shop",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "면세점",
+  "meaning_en": "A shop selling goods without tax.",
+  "examples": [
+   {
+    "en": "I bought perfume at the <b>duty-free shop</b>.",
+    "ko": "면세점에서 향수를 샀다."
+   }
+  ],
+  "note": "duty는 관세예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frequent flyer",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "단골 항공 이용객",
+  "meaning_en": "Someone who flies often.",
+  "examples": [
+   {
+    "en": "Join the <b>frequent flyer</b> program.",
+    "ko": "마일리지 프로그램에 가입해."
+   }
+  ],
+  "note": "마일리지 적립과 연결돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "immigration line",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "입국 심사 줄",
+  "meaning_en": "The queue for passport checks.",
+  "examples": [
+   {
+    "en": "The <b>immigration line</b> took an hour.",
+    "ko": "입국 심사 줄이 한 시간 걸렸다."
+   }
+  ],
+  "note": "immigration은 출입국 관리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in-flight meal",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "기내식",
+  "meaning_en": "Food served on a plane.",
+  "examples": [
+   {
+    "en": "The <b>in-flight meal</b> was surprisingly good.",
+    "ko": "기내식이 의외로 맛있었다."
+   }
+  ],
+  "note": "in-flight는 기내의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jet bridge",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "탑승교",
+  "meaning_en": "The tunnel from gate to plane.",
+  "examples": [
+   {
+    "en": "We walked down the <b>jet bridge</b>.",
+    "ko": "탑승교를 걸어 내려갔다."
+   }
+  ],
+  "note": "boarding bridge라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lost and found",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "분실물 보관소",
+  "meaning_en": "A place for lost items.",
+  "examples": [
+   {
+    "en": "Check the <b>lost and found</b>.",
+    "ko": "분실물 센터를 확인해."
+   }
+  ],
+  "note": "잃어버린 것과 찾은 것이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overhead bin",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "머리 위 짐칸",
+  "meaning_en": "The storage above airplane seats.",
+  "examples": [
+   {
+    "en": "Put your bag in the <b>overhead bin</b>.",
+    "ko": "가방을 머리 위 짐칸에 넣으세요."
+   }
+  ],
+  "note": "overhead compartment라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seatbelt sign",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "안전벨트 표시등",
+  "meaning_en": "A light telling passengers to buckle up.",
+  "examples": [
+   {
+    "en": "The <b>seatbelt sign</b> is on.",
+    "ko": "안전벨트 표시등이 켜져 있다."
+   }
+  ],
+  "note": "기내 방송 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "security check",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "보안 검색",
+  "meaning_en": "Screening of passengers and bags.",
+  "examples": [
+   {
+    "en": "Remove your laptop at the <b>security check</b>.",
+    "ko": "보안 검색대에서 노트북을 꺼내."
+   }
+  ],
+  "note": "security line은 검색 줄이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shuttle bus",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "셔틀버스",
+  "meaning_en": "A bus going back and forth on a short route.",
+  "examples": [
+   {
+    "en": "Take the <b>shuttle bus</b> to the hotel.",
+    "ko": "호텔까지 셔틀버스를 타."
+   }
+  ],
+  "note": "shuttle은 왕복하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel insurance",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여행자 보험",
+  "meaning_en": "Insurance covering problems on a trip.",
+  "examples": [
+   {
+    "en": "Did you buy <b>travel insurance</b>?",
+    "ko": "여행자 보험 들었어?"
+   }
+  ],
+  "note": "insurance는 보험이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tray table",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "좌석 접이식 테이블",
+  "meaning_en": "The folding table on a plane seat.",
+  "examples": [
+   {
+    "en": "Please stow your <b>tray table</b>.",
+    "ko": "접이식 테이블을 접어 주세요."
+   }
+  ],
+  "note": "stow는 집어넣다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "backpacker",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "배낭여행자",
+  "meaning_en": "Someone traveling cheaply with a backpack.",
+  "examples": [
+   {
+    "en": "The hostel was full of <b>backpackers</b>.",
+    "ko": "호스텔은 배낭여행객으로 가득했다."
+   }
+  ],
+  "note": "backpacking은 배낭여행이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bed and breakfast",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "민박, B&B",
+  "meaning_en": "A small guesthouse serving breakfast.",
+  "examples": [
+   {
+    "en": "We stayed at a cozy <b>bed and breakfast</b>.",
+    "ko": "아늑한 B&B에 묵었다."
+   }
+  ],
+  "note": "B&B로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check-in desk",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "체크인 카운터",
+  "meaning_en": "Where you register at a hotel or airport.",
+  "examples": [
+   {
+    "en": "Go to the <b>check-in desk</b> first.",
+    "ko": "먼저 체크인 카운터로 가."
+   }
+  ],
+  "note": "front desk와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "day trip",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "당일치기 여행",
+  "meaning_en": "A trip there and back in one day.",
+  "examples": [
+   {
+    "en": "We took a <b>day trip</b> to the beach.",
+    "ko": "해변으로 당일치기 여행을 갔다."
+   }
+  ],
+  "note": "day-tripper는 당일 여행객이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guided tour",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "가이드 투어",
+  "meaning_en": "A tour led by a guide.",
+  "examples": [
+   {
+    "en": "Join a <b>guided tour</b> of the palace.",
+    "ko": "궁궐 가이드 투어에 참여해."
+   }
+  ],
+  "note": "self-guided는 혼자 둘러보는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "local guide",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "현지 가이드",
+  "meaning_en": "A guide from the area.",
+  "examples": [
+   {
+    "en": "Our <b>local guide</b> knew every street.",
+    "ko": "현지 가이드가 골목을 다 알았다."
+   }
+  ],
+  "note": "local은 현지의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "off season",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "비수기",
+  "meaning_en": "The less busy time of year.",
+  "examples": [
+   {
+    "en": "Hotels are cheaper in the <b>off season</b>.",
+    "ko": "비수기엔 호텔이 더 싸다."
+   }
+  ],
+  "note": "off-season으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "peak season",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "성수기",
+  "meaning_en": "The busiest time of year.",
+  "examples": [
+   {
+    "en": "Book early for <b>peak season</b>.",
+    "ko": "성수기엔 일찍 예약해."
+   }
+  ],
+  "note": "high season이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "room service",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "룸서비스",
+  "meaning_en": "Food delivered to your hotel room.",
+  "examples": [
+   {
+    "en": "Let's order <b>room service</b>.",
+    "ko": "룸서비스 시키자."
+   }
+  ],
+  "note": "호텔 서비스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tourist trap",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "바가지 관광지",
+  "meaning_en": "An overpriced place for tourists.",
+  "examples": [
+   {
+    "en": "That restaurant is a <b>tourist trap</b>.",
+    "ko": "그 식당은 관광객 바가지집이다."
+   }
+  ],
+  "note": "trap은 덫이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel agent",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여행사 직원",
+  "meaning_en": "Someone who books trips for you.",
+  "examples": [
+   {
+    "en": "Our <b>travel agent</b> found a great deal.",
+    "ko": "여행사 직원이 좋은 상품을 찾아 줬다."
+   }
+  ],
+  "note": "travel agency는 여행사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel itinerary",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여행 일정표",
+  "meaning_en": "A plan of your trip.",
+  "examples": [
+   {
+    "en": "I'll email you our <b>travel itinerary</b>.",
+    "ko": "여행 일정표를 메일로 보낼게."
+   }
+  ],
+  "note": "itinerary는 일정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "youth hostel",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "유스호스텔",
+  "meaning_en": "A cheap lodging for young travelers.",
+  "examples": [
+   {
+    "en": "We stayed at a <b>youth hostel</b> in Berlin.",
+    "ko": "베를린에서 유스호스텔에 묵었다."
+   }
+  ],
+  "note": "hostel로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "campsite",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "캠프장, 야영지",
+  "meaning_en": "A place for camping.",
+  "examples": [
+   {
+    "en": "We found a <b>campsite</b> by the lake.",
+    "ko": "호숫가 캠핑장을 찾았다."
+   }
+  ],
+  "note": "campground라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tour bus",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "관광버스",
+  "meaning_en": "A bus for sightseeing.",
+  "examples": [
+   {
+    "en": "The <b>tour bus</b> leaves at nine.",
+    "ko": "관광버스는 9시에 출발한다."
+   }
+  ],
+  "note": "hop-on hop-off bus는 순환 버스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ferry terminal",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여객선 터미널",
+  "meaning_en": "A station for boats carrying passengers.",
+  "examples": [
+   {
+    "en": "Meet me at the <b>ferry terminal</b>.",
+    "ko": "여객선 터미널에서 만나."
+   }
+  ],
+  "note": "ferry는 연락선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "car rental",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "렌터카",
+  "meaning_en": "Hiring a car for a short time.",
+  "examples": [
+   {
+    "en": "The <b>car rental</b> desk is downstairs.",
+    "ko": "렌터카 데스크는 아래층이다."
+   }
+  ],
+  "note": "rental car라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel adapter",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여행용 어댑터",
+  "meaning_en": "A plug converter for other countries.",
+  "examples": [
+   {
+    "en": "Don't forget a <b>travel adapter</b>.",
+    "ko": "여행용 어댑터 잊지 마."
+   }
+  ],
+  "note": "나라마다 콘센트가 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "souvenir shop",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "기념품 가게",
+  "meaning_en": "A shop selling gifts for tourists.",
+  "examples": [
+   {
+    "en": "We stopped at a <b>souvenir shop</b>.",
+    "ko": "기념품 가게에 들렀다."
+   }
+  ],
+  "note": "souvenir는 기념품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "packing list",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "짐 목록",
+  "meaning_en": "A list of things to pack.",
+  "examples": [
+   {
+    "en": "Check your <b>packing list</b> twice.",
+    "ko": "짐 목록을 두 번 확인해."
+   }
+  ],
+  "note": "pack은 짐을 싸다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel pillow",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "목베개",
+  "meaning_en": "A pillow for sleeping while traveling.",
+  "examples": [
+   {
+    "en": "A <b>travel pillow</b> saved my neck.",
+    "ko": "목베개 덕분에 목이 살았다."
+   }
+  ],
+  "note": "neck pillow라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "homestay",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "홈스테이",
+  "meaning_en": "Staying with a local family.",
+  "examples": [
+   {
+    "en": "I did a <b>homestay</b> in Canada.",
+    "ko": "캐나다에서 홈스테이를 했다."
+   }
+  ],
+  "note": "어학연수 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glamping",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "글램핑",
+  "meaning_en": "Luxury camping.",
+  "examples": [
+   {
+    "en": "We went <b>glamping</b> for our anniversary.",
+    "ko": "기념일에 글램핑을 갔다."
+   }
+  ],
+  "note": "glamorous + camping이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "luggage tag",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "수하물 꼬리표",
+  "meaning_en": "A label attached to a bag.",
+  "examples": [
+   {
+    "en": "Write your name on the <b>luggage tag</b>.",
+    "ko": "수하물 꼬리표에 이름을 써."
+   }
+  ],
+  "note": "bag tag라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "standby list",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "대기자 명단 (항공)",
+  "meaning_en": "A list of passengers waiting for a seat.",
+  "examples": [
+   {
+    "en": "I'm on the <b>standby list</b> for the next flight.",
+    "ko": "다음 비행기 대기자 명단에 올라 있다."
+   }
+  ],
+  "note": "on standby는 대기 중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seat upgrade",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "좌석 승급",
+  "meaning_en": "Moving to a better class of seat.",
+  "examples": [
+   {
+    "en": "I got a free <b>seat upgrade</b>.",
+    "ko": "무료 좌석 업그레이드를 받았다."
+   }
+  ],
+  "note": "upgrade는 등급을 올리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buy one get one",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "원 플러스 원",
+  "meaning_en": "A deal: buy one item, get another free.",
+  "examples": [
+   {
+    "en": "Shampoo is <b>buy one get one</b> this week.",
+    "ko": "이번 주 샴푸가 원 플러스 원이다."
+   }
+  ],
+  "note": "BOGO로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "membership fee",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "회비",
+  "meaning_en": "A charge to join a club or store.",
+  "examples": [
+   {
+    "en": "The gym's <b>membership fee</b> went up.",
+    "ko": "헬스장 회비가 올랐다."
+   }
+  ],
+  "note": "member는 회원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "price match",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "최저가 보상",
+  "meaning_en": "Matching a lower price elsewhere.",
+  "examples": [
+   {
+    "en": "Do you offer a <b>price match</b>?",
+    "ko": "최저가 보상해 주나요?"
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "restocking fee",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "반품 재입고 수수료",
+  "meaning_en": "A charge for returning an item.",
+  "examples": [
+   {
+    "en": "They charged a 15% <b>restocking fee</b>.",
+    "ko": "반품 수수료 15%를 물렸다."
+   }
+  ],
+  "note": "restock은 재입고하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shopping spree",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "쇼핑 광풍, 마구 사들이기",
+  "meaning_en": "A burst of buying lots of things.",
+  "examples": [
+   {
+    "en": "She went on a <b>shopping spree</b> after payday.",
+    "ko": "그녀는 월급날 쇼핑을 몰아서 했다."
+   }
+  ],
+  "note": "spree는 흥청망청이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "store credit",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "매장 적립금",
+  "meaning_en": "Credit to use in a store instead of a refund.",
+  "examples": [
+   {
+    "en": "They gave me <b>store credit</b> instead of cash.",
+    "ko": "현금 대신 매장 적립금을 줬다."
+   }
+  ],
+  "note": "환불 대신 받는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "checkout line",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "계산대 줄",
+  "meaning_en": "The queue to pay in a store.",
+  "examples": [
+   {
+    "en": "The <b>checkout line</b> was really long.",
+    "ko": "계산대 줄이 정말 길었다."
+   }
+  ],
+  "note": "영국은 queue라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wishlist",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "위시리스트",
+  "meaning_en": "A list of things you want.",
+  "examples": [
+   {
+    "en": "Add it to my <b>wishlist</b>.",
+    "ko": "내 위시리스트에 추가해 줘."
+   }
+  ],
+  "note": "wish list로 띄어 쓰기도 해요."
+ }
+]

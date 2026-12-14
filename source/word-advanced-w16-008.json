@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "urban sprawl",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "도시 난개발, 도시 확산",
+  "meaning_en": "Uncontrolled spread of a city into the countryside.",
+  "examples": [
+   {
+    "en": "<b>Urban sprawl</b> swallowed the farmland.",
+    "ko": "도시 확산이 농지를 삼켰다."
+   }
+  ],
+  "note": "sprawl은 제멋대로 뻗다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "suburbanization",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "교외화",
+  "meaning_en": "Population moving from cities to suburbs.",
+  "examples": [
+   {
+    "en": "Cars drove <b>suburbanization</b>.",
+    "ko": "자동차가 교외화를 이끌었다."
+   }
+  ],
+  "note": "suburb는 교외예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "zoning law",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "용도 지역 규제법",
+  "meaning_en": "Rules controlling how land can be used.",
+  "examples": [
+   {
+    "en": "<b>Zoning laws</b> ban shops here.",
+    "ko": "용도 지역 규제로 여기엔 상점이 금지된다."
+   }
+  ],
+  "note": "zone은 구역이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "affordable housing",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "서민 주택",
+  "meaning_en": "Homes low-income people can pay for.",
+  "examples": [
+   {
+    "en": "The city needs more <b>affordable housing</b>.",
+    "ko": "그 도시엔 서민 주택이 더 필요하다."
+   }
+  ],
+  "note": "afford는 감당하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public transit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대중교통",
+  "meaning_en": "Buses and trains for everyone.",
+  "examples": [
+   {
+    "en": "I commute by <b>public transit</b>.",
+    "ko": "나는 대중교통으로 출퇴근한다."
+   }
+  ],
+  "note": "영국은 public transport예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "commuter belt",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "통근권, 위성 도시 지역",
+  "meaning_en": "Towns near a city where commuters live.",
+  "examples": [
+   {
+    "en": "They bought a house in the <b>commuter belt</b>.",
+    "ko": "그들은 통근권 지역에 집을 샀다."
+   }
+  ],
+  "note": "belt는 지대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "megacity",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "거대 도시",
+  "meaning_en": "A city of over ten million people.",
+  "examples": [
+   {
+    "en": "Seoul is a <b>megacity</b>.",
+    "ko": "서울은 거대 도시다."
+   }
+  ],
+  "note": "mega는 거대한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shantytown",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "판자촌",
+  "meaning_en": "An area of crude makeshift homes.",
+  "examples": [
+   {
+    "en": "Thousands live in the <b>shantytown</b>.",
+    "ko": "수천 명이 판자촌에 산다."
+   }
+  ],
+  "note": "shanty는 판잣집이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inner city",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "도심 빈민 지역",
+  "meaning_en": "The poor central area of a city.",
+  "examples": [
+   {
+    "en": "<b>Inner city</b> schools need funding.",
+    "ko": "도심 빈곤 지역 학교엔 예산이 필요하다."
+   }
+  ],
+  "note": "미국에서 주로 이런 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "life expectancy",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "기대 수명",
+  "meaning_en": "The average expected lifespan.",
+  "examples": [
+   {
+    "en": "<b>Life expectancy</b> has risen.",
+    "ko": "기대 수명이 늘었다."
+   }
+  ],
+  "note": "expectancy는 기대치예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social mobility",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사회적 이동성",
+  "meaning_en": "The ability to move between classes.",
+  "examples": [
+   {
+    "en": "Education improves <b>social mobility</b>.",
+    "ko": "교육은 계층 이동성을 높인다."
+   }
+  ],
+  "note": "mobility는 이동성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "income inequality",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "소득 불평등",
+  "meaning_en": "Uneven distribution of income.",
+  "examples": [
+   {
+    "en": "<b>Income inequality</b> is growing.",
+    "ko": "소득 불평등이 심해지고 있다."
+   }
+  ],
+  "note": "inequality는 불평등이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wealth gap",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "빈부 격차",
+  "meaning_en": "The difference between rich and poor.",
+  "examples": [
+   {
+    "en": "The <b>wealth gap</b> widened during the crisis.",
+    "ko": "위기 중에 빈부 격차가 커졌다."
+   }
+  ],
+  "note": "gap은 격차예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "safety net",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "안전망",
+  "meaning_en": "Support protecting people from hardship.",
+  "examples": [
+   {
+    "en": "Unemployment pay is a <b>safety net</b>.",
+    "ko": "실업 급여는 안전망이다."
+   }
+  ],
+  "note": "서커스 그물에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "universal basic income",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "기본 소득",
+  "meaning_en": "Regular money given to all citizens.",
+  "examples": [
+   {
+    "en": "The city tested <b>universal basic income</b>.",
+    "ko": "그 도시는 기본 소득을 시범 도입했다."
+   }
+  ],
+  "note": "UBI로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "collective bargaining",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "단체 교섭",
+  "meaning_en": "Negotiation between unions and employers.",
+  "examples": [
+   {
+    "en": "Workers won through <b>collective bargaining</b>.",
+    "ko": "노동자들은 단체 교섭으로 성과를 얻었다."
+   }
+  ],
+  "note": "bargain은 협상하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gig economy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "긱 이코노미",
+  "meaning_en": "Work made of short freelance jobs.",
+  "examples": [
+   {
+    "en": "Delivery riders are part of the <b>gig economy</b>.",
+    "ko": "배달 기사는 긱 이코노미의 일부다."
+   }
+  ],
+  "note": "gig은 단기 일이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brain drain",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "두뇌 유출",
+  "meaning_en": "Skilled people leaving a country.",
+  "examples": [
+   {
+    "en": "The country suffers from <b>brain drain</b>.",
+    "ko": "그 나라는 두뇌 유출을 겪고 있다."
+   }
+  ],
+  "note": "drain은 배수구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diaspora",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "디아스포라, 해외 이주 공동체",
+  "meaning_en": "People living away from their homeland.",
+  "examples": [
+   {
+    "en": "The Korean <b>diaspora</b> is worldwide.",
+    "ko": "한인 디아스포라는 전 세계에 있다."
+   }
+  ],
+  "note": "그리스어로 흩어짐이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "assimilation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "동화",
+  "meaning_en": "Becoming part of a new culture.",
+  "examples": [
+   {
+    "en": "<b>Assimilation</b> can be hard for immigrants.",
+    "ko": "이민자에게 동화는 어려울 수 있다."
+   }
+  ],
+  "note": "assimilate는 동화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "multiculturalism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "다문화주의",
+  "meaning_en": "Respecting many cultures in one society.",
+  "examples": [
+   {
+    "en": "Canada promotes <b>multiculturalism</b>.",
+    "ko": "캐나다는 다문화주의를 장려한다."
+   }
+  ],
+  "note": "multi는 여러예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "globalization",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "세계화",
+  "meaning_en": "Growing worldwide connections.",
+  "examples": [
+   {
+    "en": "<b>Globalization</b> changed manufacturing.",
+    "ko": "세계화가 제조업을 바꿨다."
+   }
+  ],
+  "note": "global은 세계적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "consumerism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소비 지상주의",
+  "meaning_en": "Focus on buying things.",
+  "examples": [
+   {
+    "en": "Holidays encourage <b>consumerism</b>.",
+    "ko": "명절은 소비주의를 부추긴다."
+   }
+  ],
+  "note": "consumer는 소비자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "materialism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "물질주의",
+  "meaning_en": "Valuing possessions too much.",
+  "examples": [
+   {
+    "en": "He rejected <b>materialism</b> and moved to the woods.",
+    "ko": "그는 물질주의를 거부하고 숲으로 갔다."
+   }
+  ],
+  "note": "철학의 유물론도 같은 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "meritocracy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "능력주의",
+  "meaning_en": "A system rewarding ability.",
+  "examples": [
+   {
+    "en": "Is our school a true <b>meritocracy</b>?",
+    "ko": "우리 학교가 진짜 능력주의일까?"
+   }
+  ],
+  "note": "merit은 장점, 공로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cronyism",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "정실주의, 연줄 인사",
+  "meaning_en": "Giving jobs to friends.",
+  "examples": [
+   {
+    "en": "The hiring smelled of <b>cronyism</b>.",
+    "ko": "그 채용은 연줄 냄새가 났다."
+   }
+  ],
+  "note": "crony는 친구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "patriarchy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가부장제",
+  "meaning_en": "A system where men hold power.",
+  "examples": [
+   {
+    "en": "The novel criticizes <b>patriarchy</b>.",
+    "ko": "그 소설은 가부장제를 비판한다."
+   }
+  ],
+  "note": "patri는 아버지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "feminism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "페미니즘",
+  "meaning_en": "Advocacy for women's rights.",
+  "examples": [
+   {
+    "en": "She wrote about <b>feminism</b> in the 1970s.",
+    "ko": "그녀는 1970년대에 페미니즘에 관해 글을 썼다."
+   }
+  ],
+  "note": "feminist는 페미니스트예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ageism",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "연령 차별",
+  "meaning_en": "Discrimination based on age.",
+  "examples": [
+   {
+    "en": "Older workers face <b>ageism</b>.",
+    "ko": "나이 많은 노동자들은 연령 차별에 직면한다."
+   }
+  ],
+  "note": "age + -ism이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "marginalized",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "소외된",
+  "meaning_en": "Treated as unimportant.",
+  "examples": [
+   {
+    "en": "The program helps <b>marginalized</b> communities.",
+    "ko": "그 프로그램은 소외된 지역 사회를 돕는다."
+   }
+  ],
+  "note": "margin은 가장자리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "underprivileged",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "혜택받지 못한",
+  "meaning_en": "Lacking basic advantages.",
+  "examples": [
+   {
+    "en": "The charity supports <b>underprivileged</b> kids.",
+    "ko": "그 자선단체는 소외 계층 아이들을 돕는다."
+   }
+  ],
+  "note": "privilege는 특권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "civic duty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시민의 의무",
+  "meaning_en": "A responsibility of citizens.",
+  "examples": [
+   {
+    "en": "Voting is a <b>civic duty</b>.",
+    "ko": "투표는 시민의 의무다."
+   }
+  ],
+  "note": "civic은 시민의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public servant",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "공무원",
+  "meaning_en": "A government employee.",
+  "examples": [
+   {
+    "en": "He's been a <b>public servant</b> for 30 years.",
+    "ko": "그는 30년간 공무원으로 일했다."
+   }
+  ],
+  "note": "civil servant라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "net zero",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄소 중립",
+  "meaning_en": "Balancing emissions with removal.",
+  "examples": [
+   {
+    "en": "The company aims for <b>net zero</b> by 2040.",
+    "ko": "그 회사는 2040년 탄소 중립을 목표로 한다."
+   }
+  ],
+  "note": "net은 순, 최종의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "habitat loss",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "서식지 파괴",
+  "meaning_en": "The destruction of where species live.",
+  "examples": [
+   {
+    "en": "<b>Habitat loss</b> threatens tigers.",
+    "ko": "서식지 파괴가 호랑이를 위협한다."
+   }
+  ],
+  "note": "habitat은 서식지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rewilding",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자연 복원",
+  "meaning_en": "Restoring land to a natural state.",
+  "examples": [
+   {
+    "en": "<b>Rewilding</b> brought beavers back.",
+    "ko": "자연 복원으로 비버가 돌아왔다."
+   }
+  ],
+  "note": "wild는 야생의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "upcycling",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "업사이클링",
+  "meaning_en": "Turning waste into better products.",
+  "examples": [
+   {
+    "en": "She sells <b>upcycling</b> furniture.",
+    "ko": "그녀는 업사이클링 가구를 판다."
+   }
+  ],
+  "note": "recycling보다 가치를 높여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "zero waste",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "제로 웨이스트",
+  "meaning_en": "Producing no trash.",
+  "examples": [
+   {
+    "en": "They live a <b>zero waste</b> lifestyle.",
+    "ko": "그들은 쓰레기 없는 생활을 한다."
+   }
+  ],
+  "note": "생활 운동 이름이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "circular economy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "순환 경제",
+  "meaning_en": "An economy that reuses materials.",
+  "examples": [
+   {
+    "en": "A <b>circular economy</b> reduces waste.",
+    "ko": "순환 경제는 쓰레기를 줄인다."
+   }
+  ],
+  "note": "circular는 순환하는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "greenwashing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "그린워싱, 위장 환경주의",
+  "meaning_en": "Misleading claims about being eco-friendly.",
+  "examples": [
+   {
+    "en": "Critics accused the brand of <b>greenwashing</b>.",
+    "ko": "비평가들은 그 브랜드의 위장 환경주의를 비판했다."
+   }
+  ],
+  "note": "whitewashing에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ecotourism",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "생태 관광",
+  "meaning_en": "Tourism that protects nature.",
+  "examples": [
+   {
+    "en": "<b>Ecotourism</b> supports local communities.",
+    "ko": "생태 관광은 지역 사회를 돕는다."
+   }
+  ],
+  "note": "eco는 생태예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carbon offset",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄소 상쇄",
+  "meaning_en": "Reducing emissions elsewhere to balance your own.",
+  "examples": [
+   {
+    "en": "I bought a <b>carbon offset</b> for my flight.",
+    "ko": "비행기 탄소 상쇄권을 샀다."
+   }
+  ],
+  "note": "offset은 상쇄하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emissions trading",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "배출권 거래",
+  "meaning_en": "Buying and selling permits to pollute.",
+  "examples": [
+   {
+    "en": "<b>Emissions trading</b> puts a price on carbon.",
+    "ko": "배출권 거래는 탄소에 가격을 매긴다."
+   }
+  ],
+  "note": "cap and trade라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "climate refugee",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기후 난민",
+  "meaning_en": "Someone forced to move by climate change.",
+  "examples": [
+   {
+    "en": "Rising seas create <b>climate refugees</b>.",
+    "ko": "해수면 상승이 기후 난민을 만든다."
+   }
+  ],
+  "note": "refugee는 난민이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heat island",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "열섬",
+  "meaning_en": "A city area hotter than its surroundings.",
+  "examples": [
+   {
+    "en": "Concrete creates a <b>heat island</b>.",
+    "ko": "콘크리트가 열섬을 만든다."
+   }
+  ],
+  "note": "urban heat island가 정식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flash flood",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "돌발 홍수",
+  "meaning_en": "A sudden, fast flood.",
+  "examples": [
+   {
+    "en": "A <b>flash flood</b> swept away cars.",
+    "ko": "돌발 홍수가 차들을 휩쓸었다."
+   }
+  ],
+  "note": "flash는 순간이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "drought-stricken",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "가뭄 피해를 입은",
+  "meaning_en": "Badly affected by drought.",
+  "examples": [
+   {
+    "en": "Farmers in <b>drought-stricken</b> areas need aid.",
+    "ko": "가뭄 피해 지역 농민들은 지원이 필요하다."
+   }
+  ],
+  "note": "-stricken은 타격을 입은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wildfire season",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "산불 시즌",
+  "meaning_en": "The time of year with many wildfires.",
+  "examples": [
+   {
+    "en": "<b>Wildfire season</b> is getting longer.",
+    "ko": "산불 시즌이 길어지고 있다."
+   }
+  ],
+  "note": "wildfire는 산불이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "census data",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인구 조사 자료",
+  "meaning_en": "Information from an official population count.",
+  "examples": [
+   {
+    "en": "<b>Census data</b> shows the town is shrinking.",
+    "ko": "인구 조사 자료는 그 마을이 줄고 있음을 보여 준다."
+   }
+  ],
+  "note": "census는 인구 조사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "volunteerism",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자원봉사 정신",
+  "meaning_en": "The practice of volunteering.",
+  "examples": [
+   {
+    "en": "The town is known for its <b>volunteerism</b>.",
+    "ko": "그 마을은 자원봉사 정신으로 유명하다."
+   }
+  ],
+  "note": "volunteer는 자원봉사자예요."
+ }
+]

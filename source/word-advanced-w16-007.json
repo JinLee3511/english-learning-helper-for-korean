@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "beleaguered",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "곤경에 처한, 시달리는",
+  "meaning_en": "Under constant pressure or attack.",
+  "examples": [
+   {
+    "en": "The <b>beleaguered</b> CEO faced more questions.",
+    "ko": "궁지에 몰린 CEO가 또 질문 공세를 받았다."
+   }
+  ],
+  "note": "leaguer는 포위예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "besotted",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "홀딱 반한",
+  "meaning_en": "Strongly infatuated.",
+  "examples": [
+   {
+    "en": "He's completely <b>besotted</b> with her.",
+    "ko": "그는 그녀에게 완전히 반했다."
+   }
+  ],
+  "note": "besotted with로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "churlish",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무례한, 야박한",
+  "meaning_en": "Rude and mean-spirited.",
+  "examples": [
+   {
+    "en": "It would be <b>churlish</b> to refuse the gift.",
+    "ko": "그 선물을 거절하는 건 야박할 것이다."
+   }
+  ],
+  "note": "churl은 시골뜨기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "embittered",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "원한을 품은, 쓰라린",
+  "meaning_en": "Made bitter by bad experiences.",
+  "examples": [
+   {
+    "en": "He became <b>embittered</b> after losing his job.",
+    "ko": "그는 실직 후 마음이 비뚤어졌다."
+   }
+  ],
+  "note": "bitter는 쓴이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "feckless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무능하고 무책임한",
+  "meaning_en": "Lacking strength or responsibility.",
+  "examples": [
+   {
+    "en": "Her <b>feckless</b> brother never pays rent.",
+    "ko": "무책임한 그녀의 오빠는 집세를 내지 않는다."
+   }
+  ],
+  "note": "feck은 효과예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gauche",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "서투른, 눈치 없는",
+  "meaning_en": "Socially awkward.",
+  "examples": [
+   {
+    "en": "Asking his salary was a bit <b>gauche</b>.",
+    "ko": "그의 연봉을 묻는 건 좀 눈치 없었다."
+   }
+  ],
+  "note": "프랑스어로 왼쪽이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "harried",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "시달린, 쫓기는",
+  "meaning_en": "Stressed from many demands.",
+  "examples": [
+   {
+    "en": "A <b>harried</b> waiter took our order.",
+    "ko": "바쁘게 쫓기는 웨이터가 주문을 받았다."
+   }
+  ],
+  "note": "harry는 괴롭히다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lugubrious",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "침울한",
+  "meaning_en": "Looking or sounding sad and gloomy.",
+  "examples": [
+   {
+    "en": "He spoke in a <b>lugubrious</b> tone.",
+    "ko": "그는 침울한 어조로 말했다."
+   }
+  ],
+  "note": "과장되게 슬픈 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "maudlin",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "감상적으로 우는",
+  "meaning_en": "Self-pityingly sentimental, often when drunk.",
+  "examples": [
+   {
+    "en": "After two drinks he gets <b>maudlin</b>.",
+    "ko": "그는 두 잔만 마시면 감상에 젖어 운다."
+   }
+  ],
+  "note": "막달라 마리아에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "melancholic",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "우울한, 애수에 잠긴",
+  "meaning_en": "Feeling deep, thoughtful sadness.",
+  "examples": [
+   {
+    "en": "The song has a <b>melancholic</b> melody.",
+    "ko": "그 노래는 애잔한 멜로디를 가졌다."
+   }
+  ],
+  "note": "melancholy는 우울이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "misanthropic",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "사람을 싫어하는",
+  "meaning_en": "Disliking people in general.",
+  "examples": [
+   {
+    "en": "The old man was famously <b>misanthropic</b>.",
+    "ko": "그 노인은 사람을 싫어하기로 유명했다."
+   }
+  ],
+  "note": "misanthrope는 인간 혐오자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peevish",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "짜증 잘 내는",
+  "meaning_en": "Easily irritated.",
+  "examples": [
+   {
+    "en": "He gets <b>peevish</b> when he's hungry.",
+    "ko": "그는 배고프면 짜증을 잘 낸다."
+   }
+  ],
+  "note": "pet peeve의 peeve와 관련돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perturbed",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "동요한, 불안한",
+  "meaning_en": "Anxious or unsettled.",
+  "examples": [
+   {
+    "en": "She seemed <b>perturbed</b> by the news.",
+    "ko": "그녀는 그 소식에 동요한 것 같았다."
+   }
+  ],
+  "note": "unperturbed는 침착한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "priggish",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "도덕군자인 척하는",
+  "meaning_en": "Self-righteously proper.",
+  "examples": [
+   {
+    "en": "His <b>priggish</b> comments annoyed everyone.",
+    "ko": "그의 고고한 척하는 말이 모두를 짜증 나게 했다."
+   }
+  ],
+  "note": "prig은 깐깐한 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rakish",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "멋 부린, 방탕한 듯한",
+  "meaning_en": "Dashing and slightly disreputable.",
+  "examples": [
+   {
+    "en": "He wore his hat at a <b>rakish</b> angle.",
+    "ko": "그는 모자를 멋스럽게 비스듬히 썼다."
+   }
+  ],
+  "note": "rake는 난봉꾼이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "resplendent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "눈부시게 화려한",
+  "meaning_en": "Splendid and dazzling.",
+  "examples": [
+   {
+    "en": "She looked <b>resplendent</b> in gold.",
+    "ko": "그녀는 금빛 옷을 입고 눈부시게 빛났다."
+   }
+  ],
+  "note": "splendid의 강조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sassy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "건방진, 당찬",
+  "meaning_en": "Bold and cheeky.",
+  "examples": [
+   {
+    "en": "The kid gave a <b>sassy</b> reply.",
+    "ko": "아이가 당돌하게 대답했다."
+   }
+  ],
+  "note": "sass는 말대꾸예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "smarmy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "느끼하게 아부하는",
+  "meaning_en": "Insincerely flattering.",
+  "examples": [
+   {
+    "en": "The <b>smarmy</b> salesman wouldn't stop smiling.",
+    "ko": "느끼한 판매원이 계속 웃었다."
+   }
+  ],
+  "note": "비호감 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "snide",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "비꼬는, 빈정대는",
+  "meaning_en": "Mocking in an indirect, nasty way.",
+  "examples": [
+   {
+    "en": "She made a <b>snide</b> remark about my shoes.",
+    "ko": "그녀가 내 신발에 대해 비꼬는 말을 했다."
+   }
+  ],
+  "note": "snide remark가 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sprightly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "정정한, 활기찬",
+  "meaning_en": "Lively, especially for an older person.",
+  "examples": [
+   {
+    "en": "Grandpa is still <b>sprightly</b> at ninety.",
+    "ko": "할아버지는 아흔에도 정정하시다."
+   }
+  ],
+  "note": "sprite는 요정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "staid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "고리타분한, 점잖은",
+  "meaning_en": "Respectable but dull.",
+  "examples": [
+   {
+    "en": "The <b>staid</b> old club needed new ideas.",
+    "ko": "고리타분한 그 클럽엔 새 아이디어가 필요했다."
+   }
+  ],
+  "note": "stay의 옛 과거분사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stoical",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "금욕적인, 묵묵히 참는",
+  "meaning_en": "Enduring pain without complaint.",
+  "examples": [
+   {
+    "en": "She was <b>stoical</b> about her illness.",
+    "ko": "그녀는 병을 묵묵히 견뎠다."
+   }
+  ],
+  "note": "stoic과 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stolid",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "무덤덤한",
+  "meaning_en": "Calm and showing little emotion.",
+  "examples": [
+   {
+    "en": "His <b>stolid</b> face gave nothing away.",
+    "ko": "그의 무덤덤한 얼굴에선 아무것도 읽을 수 없었다."
+   }
+  ],
+  "note": "solid와 혼동하지 마세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "supercilious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "거만한, 남을 깔보는",
+  "meaning_en": "Behaving as if superior.",
+  "examples": [
+   {
+    "en": "The <b>supercilious</b> waiter sneered at us.",
+    "ko": "거만한 웨이터가 우리를 비웃었다."
+   }
+  ],
+  "note": "눈썹을 치켜드는 모습에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tetchy",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "성마른",
+  "meaning_en": "Bad-tempered and irritable.",
+  "examples": [
+   {
+    "en": "He's a bit <b>tetchy</b> before coffee.",
+    "ko": "그는 커피 마시기 전엔 좀 예민하다."
+   }
+  ],
+  "note": "영국식 구어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unruffled",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "침착한",
+  "meaning_en": "Calm and composed.",
+  "examples": [
+   {
+    "en": "She stayed <b>unruffled</b> under pressure.",
+    "ko": "그녀는 압박 속에서도 침착했다."
+   }
+  ],
+  "note": "ruffle은 헝클다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mezzanine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "중이층",
+  "meaning_en": "A floor between two main floors.",
+  "examples": [
+   {
+    "en": "The café is on the <b>mezzanine</b>.",
+    "ko": "카페는 중이층에 있다."
+   }
+  ],
+  "note": "극장의 2층 앞좌석도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "minimalism",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미니멀리즘",
+  "meaning_en": "A style using few, simple elements.",
+  "examples": [
+   {
+    "en": "Her apartment reflects <b>minimalism</b>.",
+    "ko": "그녀의 아파트는 미니멀리즘을 보여 준다."
+   }
+  ],
+  "note": "minimal은 최소한의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mosaic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모자이크",
+  "meaning_en": "A picture made of small pieces.",
+  "examples": [
+   {
+    "en": "The floor is a Roman <b>mosaic</b>.",
+    "ko": "바닥은 로마 시대 모자이크다."
+   }
+  ],
+  "note": "비유로 다양한 조합이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ovation",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "기립 박수, 열렬한 갈채",
+  "meaning_en": "Enthusiastic applause.",
+  "examples": [
+   {
+    "en": "The cast got a standing <b>ovation</b>.",
+    "ko": "출연진은 기립 박수를 받았다."
+   }
+  ],
+  "note": "standing ovation이 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "palette",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "팔레트, 색조",
+  "meaning_en": "The range of colors used.",
+  "examples": [
+   {
+    "en": "The film uses a cool blue <b>palette</b>.",
+    "ko": "그 영화는 차가운 푸른 색조를 쓴다."
+   }
+  ],
+  "note": "맛의 범위에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pastiche",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "혼성 모방 작품",
+  "meaning_en": "A work imitating other styles.",
+  "examples": [
+   {
+    "en": "The movie is a <b>pastiche</b> of old westerns.",
+    "ko": "그 영화는 옛 서부극의 혼성 모방이다."
+   }
+  ],
+  "note": "parody보다 존중하는 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "patina",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "녹청, 세월의 흔적",
+  "meaning_en": "A surface sheen from age.",
+  "examples": [
+   {
+    "en": "The bronze statue has a green <b>patina</b>.",
+    "ko": "청동상에 푸른 녹이 슬어 있다."
+   }
+  ],
+  "note": "비유로 품격 있는 분위기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pedestal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "받침대",
+  "meaning_en": "A base for a statue.",
+  "examples": [
+   {
+    "en": "Don't put him on a <b>pedestal</b>.",
+    "ko": "그를 너무 우상화하지 마."
+   }
+  ],
+  "note": "put on a pedestal은 떠받들다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "provenance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "출처, 내력",
+  "meaning_en": "The origin and history of an object.",
+  "examples": [
+   {
+    "en": "Experts checked the painting's <b>provenance</b>.",
+    "ko": "전문가들이 그림의 출처를 확인했다."
+   }
+  ],
+  "note": "음식 원산지에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "repertoire",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "레퍼토리",
+  "meaning_en": "A set of works a performer can do.",
+  "examples": [
+   {
+    "en": "The band added new songs to its <b>repertoire</b>.",
+    "ko": "밴드가 레퍼토리에 새 곡을 추가했다."
+   }
+  ],
+  "note": "프랑스어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "retrospective",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "회고전",
+  "meaning_en": "An exhibition of an artist's past work.",
+  "examples": [
+   {
+    "en": "The museum held a Picasso <b>retrospective</b>.",
+    "ko": "미술관이 피카소 회고전을 열었다."
+   }
+  ],
+  "note": "형용사로 회고하는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "still life",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정물화",
+  "meaning_en": "A painting of objects like fruit and vases.",
+  "examples": [
+   {
+    "en": "She painted a <b>still life</b> of lemons.",
+    "ko": "그녀는 레몬 정물화를 그렸다."
+   }
+  ],
+  "note": "복수형은 still lifes예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tapestry",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "태피스트리, 직물 그림",
+  "meaning_en": "A woven wall hanging; a rich mix.",
+  "examples": [
+   {
+    "en": "The city is a <b>tapestry</b> of cultures.",
+    "ko": "그 도시는 다양한 문화가 어우러진 곳이다."
+   }
+  ],
+  "note": "비유로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "timbre",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음색",
+  "meaning_en": "The quality of a sound.",
+  "examples": [
+   {
+    "en": "Her voice has a warm <b>timbre</b>.",
+    "ko": "그녀의 목소리는 따뜻한 음색을 가졌다."
+   }
+  ],
+  "note": "발음은 탬버예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vaulted ceiling",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "둥근 천장, 높은 천장",
+  "meaning_en": "A high arched ceiling.",
+  "examples": [
+   {
+    "en": "The hall has a <b>vaulted ceiling</b>.",
+    "ko": "그 홀은 아치형의 높은 천장을 가졌다."
+   }
+  ],
+  "note": "vault는 둥근 천장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "anthology",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "선집, 모음집",
+  "meaning_en": "A collection of works.",
+  "examples": [
+   {
+    "en": "The <b>anthology</b> includes twenty short stories.",
+    "ko": "그 선집엔 단편 스무 편이 실려 있다."
+   }
+  ],
+  "note": "앤솔러지 드라마도 같은 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "compendium",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개요서, 총람",
+  "meaning_en": "A collection of detailed information.",
+  "examples": [
+   {
+    "en": "It's a <b>compendium</b> of world recipes.",
+    "ko": "그건 세계 요리법 총람이다."
+   }
+  ],
+  "note": "격식 있는 단어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "epilogue",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "에필로그, 후기",
+  "meaning_en": "A section at the end of a story.",
+  "examples": [
+   {
+    "en": "The <b>epilogue</b> shows them ten years later.",
+    "ko": "에필로그는 10년 뒤의 그들을 보여 준다."
+   }
+  ],
+  "note": "prologue는 서막이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "manuscript",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "원고",
+  "meaning_en": "A handwritten or unpublished text.",
+  "examples": [
+   {
+    "en": "She sent her <b>manuscript</b> to publishers.",
+    "ko": "그녀는 출판사에 원고를 보냈다."
+   }
+  ],
+  "note": "manu는 손이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pseudonym",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "필명, 가명",
+  "meaning_en": "A fake name used by a writer.",
+  "examples": [
+   {
+    "en": "She wrote under a male <b>pseudonym</b>.",
+    "ko": "그녀는 남자 필명으로 글을 썼다."
+   }
+  ],
+  "note": "pseudo는 가짜예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "treatise",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "논문, 학술서",
+  "meaning_en": "A formal written work on a subject.",
+  "examples": [
+   {
+    "en": "He wrote a <b>treatise</b> on economics.",
+    "ko": "그는 경제학 논문을 썼다."
+   }
+  ],
+  "note": "treat는 다루다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abridged",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "축약된",
+  "meaning_en": "Shortened.",
+  "examples": [
+   {
+    "en": "I read the <b>abridged</b> version of the novel.",
+    "ko": "나는 그 소설의 축약판을 읽었다."
+   }
+  ],
+  "note": "unabridged는 무삭제판이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "posthumous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "사후의",
+  "meaning_en": "Happening after death.",
+  "examples": [
+   {
+    "en": "He won a <b>posthumous</b> award.",
+    "ko": "그는 사후에 상을 받았다."
+   }
+  ],
+  "note": "h는 발음하지 않아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "seminal",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "획기적인, 중대한 영향을 준",
+  "meaning_en": "Strongly influencing later work.",
+  "examples": [
+   {
+    "en": "It was a <b>seminal</b> album of the 90s.",
+    "ko": "그건 90년대에 큰 영향을 준 앨범이었다."
+   }
+  ],
+  "note": "seed와 같은 어원이에요."
+ }
+]

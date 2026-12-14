@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "answering machine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자동 응답기",
+  "meaning_en": "A machine that records phone messages.",
+  "examples": [
+   {
+    "en": "Leave a message on the <b>answering machine</b>.",
+    "ko": "자동 응답기에 메시지 남겨."
+   }
+  ],
+  "note": "요즘은 voicemail이 대신해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fax machine",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "팩스기",
+  "meaning_en": "A machine that sends documents over phone lines.",
+  "examples": [
+   {
+    "en": "Some offices still use a <b>fax machine</b>.",
+    "ko": "아직 팩스기를 쓰는 사무실도 있다."
+   }
+  ],
+  "note": "fax는 동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "printer ink",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "프린터 잉크",
+  "meaning_en": "Ink used in a printer.",
+  "examples": [
+   {
+    "en": "<b>Printer ink</b> costs a fortune.",
+    "ko": "프린터 잉크는 엄청 비싸다."
+   }
+  ],
+  "note": "cartridge는 잉크 통이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whiteboard marker",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "보드 마커",
+  "meaning_en": "A marker for writing on whiteboards.",
+  "examples": [
+   {
+    "en": "This <b>whiteboard marker</b> is dry.",
+    "ko": "이 보드 마커 말랐다."
+   }
+  ],
+  "note": "dry-erase marker라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lanyard",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "목걸이 줄, 랜야드",
+  "meaning_en": "A cord worn around the neck to hold an ID.",
+  "examples": [
+   {
+    "en": "Wear your badge on a <b>lanyard</b>.",
+    "ko": "사원증은 목걸이 줄에 걸어."
+   }
+  ],
+  "note": "행사 출입증에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "standing desk",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스탠딩 책상",
+  "meaning_en": "A tall desk you work at while standing.",
+  "examples": [
+   {
+    "en": "My <b>standing desk</b> helps my back.",
+    "ko": "스탠딩 책상이 허리에 도움이 된다."
+   }
+  ],
+  "note": "adjustable은 높이 조절되는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "filing cabinet",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "서류 캐비닛",
+  "meaning_en": "A cabinet with drawers for files.",
+  "examples": [
+   {
+    "en": "The contracts are in the <b>filing cabinet</b>.",
+    "ko": "계약서는 서류 캐비닛에 있다."
+   }
+  ],
+  "note": "file은 서류철이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paper shredder",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "문서 파쇄기",
+  "meaning_en": "A machine that cuts paper into strips.",
+  "examples": [
+   {
+    "en": "Put old bank statements in the <b>paper shredder</b>.",
+    "ko": "오래된 은행 내역서는 파쇄기에 넣어."
+   }
+  ],
+  "note": "shred는 잘게 찢다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snack bar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "매점, 스낵바",
+  "meaning_en": "A small counter selling light food.",
+  "examples": [
+   {
+    "en": "There's a <b>snack bar</b> by the pool.",
+    "ko": "수영장 옆에 매점이 있다."
+   }
+  ],
+  "note": "에너지바 같은 간식 바 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cup holder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "컵 홀더",
+  "meaning_en": "A slot in a car for holding drinks.",
+  "examples": [
+   {
+    "en": "Put your coffee in the <b>cup holder</b>.",
+    "ko": "커피는 컵 홀더에 꽂아."
+   }
+  ],
+  "note": "카페 종이 슬리브는 cup sleeve예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "booster seat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어린이용 보조 의자",
+  "meaning_en": "A raised seat for a child in a car or at a table.",
+  "examples": [
+   {
+    "en": "Can we get a <b>booster seat</b> for my son?",
+    "ko": "아들 앉을 보조 의자 하나 주시겠어요?"
+   }
+  ],
+  "note": "booster는 높여 주는 것이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plastic straw",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "플라스틱 빨대",
+  "meaning_en": "A straw made of plastic.",
+  "examples": [
+   {
+    "en": "Many cafés banned <b>plastic straws</b>.",
+    "ko": "많은 카페가 플라스틱 빨대를 없앴다."
+   }
+  ],
+  "note": "straw는 빨대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paper straw",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "종이 빨대",
+  "meaning_en": "A straw made of paper.",
+  "examples": [
+   {
+    "en": "The <b>paper straw</b> got soggy.",
+    "ko": "종이 빨대가 눅눅해졌다."
+   }
+  ],
+  "note": "soggy는 눅눅한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beer mug",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "맥주잔",
+  "meaning_en": "A large glass with a handle for beer.",
+  "examples": [
+   {
+    "en": "He raised his <b>beer mug</b> for a toast.",
+    "ko": "그는 건배하려고 맥주잔을 들었다."
+   }
+  ],
+  "note": "toast는 건배예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ground coffee",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "분쇄 원두",
+  "meaning_en": "Coffee beans already ground.",
+  "examples": [
+   {
+    "en": "Buy <b>ground coffee</b> if you don't have a grinder.",
+    "ko": "그라인더 없으면 분쇄 원두를 사."
+   }
+  ],
+  "note": "ground는 grind의 과거분사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pepper grinder",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "후추 그라인더",
+  "meaning_en": "A tool for grinding peppercorns.",
+  "examples": [
+   {
+    "en": "Add a few turns of the <b>pepper grinder</b>.",
+    "ko": "후추 그라인더를 몇 번 돌려 넣어."
+   }
+  ],
+  "note": "grind는 갈다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ketchup bottle",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "케첩 병",
+  "meaning_en": "A bottle of ketchup.",
+  "examples": [
+   {
+    "en": "Shake the <b>ketchup bottle</b> first.",
+    "ko": "케첩 병을 먼저 흔들어."
+   }
+  ],
+  "note": "미국에선 squeeze bottle이 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jam jar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "잼 병",
+  "meaning_en": "A glass jar for jam.",
+  "examples": [
+   {
+    "en": "I can't open this <b>jam jar</b>.",
+    "ko": "이 잼 병이 안 열려."
+   }
+  ],
+  "note": "jar는 입구 넓은 병이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bread knife",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "빵칼",
+  "meaning_en": "A knife with a jagged edge for bread.",
+  "examples": [
+   {
+    "en": "Use the <b>bread knife</b> for the baguette.",
+    "ko": "바게트는 빵칼로 썰어."
+   }
+  ],
+  "note": "serrated는 톱니 모양의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "butter knife",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "버터나이프",
+  "meaning_en": "A blunt knife for spreading butter.",
+  "examples": [
+   {
+    "en": "A <b>butter knife</b> won't cut steak.",
+    "ko": "버터나이프로는 스테이크가 안 썰린다."
+   }
+  ],
+  "note": "blunt는 무딘이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glass bottle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유리병",
+  "meaning_en": "A bottle made of glass.",
+  "examples": [
+   {
+    "en": "Rinse <b>glass bottles</b> before recycling.",
+    "ko": "유리병은 헹군 뒤 재활용해."
+   }
+  ],
+  "note": "rinse는 헹구다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ice pop",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "아이스바, 쭈쭈바",
+  "meaning_en": "Frozen flavored water on a stick or in a tube.",
+  "examples": [
+   {
+    "en": "The kids want <b>ice pops</b> after swimming.",
+    "ko": "애들이 수영 끝나고 아이스바를 원한다."
+   }
+  ],
+  "note": "freezer pop이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flip phone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폴더폰",
+  "meaning_en": "A phone that folds open.",
+  "examples": [
+   {
+    "en": "My grandma still uses a <b>flip phone</b>.",
+    "ko": "할머니는 아직 폴더폰을 쓰신다."
+   }
+  ],
+  "note": "'폴더폰'은 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "TV stand",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "TV 받침장, 거실장",
+  "meaning_en": "A piece of furniture for holding a TV.",
+  "examples": [
+   {
+    "en": "We bought a new <b>TV stand</b>.",
+    "ko": "새 TV 받침장을 샀다."
+   }
+  ],
+  "note": "stand는 받침대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "craft paper",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "공작용 종이, 크라프트지",
+  "meaning_en": "Paper used for art projects or wrapping.",
+  "examples": [
+   {
+    "en": "Wrap the gift in brown <b>craft paper</b>.",
+    "ko": "선물을 갈색 크라프트지로 싸."
+   }
+  ],
+  "note": "craft는 공예예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sticker book",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스티커북",
+  "meaning_en": "A book for collecting or placing stickers.",
+  "examples": [
+   {
+    "en": "She filled her <b>sticker book</b> in a day.",
+    "ko": "그녀는 하루 만에 스티커북을 채웠다."
+   }
+  ],
+  "note": "sticker는 스티커예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bubble wand",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비눗방울 막대",
+  "meaning_en": "A stick with a loop for blowing bubbles.",
+  "examples": [
+   {
+    "en": "Dip the <b>bubble wand</b> and blow gently.",
+    "ko": "막대를 담갔다가 살살 불어."
+   }
+  ],
+  "note": "wand는 막대, 지팡이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "felt-tip pen",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "사인펜",
+  "meaning_en": "A pen with a soft fiber tip.",
+  "examples": [
+   {
+    "en": "Label the boxes with a <b>felt-tip pen</b>.",
+    "ko": "사인펜으로 상자에 이름을 써."
+   }
+  ],
+  "note": "'사인펜'은 상표명에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top ten",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "톱 텐, 상위 10위",
+  "meaning_en": "The ten best or most popular.",
+  "examples": [
+   {
+    "en": "The song made the <b>top ten</b>.",
+    "ko": "그 노래가 10위권에 들었다."
+   }
+  ],
+  "note": "make the top ten이 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "singing contest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "노래 대회",
+  "meaning_en": "A competition for singers.",
+  "examples": [
+   {
+    "en": "She won a local <b>singing contest</b>.",
+    "ko": "그녀는 동네 노래 대회에서 우승했다."
+   }
+  ],
+  "note": "contest는 대회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "orchestra seat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "1층 앞좌석",
+  "meaning_en": "A seat on the main floor near the stage.",
+  "examples": [
+   {
+    "en": "We got <b>orchestra seats</b> for the musical.",
+    "ko": "뮤지컬 1층 앞좌석을 구했다."
+   }
+  ],
+  "note": "오케스트라 석이 아니라 무대 앞 좌석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "art class",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "미술 수업",
+  "meaning_en": "A class for drawing or painting.",
+  "examples": [
+   {
+    "en": "<b>Art class</b> was my favorite subject.",
+    "ko": "미술 시간이 제일 좋았다."
+   }
+  ],
+  "note": "art는 미술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "modern art",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현대 미술",
+  "meaning_en": "Art from the late 19th century onward.",
+  "examples": [
+   {
+    "en": "I don't always understand <b>modern art</b>.",
+    "ko": "현대 미술은 늘 이해가 되진 않는다."
+   }
+  ],
+  "note": "contemporary art는 동시대 미술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel blog",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여행 블로그",
+  "meaning_en": "A website about someone's travels.",
+  "examples": [
+   {
+    "en": "I found this place on a <b>travel blog</b>.",
+    "ko": "이곳은 여행 블로그에서 찾았다."
+   }
+  ],
+  "note": "blog는 블로그예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "review video",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "리뷰 영상",
+  "meaning_en": "A video giving opinions on a product.",
+  "examples": [
+   {
+    "en": "Watch a <b>review video</b> before you buy.",
+    "ko": "사기 전에 리뷰 영상을 봐."
+   }
+  ],
+  "note": "review는 평가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "how-to video",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방법 안내 영상",
+  "meaning_en": "A video showing how to do something.",
+  "examples": [
+   {
+    "en": "I fixed the sink thanks to a <b>how-to video</b>.",
+    "ko": "따라 하기 영상 덕분에 싱크대를 고쳤다."
+   }
+  ],
+  "note": "how-to는 방법 안내예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "super chat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "슈퍼챗, 후원 채팅",
+  "meaning_en": "A paid message highlighted in a livestream.",
+  "examples": [
+   {
+    "en": "A fan sent a $50 <b>super chat</b>.",
+    "ko": "팬이 50달러 슈퍼챗을 보냈다."
+   }
+  ],
+  "note": "유튜브 기능이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Father's Day",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "아버지날",
+  "meaning_en": "A day to honor fathers.",
+  "examples": [
+   {
+    "en": "I bought Dad a tie for <b>Father's Day</b>.",
+    "ko": "아버지날 아빠께 넥타이를 사 드렸다."
+   }
+  ],
+  "note": "미국은 6월 셋째 일요일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "silver anniversary",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "은혼식, 결혼 25주년",
+  "meaning_en": "The 25th wedding anniversary.",
+  "examples": [
+   {
+    "en": "They renewed their vows on their <b>silver anniversary</b>.",
+    "ko": "그들은 결혼 25주년에 서약을 다시 했다."
+   }
+  ],
+  "note": "silver는 은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "best friend forever",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "영원한 단짝",
+  "meaning_en": "A lifelong best friend.",
+  "examples": [
+   {
+    "en": "She's my <b>best friend forever</b>.",
+    "ko": "그녀는 내 영원한 단짝이다."
+   }
+  ],
+  "note": "BFF로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parent signature",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학부모 서명",
+  "meaning_en": "A parent's signature on a school form.",
+  "examples": [
+   {
+    "en": "The form needs a <b>parent signature</b>.",
+    "ko": "그 서류엔 학부모 서명이 필요하다."
+   }
+  ],
+  "note": "signature는 서명이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "field day",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "운동회, 신나는 기회",
+  "meaning_en": "An outdoor sports day; a chance to enjoy yourself.",
+  "examples": [
+   {
+    "en": "The press had a <b>field day</b> with the scandal.",
+    "ko": "언론이 그 스캔들로 신났다."
+   }
+  ],
+  "note": "have a field day는 신나게 물어뜯다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "morning assembly",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "아침 조회",
+  "meaning_en": "A meeting of students at the start of the day.",
+  "examples": [
+   {
+    "en": "We sang the school song at <b>morning assembly</b>.",
+    "ko": "아침 조회에서 교가를 불렀다."
+   }
+  ],
+  "note": "assembly는 집회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "backpack strap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가방끈",
+  "meaning_en": "The band of a backpack over your shoulder.",
+  "examples": [
+   {
+    "en": "My <b>backpack strap</b> snapped.",
+    "ko": "가방끈이 툭 끊어졌다."
+   }
+  ],
+  "note": "snap은 툭 끊어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "open campus",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "오픈 캠퍼스, 학교 공개의 날",
+  "meaning_en": "A day when a university welcomes visitors.",
+  "examples": [
+   {
+    "en": "We visited three schools during <b>open campus</b> week.",
+    "ko": "오픈 캠퍼스 주간에 학교 세 곳을 방문했다."
+   }
+  ],
+  "note": "open day라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gap year student",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "갭이어 중인 학생",
+  "meaning_en": "A student taking a year off before university.",
+  "examples": [
+   {
+    "en": "The <b>gap year student</b> worked on a farm.",
+    "ko": "갭이어 중인 학생이 농장에서 일했다."
+   }
+  ],
+  "note": "gap year는 쉬어 가는 해예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "major subject",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "전공 과목",
+  "meaning_en": "Your main field of study.",
+  "examples": [
+   {
+    "en": "My <b>major subject</b> is economics.",
+    "ko": "내 전공은 경제학이다."
+   }
+  ],
+  "note": "major만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "minor subject",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "부전공",
+  "meaning_en": "A second field of study.",
+  "examples": [
+   {
+    "en": "I chose Spanish as my <b>minor subject</b>.",
+    "ko": "부전공으로 스페인어를 골랐다."
+   }
+  ],
+  "note": "minor in은 부전공하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "report card comment",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "생활기록부 의견, 성적표 코멘트",
+  "meaning_en": "A teacher's written note on a report card.",
+  "examples": [
+   {
+    "en": "The <b>report card comment</b> said I talk too much.",
+    "ko": "성적표 코멘트에 내가 말이 너무 많다고 적혀 있었다."
+   }
+  ],
+  "note": "comment는 의견이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sign-off",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "최종 승인, 맺음말",
+  "meaning_en": "Final approval; a closing line.",
+  "examples": [
+   {
+    "en": "We need the director's <b>sign-off</b> first.",
+    "ko": "먼저 이사님 최종 승인이 필요하다."
+   }
+  ],
+  "note": "sign off on은 승인하다예요."
+ }
+]

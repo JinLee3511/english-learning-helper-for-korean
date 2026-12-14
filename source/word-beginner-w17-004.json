@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "soup spoon",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "국숟가락",
+  "meaning_en": "A round spoon for soup.",
+  "examples": [
+   {
+    "en": "Can I have a <b>soup spoon</b>?",
+    "ko": "국숟가락 하나 주시겠어요?"
+   }
+  ],
+  "note": "spoon은 숟가락이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dinner plate",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "큰 접시",
+  "meaning_en": "A large plate for a main meal.",
+  "examples": [
+   {
+    "en": "Set out six <b>dinner plates</b>.",
+    "ko": "큰 접시 여섯 개 꺼내 놔."
+   }
+  ],
+  "note": "set out은 차려 놓다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "salad bowl",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "샐러드 볼",
+  "meaning_en": "A large bowl for serving salad.",
+  "examples": [
+   {
+    "en": "Toss everything in the <b>salad bowl</b>.",
+    "ko": "샐러드 볼에 다 넣고 버무려."
+   }
+  ],
+  "note": "toss는 섞다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cereal bowl",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "시리얼 그릇",
+  "meaning_en": "A bowl for breakfast cereal.",
+  "examples": [
+   {
+    "en": "He ate two <b>cereal bowls</b> of cornflakes.",
+    "ko": "그는 콘플레이크를 두 그릇 먹었다."
+   }
+  ],
+  "note": "bowl은 우묵한 그릇이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wine glass",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "와인 잔",
+  "meaning_en": "A glass with a stem for wine.",
+  "examples": [
+   {
+    "en": "Hold the <b>wine glass</b> by the stem.",
+    "ko": "와인 잔은 손잡이 부분을 잡아."
+   }
+  ],
+  "note": "stem은 줄기 부분이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "teapot",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "찻주전자",
+  "meaning_en": "A pot for making tea.",
+  "examples": [
+   {
+    "en": "The <b>teapot</b> is still warm.",
+    "ko": "찻주전자가 아직 따뜻하다."
+   }
+  ],
+  "note": "kettle은 물 끓이는 주전자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "coffee beans",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "원두",
+  "meaning_en": "Seeds roasted to make coffee.",
+  "examples": [
+   {
+    "en": "I grind my own <b>coffee beans</b>.",
+    "ko": "원두를 직접 간다."
+   }
+  ],
+  "note": "grind는 갈다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sugar cube",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "각설탕",
+  "meaning_en": "Sugar pressed into a small block.",
+  "examples": [
+   {
+    "en": "One <b>sugar cube</b> or two?",
+    "ko": "각설탕 하나, 아니면 둘?"
+   }
+  ],
+  "note": "cube는 정육면체예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "salt shaker",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "소금 통",
+  "meaning_en": "A small container for shaking salt.",
+  "examples": [
+   {
+    "en": "Pass the <b>salt shaker</b>.",
+    "ko": "소금 통 좀 건네줘."
+   }
+  ],
+  "note": "shake는 흔들다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peanut butter",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "땅콩버터",
+  "meaning_en": "A paste made from ground peanuts.",
+  "examples": [
+   {
+    "en": "I love <b>peanut butter</b> on toast.",
+    "ko": "토스트에 땅콩버터 바른 걸 좋아한다."
+   }
+  ],
+  "note": "PB&J는 땅콩버터 잼 샌드위치예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "maple syrup",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "메이플 시럽",
+  "meaning_en": "A sweet syrup from maple trees.",
+  "examples": [
+   {
+    "en": "Pour <b>maple syrup</b> on the pancakes.",
+    "ko": "팬케이크에 메이플 시럽을 부어."
+   }
+  ],
+  "note": "캐나다 특산이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot sauce",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "핫소스, 매운 소스",
+  "meaning_en": "A spicy sauce made from chili peppers.",
+  "examples": [
+   {
+    "en": "Add <b>hot sauce</b> if you like it spicy.",
+    "ko": "매운 걸 좋아하면 핫소스 넣어."
+   }
+  ],
+  "note": "spicy는 매운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "egg carton",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "달걀 판, 계란 상자",
+  "meaning_en": "A box for holding eggs.",
+  "examples": [
+   {
+    "en": "One egg in the <b>egg carton</b> is cracked.",
+    "ko": "계란 상자에 하나가 깨져 있다."
+   }
+  ],
+  "note": "carton은 종이 상자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "milk carton",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "우유갑",
+  "meaning_en": "A paper box for milk.",
+  "examples": [
+   {
+    "en": "Fold the <b>milk carton</b> before recycling it.",
+    "ko": "우유갑은 접어서 재활용해."
+   }
+  ],
+  "note": "fold는 접다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "juice box",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "팩 주스",
+  "meaning_en": "A small box of juice with a straw.",
+  "examples": [
+   {
+    "en": "I packed a <b>juice box</b> in his lunch.",
+    "ko": "도시락에 팩 주스를 넣었다."
+   }
+  ],
+  "note": "아이 간식으로 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "soda can",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "음료 캔",
+  "meaning_en": "A metal can of soda.",
+  "examples": [
+   {
+    "en": "Crush the <b>soda can</b> and recycle it.",
+    "ko": "음료 캔은 찌그러뜨려서 재활용해."
+   }
+  ],
+  "note": "crush는 찌그러뜨리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bottle cap",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "병뚜껑",
+  "meaning_en": "The lid of a bottle.",
+  "examples": [
+   {
+    "en": "I can't get this <b>bottle cap</b> off.",
+    "ko": "이 병뚜껑이 안 열려."
+   }
+  ],
+  "note": "cap은 뚜껑이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "popsicle",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "막대 아이스크림",
+  "meaning_en": "Frozen juice or ice cream on a stick.",
+  "examples": [
+   {
+    "en": "The kids want a <b>popsicle</b>.",
+    "ko": "애들이 하드를 먹고 싶어 한다."
+   }
+  ],
+  "note": "원래 상표명이에요. 영국은 ice lolly예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cupcake",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "컵케이크",
+  "meaning_en": "A small cake baked in a paper cup.",
+  "examples": [
+   {
+    "en": "She baked <b>cupcakes</b> for the class.",
+    "ko": "그녀가 반 친구들 주려고 컵케이크를 구웠다."
+   }
+  ],
+  "note": "frosting은 위에 바른 크림이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cracker",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "크래커",
+  "meaning_en": "A thin, dry, crispy biscuit.",
+  "examples": [
+   {
+    "en": "Cheese and <b>crackers</b>, anyone?",
+    "ko": "치즈랑 크래커 먹을 사람?"
+   }
+  ],
+  "note": "cracker는 폭죽 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pretzel",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "프레첼",
+  "meaning_en": "A salty baked snack in a twisted shape.",
+  "examples": [
+   {
+    "en": "We bought a giant <b>pretzel</b> at the game.",
+    "ko": "경기장에서 큰 프레첼을 샀다."
+   }
+  ],
+  "note": "twisted는 꼬인이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cookie jar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "쿠키 통",
+  "meaning_en": "A jar for keeping cookies.",
+  "examples": [
+   {
+    "en": "Who took the last cookie from the <b>cookie jar</b>?",
+    "ko": "쿠키 통에서 마지막 쿠키 누가 먹었어?"
+   }
+  ],
+  "note": "hand in the cookie jar는 현장을 들키다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "birthday candle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "생일 초",
+  "meaning_en": "A small candle on a birthday cake.",
+  "examples": [
+   {
+    "en": "Count the <b>birthday candles</b>!",
+    "ko": "생일 초 개수 세어 봐!"
+   }
+  ],
+  "note": "candle은 초예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "thank-you card",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "감사 카드",
+  "meaning_en": "A card saying thank you.",
+  "examples": [
+   {
+    "en": "Write her a <b>thank-you card</b>.",
+    "ko": "그녀에게 감사 카드를 써."
+   }
+  ],
+  "note": "thank-you note라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ribbon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "리본",
+  "meaning_en": "A narrow strip of cloth for tying or decorating.",
+  "examples": [
+   {
+    "en": "Tie the box with a red <b>ribbon</b>.",
+    "ko": "상자를 빨간 리본으로 묶어."
+   }
+  ],
+  "note": "발음은 '리븐'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "desk calendar",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "탁상 달력",
+  "meaning_en": "A small calendar that stands on a desk.",
+  "examples": [
+   {
+    "en": "I mark deadlines on my <b>desk calendar</b>.",
+    "ko": "탁상 달력에 마감일을 표시한다."
+   }
+  ],
+  "note": "mark는 표시하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wall calendar",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벽걸이 달력",
+  "meaning_en": "A calendar hung on a wall.",
+  "examples": [
+   {
+    "en": "Flip the <b>wall calendar</b> to May.",
+    "ko": "벽걸이 달력을 5월로 넘겨."
+   }
+  ],
+  "note": "flip은 넘기다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ballpoint pen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "볼펜",
+  "meaning_en": "A pen with a small ball at the tip.",
+  "examples": [
+   {
+    "en": "Sign with a black <b>ballpoint pen</b>.",
+    "ko": "검은 볼펜으로 서명하세요."
+   }
+  ],
+  "note": "'볼펜'은 줄인 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pencil sharpener",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "연필깎이",
+  "meaning_en": "A tool for sharpening pencils.",
+  "examples": [
+   {
+    "en": "The <b>pencil sharpener</b> is broken.",
+    "ko": "연필깎이가 고장 났다."
+   }
+  ],
+  "note": "sharp는 뾰족한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "graph paper",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "모눈종이",
+  "meaning_en": "Paper with a grid of small squares.",
+  "examples": [
+   {
+    "en": "Draw the chart on <b>graph paper</b>.",
+    "ko": "그래프는 모눈종이에 그려."
+   }
+  ],
+  "note": "grid는 격자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "notebook paper",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "공책 종이, 줄 노트 종이",
+  "meaning_en": "Lined paper from a notebook.",
+  "examples": [
+   {
+    "en": "Write your answers on <b>notebook paper</b>.",
+    "ko": "답은 줄 노트 종이에 써."
+   }
+  ],
+  "note": "lined paper라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crayon box",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "크레용 상자",
+  "meaning_en": "A box of crayons.",
+  "examples": [
+   {
+    "en": "The <b>crayon box</b> has 64 colors.",
+    "ko": "크레용 상자엔 64색이 들어 있다."
+   }
+  ],
+  "note": "crayon은 크레용이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "staple remover",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스테이플 리무버",
+  "meaning_en": "A tool for pulling out staples.",
+  "examples": [
+   {
+    "en": "Use the <b>staple remover</b>, not your nails.",
+    "ko": "손톱 말고 리무버를 써."
+   }
+  ],
+  "note": "staple은 스테이플 심이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "watercolor paint",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "수채 물감",
+  "meaning_en": "Paint that you mix with water.",
+  "examples": [
+   {
+    "en": "I painted the sky with <b>watercolor paint</b>.",
+    "ko": "수채 물감으로 하늘을 칠했다."
+   }
+  ],
+  "note": "watercolors라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "glue gun",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "글루건",
+  "meaning_en": "A tool that melts glue sticks.",
+  "examples": [
+   {
+    "en": "Careful, the <b>glue gun</b> gets hot.",
+    "ko": "조심해, 글루건 뜨거워져."
+   }
+  ],
+  "note": "hot glue gun이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "video game console",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "게임기",
+  "meaning_en": "A machine for playing video games on a TV.",
+  "examples": [
+   {
+    "en": "He saved up for a new <b>video game console</b>.",
+    "ko": "그는 새 게임기를 사려고 돈을 모았다."
+   }
+  ],
+  "note": "console만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "game controller",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "게임 컨트롤러",
+  "meaning_en": "A handheld device for playing video games.",
+  "examples": [
+   {
+    "en": "Hand me the other <b>game controller</b>.",
+    "ko": "다른 컨트롤러 줘."
+   }
+  ],
+  "note": "controller만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "toy car",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장난감 자동차",
+  "meaning_en": "A small model car for children.",
+  "examples": [
+   {
+    "en": "He has fifty <b>toy cars</b>.",
+    "ko": "그는 장난감 자동차가 50대나 있다."
+   }
+  ],
+  "note": "toy는 장난감이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "water gun",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "물총",
+  "meaning_en": "A toy gun that shoots water.",
+  "examples": [
+   {
+    "en": "We had a <b>water gun</b> fight.",
+    "ko": "물총 싸움을 했다."
+   }
+  ],
+  "note": "squirt gun이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hula hoop",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "훌라후프",
+  "meaning_en": "A large ring you spin around your waist.",
+  "examples": [
+   {
+    "en": "I can't keep the <b>hula hoop</b> up.",
+    "ko": "훌라후프를 계속 못 돌리겠어."
+   }
+  ],
+  "note": "spin은 돌리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sleeping mask",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수면 안대",
+  "meaning_en": "A cover for your eyes when sleeping.",
+  "examples": [
+   {
+    "en": "I can't sleep on planes without a <b>sleeping mask</b>.",
+    "ko": "비행기에선 수면 안대 없이 못 잔다."
+   }
+  ],
+  "note": "eye mask라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nightlight",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수면등",
+  "meaning_en": "A small light left on at night.",
+  "examples": [
+   {
+    "en": "My son needs a <b>nightlight</b> to sleep.",
+    "ko": "아들은 수면등이 있어야 잔다."
+   }
+  ],
+  "note": "night light로 띄어 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "electric blanket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전기장판, 전기담요",
+  "meaning_en": "A blanket heated by electricity.",
+  "examples": [
+   {
+    "en": "I sleep with an <b>electric blanket</b> in winter.",
+    "ko": "겨울엔 전기장판을 켜고 잔다."
+   }
+  ],
+  "note": "blanket은 담요예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "umbrella stand",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우산꽂이",
+  "meaning_en": "A holder for wet umbrellas.",
+  "examples": [
+   {
+    "en": "Leave your umbrella in the <b>umbrella stand</b>.",
+    "ko": "우산은 우산꽂이에 두세요."
+   }
+  ],
+  "note": "stand는 받침대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "reading glasses",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "돋보기안경",
+  "meaning_en": "Glasses for reading small text.",
+  "examples": [
+   {
+    "en": "Where did I put my <b>reading glasses</b>?",
+    "ko": "내 돋보기 어디 뒀지?"
+   }
+  ],
+  "note": "readers라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "earmuffs",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "귀마개(방한용)",
+  "meaning_en": "Warm covers for the ears.",
+  "examples": [
+   {
+    "en": "Wear your <b>earmuffs</b>; it's windy.",
+    "ko": "바람 부니까 귀마개 해."
+   }
+  ],
+  "note": "earplugs는 소음 차단 귀마개예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sun hat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "햇볕 가리는 모자",
+  "meaning_en": "A wide hat that blocks the sun.",
+  "examples": [
+   {
+    "en": "Don't forget a <b>sun hat</b> at the beach.",
+    "ko": "해변에선 챙 넓은 모자 잊지 마."
+   }
+  ],
+  "note": "wide-brimmed는 챙이 넓은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lunch break",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "점심시간",
+  "meaning_en": "A break for lunch during work or school.",
+  "examples": [
+   {
+    "en": "I go for a walk on my <b>lunch break</b>.",
+    "ko": "점심시간에 산책한다."
+   }
+  ],
+  "note": "lunch hour라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "coffee break",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "커피 타임, 휴식 시간",
+  "meaning_en": "A short break for coffee.",
+  "examples": [
+   {
+    "en": "Let's take a <b>coffee break</b>.",
+    "ko": "커피 타임 갖자."
+   }
+  ],
+  "note": "take a break가 짝이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "car seat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "카시트",
+  "meaning_en": "A safety seat for a child in a car.",
+  "examples": [
+   {
+    "en": "Is the <b>car seat</b> installed correctly?",
+    "ko": "카시트 제대로 설치했어?"
+   }
+  ],
+  "note": "booster seat는 큰 아이용이에요."
+ }
+]

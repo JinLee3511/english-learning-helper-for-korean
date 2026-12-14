@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "music festival",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음악 페스티벌",
+  "meaning_en": "A large outdoor event with many bands.",
+  "examples": [
+   {
+    "en": "We camped at a <b>music festival</b> for three days.",
+    "ko": "음악 페스티벌에서 사흘간 캠핑했다."
+   }
+  ],
+  "note": "festival은 축제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "concert hall",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공연장, 콘서트홀",
+  "meaning_en": "A building for musical performances.",
+  "examples": [
+   {
+    "en": "The <b>concert hall</b> has amazing sound.",
+    "ko": "그 공연장은 음향이 훌륭하다."
+   }
+  ],
+  "note": "hall은 큰 강당이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live music",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라이브 음악",
+  "meaning_en": "Music played in person, not recorded.",
+  "examples": [
+   {
+    "en": "This bar has <b>live music</b> on Fridays.",
+    "ko": "이 바는 금요일마다 라이브 공연이 있다."
+   }
+  ],
+  "note": "live는 '라이브'로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "karaoke room",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "노래방",
+  "meaning_en": "A private room for singing karaoke.",
+  "examples": [
+   {
+    "en": "We booked a <b>karaoke room</b> for two hours.",
+    "ko": "노래방을 두 시간 잡았다."
+   }
+  ],
+  "note": "미국은 karaoke bar가 더 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "music chart",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "음원 차트",
+  "meaning_en": "A ranking of popular songs.",
+  "examples": [
+   {
+    "en": "The song topped the <b>music chart</b>.",
+    "ko": "그 노래가 음원 차트 1위를 했다."
+   }
+  ],
+  "note": "top the chart가 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cover song",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "커버곡",
+  "meaning_en": "A new recording of someone else's song.",
+  "examples": [
+   {
+    "en": "Her <b>cover song</b> got more views than the original.",
+    "ko": "그녀의 커버곡이 원곡보다 조회 수가 많다."
+   }
+  ],
+  "note": "cover는 다시 부르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "love song",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사랑 노래",
+  "meaning_en": "A song about love.",
+  "examples": [
+   {
+    "en": "He wrote her a <b>love song</b>.",
+    "ko": "그는 그녀에게 사랑 노래를 써 줬다."
+   }
+  ],
+  "note": "ballad와 겹치기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "background music",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배경 음악",
+  "meaning_en": "Music played quietly in the background.",
+  "examples": [
+   {
+    "en": "The café's <b>background music</b> is relaxing.",
+    "ko": "카페 배경 음악이 편안하다."
+   }
+  ],
+  "note": "BGM으로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sound check",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사운드 체크, 음향 점검",
+  "meaning_en": "Testing the sound before a show.",
+  "examples": [
+   {
+    "en": "The band did a <b>sound check</b> at five.",
+    "ko": "밴드가 5시에 음향 점검을 했다."
+   }
+  ],
+  "note": "check는 점검이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guitar lesson",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기타 레슨",
+  "meaning_en": "A class for learning guitar.",
+  "examples": [
+   {
+    "en": "I take <b>guitar lessons</b> on Saturdays.",
+    "ko": "토요일마다 기타 레슨을 받는다."
+   }
+  ],
+  "note": "lesson은 개인 수업이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "piano recital",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "피아노 발표회",
+  "meaning_en": "A public performance by piano students.",
+  "examples": [
+   {
+    "en": "My daughter's <b>piano recital</b> is tonight.",
+    "ko": "오늘 밤 딸의 피아노 발표회가 있다."
+   }
+  ],
+  "note": "recital은 독주회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drum set",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "드럼 세트",
+  "meaning_en": "A group of drums played by one person.",
+  "examples": [
+   {
+    "en": "The neighbors hate his <b>drum set</b>.",
+    "ko": "이웃들은 그의 드럼 소리를 싫어한다."
+   }
+  ],
+  "note": "drum kit이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "choir practice",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "합창 연습",
+  "meaning_en": "Rehearsal for a group of singers.",
+  "examples": [
+   {
+    "en": "<b>Choir practice</b> is on Wednesday nights.",
+    "ko": "합창 연습은 수요일 밤이다."
+   }
+  ],
+  "note": "choir는 '콰이어'로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "marching band",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "행진 악대, 마칭 밴드",
+  "meaning_en": "A band that plays while marching.",
+  "examples": [
+   {
+    "en": "The <b>marching band</b> led the parade.",
+    "ko": "마칭 밴드가 퍼레이드를 이끌었다."
+   }
+  ],
+  "note": "march는 행진하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "opera house",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오페라 하우스",
+  "meaning_en": "A theater for opera.",
+  "examples": [
+   {
+    "en": "We saw a show at the <b>opera house</b>.",
+    "ko": "오페라 하우스에서 공연을 봤다."
+   }
+  ],
+  "note": "시드니 오페라 하우스가 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ballet class",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발레 수업",
+  "meaning_en": "A class for learning ballet.",
+  "examples": [
+   {
+    "en": "She's taken <b>ballet class</b> since she was five.",
+    "ko": "그녀는 다섯 살 때부터 발레 수업을 받았다."
+   }
+  ],
+  "note": "ballet는 '발레이'로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dance studio",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "댄스 학원",
+  "meaning_en": "A room or school for dance lessons.",
+  "examples": [
+   {
+    "en": "I joined a <b>dance studio</b> near work.",
+    "ko": "회사 근처 댄스 학원에 등록했다."
+   }
+  ],
+  "note": "studio는 작업실이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "oil painting",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유화",
+  "meaning_en": "A painting made with oil paints.",
+  "examples": [
+   {
+    "en": "The <b>oil painting</b> took months to finish.",
+    "ko": "그 유화는 완성하는 데 몇 달이 걸렸다."
+   }
+  ],
+  "note": "canvas는 화폭이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "self-portrait",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자화상",
+  "meaning_en": "A picture an artist makes of themselves.",
+  "examples": [
+   {
+    "en": "Van Gogh painted many <b>self-portraits</b>.",
+    "ko": "반 고흐는 자화상을 많이 그렸다."
+   }
+  ],
+  "note": "portrait은 초상화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "street art",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "거리 예술",
+  "meaning_en": "Art created in public spaces.",
+  "examples": [
+   {
+    "en": "The neighborhood is famous for <b>street art</b>.",
+    "ko": "그 동네는 거리 예술로 유명하다."
+   }
+  ],
+  "note": "mural은 벽화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pottery class",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도자기 공방 수업",
+  "meaning_en": "A class for making things from clay.",
+  "examples": [
+   {
+    "en": "We took a <b>pottery class</b> together.",
+    "ko": "같이 도자기 수업을 들었다."
+   }
+  ],
+  "note": "clay는 점토예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "selfie stick",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "셀카봉",
+  "meaning_en": "A pole for taking photos of yourself.",
+  "examples": [
+   {
+    "en": "<b>Selfie sticks</b> are banned in the museum.",
+    "ko": "박물관에선 셀카봉 사용이 금지다."
+   }
+  ],
+  "note": "'셀카'는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "group photo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단체 사진",
+  "meaning_en": "A photo of many people together.",
+  "examples": [
+   {
+    "en": "Let's take a <b>group photo</b>!",
+    "ko": "단체 사진 찍자!"
+   }
+  ],
+  "note": "group shot이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "passport photo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여권 사진",
+  "meaning_en": "A small official photo for a passport.",
+  "examples": [
+   {
+    "en": "I hate my <b>passport photo</b>.",
+    "ko": "내 여권 사진이 너무 싫다."
+   }
+  ],
+  "note": "ID photo라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "photo shoot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화보 촬영",
+  "meaning_en": "A session of taking professional photos.",
+  "examples": [
+   {
+    "en": "She has a <b>photo shoot</b> for a magazine.",
+    "ko": "그녀는 잡지 화보 촬영이 있다."
+   }
+  ],
+  "note": "shoot은 촬영이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel vlog",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "여행 브이로그",
+  "meaning_en": "A video diary of a trip.",
+  "examples": [
+   {
+    "en": "I started a <b>travel vlog</b> on my trip.",
+    "ko": "여행하면서 여행 브이로그를 시작했다."
+   }
+  ],
+  "note": "vlog는 video + blog예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "food blogger",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "음식 블로거",
+  "meaning_en": "Someone who writes online about food.",
+  "examples": [
+   {
+    "en": "A <b>food blogger</b> reviewed our restaurant.",
+    "ko": "음식 블로거가 우리 식당을 리뷰했다."
+   }
+  ],
+  "note": "blogger는 블로그 운영자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sponsored post",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "협찬 게시물, 광고 게시물",
+  "meaning_en": "A social media post paid for by a brand.",
+  "examples": [
+   {
+    "en": "It's a <b>sponsored post</b>, so be skeptical.",
+    "ko": "광고 게시물이니까 의심하고 봐."
+   }
+  ],
+  "note": "skeptical은 의심하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brand deal",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "브랜드 협찬 계약",
+  "meaning_en": "A paid partnership with a company.",
+  "examples": [
+   {
+    "en": "She landed a big <b>brand deal</b>.",
+    "ko": "그녀가 큰 협찬 계약을 따냈다."
+   }
+  ],
+  "note": "land는 따내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "viral video",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "화제의 영상",
+  "meaning_en": "A video that spreads quickly online.",
+  "examples": [
+   {
+    "en": "His dance became a <b>viral video</b>.",
+    "ko": "그의 춤이 화제의 영상이 됐다."
+   }
+  ],
+  "note": "go viral은 입소문이 나다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trending topic",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "실시간 인기 주제",
+  "meaning_en": "A subject many people are talking about online.",
+  "examples": [
+   {
+    "en": "The show is a <b>trending topic</b> tonight.",
+    "ko": "그 프로그램이 오늘 밤 실검에 올랐다."
+   }
+  ],
+  "note": "trend는 유행하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hate comment",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "악플",
+  "meaning_en": "A cruel comment posted online.",
+  "examples": [
+   {
+    "en": "She stopped reading <b>hate comments</b>.",
+    "ko": "그녀는 악플을 그만 읽기로 했다."
+   }
+  ],
+  "note": "'악플'과 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "online troll",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "악플러, 트롤",
+  "meaning_en": "Someone who posts to upset others.",
+  "examples": [
+   {
+    "en": "Don't feed the <b>online trolls</b>.",
+    "ko": "악플러한테 먹이 주지 마."
+   }
+  ],
+  "note": "Don't feed the trolls는 상대하지 말라는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "private account",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "비공개 계정",
+  "meaning_en": "A profile only approved followers can see.",
+  "examples": [
+   {
+    "en": "Her Instagram is a <b>private account</b>.",
+    "ko": "그녀의 인스타는 비공개 계정이다."
+   }
+  ],
+  "note": "private는 비공개의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "public profile",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "공개 프로필",
+  "meaning_en": "A profile anyone can see.",
+  "examples": [
+   {
+    "en": "Recruiters check your <b>public profile</b>.",
+    "ko": "채용 담당자는 공개 프로필을 확인한다."
+   }
+  ],
+  "note": "public은 공개된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "story highlight",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "스토리 하이라이트",
+  "meaning_en": "A saved story pinned to a profile.",
+  "examples": [
+   {
+    "en": "Check my <b>story highlights</b> for the menu.",
+    "ko": "메뉴는 내 스토리 하이라이트에 있어."
+   }
+  ],
+  "note": "인스타그램 기능이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shopping haul",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "쇼핑 하울",
+  "meaning_en": "A video showing things someone bought.",
+  "examples": [
+   {
+    "en": "She posted a huge <b>shopping haul</b>.",
+    "ko": "그녀가 엄청난 쇼핑 하울을 올렸다."
+   }
+  ],
+  "note": "haul은 대량 획득물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unboxing video",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "언박싱 영상",
+  "meaning_en": "A video of opening a new product.",
+  "examples": [
+   {
+    "en": "I watched three <b>unboxing videos</b> before buying.",
+    "ko": "사기 전에 언박싱 영상을 세 개 봤다."
+   }
+  ],
+  "note": "unbox는 상자를 열다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tutorial video",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "강좌 영상, 따라 하기 영상",
+  "meaning_en": "A video teaching how to do something.",
+  "examples": [
+   {
+    "en": "I learned to knit from a <b>tutorial video</b>.",
+    "ko": "강좌 영상을 보고 뜨개질을 배웠다."
+   }
+  ],
+  "note": "tutorial은 지도서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reaction video",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "리액션 영상",
+  "meaning_en": "A video of someone reacting to content.",
+  "examples": [
+   {
+    "en": "He's famous for <b>reaction videos</b>.",
+    "ko": "그는 리액션 영상으로 유명하다."
+   }
+  ],
+  "note": "react는 반응하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prank video",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "몰래카메라 영상",
+  "meaning_en": "A video of a practical joke.",
+  "examples": [
+   {
+    "en": "The <b>prank video</b> went too far.",
+    "ko": "그 몰카 영상은 도가 지나쳤다."
+   }
+  ],
+  "note": "prank는 장난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live chat",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "실시간 채팅",
+  "meaning_en": "Real-time messaging during a stream or on a website.",
+  "examples": [
+   {
+    "en": "Ask your question in the <b>live chat</b>.",
+    "ko": "실시간 채팅으로 질문하세요."
+   }
+  ],
+  "note": "고객 상담 창에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "channel subscriber",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "채널 구독자",
+  "meaning_en": "Someone who follows a video channel.",
+  "examples": [
+   {
+    "en": "He has a million <b>channel subscribers</b>.",
+    "ko": "그는 채널 구독자가 백만 명이다."
+   }
+  ],
+  "note": "subscriber만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "video thumbnail",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "영상 썸네일",
+  "meaning_en": "The small preview image of a video.",
+  "examples": [
+   {
+    "en": "A good <b>video thumbnail</b> gets more clicks.",
+    "ko": "썸네일이 좋으면 클릭이 늘어난다."
+   }
+  ],
+  "note": "thumbnail은 엄지손톱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "upload schedule",
+  "type": "단어 · 명사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "업로드 일정",
+  "meaning_en": "When a creator regularly posts content.",
+  "examples": [
+   {
+    "en": "My <b>upload schedule</b> is every Friday.",
+    "ko": "내 업로드 일정은 매주 금요일이다."
+   }
+  ],
+  "note": "upload는 올리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meme page",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "밈 계정",
+  "meaning_en": "An account that posts memes.",
+  "examples": [
+   {
+    "en": "He runs a popular <b>meme page</b>.",
+    "ko": "그는 인기 밈 계정을 운영한다."
+   }
+  ],
+  "note": "meme은 '밈'으로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fan account",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "팬 계정",
+  "meaning_en": "A social media account run by fans.",
+  "examples": [
+   {
+    "en": "The <b>fan account</b> posted the photos first.",
+    "ko": "팬 계정이 사진을 먼저 올렸다."
+   }
+  ],
+  "note": "stan account라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "filter app",
+  "type": "단어 · 명사",
+  "context": "SNS",
+  "meaning_ko": "필터 앱",
+  "meaning_en": "An app that edits photos with effects.",
+  "examples": [
+   {
+    "en": "She never posts without a <b>filter app</b>.",
+    "ko": "그녀는 필터 앱 없이는 절대 안 올린다."
+   }
+  ],
+  "note": "filter는 보정 효과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "art supplies",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미술 용품",
+  "meaning_en": "Materials for making art.",
+  "examples": [
+   {
+    "en": "The <b>art supplies</b> store is having a sale.",
+    "ko": "미술 용품점이 세일 중이다."
+   }
+  ],
+  "note": "supplies는 용품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wedding photographer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "웨딩 사진작가",
+  "meaning_en": "A professional who photographs weddings.",
+  "examples": [
+   {
+    "en": "Our <b>wedding photographer</b> was amazing.",
+    "ko": "웨딩 사진작가가 정말 훌륭했다."
+   }
+  ],
+  "note": "photographer는 사진작가예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "guidance cut",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "실적 전망 하향",
+  "meaning_en": "Lowering a company's forecast of future earnings.",
+  "examples": [
+   {
+    "en": "The <b>guidance cut</b> spooked investors.",
+    "ko": "실적 전망 하향에 투자자들이 겁을 먹었다."
+   }
+  ],
+  "note": "spook은 겁주다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stock buyback",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자사주 매입",
+  "meaning_en": "A company buying back its own shares.",
+  "examples": [
+   {
+    "en": "The <b>stock buyback</b> lifted the price.",
+    "ko": "자사주 매입으로 주가가 올랐다."
+   }
+  ],
+  "note": "share repurchase라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dividend payout",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "배당금 지급",
+  "meaning_en": "Money paid to shareholders from profits.",
+  "examples": [
+   {
+    "en": "The <b>dividend payout</b> was raised.",
+    "ko": "배당금 지급액이 늘었다."
+   }
+  ],
+  "note": "payout은 지급금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "share price",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "주가",
+  "meaning_en": "The price of one share of a company.",
+  "examples": [
+   {
+    "en": "The <b>share price</b> doubled in a year.",
+    "ko": "주가가 1년 만에 두 배가 됐다."
+   }
+  ],
+  "note": "stock price라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trading volume",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "거래량",
+  "meaning_en": "The number of shares traded.",
+  "examples": [
+   {
+    "en": "<b>Trading volume</b> was unusually high.",
+    "ko": "거래량이 이례적으로 많았다."
+   }
+  ],
+  "note": "volume은 양이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blue-chip stock",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "우량주",
+  "meaning_en": "Shares of a large, stable company.",
+  "examples": [
+   {
+    "en": "My dad only buys <b>blue-chip stocks</b>.",
+    "ko": "아빠는 우량주만 사신다."
+   }
+  ],
+  "note": "포커의 가장 비싼 칩에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emerging markets",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "신흥 시장",
+  "meaning_en": "Developing economies growing fast.",
+  "examples": [
+   {
+    "en": "Investors fled <b>emerging markets</b>.",
+    "ko": "투자자들이 신흥 시장에서 빠져나갔다."
+   }
+  ],
+  "note": "emerge는 떠오르다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "commodity prices",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "원자재 가격",
+  "meaning_en": "Prices of raw goods like oil and wheat.",
+  "examples": [
+   {
+    "en": "<b>Commodity prices</b> surged this year.",
+    "ko": "올해 원자재 가격이 급등했다."
+   }
+  ],
+  "note": "commodity는 상품, 원자재예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raw materials",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "원자재, 원료",
+  "meaning_en": "Basic materials used to make products.",
+  "examples": [
+   {
+    "en": "The cost of <b>raw materials</b> keeps rising.",
+    "ko": "원자재 비용이 계속 오른다."
+   }
+  ],
+  "note": "raw는 가공되지 않은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "supply shortage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공급 부족",
+  "meaning_en": "Not enough of a product available.",
+  "examples": [
+   {
+    "en": "A <b>supply shortage</b> delayed production.",
+    "ko": "공급 부족으로 생산이 지연됐다."
+   }
+  ],
+  "note": "shortage는 부족이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chip shortage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반도체 부족",
+  "meaning_en": "A lack of computer chips.",
+  "examples": [
+   {
+    "en": "The <b>chip shortage</b> hit car makers.",
+    "ko": "반도체 부족이 자동차 업체를 강타했다."
+   }
+  ],
+  "note": "chip은 반도체 칩이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shipping costs",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "운송비",
+  "meaning_en": "The cost of moving goods.",
+  "examples": [
+   {
+    "en": "<b>Shipping costs</b> tripled during the crisis.",
+    "ko": "위기 동안 운송비가 세 배가 됐다."
+   }
+  ],
+  "note": "shipping은 배송, 해운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "freight rates",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "운임",
+  "meaning_en": "Prices charged to carry cargo.",
+  "examples": [
+   {
+    "en": "<b>Freight rates</b> are finally falling.",
+    "ko": "운임이 마침내 내려가고 있다."
+   }
+  ],
+  "note": "freight는 화물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "port congestion",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "항만 적체",
+  "meaning_en": "Too many ships waiting at a port.",
+  "examples": [
+   {
+    "en": "<b>Port congestion</b> delayed holiday deliveries.",
+    "ko": "항만 적체로 연휴 배송이 늦어졌다."
+   }
+  ],
+  "note": "congestion은 혼잡이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade route",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무역로, 교역로",
+  "meaning_en": "A path used for moving goods between regions.",
+  "examples": [
+   {
+    "en": "The canal is a key <b>trade route</b>.",
+    "ko": "그 운하는 핵심 무역로다."
+   }
+  ],
+  "note": "route는 경로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "free trade agreement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자유 무역 협정",
+  "meaning_en": "A deal removing trade barriers.",
+  "examples": [
+   {
+    "en": "The two nations signed a <b>free trade agreement</b>.",
+    "ko": "두 나라가 자유 무역 협정을 맺었다."
+   }
+  ],
+  "note": "FTA로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "import quota",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수입 할당량",
+  "meaning_en": "A limit on how much can be imported.",
+  "examples": [
+   {
+    "en": "The government set an <b>import quota</b> on rice.",
+    "ko": "정부가 쌀 수입 할당량을 정했다."
+   }
+  ],
+  "note": "quota는 할당량이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "export ban",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수출 금지",
+  "meaning_en": "A rule stopping goods from being sold abroad.",
+  "examples": [
+   {
+    "en": "An <b>export ban</b> on wheat raised prices.",
+    "ko": "밀 수출 금지로 가격이 올랐다."
+   }
+  ],
+  "note": "ban은 금지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "anti-dumping duty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반덤핑 관세",
+  "meaning_en": "A tax on imports sold below fair price.",
+  "examples": [
+   {
+    "en": "They imposed an <b>anti-dumping duty</b> on steel.",
+    "ko": "철강에 반덤핑 관세를 부과했다."
+   }
+  ],
+  "note": "duty는 관세예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade embargo",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "무역 금수 조치",
+  "meaning_en": "A ban on trade with a country.",
+  "examples": [
+   {
+    "en": "The <b>trade embargo</b> lasted decades.",
+    "ko": "무역 금수 조치는 수십 년간 이어졌다."
+   }
+  ],
+  "note": "embargo는 금지령이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "economic sanctions",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경제 제재",
+  "meaning_en": "Penalties limiting trade with a country.",
+  "examples": [
+   {
+    "en": "<b>Economic sanctions</b> hurt ordinary people.",
+    "ko": "경제 제재는 일반 국민에게 피해를 준다."
+   }
+  ],
+  "note": "sanction은 제재예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "foreign investment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외국인 투자",
+  "meaning_en": "Money invested by people or firms from abroad.",
+  "examples": [
+   {
+    "en": "The city attracted <b>foreign investment</b>.",
+    "ko": "그 도시는 외국인 투자를 유치했다."
+   }
+  ],
+  "note": "FDI는 외국인 직접 투자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "joint venture",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "합작 투자, 합작 회사",
+  "meaning_en": "A business started by two companies together.",
+  "examples": [
+   {
+    "en": "They formed a <b>joint venture</b> in China.",
+    "ko": "그들은 중국에 합작 회사를 세웠다."
+   }
+  ],
+  "note": "JV로 줄여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "multinational corporation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "다국적 기업",
+  "meaning_en": "A company operating in many countries.",
+  "examples": [
+   {
+    "en": "She works for a <b>multinational corporation</b>.",
+    "ko": "그녀는 다국적 기업에서 일한다."
+   }
+  ],
+  "note": "multinational만 써도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "parent company",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "모회사",
+  "meaning_en": "A company that owns other companies.",
+  "examples": [
+   {
+    "en": "Its <b>parent company</b> is in Japan.",
+    "ko": "그곳의 모회사는 일본에 있다."
+   }
+  ],
+  "note": "subsidiary는 자회사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "monopoly power",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "독점력",
+  "meaning_en": "A company's ability to control a market alone.",
+  "examples": [
+   {
+    "en": "Regulators targeted its <b>monopoly power</b>.",
+    "ko": "규제 당국이 그 회사의 독점력을 겨냥했다."
+   }
+  ],
+  "note": "monopoly는 독점이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "antitrust law",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "반독점법",
+  "meaning_en": "Laws preventing unfair business monopolies.",
+  "examples": [
+   {
+    "en": "The merger violated <b>antitrust law</b>.",
+    "ko": "그 합병은 반독점법 위반이었다."
+   }
+  ],
+  "note": "trust는 기업 연합을 뜻해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "price fixing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가격 담합",
+  "meaning_en": "Companies secretly agreeing on prices.",
+  "examples": [
+   {
+    "en": "Three firms were fined for <b>price fixing</b>.",
+    "ko": "세 회사가 가격 담합으로 벌금을 냈다."
+   }
+  ],
+  "note": "fix는 정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market manipulation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시세 조종",
+  "meaning_en": "Illegally influencing market prices.",
+  "examples": [
+   {
+    "en": "He was charged with <b>market manipulation</b>.",
+    "ko": "그는 시세 조종 혐의로 기소됐다."
+   }
+  ],
+  "note": "manipulate는 조작하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "regulatory approval",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "규제 당국 승인",
+  "meaning_en": "Official permission from a regulator.",
+  "examples": [
+   {
+    "en": "The drug still needs <b>regulatory approval</b>.",
+    "ko": "그 약은 아직 당국 승인이 필요하다."
+   }
+  ],
+  "note": "regulator는 규제 기관이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "compliance officer",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "준법 감시인",
+  "meaning_en": "An employee who ensures rules are followed.",
+  "examples": [
+   {
+    "en": "Ask the <b>compliance officer</b> first.",
+    "ko": "먼저 준법 감시인에게 물어봐."
+   }
+  ],
+  "note": "comply는 따르다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "internal audit",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "내부 감사",
+  "meaning_en": "A company's own review of its finances.",
+  "examples": [
+   {
+    "en": "The <b>internal audit</b> found missing funds.",
+    "ko": "내부 감사에서 사라진 자금이 발견됐다."
+   }
+  ],
+  "note": "audit은 감사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "external auditor",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "외부 감사인",
+  "meaning_en": "An independent accountant who checks a company's books.",
+  "examples": [
+   {
+    "en": "The <b>external auditor</b> signed off on the accounts.",
+    "ko": "외부 감사인이 회계를 승인했다."
+   }
+  ],
+  "note": "books는 장부예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "accounting fraud",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "회계 부정, 분식 회계",
+  "meaning_en": "Falsifying financial records.",
+  "examples": [
+   {
+    "en": "The CEO was jailed for <b>accounting fraud</b>.",
+    "ko": "CEO가 분식 회계로 수감됐다."
+   }
+  ],
+  "note": "falsify는 위조하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Ponzi scheme",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "폰지 사기, 다단계 금융 사기",
+  "meaning_en": "A fraud paying old investors with new investors' money.",
+  "examples": [
+   {
+    "en": "The fund was a <b>Ponzi scheme</b>.",
+    "ko": "그 펀드는 폰지 사기였다."
+   }
+  ],
+  "note": "찰스 폰지의 이름에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pyramid scheme",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "피라미드 사기",
+  "meaning_en": "A scam that profits from recruiting members.",
+  "examples": [
+   {
+    "en": "That \"opportunity\" is a <b>pyramid scheme</b>.",
+    "ko": "그 '기회'는 피라미드 사기야."
+   }
+  ],
+  "note": "scheme은 계략이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax fraud",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "조세 포탈",
+  "meaning_en": "Illegally avoiding taxes.",
+  "examples": [
+   {
+    "en": "He was convicted of <b>tax fraud</b>.",
+    "ko": "그는 조세 포탈로 유죄 판결을 받았다."
+   }
+  ],
+  "note": "tax evasion이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wire fraud",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "통신 사기",
+  "meaning_en": "Fraud using phone, email or the internet.",
+  "examples": [
+   {
+    "en": "She faces charges of <b>wire fraud</b>.",
+    "ko": "그녀는 통신 사기 혐의를 받고 있다."
+   }
+  ],
+  "note": "미국 법률 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "identity fraud",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "명의 도용 사기",
+  "meaning_en": "Using someone's personal details to commit fraud.",
+  "examples": [
+   {
+    "en": "<b>Identity fraud</b> left her in debt.",
+    "ko": "명의 도용으로 그녀는 빚을 지게 됐다."
+   }
+  ],
+  "note": "identity theft와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "credit card fraud",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "신용카드 사기",
+  "meaning_en": "Unauthorized use of someone's card.",
+  "examples": [
+   {
+    "en": "The bank flagged possible <b>credit card fraud</b>.",
+    "ko": "은행이 신용카드 부정 사용 가능성을 알렸다."
+   }
+  ],
+  "note": "flag는 경고 표시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insurance fraud",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "보험 사기",
+  "meaning_en": "Faking a claim to get insurance money.",
+  "examples": [
+   {
+    "en": "Staging the crash was <b>insurance fraud</b>.",
+    "ko": "사고를 꾸민 건 보험 사기였다."
+   }
+  ],
+  "note": "stage는 연출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "money mule",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대포통장 명의자, 자금 운반책",
+  "meaning_en": "Someone who moves stolen money for criminals.",
+  "examples": [
+   {
+    "en": "Students are being recruited as <b>money mules</b>.",
+    "ko": "학생들이 자금 운반책으로 포섭되고 있다."
+   }
+  ],
+  "note": "mule은 노새, 운반책이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "burner phone",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "대포폰",
+  "meaning_en": "A cheap phone used briefly to stay anonymous.",
+  "examples": [
+   {
+    "en": "The dealer used a <b>burner phone</b>.",
+    "ko": "그 판매상은 대포폰을 썼다."
+   }
+  ],
+  "note": "burn은 쓰고 버리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crypto exchange",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "암호화폐 거래소",
+  "meaning_en": "A platform for trading cryptocurrency.",
+  "examples": [
+   {
+    "en": "The <b>crypto exchange</b> froze withdrawals.",
+    "ko": "암호화폐 거래소가 출금을 동결했다."
+   }
+  ],
+  "note": "crypto는 cryptocurrency의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hot wallet",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "핫 월렛",
+  "meaning_en": "A crypto wallet connected to the internet.",
+  "examples": [
+   {
+    "en": "Hackers drained the <b>hot wallet</b>.",
+    "ko": "해커들이 핫 월렛을 털어 갔다."
+   }
+  ],
+  "note": "cold wallet은 오프라인 지갑이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "digital currency",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "디지털 화폐",
+  "meaning_en": "Money that exists only electronically.",
+  "examples": [
+   {
+    "en": "The central bank is testing a <b>digital currency</b>.",
+    "ko": "중앙은행이 디지털 화폐를 시험 중이다."
+   }
+  ],
+  "note": "currency는 통화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stablecoin",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "스테이블코인",
+  "meaning_en": "A cryptocurrency tied to a stable asset.",
+  "examples": [
+   {
+    "en": "A <b>stablecoin</b> is pegged to the dollar.",
+    "ko": "스테이블코인은 달러에 연동된다."
+   }
+  ],
+  "note": "peg는 고정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "NFT",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "대체 불가 토큰, NFT",
+  "meaning_en": "A unique digital token proving ownership.",
+  "examples": [
+   {
+    "en": "He paid thousands for an <b>NFT</b> of a cartoon ape.",
+    "ko": "그는 만화 원숭이 NFT에 수천 달러를 냈다."
+   }
+  ],
+  "note": "non-fungible token의 약자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "line item",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "항목별 예산",
+  "meaning_en": "A single entry in a budget.",
+  "examples": [
+   {
+    "en": "Marketing is the biggest <b>line item</b>.",
+    "ko": "마케팅이 가장 큰 예산 항목이다."
+   }
+  ],
+  "note": "line은 줄, 항목이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cost-of-living crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "생활비 위기",
+  "meaning_en": "A sharp rise in everyday costs.",
+  "examples": [
+   {
+    "en": "The <b>cost-of-living crisis</b> forced many to cut back.",
+    "ko": "생활비 위기로 많은 이들이 지출을 줄였다."
+   }
+  ],
+  "note": "cut back은 줄이다예요."
+ }
+]

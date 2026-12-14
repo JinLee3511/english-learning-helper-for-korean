@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "river bank",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "강둑, 강가",
+  "meaning_en": "The land along the side of a river.",
+  "examples": [
+   {
+    "en": "We had a picnic on the <b>river bank</b>.",
+    "ko": "강가에서 소풍을 했다."
+   }
+  ],
+  "note": "riverbank로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sand dune",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "모래 언덕, 사구",
+  "meaning_en": "A hill of sand formed by wind.",
+  "examples": [
+   {
+    "en": "We rode camels over the <b>sand dunes</b>.",
+    "ko": "낙타를 타고 모래 언덕을 넘었다."
+   }
+  ],
+  "note": "dune은 사구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bamboo forest",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "대나무 숲",
+  "meaning_en": "A forest of bamboo.",
+  "examples": [
+   {
+    "en": "The <b>bamboo forest</b> was quiet and green.",
+    "ko": "대나무 숲은 조용하고 푸르렀다."
+   }
+  ],
+  "note": "bamboo는 대나무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pine tree",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소나무",
+  "meaning_en": "An evergreen tree with needles.",
+  "examples": [
+   {
+    "en": "The cabin is surrounded by <b>pine trees</b>.",
+    "ko": "오두막은 소나무로 둘러싸여 있다."
+   }
+  ],
+  "note": "needle은 바늘잎이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "autumn leaves",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "단풍",
+  "meaning_en": "Leaves that change color in fall.",
+  "examples": [
+   {
+    "en": "We drove up the mountain to see the <b>autumn leaves</b>.",
+    "ko": "단풍을 보러 산으로 차를 몰았다."
+   }
+  ],
+  "note": "fall foliage라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cherry blossom",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벚꽃",
+  "meaning_en": "The pink flower of a cherry tree.",
+  "examples": [
+   {
+    "en": "The <b>cherry blossoms</b> peak in early April.",
+    "ko": "벚꽃은 4월 초에 절정이다."
+   }
+  ],
+  "note": "peak은 절정에 이르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wildflower",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "들꽃, 야생화",
+  "meaning_en": "A flower that grows naturally.",
+  "examples": [
+   {
+    "en": "The field was full of <b>wildflowers</b>.",
+    "ko": "들판이 들꽃으로 가득했다."
+   }
+  ],
+  "note": "wild는 야생의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vegetable garden",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "텃밭",
+  "meaning_en": "A garden for growing vegetables.",
+  "examples": [
+   {
+    "en": "Dad grows tomatoes in his <b>vegetable garden</b>.",
+    "ko": "아빠는 텃밭에서 토마토를 기르신다."
+   }
+  ],
+  "note": "kitchen garden이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "farmers market",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "파머스 마켓, 농산물 장터",
+  "meaning_en": "A market where farmers sell their produce.",
+  "examples": [
+   {
+    "en": "I buy eggs at the <b>farmers market</b>.",
+    "ko": "계란은 농산물 장터에서 산다."
+   }
+  ],
+  "note": "produce는 농산물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hiking trail",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "등산로, 산책로",
+  "meaning_en": "A path for walking in nature.",
+  "examples": [
+   {
+    "en": "This <b>hiking trail</b> takes about two hours.",
+    "ko": "이 등산로는 두 시간쯤 걸린다."
+   }
+  ],
+  "note": "trail은 오솔길이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mountain peak",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "산봉우리",
+  "meaning_en": "The top of a mountain.",
+  "examples": [
+   {
+    "en": "Snow covered the <b>mountain peak</b>.",
+    "ko": "산봉우리가 눈으로 덮였다."
+   }
+  ],
+  "note": "peak은 꼭대기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "observation deck",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "전망대",
+  "meaning_en": "A high platform for viewing scenery.",
+  "examples": [
+   {
+    "en": "The <b>observation deck</b> is on the 100th floor.",
+    "ko": "전망대는 100층에 있다."
+   }
+  ],
+  "note": "deck은 갑판, 층이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lighthouse",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "등대",
+  "meaning_en": "A tower with a light that guides ships.",
+  "examples": [
+   {
+    "en": "We walked out to the <b>lighthouse</b>.",
+    "ko": "등대까지 걸어갔다."
+   }
+  ],
+  "note": "light + house예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fishing boat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어선, 낚싯배",
+  "meaning_en": "A boat used for fishing.",
+  "examples": [
+   {
+    "en": "<b>Fishing boats</b> came back at dawn.",
+    "ko": "어선들이 새벽에 돌아왔다."
+   }
+  ],
+  "note": "fisherman은 어부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boardwalk",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "해변 산책로",
+  "meaning_en": "A wooden path along a beach.",
+  "examples": [
+   {
+    "en": "We strolled along the <b>boardwalk</b>.",
+    "ko": "해변 산책로를 따라 거닐었다."
+   }
+  ],
+  "note": "stroll은 거닐다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beach umbrella",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "파라솔",
+  "meaning_en": "A large umbrella for shade on the beach.",
+  "examples": [
+   {
+    "en": "Let's set up the <b>beach umbrella</b> here.",
+    "ko": "파라솔 여기 펴자."
+   }
+  ],
+  "note": "'파라솔'은 parasol이지만 beach umbrella가 더 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sun lounger",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "선베드",
+  "meaning_en": "A reclining chair for sunbathing.",
+  "examples": [
+   {
+    "en": "All the <b>sun loungers</b> were taken.",
+    "ko": "선베드가 다 찼다."
+   }
+  ],
+  "note": "미국은 lounge chair라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jellyfish",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해파리",
+  "meaning_en": "A soft sea animal that can sting.",
+  "examples": [
+   {
+    "en": "I got stung by a <b>jellyfish</b>.",
+    "ko": "해파리에 쏘였다."
+   }
+  ],
+  "note": "sting은 쏘다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sea turtle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바다거북",
+  "meaning_en": "A large turtle that lives in the ocean.",
+  "examples": [
+   {
+    "en": "We swam with <b>sea turtles</b> in Hawaii.",
+    "ko": "하와이에서 바다거북과 수영했다."
+   }
+  ],
+  "note": "turtle은 거북이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whale watching",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "고래 관광",
+  "meaning_en": "Taking a boat trip to see whales.",
+  "examples": [
+   {
+    "en": "<b>Whale watching</b> was the highlight of the trip.",
+    "ko": "고래 관광이 여행의 하이라이트였다."
+   }
+  ],
+  "note": "highlight는 백미예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bird watching",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "탐조, 새 관찰",
+  "meaning_en": "Observing wild birds as a hobby.",
+  "examples": [
+   {
+    "en": "My uncle loves <b>bird watching</b>.",
+    "ko": "삼촌은 새 관찰을 좋아하신다."
+   }
+  ],
+  "note": "birding이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stray cat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "길고양이",
+  "meaning_en": "A cat with no home.",
+  "examples": [
+   {
+    "en": "She feeds the <b>stray cats</b> in the alley.",
+    "ko": "그녀는 골목의 길고양이에게 밥을 준다."
+   }
+  ],
+  "note": "stray는 길 잃은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stray dog",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "유기견, 떠돌이 개",
+  "meaning_en": "A dog with no owner.",
+  "examples": [
+   {
+    "en": "A <b>stray dog</b> followed me home.",
+    "ko": "떠돌이 개가 집까지 따라왔다."
+   }
+  ],
+  "note": "abandoned dog는 버려진 개예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "animal shelter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "동물 보호소",
+  "meaning_en": "A place caring for homeless animals.",
+  "examples": [
+   {
+    "en": "We adopted our cat from an <b>animal shelter</b>.",
+    "ko": "보호소에서 고양이를 입양했다."
+   }
+  ],
+  "note": "shelter는 쉼터예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pet adoption",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반려동물 입양",
+  "meaning_en": "Taking a pet from a shelter into your home.",
+  "examples": [
+   {
+    "en": "The park held a <b>pet adoption</b> event.",
+    "ko": "공원에서 반려동물 입양 행사가 열렸다."
+   }
+  ],
+  "note": "adopt는 입양하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guide dog",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안내견",
+  "meaning_en": "A dog trained to help blind people.",
+  "examples": [
+   {
+    "en": "Please don't pet the <b>guide dog</b>.",
+    "ko": "안내견은 쓰다듬지 마세요."
+   }
+  ],
+  "note": "service dog는 보조견 전체예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guard dog",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경비견",
+  "meaning_en": "A dog trained to protect property.",
+  "examples": [
+   {
+    "en": "Beware of the <b>guard dog</b>.",
+    "ko": "경비견 주의."
+   }
+  ],
+  "note": "beware of는 조심하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lap dog",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "애완용 소형견, 아부꾼",
+  "meaning_en": "A small dog that sits on laps; a servile person.",
+  "examples": [
+   {
+    "en": "He's just the boss's <b>lap dog</b>.",
+    "ko": "그는 그냥 사장의 충견일 뿐이다."
+   }
+  ],
+  "note": "비유로 아첨꾼을 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "house cat",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집고양이",
+  "meaning_en": "A cat that lives indoors.",
+  "examples": [
+   {
+    "en": "Our <b>house cat</b> never goes outside.",
+    "ko": "우리 집고양이는 절대 밖에 안 나간다."
+   }
+  ],
+  "note": "indoor cat이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pet owner",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반려인",
+  "meaning_en": "A person who has a pet.",
+  "examples": [
+   {
+    "en": "<b>Pet owners</b> must clean up after their dogs.",
+    "ko": "반려인은 개 배설물을 치워야 한다."
+   }
+  ],
+  "note": "clean up after는 뒤처리하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dog park",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "애견 놀이터",
+  "meaning_en": "A park where dogs can run off the leash.",
+  "examples": [
+   {
+    "en": "We go to the <b>dog park</b> every evening.",
+    "ko": "매일 저녁 애견 놀이터에 간다."
+   }
+  ],
+  "note": "off the leash는 목줄 없이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dog groomer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "애견 미용사",
+  "meaning_en": "A person who washes and trims dogs.",
+  "examples": [
+   {
+    "en": "The <b>dog groomer</b> gave him a summer cut.",
+    "ko": "애견 미용사가 여름 컷을 해 줬다."
+   }
+  ],
+  "note": "groom은 손질하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cat litter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고양이 모래",
+  "meaning_en": "Sand-like material for a cat's toilet box.",
+  "examples": [
+   {
+    "en": "We're out of <b>cat litter</b>.",
+    "ko": "고양이 모래가 떨어졌다."
+   }
+  ],
+  "note": "litter box는 화장실 통이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "goldfish bowl",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "금붕어 어항",
+  "meaning_en": "A round glass bowl for goldfish.",
+  "examples": [
+   {
+    "en": "The <b>goldfish bowl</b> needs fresh water.",
+    "ko": "금붕어 어항 물을 갈아야 한다."
+   }
+  ],
+  "note": "비유로 사생활이 없는 상황도 뜻해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bee sting",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "벌에 쏘임",
+  "meaning_en": "An injury from a bee.",
+  "examples": [
+   {
+    "en": "I'm allergic to <b>bee stings</b>.",
+    "ko": "나는 벌에 쏘이면 알레르기가 있다."
+   }
+  ],
+  "note": "sting은 침이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insect repellent",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벌레 퇴치제, 모기 기피제",
+  "meaning_en": "A spray that keeps insects away.",
+  "examples": [
+   {
+    "en": "Put on <b>insect repellent</b> before the hike.",
+    "ko": "등산 전에 벌레 퇴치제를 뿌려."
+   }
+  ],
+  "note": "repel은 쫓아내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spider web",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "거미줄",
+  "meaning_en": "A net spun by a spider.",
+  "examples": [
+   {
+    "en": "There's a <b>spider web</b> in the corner.",
+    "ko": "구석에 거미줄이 있다."
+   }
+  ],
+  "note": "cobweb은 오래된 거미줄이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "anthill",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개미집, 개미총",
+  "meaning_en": "A mound built by ants.",
+  "examples": [
+   {
+    "en": "The kids watched the <b>anthill</b> for an hour.",
+    "ko": "아이들이 개미집을 한 시간 동안 봤다."
+   }
+  ],
+  "note": "ant hill로 띄어 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wasp nest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "말벌 집",
+  "meaning_en": "A nest made by wasps.",
+  "examples": [
+   {
+    "en": "There's a <b>wasp nest</b> under the roof.",
+    "ko": "지붕 아래에 말벌 집이 있다."
+   }
+  ],
+  "note": "hornet은 큰 말벌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "migrating birds",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "철새",
+  "meaning_en": "Birds that travel with the seasons.",
+  "examples": [
+   {
+    "en": "<b>Migrating birds</b> stop at this lake.",
+    "ko": "철새들이 이 호수에 들른다."
+   }
+  ],
+  "note": "migrate는 이동하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sunflower field",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "해바라기밭",
+  "meaning_en": "A field of sunflowers.",
+  "examples": [
+   {
+    "en": "We took photos in a <b>sunflower field</b>.",
+    "ko": "해바라기밭에서 사진을 찍었다."
+   }
+  ],
+  "note": "field는 밭, 들판이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rain forest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "열대 우림",
+  "meaning_en": "A thick tropical forest with heavy rain.",
+  "examples": [
+   {
+    "en": "The <b>rain forest</b> is home to many species.",
+    "ko": "열대 우림엔 많은 생물종이 산다."
+   }
+  ],
+  "note": "rainforest로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "maple leaf",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단풍잎",
+  "meaning_en": "The leaf of a maple tree.",
+  "examples": [
+   {
+    "en": "The <b>maple leaf</b> is on Canada's flag.",
+    "ko": "캐나다 국기엔 단풍잎이 있다."
+   }
+  ],
+  "note": "maple은 단풍나무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tide pool",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조수 웅덩이",
+  "meaning_en": "A pool of seawater left by the tide.",
+  "examples": [
+   {
+    "en": "We found crabs in a <b>tide pool</b>.",
+    "ko": "조수 웅덩이에서 게를 찾았다."
+   }
+  ],
+  "note": "tide는 조수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "petting farm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "체험 농장",
+  "meaning_en": "A farm where kids can touch animals.",
+  "examples": [
+   {
+    "en": "The kids fed goats at the <b>petting farm</b>.",
+    "ko": "아이들이 체험 농장에서 염소에게 먹이를 줬다."
+   }
+  ],
+  "note": "petting zoo와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "butterfly garden",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나비 정원",
+  "meaning_en": "A garden designed to attract butterflies.",
+  "examples": [
+   {
+    "en": "The museum has a <b>butterfly garden</b>.",
+    "ko": "그 박물관엔 나비 정원이 있다."
+   }
+  ],
+  "note": "attract는 끌어들이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "police dog",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경찰견",
+  "meaning_en": "A dog trained to help police.",
+  "examples": [
+   {
+    "en": "The <b>police dog</b> found the bag.",
+    "ko": "경찰견이 가방을 찾아냈다."
+   }
+  ],
+  "note": "K-9이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hamster cage",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "햄스터 우리",
+  "meaning_en": "A cage for a pet hamster.",
+  "examples": [
+   {
+    "en": "Clean the <b>hamster cage</b> on Saturdays.",
+    "ko": "토요일마다 햄스터 우리를 청소해."
+   }
+  ],
+  "note": "cage는 우리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dolphin show",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "돌고래 쇼",
+  "meaning_en": "A performance by trained dolphins.",
+  "examples": [
+   {
+    "en": "Some people avoid <b>dolphin shows</b> now.",
+    "ko": "요즘 돌고래 쇼를 피하는 사람들이 있다."
+   }
+  ],
+  "note": "동물 복지 논쟁이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mosquito net",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모기장",
+  "meaning_en": "A net that keeps mosquitoes away while sleeping.",
+  "examples": [
+   {
+    "en": "Sleep under a <b>mosquito net</b>.",
+    "ko": "모기장 안에서 자."
+   }
+  ],
+  "note": "net은 그물이에요."
+ }
+]

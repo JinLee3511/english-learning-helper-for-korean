@@ -49,7 +49,7 @@
     margin: 0; letter-spacing: -0.02em; font-weight: 800;
   }
   .speak {
-    flex: none; margin-top: 4px; border: 1px solid var(--line); background: var(--chip); color: var(--ink);
+    flex: none; border: 1px solid var(--line); background: var(--chip); color: var(--ink);
     width: 52px; height: 52px; border-radius: 50%; cursor: pointer; font-size: 22px;
   }
   .speak:hover { border-color: var(--accent); }
@@ -86,6 +86,56 @@
     -webkit-tap-highlight-color: transparent;
   }
   .levels button[aria-pressed="true"] { background: var(--chip); color: var(--accent); }
+  .tools {
+    width: 100%; max-width: 680px; display: grid; grid-template-columns: 1fr auto;
+    gap: 8px; margin: -6px 0 14px; flex: none;
+  }
+  .tool {
+    border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer;
+    font: inherit; font-size: 16px; font-weight: 700; padding: 11px 16px; border-radius: 14px;
+    text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tool.on { border-color: var(--accent); color: var(--accent); }
+  .tool .dim { color: var(--muted); font-weight: 600; }
+  .tool.on .dim { color: inherit; }
+  .btns { flex: none; display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+  .star {
+    flex: none; border: 1px solid var(--line); background: var(--chip); color: var(--muted);
+    width: 52px; height: 52px; border-radius: 50%; cursor: pointer; font-size: 24px; line-height: 1;
+  }
+  .star[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+  .star:hover { border-color: var(--accent); }
+  .empty { text-align: center; padding: 24px 0; }
+  .sheet-bg {
+    position: fixed; inset: 0; background: rgba(0,0,0,.6); z-index: 10;
+    display: flex; align-items: flex-end; justify-content: center;
+  }
+  .sheet-bg[hidden] { display: none; }
+  .sheet {
+    width: 100%; max-width: 680px; max-height: 85dvh; overflow-y: auto;
+    background: var(--card); border: 1px solid var(--line); border-bottom: 0;
+    border-radius: 28px 28px 0 0; padding: 24px 20px calc(20px + env(safe-area-inset-bottom));
+    animation: up .2s ease;
+  }
+  @media (min-width: 720px) {
+    .sheet-bg { align-items: center; }
+    .sheet { border-radius: 28px; border-bottom: 1px solid var(--line); }
+  }
+  @keyframes up { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+  .sheet h2 { font-size: 22px; margin: 0 0 18px; }
+  .group { margin-bottom: 22px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips button {
+    border: 1px solid var(--line); background: var(--chip); color: var(--ink); cursor: pointer;
+    font: inherit; font-size: 17px; padding: 9px 16px; border-radius: 999px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .chips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #1a1405; font-weight: 700; }
+  .sheet-actions { display: grid; grid-template-columns: auto 1fr; gap: 8px; }
+  .sheet-actions button { border: 0; font: inherit; font-size: 18px; font-weight: 800; padding: 16px 20px; border-radius: 16px; cursor: pointer; }
+  .reset { background: var(--chip); color: var(--muted); }
+  .done { background: var(--accent); color: #1a1405; }
 </style>
 </head>
 <body>
@@ -97,27 +147,78 @@
   <button data-level="advanced">고급</button>
 </nav>
 
+<div class="tools">
+  <button class="tool" id="filterBtn" aria-haspopup="dialog"></button>
+  <button class="tool" id="favBtn" aria-pressed="false"></button>
+</div>
+
 <main class="card" id="card" aria-live="polite"></main>
 
-<span class="hint">스페이스바 / → 로 다음</span>
+<span class="hint">스페이스바 / → 다음 · F 즐겨찾기</span>
 <div class="actions">
   <button class="next" id="next">다음 표현 →</button>
+</div>
+
+<div class="sheet-bg" id="sheetBg" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <h2 id="sheetTitle">분류별로 보기</h2>
+    <div class="group">
+      <div class="label">종류</div>
+      <div class="chips" id="typeChips"></div>
+    </div>
+    <div class="group">
+      <div class="label">상황</div>
+      <div class="chips" id="ctxChips"></div>
+    </div>
+    <div class="sheet-actions">
+      <button class="reset" id="resetBtn">초기화</button>
+      <button class="done" id="doneBtn">보기</button>
+    </div>
+  </div>
 </div>
 
 <script>
 // 데이터 구조
 //   data/manifest.json                  난이도별 조각 수
 //   data/{beginner|intermediate|advanced}/{n}.json   표현 500개씩
-// 선택한 난이도의 조각 하나만 불러와서 섞어 보여주고, 거의 다 보면 다른 조각을 미리 불러옵니다.
+// 분류 필터가 없으면 선택한 난이도의 조각 하나만 불러와서 섞어 보여주고, 거의 다 보면 다른 조각을 미리 불러옵니다.
+// 분류 필터가 있으면 선택한 난이도의 조각을 모두 불러와서 걸러 냅니다.
+// 즐겨찾기는 표현 전체를 localStorage('favorites')에 저장합니다 (데이터를 다시 불러오지 않아도 볼 수 있게).
 const LEVELS = { all: '전체', beginner: '초급', intermediate: '중급', advanced: '고급' };
+const TYPES = ['회화 표현', '관용구', '구동사', '슬랭', '단어'];
+const CONTEXTS = ['일상', '직장', '영화·드라마', '뉴스', '관계', '감정', '건강', '음식', '여행', '학교', '돈', '쇼핑', 'SNS·인터넷'];
+const CONTEXT_ALIAS = {
+  '연애': '관계', '대화': '일상', '스포츠': '일상', '음악': '일상',
+  'SNS': 'SNS·인터넷', '문자': 'SNS·인터넷', '인터넷': 'SNS·인터넷', '온라인': 'SNS·인터넷',
+};
+const typeGroup = t => t.startsWith('단어') ? '단어' : t === '감탄 표현' ? '회화 표현' : t;
+const ctxGroup = c => { const f = c.split(' · ')[0]; return CONTEXT_ALIAS[f] || f; };
+
 const card = document.getElementById('card');
 const levelNav = document.getElementById('levels');
+const filterBtn = document.getElementById('filterBtn');
+const favBtn = document.getElementById('favBtn');
+const sheetBg = document.getElementById('sheetBg');
+const typeChips = document.getElementById('typeChips');
+const ctxChips = document.getElementById('ctxChips');
 
+function load(key, ok, fallback) {
+  const v = localStorage.getItem(key);
+  return ok(v) ? v : fallback;
+}
 let manifest = null;
-let level = LEVELS[localStorage.getItem('level')] ? localStorage.getItem('level') : 'all';
+let level = load('level', v => LEVELS[v], 'all');
+let type = load('type', v => TYPES.includes(v), 'all');
+let ctx = load('context', v => CONTEXTS.includes(v), 'all');
+let favOnly = localStorage.getItem('favOnly') === '1';
+let favorites = new Map();
+try {
+  for (const e of JSON.parse(localStorage.getItem('favorites') || '[]')) if (e && e.id) favorites.set(e.id, e);
+} catch {}
+
 let queue = [];
 let last = null;
-let token = 0;          // 난이도를 바꾸면 증가: 이전 난이도의 늦은 응답을 무시하기 위함
+let token = 0;          // 조건을 바꾸면 증가: 이전 조건의 늦은 응답을 무시하기 위함
 const chunkCache = new Map();
 const usedChunks = {};  // 난이도별로 이미 쓴 조각 번호
 
@@ -146,6 +247,30 @@ function speak(text) {
   speechSynthesis.speak(u);
 }
 
+function saveFavorites() {
+  try { localStorage.setItem('favorites', JSON.stringify([...favorites.values()])); } catch {}
+  updateTools();
+}
+
+function toggleFavorite(e) {
+  if (favorites.has(e.id)) favorites.delete(e.id);
+  else favorites.set(e.id, e);
+  saveFavorites();
+  const b = card.querySelector('.star');
+  if (b && last && last.id === e.id) setStar(b, favorites.has(e.id));
+}
+
+function setStar(b, on) {
+  b.textContent = on ? '★' : '☆';
+  b.setAttribute('aria-pressed', on);
+  b.title = b.ariaLabel = on ? '즐겨찾기 해제' : '즐겨찾기에 추가';
+}
+
+const levelKeys = () => level === 'all' ? Object.keys(manifest.levels) : [level];
+const matches = e =>
+  (type === 'all' || typeGroup(e.type) === type) &&
+  (ctx === 'all' || ctxGroup(e.context) === ctx);
+
 function pickChunk(lv) {
   const total = manifest.levels[lv].chunks;
   const used = usedChunks[lv] ||= new Set();
@@ -162,14 +287,22 @@ function loadChunk(lv, n) {
   if (!chunkCache.has(url)) {
     chunkCache.set(url, fetch(url)
       .then(r => { if (!r.ok) throw new Error(url); return r.json(); })
-      .then(list => list.map(e => ({ ...e, level: LEVELS[lv] })))
+      .then(list => list.map(e => ({ ...e, lv, level: LEVELS[lv] })))
       .catch(err => { chunkCache.delete(url); throw err; }));
   }
   return chunkCache.get(url);
 }
 
 async function fetchBatch() {
-  const lvs = level === 'all' ? Object.keys(manifest.levels) : [level];
+  const lvs = levelKeys();
+  if (favOnly) {
+    return shuffle([...favorites.values()].filter(e => lvs.includes(e.lv) && matches(e)));
+  }
+  if (type !== 'all' || ctx !== 'all') {
+    const all = [];
+    for (const lv of lvs) for (let n = 0; n < manifest.levels[lv].chunks; n++) all.push(loadChunk(lv, n));
+    return shuffle((await Promise.all(all)).flat().filter(matches));
+  }
   const lists = await Promise.all(lvs.map(lv => loadChunk(lv, pickChunk(lv))));
   return shuffle(lists.flat());
 }
@@ -197,7 +330,10 @@ function render(e) {
     </div>
     <div class="expr-row">
       <h1>${esc(e.expression)}</h1>
-      <button class="speak" title="발음 듣기" aria-label="발음 듣기">🔊</button>
+      <div class="btns">
+        <button class="speak" title="발음 듣기" aria-label="발음 듣기">🔊</button>
+        <button class="star"></button>
+      </div>
     </div>
     <p class="ko">${esc(e.meaning_ko)}</p>
     <p class="en">${esc(e.meaning_en)}</p>
@@ -214,19 +350,39 @@ function render(e) {
       <div class="note">${esc(e.note)}</div>
     </div>`;
   card.querySelector('.speak').onclick = () => speak(e.expression);
+  const star = card.querySelector('.star');
+  setStar(star, favorites.has(e.id));
+  star.onclick = () => toggleFavorite(e);
+}
+
+function message(title, sub) {
+  card.innerHTML = `<div class="empty"><p class="ko">${title}</p><p class="en">${sub}</p></div>`;
 }
 
 function showError() {
-  card.innerHTML = `<p class="ko">표현을 불러오지 못했어요</p>
-    <p class="en">인터넷 연결을 확인하고 다시 시도해 주세요.</p>`;
+  message('표현을 불러오지 못했어요', '인터넷 연결을 확인하고 다시 시도해 주세요.');
+}
+
+function showEmpty() {
+  last = null;
+  if (favOnly && !favorites.size) message('아직 즐겨찾기한 표현이 없어요', '카드의 ☆ 버튼을 누르면 이 브라우저에 저장돼요.');
+  else if (favOnly) message('조건에 맞는 즐겨찾기가 없어요', '난이도나 분류를 바꿔 보세요.');
+  else message('조건에 맞는 표현이 없어요', '난이도나 분류를 바꿔 보세요.');
 }
 
 async function next() {
   const my = token;
   try {
-    if (!queue.length) await refill();
+    // 즐겨찾기 모드에서 해제한 표현은 건너뜀
+    const drop = () => { if (favOnly) queue = queue.filter(e => favorites.has(e.id)); };
+    drop();
+    if (!queue.length) {
+      if (!last) message('불러오는 중…', '');
+      await refill();
+      drop();
+    }
     if (my !== token) return;
-    if (!queue.length) { showError(); return; }
+    if (!queue.length) { showEmpty(); return; }
     let e = queue.shift();
     // 조각이 바뀌는 경계에서 방금 본 표현이 또 나오지 않게
     if (last && e.id === last.id && queue.length) { queue.push(e); e = queue.shift(); }
@@ -238,41 +394,85 @@ async function next() {
   }
 }
 
-function setLevel(lv) {
-  level = lv;
-  localStorage.setItem('level', lv);
+function updateTools() {
+  const parts = [type, ctx].filter(v => v !== 'all');
+  filterBtn.innerHTML = parts.length
+    ? `분류: ${esc(parts.join(' · '))}`
+    : `분류 <span class="dim">· 전체</span>`;
+  filterBtn.classList.toggle('on', parts.length > 0);
+  favBtn.innerHTML = `${favOnly ? '★' : '☆'} 즐겨찾기 <span class="dim">${favorites.size}</span>`;
+  favBtn.classList.toggle('on', favOnly);
+  favBtn.setAttribute('aria-pressed', favOnly);
+  levelNav.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.level === level));
+  const mark = (box, cur) => box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === cur));
+  mark(typeChips, type);
+  mark(ctxChips, ctx);
+}
+
+// 조건이 바뀌면 처음부터 다시
+function restart() {
+  localStorage.setItem('level', level);
+  localStorage.setItem('type', type);
+  localStorage.setItem('context', ctx);
+  localStorage.setItem('favOnly', favOnly ? '1' : '0');
   token++;
   queue = [];
+  last = null;
   refillPromise = null;
-  levelNav.querySelectorAll('button').forEach(b => {
-    b.setAttribute('aria-pressed', b.dataset.level === lv);
-  });
-  next();
+  updateTools();
+  if (manifest) next();
 }
+
+function chips(box, list, onPick) {
+  box.innerHTML = ['all', ...list].map(v => `<button data-v="${esc(v)}">${v === 'all' ? '전체' : esc(v)}</button>`).join('');
+  box.addEventListener('click', ev => {
+    const b = ev.target.closest('button');
+    if (b) onPick(b.dataset.v);
+  });
+}
+// 시트를 열어 둔 동안에는 칩만 바꾸고, 닫을 때 한 번만 다시 불러옴
+let pending = null;
+chips(typeChips, TYPES, v => { type = v; pending = true; updateTools(); });
+chips(ctxChips, CONTEXTS, v => { ctx = v; pending = true; updateTools(); });
+
+function openSheet() { pending = false; sheetBg.hidden = false; sheetBg.querySelector('.done').focus(); }
+function closeSheet() {
+  sheetBg.hidden = true;
+  if (pending) restart();
+  filterBtn.focus();
+}
+filterBtn.onclick = openSheet;
+document.getElementById('doneBtn').onclick = closeSheet;
+document.getElementById('resetBtn').onclick = () => { type = ctx = 'all'; pending = true; updateTools(); };
+sheetBg.addEventListener('click', ev => { if (ev.target === sheetBg) closeSheet(); });
+favBtn.onclick = () => { favOnly = !favOnly; restart(); };
 
 levelNav.addEventListener('click', e => {
   const b = e.target.closest('button');
-  if (b && b.dataset.level !== level) setLevel(b.dataset.level);
+  if (b && b.dataset.level !== level) { level = b.dataset.level; restart(); }
 });
 document.getElementById('next').onclick = next;
 document.addEventListener('keydown', ev => {
+  if (!sheetBg.hidden) { if (ev.key === 'Escape') closeSheet(); return; }
   if (ev.target.closest('button') && ev.code === 'Space') return;
   if (ev.code === 'Space' || ev.key === 'ArrowRight') { ev.preventDefault(); next(); }
+  else if ((ev.key === 'f' || ev.key === 'F') && last && card.querySelector('.star')) toggleFavorite(last);
 });
 
 // 모바일: 왼쪽으로 스와이프하면 다음
 let sx = null, sy = null;
 document.addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
 document.addEventListener('touchend', e => {
-  if (sx === null) return;
+  if (sx === null || !sheetBg.hidden) { sx = sy = null; return; }
   const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
   if (dx < -60 && Math.abs(dx) > Math.abs(dy) * 1.5) next();
   sx = sy = null;
 }, { passive: true });
 
+updateTools();
 fetch('data/manifest.json')
   .then(r => r.json())
-  .then(m => { manifest = m; setLevel(level); })
+  .then(m => { manifest = m; restart(); })
   .catch(showError);
 </script>
 </body>

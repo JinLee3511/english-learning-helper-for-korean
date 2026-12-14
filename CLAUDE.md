@@ -17,4 +17,5 @@ Live: https://english-learning-helper-for-korean.vercel.app
 ## Conventions
 - Korean UI text, `word-break: keep-all`, dark theme, large type, mobile first (card scrolls inside itself, button stays below it).
 - Example sentences are original. Never quote real movie/TV lines or lyrics.
+- Filters (type/situation groups) and favorites live in `index.html`; new `type`/`context` values must map to a group there (`TYPES`, `CONTEXTS`, `CONTEXT_ALIAS`). Favorites and filter choices are kept only in the browser's localStorage.
 - Local preview: `python3 -m http.server 5173` (opening index.html as a file won't load data).

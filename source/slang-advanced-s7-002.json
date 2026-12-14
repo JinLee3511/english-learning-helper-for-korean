@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "adulting",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "어른 노릇 하기",
+  "meaning_en": "Doing grown-up tasks like paying bills.",
+  "examples": [
+   {
+    "en": "I did my taxes today. <b>Adulting</b> is hard.",
+    "ko": "오늘 세금 신고했어. 어른 노릇 힘들다."
+   }
+  ],
+  "note": "adult를 동사처럼 쓴 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mansplain",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "(남자가) 가르치려 들다",
+  "meaning_en": "When a man explains something condescendingly to a woman.",
+  "examples": [
+   {
+    "en": "He tried to <b>mansplain</b> my own job to me.",
+    "ko": "그는 내 일을 나한테 가르치려 들었다."
+   }
+  ],
+  "note": "man + explain이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "manspreading",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "쩍벌",
+  "meaning_en": "Men sitting with legs wide apart on public transport.",
+  "examples": [
+   {
+    "en": "<b>Manspreading</b> on the subway is so rude.",
+    "ko": "지하철 쩍벌은 정말 무례하다."
+   }
+  ],
+  "note": "man + spreading이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hate-watch",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "욕하면서 보다",
+  "meaning_en": "To watch a show you dislike for fun.",
+  "examples": [
+   {
+    "en": "I <b>hate-watch</b> that reality show every week.",
+    "ko": "그 리얼리티 쇼를 매주 욕하면서 본다."
+   }
+  ],
+  "note": "hate + watch예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cringey",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "오글거리는",
+  "meaning_en": "Embarrassing to watch.",
+  "examples": [
+   {
+    "en": "His old videos are so <b>cringey</b>.",
+    "ko": "그의 옛날 영상은 너무 오글거린다."
+   }
+  ],
+  "note": "cringe의 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "OTP",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "최애 커플",
+  "meaning_en": "One true pairing; your favorite fictional couple.",
+  "examples": [
+   {
+    "en": "Those two are my <b>OTP</b>.",
+    "ko": "저 둘이 내 최애 커플이야."
+   }
+  ],
+  "note": "팬덤 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "headcanon",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "팬의 개인 설정",
+  "meaning_en": "A fan's personal belief about a story not shown in it.",
+  "examples": [
+   {
+    "en": "My <b>headcanon</b> is that they got married later.",
+    "ko": "내 설정으론 둘이 나중에 결혼했어."
+   }
+  ],
+  "note": "canon은 공식 설정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fanfic",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "팬픽",
+  "meaning_en": "Stories written by fans about existing characters.",
+  "examples": [
+   {
+    "en": "She writes <b>fanfic</b> about her favorite show.",
+    "ko": "그녀는 좋아하는 드라마 팬픽을 쓴다."
+   }
+  ],
+  "note": "fan fiction의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Mary Sue",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "완벽한 주인공 캐릭터",
+  "meaning_en": "A flawless, unrealistic main character.",
+  "examples": [
+   {
+    "en": "The heroine is such a <b>Mary Sue</b>.",
+    "ko": "여주인공이 너무 완벽해서 비현실적이다."
+   }
+  ],
+  "note": "남자는 Gary Stu라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "retcon",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "설정 변경",
+  "meaning_en": "Changing past story facts in a later work.",
+  "examples": [
+   {
+    "en": "The sequel <b>retconned</b> her death.",
+    "ko": "속편에서 그녀의 죽음이 설정 변경됐다."
+   }
+  ],
+  "note": "retroactive continuity의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Easter egg",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "숨겨진 장치",
+  "meaning_en": "A hidden joke or reference in a film or game.",
+  "examples": [
+   {
+    "en": "Did you spot the <b>Easter egg</b> in the credits?",
+    "ko": "엔딩 크레디트의 숨은 장치 봤어?"
+   }
+  ],
+  "note": "부활절 달걀 찾기에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ugly cry",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "오열",
+  "meaning_en": "Crying hard and messily.",
+  "examples": [
+   {
+    "en": "The finale made me <b>ugly cry</b>.",
+    "ko": "마지막 회 보고 오열했다."
+   }
+  ],
+  "note": "예쁘지 않게 우는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nap trap",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "낮잠 늪",
+  "meaning_en": "A comfy place that makes you fall asleep.",
+  "examples": [
+   {
+    "en": "This sofa is a total <b>nap trap</b>.",
+    "ko": "이 소파는 완전 낮잠 늪이다."
+   }
+  ],
+  "note": "trap은 덫이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "food baby",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "먹은 배",
+  "meaning_en": "A bloated stomach after a big meal.",
+  "examples": [
+   {
+    "en": "I've got a <b>food baby</b> after that buffet.",
+    "ko": "뷔페 먹고 배가 남산만 해졌다."
+   }
+  ],
+  "note": "임신한 배처럼 나왔다는 농담이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hangxiety",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "숙취 불안",
+  "meaning_en": "Anxiety the day after drinking.",
+  "examples": [
+   {
+    "en": "I've got terrible <b>hangxiety</b>; what did I say last night?",
+    "ko": "술 깨니 불안해. 어젯밤에 내가 뭐라 했지?"
+   }
+  ],
+  "note": "hangover + anxiety예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Sunday scaries",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "일요일 밤 불안",
+  "meaning_en": "Anxiety on Sunday about the coming week.",
+  "examples": [
+   {
+    "en": "The <b>Sunday scaries</b> are hitting hard.",
+    "ko": "일요일 밤 불안이 세게 온다."
+   }
+  ],
+  "note": "월요병 전조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wine o'clock",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "와인 마실 시간",
+  "meaning_en": "The time of day to have wine.",
+  "examples": [
+   {
+    "en": "Kids are asleep. It's <b>wine o'clock</b>.",
+    "ko": "애들 잤다. 와인 타임이야."
+   }
+  ],
+  "note": "농담조 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dad joke",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "아재 개그",
+  "meaning_en": "A corny pun-based joke.",
+  "examples": [
+   {
+    "en": "That was such a <b>dad joke</b>.",
+    "ko": "그건 완전 아재 개그다."
+   }
+  ],
+  "note": "한국 아재 개그와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "normcore",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "평범함을 추구하는 패션",
+  "meaning_en": "Fashion that looks deliberately ordinary.",
+  "examples": [
+   {
+    "en": "Plain jeans and white sneakers: classic <b>normcore</b>.",
+    "ko": "평범한 청바지에 흰 운동화, 전형적인 놈코어다."
+   }
+  ],
+  "note": "normal + hardcore예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "athleisure",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "애슬레저 룩",
+  "meaning_en": "Sportswear worn as everyday clothing.",
+  "examples": [
+   {
+    "en": "She lives in <b>athleisure</b> these days.",
+    "ko": "그녀는 요즘 애슬레저 룩만 입는다."
+   }
+  ],
+  "note": "athletic + leisure예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sponcon",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "협찬 콘텐츠",
+  "meaning_en": "Sponsored content on social media.",
+  "examples": [
+   {
+    "en": "Half her posts are <b>sponcon</b>.",
+    "ko": "그녀 게시물 절반이 협찬이다."
+   }
+  ],
+  "note": "sponsored content의 줄임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gatecrash",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "초대 없이 쳐들어가다",
+  "meaning_en": "To go to a party without an invitation.",
+  "examples": [
+   {
+    "en": "Some strangers <b>gatecrashed</b> the wedding.",
+    "ko": "낯선 사람들이 초대도 없이 결혼식에 왔다."
+   }
+  ],
+  "note": "gatecrasher는 불청객이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plus-one",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "동반자",
+  "meaning_en": "A guest brought along by an invited person.",
+  "examples": [
+   {
+    "en": "Can I bring a <b>plus-one</b>?",
+    "ko": "동반자 한 명 데려가도 돼?"
+   }
+  ],
+  "note": "초대장에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wingman",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "연애 조력자",
+  "meaning_en": "A friend who helps you flirt.",
+  "examples": [
+   {
+    "en": "Be my <b>wingman</b> tonight.",
+    "ko": "오늘 밤 나 좀 도와줘."
+   }
+  ],
+  "note": "전투기 편대 용어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "friend zone",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "친구 존",
+  "meaning_en": "Being seen only as a friend by someone you like.",
+  "examples": [
+   {
+    "en": "I got put in the <b>friend zone</b> again.",
+    "ko": "또 친구 존에 갇혔어."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "kittenfishing",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "사진 보정 사기",
+  "meaning_en": "Making yourself look better online than in real life.",
+  "examples": [
+   {
+    "en": "Ten-year-old photos? That's <b>kittenfishing</b>.",
+    "ko": "10년 전 사진? 그건 보정 사기지."
+   }
+  ],
+  "note": "catfishing의 약한 버전이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "love language",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "사랑의 언어",
+  "meaning_en": "How someone prefers to give or receive love.",
+  "examples": [
+   {
+    "en": "My <b>love language</b> is snacks.",
+    "ko": "내 사랑의 언어는 간식이야."
+   }
+  ],
+  "note": "심리학 책에서 유행했어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trauma dump",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "감정 쏟아내기",
+  "meaning_en": "Suddenly sharing heavy personal problems.",
+  "examples": [
+   {
+    "en": "Sorry for the <b>trauma dump</b> at dinner.",
+    "ko": "저녁 자리에서 하소연 쏟아내서 미안."
+   }
+  ],
+  "note": "dump는 버리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "therapy speak",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "상담 용어 남발",
+  "meaning_en": "Using therapy terms in everyday talk.",
+  "examples": [
+   {
+    "en": "\"That's not a safe space for me\" is pure <b>therapy speak</b>.",
+    "ko": "\"거긴 안전한 공간이 아냐\"는 상담 용어 남발이다."
+   }
+  ],
+  "note": "요즘 비판적으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mental load",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "정신적 부담, 가사 노동의 보이지 않는 짐",
+  "meaning_en": "The invisible work of planning and remembering.",
+  "examples": [
+   {
+    "en": "She carries the whole <b>mental load</b> at home.",
+    "ko": "집안일 챙기는 부담을 그녀 혼자 진다."
+   }
+  ],
+  "note": "육아, 가사 담론에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hustle culture",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "허슬 컬처",
+  "meaning_en": "A lifestyle glorifying overwork.",
+  "examples": [
+   {
+    "en": "<b>Hustle culture</b> led to my burnout.",
+    "ko": "허슬 컬처 때문에 번아웃이 왔다."
+   }
+  ],
+  "note": "hustle은 악착같이 일하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grindset",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "갈아 넣는 마인드",
+  "meaning_en": "A mindset of constant hard work.",
+  "examples": [
+   {
+    "en": "Up at 4 a.m.? That's the <b>grindset</b>.",
+    "ko": "새벽 4시 기상? 갈아 넣는 정신이네."
+   }
+  ],
+  "note": "grind + mindset이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quiet luxury",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "조용한 럭셔리",
+  "meaning_en": "Expensive style without visible logos.",
+  "examples": [
+   {
+    "en": "No logos, just cashmere: <b>quiet luxury</b>.",
+    "ko": "로고 없이 캐시미어만, 조용한 럭셔리다."
+   }
+  ],
+  "note": "old money look과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "de-influencing",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "소비 말리기 콘텐츠",
+  "meaning_en": "Telling followers not to buy overhyped products.",
+  "examples": [
+   {
+    "en": "<b>De-influencing</b> videos saved me money.",
+    "ko": "안 사도 되는 거 알려 주는 영상 덕에 돈 아꼈다."
+   }
+  ],
+  "note": "influencing의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "boy math",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "남자식 계산법",
+  "meaning_en": "Joking about men's odd logic, often about money.",
+  "examples": [
+   {
+    "en": "A $3,000 grill but no couch? <b>Boy math</b>.",
+    "ko": "소파는 없는데 3천 달러 그릴? 남자식 계산법이네."
+   }
+  ],
+  "note": "girl math의 반대 밈이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "delulu is the solulu",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "망상이 해답이다",
+  "meaning_en": "Being delusionally hopeful is the way to succeed.",
+  "examples": [
+   {
+    "en": "I'll be a millionaire by thirty. <b>Delulu is the solulu</b>.",
+    "ko": "서른에 백만장자 될 거야. 망상이 해답이지."
+   }
+  ],
+  "note": "delusional + solution의 말장난이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hot girl walk",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "혼자 걷기 운동",
+  "meaning_en": "A walk to boost confidence and health.",
+  "examples": [
+   {
+    "en": "Going on a <b>hot girl walk</b> to clear my head.",
+    "ko": "머리 식히러 산책 간다."
+   }
+  ],
+  "note": "틱톡에서 유행했어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "that girl",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "갓생 사는 여자",
+  "meaning_en": "A trendy, disciplined self-care lifestyle image.",
+  "examples": [
+   {
+    "en": "Green smoothies and 5 a.m. yoga: she's <b>that girl</b>.",
+    "ko": "그린 스무디에 새벽 요가, 갓생 사네."
+   }
+  ],
+  "note": "SNS 라이프스타일 트렌드예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pick-me girl",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "남자에게 잘 보이려는 여자",
+  "meaning_en": "A girl who puts down other women for male approval.",
+  "examples": [
+   {
+    "en": "\"I'm not like other girls\" is classic <b>pick-me girl</b> talk.",
+    "ko": "\"난 다른 여자들이랑 달라\"는 전형적인 픽미 발언이다."
+   }
+  ],
+  "note": "비하적 뉘앙스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "NPC energy",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "존재감 없는 느낌",
+  "meaning_en": "Acting robotic or without personality.",
+  "examples": [
+   {
+    "en": "He gives off major <b>NPC energy</b>.",
+    "ko": "그는 완전 엑스트라 같은 느낌이다."
+   }
+  ],
+  "note": "게임 속 NPC에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unspoken rizz",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "말없는 매력",
+  "meaning_en": "Charm without saying anything.",
+  "examples": [
+   {
+    "en": "He just smiled and she blushed. <b>Unspoken rizz</b>.",
+    "ko": "그가 웃기만 했는데 그녀가 얼굴을 붉혔다. 말없는 매력이지."
+   }
+  ],
+  "note": "rizz는 매력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sheesh",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "와, 대박",
+  "meaning_en": "An expression of amazement.",
+  "examples": [
+   {
+    "en": "<b>Sheesh</b>, that car is fast.",
+    "ko": "와, 저 차 빠르다."
+   }
+  ],
+  "note": "길게 늘여 말하기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "yeet",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "힘껏 던지다",
+  "meaning_en": "To throw something forcefully.",
+  "examples": [
+   {
+    "en": "He <b>yeeted</b> the ball over the fence.",
+    "ko": "그는 공을 담장 너머로 휙 던졌다."
+   }
+  ],
+  "note": "감탄사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oof",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "아이고, 윽",
+  "meaning_en": "An expression of sympathy or discomfort.",
+  "examples": [
+   {
+    "en": "You failed by one point? <b>Oof</b>.",
+    "ko": "1점 차로 떨어졌어? 아이고."
+   }
+  ],
+  "note": "가볍게 공감할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wack",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "구린, 별로인",
+  "meaning_en": "Bad or lame.",
+  "examples": [
+   {
+    "en": "That rule is <b>wack</b>.",
+    "ko": "그 규칙 진짜 구리다."
+   }
+  ],
+  "note": "whack으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bodacious",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "끝내주는",
+  "meaning_en": "Excellent; impressive.",
+  "examples": [
+   {
+    "en": "That's a <b>bodacious</b> guitar solo.",
+    "ko": "끝내주는 기타 솔로네."
+   }
+  ],
+  "note": "80~90년대 슬랭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gag me",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "토 나와, 역겨워",
+  "meaning_en": "An expression of disgust.",
+  "examples": [
+   {
+    "en": "They're kissing in public? <b>Gag me</b>.",
+    "ko": "사람들 앞에서 키스를? 토 나와."
+   }
+  ],
+  "note": "90년대 하이틴 슬랭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "talk to the hand",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "말 걸지 마",
+  "meaning_en": "I'm not listening to you.",
+  "examples": [
+   {
+    "en": "<b>Talk to the hand</b>, I'm done arguing.",
+    "ko": "말 걸지 마, 싸우기 싫어."
+   }
+  ],
+  "note": "손바닥을 내밀며 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "my b",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "미안, 내 실수",
+  "meaning_en": "My bad; sorry.",
+  "examples": [
+   {
+    "en": "Oops, <b>my b</b>.",
+    "ko": "앗, 미안."
+   }
+  ],
+  "note": "my bad를 더 줄인 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "haunting",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "잠수 탄 뒤 SNS 흔적 남기기",
+  "meaning_en": "Liking old posts after ghosting someone.",
+  "examples": [
+   {
+    "en": "He ghosted me but keeps liking my pics. That's <b>haunting</b>.",
+    "ko": "잠수 타 놓고 사진에 좋아요 누르네. 유령짓이야."
+   }
+  ],
+  "note": "ghosting의 변형이에요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "all-inclusive",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "모든 것이 포함된",
+  "meaning_en": "Including all costs.",
+  "examples": [
+   {
+    "en": "We booked an <b>all-inclusive</b> resort.",
+    "ko": "우리는 올인클루시브 리조트를 예약했다."
+   }
+  ],
+  "note": "식사와 음료가 다 포함된 여행 상품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "approachable",
+  "type": "단어 · 형용사",
+  "context": "관계",
+  "meaning_ko": "다가가기 쉬운",
+  "meaning_en": "Friendly and easy to talk to.",
+  "examples": [
+   {
+    "en": "The new boss is very <b>approachable</b>.",
+    "ko": "새 상사는 아주 편하게 다가갈 수 있다."
+   }
+  ],
+  "note": "approach는 다가가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bearable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "견딜 만한",
+  "meaning_en": "Able to be tolerated.",
+  "examples": [
+   {
+    "en": "The heat was <b>bearable</b> in the shade.",
+    "ko": "그늘에서는 더위가 견딜 만했다."
+   }
+  ],
+  "note": "반대말은 unbearable이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "believable",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "믿을 만한, 그럴듯한",
+  "meaning_en": "Easy to believe.",
+  "examples": [
+   {
+    "en": "The characters felt <b>believable</b>.",
+    "ko": "등장인물들이 그럴듯하게 느껴졌다."
+   }
+  ],
+  "note": "credible보다 일상적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bendable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "구부릴 수 있는",
+  "meaning_en": "Able to bend without breaking.",
+  "examples": [
+   {
+    "en": "The lamp has a <b>bendable</b> neck.",
+    "ko": "그 램프는 목이 구부러진다."
+   }
+  ],
+  "note": "flexible과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "biweekly",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "격주의",
+  "meaning_en": "Happening every two weeks.",
+  "examples": [
+   {
+    "en": "We get a <b>biweekly</b> paycheck.",
+    "ko": "우리는 격주로 월급을 받는다."
+   }
+  ],
+  "note": "주 2회라는 뜻으로도 쓰여 헷갈려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breathable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "통기성 좋은",
+  "meaning_en": "Letting air pass through.",
+  "examples": [
+   {
+    "en": "This shirt is made of <b>breathable</b> fabric.",
+    "ko": "이 셔츠는 통기성 좋은 원단이다."
+   }
+  ],
+  "note": "운동복 광고 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "budget-friendly",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "저렴한, 부담 없는",
+  "meaning_en": "Not expensive.",
+  "examples": [
+   {
+    "en": "Here are some <b>budget-friendly</b> recipes.",
+    "ko": "부담 없는 레시피 몇 가지야."
+   }
+  ],
+  "note": "cheap보다 긍정적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "built-in",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "내장된, 붙박이의",
+  "meaning_en": "Included as part of something.",
+  "examples": [
+   {
+    "en": "The kitchen has a <b>built-in</b> oven.",
+    "ko": "부엌에 붙박이 오븐이 있다."
+   }
+  ],
+  "note": "타고난 성질에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bulletproof",
+  "type": "단어 · 형용사",
+  "context": "뉴스",
+  "meaning_ko": "방탄의",
+  "meaning_en": "Able to stop bullets.",
+  "examples": [
+   {
+    "en": "He wore a <b>bulletproof</b> vest.",
+    "ko": "그는 방탄조끼를 입었다."
+   }
+  ],
+  "note": "비유적으로 완벽한 계획에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chewable",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "씹어 먹는",
+  "meaning_en": "Made to be chewed.",
+  "examples": [
+   {
+    "en": "Kids take <b>chewable</b> vitamins.",
+    "ko": "아이들은 씹어 먹는 비타민을 먹는다."
+   }
+  ],
+  "note": "약 포장에 자주 보여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "child-friendly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아이에게 적합한",
+  "meaning_en": "Suitable or safe for children.",
+  "examples": [
+   {
+    "en": "Is the restaurant <b>child-friendly</b>?",
+    "ko": "그 식당은 아이 데려가기 괜찮아?"
+   }
+  ],
+  "note": "kid-friendly와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clickable",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "클릭할 수 있는",
+  "meaning_en": "Able to be clicked on screen.",
+  "examples": [
+   {
+    "en": "Make the logo <b>clickable</b>.",
+    "ko": "로고를 클릭되게 해 줘."
+   }
+  ],
+  "note": "클릭 유도 제목은 clickbait예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "collectible",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "수집 가치가 있는",
+  "meaning_en": "Worth collecting.",
+  "examples": [
+   {
+    "en": "These cards are highly <b>collectible</b>.",
+    "ko": "이 카드들은 수집 가치가 높다."
+   }
+  ],
+  "note": "명사로 수집품도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cordless",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "무선의",
+  "meaning_en": "Without a power cord.",
+  "examples": [
+   {
+    "en": "I bought a <b>cordless</b> vacuum.",
+    "ko": "무선 청소기를 샀다."
+   }
+  ],
+  "note": "wireless는 신호 무선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "customizable",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "맞춤 설정 가능한",
+  "meaning_en": "Able to be changed to suit you.",
+  "examples": [
+   {
+    "en": "The phone case is fully <b>customizable</b>.",
+    "ko": "그 폰 케이스는 완전히 맞춤 제작된다."
+   }
+  ],
+  "note": "customize는 맞춤 제작하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dairy-free",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "유제품이 없는",
+  "meaning_en": "Containing no milk products.",
+  "examples": [
+   {
+    "en": "Do you have <b>dairy-free</b> desserts?",
+    "ko": "유제품 없는 디저트 있어요?"
+   }
+  ],
+  "note": "-free는 없는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "downloadable",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "다운로드 가능한",
+  "meaning_en": "Able to be downloaded.",
+  "examples": [
+   {
+    "en": "The worksheet is <b>downloadable</b> as a PDF.",
+    "ko": "그 학습지는 PDF로 내려받을 수 있다."
+   }
+  ],
+  "note": "DLC는 downloadable content예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dishwasher-safe",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "식기세척기 사용 가능한",
+  "meaning_en": "Safe to wash in a dishwasher.",
+  "examples": [
+   {
+    "en": "Are these plates <b>dishwasher-safe</b>?",
+    "ko": "이 접시들 식기세척기에 넣어도 돼?"
+   }
+  ],
+  "note": "주방용품 라벨 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "energy-efficient",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "에너지 효율이 좋은",
+  "meaning_en": "Using little energy.",
+  "examples": [
+   {
+    "en": "We switched to <b>energy-efficient</b> bulbs.",
+    "ko": "에너지 효율 좋은 전구로 바꿨다."
+   }
+  ],
+  "note": "전기 요금과 연결돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flammable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "불에 잘 타는, 가연성의",
+  "meaning_en": "Easily set on fire.",
+  "examples": [
+   {
+    "en": "Keep <b>flammable</b> items away from heat.",
+    "ko": "가연성 물건은 열에서 멀리 둬."
+   }
+  ],
+  "note": "inflammable도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "foldable",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "접을 수 있는",
+  "meaning_en": "Able to be folded.",
+  "examples": [
+   {
+    "en": "She bought a <b>foldable</b> phone.",
+    "ko": "그녀는 폴더블폰을 샀다."
+   }
+  ],
+  "note": "fold는 접다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fuel-efficient",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "연비가 좋은",
+  "meaning_en": "Using little fuel.",
+  "examples": [
+   {
+    "en": "Hybrids are very <b>fuel-efficient</b>.",
+    "ko": "하이브리드는 연비가 아주 좋다."
+   }
+  ],
+  "note": "gas mileage와 연결돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hands-free",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "손을 쓰지 않는",
+  "meaning_en": "Usable without holding it.",
+  "examples": [
+   {
+    "en": "Use a <b>hands-free</b> device while driving.",
+    "ko": "운전 중엔 핸즈프리를 써."
+   }
+  ],
+  "note": "통화 장치에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heat-resistant",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "내열성의",
+  "meaning_en": "Not damaged by heat.",
+  "examples": [
+   {
+    "en": "Use a <b>heat-resistant</b> glass dish.",
+    "ko": "내열 유리 그릇을 써."
+   }
+  ],
+  "note": "-resistant는 견디는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incurable",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "불치의, 고칠 수 없는",
+  "meaning_en": "Unable to be cured.",
+  "examples": [
+   {
+    "en": "He has an <b>incurable</b> disease.",
+    "ko": "그는 불치병을 앓고 있다."
+   }
+  ],
+  "note": "incurable romantic은 못 말리는 낭만주의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inedible",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "먹을 수 없는",
+  "meaning_en": "Not fit to eat.",
+  "examples": [
+   {
+    "en": "The burnt toast was <b>inedible</b>.",
+    "ko": "탄 토스트는 먹을 수가 없었다."
+   }
+  ],
+  "note": "edible은 먹을 수 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inflatable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "바람을 넣는",
+  "meaning_en": "Filled with air to use.",
+  "examples": [
+   {
+    "en": "The kids played in an <b>inflatable</b> pool.",
+    "ko": "아이들이 튜브 풀장에서 놀았다."
+   }
+  ],
+  "note": "inflate는 부풀리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interchangeable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "교체 가능한",
+  "meaning_en": "Able to be swapped.",
+  "examples": [
+   {
+    "en": "The lenses are <b>interchangeable</b>.",
+    "ko": "렌즈를 바꿔 낄 수 있다."
+   }
+  ],
+  "note": "단어 뜻이 바꿔 쓸 수 있을 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kid-friendly",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "아이들이 좋아하는",
+  "meaning_en": "Suitable for children.",
+  "examples": [
+   {
+    "en": "We need a <b>kid-friendly</b> movie.",
+    "ko": "아이들이 볼 영화가 필요해."
+   }
+  ],
+  "note": "child-friendly보다 구어적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leak-proof",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "새지 않는",
+  "meaning_en": "Designed not to leak.",
+  "examples": [
+   {
+    "en": "This bottle is <b>leak-proof</b>.",
+    "ko": "이 물병은 새지 않는다."
+   }
+  ],
+  "note": "-proof는 막는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lightweight",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "가벼운",
+  "meaning_en": "Not heavy.",
+  "examples": [
+   {
+    "en": "I need a <b>lightweight</b> jacket.",
+    "ko": "가벼운 재킷이 필요해."
+   }
+  ],
+  "note": "비유로 영향력 없는 사람도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "long-lasting",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "오래가는",
+  "meaning_en": "Continuing for a long time.",
+  "examples": [
+   {
+    "en": "This lipstick is <b>long-lasting</b>.",
+    "ko": "이 립스틱은 오래간다."
+   }
+  ],
+  "note": "배터리 광고에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low-fat",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "저지방의",
+  "meaning_en": "Containing little fat.",
+  "examples": [
+   {
+    "en": "I buy <b>low-fat</b> yogurt.",
+    "ko": "나는 저지방 요거트를 산다."
+   }
+  ],
+  "note": "full-fat은 일반 지방이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "machine-washable",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "세탁기 사용 가능한",
+  "meaning_en": "Safe to wash in a washing machine.",
+  "examples": [
+   {
+    "en": "Is this sweater <b>machine-washable</b>?",
+    "ko": "이 스웨터 세탁기에 빨아도 돼?"
+   }
+  ],
+  "note": "라벨 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "microwavable",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "전자레인지 사용 가능한",
+  "meaning_en": "Safe to heat in a microwave.",
+  "examples": [
+   {
+    "en": "Is this container <b>microwavable</b>?",
+    "ko": "이 용기 전자레인지에 돌려도 돼?"
+   }
+  ],
+  "note": "microwave-safe라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mobile-friendly",
+  "type": "단어 · 형용사",
+  "context": "일상 · 인터넷",
+  "meaning_ko": "모바일에 최적화된",
+  "meaning_en": "Easy to use on a phone.",
+  "examples": [
+   {
+    "en": "Our website isn't <b>mobile-friendly</b> yet.",
+    "ko": "우리 웹사이트는 아직 모바일 최적화가 안 됐다."
+   }
+  ],
+  "note": "-friendly는 편한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "odorless",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "냄새 없는",
+  "meaning_en": "Having no smell.",
+  "examples": [
+   {
+    "en": "Carbon monoxide is <b>odorless</b>.",
+    "ko": "일산화탄소는 냄새가 없다."
+   }
+  ],
+  "note": "odor는 냄새예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pet-friendly",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "반려동물 동반 가능한",
+  "meaning_en": "Allowing pets.",
+  "examples": [
+   {
+    "en": "We found a <b>pet-friendly</b> hotel.",
+    "ko": "반려동물 동반 호텔을 찾았다."
+   }
+  ],
+  "note": "숙소 검색 필터 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prepaid",
+  "type": "단어 · 형용사",
+  "context": "돈",
+  "meaning_ko": "선불의",
+  "meaning_en": "Paid for in advance.",
+  "examples": [
+   {
+    "en": "I use a <b>prepaid</b> phone card.",
+    "ko": "선불 폰 카드를 쓴다."
+   }
+  ],
+  "note": "postpaid는 후불이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pre-owned",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "중고의",
+  "meaning_en": "Previously owned.",
+  "examples": [
+   {
+    "en": "We bought a <b>pre-owned</b> car.",
+    "ko": "중고차를 샀다."
+   }
+  ],
+  "note": "used보다 판매용 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rechargeable",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "충전식의",
+  "meaning_en": "Able to be charged again.",
+  "examples": [
+   {
+    "en": "Use <b>rechargeable</b> batteries.",
+    "ko": "충전식 배터리를 써."
+   }
+  ],
+  "note": "charge는 충전하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "round-trip",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "왕복의",
+  "meaning_en": "Going there and back.",
+  "examples": [
+   {
+    "en": "A <b>round-trip</b> ticket is cheaper.",
+    "ko": "왕복표가 더 싸다."
+   }
+  ],
+  "note": "영국은 return ticket이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rust-proof",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "녹슬지 않는",
+  "meaning_en": "Not able to rust.",
+  "examples": [
+   {
+    "en": "The frame is <b>rust-proof</b>.",
+    "ko": "그 프레임은 녹슬지 않는다."
+   }
+  ],
+  "note": "rust는 녹이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scratch-resistant",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "흠집에 강한",
+  "meaning_en": "Not easily scratched.",
+  "examples": [
+   {
+    "en": "The screen is <b>scratch-resistant</b>.",
+    "ko": "화면이 흠집에 강하다."
+   }
+  ],
+  "note": "폰 사양에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shatterproof",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "깨지지 않는",
+  "meaning_en": "Not breaking into pieces.",
+  "examples": [
+   {
+    "en": "Use <b>shatterproof</b> glass for the table.",
+    "ko": "탁자에는 비산 방지 유리를 써."
+   }
+  ],
+  "note": "shatter는 산산조각 나다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sold-out",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "매진된",
+  "meaning_en": "All sold.",
+  "examples": [
+   {
+    "en": "The concert was <b>sold-out</b>.",
+    "ko": "그 콘서트는 매진이었다."
+   }
+  ],
+  "note": "명사 앞에서 하이픈을 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soundproof",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "방음의",
+  "meaning_en": "Not letting sound through.",
+  "examples": [
+   {
+    "en": "The studio is <b>soundproof</b>.",
+    "ko": "그 스튜디오는 방음이 된다."
+   }
+  ],
+  "note": "동사로 방음 처리하다도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stain-resistant",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "얼룩이 잘 안 생기는",
+  "meaning_en": "Not easily stained.",
+  "examples": [
+   {
+    "en": "The sofa has a <b>stain-resistant</b> cover.",
+    "ko": "소파 커버는 얼룩에 강하다."
+   }
+  ],
+  "note": "아이 있는 집에서 중요해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stackable",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "쌓을 수 있는",
+  "meaning_en": "Able to be stacked.",
+  "examples": [
+   {
+    "en": "These chairs are <b>stackable</b>.",
+    "ko": "이 의자들은 쌓아 올릴 수 있다."
+   }
+  ],
+  "note": "stack은 쌓다예요."
+ }
+]

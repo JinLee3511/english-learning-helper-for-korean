@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "pilgrimage",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "순례",
+  "meaning_en": "A journey to a holy or special place.",
+  "examples": [
+   {
+    "en": "Fans make a <b>pilgrimage</b> to his grave.",
+    "ko": "팬들이 그의 묘지로 순례를 간다."
+   }
+  ],
+  "note": "pilgrim은 순례자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prize money",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "상금",
+  "meaning_en": "Money given to a winner.",
+  "examples": [
+   {
+    "en": "She donated her <b>prize money</b>.",
+    "ko": "그녀는 상금을 기부했다."
+   }
+  ],
+  "note": "prize는 상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "questionnaire",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "설문지",
+  "meaning_en": "A written list of questions.",
+  "examples": [
+   {
+    "en": "Please fill out this <b>questionnaire</b>.",
+    "ko": "이 설문지를 작성해 주세요."
+   }
+  ],
+  "note": "survey와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ransom",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "몸값",
+  "meaning_en": "Money demanded to free someone.",
+  "examples": [
+   {
+    "en": "The kidnappers asked for a <b>ransom</b>.",
+    "ko": "납치범들이 몸값을 요구했다."
+   }
+  ],
+  "note": "ransomware는 몸값 요구 악성 코드예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rebate",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "환급, 리베이트",
+  "meaning_en": "Money returned after a purchase.",
+  "examples": [
+   {
+    "en": "You get a $50 <b>rebate</b> by mail.",
+    "ko": "우편으로 50달러를 환급받는다."
+   }
+  ],
+  "note": "refund는 전액 환불이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recipient",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "받는 사람, 수령인",
+  "meaning_en": "A person who receives something.",
+  "examples": [
+   {
+    "en": "Check the <b>recipient</b>'s address.",
+    "ko": "받는 사람 주소를 확인해."
+   }
+  ],
+  "note": "award recipient는 수상자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "referral",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "추천, 소개, 진료 의뢰서",
+  "meaning_en": "Sending someone to another person or service.",
+  "examples": [
+   {
+    "en": "I got the job through a <b>referral</b>.",
+    "ko": "나는 추천으로 그 일을 얻었다."
+   }
+  ],
+  "note": "refer는 소개하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reimbursement",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "(비용) 상환, 환급",
+  "meaning_en": "Paying back money spent.",
+  "examples": [
+   {
+    "en": "Submit receipts for <b>reimbursement</b>.",
+    "ko": "환급받으려면 영수증을 제출해."
+   }
+  ],
+  "note": "reimburse는 갚다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "repairs",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수리 (작업)",
+  "meaning_en": "Work done to fix something.",
+  "examples": [
+   {
+    "en": "The road is closed for <b>repairs</b>.",
+    "ko": "도로가 보수 공사로 폐쇄됐다."
+   }
+  ],
+  "note": "under repair는 수리 중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "residence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "거주지, 주택",
+  "meaning_en": "A home; the place where you live.",
+  "examples": [
+   {
+    "en": "Proof of <b>residence</b> is required.",
+    "ko": "거주 증명이 필요하다."
+   }
+  ],
+  "note": "resident는 거주자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "résumé",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이력서",
+  "meaning_en": "A summary of your work history.",
+  "examples": [
+   {
+    "en": "Send your <b>résumé</b> by Friday.",
+    "ko": "금요일까지 이력서를 보내."
+   }
+  ],
+  "note": "영국은 CV라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ridership",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이용객 수",
+  "meaning_en": "The number of people using transit.",
+  "examples": [
+   {
+    "en": "Subway <b>ridership</b> rose this year.",
+    "ko": "올해 지하철 이용객이 늘었다."
+   }
+  ],
+  "note": "-ship은 집단도 뜻해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roadblock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장애물, 도로 차단",
+  "meaning_en": "A barrier or obstacle.",
+  "examples": [
+   {
+    "en": "We hit a <b>roadblock</b> in negotiations.",
+    "ko": "협상에서 난관에 부딪혔다."
+   }
+  ],
+  "note": "비유적으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roster",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "명단, 근무표",
+  "meaning_en": "A list of names or duties.",
+  "examples": [
+   {
+    "en": "Check the team <b>roster</b>.",
+    "ko": "팀 명단을 확인해."
+   }
+  ],
+  "note": "duty roster는 근무표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "royalty",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "왕족, 저작권료",
+  "meaning_en": "Royal family; payment for use of work.",
+  "examples": [
+   {
+    "en": "The author earns <b>royalties</b> on each book.",
+    "ko": "작가는 책마다 인세를 받는다."
+   }
+  ],
+  "note": "복수형이면 보통 저작권료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screening",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "상영, 검진, 심사",
+  "meaning_en": "A showing of a film; a medical check.",
+  "examples": [
+   {
+    "en": "We went to an early <b>screening</b>.",
+    "ko": "우리는 시사회에 갔다."
+   }
+  ],
+  "note": "cancer screening은 암 검진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sponsorship",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "후원",
+  "meaning_en": "Financial support from a company.",
+  "examples": [
+   {
+    "en": "The team lost its <b>sponsorship</b> deal.",
+    "ko": "그 팀은 후원 계약을 잃었다."
+   }
+  ],
+  "note": "sponsor는 후원자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stake",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "지분, 이해관계, 말뚝",
+  "meaning_en": "A share; something at risk.",
+  "examples": [
+   {
+    "en": "He owns a <b>stake</b> in the company.",
+    "ko": "그는 그 회사 지분을 갖고 있다."
+   }
+  ],
+  "note": "at stake는 걸려 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stall",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "노점, 가판대",
+  "meaning_en": "A small stand selling goods.",
+  "examples": [
+   {
+    "en": "She runs a fruit <b>stall</b>.",
+    "ko": "그녀는 과일 노점을 한다."
+   }
+  ],
+  "note": "동사로는 시간을 끌다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "takeover",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "인수, 장악",
+  "meaning_en": "Gaining control of a company.",
+  "examples": [
+   {
+    "en": "The <b>takeover</b> shocked investors.",
+    "ko": "그 인수는 투자자들을 놀라게 했다."
+   }
+  ],
+  "note": "take over는 동사구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "waiver",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "면제 각서, 포기 서류",
+  "meaning_en": "A document giving up a right.",
+  "examples": [
+   {
+    "en": "Sign this <b>waiver</b> before skydiving.",
+    "ko": "스카이다이빙 전에 이 각서에 서명해."
+   }
+  ],
+  "note": "waive는 포기하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "waiting list",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대기자 명단",
+  "meaning_en": "A list of people waiting for something.",
+  "examples": [
+   {
+    "en": "We're on the <b>waiting list</b> for daycare.",
+    "ko": "우리는 어린이집 대기 명단에 있다."
+   }
+  ],
+  "note": "미국은 waitlist도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wreckage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "잔해",
+  "meaning_en": "Remains of something destroyed.",
+  "examples": [
+   {
+    "en": "Rescuers searched the <b>wreckage</b>.",
+    "ko": "구조대가 잔해를 수색했다."
+   }
+  ],
+  "note": "wreck은 난파선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apprenticeship",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "견습 기간, 도제 과정",
+  "meaning_en": "Training under a skilled worker.",
+  "examples": [
+   {
+    "en": "He did a three-year <b>apprenticeship</b>.",
+    "ko": "그는 3년간 견습 과정을 거쳤다."
+   }
+  ],
+  "note": "apprentice는 견습생이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bidder",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "입찰자",
+  "meaning_en": "Someone who offers a price at an auction.",
+  "examples": [
+   {
+    "en": "The painting went to the highest <b>bidder</b>.",
+    "ko": "그 그림은 최고 입찰자에게 갔다."
+   }
+  ],
+  "note": "bid는 입찰하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bypass",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우회도로, 우회 수술",
+  "meaning_en": "A road around a town; a heart operation.",
+  "examples": [
+   {
+    "en": "Take the <b>bypass</b> to avoid traffic.",
+    "ko": "막히지 않게 우회도로로 가."
+   }
+  ],
+  "note": "동사로 우회하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "caretaker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "관리인, 돌보는 사람",
+  "meaning_en": "Someone who looks after a place or person.",
+  "examples": [
+   {
+    "en": "The school <b>caretaker</b> locked the gate.",
+    "ko": "학교 관리인이 문을 잠갔다."
+   }
+  ],
+  "note": "caretaker government는 과도 정부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "caterer",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "출장 요리 업체",
+  "meaning_en": "A business that provides food for events.",
+  "examples": [
+   {
+    "en": "We hired a <b>caterer</b> for the wedding.",
+    "ko": "결혼식에 출장 요리 업체를 불렀다."
+   }
+  ],
+  "note": "cater는 음식을 공급하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chairperson",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "의장, 회장",
+  "meaning_en": "The person leading a meeting.",
+  "examples": [
+   {
+    "en": "The <b>chairperson</b> opened the meeting.",
+    "ko": "의장이 회의를 시작했다."
+   }
+  ],
+  "note": "성 중립적으로 chair라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chapel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "예배당",
+  "meaning_en": "A small church or prayer room.",
+  "examples": [
+   {
+    "en": "They married in a small <b>chapel</b>.",
+    "ko": "그들은 작은 예배당에서 결혼했다."
+   }
+  ],
+  "note": "church보다 작아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cockpit",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "조종석",
+  "meaning_en": "The pilot's area in a plane.",
+  "examples": [
+   {
+    "en": "The pilot is in the <b>cockpit</b>.",
+    "ko": "조종사는 조종석에 있다."
+   }
+  ],
+  "note": "레이싱카 운전석도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consignment",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "위탁 판매, 탁송품",
+  "meaning_en": "Goods sent or sold for someone else.",
+  "examples": [
+   {
+    "en": "I sell old clothes at a <b>consignment</b> shop.",
+    "ko": "헌 옷을 위탁 판매점에서 판다."
+   }
+  ],
+  "note": "consign은 맡기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crate",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나무 상자",
+  "meaning_en": "A large wooden or plastic box.",
+  "examples": [
+   {
+    "en": "The dog sleeps in a <b>crate</b>.",
+    "ko": "그 개는 케이지에서 잔다."
+   }
+  ],
+  "note": "반려견 이동장도 crate예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dealership",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "자동차 대리점",
+  "meaning_en": "A business selling cars for a maker.",
+  "examples": [
+   {
+    "en": "We bought it at a local <b>dealership</b>.",
+    "ko": "동네 대리점에서 샀다."
+   }
+  ],
+  "note": "dealer는 판매상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fleet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선단, (차량) 보유 대수",
+  "meaning_en": "A group of ships, cars or planes.",
+  "examples": [
+   {
+    "en": "The airline has a <b>fleet</b> of 80 planes.",
+    "ko": "그 항공사는 비행기 80대를 보유한다."
+   }
+  ],
+  "note": "회사 차량 전체도 fleet이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "garment",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "의복, 옷 한 벌",
+  "meaning_en": "A piece of clothing.",
+  "examples": [
+   {
+    "en": "Wash this <b>garment</b> by hand.",
+    "ko": "이 옷은 손세탁하세요."
+   }
+  ],
+  "note": "라벨 문구에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gateway",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "관문, 입구",
+  "meaning_en": "An entrance; a way to reach something.",
+  "examples": [
+   {
+    "en": "The city is a <b>gateway</b> to the mountains.",
+    "ko": "그 도시는 산으로 가는 관문이다."
+   }
+  ],
+  "note": "gateway drug은 입문 약물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heirloom",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가보",
+  "meaning_en": "A valuable object passed down in a family.",
+  "examples": [
+   {
+    "en": "This ring is a family <b>heirloom</b>.",
+    "ko": "이 반지는 집안의 가보다."
+   }
+  ],
+  "note": "heir는 상속인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ledger",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "장부",
+  "meaning_en": "A book of financial records.",
+  "examples": [
+   {
+    "en": "Every payment is in the <b>ledger</b>.",
+    "ko": "모든 지불이 장부에 적혀 있다."
+   }
+  ],
+  "note": "블록체인의 원장도 ledger예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "municipality",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "지방 자치체, 시",
+  "meaning_en": "A town or city with its own government.",
+  "examples": [
+   {
+    "en": "Each <b>municipality</b> sets its own rules.",
+    "ko": "각 지자체가 자체 규칙을 정한다."
+   }
+  ],
+  "note": "municipal은 시의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pawnshop",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "전당포",
+  "meaning_en": "A shop lending money against items.",
+  "examples": [
+   {
+    "en": "He sold his watch at a <b>pawnshop</b>.",
+    "ko": "그는 시계를 전당포에 팔았다."
+   }
+  ],
+  "note": "pawn은 저당 잡히다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plaque",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "명판, 치석",
+  "meaning_en": "A metal sign; buildup on teeth.",
+  "examples": [
+   {
+    "en": "A <b>plaque</b> marks the house where she lived.",
+    "ko": "그녀가 살던 집에 명판이 있다."
+   }
+  ],
+  "note": "치과에서는 플라크예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "premises",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부지, 구내",
+  "meaning_en": "A building and its land.",
+  "examples": [
+   {
+    "en": "No smoking on the <b>premises</b>.",
+    "ko": "구내 금연."
+   }
+  ],
+  "note": "항상 복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "printout",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "출력물",
+  "meaning_en": "A printed copy from a computer.",
+  "examples": [
+   {
+    "en": "Bring a <b>printout</b> of your ticket.",
+    "ko": "표 출력본을 가져와."
+   }
+  ],
+  "note": "print out은 동사구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "registry",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "등기소, 등록부",
+  "meaning_en": "An official list or office of records.",
+  "examples": [
+   {
+    "en": "They signed at the <b>registry</b> office.",
+    "ko": "그들은 등기소에서 서명했다."
+   }
+  ],
+  "note": "wedding registry는 선물 목록이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remittance",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "송금",
+  "meaning_en": "Money sent to someone far away.",
+  "examples": [
+   {
+    "en": "Many families rely on <b>remittances</b>.",
+    "ko": "많은 가정이 송금에 의존한다."
+   }
+  ],
+  "note": "remit은 송금하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "retailer",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "소매업체",
+  "meaning_en": "A business selling to the public.",
+  "examples": [
+   {
+    "en": "The <b>retailer</b> cut prices for the holidays.",
+    "ko": "그 소매업체가 연휴에 가격을 내렸다."
+   }
+  ],
+  "note": "retail은 소매예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sanctuary",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보호 구역, 안식처",
+  "meaning_en": "A safe place, especially for animals.",
+  "examples": [
+   {
+    "en": "They visited a bird <b>sanctuary</b>.",
+    "ko": "그들은 조류 보호 구역에 갔다."
+   }
+  ],
+  "note": "성당 내부 성소도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scaffolding",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비계, 공사용 발판",
+  "meaning_en": "A temporary frame for building work.",
+  "examples": [
+   {
+    "en": "The building is covered in <b>scaffolding</b>.",
+    "ko": "그 건물은 비계로 덮여 있다."
+   }
+  ],
+  "note": "교육에서는 단계적 지원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "signage",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "안내 표지판",
+  "meaning_en": "Signs as a group.",
+  "examples": [
+   {
+    "en": "The airport <b>signage</b> is confusing.",
+    "ko": "공항 표지판이 헷갈린다."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ }
+]

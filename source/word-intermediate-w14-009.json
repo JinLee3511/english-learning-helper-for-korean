@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "binder",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "바인더",
+  "meaning_en": "A cover for holding loose papers.",
+  "examples": [
+   {
+    "en": "Put the handouts in your <b>binder</b>.",
+    "ko": "유인물은 바인더에 끼워."
+   }
+  ],
+  "note": "ring binder는 링 바인더예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rubber band",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "고무줄",
+  "meaning_en": "An elastic loop.",
+  "examples": [
+   {
+    "en": "Tie your hair with a <b>rubber band</b>.",
+    "ko": "고무줄로 머리 묶어."
+   }
+  ],
+  "note": "영국은 elastic band예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thumbtack",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "압정",
+  "meaning_en": "A short pin with a flat head.",
+  "examples": [
+   {
+    "en": "Pin the notice up with a <b>thumbtack</b>.",
+    "ko": "공지를 압정으로 꽂아."
+   }
+  ],
+  "note": "영국은 drawing pin이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hole punch",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "펀치 (구멍 뚫는 기구)",
+  "meaning_en": "A tool for making holes in paper.",
+  "examples": [
+   {
+    "en": "Use the <b>hole punch</b> before filing it.",
+    "ko": "철하기 전에 펀치로 구멍 뚫어."
+   }
+  ],
+  "note": "사무용품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "correction tape",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "수정 테이프",
+  "meaning_en": "Tape for covering mistakes.",
+  "examples": [
+   {
+    "en": "Can I borrow your <b>correction tape</b>?",
+    "ko": "수정 테이프 빌려줄래?"
+   }
+  ],
+  "note": "whiteout은 수정액이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whiteout",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "수정액, 화이트아웃",
+  "meaning_en": "White liquid for covering mistakes; a blinding snowstorm.",
+  "examples": [
+   {
+    "en": "I spilled <b>whiteout</b> on my notes.",
+    "ko": "필기에 수정액을 쏟았다."
+   }
+  ],
+  "note": "눈보라로 앞이 안 보이는 현상도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mechanical pencil",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "샤프",
+  "meaning_en": "A pencil with refillable lead.",
+  "examples": [
+   {
+    "en": "I need lead for my <b>mechanical pencil</b>.",
+    "ko": "샤프심이 필요해."
+   }
+  ],
+  "note": "'샤프'는 콩글리시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fountain pen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "만년필",
+  "meaning_en": "A pen with an ink reservoir.",
+  "examples": [
+   {
+    "en": "He signed with a <b>fountain pen</b>.",
+    "ko": "그는 만년필로 서명했다."
+   }
+  ],
+  "note": "선물용으로 인기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crayon",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "크레용",
+  "meaning_en": "A colored wax stick.",
+  "examples": [
+   {
+    "en": "The kids drew with <b>crayons</b>.",
+    "ko": "아이들이 크레용으로 그렸다."
+   }
+  ],
+  "note": "발음은 크레이언이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chalk",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "분필",
+  "meaning_en": "A white stick for writing on boards.",
+  "examples": [
+   {
+    "en": "The teacher dropped the <b>chalk</b>.",
+    "ko": "선생님이 분필을 떨어뜨렸다."
+   }
+  ],
+  "note": "chalk it up to는 ~탓으로 돌리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lunchbox",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "도시락통",
+  "meaning_en": "A box for carrying lunch.",
+  "examples": [
+   {
+    "en": "Don't forget your <b>lunchbox</b>.",
+    "ko": "도시락통 잊지 마."
+   }
+  ],
+  "note": "bento box도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lecture hall",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "강의실, 대강당",
+  "meaning_en": "A large room for lectures.",
+  "examples": [
+   {
+    "en": "The <b>lecture hall</b> holds 300 students.",
+    "ko": "그 강의실은 학생 300명을 수용한다."
+   }
+  ],
+  "note": "대학 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "honor roll",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "우등생 명단",
+  "meaning_en": "A list of top students.",
+  "examples": [
+   {
+    "en": "She made the <b>honor roll</b> again.",
+    "ko": "그녀는 또 우등생 명단에 올랐다."
+   }
+  ],
+  "note": "미국 학교 제도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hall pass",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "복도 통행증",
+  "meaning_en": "Permission to leave class.",
+  "examples": [
+   {
+    "en": "You need a <b>hall pass</b> to use the restroom.",
+    "ko": "화장실 가려면 복도 통행증이 필요해."
+   }
+  ],
+  "note": "비유적으로 일시적 면죄부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roll call",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "출석 부르기",
+  "meaning_en": "Reading names to check attendance.",
+  "examples": [
+   {
+    "en": "I was late for <b>roll call</b>.",
+    "ko": "출석 부를 때 늦었다."
+   }
+  ],
+  "note": "take roll은 출석을 부르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guidance counselor",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "진로 상담 교사",
+  "meaning_en": "A school advisor.",
+  "examples": [
+   {
+    "en": "Talk to your <b>guidance counselor</b> about colleges.",
+    "ko": "대학 문제는 진로 상담 선생님과 얘기해."
+   }
+  ],
+  "note": "school counselor라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "answer key",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "정답지",
+  "meaning_en": "A list of correct answers.",
+  "examples": [
+   {
+    "en": "The teacher lost the <b>answer key</b>.",
+    "ko": "선생님이 정답지를 잃어버렸다."
+   }
+  ],
+  "note": "key는 정답이라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "multiple choice",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "객관식",
+  "meaning_en": "A question with several answers to choose from.",
+  "examples": [
+   {
+    "en": "The test is all <b>multiple choice</b>.",
+    "ko": "시험이 전부 객관식이다."
+   }
+  ],
+  "note": "주관식은 short answer, essay예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill in the blank",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "빈칸 채우기",
+  "meaning_en": "A question type with missing words.",
+  "examples": [
+   {
+    "en": "Part two is <b>fill in the blank</b>.",
+    "ko": "2부는 빈칸 채우기다."
+   }
+  ],
+  "note": "fill-in-the-blank으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "open-book exam",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "오픈북 시험",
+  "meaning_en": "A test where you can use books.",
+  "examples": [
+   {
+    "en": "It's an <b>open-book exam</b>, but it's still hard.",
+    "ko": "오픈북 시험이지만 그래도 어렵다."
+   }
+  ],
+  "note": "closed-book은 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "all-nighter",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "밤샘",
+  "meaning_en": "Staying up all night.",
+  "examples": [
+   {
+    "en": "I pulled an <b>all-nighter</b> for the exam.",
+    "ko": "시험 때문에 밤을 새웠다."
+   }
+  ],
+  "note": "pull an all-nighter로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bulldozer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "불도저",
+  "meaning_en": "A machine for pushing earth.",
+  "examples": [
+   {
+    "en": "A <b>bulldozer</b> knocked down the wall.",
+    "ko": "불도저가 벽을 밀어 버렸다."
+   }
+  ],
+  "note": "bulldoze는 밀어붙이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forklift",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "지게차",
+  "meaning_en": "A vehicle for lifting heavy loads.",
+  "examples": [
+   {
+    "en": "He drives a <b>forklift</b> in a warehouse.",
+    "ko": "그는 창고에서 지게차를 몬다."
+   }
+  ],
+  "note": "fork 모양 리프트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seat belt",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "안전벨트",
+  "meaning_en": "A belt that holds you in a car seat.",
+  "examples": [
+   {
+    "en": "Fasten your <b>seat belt</b>.",
+    "ko": "안전벨트 매."
+   }
+  ],
+  "note": "buckle up은 벨트를 매다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gear shift",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "변속 레버",
+  "meaning_en": "A lever for changing gears.",
+  "examples": [
+   {
+    "en": "Put the <b>gear shift</b> in park.",
+    "ko": "변속 레버를 주차에 놔."
+   }
+  ],
+  "note": "stick shift는 수동 변속이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accelerator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가속 페달",
+  "meaning_en": "The pedal that makes a car go faster.",
+  "examples": [
+   {
+    "en": "Press the <b>accelerator</b> gently.",
+    "ko": "가속 페달을 살살 밟아."
+   }
+  ],
+  "note": "gas pedal이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fuel tank",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연료 탱크",
+  "meaning_en": "A container for fuel.",
+  "examples": [
+   {
+    "en": "The <b>fuel tank</b> is almost empty.",
+    "ko": "연료 탱크가 거의 비었다."
+   }
+  ],
+  "note": "gas tank라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bachelor party",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "총각 파티",
+  "meaning_en": "A party for a man before his wedding.",
+  "examples": [
+   {
+    "en": "They went to Vegas for his <b>bachelor party</b>.",
+    "ko": "그들은 총각 파티를 하러 라스베이거스에 갔다."
+   }
+  ],
+  "note": "영국은 stag party예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bachelorette party",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "처녀 파티",
+  "meaning_en": "A party for a woman before her wedding.",
+  "examples": [
+   {
+    "en": "We planned a <b>bachelorette party</b> at the beach.",
+    "ko": "해변에서 처녀 파티를 계획했다."
+   }
+  ],
+  "note": "영국은 hen party예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wreath",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화환, 리스",
+  "meaning_en": "A ring of flowers or leaves.",
+  "examples": [
+   {
+    "en": "We hung a Christmas <b>wreath</b> on the door.",
+    "ko": "문에 크리스마스 리스를 걸었다."
+   }
+  ],
+  "note": "장례식 화환도 wreath예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tinsel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반짝이 장식",
+  "meaning_en": "Shiny decorative strips.",
+  "examples": [
+   {
+    "en": "The tree was covered in <b>tinsel</b>.",
+    "ko": "트리가 반짝이 장식으로 덮였다."
+   }
+  ],
+  "note": "화려하지만 싸구려라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stocking",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "크리스마스 양말, 스타킹",
+  "meaning_en": "A Christmas sock; a long sock.",
+  "examples": [
+   {
+    "en": "Santa filled the <b>stockings</b> with candy.",
+    "ko": "산타가 양말에 사탕을 채웠다."
+   }
+  ],
+  "note": "stocking stuffer는 작은 선물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gift wrap",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "선물 포장지",
+  "meaning_en": "Decorative paper for presents.",
+  "examples": [
+   {
+    "en": "We ran out of <b>gift wrap</b>.",
+    "ko": "선물 포장지가 다 떨어졌다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vows",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "혼인 서약",
+  "meaning_en": "Promises made at a wedding.",
+  "examples": [
+   {
+    "en": "They wrote their own <b>vows</b>.",
+    "ko": "그들은 혼인 서약을 직접 썼다."
+   }
+  ],
+  "note": "vow는 맹세예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bridesmaid",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "신부 들러리",
+  "meaning_en": "A woman who helps the bride.",
+  "examples": [
+   {
+    "en": "I'm a <b>bridesmaid</b> at my sister's wedding.",
+    "ko": "언니 결혼식에서 들러리를 서."
+   }
+  ],
+  "note": "groomsman은 신랑 들러리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "best man",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "신랑 들러리 대표",
+  "meaning_en": "The groom's main helper.",
+  "examples": [
+   {
+    "en": "The <b>best man</b> gave a funny speech.",
+    "ko": "신랑 들러리 대표가 웃긴 축사를 했다."
+   }
+  ],
+  "note": "반지를 맡아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "maid of honor",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "신부 들러리 대표",
+  "meaning_en": "The bride's main helper.",
+  "examples": [
+   {
+    "en": "Her best friend was the <b>maid of honor</b>.",
+    "ko": "그녀의 절친이 들러리 대표였다."
+   }
+  ],
+  "note": "기혼이면 matron of honor예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "engagement ring",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "약혼반지",
+  "meaning_en": "A ring given when proposing.",
+  "examples": [
+   {
+    "en": "He hid the <b>engagement ring</b> in the cake.",
+    "ko": "그는 약혼반지를 케이크 속에 숨겼다."
+   }
+  ],
+  "note": "wedding ring은 결혼반지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wedding ring",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "결혼반지",
+  "meaning_en": "A ring worn after marriage.",
+  "examples": [
+   {
+    "en": "She never takes off her <b>wedding ring</b>.",
+    "ko": "그녀는 결혼반지를 절대 빼지 않는다."
+   }
+  ],
+  "note": "wedding band라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "obituary",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "부고 기사",
+  "meaning_en": "A notice of someone's death.",
+  "examples": [
+   {
+    "en": "I read his <b>obituary</b> in the paper.",
+    "ko": "신문에서 그의 부고를 읽었다."
+   }
+  ],
+  "note": "obit으로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "condolences",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "애도, 조의",
+  "meaning_en": "Expressions of sympathy.",
+  "examples": [
+   {
+    "en": "Please accept my <b>condolences</b>.",
+    "ko": "삼가 조의를 표합니다."
+   }
+  ],
+  "note": "장례식 필수 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mourning",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "애도, 상중",
+  "meaning_en": "Grieving for someone's death.",
+  "examples": [
+   {
+    "en": "The nation is in <b>mourning</b>.",
+    "ko": "온 나라가 애도에 잠겼다."
+   }
+  ],
+  "note": "morning과 발음이 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eulogy",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "추도사",
+  "meaning_en": "A speech praising someone who died.",
+  "examples": [
+   {
+    "en": "He gave a moving <b>eulogy</b>.",
+    "ko": "그는 감동적인 추도사를 했다."
+   }
+  ],
+  "note": "발음은 율러지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Easter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부활절",
+  "meaning_en": "A Christian holiday in spring.",
+  "examples": [
+   {
+    "en": "Kids hunt for eggs at <b>Easter</b>.",
+    "ko": "부활절에 아이들은 달걀을 찾는다."
+   }
+  ],
+  "note": "Easter egg는 숨은 요소도 뜻해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Chuseok",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "추석",
+  "meaning_en": "Korean harvest festival.",
+  "examples": [
+   {
+    "en": "Families gather for <b>Chuseok</b>.",
+    "ko": "추석에 가족들이 모인다."
+   }
+  ],
+  "note": "Korean Thanksgiving이라고 설명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "harvest festival",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "추수 감사제",
+  "meaning_en": "A celebration of the harvest.",
+  "examples": [
+   {
+    "en": "The village holds a <b>harvest festival</b> in October.",
+    "ko": "그 마을은 10월에 추수 감사제를 연다."
+   }
+  ],
+  "note": "harvest는 수확이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lantern",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "등불, 랜턴",
+  "meaning_en": "A portable light.",
+  "examples": [
+   {
+    "en": "Paper <b>lanterns</b> lit up the street.",
+    "ko": "종이 등불이 거리를 밝혔다."
+   }
+  ],
+  "note": "연등회는 Lotus Lantern Festival이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "piñata",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "피냐타",
+  "meaning_en": "A candy-filled figure kids break.",
+  "examples": [
+   {
+    "en": "The kids hit the <b>piñata</b> with a stick.",
+    "ko": "아이들이 막대기로 피냐타를 쳤다."
+   }
+  ],
+  "note": "멕시코 파티 전통이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cake topper",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "케이크 토퍼",
+  "meaning_en": "A decoration on top of a cake.",
+  "examples": [
+   {
+    "en": "The <b>cake topper</b> looked like the couple.",
+    "ko": "케이크 토퍼가 그 커플을 닮았다."
+   }
+  ],
+  "note": "결혼식 케이크 장식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "party favor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "답례품",
+  "meaning_en": "A small gift for party guests.",
+  "examples": [
+   {
+    "en": "Each guest got a <b>party favor</b>.",
+    "ko": "손님마다 답례품을 받았다."
+   }
+  ],
+  "note": "favor는 작은 선물이에요."
+ }
+]

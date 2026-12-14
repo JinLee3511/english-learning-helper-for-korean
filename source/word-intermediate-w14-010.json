@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "goodie bag",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선물 꾸러미",
+  "meaning_en": "A bag of small treats.",
+  "examples": [
+   {
+    "en": "Kids left the party with <b>goodie bags</b>.",
+    "ko": "아이들은 선물 꾸러미를 들고 파티를 떠났다."
+   }
+  ],
+  "note": "생일 파티 답례품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "centerpiece",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "테이블 중앙 장식, 핵심",
+  "meaning_en": "A decoration in the middle of a table; the main feature.",
+  "examples": [
+   {
+    "en": "Flowers made a lovely <b>centerpiece</b>.",
+    "ko": "꽃이 멋진 테이블 장식이 됐다."
+   }
+  ],
+  "note": "핵심 요소라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "black tie",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "정장 차림의 (턱시도)",
+  "meaning_en": "Requiring formal evening wear.",
+  "examples": [
+   {
+    "en": "The gala is <b>black tie</b>.",
+    "ko": "그 갈라는 턱시도 차림이다."
+   }
+  ],
+  "note": "초대장 드레스 코드예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cocktail party",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "칵테일 파티",
+  "meaning_en": "A party with drinks and snacks.",
+  "examples": [
+   {
+    "en": "We met at a <b>cocktail party</b>.",
+    "ko": "우리는 칵테일 파티에서 만났다."
+   }
+  ],
+  "note": "cocktail dress는 세미 정장 원피스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "open bar",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "무료 술 제공",
+  "meaning_en": "A bar where drinks are free.",
+  "examples": [
+   {
+    "en": "The wedding had an <b>open bar</b>.",
+    "ko": "결혼식에서 술이 무료로 제공됐다."
+   }
+  ],
+  "note": "cash bar는 유료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buffet table",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "뷔페 테이블",
+  "meaning_en": "A table of self-serve food.",
+  "examples": [
+   {
+    "en": "The <b>buffet table</b> was full of desserts.",
+    "ko": "뷔페 테이블이 디저트로 가득했다."
+   }
+  ],
+  "note": "buffet 발음은 버페이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "DJ booth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "DJ 부스",
+  "meaning_en": "The area where a DJ plays music.",
+  "examples": [
+   {
+    "en": "He requested a song at the <b>DJ booth</b>.",
+    "ko": "그는 DJ 부스에 노래를 신청했다."
+   }
+  ],
+  "note": "클럽, 파티 용어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dance floor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "댄스 플로어",
+  "meaning_en": "An area for dancing.",
+  "examples": [
+   {
+    "en": "Everyone hit the <b>dance floor</b>.",
+    "ko": "모두 댄스 플로어로 나갔다."
+   }
+  ],
+  "note": "hit the dance floor는 춤추러 나가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "karaoke machine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "노래방 기계",
+  "meaning_en": "A machine for singing along.",
+  "examples": [
+   {
+    "en": "We rented a <b>karaoke machine</b> for the party.",
+    "ko": "파티용으로 노래방 기계를 빌렸다."
+   }
+  ],
+  "note": "노래방은 karaoke room이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "photo booth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "포토 부스, 즉석 사진 부스",
+  "meaning_en": "A booth that takes instant photos.",
+  "examples": [
+   {
+    "en": "Let's take pictures in the <b>photo booth</b>.",
+    "ko": "포토 부스에서 사진 찍자."
+   }
+  ],
+  "note": "인생네컷 같은 곳이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guestbook",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "방명록",
+  "meaning_en": "A book for guests to sign.",
+  "examples": [
+   {
+    "en": "Please sign the <b>guestbook</b>.",
+    "ko": "방명록에 서명해 주세요."
+   }
+  ],
+  "note": "결혼식, 전시회에 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seating chart",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "좌석 배치도",
+  "meaning_en": "A plan of who sits where.",
+  "examples": [
+   {
+    "en": "The <b>seating chart</b> took hours to make.",
+    "ko": "좌석 배치도 만드는 데 몇 시간이 걸렸다."
+   }
+  ],
+  "note": "결혼식 준비 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "place card",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자리 이름표",
+  "meaning_en": "A card showing a guest's seat.",
+  "examples": [
+   {
+    "en": "Find your <b>place card</b> on the table.",
+    "ko": "테이블에서 자리 이름표를 찾으세요."
+   }
+  ],
+  "note": "격식 있는 식사 자리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "standing room",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "입석",
+  "meaning_en": "Space for people to stand.",
+  "examples": [
+   {
+    "en": "There was <b>standing room</b> only.",
+    "ko": "입석밖에 없었다."
+   }
+  ],
+  "note": "standing room only는 만석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "front row",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "맨 앞줄",
+  "meaning_en": "The first row of seats.",
+  "examples": [
+   {
+    "en": "We got <b>front row</b> tickets!",
+    "ko": "맨 앞줄 표를 구했어!"
+   }
+  ],
+  "note": "front row seat은 특등석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "backstage pass",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "백스테이지 출입증",
+  "meaning_en": "A pass to go behind the stage.",
+  "examples": [
+   {
+    "en": "She got a <b>backstage pass</b> to meet the band.",
+    "ko": "그녀는 밴드를 만나는 백스테이지 출입증을 받았다."
+   }
+  ],
+  "note": "팬들의 꿈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ticket stub",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "티켓 반쪽, 티켓 영수증",
+  "meaning_en": "The part of a ticket you keep.",
+  "examples": [
+   {
+    "en": "I keep my <b>ticket stubs</b> as souvenirs.",
+    "ko": "나는 기념으로 티켓을 모은다."
+   }
+  ],
+  "note": "stub은 남은 토막이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sold-out show",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "매진 공연",
+  "meaning_en": "A performance with no tickets left.",
+  "examples": [
+   {
+    "en": "They played a <b>sold-out show</b> in Seoul.",
+    "ko": "그들은 서울에서 매진 공연을 했다."
+   }
+  ],
+  "note": "sell out은 매진되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "opening act",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "오프닝 공연, 오프닝 무대",
+  "meaning_en": "The first performer before the main act.",
+  "examples": [
+   {
+    "en": "The <b>opening act</b> was surprisingly good.",
+    "ko": "오프닝 공연이 의외로 좋았다."
+   }
+  ],
+  "note": "headliner는 메인 공연자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mosh pit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모싱 구역",
+  "meaning_en": "An area where fans push and jump at concerts.",
+  "examples": [
+   {
+    "en": "He lost his shoe in the <b>mosh pit</b>.",
+    "ko": "그는 슬램하는 구역에서 신발을 잃어버렸다."
+   }
+  ],
+  "note": "록 공연 문화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crowd surfing",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "크라우드 서핑",
+  "meaning_en": "Being passed over the crowd's hands.",
+  "examples": [
+   {
+    "en": "The singer tried <b>crowd surfing</b>.",
+    "ko": "가수가 관객 위로 크라우드 서핑을 했다."
+   }
+  ],
+  "note": "공연장 퍼포먼스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glow stick",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "야광봉",
+  "meaning_en": "A stick that glows.",
+  "examples": [
+   {
+    "en": "Fans waved <b>glow sticks</b> in the dark.",
+    "ko": "팬들이 어둠 속에서 야광봉을 흔들었다."
+   }
+  ],
+  "note": "K-pop은 lightstick이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "merch",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "굿즈",
+  "meaning_en": "Merchandise sold by artists.",
+  "examples": [
+   {
+    "en": "I bought the tour <b>merch</b>.",
+    "ko": "투어 굿즈를 샀다."
+   }
+  ],
+  "note": "merchandise의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fan club",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "팬클럽",
+  "meaning_en": "An organized group of fans.",
+  "examples": [
+   {
+    "en": "She joined the official <b>fan club</b>.",
+    "ko": "그녀는 공식 팬클럽에 가입했다."
+   }
+  ],
+  "note": "fandom은 팬덤이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meet and greet",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "팬 미팅, 사인회",
+  "meaning_en": "An event to meet celebrities.",
+  "examples": [
+   {
+    "en": "I got a selfie at the <b>meet and greet</b>.",
+    "ko": "팬 미팅에서 셀카를 찍었다."
+   }
+  ],
+  "note": "하이픈으로 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "harmonica",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "하모니카",
+  "meaning_en": "A small mouth instrument.",
+  "examples": [
+   {
+    "en": "He plays the <b>harmonica</b> by the campfire.",
+    "ko": "그는 모닥불 옆에서 하모니카를 분다."
+   }
+  ],
+  "note": "blues harp라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ukulele",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우쿨렐레",
+  "meaning_en": "A small four-string guitar.",
+  "examples": [
+   {
+    "en": "<b>Ukulele</b> is easy to learn.",
+    "ko": "우쿨렐레는 배우기 쉽다."
+   }
+  ],
+  "note": "하와이 악기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "banjo",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "밴조",
+  "meaning_en": "A round-bodied string instrument.",
+  "examples": [
+   {
+    "en": "The <b>banjo</b> gives country music its sound.",
+    "ko": "밴조는 컨트리 음악 특유의 소리를 낸다."
+   }
+  ],
+  "note": "미국 민속 악기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clarinet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "클라리넷",
+  "meaning_en": "A black wind instrument.",
+  "examples": [
+   {
+    "en": "She played <b>clarinet</b> in the school band.",
+    "ko": "그녀는 학교 밴드에서 클라리넷을 불었다."
+   }
+  ],
+  "note": "목관 악기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trombone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "트롬본",
+  "meaning_en": "A brass instrument with a slide.",
+  "examples": [
+   {
+    "en": "The <b>trombone</b> slid down a note.",
+    "ko": "트롬본이 음을 미끄러지듯 내렸다."
+   }
+  ],
+  "note": "slide로 음을 바꿔요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tuba",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "튜바",
+  "meaning_en": "A large low brass instrument.",
+  "examples": [
+   {
+    "en": "The <b>tuba</b> is the deepest brass instrument.",
+    "ko": "튜바는 가장 낮은 금관 악기다."
+   }
+  ],
+  "note": "무거운 악기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accordion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아코디언",
+  "meaning_en": "A box-shaped instrument you squeeze.",
+  "examples": [
+   {
+    "en": "An old man played the <b>accordion</b> on the street.",
+    "ko": "노인이 길에서 아코디언을 연주했다."
+   }
+  ],
+  "note": "accordion folder는 주름 파일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "xylophone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "실로폰",
+  "meaning_en": "A percussion instrument with bars.",
+  "examples": [
+   {
+    "en": "Kids love hitting the <b>xylophone</b>.",
+    "ko": "아이들은 실로폰 치는 걸 좋아한다."
+   }
+  ],
+  "note": "발음은 자일러폰이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tambourine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "탬버린",
+  "meaning_en": "A small drum with jingles.",
+  "examples": [
+   {
+    "en": "She shook the <b>tambourine</b> at karaoke.",
+    "ko": "그녀는 노래방에서 탬버린을 흔들었다."
+   }
+  ],
+  "note": "노래방 필수품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bagpipes",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "백파이프",
+  "meaning_en": "A Scottish wind instrument.",
+  "examples": [
+   {
+    "en": "<b>Bagpipes</b> played at the ceremony.",
+    "ko": "행사에서 백파이프가 연주됐다."
+   }
+  ],
+  "note": "스코틀랜드 상징이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "synthesizer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신시사이저",
+  "meaning_en": "An electronic keyboard instrument.",
+  "examples": [
+   {
+    "en": "The song uses a retro <b>synthesizer</b>.",
+    "ko": "그 노래는 레트로 신스를 쓴다."
+   }
+  ],
+  "note": "synth로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "amplifier",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "앰프",
+  "meaning_en": "A device that makes sound louder.",
+  "examples": [
+   {
+    "en": "Plug the guitar into the <b>amplifier</b>.",
+    "ko": "기타를 앰프에 연결해."
+   }
+  ],
+  "note": "amp로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remix",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "리믹스",
+  "meaning_en": "A new version of a song.",
+  "examples": [
+   {
+    "en": "The <b>remix</b> is better than the original.",
+    "ko": "리믹스가 원곡보다 낫다."
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mashup",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "매시업",
+  "meaning_en": "A mix of two or more songs.",
+  "examples": [
+   {
+    "en": "They made a <b>mashup</b> of two hit songs.",
+    "ko": "그들은 히트곡 두 개로 매시업을 만들었다."
+   }
+  ],
+  "note": "영상에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lullaby",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자장가",
+  "meaning_en": "A soft song to put a baby to sleep.",
+  "examples": [
+   {
+    "en": "She sang a <b>lullaby</b> to the baby.",
+    "ko": "그녀는 아기에게 자장가를 불러 줬다."
+   }
+  ],
+  "note": "lull은 달래다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "anthem",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "국가, 대표곡",
+  "meaning_en": "A national song; a song that defines a group.",
+  "examples": [
+   {
+    "en": "This song is our summer <b>anthem</b>.",
+    "ko": "이 노래는 우리의 여름 대표곡이다."
+   }
+  ],
+  "note": "national anthem은 국가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "jingle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "광고 음악, 딸랑 소리",
+  "meaning_en": "A short catchy ad song.",
+  "examples": [
+   {
+    "en": "I can't get that <b>jingle</b> out of my head.",
+    "ko": "그 광고 음악이 머리에서 안 떠나."
+   }
+  ],
+  "note": "Jingle Bells의 그 단어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chord",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화음, 코드",
+  "meaning_en": "Several notes played together.",
+  "examples": [
+   {
+    "en": "Learn three <b>chords</b> and you can play many songs.",
+    "ko": "코드 세 개만 배우면 많은 곡을 칠 수 있다."
+   }
+  ],
+  "note": "strike a chord는 공감을 얻다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "octave",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "옥타브",
+  "meaning_en": "The interval of eight notes.",
+  "examples": [
+   {
+    "en": "She can sing across four <b>octaves</b>.",
+    "ko": "그녀는 4옥타브를 넘나든다."
+   }
+  ],
+  "note": "oct는 8이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "one-hit wonder",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "반짝 스타",
+  "meaning_en": "An artist with only one hit.",
+  "examples": [
+   {
+    "en": "The band was a <b>one-hit wonder</b>.",
+    "ko": "그 밴드는 반짝 스타였다."
+   }
+  ],
+  "note": "비유적으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "falsetto",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가성",
+  "meaning_en": "A high artificial singing voice.",
+  "examples": [
+   {
+    "en": "He sang the chorus in <b>falsetto</b>.",
+    "ko": "그는 후렴을 가성으로 불렀다."
+   }
+  ],
+  "note": "이탈리아어에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "off-key",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "음정이 맞지 않는",
+  "meaning_en": "Out of tune.",
+  "examples": [
+   {
+    "en": "He sang completely <b>off-key</b>.",
+    "ko": "그는 완전히 음이탈하며 불렀다."
+   }
+  ],
+  "note": "out of tune과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "earworm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "귀에 맴도는 노래",
+  "meaning_en": "A song stuck in your head.",
+  "examples": [
+   {
+    "en": "That ad song is a total <b>earworm</b>.",
+    "ko": "그 광고 노래는 완전 수능 금지곡이야."
+   }
+  ],
+  "note": "귀에 들어간 벌레 비유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lip-sync",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "립싱크하다",
+  "meaning_en": "To mouth words to recorded music.",
+  "examples": [
+   {
+    "en": "Was she <b>lip-syncing</b> at the show?",
+    "ko": "그녀가 공연에서 립싱크했어?"
+   }
+  ],
+  "note": "sync는 동기화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "songwriter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "작곡가, 송라이터",
+  "meaning_en": "A person who writes songs.",
+  "examples": [
+   {
+    "en": "She's a <b>songwriter</b> for many K-pop groups.",
+    "ko": "그녀는 여러 케이팝 그룹의 작곡가다."
+   }
+  ],
+  "note": "singer-songwriter는 싱어송라이터예요."
+ }
+]

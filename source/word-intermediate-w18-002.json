@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "adventure",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모험",
+  "meaning_en": "An exciting or unusual experience.",
+  "examples": [
+   {
+    "en": "Our trip was a real <b>adventure</b>.",
+    "ko": "우리 여행은 진짜 모험이었다."
+   }
+  ],
+  "note": "adventurous는 모험심 강한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "adult",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어른, 성인",
+  "meaning_en": "A fully grown person.",
+  "examples": [
+   {
+    "en": "Tickets are $10 for <b>adults</b>.",
+    "ko": "성인 표는 10달러다."
+   }
+  ],
+  "note": "adulting은 어른 노릇하기라는 신조어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "anger",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "분노",
+  "meaning_en": "A strong feeling of being upset.",
+  "examples": [
+   {
+    "en": "He couldn't hide his <b>anger</b>.",
+    "ko": "그는 분노를 숨기지 못했다."
+   }
+  ],
+  "note": "anger management는 분노 조절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "army",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군대, 육군",
+  "meaning_en": "A country's land military force.",
+  "examples": [
+   {
+    "en": "My brother is in the <b>army</b>.",
+    "ko": "형은 군대에 있다."
+   }
+  ],
+  "note": "an army of는 수많은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "attack",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공격, 발작",
+  "meaning_en": "A violent act against someone; a sudden illness.",
+  "examples": [
+   {
+    "en": "He had a heart <b>attack</b>.",
+    "ko": "그는 심장마비를 겪었다."
+   }
+  ],
+  "note": "panic attack은 공황 발작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "author",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "저자, 작가",
+  "meaning_en": "The writer of a book.",
+  "examples": [
+   {
+    "en": "Who's the <b>author</b> of this novel?",
+    "ko": "이 소설 작가가 누구야?"
+   }
+  ],
+  "note": "th 발음에 주의하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beauty",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아름다움, 미",
+  "meaning_en": "The quality of being beautiful.",
+  "examples": [
+   {
+    "en": "The <b>beauty</b> of the place took my breath away.",
+    "ko": "그곳의 아름다움에 숨이 멎을 뻔했다."
+   }
+  ],
+  "note": "take one's breath away는 숨 막히게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "birth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "출생, 탄생",
+  "meaning_en": "Being born.",
+  "examples": [
+   {
+    "en": "What's your date of <b>birth</b>?",
+    "ko": "생년월일이 어떻게 되세요?"
+   }
+  ],
+  "note": "give birth는 출산하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brain",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "뇌, 두뇌",
+  "meaning_en": "The organ in your head that thinks.",
+  "examples": [
+   {
+    "en": "My <b>brain</b> hurts after that test.",
+    "ko": "그 시험 보고 머리가 아프다."
+   }
+  ],
+  "note": "brainstorm은 아이디어를 짜내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "business",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사업, 일",
+  "meaning_en": "Buying and selling; a company.",
+  "examples": [
+   {
+    "en": "She runs her own <b>business</b>.",
+    "ko": "그녀는 자기 사업을 한다."
+   }
+  ],
+  "note": "None of your business는 상관 마예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "data",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "데이터, 자료",
+  "meaning_en": "Facts and numbers collected for study.",
+  "examples": [
+   {
+    "en": "We need more <b>data</b>.",
+    "ko": "자료가 더 필요하다."
+   }
+  ],
+  "note": "단수 취급이 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "death",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "죽음",
+  "meaning_en": "The end of life.",
+  "examples": [
+   {
+    "en": "His <b>death</b> shocked everyone.",
+    "ko": "그의 죽음은 모두를 충격에 빠뜨렸다."
+   }
+  ],
+  "note": "bored to death는 지루해 죽겠는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "design",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "디자인, 설계",
+  "meaning_en": "A plan or drawing; the way something looks.",
+  "examples": [
+   {
+    "en": "I love the <b>design</b> of this phone.",
+    "ko": "이 폰 디자인이 너무 좋다."
+   }
+  ],
+  "note": "강세는 '자인'에 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "engine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "엔진",
+  "meaning_en": "The part of a vehicle that makes it move.",
+  "examples": [
+   {
+    "en": "The <b>engine</b> won't start.",
+    "ko": "시동이 안 걸린다."
+   }
+  ],
+  "note": "search engine은 검색 엔진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "factory",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "공장",
+  "meaning_en": "A building where goods are made.",
+  "examples": [
+   {
+    "en": "He works at a car <b>factory</b>.",
+    "ko": "그는 자동차 공장에서 일한다."
+   }
+  ],
+  "note": "plant라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fashion",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "패션, 유행",
+  "meaning_en": "Popular styles of clothing.",
+  "examples": [
+   {
+    "en": "She works in <b>fashion</b>.",
+    "ko": "그녀는 패션 업계에서 일한다."
+   }
+  ],
+  "note": "out of fashion은 유행이 지난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fear",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "두려움",
+  "meaning_en": "The feeling of being afraid.",
+  "examples": [
+   {
+    "en": "I have a <b>fear</b> of heights.",
+    "ko": "나는 고소공포증이 있다."
+   }
+  ],
+  "note": "fear of heights는 고소공포증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guest",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손님",
+  "meaning_en": "A person invited to your home or event.",
+  "examples": [
+   {
+    "en": "We have <b>guests</b> coming tonight.",
+    "ko": "오늘 밤 손님이 온다."
+   }
+  ],
+  "note": "Be my guest는 그러세요, 마음대로 하세요예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guide",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "가이드, 안내서",
+  "meaning_en": "A person who shows the way; a book of information.",
+  "examples": [
+   {
+    "en": "Our tour <b>guide</b> spoke three languages.",
+    "ko": "우리 관광 가이드는 3개 국어를 했다."
+   }
+  ],
+  "note": "guidebook은 안내 책자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "happiness",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "행복",
+  "meaning_en": "The feeling of being happy.",
+  "examples": [
+   {
+    "en": "Money can't buy <b>happiness</b>.",
+    "ko": "돈으로 행복을 살 수는 없다."
+   }
+  ],
+  "note": "happy의 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hero",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영웅",
+  "meaning_en": "A person admired for bravery.",
+  "examples": [
+   {
+    "en": "My dad is my <b>hero</b>.",
+    "ko": "아빠는 나의 영웅이다."
+   }
+  ],
+  "note": "여성형 heroine도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hunger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배고픔, 기아",
+  "meaning_en": "The feeling of needing food.",
+  "examples": [
+   {
+    "en": "Millions suffer from <b>hunger</b>.",
+    "ko": "수백만 명이 굶주림에 시달린다."
+   }
+  ],
+  "note": "hungry의 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "image",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "이미지, 모습",
+  "meaning_en": "A picture; how others see someone.",
+  "examples": [
+   {
+    "en": "The scandal hurt his <b>image</b>.",
+    "ko": "스캔들로 그의 이미지가 나빠졌다."
+   }
+  ],
+  "note": "발음은 '이미지'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insect",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "곤충",
+  "meaning_en": "A small creature with six legs.",
+  "examples": [
+   {
+    "en": "There are <b>insects</b> everywhere in summer.",
+    "ko": "여름엔 어디든 벌레가 있다."
+   }
+  ],
+  "note": "bug는 구어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "joke",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "농담",
+  "meaning_en": "Something said to make people laugh.",
+  "examples": [
+   {
+    "en": "Is that a <b>joke</b>?",
+    "ko": "그거 농담이야?"
+   }
+  ],
+  "note": "tell a joke가 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meaning",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "의미",
+  "meaning_en": "What something means.",
+  "examples": [
+   {
+    "en": "What's the <b>meaning</b> of this word?",
+    "ko": "이 단어 뜻이 뭐야?"
+   }
+  ],
+  "note": "meaningful은 의미 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "medicine",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "약, 의학",
+  "meaning_en": "Something you take to get better.",
+  "examples": [
+   {
+    "en": "Take this <b>medicine</b> twice a day.",
+    "ko": "이 약을 하루 두 번 먹어."
+   }
+  ],
+  "note": "take medicine이 '약을 먹다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "member",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "회원, 구성원",
+  "meaning_en": "A person in a group.",
+  "examples": [
+   {
+    "en": "I'm a <b>member</b> of the book club.",
+    "ko": "나는 독서 모임 회원이다."
+   }
+  ],
+  "note": "membership은 회원 자격이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "noise",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소음",
+  "meaning_en": "A loud or unpleasant sound.",
+  "examples": [
+   {
+    "en": "What's that <b>noise</b>?",
+    "ko": "저 소리 뭐야?"
+   }
+  ],
+  "note": "noisy는 시끄러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pain",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "고통, 통증",
+  "meaning_en": "The feeling when you are hurt.",
+  "examples": [
+   {
+    "en": "I have a sharp <b>pain</b> in my side.",
+    "ko": "옆구리가 콕콕 쑤신다."
+   }
+  ],
+  "note": "pain in the neck은 골칫거리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "past",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "과거",
+  "meaning_en": "The time before now.",
+  "examples": [
+   {
+    "en": "Let's forget the <b>past</b>.",
+    "ko": "과거는 잊자."
+   }
+  ],
+  "note": "in the past는 과거에예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "race",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경주, 인종",
+  "meaning_en": "A competition of speed; a group of people.",
+  "examples": [
+   {
+    "en": "She won the <b>race</b>.",
+    "ko": "그녀가 경주에서 이겼다."
+   }
+  ],
+  "note": "human race는 인류예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "section",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부분, 코너",
+  "meaning_en": "A part of something.",
+  "examples": [
+   {
+    "en": "The kids' <b>section</b> is upstairs.",
+    "ko": "어린이 코너는 위층에 있다."
+   }
+  ],
+  "note": "section은 부문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shock",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "충격",
+  "meaning_en": "A sudden upsetting surprise.",
+  "examples": [
+   {
+    "en": "The news came as a <b>shock</b>.",
+    "ko": "그 소식은 충격이었다."
+   }
+  ],
+  "note": "in shock는 충격에 빠진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smell",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "냄새",
+  "meaning_en": "What you sense with your nose.",
+  "examples": [
+   {
+    "en": "What's that <b>smell</b>?",
+    "ko": "이게 무슨 냄새야?"
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "space",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공간, 우주",
+  "meaning_en": "An empty area; the universe beyond Earth.",
+  "examples": [
+   {
+    "en": "I need some <b>space</b>.",
+    "ko": "나 혼자 있을 시간이 필요해."
+   }
+  ],
+  "note": "need space는 거리를 두고 싶다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "staff",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직원들",
+  "meaning_en": "The people who work for an organization.",
+  "examples": [
+   {
+    "en": "The hotel <b>staff</b> were very helpful.",
+    "ko": "호텔 직원들이 정말 친절했다."
+   }
+  ],
+  "note": "집합 명사라 staffs는 드물어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "state",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상태, 주",
+  "meaning_en": "A condition; a part of a country like the US.",
+  "examples": [
+   {
+    "en": "The room was in a terrible <b>state</b>.",
+    "ko": "방이 엉망인 상태였다."
+   }
+  ],
+  "note": "the States는 미국이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "storm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폭풍",
+  "meaning_en": "Bad weather with strong wind and rain.",
+  "examples": [
+   {
+    "en": "The <b>storm</b> knocked down trees.",
+    "ko": "폭풍으로 나무들이 쓰러졌다."
+   }
+  ],
+  "note": "brainstorm은 아이디어를 쏟아내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "style",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스타일, 방식",
+  "meaning_en": "A way of doing or looking.",
+  "examples": [
+   {
+    "en": "I like your <b>style</b>.",
+    "ko": "네 스타일 좋다."
+   }
+  ],
+  "note": "in style은 유행하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subject",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "과목, 주제",
+  "meaning_en": "A topic; a field of study.",
+  "examples": [
+   {
+    "en": "Math is my worst <b>subject</b>.",
+    "ko": "수학이 제일 못하는 과목이다."
+   }
+  ],
+  "note": "change the subject는 화제를 바꾸다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surprise",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "놀라움, 깜짝 선물",
+  "meaning_en": "Something unexpected.",
+  "examples": [
+   {
+    "en": "We threw her a <b>surprise</b> party.",
+    "ko": "그녀에게 깜짝 파티를 열어 줬다."
+   }
+  ],
+  "note": "What a surprise!는 이게 웬일이야!예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tax",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "세금",
+  "meaning_en": "Money paid to the government.",
+  "examples": [
+   {
+    "en": "The price includes <b>tax</b>.",
+    "ko": "가격에 세금이 포함돼 있다."
+   }
+  ],
+  "note": "tax-free는 면세예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "term",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "용어, 학기, 기간",
+  "meaning_en": "A word; a part of a school year; a period.",
+  "examples": [
+   {
+    "en": "The spring <b>term</b> starts in March.",
+    "ko": "봄 학기는 3월에 시작한다."
+   }
+  ],
+  "note": "in terms of는 ~면에서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "title",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "제목, 직함",
+  "meaning_en": "The name of a book or film; a job rank.",
+  "examples": [
+   {
+    "en": "What's the <b>title</b> of the song?",
+    "ko": "그 노래 제목이 뭐야?"
+   }
+  ],
+  "note": "job title은 직함이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "training",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "훈련, 교육",
+  "meaning_en": "Learning skills for a job or sport.",
+  "examples": [
+   {
+    "en": "New staff get two weeks of <b>training</b>.",
+    "ko": "신입은 2주 교육을 받는다."
+   }
+  ],
+  "note": "train은 훈련하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단위, 한 단원",
+  "meaning_en": "One part of something; a measure.",
+  "examples": [
+   {
+    "en": "We finished <b>unit</b> five today.",
+    "ko": "오늘 5단원을 끝냈다."
+   }
+  ],
+  "note": "apartment unit은 아파트 한 세대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "university",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "대학교",
+  "meaning_en": "A school for higher education.",
+  "examples": [
+   {
+    "en": "She studies law at <b>university</b>.",
+    "ko": "그녀는 대학에서 법을 공부한다."
+   }
+  ],
+  "note": "미국은 college를 더 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weight",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "무게, 체중",
+  "meaning_en": "How heavy something is.",
+  "examples": [
+   {
+    "en": "I've gained <b>weight</b> recently.",
+    "ko": "최근에 살이 쪘다."
+   }
+  ],
+  "note": "lose weight는 살을 빼다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "worker",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "노동자, 근로자",
+  "meaning_en": "A person who works.",
+  "examples": [
+   {
+    "en": "Factory <b>workers</b> went on strike.",
+    "ko": "공장 노동자들이 파업에 들어갔다."
+   }
+  ],
+  "note": "hard worker는 성실한 사람이에요."
+ }
+]

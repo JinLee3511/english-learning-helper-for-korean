@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "carrot",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "당근",
+  "meaning_en": "A long orange vegetable.",
+  "examples": [
+   {
+    "en": "Rabbits love <b>carrots</b>.",
+    "ko": "토끼는 당근을 좋아한다."
+   }
+  ],
+  "note": "carrot and stick은 당근과 채찍이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "potato",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "감자",
+  "meaning_en": "A round vegetable that grows underground.",
+  "examples": [
+   {
+    "en": "Peel the <b>potatoes</b> first.",
+    "ko": "감자 껍질부터 벗겨."
+   }
+  ],
+  "note": "복수는 potatoes예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "green onion",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "대파, 쪽파",
+  "meaning_en": "A long thin onion with green leaves.",
+  "examples": [
+   {
+    "en": "Chop some <b>green onion</b> for the soup.",
+    "ko": "국에 넣을 파 좀 썰어."
+   }
+  ],
+  "note": "scallion이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tomato",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "토마토",
+  "meaning_en": "A red, juicy fruit used like a vegetable.",
+  "examples": [
+   {
+    "en": "Slice the <b>tomato</b> thinly.",
+    "ko": "토마토를 얇게 썰어."
+   }
+  ],
+  "note": "미국은 '토메이토', 영국은 '토마토'로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "corn",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "옥수수",
+  "meaning_en": "A tall plant with yellow seeds you can eat.",
+  "examples": [
+   {
+    "en": "We grilled <b>corn</b> at the campsite.",
+    "ko": "캠핑장에서 옥수수를 구웠다."
+   }
+  ],
+  "note": "corn on the cob은 통옥수수예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bell pepper",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "파프리카, 피망",
+  "meaning_en": "A sweet, crunchy pepper.",
+  "examples": [
+   {
+    "en": "Add red <b>bell pepper</b> to the salad.",
+    "ko": "샐러드에 빨간 파프리카를 넣어."
+   }
+  ],
+  "note": "'파프리카'는 영어에서 향신료 가루예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chili pepper",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "고추",
+  "meaning_en": "A small, hot pepper.",
+  "examples": [
+   {
+    "en": "This <b>chili pepper</b> is really spicy.",
+    "ko": "이 고추 진짜 맵다."
+   }
+  ],
+  "note": "chili만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peach",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "복숭아",
+  "meaning_en": "A soft, sweet fruit with fuzzy skin.",
+  "examples": [
+   {
+    "en": "This <b>peach</b> is so juicy.",
+    "ko": "이 복숭아 정말 즙이 많다."
+   }
+  ],
+  "note": "peachy는 아주 좋은이라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pear",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "배",
+  "meaning_en": "A sweet fruit, narrow at the top.",
+  "examples": [
+   {
+    "en": "Korean <b>pears</b> are big and round.",
+    "ko": "한국 배는 크고 둥글다."
+   }
+  ],
+  "note": "pair(한 쌍)와 발음이 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "grape",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "포도",
+  "meaning_en": "A small round fruit that grows in bunches.",
+  "examples": [
+   {
+    "en": "Wash the <b>grapes</b> before eating.",
+    "ko": "포도는 먹기 전에 씻어."
+   }
+  ],
+  "note": "a bunch of grapes는 포도 한 송이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "strawberry",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "딸기",
+  "meaning_en": "A small red fruit with seeds on the outside.",
+  "examples": [
+   {
+    "en": "We picked <b>strawberries</b> at a farm.",
+    "ko": "농장에서 딸기를 땄다."
+   }
+  ],
+  "note": "pick은 따다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cherry",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "체리",
+  "meaning_en": "A small, round, red fruit with a stone.",
+  "examples": [
+   {
+    "en": "Watch out for the <b>cherry</b> pits.",
+    "ko": "체리 씨 조심해."
+   }
+  ],
+  "note": "pit은 씨예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "watermelon",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "수박",
+  "meaning_en": "A big green fruit that is red inside.",
+  "examples": [
+   {
+    "en": "Nothing beats <b>watermelon</b> in summer.",
+    "ko": "여름엔 수박이 최고다."
+   }
+  ],
+  "note": "beat는 이기다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "melon",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "멜론, 참외",
+  "meaning_en": "A large round sweet fruit.",
+  "examples": [
+   {
+    "en": "Cut the <b>melon</b> into cubes.",
+    "ko": "멜론을 깍둑썰기 해."
+   }
+  ],
+  "note": "참외는 Korean melon이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pineapple",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "파인애플",
+  "meaning_en": "A tropical fruit with spiky skin.",
+  "examples": [
+   {
+    "en": "Do you like <b>pineapple</b> on pizza?",
+    "ko": "피자에 파인애플 넣는 거 좋아해?"
+   }
+  ],
+  "note": "영어권에서 유명한 논쟁거리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mango",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "망고",
+  "meaning_en": "A sweet tropical fruit with orange flesh.",
+  "examples": [
+   {
+    "en": "This <b>mango</b> is perfectly ripe.",
+    "ko": "이 망고는 딱 알맞게 익었다."
+   }
+  ],
+  "note": "ripe는 익은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lemon",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "레몬",
+  "meaning_en": "A sour yellow fruit.",
+  "examples": [
+   {
+    "en": "Squeeze some <b>lemon</b> on the fish.",
+    "ko": "생선에 레몬 즙을 좀 짜."
+   }
+  ],
+  "note": "불량품 차를 lemon이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kiwi",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "키위",
+  "meaning_en": "A small brown fruit that's green inside.",
+  "examples": [
+   {
+    "en": "<b>Kiwi</b> is full of vitamin C.",
+    "ko": "키위엔 비타민 C가 가득하다."
+   }
+  ],
+  "note": "뉴질랜드 사람을 뜻하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "avocado",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "아보카도",
+  "meaning_en": "A green fruit with a big seed and creamy flesh.",
+  "examples": [
+   {
+    "en": "I put <b>avocado</b> on my toast.",
+    "ko": "토스트에 아보카도를 올린다."
+   }
+  ],
+  "note": "강세는 '카'에 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "persimmon",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "감",
+  "meaning_en": "An orange fruit that is sweet when ripe.",
+  "examples": [
+   {
+    "en": "Grandma dried <b>persimmons</b> in the fall.",
+    "ko": "할머니는 가을에 곶감을 말리셨다."
+   }
+  ],
+  "note": "곶감은 dried persimmon이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tangerine",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "귤",
+  "meaning_en": "A small, sweet orange.",
+  "examples": [
+   {
+    "en": "Jeju is famous for <b>tangerines</b>.",
+    "ko": "제주는 귤로 유명하다."
+   }
+  ],
+  "note": "mandarin이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chestnut",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "밤",
+  "meaning_en": "A brown nut you roast and eat.",
+  "examples": [
+   {
+    "en": "We roasted <b>chestnuts</b> in winter.",
+    "ko": "겨울에 군밤을 구웠다."
+   }
+  ],
+  "note": "roast는 굽다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sugar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "설탕",
+  "meaning_en": "A sweet white powder.",
+  "examples": [
+   {
+    "en": "No <b>sugar</b> in my coffee, please.",
+    "ko": "제 커피엔 설탕 넣지 마세요."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "salt",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "소금",
+  "meaning_en": "White crystals that make food salty.",
+  "examples": [
+   {
+    "en": "Add a pinch of <b>salt</b>.",
+    "ko": "소금 한 꼬집 넣어."
+   }
+  ],
+  "note": "a pinch of는 한 꼬집이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "black pepper",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "후추",
+  "meaning_en": "A spicy powder from dried berries.",
+  "examples": [
+   {
+    "en": "Sprinkle some <b>black pepper</b> on top.",
+    "ko": "위에 후추를 좀 뿌려."
+   }
+  ],
+  "note": "pepper만 써도 후추예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ketchup",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "케첩",
+  "meaning_en": "A thick red tomato sauce.",
+  "examples": [
+   {
+    "en": "Can I get extra <b>ketchup</b>?",
+    "ko": "케첩 더 받을 수 있을까요?"
+   }
+  ],
+  "note": "catsup이라고 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cream",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "크림",
+  "meaning_en": "The thick fat part of milk.",
+  "examples": [
+   {
+    "en": "Do you take <b>cream</b> in your coffee?",
+    "ko": "커피에 크림 넣으세요?"
+   }
+  ],
+  "note": "take는 (음식에) 넣어 먹다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "candy",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "사탕",
+  "meaning_en": "A small sweet made of sugar.",
+  "examples": [
+   {
+    "en": "Don't eat too much <b>candy</b>.",
+    "ko": "사탕 너무 많이 먹지 마."
+   }
+  ],
+  "note": "영국은 sweets예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "breakfast",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "아침 식사",
+  "meaning_en": "The first meal of the day.",
+  "examples": [
+   {
+    "en": "What did you have for <b>breakfast</b>?",
+    "ko": "아침으로 뭐 먹었어?"
+   }
+  ],
+  "note": "have breakfast가 짝이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lunch",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "점심 식사",
+  "meaning_en": "The meal in the middle of the day.",
+  "examples": [
+   {
+    "en": "Let's grab <b>lunch</b> together.",
+    "ko": "같이 점심 먹자."
+   }
+  ],
+  "note": "grab lunch는 간단히 점심 먹다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dinner",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "저녁 식사",
+  "meaning_en": "The main evening meal.",
+  "examples": [
+   {
+    "en": "<b>Dinner</b> is ready!",
+    "ko": "저녁 다 됐어!"
+   }
+  ],
+  "note": "supper는 가벼운 저녁이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "midnight snack",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "야식",
+  "meaning_en": "Food eaten late at night.",
+  "examples": [
+   {
+    "en": "Chicken is the classic <b>midnight snack</b>.",
+    "ko": "치킨은 대표적인 야식이다."
+   }
+  ],
+  "note": "midnight은 한밤중이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "school lunch",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "급식",
+  "meaning_en": "A meal served at school.",
+  "examples": [
+   {
+    "en": "<b>School lunch</b> today is curry.",
+    "ko": "오늘 급식은 카레다."
+   }
+  ],
+  "note": "cafeteria는 급식실이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "packed lunch",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "싸 온 도시락",
+  "meaning_en": "Food you bring from home for lunch.",
+  "examples": [
+   {
+    "en": "I bring a <b>packed lunch</b> to save money.",
+    "ko": "돈 아끼려고 도시락을 싸 온다."
+   }
+  ],
+  "note": "미국은 bag lunch라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lunch box",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도시락통",
+  "meaning_en": "A box for carrying lunch.",
+  "examples": [
+   {
+    "en": "Don't forget your <b>lunch box</b>!",
+    "ko": "도시락통 잊지 마!"
+   }
+  ],
+  "note": "lunchbox로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dining table",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "식탁",
+  "meaning_en": "A table where you eat meals.",
+  "examples": [
+   {
+    "en": "Set the <b>dining table</b> for six.",
+    "ko": "식탁에 여섯 명분 차려."
+   }
+  ],
+  "note": "set the table은 상을 차리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kitchen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부엌, 주방",
+  "meaning_en": "The room where you cook.",
+  "examples": [
+   {
+    "en": "Mom is in the <b>kitchen</b>.",
+    "ko": "엄마는 부엌에 계셔."
+   }
+  ],
+  "note": "kitchen은 '키친'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kitchen sink",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "싱크대",
+  "meaning_en": "The sink in a kitchen.",
+  "examples": [
+   {
+    "en": "Leave the dishes in the <b>kitchen sink</b>.",
+    "ko": "그릇은 싱크대에 둬."
+   }
+  ],
+  "note": "everything but the kitchen sink는 몽땅이라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kitchen counter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조리대",
+  "meaning_en": "The flat work surface in a kitchen.",
+  "examples": [
+   {
+    "en": "The keys are on the <b>kitchen counter</b>.",
+    "ko": "열쇠는 조리대 위에 있다."
+   }
+  ],
+  "note": "countertop이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gas stove",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가스레인지",
+  "meaning_en": "A cooker that burns gas.",
+  "examples": [
+   {
+    "en": "Turn off the <b>gas stove</b> before you go.",
+    "ko": "나가기 전에 가스레인지 꺼."
+   }
+  ],
+  "note": "'가스레인지'는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "microwave oven",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전자레인지",
+  "meaning_en": "An oven that heats food quickly with waves.",
+  "examples": [
+   {
+    "en": "Heat it up in the <b>microwave oven</b>.",
+    "ko": "전자레인지에 데워."
+   }
+  ],
+  "note": "microwave만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dish soap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주방 세제",
+  "meaning_en": "Soap for washing dishes.",
+  "examples": [
+   {
+    "en": "We need more <b>dish soap</b>.",
+    "ko": "주방 세제가 더 필요하다."
+   }
+  ],
+  "note": "dishwashing liquid라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dish towel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "행주, 마른 수건",
+  "meaning_en": "A cloth for drying dishes.",
+  "examples": [
+   {
+    "en": "Dry the cups with a <b>dish towel</b>.",
+    "ko": "컵은 마른 행주로 닦아."
+   }
+  ],
+  "note": "영국은 tea towel이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "apron",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "앞치마",
+  "meaning_en": "A cloth worn to keep clothes clean while cooking.",
+  "examples": [
+   {
+    "en": "Put on an <b>apron</b>; it's messy.",
+    "ko": "앞치마 둘러, 지저분해져."
+   }
+  ],
+  "note": "발음은 '에이프런'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "trash bin",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쓰레기통",
+  "meaning_en": "A container for trash.",
+  "examples": [
+   {
+    "en": "The <b>trash bin</b> is full again.",
+    "ko": "쓰레기통이 또 꽉 찼다."
+   }
+  ],
+  "note": "bin만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "recycling box",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "분리수거함",
+  "meaning_en": "A box for things to recycle.",
+  "examples": [
+   {
+    "en": "Cans go in the <b>recycling box</b>.",
+    "ko": "캔은 분리수거함에 넣어."
+   }
+  ],
+  "note": "recycle은 재활용하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gift box",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선물 상자",
+  "meaning_en": "A decorated box for a present.",
+  "examples": [
+   {
+    "en": "She put the scarf in a <b>gift box</b>.",
+    "ko": "그녀는 목도리를 선물 상자에 넣었다."
+   }
+  ],
+  "note": "gift는 선물이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plastic bag",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "비닐봉지",
+  "meaning_en": "A thin bag made of plastic.",
+  "examples": [
+   {
+    "en": "Do you need a <b>plastic bag</b>?",
+    "ko": "비닐봉지 필요하세요?"
+   }
+  ],
+  "note": "'비닐'은 영어로 plastic이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "paper bag",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "종이봉투",
+  "meaning_en": "A bag made of paper.",
+  "examples": [
+   {
+    "en": "They pack groceries in <b>paper bags</b>.",
+    "ko": "장 본 물건을 종이봉투에 담아 준다."
+   }
+  ],
+  "note": "bag은 가방, 봉투 둘 다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "basket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바구니",
+  "meaning_en": "A container made of woven material.",
+  "examples": [
+   {
+    "en": "Put the apples in the <b>basket</b>.",
+    "ko": "사과를 바구니에 담아."
+   }
+  ],
+  "note": "woven은 엮은이에요."
+ }
+]

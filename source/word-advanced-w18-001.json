@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "military coup",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군사 쿠데타",
+  "meaning_en": "The army seizing power from a government.",
+  "examples": [
+   {
+    "en": "The <b>military coup</b> toppled the president.",
+    "ko": "군사 쿠데타로 대통령이 축출됐다."
+   }
+  ],
+  "note": "coup는 '쿠'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "state of emergency",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "비상사태",
+  "meaning_en": "A government declaring special powers in a crisis.",
+  "examples": [
+   {
+    "en": "The governor declared a <b>state of emergency</b>.",
+    "ko": "주지사가 비상사태를 선포했다."
+   }
+  ],
+  "note": "declare는 선포하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "national security",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국가 안보",
+  "meaning_en": "The protection of a country from threats.",
+  "examples": [
+   {
+    "en": "The files were sealed for <b>national security</b>.",
+    "ko": "그 파일은 국가 안보를 이유로 봉인됐다."
+   }
+  ],
+  "note": "seal은 봉인하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "refugee crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "난민 위기",
+  "meaning_en": "A large number of people fleeing their country.",
+  "examples": [
+   {
+    "en": "The war caused a <b>refugee crisis</b>.",
+    "ko": "전쟁이 난민 위기를 낳았다."
+   }
+  ],
+  "note": "flee는 달아나다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "human trafficking",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인신매매",
+  "meaning_en": "Illegally moving people for forced work or exploitation.",
+  "examples": [
+   {
+    "en": "The gang was charged with <b>human trafficking</b>.",
+    "ko": "그 조직은 인신매매 혐의로 기소됐다."
+   }
+  ],
+  "note": "traffic은 불법 거래예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "war crime",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전쟁 범죄",
+  "meaning_en": "A serious crime committed during war.",
+  "examples": [
+   {
+    "en": "He was tried for <b>war crimes</b>.",
+    "ko": "그는 전쟁 범죄로 재판을 받았다."
+   }
+  ],
+  "note": "try는 재판하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peacekeeping force",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "평화 유지군",
+  "meaning_en": "Troops sent to keep peace in a conflict zone.",
+  "examples": [
+   {
+    "en": "The UN sent a <b>peacekeeping force</b>.",
+    "ko": "유엔이 평화 유지군을 파견했다."
+   }
+  ],
+  "note": "troops는 병력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opposition leader",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "야당 대표",
+  "meaning_en": "The head of the main party not in power.",
+  "examples": [
+   {
+    "en": "The <b>opposition leader</b> criticized the budget.",
+    "ko": "야당 대표가 예산안을 비판했다."
+   }
+  ],
+  "note": "opposition은 반대 세력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coalition talks",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "연정 협상",
+  "meaning_en": "Negotiations between parties to form a government.",
+  "examples": [
+   {
+    "en": "<b>Coalition talks</b> dragged on for weeks.",
+    "ko": "연정 협상이 몇 주째 질질 끌었다."
+   }
+  ],
+  "note": "drag on은 질질 끌다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public opinion poll",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "여론 조사",
+  "meaning_en": "A survey of what people think.",
+  "examples": [
+   {
+    "en": "The latest <b>public opinion poll</b> shows a tie.",
+    "ko": "최신 여론 조사는 동률이다."
+   }
+  ],
+  "note": "poll만 써도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impeachment trial",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "탄핵 심판",
+  "meaning_en": "A trial to remove an official from office.",
+  "examples": [
+   {
+    "en": "The <b>impeachment trial</b> began in the Senate.",
+    "ko": "상원에서 탄핵 심판이 시작됐다."
+   }
+  ],
+  "note": "impeach는 탄핵하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public inquiry",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공개 조사, 진상 조사",
+  "meaning_en": "An official investigation open to the public.",
+  "examples": [
+   {
+    "en": "Families demanded a <b>public inquiry</b>.",
+    "ko": "유족들이 진상 조사를 요구했다."
+   }
+  ],
+  "note": "inquiry는 조사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oversight committee",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "감독 위원회",
+  "meaning_en": "A group that monitors an organization.",
+  "examples": [
+   {
+    "en": "The <b>oversight committee</b> questioned the CEO.",
+    "ko": "감독 위원회가 CEO를 추궁했다."
+   }
+  ],
+  "note": "oversight는 감독이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bipartisan support",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "초당적 지지",
+  "meaning_en": "Backing from both major parties.",
+  "examples": [
+   {
+    "en": "The bill passed with <b>bipartisan support</b>.",
+    "ko": "그 법안은 초당적 지지로 통과됐다."
+   }
+  ],
+  "note": "partisan은 당파적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "veto power",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "거부권",
+  "meaning_en": "The right to reject a decision.",
+  "examples": [
+   {
+    "en": "The president used his <b>veto power</b>.",
+    "ko": "대통령이 거부권을 행사했다."
+   }
+  ],
+  "note": "veto는 '비토'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "judicial review",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사법 심사",
+  "meaning_en": "A court checking whether a law or action is legal.",
+  "examples": [
+   {
+    "en": "The policy faces <b>judicial review</b>.",
+    "ko": "그 정책은 사법 심사를 받게 됐다."
+   }
+  ],
+  "note": "judicial은 사법의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "constitutional crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "헌정 위기",
+  "meaning_en": "A conflict that the constitution cannot resolve.",
+  "examples": [
+   {
+    "en": "The dispute became a <b>constitutional crisis</b>.",
+    "ko": "그 분쟁은 헌정 위기로 번졌다."
+   }
+  ],
+  "note": "constitution은 헌법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "academic freedom",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학문의 자유",
+  "meaning_en": "The right of scholars to teach and research freely.",
+  "examples": [
+   {
+    "en": "The law threatens <b>academic freedom</b>.",
+    "ko": "그 법은 학문의 자유를 위협한다."
+   }
+  ],
+  "note": "academic은 학문의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peer-reviewed study",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "동료 심사를 거친 연구",
+  "meaning_en": "Research checked by other experts before publishing.",
+  "examples": [
+   {
+    "en": "Cite a <b>peer-reviewed study</b>, not a blog.",
+    "ko": "블로그 말고 동료 심사 연구를 인용해."
+   }
+  ],
+  "note": "cite는 인용하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "research grant",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "연구 지원금",
+  "meaning_en": "Money given to fund research.",
+  "examples": [
+   {
+    "en": "She won a large <b>research grant</b>.",
+    "ko": "그녀는 큰 연구비를 따냈다."
+   }
+  ],
+  "note": "grant는 보조금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tenure track",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "종신 교수 트랙",
+  "meaning_en": "A path toward a permanent professor position.",
+  "examples": [
+   {
+    "en": "He finally got a <b>tenure track</b> job.",
+    "ko": "그는 마침내 정년 트랙 자리를 얻었다."
+   }
+  ],
+  "note": "tenure는 종신 재직권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "doctoral thesis",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "박사 학위 논문",
+  "meaning_en": "A long research paper for a PhD.",
+  "examples": [
+   {
+    "en": "She defended her <b>doctoral thesis</b>.",
+    "ko": "그녀는 박사 논문 심사를 통과했다."
+   }
+  ],
+  "note": "defend는 논문을 방어하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "literature review",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "선행 연구 검토",
+  "meaning_en": "A summary of existing research on a topic.",
+  "examples": [
+   {
+    "en": "Start with a <b>literature review</b>.",
+    "ko": "선행 연구 검토부터 시작해."
+   }
+  ],
+  "note": "literature는 문헌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sample bias",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "표본 편향",
+  "meaning_en": "Error from a sample that doesn't represent the group.",
+  "examples": [
+   {
+    "en": "Online surveys suffer from <b>sample bias</b>.",
+    "ko": "온라인 설문은 표본 편향이 있다."
+   }
+  ],
+  "note": "sampling bias라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "confounding variable",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "교란 변수",
+  "meaning_en": "A hidden factor that affects results.",
+  "examples": [
+   {
+    "en": "Age was a <b>confounding variable</b>.",
+    "ko": "나이가 교란 변수였다."
+   }
+  ],
+  "note": "confound는 혼란시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "longitudinal study",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "종단 연구",
+  "meaning_en": "Research following the same people over years.",
+  "examples": [
+   {
+    "en": "The <b>longitudinal study</b> tracked kids for 30 years.",
+    "ko": "그 종단 연구는 아이들을 30년간 추적했다."
+   }
+  ],
+  "note": "longitude는 경도예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "meta-analysis",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "메타 분석",
+  "meaning_en": "A study combining results of many studies.",
+  "examples": [
+   {
+    "en": "A <b>meta-analysis</b> found no clear link.",
+    "ko": "메타 분석에선 뚜렷한 연관이 없었다."
+   }
+  ],
+  "note": "meta는 ~에 관한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "null hypothesis",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "귀무가설",
+  "meaning_en": "The assumption that there is no effect.",
+  "examples": [
+   {
+    "en": "We rejected the <b>null hypothesis</b>.",
+    "ko": "귀무가설을 기각했다."
+   }
+  ],
+  "note": "null은 없는, 무효의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "informed consent",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "사전 동의",
+  "meaning_en": "Agreement given after understanding the risks.",
+  "examples": [
+   {
+    "en": "Patients must give <b>informed consent</b>.",
+    "ko": "환자는 충분한 설명 후 동의해야 한다."
+   }
+  ],
+  "note": "consent는 동의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "standard deviation",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "표준 편차",
+  "meaning_en": "A measure of how spread out numbers are.",
+  "examples": [
+   {
+    "en": "The <b>standard deviation</b> is large.",
+    "ko": "표준 편차가 크다."
+   }
+  ],
+  "note": "통계 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bell curve",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "정규 분포 곡선",
+  "meaning_en": "A graph shaped like a bell.",
+  "examples": [
+   {
+    "en": "The professor grades on a <b>bell curve</b>.",
+    "ko": "그 교수는 상대 평가로 학점을 준다."
+   }
+  ],
+  "note": "grade on a curve는 상대 평가하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "thought experiment",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사고 실험",
+  "meaning_en": "An imagined scenario used to test an idea.",
+  "examples": [
+   {
+    "en": "It's just a <b>thought experiment</b>.",
+    "ko": "그냥 사고 실험일 뿐이야."
+   }
+  ],
+  "note": "철학, 물리학에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "critical mass",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "임계 질량, 결정적 규모",
+  "meaning_en": "The amount needed for something to take off.",
+  "examples": [
+   {
+    "en": "The app reached <b>critical mass</b>.",
+    "ko": "그 앱은 임계점에 도달했다."
+   }
+  ],
+  "note": "take off는 급성장하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unintended consequences",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "의도치 않은 결과",
+  "meaning_en": "Results that weren't planned.",
+  "examples": [
+   {
+    "en": "The ban had <b>unintended consequences</b>.",
+    "ko": "그 금지령은 예상 못 한 결과를 낳았다."
+   }
+  ],
+  "note": "intend는 의도하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "domino effect",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "도미노 효과",
+  "meaning_en": "One event causing a chain of others.",
+  "examples": [
+   {
+    "en": "One bank failure caused a <b>domino effect</b>.",
+    "ko": "은행 하나가 무너지며 도미노 효과가 났다."
+   }
+  ],
+  "note": "chain reaction과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ripple effect",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "파급 효과",
+  "meaning_en": "A spreading series of effects.",
+  "examples": [
+   {
+    "en": "The strike had a <b>ripple effect</b> on other industries.",
+    "ko": "그 파업은 다른 산업에도 파급 효과를 미쳤다."
+   }
+  ],
+  "note": "ripple은 잔물결이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "butterfly effect",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "나비 효과",
+  "meaning_en": "A tiny change leading to big results.",
+  "examples": [
+   {
+    "en": "It's the <b>butterfly effect</b> in action.",
+    "ko": "이게 바로 나비 효과다."
+   }
+  ],
+  "note": "카오스 이론에서 온 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bandwagon effect",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "편승 효과",
+  "meaning_en": "People doing something because others do.",
+  "examples": [
+   {
+    "en": "The <b>bandwagon effect</b> boosted sales.",
+    "ko": "편승 효과로 판매가 늘었다."
+   }
+  ],
+  "note": "jump on the bandwagon은 유행에 편승하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "moral hazard",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "도덕적 해이",
+  "meaning_en": "Taking more risks because someone else pays for losses.",
+  "examples": [
+   {
+    "en": "Bailouts create <b>moral hazard</b>.",
+    "ko": "구제 금융은 도덕적 해이를 낳는다."
+   }
+  ],
+  "note": "hazard는 위험이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tragedy of the commons",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공유지의 비극",
+  "meaning_en": "Shared resources being ruined by individual overuse.",
+  "examples": [
+   {
+    "en": "Overfishing is a <b>tragedy of the commons</b>.",
+    "ko": "남획은 공유지의 비극이다."
+   }
+  ],
+  "note": "commons는 공유지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "free rider",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "무임승차자",
+  "meaning_en": "Someone who benefits without contributing.",
+  "examples": [
+   {
+    "en": "Every group project has a <b>free rider</b>.",
+    "ko": "조별 과제엔 꼭 무임승차자가 있다."
+   }
+  ],
+  "note": "ride는 타다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "moral compass",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "도덕적 나침반",
+  "meaning_en": "Your inner sense of right and wrong.",
+  "examples": [
+   {
+    "en": "He has no <b>moral compass</b>.",
+    "ko": "그는 도덕적 기준이 전혀 없다."
+   }
+  ],
+  "note": "compass는 나침반이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ethical dilemma",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "윤리적 딜레마",
+  "meaning_en": "A hard choice between two moral duties.",
+  "examples": [
+   {
+    "en": "Doctors face <b>ethical dilemmas</b> daily.",
+    "ko": "의사들은 매일 윤리적 딜레마에 부딪힌다."
+   }
+  ],
+  "note": "dilemma는 진퇴양난이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gray area",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "회색 지대, 애매한 영역",
+  "meaning_en": "Something not clearly right or wrong.",
+  "examples": [
+   {
+    "en": "Legally, it's a <b>gray area</b>.",
+    "ko": "법적으로 애매한 영역이다."
+   }
+  ],
+  "note": "영국은 grey예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "slippery slope",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "미끄러운 비탈길 논증, 위험한 시작",
+  "meaning_en": "A first step that leads to worse things.",
+  "examples": [
+   {
+    "en": "Skipping one class is a <b>slippery slope</b>.",
+    "ko": "수업 한 번 빠지는 게 시작이야."
+   }
+  ],
+  "note": "slippery는 미끄러운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "double standard",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이중 잣대",
+  "meaning_en": "Different rules for different people.",
+  "examples": [
+   {
+    "en": "That's a clear <b>double standard</b>.",
+    "ko": "그건 명백한 이중 잣대다."
+   }
+  ],
+  "note": "standard는 기준이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "straw man argument",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "허수아비 논증",
+  "meaning_en": "Attacking a weaker version of someone's view.",
+  "examples": [
+   {
+    "en": "You're making a <b>straw man argument</b>.",
+    "ko": "넌 허수아비 논증을 하고 있어."
+   }
+  ],
+  "note": "straw man은 허수아비예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "circumstantial evidence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정황 증거",
+  "meaning_en": "Evidence that suggests but doesn't prove a fact.",
+  "examples": [
+   {
+    "en": "The case rests on <b>circumstantial evidence</b>.",
+    "ko": "그 사건은 정황 증거에 의존한다."
+   }
+  ],
+  "note": "circumstance는 상황이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "expert witness",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전문가 증인",
+  "meaning_en": "A specialist who gives opinions in court.",
+  "examples": [
+   {
+    "en": "The <b>expert witness</b> explained the DNA results.",
+    "ko": "전문가 증인이 DNA 결과를 설명했다."
+   }
+  ],
+  "note": "witness는 증인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "suspended sentence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "집행 유예",
+  "meaning_en": "A prison sentence not carried out unless you reoffend.",
+  "examples": [
+   {
+    "en": "He got a <b>suspended sentence</b>.",
+    "ko": "그는 집행 유예를 받았다."
+   }
+  ],
+  "note": "suspend는 유예하다예요."
+ }
+]

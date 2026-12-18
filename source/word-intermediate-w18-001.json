@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "behavior",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "행동, 태도",
+  "meaning_en": "The way someone acts.",
+  "examples": [
+   {
+    "en": "His <b>behavior</b> at the party was rude.",
+    "ko": "파티에서 그의 행동은 무례했다."
+   }
+  ],
+  "note": "영국은 behaviour예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "belief",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "믿음, 신념",
+  "meaning_en": "Something you think is true.",
+  "examples": [
+   {
+    "en": "She has strong religious <b>beliefs</b>.",
+    "ko": "그녀는 종교적 신념이 강하다."
+   }
+  ],
+  "note": "believe의 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "education",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "교육",
+  "meaning_en": "Teaching and learning, especially at school.",
+  "examples": [
+   {
+    "en": "<b>Education</b> is the key to success.",
+    "ko": "교육은 성공의 열쇠다."
+   }
+  ],
+  "note": "educated는 교육받은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "energy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "에너지, 기운",
+  "meaning_en": "Strength to be active; power from fuel.",
+  "examples": [
+   {
+    "en": "I have no <b>energy</b> today.",
+    "ko": "오늘은 기운이 하나도 없다."
+   }
+  ],
+  "note": "발음은 '에너지'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freedom",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자유",
+  "meaning_en": "The right to act or speak as you want.",
+  "examples": [
+   {
+    "en": "<b>Freedom</b> of speech matters.",
+    "ko": "표현의 자유는 중요하다."
+   }
+  ],
+  "note": "free의 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "government",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정부",
+  "meaning_en": "The group that runs a country.",
+  "examples": [
+   {
+    "en": "The <b>government</b> raised taxes.",
+    "ko": "정부가 세금을 올렸다."
+   }
+  ],
+  "note": "n은 거의 들리지 않아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "honesty",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정직함",
+  "meaning_en": "Being truthful.",
+  "examples": [
+   {
+    "en": "I appreciate your <b>honesty</b>.",
+    "ko": "솔직하게 말해 줘서 고마워."
+   }
+  ],
+  "note": "h는 소리 나지 않아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "information",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정보",
+  "meaning_en": "Facts about something.",
+  "examples": [
+   {
+    "en": "Thanks for the <b>information</b>.",
+    "ko": "정보 고마워요."
+   }
+  ],
+  "note": "셀 수 없는 명사라 informations는 틀려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "law",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법",
+  "meaning_en": "Rules made by a government.",
+  "examples": [
+   {
+    "en": "It's against the <b>law</b>.",
+    "ko": "그건 불법이다."
+   }
+  ],
+  "note": "against the law는 법에 어긋나는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "population",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인구",
+  "meaning_en": "The number of people living in a place.",
+  "examples": [
+   {
+    "en": "Seoul has a huge <b>population</b>.",
+    "ko": "서울은 인구가 엄청나다."
+   }
+  ],
+  "note": "aging population은 고령화 인구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "project",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "프로젝트, 과제",
+  "meaning_en": "A planned piece of work.",
+  "examples": [
+   {
+    "en": "We're working on a big <b>project</b>.",
+    "ko": "우리는 큰 프로젝트를 진행 중이다."
+   }
+  ],
+  "note": "명사는 '프라젝트', 동사는 '프러젝트'로 강세가 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "safety",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안전",
+  "meaning_en": "Being protected from danger.",
+  "examples": [
+   {
+    "en": "<b>Safety</b> comes first.",
+    "ko": "안전이 최우선이다."
+   }
+  ],
+  "note": "safe의 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "society",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사회",
+  "meaning_en": "People living together in a community.",
+  "examples": [
+   {
+    "en": "Technology changes <b>society</b>.",
+    "ko": "기술은 사회를 바꾼다."
+   }
+  ],
+  "note": "social은 사회의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speech",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연설, 말",
+  "meaning_en": "A formal talk to an audience.",
+  "examples": [
+   {
+    "en": "He gave a great <b>speech</b> at the wedding.",
+    "ko": "그는 결혼식에서 멋진 연설을 했다."
+   }
+  ],
+  "note": "give a speech가 짝이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "system",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "체계, 시스템",
+  "meaning_en": "A set of connected parts working together.",
+  "examples": [
+   {
+    "en": "The new <b>system</b> saves time.",
+    "ko": "새 시스템이 시간을 절약해 준다."
+   }
+  ],
+  "note": "systematic은 체계적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "technology",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기술",
+  "meaning_en": "Scientific knowledge used in practice.",
+  "examples": [
+   {
+    "en": "<b>Technology</b> makes life easier.",
+    "ko": "기술은 삶을 편하게 해 준다."
+   }
+  ],
+  "note": "tech로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "temperature",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "온도, 체온",
+  "meaning_en": "How hot or cold something is.",
+  "examples": [
+   {
+    "en": "Let me take your <b>temperature</b>.",
+    "ko": "체온 좀 잴게요."
+   }
+  ],
+  "note": "take one's temperature는 체온을 재다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "view",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "경치, 견해",
+  "meaning_en": "What you can see; an opinion.",
+  "examples": [
+   {
+    "en": "The <b>view</b> from the top is amazing.",
+    "ko": "꼭대기에서 보는 경치가 끝내준다."
+   }
+  ],
+  "note": "in my view는 내 견해로는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ability",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "능력",
+  "meaning_en": "The power or skill to do something.",
+  "examples": [
+   {
+    "en": "She has the <b>ability</b> to lead.",
+    "ko": "그녀는 이끄는 능력이 있다."
+   }
+  ],
+  "note": "able의 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "absence",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부재, 결석",
+  "meaning_en": "Being away.",
+  "examples": [
+   {
+    "en": "Who covered for you during your <b>absence</b>?",
+    "ko": "네가 없을 때 누가 대신했어?"
+   }
+  ],
+  "note": "absent는 결석한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "access",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "접근, 이용 권한",
+  "meaning_en": "The right or way to enter or use something.",
+  "examples": [
+   {
+    "en": "Do you have <b>access</b> to the files?",
+    "ko": "그 파일 열람 권한 있어?"
+   }
+  ],
+  "note": "access to로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "activity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "활동",
+  "meaning_en": "Something you do for fun or a purpose.",
+  "examples": [
+   {
+    "en": "What <b>activities</b> do you enjoy?",
+    "ko": "어떤 활동을 좋아해?"
+   }
+  ],
+  "note": "active는 활동적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "addition",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "추가, 덧셈",
+  "meaning_en": "Adding something; something added.",
+  "examples": [
+   {
+    "en": "In <b>addition</b>, we need more chairs.",
+    "ko": "게다가 의자도 더 필요하다."
+   }
+  ],
+  "note": "in addition은 게다가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "advertisement",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "광고",
+  "meaning_en": "A notice promoting a product.",
+  "examples": [
+   {
+    "en": "I saw an <b>advertisement</b> for the concert.",
+    "ko": "그 콘서트 광고를 봤다."
+   }
+  ],
+  "note": "ad로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "analysis",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "분석",
+  "meaning_en": "A careful study of something.",
+  "examples": [
+   {
+    "en": "The <b>analysis</b> shows sales are falling.",
+    "ko": "분석 결과 판매가 줄고 있다."
+   }
+  ],
+  "note": "복수는 analyses예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "appearance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "외모, 출연",
+  "meaning_en": "How someone looks; showing up.",
+  "examples": [
+   {
+    "en": "Don't judge people by their <b>appearance</b>.",
+    "ko": "겉모습으로 사람을 판단하지 마."
+   }
+  ],
+  "note": "make an appearance는 모습을 드러내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "application",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "지원서, 앱",
+  "meaning_en": "A formal request; a computer program.",
+  "examples": [
+   {
+    "en": "I sent my job <b>application</b>.",
+    "ko": "입사 지원서를 냈다."
+   }
+  ],
+  "note": "app은 application의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "celebration",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "축하 행사",
+  "meaning_en": "A party for a special occasion.",
+  "examples": [
+   {
+    "en": "Let's have a <b>celebration</b>!",
+    "ko": "축하 파티 하자!"
+   }
+  ],
+  "note": "celebrate는 축하하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "century",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "세기, 100년",
+  "meaning_en": "A period of 100 years.",
+  "examples": [
+   {
+    "en": "The house was built in the 19th <b>century</b>.",
+    "ko": "그 집은 19세기에 지어졌다."
+   }
+  ],
+  "note": "century-old는 100년 된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "communication",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "의사소통",
+  "meaning_en": "Sharing information between people.",
+  "examples": [
+   {
+    "en": "Good <b>communication</b> prevents problems.",
+    "ko": "원활한 소통이 문제를 막는다."
+   }
+  ],
+  "note": "communicate는 소통하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "development",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발전, 개발",
+  "meaning_en": "Growth or progress; building something new.",
+  "examples": [
+   {
+    "en": "The city's <b>development</b> was fast.",
+    "ko": "그 도시는 빠르게 발전했다."
+   }
+  ],
+  "note": "develop은 개발하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "discussion",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "논의, 토론",
+  "meaning_en": "A conversation about a topic.",
+  "examples": [
+   {
+    "en": "We had a long <b>discussion</b> about it.",
+    "ko": "그것에 대해 오래 논의했다."
+   }
+  ],
+  "note": "discuss는 목적어를 바로 받아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emotion",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "감정",
+  "meaning_en": "A strong feeling.",
+  "examples": [
+   {
+    "en": "He doesn't show his <b>emotions</b>.",
+    "ko": "그는 감정을 드러내지 않는다."
+   }
+  ],
+  "note": "emotional은 감정적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "friendship",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "우정",
+  "meaning_en": "The relationship between friends.",
+  "examples": [
+   {
+    "en": "Our <b>friendship</b> lasted for twenty years.",
+    "ko": "우리 우정은 20년간 이어졌다."
+   }
+  ],
+  "note": "-ship은 관계, 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "imagination",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상상력",
+  "meaning_en": "The ability to form new ideas in your mind.",
+  "examples": [
+   {
+    "en": "Kids have a wild <b>imagination</b>.",
+    "ko": "아이들은 상상력이 풍부하다."
+   }
+  ],
+  "note": "imagine은 상상하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "importance",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "중요성",
+  "meaning_en": "The quality of being important.",
+  "examples": [
+   {
+    "en": "Never forget the <b>importance</b> of sleep.",
+    "ko": "잠의 중요성을 잊지 마."
+   }
+  ],
+  "note": "important의 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "situation",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "상황",
+  "meaning_en": "What is happening at a certain time.",
+  "examples": [
+   {
+    "en": "It's a difficult <b>situation</b>.",
+    "ko": "어려운 상황이다."
+   }
+  ],
+  "note": "situation room은 상황실이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "variety",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "다양성, 여러 가지",
+  "meaning_en": "A number of different things.",
+  "examples": [
+   {
+    "en": "The shop has a <b>variety</b> of teas.",
+    "ko": "그 가게엔 다양한 차가 있다."
+   }
+  ],
+  "note": "a variety of는 다양한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "structure",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "구조",
+  "meaning_en": "The way parts are arranged.",
+  "examples": [
+   {
+    "en": "The essay needs a clearer <b>structure</b>.",
+    "ko": "그 에세이는 구조가 더 명확해야 한다."
+   }
+  ],
+  "note": "건물이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "standard",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기준, 수준",
+  "meaning_en": "A level of quality.",
+  "examples": [
+   {
+    "en": "Their safety <b>standards</b> are high.",
+    "ko": "그들의 안전 기준은 높다."
+   }
+  ],
+  "note": "standard는 형용사로 표준의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spirit",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "정신, 기운",
+  "meaning_en": "Your mind or attitude; mood.",
+  "examples": [
+   {
+    "en": "The team showed great <b>spirit</b>.",
+    "ko": "그 팀은 대단한 투지를 보였다."
+   }
+  ],
+  "note": "in high spirits는 기분이 좋은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "series",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "시리즈, 연속",
+  "meaning_en": "A set of similar things in order.",
+  "examples": [
+   {
+    "en": "I watched the whole <b>series</b> in a weekend.",
+    "ko": "주말에 시리즈 전체를 다 봤다."
+   }
+  ],
+  "note": "단수와 복수가 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국가, 국민",
+  "meaning_en": "A country and its people.",
+  "examples": [
+   {
+    "en": "The whole <b>nation</b> watched the final.",
+    "ko": "온 국민이 결승을 지켜봤다."
+   }
+  ],
+  "note": "national은 국가의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "president",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대통령, 회장",
+  "meaning_en": "The leader of a country or company.",
+  "examples": [
+   {
+    "en": "The <b>president</b> gave a speech.",
+    "ko": "대통령이 연설을 했다."
+   }
+  ],
+  "note": "vice president는 부통령, 부사장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prison",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "감옥",
+  "meaning_en": "A building where criminals are kept.",
+  "examples": [
+   {
+    "en": "He spent ten years in <b>prison</b>.",
+    "ko": "그는 10년간 감옥에 있었다."
+   }
+  ],
+  "note": "jail은 단기 구치소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "silence",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "침묵, 고요",
+  "meaning_en": "Complete quiet.",
+  "examples": [
+   {
+    "en": "There was an awkward <b>silence</b>.",
+    "ko": "어색한 침묵이 흘렀다."
+   }
+  ],
+  "note": "silent는 조용한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thought",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "생각",
+  "meaning_en": "An idea in your mind.",
+  "examples": [
+   {
+    "en": "That's an interesting <b>thought</b>.",
+    "ko": "흥미로운 생각이네."
+   }
+  ],
+  "note": "on second thought는 다시 생각해 보니예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wish",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소원",
+  "meaning_en": "Something you want to happen.",
+  "examples": [
+   {
+    "en": "Make a <b>wish</b>!",
+    "ko": "소원 빌어!"
+   }
+  ],
+  "note": "best wishes는 행운을 빌어요예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "union",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "노동조합, 연합",
+  "meaning_en": "An organized group of workers; a joining together.",
+  "examples": [
+   {
+    "en": "The <b>union</b> called a strike.",
+    "ko": "노조가 파업을 선언했다."
+   }
+  ],
+  "note": "labor union이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "worry",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "걱정",
+  "meaning_en": "A feeling of being anxious.",
+  "examples": [
+   {
+    "en": "My biggest <b>worry</b> is money.",
+    "ko": "가장 큰 걱정은 돈이다."
+   }
+  ],
+  "note": "No worries는 괜찮아예요."
+ }
+]

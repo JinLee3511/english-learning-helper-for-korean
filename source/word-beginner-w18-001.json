@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "banana",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "바나나",
+  "meaning_en": "A long yellow fruit.",
+  "examples": [
+   {
+    "en": "I eat a <b>banana</b> every morning.",
+    "ko": "나는 매일 아침 바나나를 먹는다."
+   }
+  ],
+  "note": "강세는 둘째 음절 '내'에 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "apple juice",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "사과 주스",
+  "meaning_en": "Juice made from apples.",
+  "examples": [
+   {
+    "en": "Can I have some <b>apple juice</b>?",
+    "ko": "사과 주스 좀 마셔도 돼?"
+   }
+  ],
+  "note": "juice는 셀 수 없는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "orange juice",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "오렌지 주스",
+  "meaning_en": "Juice made from oranges.",
+  "examples": [
+   {
+    "en": "A glass of <b>orange juice</b>, please.",
+    "ko": "오렌지 주스 한 잔 주세요."
+   }
+  ],
+  "note": "OJ라고 줄여 말하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "green tea",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "녹차",
+  "meaning_en": "A light tea made from green leaves.",
+  "examples": [
+   {
+    "en": "I drink <b>green tea</b> after lunch.",
+    "ko": "점심 먹고 녹차를 마신다."
+   }
+  ],
+  "note": "black tea는 홍차예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot chocolate",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "핫초코",
+  "meaning_en": "A hot, sweet chocolate drink.",
+  "examples": [
+   {
+    "en": "Let's get <b>hot chocolate</b>; it's freezing.",
+    "ko": "핫초코 마시자, 너무 추워."
+   }
+  ],
+  "note": "cocoa라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "iced coffee",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "아이스커피",
+  "meaning_en": "Cold coffee served with ice.",
+  "examples": [
+   {
+    "en": "One <b>iced coffee</b>, please.",
+    "ko": "아이스커피 한 잔 주세요."
+   }
+  ],
+  "note": "'아아'는 iced americano예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "milkshake",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "밀크셰이크",
+  "meaning_en": "A cold drink of milk and ice cream.",
+  "examples": [
+   {
+    "en": "I'll have a chocolate <b>milkshake</b>.",
+    "ko": "초콜릿 밀크셰이크로 할게요."
+   }
+  ],
+  "note": "shake만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "smoothie",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "스무디",
+  "meaning_en": "A thick drink of blended fruit.",
+  "examples": [
+   {
+    "en": "I made a banana <b>smoothie</b>.",
+    "ko": "바나나 스무디를 만들었다."
+   }
+  ],
+  "note": "blend는 갈아 섞다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lemonade",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "레모네이드",
+  "meaning_en": "A sweet drink made with lemon.",
+  "examples": [
+   {
+    "en": "The kids sold <b>lemonade</b> on the street.",
+    "ko": "아이들이 길에서 레모네이드를 팔았다."
+   }
+  ],
+  "note": "영국에선 사이다 같은 탄산음료를 뜻하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tap water",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "수돗물",
+  "meaning_en": "Water from a faucet.",
+  "examples": [
+   {
+    "en": "Is the <b>tap water</b> safe to drink here?",
+    "ko": "여기 수돗물 마셔도 돼요?"
+   }
+  ],
+  "note": "tap은 수도꼭지예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bottled water",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "생수",
+  "meaning_en": "Water sold in bottles.",
+  "examples": [
+   {
+    "en": "Bring some <b>bottled water</b> for the trip.",
+    "ko": "여행 갈 때 생수 좀 챙겨."
+   }
+  ],
+  "note": "still water는 탄산 없는 물이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sparkling water",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "탄산수",
+  "meaning_en": "Water with bubbles.",
+  "examples": [
+   {
+    "en": "Do you want still or <b>sparkling water</b>?",
+    "ko": "일반 물이요, 탄산수요?"
+   }
+  ],
+  "note": "식당에서 자주 묻는 질문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fried rice",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "볶음밥",
+  "meaning_en": "Rice cooked in a pan with oil.",
+  "examples": [
+   {
+    "en": "Kimchi <b>fried rice</b> is my favorite.",
+    "ko": "김치볶음밥을 제일 좋아한다."
+   }
+  ],
+  "note": "fried는 기름에 볶은, 튀긴이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fried chicken",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "프라이드치킨",
+  "meaning_en": "Chicken cooked in hot oil.",
+  "examples": [
+   {
+    "en": "Let's order <b>fried chicken</b> tonight.",
+    "ko": "오늘 밤 치킨 시키자."
+   }
+  ],
+  "note": "'치킨'만으론 영어에서 닭고기 전체예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fried egg",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "계란 프라이",
+  "meaning_en": "An egg cooked in a pan.",
+  "examples": [
+   {
+    "en": "I put a <b>fried egg</b> on my rice.",
+    "ko": "밥 위에 계란 프라이를 얹었다."
+   }
+  ],
+  "note": "sunny-side up은 반숙 프라이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "boiled egg",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "삶은 달걀",
+  "meaning_en": "An egg cooked in boiling water.",
+  "examples": [
+   {
+    "en": "I packed two <b>boiled eggs</b>.",
+    "ko": "삶은 달걀 두 개를 챙겼다."
+   }
+  ],
+  "note": "hard-boiled는 완숙이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "scrambled eggs",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "스크램블드에그",
+  "meaning_en": "Eggs mixed and stirred while cooking.",
+  "examples": [
+   {
+    "en": "He makes great <b>scrambled eggs</b>.",
+    "ko": "그는 스크램블드에그를 잘 만든다."
+   }
+  ],
+  "note": "보통 복수형으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "french fries",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "감자튀김",
+  "meaning_en": "Thin strips of fried potato.",
+  "examples": [
+   {
+    "en": "Do you want <b>french fries</b> with that?",
+    "ko": "감자튀김도 같이 드릴까요?"
+   }
+  ],
+  "note": "영국은 chips예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot dog",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "핫도그",
+  "meaning_en": "A sausage in a long bun.",
+  "examples": [
+   {
+    "en": "We ate <b>hot dogs</b> at the baseball game.",
+    "ko": "야구장에서 핫도그를 먹었다."
+   }
+  ],
+  "note": "한국식 막대 핫도그는 corn dog예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hamburger",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "햄버거",
+  "meaning_en": "Ground beef in a round bun.",
+  "examples": [
+   {
+    "en": "I'll have a <b>hamburger</b> and a soda.",
+    "ko": "햄버거랑 탄산음료 주세요."
+   }
+  ],
+  "note": "burger라고 줄여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cheeseburger",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "치즈버거",
+  "meaning_en": "A hamburger with cheese.",
+  "examples": [
+   {
+    "en": "Two <b>cheeseburgers</b>, no onions.",
+    "ko": "치즈버거 두 개, 양파 빼고요."
+   }
+  ],
+  "note": "no onions는 양파 빼고예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sandwich",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "샌드위치",
+  "meaning_en": "Food between two slices of bread.",
+  "examples": [
+   {
+    "en": "I made a ham <b>sandwich</b> for lunch.",
+    "ko": "점심으로 햄 샌드위치를 만들었다."
+   }
+  ],
+  "note": "발음은 '샌드위치'보다 '샌위치'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "salad",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "샐러드",
+  "meaning_en": "A dish of mixed raw vegetables.",
+  "examples": [
+   {
+    "en": "I'll just have a <b>salad</b>.",
+    "ko": "저는 샐러드만 먹을게요."
+   }
+  ],
+  "note": "dressing은 소스예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "soup",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "수프, 국",
+  "meaning_en": "A hot liquid food.",
+  "examples": [
+   {
+    "en": "This <b>soup</b> is too salty.",
+    "ko": "이 국 너무 짜다."
+   }
+  ],
+  "note": "eat soup라고 해요. drink도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "steak",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "스테이크",
+  "meaning_en": "A thick slice of beef.",
+  "examples": [
+   {
+    "en": "How would you like your <b>steak</b>?",
+    "ko": "스테이크 굽기는 어떻게 해 드릴까요?"
+   }
+  ],
+  "note": "rare, medium, well-done으로 답해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pasta",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "파스타",
+  "meaning_en": "Italian noodles.",
+  "examples": [
+   {
+    "en": "Let's make <b>pasta</b> for dinner.",
+    "ko": "저녁으로 파스타 만들자."
+   }
+  ],
+  "note": "spaghetti는 파스타의 한 종류예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pizza slice",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "피자 한 조각",
+  "meaning_en": "One piece of a pizza.",
+  "examples": [
+   {
+    "en": "I can eat four <b>pizza slices</b>.",
+    "ko": "나는 피자 네 조각 먹을 수 있다."
+   }
+  ],
+  "note": "a slice of pizza라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "noodle soup",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "국수, 탕면",
+  "meaning_en": "Noodles in hot broth.",
+  "examples": [
+   {
+    "en": "A bowl of <b>noodle soup</b> warms you up.",
+    "ko": "국수 한 그릇이면 몸이 따뜻해진다."
+   }
+  ],
+  "note": "broth는 육수예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rice ball",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "주먹밥",
+  "meaning_en": "Rice pressed into a ball.",
+  "examples": [
+   {
+    "en": "I bought a tuna <b>rice ball</b> at the store.",
+    "ko": "편의점에서 참치 주먹밥을 샀다."
+   }
+  ],
+  "note": "일본식은 onigiri라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sushi roll",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "김밥 모양 초밥, 롤",
+  "meaning_en": "Rice and fillings rolled in seaweed.",
+  "examples": [
+   {
+    "en": "Let's share a <b>sushi roll</b>.",
+    "ko": "롤 하나 나눠 먹자."
+   }
+  ],
+  "note": "김밥 설명할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bread roll",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "모닝빵",
+  "meaning_en": "A small round piece of bread.",
+  "examples": [
+   {
+    "en": "Each dish comes with a <b>bread roll</b>.",
+    "ko": "요리마다 모닝빵이 하나씩 나온다."
+   }
+  ],
+  "note": "'모닝빵'은 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "donut",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "도넛",
+  "meaning_en": "A sweet fried ring of dough.",
+  "examples": [
+   {
+    "en": "I grabbed a <b>donut</b> with my coffee.",
+    "ko": "커피랑 도넛 하나 샀다."
+   }
+  ],
+  "note": "doughnut이 원래 철자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pancake",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "팬케이크",
+  "meaning_en": "A flat round cake cooked in a pan.",
+  "examples": [
+   {
+    "en": "Dad makes <b>pancakes</b> on Sundays.",
+    "ko": "아빠는 일요일마다 팬케이크를 만든다."
+   }
+  ],
+  "note": "한국 전은 Korean pancake라고 설명해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "yogurt",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "요거트",
+  "meaning_en": "A thick food made from milk.",
+  "examples": [
+   {
+    "en": "I have <b>yogurt</b> with fruit.",
+    "ko": "과일 넣은 요거트를 먹는다."
+   }
+  ],
+  "note": "발음은 '요거트'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ham",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "햄",
+  "meaning_en": "Salted pork meat.",
+  "examples": [
+   {
+    "en": "A <b>ham</b> and cheese sandwich, please.",
+    "ko": "햄 치즈 샌드위치 주세요."
+   }
+  ],
+  "note": "셀 수 없는 명사로 주로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bacon",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "베이컨",
+  "meaning_en": "Thin salty slices of pork.",
+  "examples": [
+   {
+    "en": "I love <b>bacon</b> and eggs.",
+    "ko": "베이컨에 계란을 좋아한다."
+   }
+  ],
+  "note": "bring home the bacon은 돈을 벌어 오다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sausage",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "소시지",
+  "meaning_en": "Ground meat in a long tube.",
+  "examples": [
+   {
+    "en": "Grill the <b>sausages</b> first.",
+    "ko": "소시지부터 구워."
+   }
+  ],
+  "note": "발음은 '소시지'보다 '써시지'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chicken breast",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "닭가슴살",
+  "meaning_en": "The white meat from a chicken's chest.",
+  "examples": [
+   {
+    "en": "I eat <b>chicken breast</b> after the gym.",
+    "ko": "운동 후 닭가슴살을 먹는다."
+   }
+  ],
+  "note": "breast는 가슴이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pork chop",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "돼지 갈비 스테이크, 폭찹",
+  "meaning_en": "A thick slice of pork with a bone.",
+  "examples": [
+   {
+    "en": "We had <b>pork chops</b> for dinner.",
+    "ko": "저녁으로 폭찹을 먹었다."
+   }
+  ],
+  "note": "chop은 뼈 붙은 고기 조각이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "beef stew",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "소고기 스튜",
+  "meaning_en": "Beef and vegetables cooked slowly in liquid.",
+  "examples": [
+   {
+    "en": "Mom's <b>beef stew</b> is the best.",
+    "ko": "엄마 소고기 스튜가 최고다."
+   }
+  ],
+  "note": "stew는 찌개와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shrimp",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "새우",
+  "meaning_en": "A small sea animal you can eat.",
+  "examples": [
+   {
+    "en": "I'm allergic to <b>shrimp</b>.",
+    "ko": "나는 새우 알레르기가 있다."
+   }
+  ],
+  "note": "단수와 복수가 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crab",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "게",
+  "meaning_en": "A sea animal with claws.",
+  "examples": [
+   {
+    "en": "We ate fresh <b>crab</b> by the sea.",
+    "ko": "바닷가에서 싱싱한 게를 먹었다."
+   }
+  ],
+  "note": "claw는 집게발이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lobster",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "랍스터, 바닷가재",
+  "meaning_en": "A large shellfish with big claws.",
+  "examples": [
+   {
+    "en": "<b>Lobster</b> is expensive here.",
+    "ko": "여긴 랍스터가 비싸다."
+   }
+  ],
+  "note": "발음은 '랍스터'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "octopus",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "문어",
+  "meaning_en": "A sea animal with eight arms.",
+  "examples": [
+   {
+    "en": "Have you tried raw <b>octopus</b>?",
+    "ko": "산낙지 먹어 봤어?"
+   }
+  ],
+  "note": "낙지는 small octopus라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kimchi",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "김치",
+  "meaning_en": "Spicy fermented Korean cabbage.",
+  "examples": [
+   {
+    "en": "Every Korean meal comes with <b>kimchi</b>.",
+    "ko": "한국 식사엔 늘 김치가 나온다."
+   }
+  ],
+  "note": "ferment는 발효하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "honey",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "꿀",
+  "meaning_en": "A sweet thick liquid made by bees.",
+  "examples": [
+   {
+    "en": "Add <b>honey</b> to your tea.",
+    "ko": "차에 꿀을 넣어."
+   }
+  ],
+  "note": "연인을 부르는 말로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "butter",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "버터",
+  "meaning_en": "A yellow fat made from milk.",
+  "examples": [
+   {
+    "en": "Spread <b>butter</b> on the toast.",
+    "ko": "토스트에 버터를 발라."
+   }
+  ],
+  "note": "spread는 바르다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ice cream",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "아이스크림",
+  "meaning_en": "A frozen sweet dessert.",
+  "examples": [
+   {
+    "en": "What's your favorite <b>ice cream</b> flavor?",
+    "ko": "좋아하는 아이스크림 맛이 뭐야?"
+   }
+  ],
+  "note": "flavor는 맛이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chocolate",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "초콜릿",
+  "meaning_en": "A sweet brown food made from cocoa.",
+  "examples": [
+   {
+    "en": "She gave me a box of <b>chocolate</b>.",
+    "ko": "그녀가 초콜릿 한 상자를 줬다."
+   }
+  ],
+  "note": "발음은 '초콜릿'보다 '챠클릿'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dessert",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "디저트, 후식",
+  "meaning_en": "Sweet food after a meal.",
+  "examples": [
+   {
+    "en": "Save room for <b>dessert</b>.",
+    "ko": "디저트 먹을 배는 남겨 둬."
+   }
+  ],
+  "note": "desert(사막)와 철자가 달라요."
+ }
+]

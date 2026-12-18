@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "problem",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문제",
+  "meaning_en": "Something that is difficult to deal with.",
+  "examples": [
+   {
+    "en": "No <b>problem</b>!",
+    "ko": "문제없어!"
+   }
+  ],
+  "note": "No problem은 '천만에'의 뜻도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "idea",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "생각, 아이디어",
+  "meaning_en": "A thought or plan.",
+  "examples": [
+   {
+    "en": "That's a great <b>idea</b>!",
+    "ko": "좋은 생각이야!"
+   }
+  ],
+  "note": "I have no idea는 전혀 모르겠다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "future",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미래",
+  "meaning_en": "The time that is coming.",
+  "examples": [
+   {
+    "en": "What do you want to do in the <b>future</b>?",
+    "ko": "나중에 뭐 하고 싶어?"
+   }
+  ],
+  "note": "in the future는 미래에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "history",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "역사",
+  "meaning_en": "Things that happened in the past.",
+  "examples": [
+   {
+    "en": "I love Korean <b>history</b>.",
+    "ko": "나는 한국사를 좋아한다."
+   }
+  ],
+  "note": "history class는 역사 수업이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "science",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "과학",
+  "meaning_en": "The study of the natural world.",
+  "examples": [
+   {
+    "en": "<b>Science</b> is my favorite subject.",
+    "ko": "과학이 제일 좋아하는 과목이다."
+   }
+  ],
+  "note": "scientist는 과학자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "language",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "언어",
+  "meaning_en": "A system of words people use to communicate.",
+  "examples": [
+   {
+    "en": "How many <b>languages</b> do you speak?",
+    "ko": "몇 개 국어 해?"
+   }
+  ],
+  "note": "body language는 몸짓 언어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "message",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "메시지",
+  "meaning_en": "Written or spoken information sent to someone.",
+  "examples": [
+   {
+    "en": "Did you get my <b>message</b>?",
+    "ko": "내 메시지 받았어?"
+   }
+  ],
+  "note": "text message는 문자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mistake",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "실수",
+  "meaning_en": "Something done wrong.",
+  "examples": [
+   {
+    "en": "Everyone makes <b>mistakes</b>.",
+    "ko": "누구나 실수를 한다."
+   }
+  ],
+  "note": "make a mistake가 짝이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "price",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "가격",
+  "meaning_en": "The money you pay for something.",
+  "examples": [
+   {
+    "en": "What's the <b>price</b> of this bag?",
+    "ko": "이 가방 가격이 얼마예요?"
+   }
+  ],
+  "note": "price tag는 가격표예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "voice",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "목소리",
+  "meaning_en": "The sound of a person speaking or singing.",
+  "examples": [
+   {
+    "en": "You have a beautiful <b>voice</b>.",
+    "ko": "목소리가 정말 예쁘다."
+   }
+  ],
+  "note": "lose one's voice는 목이 쉬다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "secret",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비밀",
+  "meaning_en": "Something you don't tell others.",
+  "examples": [
+   {
+    "en": "Can you keep a <b>secret</b>?",
+    "ko": "비밀 지킬 수 있어?"
+   }
+  ],
+  "note": "keep a secret이 짝이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feeling",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "느낌, 감정",
+  "meaning_en": "An emotion or sense.",
+  "examples": [
+   {
+    "en": "I have a good <b>feeling</b> about this.",
+    "ko": "이번엔 느낌이 좋다."
+   }
+  ],
+  "note": "hurt someone's feelings는 마음을 상하게 하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "health",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "건강",
+  "meaning_en": "The condition of your body and mind.",
+  "examples": [
+   {
+    "en": "Smoking is bad for your <b>health</b>.",
+    "ko": "흡연은 건강에 나쁘다."
+   }
+  ],
+  "note": "healthy는 건강한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "luck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "운",
+  "meaning_en": "Good or bad things that happen by chance.",
+  "examples": [
+   {
+    "en": "Good <b>luck</b> on your test!",
+    "ko": "시험 잘 봐!"
+   }
+  ],
+  "note": "Good luck은 행운을 빌어요예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "event",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "행사, 사건",
+  "meaning_en": "Something that happens, often planned.",
+  "examples": [
+   {
+    "en": "The <b>event</b> starts at seven.",
+    "ko": "행사는 7시에 시작한다."
+   }
+  ],
+  "note": "in any event는 어쨌든이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "festival",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "축제",
+  "meaning_en": "A special celebration with music or food.",
+  "examples": [
+   {
+    "en": "The town holds a food <b>festival</b> every fall.",
+    "ko": "그 마을은 매년 가을 음식 축제를 연다."
+   }
+  ],
+  "note": "film festival은 영화제예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "interview",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "면접, 인터뷰",
+  "meaning_en": "A meeting where someone asks you questions.",
+  "examples": [
+   {
+    "en": "I have a job <b>interview</b> tomorrow.",
+    "ko": "내일 면접이 있다."
+   }
+  ],
+  "note": "interviewer는 면접관이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "leader",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지도자, 리더",
+  "meaning_en": "A person who guides a group.",
+  "examples": [
+   {
+    "en": "She's a natural <b>leader</b>.",
+    "ko": "그녀는 타고난 리더다."
+   }
+  ],
+  "note": "lead는 이끌다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "manager",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "관리자, 매니저",
+  "meaning_en": "A person in charge of a team or business.",
+  "examples": [
+   {
+    "en": "Can I speak to the <b>manager</b>?",
+    "ko": "매니저와 얘기할 수 있을까요?"
+   }
+  ],
+  "note": "불만 제기할 때 자주 쓰는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fact",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사실",
+  "meaning_en": "Something that is true.",
+  "examples": [
+   {
+    "en": "It's a <b>fact</b>, not an opinion.",
+    "ko": "그건 의견이 아니라 사실이야."
+   }
+  ],
+  "note": "in fact는 사실은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "choice",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선택",
+  "meaning_en": "The act of choosing.",
+  "examples": [
+   {
+    "en": "You have no <b>choice</b>.",
+    "ko": "너한테 선택권은 없어."
+   }
+  ],
+  "note": "choose의 명사형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "danger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "위험",
+  "meaning_en": "The possibility of harm.",
+  "examples": [
+   {
+    "en": "The sign says \"<b>Danger</b>!\"",
+    "ko": "표지판에 '위험'이라고 적혀 있다."
+   }
+  ],
+  "note": "in danger는 위험에 처한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peace",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "평화, 평온",
+  "meaning_en": "A time without war; calm.",
+  "examples": [
+   {
+    "en": "I just want some <b>peace</b> and quiet.",
+    "ko": "그냥 좀 조용히 쉬고 싶어."
+   }
+  ],
+  "note": "piece(조각)와 발음이 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "power",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "힘, 전기",
+  "meaning_en": "Strength or control; electricity.",
+  "examples": [
+   {
+    "en": "The <b>power</b> went out last night.",
+    "ko": "어젯밤 정전이 됐다."
+   }
+  ],
+  "note": "power outage는 정전이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nature",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자연, 본성",
+  "meaning_en": "Plants, animals and the natural world.",
+  "examples": [
+   {
+    "en": "I feel calm in <b>nature</b>.",
+    "ko": "자연 속에 있으면 마음이 편하다."
+   }
+  ],
+  "note": "human nature는 인간의 본성이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "truth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "진실",
+  "meaning_en": "What is true.",
+  "examples": [
+   {
+    "en": "Tell me the <b>truth</b>.",
+    "ko": "사실대로 말해."
+   }
+  ],
+  "note": "true의 명사형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "skill",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "기술, 능력",
+  "meaning_en": "An ability to do something well.",
+  "examples": [
+   {
+    "en": "Cooking is a useful <b>skill</b>.",
+    "ko": "요리는 쓸모 있는 기술이다."
+   }
+  ],
+  "note": "skilled는 숙련된이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "level",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수준, 단계",
+  "meaning_en": "A position on a scale.",
+  "examples": [
+   {
+    "en": "What's your English <b>level</b>?",
+    "ko": "영어 수준이 어느 정도야?"
+   }
+  ],
+  "note": "level up은 레벨 업이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "continue",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "계속하다",
+  "meaning_en": "To keep doing something.",
+  "examples": [
+   {
+    "en": "Please <b>continue</b>.",
+    "ko": "계속하세요."
+   }
+  ],
+  "note": "continue to do / doing 둘 다 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "decide",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "결정하다",
+  "meaning_en": "To make a choice.",
+  "examples": [
+   {
+    "en": "I can't <b>decide</b> what to eat.",
+    "ko": "뭐 먹을지 못 정하겠어."
+   }
+  ],
+  "note": "decision은 결정이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "explain",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "설명하다",
+  "meaning_en": "To make something clear.",
+  "examples": [
+   {
+    "en": "Can you <b>explain</b> that again?",
+    "ko": "다시 설명해 줄 수 있어?"
+   }
+  ],
+  "note": "explain to me처럼 to를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "introduce",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "소개하다",
+  "meaning_en": "To present someone to another person.",
+  "examples": [
+   {
+    "en": "Let me <b>introduce</b> my friend.",
+    "ko": "내 친구를 소개할게."
+   }
+  ],
+  "note": "introduce A to B로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "invite",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "초대하다",
+  "meaning_en": "To ask someone to come to an event.",
+  "examples": [
+   {
+    "en": "I <b>invited</b> her to my party.",
+    "ko": "그녀를 파티에 초대했다."
+   }
+  ],
+  "note": "invitation은 초대장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "angry",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "화난",
+  "meaning_en": "Feeling strong annoyance.",
+  "examples": [
+   {
+    "en": "Why are you so <b>angry</b>?",
+    "ko": "왜 그렇게 화났어?"
+   }
+  ],
+  "note": "angry at/with someone으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "boring",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "지루한",
+  "meaning_en": "Not interesting.",
+  "examples": [
+   {
+    "en": "This movie is <b>boring</b>.",
+    "ko": "이 영화 지루하다."
+   }
+  ],
+  "note": "bored는 '지루함을 느끼는'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "careful",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "조심하는",
+  "meaning_en": "Paying attention to avoid danger.",
+  "examples": [
+   {
+    "en": "Be <b>careful</b> on the stairs.",
+    "ko": "계단 조심해."
+   }
+  ],
+  "note": "Be careful!은 조심해!예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dangerous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "위험한",
+  "meaning_en": "Likely to cause harm.",
+  "examples": [
+   {
+    "en": "Swimming here is <b>dangerous</b>.",
+    "ko": "여기서 수영하는 건 위험하다."
+   }
+  ],
+  "note": "danger의 형용사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "delicious",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "맛있는",
+  "meaning_en": "Tasting very good.",
+  "examples": [
+   {
+    "en": "This soup is <b>delicious</b>!",
+    "ko": "이 국 정말 맛있다!"
+   }
+  ],
+  "note": "very delicious보다 so delicious가 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "different",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "다른",
+  "meaning_en": "Not the same.",
+  "examples": [
+   {
+    "en": "We have <b>different</b> opinions.",
+    "ko": "우리는 의견이 다르다."
+   }
+  ],
+  "note": "different from으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "difficult",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "어려운",
+  "meaning_en": "Not easy.",
+  "examples": [
+   {
+    "en": "The test was really <b>difficult</b>.",
+    "ko": "시험이 정말 어려웠다."
+   }
+  ],
+  "note": "hard와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "excited",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "신난, 들뜬",
+  "meaning_en": "Feeling happy and eager.",
+  "examples": [
+   {
+    "en": "I'm so <b>excited</b> for the trip!",
+    "ko": "여행 생각에 너무 신나!"
+   }
+  ],
+  "note": "exciting은 '신나게 하는'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "expensive",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "비싼",
+  "meaning_en": "Costing a lot of money.",
+  "examples": [
+   {
+    "en": "This restaurant is too <b>expensive</b>.",
+    "ko": "이 식당은 너무 비싸다."
+   }
+  ],
+  "note": "cheap은 싼이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "famous",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "유명한",
+  "meaning_en": "Known by many people.",
+  "examples": [
+   {
+    "en": "She's a <b>famous</b> singer.",
+    "ko": "그녀는 유명한 가수다."
+   }
+  ],
+  "note": "famous for는 ~로 유명한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lazy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "게으른",
+  "meaning_en": "Not wanting to work.",
+  "examples": [
+   {
+    "en": "I feel <b>lazy</b> on Sundays.",
+    "ko": "일요일엔 게을러진다."
+   }
+  ],
+  "note": "lazy Sunday는 느긋한 일요일이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lonely",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "외로운",
+  "meaning_en": "Sad because you are alone.",
+  "examples": [
+   {
+    "en": "I felt <b>lonely</b> in the new city.",
+    "ko": "새 도시에서 외로웠다."
+   }
+  ],
+  "note": "alone은 '혼자인'으로 감정이 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lucky",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "운이 좋은",
+  "meaning_en": "Having good luck.",
+  "examples": [
+   {
+    "en": "You're so <b>lucky</b>!",
+    "ko": "너 진짜 운 좋다!"
+   }
+  ],
+  "note": "Lucky you!는 좋겠다!예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "serious",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "진지한, 심각한",
+  "meaning_en": "Not joking; important or bad.",
+  "examples": [
+   {
+    "en": "Are you <b>serious</b>?",
+    "ko": "진심이야?"
+   }
+  ],
+  "note": "Seriously?는 정말?이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "similar",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비슷한",
+  "meaning_en": "Almost the same.",
+  "examples": [
+   {
+    "en": "Our styles are <b>similar</b>.",
+    "ko": "우리 스타일이 비슷하다."
+   }
+  ],
+  "note": "similar to로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "surprised",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "놀란",
+  "meaning_en": "Feeling shock at something unexpected.",
+  "examples": [
+   {
+    "en": "I was <b>surprised</b> to see him.",
+    "ko": "그를 보고 놀랐다."
+   }
+  ],
+  "note": "surprising은 '놀라운'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "worried",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "걱정하는",
+  "meaning_en": "Feeling anxious.",
+  "examples": [
+   {
+    "en": "Don't be <b>worried</b>; it's fine.",
+    "ko": "걱정하지 마, 괜찮아."
+   }
+  ],
+  "note": "worried about으로 써요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "smart city",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "스마트 시티",
+  "meaning_en": "A city that uses technology to run services efficiently.",
+  "examples": [
+   {
+    "en": "Songdo is known as a <b>smart city</b>.",
+    "ko": "송도는 스마트 시티로 알려져 있다."
+   }
+  ],
+  "note": "IoT 기술을 활용한 도시예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rural area",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "농촌 지역",
+  "meaning_en": "A place in the countryside.",
+  "examples": [
+   {
+    "en": "Many young people are leaving <b>rural areas</b>.",
+    "ko": "많은 젊은이가 농촌을 떠나고 있다."
+   }
+  ],
+  "note": "urban area는 도시 지역이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "skilled worker",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "숙련공, 숙련 노동자",
+  "meaning_en": "A worker with special training.",
+  "examples": [
+   {
+    "en": "There's a shortage of <b>skilled workers</b>.",
+    "ko": "숙련 노동자가 부족하다."
+   }
+  ],
+  "note": "skilled는 숙련된이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "migrant worker",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이주 노동자",
+  "meaning_en": "Someone who moves to another place for work.",
+  "examples": [
+   {
+    "en": "<b>Migrant workers</b> keep the farms running.",
+    "ko": "이주 노동자들이 농장을 지탱하고 있다."
+   }
+  ],
+  "note": "migrant는 이주자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "border wall",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국경 장벽",
+  "meaning_en": "A wall built along a national border.",
+  "examples": [
+   {
+    "en": "The <b>border wall</b> became a political issue.",
+    "ko": "국경 장벽이 정치 쟁점이 됐다."
+   }
+  ],
+  "note": "border는 국경이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "foreign policy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외교 정책",
+  "meaning_en": "A government's plans for dealing with other countries.",
+  "examples": [
+   {
+    "en": "The president outlined his <b>foreign policy</b>.",
+    "ko": "대통령이 외교 정책의 개요를 밝혔다."
+   }
+  ],
+  "note": "foreign은 외국의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "domestic policy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국내 정책",
+  "meaning_en": "A government's plans for issues at home.",
+  "examples": [
+   {
+    "en": "The election focused on <b>domestic policy</b>.",
+    "ko": "선거는 국내 정책에 초점이 맞춰졌다."
+   }
+  ],
+  "note": "domestic은 국내의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public policy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공공 정책",
+  "meaning_en": "Government decisions affecting the public.",
+  "examples": [
+   {
+    "en": "She studies <b>public policy</b> at graduate school.",
+    "ko": "그녀는 대학원에서 공공 정책을 공부한다."
+   }
+  ],
+  "note": "policy는 정책이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "policy maker",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정책 입안자",
+  "meaning_en": "Someone who decides government policy.",
+  "examples": [
+   {
+    "en": "<b>Policy makers</b> must act on housing.",
+    "ko": "정책 입안자들은 주택 문제에 대응해야 한다."
+   }
+  ],
+  "note": "policymaker로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lobby group",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "로비 단체",
+  "meaning_en": "An organization that tries to influence politicians.",
+  "examples": [
+   {
+    "en": "A powerful <b>lobby group</b> opposed the bill.",
+    "ko": "강력한 로비 단체가 그 법안에 반대했다."
+   }
+  ],
+  "note": "lobby는 로비하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pressure group",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "압력 단체",
+  "meaning_en": "A group that campaigns to change policy.",
+  "examples": [
+   {
+    "en": "<b>Pressure groups</b> pushed for cleaner air laws.",
+    "ko": "압력 단체들이 대기 정화법을 촉구했다."
+   }
+  ],
+  "note": "interest group과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "interest group",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "이익 단체",
+  "meaning_en": "A group seeking to influence policy for its members.",
+  "examples": [
+   {
+    "en": "Each <b>interest group</b> wants something different.",
+    "ko": "이익 단체마다 원하는 게 다르다."
+   }
+  ],
+  "note": "interest는 이익이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "civil society",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시민 사회",
+  "meaning_en": "Groups and organizations outside government and business.",
+  "examples": [
+   {
+    "en": "<b>Civil society</b> groups demanded transparency.",
+    "ko": "시민 사회 단체들이 투명성을 요구했다."
+   }
+  ],
+  "note": "civil은 시민의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "election campaign",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선거 운동",
+  "meaning_en": "Activities to win an election.",
+  "examples": [
+   {
+    "en": "The <b>election campaign</b> starts next month.",
+    "ko": "선거 운동이 다음 달에 시작된다."
+   }
+  ],
+  "note": "campaign은 운동이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "campaign promise",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "선거 공약",
+  "meaning_en": "Something a candidate promises to do if elected.",
+  "examples": [
+   {
+    "en": "He broke his <b>campaign promise</b>.",
+    "ko": "그는 선거 공약을 어겼다."
+   }
+  ],
+  "note": "pledge도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "political party",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정당",
+  "meaning_en": "An organized group with shared political goals.",
+  "examples": [
+   {
+    "en": "Which <b>political party</b> do you support?",
+    "ko": "어느 정당을 지지하세요?"
+   }
+  ],
+  "note": "party는 정당이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "narrow defeat",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "아깝게 진 패배",
+  "meaning_en": "A loss by a small margin.",
+  "examples": [
+   {
+    "en": "The team suffered a <b>narrow defeat</b>.",
+    "ko": "팀은 아깝게 졌다."
+   }
+  ],
+  "note": "narrow victory는 신승이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "self-doubt",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "자기 의심",
+  "meaning_en": "Lack of confidence in yourself.",
+  "examples": [
+   {
+    "en": "She struggled with <b>self-doubt</b>.",
+    "ko": "그녀는 자기 의심과 씨름했다."
+   }
+  ],
+  "note": "doubt는 의심이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inner peace",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "마음의 평화",
+  "meaning_en": "A calm, contented state of mind.",
+  "examples": [
+   {
+    "en": "Meditation helps me find <b>inner peace</b>.",
+    "ko": "명상은 내가 마음의 평화를 찾는 데 도움이 된다."
+   }
+  ],
+  "note": "inner는 내면의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "identity crisis",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "정체성 혼란",
+  "meaning_en": "Confusion about who you are.",
+  "examples": [
+   {
+    "en": "He went through an <b>identity crisis</b> in college.",
+    "ko": "그는 대학 시절 정체성 혼란을 겪었다."
+   }
+  ],
+  "note": "identity는 정체성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "research method",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "연구 방법",
+  "meaning_en": "A way of doing research.",
+  "examples": [
+   {
+    "en": "Describe your <b>research method</b> clearly.",
+    "ko": "연구 방법을 명확히 기술하세요."
+   }
+  ],
+  "note": "methodology는 방법론이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "academic integrity",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학문적 진실성",
+  "meaning_en": "Honesty in academic work.",
+  "examples": [
+   {
+    "en": "Copying violates <b>academic integrity</b>.",
+    "ko": "베끼기는 학문적 진실성에 어긋난다."
+   }
+  ],
+  "note": "integrity는 진실성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "problem solving",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "문제 해결",
+  "meaning_en": "Finding solutions to difficulties.",
+  "examples": [
+   {
+    "en": "The job requires strong <b>problem solving</b> skills.",
+    "ko": "그 일은 뛰어난 문제 해결 능력이 필요하다."
+   }
+  ],
+  "note": "명사 앞에선 problem-solving으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lifelong learning",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "평생 학습",
+  "meaning_en": "Continuing to learn throughout life.",
+  "examples": [
+   {
+    "en": "The library promotes <b>lifelong learning</b>.",
+    "ko": "그 도서관은 평생 학습을 장려한다."
+   }
+  ],
+  "note": "lifelong은 평생의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "learning disability",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학습 장애",
+  "meaning_en": "A condition that makes learning difficult.",
+  "examples": [
+   {
+    "en": "Dyslexia is a common <b>learning disability</b>.",
+    "ko": "난독증은 흔한 학습 장애다."
+   }
+  ],
+  "note": "disability는 장애예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "photographic memory",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사진 같은 기억력",
+  "meaning_en": "The ability to remember things in exact detail.",
+  "examples": [
+   {
+    "en": "She seems to have a <b>photographic memory</b>.",
+    "ko": "그녀는 사진 찍듯 기억하는 것 같다."
+   }
+  ],
+  "note": "photographic은 사진의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sleep disorder",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "수면 장애",
+  "meaning_en": "A condition that affects normal sleep.",
+  "examples": [
+   {
+    "en": "Insomnia is a common <b>sleep disorder</b>.",
+    "ko": "불면증은 흔한 수면 장애다."
+   }
+  ],
+  "note": "disorder는 장애예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "panic disorder",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "공황 장애",
+  "meaning_en": "A condition with repeated panic attacks.",
+  "examples": [
+   {
+    "en": "He was diagnosed with <b>panic disorder</b>.",
+    "ko": "그는 공황 장애 진단을 받았다."
+   }
+  ],
+  "note": "panic은 공황이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "anxiety disorder",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "불안 장애",
+  "meaning_en": "A condition of strong, lasting worry.",
+  "examples": [
+   {
+    "en": "<b>Anxiety disorders</b> are treatable.",
+    "ko": "불안 장애는 치료할 수 있다."
+   }
+  ],
+  "note": "anxiety는 불안이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "burnout syndrome",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "번아웃 증후군",
+  "meaning_en": "Exhaustion from long-term stress.",
+  "examples": [
+   {
+    "en": "Many nurses suffer from <b>burnout syndrome</b>.",
+    "ko": "많은 간호사가 번아웃 증후군을 겪는다."
+   }
+  ],
+  "note": "syndrome은 증후군이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chronic fatigue",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "만성 피로",
+  "meaning_en": "Tiredness that lasts a long time.",
+  "examples": [
+   {
+    "en": "<b>Chronic fatigue</b> makes it hard to work.",
+    "ko": "만성 피로 때문에 일하기가 힘들다."
+   }
+  ],
+  "note": "fatigue는 피로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "organ donation",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "장기 기증",
+  "meaning_en": "Giving body organs to help others.",
+  "examples": [
+   {
+    "en": "She signed up for <b>organ donation</b>.",
+    "ko": "그녀는 장기 기증에 서약했다."
+   }
+  ],
+  "note": "organ은 장기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heart disease",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "심장병",
+  "meaning_en": "Illness affecting the heart.",
+  "examples": [
+   {
+    "en": "<b>Heart disease</b> is a leading cause of death.",
+    "ko": "심장병은 주요 사망 원인이다."
+   }
+  ],
+  "note": "cardiac은 심장의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heart failure",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "심부전",
+  "meaning_en": "When the heart cannot pump blood well.",
+  "examples": [
+   {
+    "en": "He was treated for <b>heart failure</b>.",
+    "ko": "그는 심부전 치료를 받았다."
+   }
+  ],
+  "note": "heart attack은 심장 마비예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "metabolic rate",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "대사율",
+  "meaning_en": "How fast your body uses energy.",
+  "examples": [
+   {
+    "en": "Exercise raises your <b>metabolic rate</b>.",
+    "ko": "운동은 대사율을 높인다."
+   }
+  ],
+  "note": "metabolism은 신진대사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "primary care",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "1차 진료",
+  "meaning_en": "Basic, first-contact medical care.",
+  "examples": [
+   {
+    "en": "Your <b>primary care</b> doctor can refer you.",
+    "ko": "1차 진료 의사가 진료를 의뢰해 줄 수 있어요."
+   }
+  ],
+  "note": "primary는 일차적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "preventive care",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "예방 의료",
+  "meaning_en": "Medical care to prevent illness.",
+  "examples": [
+   {
+    "en": "Regular checkups are part of <b>preventive care</b>.",
+    "ko": "정기 검진은 예방 의료의 일부다."
+   }
+  ],
+  "note": "preventive는 예방의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emergency surgery",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "응급 수술",
+  "meaning_en": "An operation done urgently.",
+  "examples": [
+   {
+    "en": "She needed <b>emergency surgery</b>.",
+    "ko": "그녀는 응급 수술이 필요했다."
+   }
+  ],
+  "note": "surgery는 수술이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "genetic disorder",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "유전 질환",
+  "meaning_en": "A disease caused by changes in genes.",
+  "examples": [
+   {
+    "en": "It's a rare <b>genetic disorder</b>.",
+    "ko": "그건 희귀 유전 질환이다."
+   }
+  ],
+  "note": "genetic은 유전의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "birth defect",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "선천적 결함",
+  "meaning_en": "A health problem present at birth.",
+  "examples": [
+   {
+    "en": "Folic acid helps prevent <b>birth defects</b>.",
+    "ko": "엽산은 선천적 결함 예방에 도움이 된다."
+   }
+  ],
+  "note": "defect는 결함이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "drug trial",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "임상 시험",
+  "meaning_en": "A test of a new medicine on people.",
+  "examples": [
+   {
+    "en": "Volunteers joined the <b>drug trial</b>.",
+    "ko": "자원자들이 임상 시험에 참여했다."
+   }
+  ],
+  "note": "clinical trial과 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "over-the-counter drug",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "일반 의약품",
+  "meaning_en": "Medicine you can buy without a prescription.",
+  "examples": [
+   {
+    "en": "Aspirin is an <b>over-the-counter drug</b>.",
+    "ko": "아스피린은 일반 의약품이다."
+   }
+  ],
+  "note": "OTC로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "drug addiction",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "마약 중독",
+  "meaning_en": "Being unable to stop using drugs.",
+  "examples": [
+   {
+    "en": "He recovered from <b>drug addiction</b>.",
+    "ko": "그는 마약 중독에서 회복했다."
+   }
+  ],
+  "note": "addiction은 중독이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "substance abuse",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "약물 남용",
+  "meaning_en": "Harmful use of drugs or alcohol.",
+  "examples": [
+   {
+    "en": "The center treats <b>substance abuse</b>.",
+    "ko": "그 센터는 약물 남용을 치료한다."
+   }
+  ],
+  "note": "substance는 물질이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "art collector",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미술품 수집가",
+  "meaning_en": "Someone who buys and keeps artworks.",
+  "examples": [
+   {
+    "en": "A famous <b>art collector</b> bought the painting.",
+    "ko": "유명한 미술품 수집가가 그 그림을 샀다."
+   }
+  ],
+  "note": "collector는 수집가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abstract art",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "추상 미술",
+  "meaning_en": "Art that does not show real objects.",
+  "examples": [
+   {
+    "en": "I don't really understand <b>abstract art</b>.",
+    "ko": "추상 미술은 잘 이해가 안 돼."
+   }
+  ],
+  "note": "abstract는 추상적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "performing arts",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공연 예술",
+  "meaning_en": "Arts like music, dance and theater.",
+  "examples": [
+   {
+    "en": "She studied <b>performing arts</b> in Seoul.",
+    "ko": "그녀는 서울에서 공연 예술을 공부했다."
+   }
+  ],
+  "note": "perform은 공연하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fine arts",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "순수 미술",
+  "meaning_en": "Painting, sculpture and similar arts.",
+  "examples": [
+   {
+    "en": "He has a degree in <b>fine arts</b>.",
+    "ko": "그는 순수 미술 학위가 있다."
+   }
+  ],
+  "note": "BFA는 미술 학사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "visual arts",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시각 예술",
+  "meaning_en": "Art forms you look at, like painting and film.",
+  "examples": [
+   {
+    "en": "The festival celebrates the <b>visual arts</b>.",
+    "ko": "그 축제는 시각 예술을 기념한다."
+   }
+  ],
+  "note": "visual은 시각의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opening night",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "개막일 밤, 첫 공연",
+  "meaning_en": "The first public performance of a show.",
+  "examples": [
+   {
+    "en": "Tickets for <b>opening night</b> sold out.",
+    "ko": "첫 공연 표가 매진됐다."
+   }
+  ],
+  "note": "premiere도 비슷해요."
+ }
+]

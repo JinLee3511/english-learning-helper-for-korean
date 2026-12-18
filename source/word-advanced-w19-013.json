@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "film critic",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "영화 평론가",
+  "meaning_en": "Someone who reviews movies professionally.",
+  "examples": [
+   {
+    "en": "The <b>film critic</b> gave it five stars.",
+    "ko": "영화 평론가가 별 다섯 개를 줬다."
+   }
+  ],
+  "note": "critic은 평론가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "leading role",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "주연",
+  "meaning_en": "The main part in a film or play.",
+  "examples": [
+   {
+    "en": "She got the <b>leading role</b> in the drama.",
+    "ko": "그녀는 그 드라마의 주연을 맡았다."
+   }
+  ],
+  "note": "supporting role은 조연이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "critical acclaim",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "평단의 찬사",
+  "meaning_en": "Praise from critics.",
+  "examples": [
+   {
+    "en": "The novel received <b>critical acclaim</b>.",
+    "ko": "그 소설은 평단의 찬사를 받았다."
+   }
+  ],
+  "note": "acclaim은 찬사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cult classic",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "컬트 고전",
+  "meaning_en": "A work loved by a devoted group of fans.",
+  "examples": [
+   {
+    "en": "The film failed at first but became a <b>cult classic</b>.",
+    "ko": "그 영화는 처음엔 실패했지만 컬트 고전이 됐다."
+   }
+  ],
+  "note": "cult는 열광적 숭배예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coming-of-age story",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "성장 이야기",
+  "meaning_en": "A story about a young person growing up.",
+  "examples": [
+   {
+    "en": "It's a touching <b>coming-of-age story</b>.",
+    "ko": "그건 감동적인 성장 이야기다."
+   }
+  ],
+  "note": "coming of age는 성년이 됨이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "period drama",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "시대극, 사극",
+  "meaning_en": "A drama set in the past.",
+  "examples": [
+   {
+    "en": "Korean <b>period dramas</b> are popular abroad.",
+    "ko": "한국 사극은 해외에서 인기가 많다."
+   }
+  ],
+  "note": "period는 시대라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dark comedy",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "블랙 코미디",
+  "meaning_en": "Comedy about serious or grim subjects.",
+  "examples": [
+   {
+    "en": "The film is a <b>dark comedy</b> about office life.",
+    "ko": "그 영화는 직장 생활을 다룬 블랙 코미디다."
+   }
+  ],
+  "note": "black comedy라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "best-selling author",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "베스트셀러 작가",
+  "meaning_en": "A writer whose books sell very well.",
+  "examples": [
+   {
+    "en": "She's a <b>best-selling author</b> of mysteries.",
+    "ko": "그녀는 미스터리 베스트셀러 작가다."
+   }
+  ],
+  "note": "author는 작가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "literary fiction",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "순수 문학",
+  "meaning_en": "Serious fiction valued for its style.",
+  "examples": [
+   {
+    "en": "I prefer <b>literary fiction</b> to thrillers.",
+    "ko": "나는 스릴러보다 순수 문학이 좋아."
+   }
+  ],
+  "note": "literary는 문학의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "historical fiction",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "역사 소설",
+  "meaning_en": "Fiction set in a real past period.",
+  "examples": [
+   {
+    "en": "<b>Historical fiction</b> brings the past to life.",
+    "ko": "역사 소설은 과거를 생생하게 되살린다."
+   }
+  ],
+  "note": "historical은 역사의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "first-person narrative",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "1인칭 서술",
+  "meaning_en": "A story told using \"I\".",
+  "examples": [
+   {
+    "en": "The novel uses a <b>first-person narrative</b>.",
+    "ko": "그 소설은 1인칭 시점으로 서술된다."
+   }
+  ],
+  "note": "narrative는 서술이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "main theme",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "주제, 중심 테마",
+  "meaning_en": "The most important subject of a work.",
+  "examples": [
+   {
+    "en": "Love is the <b>main theme</b> of the film.",
+    "ko": "사랑이 그 영화의 주제다."
+   }
+  ],
+  "note": "theme은 '띰'으로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "central theme",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "핵심 주제",
+  "meaning_en": "The idea at the center of a work.",
+  "examples": [
+   {
+    "en": "Family is a <b>central theme</b> in her books.",
+    "ko": "가족은 그녀 책의 핵심 주제다."
+   }
+  ],
+  "note": "central은 중심의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "recurring theme",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "반복되는 주제",
+  "meaning_en": "A theme that appears again and again.",
+  "examples": [
+   {
+    "en": "Loss is a <b>recurring theme</b> in his songs.",
+    "ko": "상실은 그의 노래에서 반복되는 주제다."
+   }
+  ],
+  "note": "recur는 반복되다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cultural heritage",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "문화유산",
+  "meaning_en": "Traditions and objects passed down from the past.",
+  "examples": [
+   {
+    "en": "We must protect our <b>cultural heritage</b>.",
+    "ko": "우리는 문화유산을 보호해야 한다."
+   }
+  ],
+  "note": "heritage는 유산이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "world heritage site",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "세계 문화유산",
+  "meaning_en": "A place listed by UNESCO as important.",
+  "examples": [
+   {
+    "en": "Gyeongju has several <b>world heritage sites</b>.",
+    "ko": "경주에는 세계 문화유산이 여러 곳 있다."
+   }
+  ],
+  "note": "UNESCO가 지정해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ancient ruins",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "고대 유적",
+  "meaning_en": "Remains of old buildings.",
+  "examples": [
+   {
+    "en": "We explored the <b>ancient ruins</b> of Rome.",
+    "ko": "우리는 로마의 고대 유적을 둘러봤다."
+   }
+  ],
+  "note": "ruins는 폐허, 유적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "archaeological site",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "고고학 유적지",
+  "meaning_en": "A place where old objects are dug up.",
+  "examples": [
+   {
+    "en": "The <b>archaeological site</b> is closed to the public.",
+    "ko": "그 고고학 유적지는 일반에 공개되지 않는다."
+   }
+  ],
+  "note": "archaeology는 고고학이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "historical landmark",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "역사적 명소",
+  "meaning_en": "A famous place of historical importance.",
+  "examples": [
+   {
+    "en": "The palace is a <b>historical landmark</b>.",
+    "ko": "그 궁궐은 역사적 명소다."
+   }
+  ],
+  "note": "landmark는 랜드마크예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "national treasure",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "국보",
+  "meaning_en": "An object of great value to a nation.",
+  "examples": [
+   {
+    "en": "The gate is designated a <b>national treasure</b>.",
+    "ko": "그 문은 국보로 지정돼 있다."
+   }
+  ],
+  "note": "treasure는 보물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "oral tradition",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "구전",
+  "meaning_en": "Stories passed down by speaking.",
+  "examples": [
+   {
+    "en": "The legend survived through <b>oral tradition</b>.",
+    "ko": "그 전설은 구전으로 살아남았다."
+   }
+  ],
+  "note": "oral은 구두의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "folk tale",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "민담, 설화",
+  "meaning_en": "A traditional story passed down by people.",
+  "examples": [
+   {
+    "en": "My grandma told me Korean <b>folk tales</b>.",
+    "ko": "할머니는 한국 민담을 들려주셨다."
+   }
+  ],
+  "note": "folk는 민속의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cultural identity",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문화적 정체성",
+  "meaning_en": "The sense of belonging to a culture.",
+  "examples": [
+   {
+    "en": "Language is part of <b>cultural identity</b>.",
+    "ko": "언어는 문화적 정체성의 일부다."
+   }
+  ],
+  "note": "identity는 정체성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cultural norms",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "문화적 규범",
+  "meaning_en": "Shared expectations about behavior in a culture.",
+  "examples": [
+   {
+    "en": "Tipping depends on <b>cultural norms</b>.",
+    "ko": "팁 문화는 문화적 규범에 따라 다르다."
+   }
+  ],
+  "note": "norm은 규범이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social norms",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사회 규범",
+  "meaning_en": "Unwritten rules about how to behave in society.",
+  "examples": [
+   {
+    "en": "Teenagers often challenge <b>social norms</b>.",
+    "ko": "십대는 종종 사회 규범에 도전한다."
+   }
+  ],
+  "note": "norm은 기준, 규범이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social class",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사회 계층",
+  "meaning_en": "A group of people with similar status.",
+  "examples": [
+   {
+    "en": "Education affects <b>social class</b>.",
+    "ko": "교육은 사회 계층에 영향을 미친다."
+   }
+  ],
+  "note": "class는 계층이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "upward mobility",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "계층 상승",
+  "meaning_en": "Moving to a higher social or economic position.",
+  "examples": [
+   {
+    "en": "Education is a path to <b>upward mobility</b>.",
+    "ko": "교육은 계층 상승의 통로다."
+   }
+  ],
+  "note": "mobility는 이동성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "middle class",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "중산층",
+  "meaning_en": "People with average income and education.",
+  "examples": [
+   {
+    "en": "The <b>middle class</b> is shrinking.",
+    "ko": "중산층이 줄어들고 있다."
+   }
+  ],
+  "note": "형용사로 쓸 땐 middle-class예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "working class",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "노동자 계층",
+  "meaning_en": "People who do manual or low-paid jobs.",
+  "examples": [
+   {
+    "en": "He grew up in a <b>working class</b> family.",
+    "ko": "그는 노동자 가정에서 자랐다."
+   }
+  ],
+  "note": "blue-collar와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "upper class",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "상류층",
+  "meaning_en": "The richest, most privileged group.",
+  "examples": [
+   {
+    "en": "The novel satirizes the <b>upper class</b>.",
+    "ko": "그 소설은 상류층을 풍자한다."
+   }
+  ],
+  "note": "elite와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nuclear family",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "핵가족",
+  "meaning_en": "Parents and their children only.",
+  "examples": [
+   {
+    "en": "The <b>nuclear family</b> is now the norm.",
+    "ko": "이제 핵가족이 일반적이다."
+   }
+  ],
+  "note": "extended family는 대가족이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "single parent",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "한부모",
+  "meaning_en": "A parent raising a child alone.",
+  "examples": [
+   {
+    "en": "She's a <b>single parent</b> of two.",
+    "ko": "그녀는 두 아이를 혼자 키운다."
+   }
+  ],
+  "note": "single mom, single dad라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stay-at-home dad",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "전업주부 아빠",
+  "meaning_en": "A father who stays home to care for children.",
+  "examples": [
+   {
+    "en": "He's a proud <b>stay-at-home dad</b>.",
+    "ko": "그는 전업주부 아빠임을 자랑스러워한다."
+   }
+  ],
+  "note": "stay-at-home mom은 전업주부 엄마예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "working mother",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "워킹맘",
+  "meaning_en": "A mother who has a paid job.",
+  "examples": [
+   {
+    "en": "Being a <b>working mother</b> isn't easy.",
+    "ko": "워킹맘으로 사는 건 쉽지 않다."
+   }
+  ],
+  "note": "working mom이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dual-income family",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "맞벌이 가정",
+  "meaning_en": "A family where both parents work.",
+  "examples": [
+   {
+    "en": "Most of my friends are in <b>dual-income families</b>.",
+    "ko": "친구들 대부분이 맞벌이 가정이다."
+   }
+  ],
+  "note": "double-income이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "art movement",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미술 사조",
+  "meaning_en": "A style of art shared by a group of artists.",
+  "examples": [
+   {
+    "en": "Impressionism was a major <b>art movement</b>.",
+    "ko": "인상주의는 주요 미술 사조였다."
+   }
+  ],
+  "note": "movement는 운동, 사조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "art history",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "미술사",
+  "meaning_en": "The study of art through time.",
+  "examples": [
+   {
+    "en": "She majored in <b>art history</b>.",
+    "ko": "그녀는 미술사를 전공했다."
+   }
+  ],
+  "note": "history는 역사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "symphony orchestra",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "교향악단",
+  "meaning_en": "A large orchestra that plays symphonies.",
+  "examples": [
+   {
+    "en": "The <b>symphony orchestra</b> performed Beethoven.",
+    "ko": "교향악단이 베토벤을 연주했다."
+   }
+  ],
+  "note": "symphony는 교향곡이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "film adaptation",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "영화화 작품",
+  "meaning_en": "A movie based on a book or play.",
+  "examples": [
+   {
+    "en": "The <b>film adaptation</b> is better than the book.",
+    "ko": "영화판이 원작 책보다 낫다."
+   }
+  ],
+  "note": "adaptation은 각색이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "film score",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "영화 음악",
+  "meaning_en": "The music composed for a film.",
+  "examples": [
+   {
+    "en": "The <b>film score</b> won an Oscar.",
+    "ko": "그 영화 음악은 오스카상을 받았다."
+   }
+  ],
+  "note": "soundtrack과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "feature film",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "장편 영화",
+  "meaning_en": "A full-length movie.",
+  "examples": [
+   {
+    "en": "It's her first <b>feature film</b> as director.",
+    "ko": "그건 그녀의 첫 장편 감독작이다."
+   }
+  ],
+  "note": "short film은 단편 영화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "indie film",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "독립 영화",
+  "meaning_en": "A film made without a big studio.",
+  "examples": [
+   {
+    "en": "The <b>indie film</b> became a surprise hit.",
+    "ko": "그 독립 영화는 뜻밖의 흥행작이 됐다."
+   }
+  ],
+  "note": "indie는 independent의 줄임말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "award ceremony",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "시상식",
+  "meaning_en": "An event where prizes are given.",
+  "examples": [
+   {
+    "en": "She wore a red dress to the <b>award ceremony</b>.",
+    "ko": "그녀는 시상식에 빨간 드레스를 입고 왔다."
+   }
+  ],
+  "note": "awards ceremony라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debut novel",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "데뷔 소설",
+  "meaning_en": "An author's first published novel.",
+  "examples": [
+   {
+    "en": "Her <b>debut novel</b> won several prizes.",
+    "ko": "그녀의 데뷔 소설은 여러 상을 받았다."
+   }
+  ],
+  "note": "debut는 '데뷰'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ghost writer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "대필 작가",
+  "meaning_en": "Someone who writes for another person who takes the credit.",
+  "examples": [
+   {
+    "en": "The singer's memoir was written by a <b>ghost writer</b>.",
+    "ko": "그 가수의 회고록은 대필 작가가 썼다."
+   }
+  ],
+  "note": "ghostwriter로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pen name",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "필명",
+  "meaning_en": "A false name used by a writer.",
+  "examples": [
+   {
+    "en": "She writes under a <b>pen name</b>.",
+    "ko": "그녀는 필명으로 글을 쓴다."
+   }
+  ],
+  "note": "pseudonym도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "writer's block",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "글이 막히는 상태",
+  "meaning_en": "Being unable to think of what to write.",
+  "examples": [
+   {
+    "en": "I've had <b>writer's block</b> for weeks.",
+    "ko": "몇 주째 글이 안 써져."
+   }
+  ],
+  "note": "block은 장애물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "serve notice",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "사전 통보하다",
+  "meaning_en": "To formally warn that something will happen.",
+  "examples": [
+   {
+    "en": "The landlord <b>served notice</b> that rent would rise.",
+    "ko": "집주인이 월세 인상을 통보했다."
+   }
+  ],
+  "note": "notice는 통지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "give notice",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "퇴사 통보를 하다",
+  "meaning_en": "To tell your employer you will leave.",
+  "examples": [
+   {
+    "en": "You must <b>give</b> two weeks' <b>notice</b>.",
+    "ko": "2주 전에 퇴사 통보를 해야 한다."
+   }
+  ],
+  "note": "notice period는 통보 기간이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perilously close",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아슬아슬하게 가까운",
+  "meaning_en": "Dangerously near.",
+  "examples": [
+   {
+    "en": "We came <b>perilously close</b> to missing the flight.",
+    "ko": "비행기를 놓칠 뻔했다."
+   }
+  ],
+  "note": "perilous는 위험한이에요."
+ }
+]

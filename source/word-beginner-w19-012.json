@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "tell a story",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이야기를 들려주다",
+  "meaning_en": "To describe events, real or imagined.",
+  "examples": [
+   {
+    "en": "Grandma <b>told us a story</b>.",
+    "ko": "할머니가 이야기를 들려주셨다."
+   }
+  ],
+  "note": "say a story는 틀린 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tell a joke",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "농담하다",
+  "meaning_en": "To say something funny.",
+  "examples": [
+   {
+    "en": "He loves to <b>tell jokes</b>.",
+    "ko": "그는 농담하는 걸 좋아해."
+   }
+  ],
+  "note": "make a joke도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tell the time",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "시계를 보다, 시간을 읽다",
+  "meaning_en": "To read a clock.",
+  "examples": [
+   {
+    "en": "My son is learning to <b>tell the time</b>.",
+    "ko": "아들이 시계 보는 법을 배우고 있어."
+   }
+  ],
+  "note": "미국은 tell time이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "change clothes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "옷을 갈아입다",
+  "meaning_en": "To put on different clothes.",
+  "examples": [
+   {
+    "en": "I need to <b>change clothes</b> before dinner.",
+    "ko": "저녁 먹기 전에 옷 갈아입어야 해."
+   }
+  ],
+  "note": "get changed도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose your keys",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "열쇠를 잃어버리다",
+  "meaning_en": "To not be able to find your keys.",
+  "examples": [
+   {
+    "en": "I always <b>lose my keys</b>.",
+    "ko": "나는 맨날 열쇠를 잃어버려."
+   }
+  ],
+  "note": "주어에 맞춰 my/his로 바꿔요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose a game",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경기에서 지다",
+  "meaning_en": "To not win a game.",
+  "examples": [
+   {
+    "en": "We <b>lost the game</b> by one point.",
+    "ko": "우리는 한 점 차로 졌어."
+   }
+  ],
+  "note": "win a game은 이기다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose weight",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "살을 빼다",
+  "meaning_en": "To become lighter.",
+  "examples": [
+   {
+    "en": "I want to <b>lose weight</b> before summer.",
+    "ko": "여름 전에 살 빼고 싶어."
+   }
+  ],
+  "note": "gain weight는 살이 찌다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gain weight",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "살이 찌다",
+  "meaning_en": "To become heavier.",
+  "examples": [
+   {
+    "en": "I <b>gained weight</b> during the holidays.",
+    "ko": "연휴 동안 살쪘어."
+   }
+  ],
+  "note": "put on weight도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hold hands",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "손을 잡다",
+  "meaning_en": "To hold each other's hands.",
+  "examples": [
+   {
+    "en": "They <b>held hands</b> in the park.",
+    "ko": "그들은 공원에서 손을 잡았다."
+   }
+  ],
+  "note": "hands는 복수로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "draw a picture",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "그림을 그리다",
+  "meaning_en": "To make a drawing.",
+  "examples": [
+   {
+    "en": "The kids <b>drew a picture</b> of their family.",
+    "ko": "아이들이 가족 그림을 그렸다."
+   }
+  ],
+  "note": "paint a picture는 물감으로 그리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "draw a map",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "약도를 그리다",
+  "meaning_en": "To make a simple map.",
+  "examples": [
+   {
+    "en": "Can you <b>draw a map</b> for me?",
+    "ko": "약도 좀 그려 줄래?"
+   }
+  ],
+  "note": "draw는 선으로 그리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go shopping",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "쇼핑하러 가다",
+  "meaning_en": "To go to stores to buy things.",
+  "examples": [
+   {
+    "en": "Let's <b>go shopping</b> this weekend.",
+    "ko": "이번 주말에 쇼핑 가자."
+   }
+  ],
+  "note": "go to shopping은 틀린 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go fishing",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "낚시하러 가다",
+  "meaning_en": "To go out to catch fish.",
+  "examples": [
+   {
+    "en": "My dad <b>goes fishing</b> on Sundays.",
+    "ko": "아빠는 일요일마다 낚시하러 가."
+   }
+  ],
+  "note": "go + -ing는 활동하러 가다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go camping",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "캠핑하러 가다",
+  "meaning_en": "To go and stay in a tent outdoors.",
+  "examples": [
+   {
+    "en": "We <b>went camping</b> by the lake.",
+    "ko": "우리는 호숫가로 캠핑 갔어."
+   }
+  ],
+  "note": "camping car는 캠핑카예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go hiking",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "등산하러 가다",
+  "meaning_en": "To go for a long walk in nature.",
+  "examples": [
+   {
+    "en": "Do you want to <b>go hiking</b> tomorrow?",
+    "ko": "내일 등산 갈래?"
+   }
+  ],
+  "note": "climbing은 암벽 등반에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go swimming",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "수영하러 가다",
+  "meaning_en": "To go somewhere to swim.",
+  "examples": [
+   {
+    "en": "Let's <b>go swimming</b> at the beach.",
+    "ko": "바다에 수영하러 가자."
+   }
+  ],
+  "note": "go to swim은 덜 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get lost",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "길을 잃다",
+  "meaning_en": "To not know where you are.",
+  "examples": [
+   {
+    "en": "I <b>got lost</b> in Seoul.",
+    "ko": "서울에서 길을 잃었어."
+   }
+  ],
+  "note": "Get lost!는 꺼져!라는 무례한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get dressed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "옷을 입다",
+  "meaning_en": "To put on your clothes.",
+  "examples": [
+   {
+    "en": "Hurry up and <b>get dressed</b>.",
+    "ko": "빨리 옷 입어."
+   }
+  ],
+  "note": "wear는 입고 있는 상태예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get ready",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "준비하다",
+  "meaning_en": "To prepare.",
+  "examples": [
+   {
+    "en": "I'm <b>getting ready</b> for school.",
+    "ko": "학교 갈 준비 하고 있어."
+   }
+  ],
+  "note": "get ready for ~처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get angry",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "화가 나다",
+  "meaning_en": "To become angry.",
+  "examples": [
+   {
+    "en": "Don't <b>get angry</b> at me.",
+    "ko": "나한테 화내지 마."
+   }
+  ],
+  "note": "get + 형용사는 ~해지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get worse",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "더 나빠지다",
+  "meaning_en": "To become worse.",
+  "examples": [
+   {
+    "en": "My cold is <b>getting worse</b>.",
+    "ko": "감기가 심해지고 있어."
+   }
+  ],
+  "note": "get better는 나아지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "win a prize",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "상을 받다",
+  "meaning_en": "To get an award for winning.",
+  "examples": [
+   {
+    "en": "She <b>won a prize</b> in the contest.",
+    "ko": "그녀는 대회에서 상을 받았다."
+   }
+  ],
+  "note": "prize는 상, 상품이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "win a race",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경주에서 이기다",
+  "meaning_en": "To come first in a race.",
+  "examples": [
+   {
+    "en": "The turtle <b>won the race</b>.",
+    "ko": "거북이가 경주에서 이겼다."
+   }
+  ],
+  "note": "race는 경주예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "book a table",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "식당을 예약하다",
+  "meaning_en": "To reserve a table at a restaurant.",
+  "examples": [
+   {
+    "en": "I <b>booked a table</b> for two.",
+    "ko": "2인 테이블을 예약했어."
+   }
+  ],
+  "note": "reserve a table도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "book a room",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "방을 예약하다",
+  "meaning_en": "To reserve a hotel room.",
+  "examples": [
+   {
+    "en": "Did you <b>book a room</b> yet?",
+    "ko": "방 예약했어?"
+   }
+  ],
+  "note": "book은 예약하다라는 동사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "book a flight",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "항공편을 예약하다",
+  "meaning_en": "To reserve a seat on a plane.",
+  "examples": [
+   {
+    "en": "I <b>booked a flight</b> to Tokyo.",
+    "ko": "도쿄행 비행기를 예약했어."
+   }
+  ],
+  "note": "flight는 비행편이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check the time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시간을 확인하다",
+  "meaning_en": "To look at a clock or watch.",
+  "examples": [
+   {
+    "en": "Let me <b>check the time</b>.",
+    "ko": "시간 좀 볼게."
+   }
+  ],
+  "note": "What time is it?으로 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check the weather",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "날씨를 확인하다",
+  "meaning_en": "To look at the weather forecast.",
+  "examples": [
+   {
+    "en": "<b>Check the weather</b> before you go.",
+    "ko": "가기 전에 날씨 확인해."
+   }
+  ],
+  "note": "weather app은 날씨 앱이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check your email",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "이메일을 확인하다",
+  "meaning_en": "To look at your new emails.",
+  "examples": [
+   {
+    "en": "I <b>check my email</b> every morning.",
+    "ko": "매일 아침 이메일을 확인해."
+   }
+  ],
+  "note": "inbox는 받은 편지함이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "call a taxi",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "택시를 부르다",
+  "meaning_en": "To ask a taxi to come.",
+  "examples": [
+   {
+    "en": "Can you <b>call a taxi</b> for me?",
+    "ko": "택시 좀 불러 줄래요?"
+   }
+  ],
+  "note": "order a taxi는 앱으로 부르다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "call the police",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경찰을 부르다",
+  "meaning_en": "To phone the police.",
+  "examples": [
+   {
+    "en": "<b>Call the police</b>!",
+    "ko": "경찰 불러!"
+   }
+  ],
+  "note": "한국은 112, 미국은 911이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "clean the house",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "집을 청소하다",
+  "meaning_en": "To make the house clean.",
+  "examples": [
+   {
+    "en": "We <b>clean the house</b> every Saturday.",
+    "ko": "우리는 토요일마다 집 청소를 해."
+   }
+  ],
+  "note": "tidy up은 정리하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spend money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈을 쓰다",
+  "meaning_en": "To use money to buy things.",
+  "examples": [
+   {
+    "en": "I <b>spend</b> too much <b>money</b> on coffee.",
+    "ko": "커피에 돈을 너무 많이 써."
+   }
+  ],
+  "note": "spend money on ~처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "save money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈을 모으다, 아끼다",
+  "meaning_en": "To keep money instead of spending it.",
+  "examples": [
+   {
+    "en": "I'm <b>saving money</b> for a trip.",
+    "ko": "여행 가려고 돈 모으는 중이야."
+   }
+  ],
+  "note": "save up도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "waste time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시간을 낭비하다",
+  "meaning_en": "To use time badly.",
+  "examples": [
+   {
+    "en": "Don't <b>waste time</b> on your phone.",
+    "ko": "폰으로 시간 낭비하지 마."
+   }
+  ],
+  "note": "waste of time은 시간 낭비예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spend time",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "시간을 보내다",
+  "meaning_en": "To use time doing something.",
+  "examples": [
+   {
+    "en": "I like to <b>spend time</b> with my family.",
+    "ko": "가족과 시간 보내는 걸 좋아해."
+   }
+  ],
+  "note": "spend time -ing처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "break a window",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "창문을 깨다",
+  "meaning_en": "To smash a window.",
+  "examples": [
+   {
+    "en": "The ball <b>broke a window</b>.",
+    "ko": "공이 창문을 깼다."
+   }
+  ],
+  "note": "window가 주어면 The window broke예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "set the table",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "상을 차리다",
+  "meaning_en": "To put plates and spoons on the table.",
+  "examples": [
+   {
+    "en": "Can you <b>set the table</b>?",
+    "ko": "상 좀 차려 줄래?"
+   }
+  ],
+  "note": "clear the table은 상을 치우다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "set an alarm",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "알람을 맞추다",
+  "meaning_en": "To make a clock ring at a time.",
+  "examples": [
+   {
+    "en": "I <b>set an alarm</b> for six.",
+    "ko": "6시에 알람을 맞췄어."
+   }
+  ],
+  "note": "snooze는 다시 알림이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "save a seat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자리를 맡아 두다",
+  "meaning_en": "To keep a seat for someone.",
+  "examples": [
+   {
+    "en": "Can you <b>save me a seat</b>?",
+    "ko": "자리 좀 맡아 줄래?"
+   }
+  ],
+  "note": "Is this seat taken?은 자리 있어요?예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "keep a secret",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "비밀을 지키다",
+  "meaning_en": "To not tell anyone a secret.",
+  "examples": [
+   {
+    "en": "Can you <b>keep a secret</b>?",
+    "ko": "비밀 지킬 수 있어?"
+   }
+  ],
+  "note": "tell a secret은 비밀을 말하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "keep a promise",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "약속을 지키다",
+  "meaning_en": "To do what you promised.",
+  "examples": [
+   {
+    "en": "He always <b>keeps his promises</b>.",
+    "ko": "그는 항상 약속을 지켜."
+   }
+  ],
+  "note": "keep your word와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "break a promise",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "약속을 어기다",
+  "meaning_en": "To not do what you promised.",
+  "examples": [
+   {
+    "en": "Don't <b>break your promise</b>.",
+    "ko": "약속 어기지 마."
+   }
+  ],
+  "note": "keep a promise의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a look",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "한번 보다",
+  "meaning_en": "To look at something.",
+  "examples": [
+   {
+    "en": "Can I <b>have a look</b>?",
+    "ko": "한번 봐도 돼요?"
+   }
+  ],
+  "note": "take a look과 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "give a reason",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이유를 대다",
+  "meaning_en": "To explain why.",
+  "examples": [
+   {
+    "en": "He left without <b>giving a reason</b>.",
+    "ko": "그는 이유도 말하지 않고 떠났다."
+   }
+  ],
+  "note": "reason은 이유예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take a bite",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "한 입 먹다",
+  "meaning_en": "To bite food once.",
+  "examples": [
+   {
+    "en": "Can I <b>take a bite</b>?",
+    "ko": "한 입 먹어도 돼?"
+   }
+  ],
+  "note": "bite는 물다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take a sip",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "한 모금 마시다",
+  "meaning_en": "To drink a small amount.",
+  "examples": [
+   {
+    "en": "<b>Take a sip</b> of this tea.",
+    "ko": "이 차 한 모금 마셔 봐."
+   }
+  ],
+  "note": "sip은 홀짝이다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take the stairs",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "계단으로 가다",
+  "meaning_en": "To use the stairs, not the elevator.",
+  "examples": [
+   {
+    "en": "Let's <b>take the stairs</b>.",
+    "ko": "계단으로 가자."
+   }
+  ],
+  "note": "take the elevator는 엘리베이터를 타다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take the elevator",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엘리베이터를 타다",
+  "meaning_en": "To ride in the elevator.",
+  "examples": [
+   {
+    "en": "I <b>take the elevator</b> to the tenth floor.",
+    "ko": "엘리베이터 타고 10층에 가."
+   }
+  ],
+  "note": "영국은 lift라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "do the math",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "계산해 보다",
+  "meaning_en": "To work out the numbers.",
+  "examples": [
+   {
+    "en": "<b>Do the math</b>. It's too expensive.",
+    "ko": "계산해 봐. 너무 비싸."
+   }
+  ],
+  "note": "미국은 math, 영국은 maths예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "email thread",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이메일 스레드",
+  "meaning_en": "A series of replies on the same email topic.",
+  "examples": [
+   {
+    "en": "Check the <b>email thread</b> for the details.",
+    "ko": "자세한 건 이메일 스레드를 확인해."
+   }
+  ],
+  "note": "thread는 실, 이어진 글이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out-of-office",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부재중 자동 회신",
+  "meaning_en": "An automatic email reply saying you are away.",
+  "examples": [
+   {
+    "en": "I set up my <b>out-of-office</b> before the trip.",
+    "ko": "여행 전에 부재중 자동 회신을 설정했어."
+   }
+  ],
+  "note": "OOO로 줄여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swivel chair",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회전의자",
+  "meaning_en": "An office chair that turns around.",
+  "examples": [
+   {
+    "en": "He spun around in his <b>swivel chair</b>.",
+    "ko": "그는 회전의자에 앉아 빙글 돌았다."
+   }
+  ],
+  "note": "swivel은 회전하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "printer jam",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "프린터 용지 걸림",
+  "meaning_en": "Paper stuck inside a printer.",
+  "examples": [
+   {
+    "en": "There's another <b>printer jam</b>.",
+    "ko": "프린터에 또 종이가 걸렸어."
+   }
+  ],
+  "note": "jam은 막힘이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "login details",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "로그인 정보",
+  "meaning_en": "Your username and password.",
+  "examples": [
+   {
+    "en": "I forgot my <b>login details</b>.",
+    "ko": "로그인 정보를 까먹었어."
+   }
+  ],
+  "note": "credentials라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "user account",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "사용자 계정",
+  "meaning_en": "A personal profile on a computer system.",
+  "examples": [
+   {
+    "en": "Create a <b>user account</b> to continue.",
+    "ko": "계속하려면 계정을 만드세요."
+   }
+  ],
+  "note": "account는 계정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toothache",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "치통",
+  "meaning_en": "Pain in a tooth.",
+  "examples": [
+   {
+    "en": "I have a terrible <b>toothache</b>.",
+    "ko": "이가 너무 아파."
+   }
+  ],
+  "note": "ache는 아픔이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "backache",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "요통, 허리 통증",
+  "meaning_en": "Pain in the back.",
+  "examples": [
+   {
+    "en": "Sitting all day gives me a <b>backache</b>.",
+    "ko": "하루 종일 앉아 있으면 허리가 아파."
+   }
+  ],
+  "note": "back pain이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high fever",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "고열",
+  "meaning_en": "A body temperature much higher than normal.",
+  "examples": [
+   {
+    "en": "The baby has a <b>high fever</b>.",
+    "ko": "아기가 열이 높아."
+   }
+  ],
+  "note": "run a fever는 열이 나다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heart rate",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "심박수",
+  "meaning_en": "How fast your heart beats.",
+  "examples": [
+   {
+    "en": "My watch tracks my <b>heart rate</b>.",
+    "ko": "내 시계는 심박수를 측정해."
+   }
+  ],
+  "note": "pulse는 맥박이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "health check",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "건강 검진",
+  "meaning_en": "A medical exam to check your health.",
+  "examples": [
+   {
+    "en": "I get a <b>health check</b> every year.",
+    "ko": "매년 건강 검진을 받아."
+   }
+  ],
+  "note": "check-up과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "medical record",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "진료 기록",
+  "meaning_en": "Notes about a patient's health history.",
+  "examples": [
+   {
+    "en": "The doctor looked at my <b>medical records</b>.",
+    "ko": "의사가 내 진료 기록을 봤다."
+   }
+  ],
+  "note": "보통 복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family doctor",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "가정의, 주치의",
+  "meaning_en": "The doctor you usually see.",
+  "examples": [
+   {
+    "en": "Ask your <b>family doctor</b> first.",
+    "ko": "먼저 주치의에게 물어봐."
+   }
+  ],
+  "note": "GP라고도 해요(영국)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cold medicine",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "감기약",
+  "meaning_en": "Medicine for a cold.",
+  "examples": [
+   {
+    "en": "Did you take your <b>cold medicine</b>?",
+    "ko": "감기약 먹었어?"
+   }
+  ],
+  "note": "take medicine은 약을 먹다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "supplement",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "영양제, 보충제",
+  "meaning_en": "Extra vitamins or nutrients you take.",
+  "examples": [
+   {
+    "en": "She takes a fish oil <b>supplement</b>.",
+    "ko": "그녀는 오메가3 영양제를 먹어."
+   }
+  ],
+  "note": "동사로 보충하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancer",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "암",
+  "meaning_en": "A serious disease where cells grow out of control.",
+  "examples": [
+   {
+    "en": "Smoking causes lung <b>cancer</b>.",
+    "ko": "흡연은 폐암을 유발한다."
+   }
+  ],
+  "note": "별자리 게자리도 Cancer예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stress level",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "스트레스 수준",
+  "meaning_en": "How much stress you feel.",
+  "examples": [
+   {
+    "en": "My <b>stress level</b> is through the roof.",
+    "ko": "스트레스가 하늘을 찔러."
+   }
+  ],
+  "note": "through the roof는 최고조인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "anxiety attack",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "불안 발작",
+  "meaning_en": "A sudden strong feeling of worry and fear.",
+  "examples": [
+   {
+    "en": "She had an <b>anxiety attack</b> before the exam.",
+    "ko": "그녀는 시험 전에 불안 발작이 왔다."
+   }
+  ],
+  "note": "panic attack과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "yoga class",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "요가 수업",
+  "meaning_en": "A lesson where you practice yoga.",
+  "examples": [
+   {
+    "en": "I go to <b>yoga class</b> twice a week.",
+    "ko": "일주일에 두 번 요가 수업에 가."
+   }
+  ],
+  "note": "요가 매트는 yoga mat이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gym membership",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "헬스장 회원권",
+  "meaning_en": "A paid right to use a gym.",
+  "examples": [
+   {
+    "en": "I paid for a <b>gym membership</b> but never go.",
+    "ko": "헬스장 회원권 끊고 한 번도 안 가."
+   }
+  ],
+  "note": "헬스장은 영어로 gym이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "personal trainer",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "개인 트레이너, PT 선생님",
+  "meaning_en": "A coach who trains one person.",
+  "examples": [
+   {
+    "en": "My <b>personal trainer</b> is very strict.",
+    "ko": "내 PT 선생님은 아주 엄격해."
+   }
+  ],
+  "note": "PT는 personal training이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "workout routine",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "운동 루틴",
+  "meaning_en": "A regular set of exercises.",
+  "examples": [
+   {
+    "en": "I changed my <b>workout routine</b>.",
+    "ko": "운동 루틴을 바꿨어."
+   }
+  ],
+  "note": "workout은 운동이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weight loss",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "체중 감량",
+  "meaning_en": "Losing body weight.",
+  "examples": [
+   {
+    "en": "Sleep helps with <b>weight loss</b>.",
+    "ko": "잠은 체중 감량에 도움이 돼."
+   }
+  ],
+  "note": "lose weight는 살을 빼다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weight gain",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "체중 증가",
+  "meaning_en": "Gaining body weight.",
+  "examples": [
+   {
+    "en": "Stress can cause <b>weight gain</b>.",
+    "ko": "스트레스는 체중 증가를 유발할 수 있어."
+   }
+  ],
+  "note": "gain weight는 살이 찌다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "body weight",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "체중",
+  "meaning_en": "How heavy a person's body is.",
+  "examples": [
+   {
+    "en": "Check your <b>body weight</b> every morning.",
+    "ko": "매일 아침 체중을 재 봐."
+   }
+  ],
+  "note": "weight만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "healthy diet",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "건강한 식단",
+  "meaning_en": "Food choices that are good for you.",
+  "examples": [
+   {
+    "en": "A <b>healthy diet</b> includes lots of vegetables.",
+    "ko": "건강한 식단엔 채소가 많이 들어가."
+   }
+  ],
+  "note": "diet는 식단이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "balanced diet",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "균형 잡힌 식단",
+  "meaning_en": "Eating the right mix of foods.",
+  "examples": [
+   {
+    "en": "Kids need a <b>balanced diet</b>.",
+    "ko": "아이들은 균형 잡힌 식단이 필요해."
+   }
+  ],
+  "note": "balanced는 균형 잡힌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sugar intake",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "당 섭취량",
+  "meaning_en": "How much sugar you eat or drink.",
+  "examples": [
+   {
+    "en": "Try to cut down your <b>sugar intake</b>.",
+    "ko": "당 섭취를 줄여 봐."
+   }
+  ],
+  "note": "intake는 섭취량이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eating habit",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "식습관",
+  "meaning_en": "The way you usually eat.",
+  "examples": [
+   {
+    "en": "I need to fix my <b>eating habits</b>.",
+    "ko": "식습관을 고쳐야 해."
+   }
+  ],
+  "note": "보통 복수형으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skipping meals",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "끼니 거르기",
+  "meaning_en": "Not eating a meal.",
+  "examples": [
+   {
+    "en": "<b>Skipping meals</b> is bad for your health.",
+    "ko": "끼니를 거르는 건 건강에 나빠."
+   }
+  ],
+  "note": "skip은 건너뛰다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dental check-up",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "치과 검진",
+  "meaning_en": "A routine visit to check your teeth.",
+  "examples": [
+   {
+    "en": "It's time for my <b>dental check-up</b>.",
+    "ko": "치과 검진 받을 때가 됐어."
+   }
+  ],
+  "note": "dental은 치아의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dentist appointment",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "치과 예약",
+  "meaning_en": "A planned visit to the dentist.",
+  "examples": [
+   {
+    "en": "I have a <b>dentist appointment</b> at four.",
+    "ko": "4시에 치과 예약이 있어."
+   }
+  ],
+  "note": "appointment는 예약, 약속이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glasses case",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안경집",
+  "meaning_en": "A box for keeping glasses.",
+  "examples": [
+   {
+    "en": "Put your glasses in the <b>glasses case</b>.",
+    "ko": "안경은 안경집에 넣어."
+   }
+  ],
+  "note": "case는 케이스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pregnancy test",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "임신 테스트기",
+  "meaning_en": "A test to see if someone is pregnant.",
+  "examples": [
+   {
+    "en": "The <b>pregnancy test</b> was positive.",
+    "ko": "임신 테스트기에 두 줄이 나왔어."
+   }
+  ],
+  "note": "positive는 양성이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "baby formula",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "분유",
+  "meaning_en": "Powdered milk for babies.",
+  "examples": [
+   {
+    "en": "We ran out of <b>baby formula</b>.",
+    "ko": "분유가 다 떨어졌어."
+   }
+  ],
+  "note": "formula만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "daycare center",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어린이집",
+  "meaning_en": "A place that looks after young children.",
+  "examples": [
+   {
+    "en": "I drop my son off at the <b>daycare center</b>.",
+    "ko": "아들을 어린이집에 데려다줘."
+   }
+  ],
+  "note": "drop off는 내려 주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "graduate school",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "대학원",
+  "meaning_en": "School for study after a first degree.",
+  "examples": [
+   {
+    "en": "She's applying to <b>graduate school</b>.",
+    "ko": "그녀는 대학원에 지원하고 있어."
+   }
+  ],
+  "note": "grad school로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "midterm exam",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "중간고사",
+  "meaning_en": "A test in the middle of a term.",
+  "examples": [
+   {
+    "en": "<b>Midterm exams</b> start next week.",
+    "ko": "중간고사가 다음 주에 시작해."
+   }
+  ],
+  "note": "final exam은 기말고사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "test score",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "시험 점수",
+  "meaning_en": "The result of a test.",
+  "examples": [
+   {
+    "en": "My <b>test score</b> went up.",
+    "ko": "시험 점수가 올랐어."
+   }
+  ],
+  "note": "score는 점수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "homework assignment",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "숙제, 과제",
+  "meaning_en": "A task given by a teacher.",
+  "examples": [
+   {
+    "en": "I have three <b>homework assignments</b> due.",
+    "ko": "마감인 숙제가 세 개야."
+   }
+  ],
+  "note": "due는 기한인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "class schedule",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "수업 시간표",
+  "meaning_en": "The times of your classes.",
+  "examples": [
+   {
+    "en": "Did you get your <b>class schedule</b>?",
+    "ko": "수업 시간표 받았어?"
+   }
+  ],
+  "note": "timetable이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "school year",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "학년도",
+  "meaning_en": "The period of the year when school is in session.",
+  "examples": [
+   {
+    "en": "The <b>school year</b> starts in March in Korea.",
+    "ko": "한국은 학년이 3월에 시작해."
+   }
+  ],
+  "note": "미국은 9월에 시작해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "app store",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "앱 스토어",
+  "meaning_en": "An online shop for downloading apps.",
+  "examples": [
+   {
+    "en": "Download it from the <b>app store</b>.",
+    "ko": "앱 스토어에서 다운로드해."
+   }
+  ],
+  "note": "play store도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "home screen",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "홈 화면",
+  "meaning_en": "The main screen of a phone.",
+  "examples": [
+   {
+    "en": "Add the app to your <b>home screen</b>.",
+    "ko": "앱을 홈 화면에 추가해."
+   }
+  ],
+  "note": "wallpaper는 배경화면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lock screen",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "잠금 화면",
+  "meaning_en": "The screen shown when a phone is locked.",
+  "examples": [
+   {
+    "en": "My dog's photo is my <b>lock screen</b>.",
+    "ko": "우리 개 사진이 잠금 화면이야."
+   }
+  ],
+  "note": "unlock은 잠금 해제하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screen saver",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화면 보호기",
+  "meaning_en": "An image shown when a computer is idle.",
+  "examples": [
+   {
+    "en": "I set a fish <b>screen saver</b>.",
+    "ko": "물고기 화면 보호기를 설정했어."
+   }
+  ],
+  "note": "idle은 쉬고 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Bluetooth speaker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "블루투스 스피커",
+  "meaning_en": "A wireless speaker.",
+  "examples": [
+   {
+    "en": "Bring your <b>Bluetooth speaker</b> to the picnic.",
+    "ko": "소풍에 블루투스 스피커 가져와."
+   }
+  ],
+  "note": "wireless는 무선의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "USB cable",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "USB 케이블",
+  "meaning_en": "A wire for connecting devices.",
+  "examples": [
+   {
+    "en": "I need a <b>USB cable</b> to charge this.",
+    "ko": "이거 충전하려면 USB 케이블이 필요해."
+   }
+  ],
+  "note": "cord라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "memory card",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "메모리 카드",
+  "meaning_en": "A small card that stores data.",
+  "examples": [
+   {
+    "en": "My camera's <b>memory card</b> is full.",
+    "ko": "카메라 메모리 카드가 꽉 찼어."
+   }
+  ],
+  "note": "SD card라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "file size",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "파일 크기",
+  "meaning_en": "How much space a file takes up.",
+  "examples": [
+   {
+    "en": "The <b>file size</b> is too big to email.",
+    "ko": "파일이 너무 커서 이메일로 못 보내."
+   }
+  ],
+  "note": "MB, GB로 표시해요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "work hard",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "열심히 일하다",
+  "meaning_en": "To put a lot of effort into work.",
+  "examples": [
+   {
+    "en": "She <b>works hard</b> every day.",
+    "ko": "그녀는 매일 열심히 일한다."
+   }
+  ],
+  "note": "hardly는 거의 ~않다라서 다른 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sleep badly",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "잠을 설치다",
+  "meaning_en": "To not sleep well.",
+  "examples": [
+   {
+    "en": "I <b>slept badly</b> last night.",
+    "ko": "어젯밤에 잠을 설쳤어."
+   }
+  ],
+  "note": "sleep well은 잘 자다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drive carefully",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "조심해서 운전하다",
+  "meaning_en": "To drive with care.",
+  "examples": [
+   {
+    "en": "<b>Drive carefully</b>, the roads are icy.",
+    "ko": "조심히 운전해, 길이 얼었어."
+   }
+  ],
+  "note": "헤어질 때 인사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "listen carefully",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "주의 깊게 듣다",
+  "meaning_en": "To pay close attention to what is said.",
+  "examples": [
+   {
+    "en": "<b>Listen carefully</b> to the instructions.",
+    "ko": "설명을 주의 깊게 들어."
+   }
+  ],
+  "note": "carefully는 주의 깊게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "think carefully",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신중하게 생각하다",
+  "meaning_en": "To consider something with care.",
+  "examples": [
+   {
+    "en": "<b>Think carefully</b> before you answer.",
+    "ko": "대답하기 전에 신중하게 생각해."
+   }
+  ],
+  "note": "think twice도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speak clearly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "또박또박 말하다",
+  "meaning_en": "To say words so they are easy to understand.",
+  "examples": [
+   {
+    "en": "Please <b>speak clearly</b> into the mic.",
+    "ko": "마이크에 대고 또박또박 말해 주세요."
+   }
+  ],
+  "note": "clearly는 분명하게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speak fluently",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "유창하게 말하다",
+  "meaning_en": "To speak a language easily and well.",
+  "examples": [
+   {
+    "en": "She <b>speaks</b> three languages <b>fluently</b>.",
+    "ko": "그녀는 3개 국어를 유창하게 한다."
+   }
+  ],
+  "note": "fluent는 유창한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smile brightly",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "환하게 웃다",
+  "meaning_en": "To smile in a happy way.",
+  "examples": [
+   {
+    "en": "The child <b>smiled brightly</b> at me.",
+    "ko": "아이가 나를 보고 환하게 웃었다."
+   }
+  ],
+  "note": "bright는 밝은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "laugh loudly",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "크게 웃다",
+  "meaning_en": "To laugh with a loud sound.",
+  "examples": [
+   {
+    "en": "Everyone <b>laughed loudly</b> at his joke.",
+    "ko": "모두 그의 농담에 크게 웃었다."
+   }
+  ],
+  "note": "laugh out loud(LOL)도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cry quietly",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "조용히 울다",
+  "meaning_en": "To cry without making much noise.",
+  "examples": [
+   {
+    "en": "She <b>cried quietly</b> in her room.",
+    "ko": "그녀는 방에서 조용히 울었다."
+   }
+  ],
+  "note": "sob는 흐느끼다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wait patiently",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "참을성 있게 기다리다",
+  "meaning_en": "To wait calmly without complaining.",
+  "examples": [
+   {
+    "en": "Thank you for <b>waiting patiently</b>.",
+    "ko": "참고 기다려 주셔서 감사합니다."
+   }
+  ],
+  "note": "patient는 참을성 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eat healthily",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "건강하게 먹다",
+  "meaning_en": "To eat food that is good for you.",
+  "examples": [
+   {
+    "en": "I'm trying to <b>eat healthily</b>.",
+    "ko": "건강하게 먹으려고 노력 중이야."
+   }
+  ],
+  "note": "eat healthy도 구어로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dress casually",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "편하게 입다",
+  "meaning_en": "To wear informal clothes.",
+  "examples": [
+   {
+    "en": "You can <b>dress casually</b> on Fridays.",
+    "ko": "금요일엔 편하게 입어도 돼요."
+   }
+  ],
+  "note": "casual은 격식 없는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dress smartly",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "단정하게 차려입다",
+  "meaning_en": "To wear neat, stylish clothes.",
+  "examples": [
+   {
+    "en": "<b>Dress smartly</b> for the interview.",
+    "ko": "면접엔 단정하게 차려입어."
+   }
+  ],
+  "note": "영국에서 smart는 단정한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel light",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "짐을 가볍게 하다",
+  "meaning_en": "To travel with few bags.",
+  "examples": [
+   {
+    "en": "I always <b>travel light</b>.",
+    "ko": "나는 항상 짐을 가볍게 다녀."
+   }
+  ],
+  "note": "light는 가볍게라는 부사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sit still",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가만히 앉아 있다",
+  "meaning_en": "To sit without moving.",
+  "examples": [
+   {
+    "en": "Kids can't <b>sit still</b> for long.",
+    "ko": "아이들은 오래 가만히 못 앉아 있어."
+   }
+  ],
+  "note": "still은 가만히라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stand still",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가만히 서 있다, 정체되다",
+  "meaning_en": "To not move; to make no progress.",
+  "examples": [
+   {
+    "en": "Time seemed to <b>stand still</b>.",
+    "ko": "시간이 멈춘 것 같았다."
+   }
+  ],
+  "note": "비유적으로 정체되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stay calm",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "침착함을 유지하다",
+  "meaning_en": "To not become upset.",
+  "examples": [
+   {
+    "en": "Try to <b>stay calm</b> in an emergency.",
+    "ko": "비상시엔 침착함을 유지해."
+   }
+  ],
+  "note": "keep calm과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stay positive",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "긍정적인 태도를 유지하다",
+  "meaning_en": "To keep a hopeful attitude.",
+  "examples": [
+   {
+    "en": "It's hard to <b>stay positive</b> sometimes.",
+    "ko": "가끔은 긍정적인 태도를 유지하기 힘들어."
+   }
+  ],
+  "note": "positive는 긍정적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stay focused",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "집중을 유지하다",
+  "meaning_en": "To keep your attention on something.",
+  "examples": [
+   {
+    "en": "Turn off your phone to <b>stay focused</b>.",
+    "ko": "집중하려면 폰을 꺼."
+   }
+  ],
+  "note": "focus는 집중하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stay awake",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깨어 있다",
+  "meaning_en": "To not fall asleep.",
+  "examples": [
+   {
+    "en": "I drank coffee to <b>stay awake</b>.",
+    "ko": "안 자려고 커피를 마셨어."
+   }
+  ],
+  "note": "awake는 깨어 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stay up late",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "늦게까지 안 자다",
+  "meaning_en": "To go to bed late.",
+  "examples": [
+   {
+    "en": "Don't <b>stay up late</b> tonight.",
+    "ko": "오늘 밤엔 늦게까지 깨어 있지 마."
+   }
+  ],
+  "note": "stay up all night은 밤새다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn sharply",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "급하게 꺾다",
+  "meaning_en": "To change direction suddenly.",
+  "examples": [
+   {
+    "en": "The road <b>turns sharply</b> to the left.",
+    "ko": "길이 왼쪽으로 급하게 꺾인다."
+   }
+  ],
+  "note": "sharp turn은 급커브예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rise sharply",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "급격히 오르다",
+  "meaning_en": "To increase quickly.",
+  "examples": [
+   {
+    "en": "House prices have <b>risen sharply</b>.",
+    "ko": "집값이 급격히 올랐다."
+   }
+  ],
+  "note": "sharply는 급격히예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall sharply",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "급격히 떨어지다",
+  "meaning_en": "To decrease quickly.",
+  "examples": [
+   {
+    "en": "Temperatures <b>fell sharply</b> overnight.",
+    "ko": "밤사이 기온이 급격히 떨어졌다."
+   }
+  ],
+  "note": "drop sharply도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "disagree strongly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강하게 반대하다",
+  "meaning_en": "To have a very different opinion.",
+  "examples": [
+   {
+    "en": "I <b>disagree strongly</b> with that.",
+    "ko": "나는 그것에 강하게 반대해."
+   }
+  ],
+  "note": "strongly disagree로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fail miserably",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "처참하게 실패하다",
+  "meaning_en": "To fail very badly.",
+  "examples": [
+   {
+    "en": "My first attempt <b>failed miserably</b>.",
+    "ko": "첫 시도는 처참하게 실패했어."
+   }
+  ],
+  "note": "miserable은 비참한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "succeed brilliantly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "훌륭하게 성공하다",
+  "meaning_en": "To succeed in an excellent way.",
+  "examples": [
+   {
+    "en": "The plan <b>succeeded brilliantly</b>.",
+    "ko": "그 계획은 훌륭하게 성공했다."
+   }
+  ],
+  "note": "brilliant는 훌륭한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perform well",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "좋은 성과를 내다",
+  "meaning_en": "To do something successfully.",
+  "examples": [
+   {
+    "en": "Our team <b>performed well</b> this season.",
+    "ko": "우리 팀은 이번 시즌 좋은 성적을 냈다."
+   }
+  ],
+  "note": "performance는 성과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "behave badly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "못되게 굴다",
+  "meaning_en": "To act in a bad way.",
+  "examples": [
+   {
+    "en": "The kids <b>behaved badly</b> at dinner.",
+    "ko": "아이들이 저녁 식사 때 말썽을 피웠다."
+   }
+  ],
+  "note": "behave yourself는 얌전히 굴어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "react quickly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빠르게 반응하다",
+  "meaning_en": "To respond fast.",
+  "examples": [
+   {
+    "en": "The driver <b>reacted quickly</b> and stopped.",
+    "ko": "운전자가 재빨리 반응해 멈췄다."
+   }
+  ],
+  "note": "reaction은 반응이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "respond quickly",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "빠르게 답하다",
+  "meaning_en": "To answer fast.",
+  "examples": [
+   {
+    "en": "Thanks for <b>responding</b> so <b>quickly</b>.",
+    "ko": "이렇게 빨리 답해 줘서 고마워요."
+   }
+  ],
+  "note": "response는 응답이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "act quickly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신속하게 행동하다",
+  "meaning_en": "To do something without delay.",
+  "examples": [
+   {
+    "en": "We need to <b>act quickly</b>.",
+    "ko": "신속하게 행동해야 해."
+   }
+  ],
+  "note": "act는 행동하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "move quickly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빠르게 움직이다",
+  "meaning_en": "To go or change fast.",
+  "examples": [
+   {
+    "en": "Things are <b>moving quickly</b>.",
+    "ko": "일이 빠르게 진행되고 있다."
+   }
+  ],
+  "note": "상황 전개에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recover quickly",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "빨리 회복하다",
+  "meaning_en": "To get better fast.",
+  "examples": [
+   {
+    "en": "I hope you <b>recover quickly</b>.",
+    "ko": "빨리 회복하길 바라."
+   }
+  ],
+  "note": "recover는 회복하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spread quickly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빠르게 퍼지다",
+  "meaning_en": "To reach many people or places fast.",
+  "examples": [
+   {
+    "en": "The news <b>spread quickly</b>.",
+    "ko": "그 소식은 빠르게 퍼졌다."
+   }
+  ],
+  "note": "spread는 퍼지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grow rapidly",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "급성장하다",
+  "meaning_en": "To get bigger fast.",
+  "examples": [
+   {
+    "en": "The city is <b>growing rapidly</b>.",
+    "ko": "그 도시는 빠르게 성장하고 있다."
+   }
+  ],
+  "note": "rapid는 빠른이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "increase dramatically",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "급증하다",
+  "meaning_en": "To rise a lot.",
+  "examples": [
+   {
+    "en": "Online sales <b>increased dramatically</b>.",
+    "ko": "온라인 매출이 급증했다."
+   }
+  ],
+  "note": "dramatic은 극적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "decrease slightly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "약간 감소하다",
+  "meaning_en": "To go down a little.",
+  "examples": [
+   {
+    "en": "The number of visitors <b>decreased slightly</b>.",
+    "ko": "방문객 수가 약간 줄었다."
+   }
+  ],
+  "note": "slightly는 약간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vary greatly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "크게 다르다",
+  "meaning_en": "To be very different.",
+  "examples": [
+   {
+    "en": "Prices <b>vary greatly</b> from shop to shop.",
+    "ko": "가게마다 가격이 크게 다르다."
+   }
+  ],
+  "note": "vary는 다양하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "differ greatly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "크게 차이 나다",
+  "meaning_en": "To be very different.",
+  "examples": [
+   {
+    "en": "Our opinions <b>differ greatly</b>.",
+    "ko": "우리 의견은 크게 다르다."
+   }
+  ],
+  "note": "differ는 다르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "depend heavily",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "크게 의존하다",
+  "meaning_en": "To rely a lot on something.",
+  "examples": [
+   {
+    "en": "The island <b>depends heavily</b> on tourism.",
+    "ko": "그 섬은 관광업에 크게 의존한다."
+   }
+  ],
+  "note": "depend on과 함께 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rely heavily",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "크게 의지하다",
+  "meaning_en": "To need something very much.",
+  "examples": [
+   {
+    "en": "I <b>rely heavily</b> on my phone.",
+    "ko": "나는 폰에 크게 의지해."
+   }
+  ],
+  "note": "rely on과 함께 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apologize sincerely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "진심으로 사과하다",
+  "meaning_en": "To say sorry honestly.",
+  "examples": [
+   {
+    "en": "He <b>apologized sincerely</b> for being late.",
+    "ko": "그는 늦은 것에 대해 진심으로 사과했다."
+   }
+  ],
+  "note": "sincere는 진실한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thank sincerely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "진심으로 감사하다",
+  "meaning_en": "To say thank you honestly.",
+  "examples": [
+   {
+    "en": "I <b>thank</b> you <b>sincerely</b> for your help.",
+    "ko": "도와주셔서 진심으로 감사드립니다."
+   }
+  ],
+  "note": "편지 끝맺음에도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breathe deeply",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "깊게 숨 쉬다",
+  "meaning_en": "To take long, full breaths.",
+  "examples": [
+   {
+    "en": "Close your eyes and <b>breathe deeply</b>.",
+    "ko": "눈을 감고 깊게 숨 쉬어."
+   }
+  ],
+  "note": "breath는 명사, breathe는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sigh deeply",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "깊은 한숨을 쉬다",
+  "meaning_en": "To let out a long breath in sadness or relief.",
+  "examples": [
+   {
+    "en": "She <b>sighed deeply</b> and sat down.",
+    "ko": "그녀는 깊은 한숨을 쉬고 앉았다."
+   }
+  ],
+  "note": "sigh는 한숨이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nod slowly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "천천히 고개를 끄덕이다",
+  "meaning_en": "To move your head up and down slowly.",
+  "examples": [
+   {
+    "en": "He <b>nodded slowly</b> in agreement.",
+    "ko": "그는 동의한다는 듯 천천히 고개를 끄덕였다."
+   }
+  ],
+  "note": "nod는 끄덕이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shake violently",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "심하게 흔들리다",
+  "meaning_en": "To move very hard.",
+  "examples": [
+   {
+    "en": "The building <b>shook violently</b> during the earthquake.",
+    "ko": "지진 때 건물이 심하게 흔들렸다."
+   }
+  ],
+  "note": "violently는 격렬하게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "knock loudly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "크게 노크하다",
+  "meaning_en": "To hit a door hard.",
+  "examples": [
+   {
+    "en": "Someone <b>knocked loudly</b> on the door.",
+    "ko": "누군가 문을 크게 두드렸다."
+   }
+  ],
+  "note": "knock은 두드리다예요."
+ }
+]

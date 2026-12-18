@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "whisper softly",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "부드럽게 속삭이다",
+  "meaning_en": "To speak very quietly.",
+  "examples": [
+   {
+    "en": "She <b>whispered softly</b> in his ear.",
+    "ko": "그녀는 그의 귀에 부드럽게 속삭였다."
+   }
+  ],
+  "note": "whisper는 속삭이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shout angrily",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "화가 나서 소리치다",
+  "meaning_en": "To yell because you are angry.",
+  "examples": [
+   {
+    "en": "He <b>shouted angrily</b> at the driver.",
+    "ko": "그는 운전자에게 화를 내며 소리쳤다."
+   }
+  ],
+  "note": "angrily는 화가 나서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stare blankly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "멍하니 쳐다보다",
+  "meaning_en": "To look without expression or understanding.",
+  "examples": [
+   {
+    "en": "He <b>stared blankly</b> at the screen.",
+    "ko": "그는 화면을 멍하니 쳐다봤다."
+   }
+  ],
+  "note": "blank는 텅 빈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "look closely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자세히 보다",
+  "meaning_en": "To look carefully at details.",
+  "examples": [
+   {
+    "en": "If you <b>look closely</b>, you can see a cat.",
+    "ko": "자세히 보면 고양이가 보여."
+   }
+  ],
+  "note": "closely는 면밀히예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "watch closely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "유심히 지켜보다",
+  "meaning_en": "To watch carefully.",
+  "examples": [
+   {
+    "en": "<b>Watch closely</b> and do what I do.",
+    "ko": "잘 보고 나처럼 해."
+   }
+  ],
+  "note": "watch는 지켜보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check carefully",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "꼼꼼히 확인하다",
+  "meaning_en": "To examine with care.",
+  "examples": [
+   {
+    "en": "<b>Check carefully</b> before you send it.",
+    "ko": "보내기 전에 꼼꼼히 확인해."
+   }
+  ],
+  "note": "double-check는 재확인하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plan carefully",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신중하게 계획하다",
+  "meaning_en": "To make plans with care.",
+  "examples": [
+   {
+    "en": "We <b>planned carefully</b> for the trip.",
+    "ko": "우리는 여행을 신중하게 계획했다."
+   }
+  ],
+  "note": "carefully는 신중하게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "explain clearly",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "명확하게 설명하다",
+  "meaning_en": "To make something easy to understand.",
+  "examples": [
+   {
+    "en": "The teacher <b>explains</b> things <b>clearly</b>.",
+    "ko": "그 선생님은 설명을 명확하게 해."
+   }
+  ],
+  "note": "explain to 사람처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remember clearly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "또렷이 기억하다",
+  "meaning_en": "To remember well.",
+  "examples": [
+   {
+    "en": "I <b>remember</b> that day <b>clearly</b>.",
+    "ko": "그날이 또렷이 기억나."
+   }
+  ],
+  "note": "vaguely remember는 어렴풋이 기억하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deny strongly",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "강력히 부인하다",
+  "meaning_en": "To firmly say something is not true.",
+  "examples": [
+   {
+    "en": "He <b>strongly denied</b> the rumors.",
+    "ko": "그는 소문을 강력히 부인했다."
+   }
+  ],
+  "note": "deny는 부인하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "admit openly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "솔직하게 인정하다",
+  "meaning_en": "To admit something without hiding it.",
+  "examples": [
+   {
+    "en": "She <b>admitted openly</b> that she was wrong.",
+    "ko": "그녀는 자신이 틀렸다고 솔직히 인정했다."
+   }
+  ],
+  "note": "admit은 인정하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "criticize harshly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가혹하게 비판하다",
+  "meaning_en": "To criticize in a severe way.",
+  "examples": [
+   {
+    "en": "Critics <b>harshly criticized</b> the film.",
+    "ko": "평론가들이 그 영화를 혹평했다."
+   }
+  ],
+  "note": "harsh는 가혹한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "treat fairly",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "공정하게 대하다",
+  "meaning_en": "To treat someone in a just way.",
+  "examples": [
+   {
+    "en": "All workers should be <b>treated fairly</b>.",
+    "ko": "모든 노동자는 공정한 대우를 받아야 한다."
+   }
+  ],
+  "note": "fair는 공정한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay well",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "보수가 좋다",
+  "meaning_en": "To give good wages.",
+  "examples": [
+   {
+    "en": "The job doesn't <b>pay well</b>.",
+    "ko": "그 일은 보수가 좋지 않아."
+   }
+  ],
+  "note": "주어가 일자리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sell well",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "잘 팔리다",
+  "meaning_en": "To be bought by many people.",
+  "examples": [
+   {
+    "en": "The new phone is <b>selling well</b>.",
+    "ko": "새 폰이 잘 팔리고 있다."
+   }
+  ],
+  "note": "주어가 상품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live happily",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "행복하게 살다",
+  "meaning_en": "To have a happy life.",
+  "examples": [
+   {
+    "en": "They <b>lived happily</b> ever after.",
+    "ko": "그들은 오래오래 행복하게 살았다."
+   }
+  ],
+  "note": "동화의 마지막 문장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "die peacefully",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "평온하게 세상을 떠나다",
+  "meaning_en": "To die calmly without pain.",
+  "examples": [
+   {
+    "en": "He <b>died peacefully</b> in his sleep.",
+    "ko": "그는 잠든 채 평온하게 세상을 떠났다."
+   }
+  ],
+  "note": "부고에 자주 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rain heavily",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "비가 많이 오다",
+  "meaning_en": "To rain a lot.",
+  "examples": [
+   {
+    "en": "It <b>rained heavily</b> all night.",
+    "ko": "밤새 비가 많이 왔다."
+   }
+  ],
+  "note": "heavy rain은 폭우예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snow heavily",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "눈이 많이 오다",
+  "meaning_en": "To snow a lot.",
+  "examples": [
+   {
+    "en": "It <b>snowed heavily</b> in Gangwon.",
+    "ko": "강원도에 눈이 많이 왔다."
+   }
+  ],
+  "note": "heavy snow는 폭설이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shine brightly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "밝게 빛나다",
+  "meaning_en": "To give off strong light.",
+  "examples": [
+   {
+    "en": "The stars <b>shone brightly</b>.",
+    "ko": "별들이 밝게 빛났다."
+   }
+  ],
+  "note": "shine의 과거형은 shone이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blow hard",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "세게 불다",
+  "meaning_en": "To blow with force.",
+  "examples": [
+   {
+    "en": "The wind <b>blew hard</b> all day.",
+    "ko": "하루 종일 바람이 세게 불었다."
+   }
+  ],
+  "note": "blow는 불다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "arrive early",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일찍 도착하다",
+  "meaning_en": "To get somewhere before the planned time.",
+  "examples": [
+   {
+    "en": "Please <b>arrive early</b> to find a seat.",
+    "ko": "자리 잡으려면 일찍 오세요."
+   }
+  ],
+  "note": "arrive late는 늦게 도착하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "arrive late",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "늦게 도착하다",
+  "meaning_en": "To get somewhere after the planned time.",
+  "examples": [
+   {
+    "en": "The train <b>arrived late</b>.",
+    "ko": "기차가 늦게 도착했다."
+   }
+  ],
+  "note": "late arrival은 지각이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave early",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일찍 나서다, 조퇴하다",
+  "meaning_en": "To go before the usual time.",
+  "examples": [
+   {
+    "en": "Can I <b>leave early</b> today?",
+    "ko": "오늘 일찍 가도 될까요?"
+   }
+  ],
+  "note": "직장에선 조퇴하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "finish early",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일찍 끝내다",
+  "meaning_en": "To complete something before the planned time.",
+  "examples": [
+   {
+    "en": "We <b>finished early</b>, so let's get coffee.",
+    "ko": "일찍 끝났으니 커피 마시러 가자."
+   }
+  ],
+  "note": "finish late는 늦게 끝내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "start early",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일찍 시작하다",
+  "meaning_en": "To begin before the usual time.",
+  "examples": [
+   {
+    "en": "Let's <b>start early</b> to avoid traffic.",
+    "ko": "차 막히기 전에 일찍 출발하자."
+   }
+  ],
+  "note": "early start는 이른 출발이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play fair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "정정당당하게 하다",
+  "meaning_en": "To follow the rules honestly.",
+  "examples": [
+   {
+    "en": "Come on, <b>play fair</b>!",
+    "ko": "에이, 정정당당하게 해!"
+   }
+  ],
+  "note": "fair play는 페어플레이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fight back",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "맞서 싸우다, 반격하다",
+  "meaning_en": "To defend yourself; to resist.",
+  "examples": [
+   {
+    "en": "She <b>fought back</b> against the bullies.",
+    "ko": "그녀는 괴롭히는 애들에게 맞섰다."
+   }
+  ],
+  "note": "fight back tears는 눈물을 참다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sing beautifully",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아름답게 노래하다",
+  "meaning_en": "To sing very well.",
+  "examples": [
+   {
+    "en": "She <b>sings beautifully</b>.",
+    "ko": "그녀는 노래를 아름답게 불러."
+   }
+  ],
+  "note": "beautiful의 부사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "write neatly",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "글씨를 단정하게 쓰다",
+  "meaning_en": "To write in a tidy way.",
+  "examples": [
+   {
+    "en": "Please <b>write neatly</b> on the form.",
+    "ko": "양식에 글씨를 또박또박 써 주세요."
+   }
+  ],
+  "note": "neat는 깔끔한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "learn quickly",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "빨리 배우다",
+  "meaning_en": "To pick up skills fast.",
+  "examples": [
+   {
+    "en": "She <b>learns quickly</b>.",
+    "ko": "그녀는 빨리 배운다."
+   }
+  ],
+  "note": "quick learner는 빨리 배우는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "study hard",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "열심히 공부하다",
+  "meaning_en": "To study with a lot of effort.",
+  "examples": [
+   {
+    "en": "I need to <b>study hard</b> for the exam.",
+    "ko": "시험 때문에 열심히 공부해야 해."
+   }
+  ],
+  "note": "hard는 열심히라는 부사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "practice regularly",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "꾸준히 연습하다",
+  "meaning_en": "To practice at regular times.",
+  "examples": [
+   {
+    "en": "<b>Practice regularly</b> to improve.",
+    "ko": "실력을 늘리려면 꾸준히 연습해."
+   }
+  ],
+  "note": "regularly는 규칙적으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exercise regularly",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "규칙적으로 운동하다",
+  "meaning_en": "To work out often and routinely.",
+  "examples": [
+   {
+    "en": "Doctors say we should <b>exercise regularly</b>.",
+    "ko": "의사들은 규칙적으로 운동하라고 한다."
+   }
+  ],
+  "note": "regular는 규칙적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heavy bag",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "무거운 가방",
+  "meaning_en": "A bag that weighs a lot.",
+  "examples": [
+   {
+    "en": "Let me carry that <b>heavy bag</b>.",
+    "ko": "그 무거운 가방 내가 들게."
+   }
+  ],
+  "note": "heavy는 무거운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heavy meal",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "든든한 식사, 과식",
+  "meaning_en": "A large, filling meal.",
+  "examples": [
+   {
+    "en": "I don't want a <b>heavy meal</b> before bed.",
+    "ko": "자기 전에 배부르게 먹고 싶지 않아."
+   }
+  ],
+  "note": "light meal은 가벼운 식사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "light lunch",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "가벼운 점심",
+  "meaning_en": "A small lunch.",
+  "examples": [
+   {
+    "en": "Let's just have a <b>light lunch</b>.",
+    "ko": "그냥 점심 가볍게 먹자."
+   }
+  ],
+  "note": "light는 가벼운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quick lunch",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "간단한 점심",
+  "meaning_en": "A lunch eaten in a short time.",
+  "examples": [
+   {
+    "en": "I grabbed a <b>quick lunch</b> at my desk.",
+    "ko": "책상에서 점심을 간단히 때웠어."
+   }
+  ],
+  "note": "grab은 급히 먹다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quick shower",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빠른 샤워",
+  "meaning_en": "A short shower.",
+  "examples": [
+   {
+    "en": "I'll take a <b>quick shower</b> and come out.",
+    "ko": "빨리 샤워하고 나갈게."
+   }
+  ],
+  "note": "take a shower와 함께 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quick look",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "잠깐 훑어봄",
+  "meaning_en": "A short look.",
+  "examples": [
+   {
+    "en": "Can you take a <b>quick look</b> at this?",
+    "ko": "이것 좀 잠깐 봐 줄래?"
+   }
+  ],
+  "note": "glance도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quick reply",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "빠른 답장",
+  "meaning_en": "An answer sent soon.",
+  "examples": [
+   {
+    "en": "Thanks for the <b>quick reply</b>.",
+    "ko": "빠른 답장 고마워요."
+   }
+  ],
+  "note": "reply는 답장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slow motion",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "슬로 모션",
+  "meaning_en": "Showing movement more slowly than real life.",
+  "examples": [
+   {
+    "en": "Let's watch the goal in <b>slow motion</b>.",
+    "ko": "골 장면을 슬로 모션으로 보자."
+   }
+  ],
+  "note": "in slow motion처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "short trip",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "짧은 여행",
+  "meaning_en": "A journey that doesn't last long.",
+  "examples": [
+   {
+    "en": "We took a <b>short trip</b> to Gangneung.",
+    "ko": "강릉으로 짧게 여행을 다녀왔다."
+   }
+  ],
+  "note": "day trip은 당일치기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "long trip",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "긴 여행",
+  "meaning_en": "A journey that lasts a long time.",
+  "examples": [
+   {
+    "en": "It was a <b>long trip</b>, so I'm tired.",
+    "ko": "긴 여행이라 피곤해."
+   }
+  ],
+  "note": "long flight는 장거리 비행이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "long journey",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "긴 여정",
+  "meaning_en": "A long trip from one place to another.",
+  "examples": [
+   {
+    "en": "It's a <b>long journey</b> to the island.",
+    "ko": "그 섬까지는 먼 길이다."
+   }
+  ],
+  "note": "journey는 여정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "short walk",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "잠깐의 산책, 가까운 거리",
+  "meaning_en": "A walk that doesn't take long.",
+  "examples": [
+   {
+    "en": "The beach is a <b>short walk</b> from the hotel.",
+    "ko": "해변은 호텔에서 걸어서 금방이다."
+   }
+  ],
+  "note": "within walking distance도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "long walk",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "긴 산책",
+  "meaning_en": "A walk that takes a long time.",
+  "examples": [
+   {
+    "en": "We went for a <b>long walk</b> by the river.",
+    "ko": "우리는 강가를 따라 오래 걸었다."
+   }
+  ],
+  "note": "go for a walk는 산책하러 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "busy day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바쁜 하루",
+  "meaning_en": "A day with a lot to do.",
+  "examples": [
+   {
+    "en": "I've had a <b>busy day</b>.",
+    "ko": "정신없이 바쁜 하루였어."
+   }
+  ],
+  "note": "hectic day도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "busy street",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "번화가, 붐비는 거리",
+  "meaning_en": "A street with many people or cars.",
+  "examples": [
+   {
+    "en": "The cafe is on a <b>busy street</b>.",
+    "ko": "그 카페는 번화가에 있어."
+   }
+  ],
+  "note": "busy는 붐비는이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crowded bus",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "붐비는 버스",
+  "meaning_en": "A bus full of people.",
+  "examples": [
+   {
+    "en": "I stood the whole way on a <b>crowded bus</b>.",
+    "ko": "붐비는 버스에서 내내 서 있었다."
+   }
+  ],
+  "note": "packed bus도 같아요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "return on equity",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자기 자본 이익률",
+  "meaning_en": "Profit compared to shareholders' investment.",
+  "examples": [
+   {
+    "en": "The bank's <b>return on equity</b> improved.",
+    "ko": "그 은행의 자기 자본 이익률이 개선됐다."
+   }
+  ],
+  "note": "ROE로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market penetration",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "시장 침투율",
+  "meaning_en": "How much of a market a product reaches.",
+  "examples": [
+   {
+    "en": "We aim to increase <b>market penetration</b> in Asia.",
+    "ko": "아시아 시장 침투율을 높이는 게 목표다."
+   }
+  ],
+  "note": "penetrate는 뚫고 들어가다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market saturation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "시장 포화",
+  "meaning_en": "When a market can't absorb more products.",
+  "examples": [
+   {
+    "en": "The smartphone industry faces <b>market saturation</b>.",
+    "ko": "스마트폰 업계는 시장 포화에 직면해 있다."
+   }
+  ],
+  "note": "saturate는 포화시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market segmentation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "시장 세분화",
+  "meaning_en": "Dividing a market into groups of customers.",
+  "examples": [
+   {
+    "en": "<b>Market segmentation</b> helps target ads.",
+    "ko": "시장 세분화는 광고 타깃팅에 도움이 된다."
+   }
+  ],
+  "note": "segment는 부분이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "customer satisfaction",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "고객 만족도",
+  "meaning_en": "How happy customers are.",
+  "examples": [
+   {
+    "en": "<b>Customer satisfaction</b> is our top priority.",
+    "ko": "고객 만족이 저희의 최우선 과제입니다."
+   }
+  ],
+  "note": "satisfaction은 만족이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "user base",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사용자층",
+  "meaning_en": "All the people who use a product.",
+  "examples": [
+   {
+    "en": "The app has a loyal <b>user base</b>.",
+    "ko": "그 앱은 충성도 높은 사용자층이 있다."
+   }
+  ],
+  "note": "base는 기반이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "core business",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "핵심 사업",
+  "meaning_en": "A company's main activity.",
+  "examples": [
+   {
+    "en": "They sold off units to focus on their <b>core business</b>.",
+    "ko": "그들은 핵심 사업에 집중하려고 사업부를 매각했다."
+   }
+  ],
+  "note": "core는 핵심이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "business strategy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사업 전략",
+  "meaning_en": "A plan for how a company will succeed.",
+  "examples": [
+   {
+    "en": "Our <b>business strategy</b> focuses on growth.",
+    "ko": "우리 사업 전략은 성장에 초점을 맞춘다."
+   }
+  ],
+  "note": "strategy는 전략이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "growth strategy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "성장 전략",
+  "meaning_en": "A plan to make a business bigger.",
+  "examples": [
+   {
+    "en": "Expansion abroad is part of our <b>growth strategy</b>.",
+    "ko": "해외 진출은 우리 성장 전략의 일부다."
+   }
+  ],
+  "note": "growth는 성장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "marketing strategy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "마케팅 전략",
+  "meaning_en": "A plan for promoting products.",
+  "examples": [
+   {
+    "en": "The <b>marketing strategy</b> targets teenagers.",
+    "ko": "그 마케팅 전략은 십대를 겨냥한다."
+   }
+  ],
+  "note": "marketing은 마케팅이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pricing strategy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "가격 전략",
+  "meaning_en": "A plan for setting prices.",
+  "examples": [
+   {
+    "en": "A low <b>pricing strategy</b> attracted customers.",
+    "ko": "저가 전략이 고객을 끌어들였다."
+   }
+  ],
+  "note": "pricing은 가격 책정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "risk management",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "위험 관리",
+  "meaning_en": "Identifying and reducing risks.",
+  "examples": [
+   {
+    "en": "Banks invest heavily in <b>risk management</b>.",
+    "ko": "은행들은 위험 관리에 많이 투자한다."
+   }
+  ],
+  "note": "risk는 위험이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crisis management",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "위기 관리",
+  "meaning_en": "Handling an emergency in an organization.",
+  "examples": [
+   {
+    "en": "The company hired a <b>crisis management</b> expert.",
+    "ko": "회사는 위기 관리 전문가를 고용했다."
+   }
+  ],
+  "note": "crisis는 위기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "change management",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "변화 관리",
+  "meaning_en": "Helping people adapt to organizational change.",
+  "examples": [
+   {
+    "en": "<b>Change management</b> is key during a merger.",
+    "ko": "합병 중에는 변화 관리가 핵심이다."
+   }
+  ],
+  "note": "경영 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "time management",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "시간 관리",
+  "meaning_en": "Using your time effectively.",
+  "examples": [
+   {
+    "en": "Good <b>time management</b> reduces stress.",
+    "ko": "시간 관리를 잘하면 스트레스가 줄어든다."
+   }
+  ],
+  "note": "manage는 관리하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "project management",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "프로젝트 관리",
+  "meaning_en": "Planning and running projects.",
+  "examples": [
+   {
+    "en": "She has a certificate in <b>project management</b>.",
+    "ko": "그녀는 프로젝트 관리 자격증이 있다."
+   }
+  ],
+  "note": "PM이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "economies of scope",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "범위의 경제",
+  "meaning_en": "Cost savings from producing many different products.",
+  "examples": [
+   {
+    "en": "The firm benefits from <b>economies of scope</b>.",
+    "ko": "그 회사는 범위의 경제 효과를 누린다."
+   }
+  ],
+  "note": "economies of scale은 규모의 경제예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "standard operating procedure",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "표준 운영 절차",
+  "meaning_en": "The official way to do a task.",
+  "examples": [
+   {
+    "en": "Follow the <b>standard operating procedure</b>.",
+    "ko": "표준 운영 절차를 따르세요."
+   }
+  ],
+  "note": "SOP로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quality assurance",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "품질 보증",
+  "meaning_en": "Making sure products meet standards.",
+  "examples": [
+   {
+    "en": "She works in <b>quality assurance</b>.",
+    "ko": "그녀는 품질 보증 부서에서 일한다."
+   }
+  ],
+  "note": "QA로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pilot program",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시범 사업",
+  "meaning_en": "A small test of a new plan.",
+  "examples": [
+   {
+    "en": "The city launched a <b>pilot program</b> for free buses.",
+    "ko": "시는 무료 버스 시범 사업을 시작했다."
+   }
+  ],
+  "note": "pilot은 시험적인이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "proof of concept",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "개념 증명",
+  "meaning_en": "A test showing an idea can work.",
+  "examples": [
+   {
+    "en": "We built a <b>proof of concept</b> in two weeks.",
+    "ko": "우리는 2주 만에 개념 증명을 만들었다."
+   }
+  ],
+  "note": "PoC로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "minimum viable product",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "최소 기능 제품",
+  "meaning_en": "The simplest version of a product that can be tested.",
+  "examples": [
+   {
+    "en": "Launch a <b>minimum viable product</b> first.",
+    "ko": "먼저 최소 기능 제품을 출시해."
+   }
+  ],
+  "note": "MVP로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "product roadmap",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "제품 로드맵",
+  "meaning_en": "A plan showing how a product will develop.",
+  "examples": [
+   {
+    "en": "The <b>product roadmap</b> includes new features.",
+    "ko": "제품 로드맵에 새 기능들이 포함돼 있다."
+   }
+  ],
+  "note": "roadmap은 계획표예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "launch date",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "출시일",
+  "meaning_en": "The day a product is released.",
+  "examples": [
+   {
+    "en": "The <b>launch date</b> has been pushed back.",
+    "ko": "출시일이 연기됐다."
+   }
+  ],
+  "note": "push back은 미루다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rollout plan",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "배포 계획",
+  "meaning_en": "A plan for introducing something in stages.",
+  "examples": [
+   {
+    "en": "The <b>rollout plan</b> starts in Seoul.",
+    "ko": "배포 계획은 서울에서 시작된다."
+   }
+  ],
+  "note": "roll out은 출시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "go-to-market strategy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "시장 진출 전략",
+  "meaning_en": "A plan for launching a product to customers.",
+  "examples": [
+   {
+    "en": "We need a clear <b>go-to-market strategy</b>.",
+    "ko": "명확한 시장 진출 전략이 필요하다."
+   }
+  ],
+  "note": "GTM으로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "decision maker",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "의사 결정권자",
+  "meaning_en": "A person who makes important decisions.",
+  "examples": [
+   {
+    "en": "I need to talk to the <b>decision maker</b>.",
+    "ko": "결정권자와 얘기해야 해요."
+   }
+  ],
+  "note": "decision-maker로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "corporate culture",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "기업 문화",
+  "meaning_en": "The values and behavior in a company.",
+  "examples": [
+   {
+    "en": "The <b>corporate culture</b> here is very formal.",
+    "ko": "여기 기업 문화는 아주 격식을 차린다."
+   }
+  ],
+  "note": "corporate는 기업의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "work culture",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직장 문화",
+  "meaning_en": "How people work and behave at a workplace.",
+  "examples": [
+   {
+    "en": "Korea's <b>work culture</b> is changing.",
+    "ko": "한국의 직장 문화가 변하고 있다."
+   }
+  ],
+  "note": "culture는 문화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "toxic workplace",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "유해한 직장 환경",
+  "meaning_en": "A job environment that harms employees.",
+  "examples": [
+   {
+    "en": "She quit because of a <b>toxic workplace</b>.",
+    "ko": "그녀는 유해한 직장 환경 때문에 그만뒀다."
+   }
+  ],
+  "note": "toxic은 유독한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "equal pay",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "동일 임금",
+  "meaning_en": "The same pay for the same work.",
+  "examples": [
+   {
+    "en": "Women are demanding <b>equal pay</b>.",
+    "ko": "여성들이 동일 임금을 요구하고 있다."
+   }
+  ],
+  "note": "equal은 동일한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diversity and inclusion",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "다양성과 포용",
+  "meaning_en": "Policies to include people of all backgrounds.",
+  "examples": [
+   {
+    "en": "The company has a <b>diversity and inclusion</b> team.",
+    "ko": "그 회사는 다양성·포용 전담팀이 있다."
+   }
+  ],
+  "note": "D&I로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "employee turnover",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이직률",
+  "meaning_en": "How often employees leave a company.",
+  "examples": [
+   {
+    "en": "High <b>employee turnover</b> is costly.",
+    "ko": "높은 이직률은 비용이 많이 든다."
+   }
+  ],
+  "note": "turnover는 이직, 매출이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "talent pool",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "인재풀",
+  "meaning_en": "The available group of skilled people.",
+  "examples": [
+   {
+    "en": "The city has a large <b>talent pool</b>.",
+    "ko": "그 도시엔 인재풀이 넓다."
+   }
+  ],
+  "note": "talent는 인재예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "job rotation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "순환 근무",
+  "meaning_en": "Moving employees between different jobs.",
+  "examples": [
+   {
+    "en": "<b>Job rotation</b> helps staff learn new skills.",
+    "ko": "순환 근무는 직원들이 새 기술을 배우는 데 도움이 된다."
+   }
+  ],
+  "note": "rotation은 순환이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "corporate ladder",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회사 내 승진 사다리",
+  "meaning_en": "The levels of positions in a company.",
+  "examples": [
+   {
+    "en": "He climbed the <b>corporate ladder</b> quickly.",
+    "ko": "그는 회사에서 빠르게 승진했다."
+   }
+  ],
+  "note": "climb the ladder는 승진하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "benefits package",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "복리후생 제도",
+  "meaning_en": "The extra benefits offered with a job.",
+  "examples": [
+   {
+    "en": "The job comes with a generous <b>benefits package</b>.",
+    "ko": "그 일자리는 복리후생이 넉넉하다."
+   }
+  ],
+  "note": "benefits는 혜택이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profit sharing",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이익 공유제",
+  "meaning_en": "Giving employees part of the profits.",
+  "examples": [
+   {
+    "en": "The company offers <b>profit sharing</b>.",
+    "ko": "그 회사는 이익 공유제를 운영한다."
+   }
+  ],
+  "note": "share는 나누다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flexible working hours",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "유연 근무 시간",
+  "meaning_en": "Work hours that employees can choose.",
+  "examples": [
+   {
+    "en": "Many firms now offer <b>flexible working hours</b>.",
+    "ko": "이제 많은 회사가 유연 근무제를 제공한다."
+   }
+  ],
+  "note": "flextime이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hybrid work",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "하이브리드 근무",
+  "meaning_en": "Working partly from home and partly in the office.",
+  "examples": [
+   {
+    "en": "Our team has moved to <b>hybrid work</b>.",
+    "ko": "우리 팀은 하이브리드 근무로 바뀌었다."
+   }
+  ],
+  "note": "hybrid는 혼합의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "return to office",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사무실 복귀",
+  "meaning_en": "Employees going back to working in the office.",
+  "examples": [
+   {
+    "en": "Many workers resist the <b>return to office</b>.",
+    "ko": "많은 직원이 사무실 복귀에 반대한다."
+   }
+  ],
+  "note": "RTO로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hot desking",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "자율 좌석제",
+  "meaning_en": "A system where workers don't have fixed desks.",
+  "examples": [
+   {
+    "en": "Our office switched to <b>hot desking</b>.",
+    "ko": "우리 사무실은 자율 좌석제로 바뀌었다."
+   }
+  ],
+  "note": "hot desk는 공용 책상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coworking space",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "공유 오피스",
+  "meaning_en": "A shared office used by different people.",
+  "examples": [
+   {
+    "en": "Freelancers often rent a <b>coworking space</b>.",
+    "ko": "프리랜서들은 공유 오피스를 자주 빌린다."
+   }
+  ],
+  "note": "co-working으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bounce rate",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "이탈률",
+  "meaning_en": "The share of visitors who leave a website quickly.",
+  "examples": [
+   {
+    "en": "Our website's <b>bounce rate</b> is too high.",
+    "ko": "우리 웹사이트의 이탈률이 너무 높다."
+   }
+  ],
+  "note": "bounce는 튀어 나가다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "content marketing",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "콘텐츠 마케팅",
+  "meaning_en": "Promoting a brand through useful content.",
+  "examples": [
+   {
+    "en": "Blogs are a key part of <b>content marketing</b>.",
+    "ko": "블로그는 콘텐츠 마케팅의 핵심이다."
+   }
+  ],
+  "note": "content는 콘텐츠예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "word-of-mouth marketing",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "입소문 마케팅",
+  "meaning_en": "Promotion through people telling others.",
+  "examples": [
+   {
+    "en": "<b>Word-of-mouth marketing</b> is the most trusted.",
+    "ko": "입소문 마케팅이 가장 신뢰받는다."
+   }
+  ],
+  "note": "word of mouth는 입소문이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "viral marketing",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "바이럴 마케팅",
+  "meaning_en": "Marketing that spreads quickly online.",
+  "examples": [
+   {
+    "en": "The video was part of a <b>viral marketing</b> campaign.",
+    "ko": "그 영상은 바이럴 마케팅 캠페인의 일부였다."
+   }
+  ],
+  "note": "viral은 빠르게 퍼지는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "industry leader",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "업계 선두 주자",
+  "meaning_en": "The top company in an industry.",
+  "examples": [
+   {
+    "en": "They're the <b>industry leader</b> in batteries.",
+    "ko": "그들은 배터리 업계의 선두 주자다."
+   }
+  ],
+  "note": "leader는 선두예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "thought leader",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사상적 리더, 업계 오피니언 리더",
+  "meaning_en": "An expert whose ideas influence others.",
+  "examples": [
+   {
+    "en": "She's a <b>thought leader</b> in AI ethics.",
+    "ko": "그녀는 AI 윤리 분야의 오피니언 리더다."
+   }
+  ],
+  "note": "비즈니스 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "industry standard",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "업계 표준",
+  "meaning_en": "The usual level or method in an industry.",
+  "examples": [
+   {
+    "en": "This software is the <b>industry standard</b>.",
+    "ko": "이 소프트웨어가 업계 표준이다."
+   }
+  ],
+  "note": "standard는 표준이에요."
+ }
+]

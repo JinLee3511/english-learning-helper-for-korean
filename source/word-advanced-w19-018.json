@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "examine the evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거를 검토하다",
+  "meaning_en": "To look at proof carefully.",
+  "examples": [
+   {
+    "en": "Experts <b>examined the evidence</b> for weeks.",
+    "ko": "전문가들이 몇 주 동안 증거를 검토했다."
+   }
+  ],
+  "note": "examine은 조사하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fabricate evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거를 날조하다",
+  "meaning_en": "To invent false proof.",
+  "examples": [
+   {
+    "en": "The officer was fired for <b>fabricating evidence</b>.",
+    "ko": "그 경찰관은 증거 날조로 해임됐다."
+   }
+  ],
+  "note": "fabricate는 지어내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "interpret data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 해석하다",
+  "meaning_en": "To explain what data means.",
+  "examples": [
+   {
+    "en": "It's hard to <b>interpret</b> this <b>data</b>.",
+    "ko": "이 데이터는 해석하기 어렵다."
+   }
+  ],
+  "note": "interpret은 해석하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "leak data",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "데이터를 유출하다",
+  "meaning_en": "To let private data become public.",
+  "examples": [
+   {
+    "en": "An employee <b>leaked</b> customer <b>data</b>.",
+    "ko": "한 직원이 고객 데이터를 유출했다."
+   }
+  ],
+  "note": "leak은 새다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "process data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 처리하다",
+  "meaning_en": "To handle and analyze data.",
+  "examples": [
+   {
+    "en": "The system <b>processes data</b> in real time.",
+    "ko": "그 시스템은 데이터를 실시간으로 처리한다."
+   }
+  ],
+  "note": "process는 처리하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "store data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 저장하다",
+  "meaning_en": "To keep data somewhere.",
+  "examples": [
+   {
+    "en": "We <b>store</b> all <b>data</b> in the cloud.",
+    "ko": "우리는 모든 데이터를 클라우드에 저장한다."
+   }
+  ],
+  "note": "store는 보관하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "back up data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 백업하다",
+  "meaning_en": "To make a copy of data for safety.",
+  "examples": [
+   {
+    "en": "<b>Back up</b> your <b>data</b> every week.",
+    "ko": "매주 데이터를 백업해."
+   }
+  ],
+  "note": "backup은 명사, back up은 동사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "encrypt data",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "데이터를 암호화하다",
+  "meaning_en": "To turn data into a secret code.",
+  "examples": [
+   {
+    "en": "The app <b>encrypts</b> all <b>data</b>.",
+    "ko": "그 앱은 모든 데이터를 암호화한다."
+   }
+  ],
+  "note": "encrypt는 암호화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "breach security",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보안을 뚫다",
+  "meaning_en": "To get past security protections.",
+  "examples": [
+   {
+    "en": "Hackers <b>breached security</b> at the bank.",
+    "ko": "해커들이 은행 보안을 뚫었다."
+   }
+  ],
+  "note": "breach는 위반, 침해예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tighten security",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보안을 강화하다",
+  "meaning_en": "To make security stricter.",
+  "examples": [
+   {
+    "en": "Airports <b>tightened security</b> after the threat.",
+    "ko": "위협 이후 공항들이 보안을 강화했다."
+   }
+  ],
+  "note": "tighten은 조이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "beef up security",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경비를 대폭 강화하다",
+  "meaning_en": "To make security much stronger.",
+  "examples": [
+   {
+    "en": "Police <b>beefed up security</b> for the summit.",
+    "ko": "경찰이 정상회담 경비를 대폭 강화했다."
+   }
+  ],
+  "note": "beef up은 구어적인 강화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heighten security",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경계를 높이다",
+  "meaning_en": "To increase the level of security.",
+  "examples": [
+   {
+    "en": "Officials <b>heightened security</b> at the border.",
+    "ko": "당국이 국경의 경계를 높였다."
+   }
+  ],
+  "note": "heighten은 고조시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "maintain order",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "질서를 유지하다",
+  "meaning_en": "To keep things calm and controlled.",
+  "examples": [
+   {
+    "en": "Police were sent to <b>maintain order</b>.",
+    "ko": "질서 유지를 위해 경찰이 투입됐다."
+   }
+  ],
+  "note": "maintain은 유지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "restore order",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "질서를 회복하다",
+  "meaning_en": "To bring back calm after chaos.",
+  "examples": [
+   {
+    "en": "Troops were deployed to <b>restore order</b>.",
+    "ko": "질서 회복을 위해 군대가 배치됐다."
+   }
+  ],
+  "note": "restore는 회복시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "keep the peace",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "평화를 유지하다",
+  "meaning_en": "To prevent fighting.",
+  "examples": [
+   {
+    "en": "UN forces are there to <b>keep the peace</b>.",
+    "ko": "유엔군이 평화 유지를 위해 주둔해 있다."
+   }
+  ],
+  "note": "가족 다툼을 말릴 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disturb the peace",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "치안을 어지럽히다",
+  "meaning_en": "To make noise or trouble in public.",
+  "examples": [
+   {
+    "en": "He was arrested for <b>disturbing the peace</b>.",
+    "ko": "그는 소란 행위로 체포됐다."
+   }
+  ],
+  "note": "법률 용어로도 쓰여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "broker peace",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "평화를 중재하다",
+  "meaning_en": "To help two sides agree to peace.",
+  "examples": [
+   {
+    "en": "Several nations tried to <b>broker peace</b>.",
+    "ko": "여러 나라가 평화를 중재하려 했다."
+   }
+  ],
+  "note": "broker는 중개하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carry weight",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "영향력이 있다",
+  "meaning_en": "To be important and influential.",
+  "examples": [
+   {
+    "en": "Her opinion <b>carries</b> a lot of <b>weight</b>.",
+    "ko": "그녀의 의견은 영향력이 크다."
+   }
+  ],
+  "note": "weight는 무게, 비중이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lend weight",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "힘을 실어 주다",
+  "meaning_en": "To make an idea more convincing.",
+  "examples": [
+   {
+    "en": "The new data <b>lends weight</b> to his theory.",
+    "ko": "새 데이터가 그의 이론에 힘을 실어 준다."
+   }
+  ],
+  "note": "lend weight to ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "add weight",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "설득력을 더하다",
+  "meaning_en": "To make an argument stronger.",
+  "examples": [
+   {
+    "en": "Her testimony <b>added weight</b> to the case.",
+    "ko": "그녀의 증언이 사건에 설득력을 더했다."
+   }
+  ],
+  "note": "lend weight와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "make amends",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "보상하다, 잘못을 바로잡다",
+  "meaning_en": "To do something to fix a wrong.",
+  "examples": [
+   {
+    "en": "He wanted to <b>make amends</b> for his mistake.",
+    "ko": "그는 자기 실수를 만회하고 싶었다."
+   }
+  ],
+  "note": "amends는 항상 복수형이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "make sacrifices",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "희생하다",
+  "meaning_en": "To give up things for a goal.",
+  "examples": [
+   {
+    "en": "Parents <b>make</b> many <b>sacrifices</b> for their kids.",
+    "ko": "부모는 자녀를 위해 많은 희생을 한다."
+   }
+  ],
+  "note": "sacrifice는 희생이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "make allowances",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "감안해 주다",
+  "meaning_en": "To be more tolerant because of a situation.",
+  "examples": [
+   {
+    "en": "We should <b>make allowances</b> for his age.",
+    "ko": "그의 나이를 감안해 줘야 해."
+   }
+  ],
+  "note": "make allowances for ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "make headlines",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "헤드라인을 장식하다",
+  "meaning_en": "To become big news.",
+  "examples": [
+   {
+    "en": "The scandal <b>made headlines</b> worldwide.",
+    "ko": "그 스캔들은 전 세계 헤드라인을 장식했다."
+   }
+  ],
+  "note": "headline은 기사 제목이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grab headlines",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "화제가 되다",
+  "meaning_en": "To attract a lot of media attention.",
+  "examples": [
+   {
+    "en": "The startup <b>grabbed headlines</b> with its IPO.",
+    "ko": "그 스타트업은 상장으로 화제가 됐다."
+   }
+  ],
+  "note": "grab은 붙잡다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hit the headlines",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "언론에 대서특필되다",
+  "meaning_en": "To suddenly become news.",
+  "examples": [
+   {
+    "en": "The town <b>hit the headlines</b> after the flood.",
+    "ko": "그 마을은 홍수 이후 언론에 대서특필됐다."
+   }
+  ],
+  "note": "영국에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dominate headlines",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "뉴스를 도배하다",
+  "meaning_en": "To be the main news for a long time.",
+  "examples": [
+   {
+    "en": "The election <b>dominated</b> the <b>headlines</b>.",
+    "ko": "선거가 뉴스를 도배했다."
+   }
+  ],
+  "note": "dominate는 지배하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "steal the spotlight",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주목을 독차지하다",
+  "meaning_en": "To get all the attention.",
+  "examples": [
+   {
+    "en": "The puppy <b>stole the spotlight</b> at the wedding.",
+    "ko": "그 강아지가 결혼식에서 주목을 독차지했다."
+   }
+  ],
+  "note": "spotlight는 조명이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "step into the limelight",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "세간의 주목을 받기 시작하다",
+  "meaning_en": "To start getting public attention.",
+  "examples": [
+   {
+    "en": "She <b>stepped into the limelight</b> at 19.",
+    "ko": "그녀는 열아홉 살에 세간의 주목을 받기 시작했다."
+   }
+  ],
+  "note": "limelight는 각광이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shun the limelight",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "대중의 관심을 피하다",
+  "meaning_en": "To avoid public attention.",
+  "examples": [
+   {
+    "en": "The author <b>shuns the limelight</b>.",
+    "ko": "그 작가는 대중의 관심을 피한다."
+   }
+  ],
+  "note": "shun은 피하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "settle a score",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "원한을 갚다",
+  "meaning_en": "To get revenge for a past wrong.",
+  "examples": [
+   {
+    "en": "He came back to <b>settle a score</b>.",
+    "ko": "그는 원한을 갚으러 돌아왔다."
+   }
+  ],
+  "note": "settle old scores처럼도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "even the score",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "동점을 만들다, 되갚다",
+  "meaning_en": "To make things equal again.",
+  "examples": [
+   {
+    "en": "They scored late to <b>even the score</b>.",
+    "ko": "그들은 막판에 득점해 동점을 만들었다."
+   }
+  ],
+  "note": "복수의 의미로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "go on record",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공식적으로 밝히다",
+  "meaning_en": "To state something publicly and officially.",
+  "examples": [
+   {
+    "en": "The mayor <b>went on record</b> opposing the plan.",
+    "ko": "시장은 그 계획에 반대한다고 공식적으로 밝혔다."
+   }
+  ],
+  "note": "on the record는 공개 발언이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "leak the news",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소식을 흘리다",
+  "meaning_en": "To secretly tell the media something.",
+  "examples": [
+   {
+    "en": "Someone <b>leaked the news</b> before the announcement.",
+    "ko": "누군가 발표 전에 소식을 흘렸다."
+   }
+  ],
+  "note": "leak은 누설하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spread rumors",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "소문을 퍼뜨리다",
+  "meaning_en": "To tell others unconfirmed stories.",
+  "examples": [
+   {
+    "en": "Stop <b>spreading rumors</b> about her.",
+    "ko": "그녀에 대한 소문 퍼뜨리지 마."
+   }
+  ],
+  "note": "영국은 rumours예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deny rumors",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소문을 부인하다",
+  "meaning_en": "To say a rumor is false.",
+  "examples": [
+   {
+    "en": "The singer <b>denied</b> the dating <b>rumors</b>.",
+    "ko": "그 가수는 열애설을 부인했다."
+   }
+  ],
+  "note": "deny는 부인하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fuel rumors",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소문을 부채질하다",
+  "meaning_en": "To make people believe a rumor more.",
+  "examples": [
+   {
+    "en": "His absence <b>fueled rumors</b> of illness.",
+    "ko": "그의 부재가 건강 이상설을 부채질했다."
+   }
+  ],
+  "note": "fuel은 연료를 대다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quash rumors",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소문을 잠재우다",
+  "meaning_en": "To stop a rumor firmly.",
+  "examples": [
+   {
+    "en": "The CEO moved quickly to <b>quash rumors</b>.",
+    "ko": "CEO는 소문을 잠재우려고 재빨리 움직였다."
+   }
+  ],
+  "note": "quash는 진압하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "start a rumor",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "소문을 내다",
+  "meaning_en": "To begin telling an untrue story.",
+  "examples": [
+   {
+    "en": "Who <b>started</b> this <b>rumor</b>?",
+    "ko": "누가 이 소문을 낸 거야?"
+   }
+  ],
+  "note": "start는 시작하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "confirm reports",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보도를 확인해 주다",
+  "meaning_en": "To say news reports are true.",
+  "examples": [
+   {
+    "en": "The ministry <b>confirmed reports</b> of the deal.",
+    "ko": "정부 부처가 협상 보도를 확인해 주었다."
+   }
+  ],
+  "note": "confirm은 확인하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deny reports",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보도를 부인하다",
+  "meaning_en": "To say news reports are false.",
+  "examples": [
+   {
+    "en": "The company <b>denied reports</b> of layoffs.",
+    "ko": "회사는 감원 보도를 부인했다."
+   }
+  ],
+  "note": "deny reports that ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade union",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "노동조합",
+  "meaning_en": "An organization of workers protecting their rights.",
+  "examples": [
+   {
+    "en": "He joined the <b>trade union</b> last year.",
+    "ko": "그는 작년에 노동조합에 가입했다."
+   }
+  ],
+  "note": "미국은 labor union이라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strategic partnership",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "전략적 제휴",
+  "meaning_en": "A long-term business cooperation.",
+  "examples": [
+   {
+    "en": "The two firms formed a <b>strategic partnership</b>.",
+    "ko": "두 회사가 전략적 제휴를 맺었다."
+   }
+  ],
+  "note": "strategic은 전략적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hostile bid",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "적대적 인수 제안",
+  "meaning_en": "An offer to buy a company against its wishes.",
+  "examples": [
+   {
+    "en": "The board rejected the <b>hostile bid</b>.",
+    "ko": "이사회는 적대적 인수 제안을 거부했다."
+   }
+  ],
+  "note": "hostile takeover라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "takeover bid",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인수 제안",
+  "meaning_en": "An offer to buy control of a company.",
+  "examples": [
+   {
+    "en": "They launched a <b>takeover bid</b> for the rival.",
+    "ko": "그들은 경쟁사 인수 제안에 나섰다."
+   }
+  ],
+  "note": "takeover는 인수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cost cutting",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "비용 절감",
+  "meaning_en": "Reducing the money a company spends.",
+  "examples": [
+   {
+    "en": "<b>Cost cutting</b> led to fewer staff.",
+    "ko": "비용 절감으로 인원이 줄었다."
+   }
+  ],
+  "note": "형용사로는 cost-cutting처럼 하이픈을 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "downsizing",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "감원, 구조 조정",
+  "meaning_en": "Reducing the number of employees.",
+  "examples": [
+   {
+    "en": "The <b>downsizing</b> affected 200 workers.",
+    "ko": "감원으로 직원 200명이 영향을 받았다."
+   }
+  ],
+  "note": "downsize는 규모를 줄이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "worst-case scenario",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "최악의 시나리오",
+  "meaning_en": "The worst possible outcome.",
+  "examples": [
+   {
+    "en": "In the <b>worst-case scenario</b>, we lose the client.",
+    "ko": "최악의 경우 고객을 잃게 돼."
+   }
+  ],
+  "note": "best-case는 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "best-case scenario",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "최상의 시나리오",
+  "meaning_en": "The best possible outcome.",
+  "examples": [
+   {
+    "en": "The <b>best-case scenario</b> is a launch in May.",
+    "ko": "최상의 시나리오는 5월 출시다."
+   }
+  ],
+  "note": "worst-case의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "topic sentence",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "주제문",
+  "meaning_en": "The sentence that states a paragraph's main idea.",
+  "examples": [
+   {
+    "en": "Start each paragraph with a clear <b>topic sentence</b>.",
+    "ko": "각 문단을 명확한 주제문으로 시작해."
+   }
+  ],
+  "note": "영어 작문 수업 필수 용어예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "advance an argument",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "주장을 펴다",
+  "meaning_en": "To put forward an argument.",
+  "examples": [
+   {
+    "en": "The author <b>advances an argument</b> for free education.",
+    "ko": "저자는 무상 교육을 옹호하는 주장을 편다."
+   }
+  ],
+  "note": "advance는 제시하다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "present an argument",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "논거를 제시하다",
+  "meaning_en": "To explain your reasons.",
+  "examples": [
+   {
+    "en": "She <b>presented</b> a strong <b>argument</b>.",
+    "ko": "그녀는 강력한 논거를 제시했다."
+   }
+  ],
+  "note": "present는 제시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "refute an argument",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "주장을 반박하다",
+  "meaning_en": "To prove an argument wrong.",
+  "examples": [
+   {
+    "en": "He easily <b>refuted</b> their <b>argument</b>.",
+    "ko": "그는 그들의 주장을 쉽게 반박했다."
+   }
+  ],
+  "note": "refute는 논박하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "counter an argument",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "주장에 맞서다",
+  "meaning_en": "To argue against a point.",
+  "examples": [
+   {
+    "en": "How would you <b>counter</b> that <b>argument</b>?",
+    "ko": "그 주장에 어떻게 맞서겠어?"
+   }
+  ],
+  "note": "counter는 반박하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "support a claim",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "주장을 뒷받침하다",
+  "meaning_en": "To give evidence for a claim.",
+  "examples": [
+   {
+    "en": "No data <b>supports</b> that <b>claim</b>.",
+    "ko": "그 주장을 뒷받침하는 데이터는 없다."
+   }
+  ],
+  "note": "claim은 주장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "back up a claim",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주장을 입증하다",
+  "meaning_en": "To provide proof for what you say.",
+  "examples": [
+   {
+    "en": "Can you <b>back up</b> that <b>claim</b>?",
+    "ko": "그 주장을 입증할 수 있어?"
+   }
+  ],
+  "note": "back up은 뒷받침하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dismiss a claim",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "주장을 일축하다",
+  "meaning_en": "To reject a claim as not worth considering.",
+  "examples": [
+   {
+    "en": "The company <b>dismissed the claim</b> as false.",
+    "ko": "회사는 그 주장을 사실무근이라며 일축했다."
+   }
+  ],
+  "note": "dismiss는 묵살하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "make a claim",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주장하다",
+  "meaning_en": "To say something is true.",
+  "examples": [
+   {
+    "en": "He <b>made a claim</b> that he was innocent.",
+    "ko": "그는 무죄라고 주장했다."
+   }
+  ],
+  "note": "claim은 주장하다라는 동사도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lay claim",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소유권을 주장하다",
+  "meaning_en": "To say something belongs to you.",
+  "examples": [
+   {
+    "en": "Several countries <b>lay claim</b> to the islands.",
+    "ko": "여러 나라가 그 섬들의 영유권을 주장한다."
+   }
+  ],
+  "note": "lay claim to ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raise an objection",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "이의를 제기하다",
+  "meaning_en": "To say you disagree.",
+  "examples": [
+   {
+    "en": "Nobody <b>raised an objection</b>.",
+    "ko": "아무도 이의를 제기하지 않았다."
+   }
+  ],
+  "note": "objection은 이의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "voice an objection",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "반대 의견을 표명하다",
+  "meaning_en": "To express disagreement publicly.",
+  "examples": [
+   {
+    "en": "Residents <b>voiced</b> their <b>objections</b> at the meeting.",
+    "ko": "주민들이 회의에서 반대 의견을 표명했다."
+   }
+  ],
+  "note": "voice는 표명하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overrule an objection",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "이의를 기각하다",
+  "meaning_en": "To reject an objection officially.",
+  "examples": [
+   {
+    "en": "The judge <b>overruled the objection</b>.",
+    "ko": "판사가 이의를 기각했다."
+   }
+  ],
+  "note": "법정 드라마 단골 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raise a point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문제를 제기하다",
+  "meaning_en": "To mention something for discussion.",
+  "examples": [
+   {
+    "en": "You <b>raise</b> an interesting <b>point</b>.",
+    "ko": "흥미로운 점을 지적하시네요."
+   }
+  ],
+  "note": "raise는 제기하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "concede a point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일리를 인정하다",
+  "meaning_en": "To admit someone is right about something.",
+  "examples": [
+   {
+    "en": "I'll <b>concede</b> that <b>point</b>.",
+    "ko": "그 점은 인정할게."
+   }
+  ],
+  "note": "concede는 인정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prove a point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자기 말이 옳음을 증명하다",
+  "meaning_en": "To show that you are right.",
+  "examples": [
+   {
+    "en": "He ran the marathon just to <b>prove a point</b>.",
+    "ko": "그는 자기 말이 맞다는 걸 보여 주려고 마라톤을 뛰었다."
+   }
+  ],
+  "note": "prove는 증명하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "labor the point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "같은 말을 장황하게 반복하다",
+  "meaning_en": "To keep repeating something too much.",
+  "examples": [
+   {
+    "en": "I don't want to <b>labor the point</b>, but it's important.",
+    "ko": "같은 말 또 하기 싫지만 중요한 거야."
+   }
+  ],
+  "note": "영국은 labour로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "highlight an issue",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "문제를 부각하다",
+  "meaning_en": "To draw attention to a problem.",
+  "examples": [
+   {
+    "en": "The report <b>highlights the issue</b> of child poverty.",
+    "ko": "그 보고서는 아동 빈곤 문제를 부각한다."
+   }
+  ],
+  "note": "highlight는 강조하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flag an issue",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "문제를 짚다",
+  "meaning_en": "To point out a problem.",
+  "examples": [
+   {
+    "en": "She <b>flagged an issue</b> with the budget.",
+    "ko": "그녀가 예산의 문제점을 짚었다."
+   }
+  ],
+  "note": "flag는 표시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sidestep an issue",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "문제를 회피하다",
+  "meaning_en": "To avoid dealing with a problem.",
+  "examples": [
+   {
+    "en": "The minister <b>sidestepped the issue</b>.",
+    "ko": "장관은 그 문제를 회피했다."
+   }
+  ],
+  "note": "sidestep은 옆으로 비켜서다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cloud the issue",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문제를 흐리다",
+  "meaning_en": "To make a problem harder to understand.",
+  "examples": [
+   {
+    "en": "Emotions <b>cloud the issue</b>.",
+    "ko": "감정이 문제를 흐린다."
+   }
+  ],
+  "note": "cloud는 흐리게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "confuse the issue",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문제를 혼란스럽게 하다",
+  "meaning_en": "To make an issue more complicated.",
+  "examples": [
+   {
+    "en": "Don't <b>confuse the issue</b> with details.",
+    "ko": "세부 사항으로 문제를 혼란스럽게 하지 마."
+   }
+  ],
+  "note": "confuse는 혼란시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shed light",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "해명하다, 밝히다",
+  "meaning_en": "To help explain something.",
+  "examples": [
+   {
+    "en": "The study <b>sheds light</b> on sleep problems.",
+    "ko": "그 연구는 수면 문제를 밝혀 준다."
+   }
+  ],
+  "note": "shed light on ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cast light",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "조명하다, 실마리를 주다",
+  "meaning_en": "To help explain something.",
+  "examples": [
+   {
+    "en": "New documents <b>cast light</b> on the case.",
+    "ko": "새 문서들이 사건의 실마리를 준다."
+   }
+  ],
+  "note": "shed light와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gain insight",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "통찰을 얻다",
+  "meaning_en": "To understand something more deeply.",
+  "examples": [
+   {
+    "en": "We <b>gained insight</b> into customer needs.",
+    "ko": "우리는 고객의 요구에 대한 통찰을 얻었다."
+   }
+  ],
+  "note": "insight는 통찰이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "provide insight",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "통찰을 제공하다",
+  "meaning_en": "To help someone understand deeply.",
+  "examples": [
+   {
+    "en": "The book <b>provides insight</b> into Korean history.",
+    "ko": "그 책은 한국사에 대한 통찰을 제공한다."
+   }
+  ],
+  "note": "insight into ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "broaden horizons",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "시야를 넓히다",
+  "meaning_en": "To experience new things and learn more.",
+  "examples": [
+   {
+    "en": "Travel <b>broadens</b> your <b>horizons</b>.",
+    "ko": "여행은 시야를 넓혀 준다."
+   }
+  ],
+  "note": "horizon은 지평선이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "expand knowledge",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "지식을 넓히다",
+  "meaning_en": "To learn more.",
+  "examples": [
+   {
+    "en": "Reading helps <b>expand</b> your <b>knowledge</b>.",
+    "ko": "독서는 지식을 넓히는 데 도움이 된다."
+   }
+  ],
+  "note": "expand는 확장하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "acquire knowledge",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "지식을 습득하다",
+  "meaning_en": "To gain knowledge.",
+  "examples": [
+   {
+    "en": "Children <b>acquire knowledge</b> through play.",
+    "ko": "아이들은 놀이를 통해 지식을 습득한다."
+   }
+  ],
+  "note": "acquire는 습득하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impart knowledge",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "지식을 전하다",
+  "meaning_en": "To share knowledge with others.",
+  "examples": [
+   {
+    "en": "Good teachers <b>impart knowledge</b> with passion.",
+    "ko": "좋은 교사는 열정을 담아 지식을 전한다."
+   }
+  ],
+  "note": "impart는 전하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "share expertise",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전문 지식을 공유하다",
+  "meaning_en": "To give others your specialist knowledge.",
+  "examples": [
+   {
+    "en": "Experts <b>shared</b> their <b>expertise</b> at the forum.",
+    "ko": "전문가들이 포럼에서 전문 지식을 공유했다."
+   }
+  ],
+  "note": "expertise는 전문 지식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "build expertise",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전문성을 쌓다",
+  "meaning_en": "To gradually become an expert.",
+  "examples": [
+   {
+    "en": "It takes years to <b>build expertise</b>.",
+    "ko": "전문성을 쌓는 데는 수년이 걸린다."
+   }
+  ],
+  "note": "build는 쌓다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "develop expertise",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전문성을 기르다",
+  "meaning_en": "To become skilled in a specific area.",
+  "examples": [
+   {
+    "en": "She <b>developed expertise</b> in data analysis.",
+    "ko": "그녀는 데이터 분석 전문성을 길렀다."
+   }
+  ],
+  "note": "develop은 개발하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "replicate a study",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구를 재현하다",
+  "meaning_en": "To repeat a study to check results.",
+  "examples": [
+   {
+    "en": "Other scientists couldn't <b>replicate the study</b>.",
+    "ko": "다른 과학자들은 그 연구를 재현하지 못했다."
+   }
+  ],
+  "note": "replicate는 복제하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "design a study",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구를 설계하다",
+  "meaning_en": "To plan how research will be done.",
+  "examples": [
+   {
+    "en": "We <b>designed a study</b> with 500 participants.",
+    "ko": "참가자 500명 규모의 연구를 설계했다."
+   }
+  ],
+  "note": "design은 설계하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fund a study",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구에 자금을 대다",
+  "meaning_en": "To pay for research.",
+  "examples": [
+   {
+    "en": "The government <b>funded the study</b>.",
+    "ko": "정부가 그 연구에 자금을 댔다."
+   }
+  ],
+  "note": "fund는 자금을 대다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "compile a report",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "보고서를 작성하다",
+  "meaning_en": "To collect information into a report.",
+  "examples": [
+   {
+    "en": "The team <b>compiled a report</b> on the incident.",
+    "ko": "팀이 그 사건에 대한 보고서를 작성했다."
+   }
+  ],
+  "note": "compile은 편찬하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "draft a report",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "보고서 초안을 쓰다",
+  "meaning_en": "To write a first version of a report.",
+  "examples": [
+   {
+    "en": "Can you <b>draft a report</b> by Monday?",
+    "ko": "월요일까지 보고서 초안 쓸 수 있어?"
+   }
+  ],
+  "note": "draft는 초안이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "release a report",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보고서를 발표하다",
+  "meaning_en": "To make a report public.",
+  "examples": [
+   {
+    "en": "The agency <b>released a report</b> on air quality.",
+    "ko": "그 기관이 대기 질 보고서를 발표했다."
+   }
+  ],
+  "note": "release는 공개하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cite a source",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "출처를 인용하다",
+  "meaning_en": "To mention where information came from.",
+  "examples": [
+   {
+    "en": "Always <b>cite</b> your <b>sources</b>.",
+    "ko": "항상 출처를 밝혀."
+   }
+  ],
+  "note": "cite는 인용하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "verify a source",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "출처를 검증하다",
+  "meaning_en": "To check that a source is reliable.",
+  "examples": [
+   {
+    "en": "Journalists must <b>verify</b> their <b>sources</b>.",
+    "ko": "기자는 출처를 검증해야 한다."
+   }
+  ],
+  "note": "verify는 검증하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "check the facts",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사실 관계를 확인하다",
+  "meaning_en": "To make sure information is correct.",
+  "examples": [
+   {
+    "en": "<b>Check the facts</b> before you share.",
+    "ko": "공유하기 전에 사실 관계를 확인해."
+   }
+  ],
+  "note": "fact-check은 팩트 체크예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "establish the facts",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사실을 규명하다",
+  "meaning_en": "To find out exactly what happened.",
+  "examples": [
+   {
+    "en": "The inquiry aims to <b>establish the facts</b>.",
+    "ko": "조사는 사실을 규명하는 것을 목표로 한다."
+   }
+  ],
+  "note": "establish는 확립하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "distort the facts",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사실을 왜곡하다",
+  "meaning_en": "To change facts to mislead.",
+  "examples": [
+   {
+    "en": "The article <b>distorted the facts</b>.",
+    "ko": "그 기사는 사실을 왜곡했다."
+   }
+  ],
+  "note": "distort는 왜곡하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "twist the facts",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사실을 비틀다",
+  "meaning_en": "To present facts in a misleading way.",
+  "examples": [
+   {
+    "en": "Don't <b>twist the facts</b> to suit yourself.",
+    "ko": "네 입맛대로 사실을 비틀지 마."
+   }
+  ],
+  "note": "twist는 비틀다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gather evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거를 수집하다",
+  "meaning_en": "To collect proof.",
+  "examples": [
+   {
+    "en": "Police are <b>gathering evidence</b>.",
+    "ko": "경찰이 증거를 수집하고 있다."
+   }
+  ],
+  "note": "gather는 모으다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "present evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거를 제출하다",
+  "meaning_en": "To show proof in court or discussion.",
+  "examples": [
+   {
+    "en": "The lawyer <b>presented</b> new <b>evidence</b>.",
+    "ko": "변호사가 새 증거를 제출했다."
+   }
+  ],
+  "note": "present는 제시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tamper with evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거를 조작하다",
+  "meaning_en": "To illegally change evidence.",
+  "examples": [
+   {
+    "en": "He was charged with <b>tampering with evidence</b>.",
+    "ko": "그는 증거 조작 혐의로 기소됐다."
+   }
+  ],
+  "note": "tamper는 손대다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plant evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거를 심다",
+  "meaning_en": "To put false evidence somewhere.",
+  "examples": [
+   {
+    "en": "He claimed the police <b>planted evidence</b>.",
+    "ko": "그는 경찰이 증거를 조작해 놓았다고 주장했다."
+   }
+  ],
+  "note": "plant는 몰래 두다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "destroy evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거를 인멸하다",
+  "meaning_en": "To get rid of proof.",
+  "examples": [
+   {
+    "en": "They tried to <b>destroy</b> the <b>evidence</b>.",
+    "ko": "그들은 증거를 인멸하려 했다."
+   }
+  ],
+  "note": "destroy는 파괴하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weigh the evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거를 신중히 따지다",
+  "meaning_en": "To consider evidence carefully.",
+  "examples": [
+   {
+    "en": "The jury must <b>weigh the evidence</b>.",
+    "ko": "배심원단은 증거를 신중히 따져야 한다."
+   }
+  ],
+  "note": "weigh는 저울질하다예요."
+ }
+]

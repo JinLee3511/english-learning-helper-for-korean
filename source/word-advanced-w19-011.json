@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "legal advice",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법률 자문",
+  "meaning_en": "Advice from a lawyer.",
+  "examples": [
+   {
+    "en": "You should get <b>legal advice</b> before signing.",
+    "ko": "서명하기 전에 법률 자문을 받아야 해."
+   }
+  ],
+  "note": "lawyer는 변호사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "legal battle",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법정 공방",
+  "meaning_en": "A long fight in court.",
+  "examples": [
+   {
+    "en": "The two companies are in a <b>legal battle</b>.",
+    "ko": "두 회사가 법정 공방을 벌이고 있다."
+   }
+  ],
+  "note": "battle은 싸움이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "court case",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소송 사건",
+  "meaning_en": "A legal case decided in court.",
+  "examples": [
+   {
+    "en": "The <b>court case</b> lasted three years.",
+    "ko": "그 소송은 3년간 이어졌다."
+   }
+  ],
+  "note": "case는 사건이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "court hearing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법원 심리",
+  "meaning_en": "A meeting in court to examine a case.",
+  "examples": [
+   {
+    "en": "The <b>court hearing</b> is set for May.",
+    "ko": "법원 심리는 5월로 잡혀 있다."
+   }
+  ],
+  "note": "hearing은 심리, 청문회예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "arrest warrant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "체포 영장",
+  "meaning_en": "An official order allowing police to arrest someone.",
+  "examples": [
+   {
+    "en": "A judge issued an <b>arrest warrant</b>.",
+    "ko": "판사가 체포 영장을 발부했다."
+   }
+  ],
+  "note": "warrant는 영장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "criminal charges",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "형사 고발",
+  "meaning_en": "Formal accusations of a crime.",
+  "examples": [
+   {
+    "en": "He faces <b>criminal charges</b>.",
+    "ko": "그는 형사 고발을 당했다."
+   }
+  ],
+  "note": "charge는 혐의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "criminal trial",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "형사 재판",
+  "meaning_en": "A court case about a crime.",
+  "examples": [
+   {
+    "en": "The <b>criminal trial</b> begins next week.",
+    "ko": "형사 재판이 다음 주에 시작된다."
+   }
+  ],
+  "note": "civil trial은 민사 재판이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "witness stand",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "증인석",
+  "meaning_en": "The place in court where a witness speaks.",
+  "examples": [
+   {
+    "en": "She took the <b>witness stand</b> on Monday.",
+    "ko": "그녀는 월요일에 증인석에 섰다."
+   }
+  ],
+  "note": "영국은 witness box라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "guilty verdict",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "유죄 평결",
+  "meaning_en": "A decision that someone is guilty.",
+  "examples": [
+   {
+    "en": "The jury returned a <b>guilty verdict</b>.",
+    "ko": "배심원단이 유죄 평결을 내렸다."
+   }
+  ],
+  "note": "verdict는 평결이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prison sentence",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "징역형",
+  "meaning_en": "Time in prison as a punishment.",
+  "examples": [
+   {
+    "en": "He received a five-year <b>prison sentence</b>.",
+    "ko": "그는 징역 5년형을 받았다."
+   }
+  ],
+  "note": "sentence는 형벌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "parole board",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가석방 심사 위원회",
+  "meaning_en": "A group that decides whether prisoners can leave early.",
+  "examples": [
+   {
+    "en": "The <b>parole board</b> rejected his request.",
+    "ko": "가석방 심사 위원회가 그의 요청을 기각했다."
+   }
+  ],
+  "note": "parole은 가석방이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "legal guardian",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "법정 후견인",
+  "meaning_en": "A person legally responsible for a child.",
+  "examples": [
+   {
+    "en": "Her aunt became her <b>legal guardian</b>.",
+    "ko": "이모가 그녀의 법정 후견인이 됐다."
+   }
+  ],
+  "note": "guardian은 보호자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "child custody",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "자녀 양육권",
+  "meaning_en": "The legal right to care for a child.",
+  "examples": [
+   {
+    "en": "They're fighting over <b>child custody</b>.",
+    "ko": "그들은 양육권을 두고 다투고 있다."
+   }
+  ],
+  "note": "custody는 양육권, 구류예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deep learning",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "딥러닝",
+  "meaning_en": "A type of AI that learns from large amounts of data.",
+  "examples": [
+   {
+    "en": "<b>Deep learning</b> powers voice assistants.",
+    "ko": "딥러닝이 음성 비서를 구동한다."
+   }
+  ],
+  "note": "machine learning의 한 분야예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "natural language processing",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "자연어 처리",
+  "meaning_en": "Technology that lets computers understand human language.",
+  "examples": [
+   {
+    "en": "Chatbots rely on <b>natural language processing</b>.",
+    "ko": "챗봇은 자연어 처리 기술에 의존한다."
+   }
+  ],
+  "note": "NLP로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "computer vision",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "컴퓨터 비전",
+  "meaning_en": "Technology that lets computers understand images.",
+  "examples": [
+   {
+    "en": "Self-driving cars use <b>computer vision</b>.",
+    "ko": "자율 주행차는 컴퓨터 비전을 사용한다."
+   }
+  ],
+  "note": "vision은 시각이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "data protection",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "개인 정보 보호",
+  "meaning_en": "Keeping personal data safe and private.",
+  "examples": [
+   {
+    "en": "The new law strengthens <b>data protection</b>.",
+    "ko": "새 법은 개인 정보 보호를 강화한다."
+   }
+  ],
+  "note": "data privacy와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cyber security",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "사이버 보안",
+  "meaning_en": "Protection of computer systems from attack.",
+  "examples": [
+   {
+    "en": "Banks invest heavily in <b>cyber security</b>.",
+    "ko": "은행들은 사이버 보안에 많이 투자한다."
+   }
+  ],
+  "note": "cybersecurity로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "phishing scam",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "피싱 사기",
+  "meaning_en": "A trick to steal information through fake messages.",
+  "examples": [
+   {
+    "en": "Don't click that link; it's a <b>phishing scam</b>.",
+    "ko": "그 링크 누르지 마, 피싱 사기야."
+   }
+  ],
+  "note": "scam은 사기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "software bug",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "소프트웨어 오류",
+  "meaning_en": "A mistake in a computer program.",
+  "examples": [
+   {
+    "en": "A <b>software bug</b> caused the crash.",
+    "ko": "소프트웨어 오류로 시스템이 멈췄다."
+   }
+  ],
+  "note": "bug는 벌레, 결함이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "digital literacy",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "디지털 리터러시",
+  "meaning_en": "The ability to use digital tools well.",
+  "examples": [
+   {
+    "en": "Schools are teaching <b>digital literacy</b>.",
+    "ko": "학교들이 디지털 활용 능력을 가르치고 있다."
+   }
+  ],
+  "note": "literacy는 읽고 쓰는 능력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social media addiction",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "소셜 미디어 중독",
+  "meaning_en": "Using social media too much to stop.",
+  "examples": [
+   {
+    "en": "<b>Social media addiction</b> affects sleep.",
+    "ko": "소셜 미디어 중독은 수면에 영향을 준다."
+   }
+  ],
+  "note": "addiction은 중독이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deepfake video",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "딥페이크 영상",
+  "meaning_en": "A fake video made with AI to look real.",
+  "examples": [
+   {
+    "en": "The <b>deepfake video</b> fooled millions.",
+    "ko": "그 딥페이크 영상은 수백만 명을 속였다."
+   }
+  ],
+  "note": "deep learning + fake예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "terms of service",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "이용 약관",
+  "meaning_en": "The rules you agree to when using a service.",
+  "examples": [
+   {
+    "en": "Nobody reads the <b>terms of service</b>.",
+    "ko": "아무도 이용 약관을 안 읽는다."
+   }
+  ],
+  "note": "ToS로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "big tech",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "빅테크",
+  "meaning_en": "The largest technology companies.",
+  "examples": [
+   {
+    "en": "Lawmakers want to regulate <b>big tech</b>.",
+    "ko": "의원들은 빅테크를 규제하고 싶어 한다."
+   }
+  ],
+  "note": "Big Tech로 대문자로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sharing economy",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공유 경제",
+  "meaning_en": "A system where people share goods and services.",
+  "examples": [
+   {
+    "en": "Car-sharing is part of the <b>sharing economy</b>.",
+    "ko": "차량 공유는 공유 경제의 일부다."
+   }
+  ],
+  "note": "share는 공유하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "digital nomad",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "디지털 노마드",
+  "meaning_en": "Someone who works online while traveling.",
+  "examples": [
+   {
+    "en": "She lives as a <b>digital nomad</b> in Bali.",
+    "ko": "그녀는 발리에서 디지털 노마드로 산다."
+   }
+  ],
+  "note": "nomad는 유목민이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "self-driving car",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "자율 주행차",
+  "meaning_en": "A car that drives itself.",
+  "examples": [
+   {
+    "en": "<b>Self-driving cars</b> are being tested in Seoul.",
+    "ko": "서울에서 자율 주행차가 시험 운행 중이다."
+   }
+  ],
+  "note": "autonomous vehicle도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "solar power",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "태양광 발전",
+  "meaning_en": "Electricity made from sunlight.",
+  "examples": [
+   {
+    "en": "The village runs on <b>solar power</b>.",
+    "ko": "그 마을은 태양광 발전으로 전기를 쓴다."
+   }
+  ],
+  "note": "solar는 태양의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nuclear plant",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "원자력 발전소",
+  "meaning_en": "A facility that makes electricity from nuclear energy.",
+  "examples": [
+   {
+    "en": "The <b>nuclear plant</b> was shut down.",
+    "ko": "원자력 발전소가 가동을 멈췄다."
+   }
+  ],
+  "note": "nuclear power plant라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emissions target",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "배출 감축 목표",
+  "meaning_en": "A goal for reducing pollution.",
+  "examples": [
+   {
+    "en": "The country missed its <b>emissions target</b>.",
+    "ko": "그 나라는 배출 감축 목표를 달성하지 못했다."
+   }
+  ],
+  "note": "target은 목표예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "climate crisis",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기후 위기",
+  "meaning_en": "The serious problem of climate change.",
+  "examples": [
+   {
+    "en": "Young people are protesting the <b>climate crisis</b>.",
+    "ko": "청년들이 기후 위기에 항의하고 있다."
+   }
+  ],
+  "note": "climate change보다 긴급함을 강조해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "climate activist",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기후 운동가",
+  "meaning_en": "A person who campaigns about climate change.",
+  "examples": [
+   {
+    "en": "The <b>climate activist</b> spoke at the UN.",
+    "ko": "그 기후 운동가가 유엔에서 연설했다."
+   }
+  ],
+  "note": "activist는 운동가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rising sea levels",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "해수면 상승",
+  "meaning_en": "The ocean getting higher.",
+  "examples": [
+   {
+    "en": "<b>Rising sea levels</b> threaten coastal cities.",
+    "ko": "해수면 상승은 해안 도시를 위협한다."
+   }
+  ],
+  "note": "sea level은 해수면이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "melting glaciers",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "녹아내리는 빙하",
+  "meaning_en": "Large ice masses turning into water.",
+  "examples": [
+   {
+    "en": "<b>Melting glaciers</b> are a sign of warming.",
+    "ko": "빙하가 녹는 건 온난화의 징후다."
+   }
+  ],
+  "note": "glacier는 빙하예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "toxic waste",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "독성 폐기물",
+  "meaning_en": "Poisonous waste.",
+  "examples": [
+   {
+    "en": "The factory dumped <b>toxic waste</b> into the river.",
+    "ko": "그 공장은 강에 독성 폐기물을 버렸다."
+   }
+  ],
+  "note": "toxic은 유독한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hazardous waste",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "유해 폐기물",
+  "meaning_en": "Waste that is dangerous to health.",
+  "examples": [
+   {
+    "en": "<b>Hazardous waste</b> needs special disposal.",
+    "ko": "유해 폐기물은 특수 처리가 필요하다."
+   }
+  ],
+  "note": "hazardous는 위험한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "water scarcity",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "물 부족",
+  "meaning_en": "Not enough clean water.",
+  "examples": [
+   {
+    "en": "<b>Water scarcity</b> affects millions of people.",
+    "ko": "물 부족은 수백만 명에게 영향을 미친다."
+   }
+  ],
+  "note": "scarcity는 부족이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "food shortage",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "식량 부족",
+  "meaning_en": "Not enough food.",
+  "examples": [
+   {
+    "en": "The drought led to a <b>food shortage</b>.",
+    "ko": "가뭄으로 식량 부족이 일어났다."
+   }
+  ],
+  "note": "shortage는 부족이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crop failure",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "흉작",
+  "meaning_en": "When crops do not grow well.",
+  "examples": [
+   {
+    "en": "Floods caused widespread <b>crop failure</b>.",
+    "ko": "홍수로 광범위한 흉작이 발생했다."
+   }
+  ],
+  "note": "crop은 농작물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "genetically modified food",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "유전자 변형 식품",
+  "meaning_en": "Food from plants or animals whose genes were changed.",
+  "examples": [
+   {
+    "en": "Some people avoid <b>genetically modified food</b>.",
+    "ko": "어떤 사람들은 유전자 변형 식품을 피한다."
+   }
+  ],
+  "note": "GMO라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stem cell research",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "줄기세포 연구",
+  "meaning_en": "Research using cells that can become other types of cells.",
+  "examples": [
+   {
+    "en": "<b>Stem cell research</b> may cure diseases.",
+    "ko": "줄기세포 연구로 질병을 치료할 수도 있다."
+   }
+  ],
+  "note": "stem은 줄기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "immune response",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "면역 반응",
+  "meaning_en": "The body's reaction to fight infection.",
+  "examples": [
+   {
+    "en": "The vaccine triggers an <b>immune response</b>.",
+    "ko": "백신은 면역 반응을 일으킨다."
+   }
+  ],
+  "note": "immune은 면역의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "health care system",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "보건 의료 체계",
+  "meaning_en": "The way a country provides medical care.",
+  "examples": [
+   {
+    "en": "Korea's <b>health care system</b> is efficient.",
+    "ko": "한국의 의료 체계는 효율적이다."
+   }
+  ],
+  "note": "healthcare로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "universal health care",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "보편적 의료 보장",
+  "meaning_en": "Medical care for all citizens.",
+  "examples": [
+   {
+    "en": "Many countries have <b>universal health care</b>.",
+    "ko": "많은 나라가 전 국민 의료 보장 제도를 갖추고 있다."
+   }
+  ],
+  "note": "universal은 보편적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mental illness",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "정신 질환",
+  "meaning_en": "A health condition affecting the mind.",
+  "examples": [
+   {
+    "en": "We need to talk openly about <b>mental illness</b>.",
+    "ko": "정신 질환에 대해 터놓고 이야기해야 한다."
+   }
+  ],
+  "note": "mental health는 정신 건강이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chronic disease",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "만성 질환",
+  "meaning_en": "A long-lasting illness.",
+  "examples": [
+   {
+    "en": "Diabetes is a <b>chronic disease</b>.",
+    "ko": "당뇨병은 만성 질환이다."
+   }
+  ],
+  "note": "chronic은 만성의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "demographic shift",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "인구 구조 변화",
+  "meaning_en": "A change in the makeup of a population.",
+  "examples": [
+   {
+    "en": "Korea faces a major <b>demographic shift</b>.",
+    "ko": "한국은 큰 인구 구조 변화에 직면해 있다."
+   }
+  ],
+  "note": "demographic은 인구 통계의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social housing",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공공 임대 주택",
+  "meaning_en": "Homes provided by the government at low rent.",
+  "examples": [
+   {
+    "en": "There's a long waiting list for <b>social housing</b>.",
+    "ko": "공공 임대 주택 대기자 명단이 길다."
+   }
+  ],
+  "note": "public housing이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "urban planning",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "도시 계획",
+  "meaning_en": "Designing how cities grow.",
+  "examples": [
+   {
+    "en": "She studied <b>urban planning</b> in college.",
+    "ko": "그녀는 대학에서 도시 계획을 공부했다."
+   }
+  ],
+  "note": "urban은 도시의예요."
+ }
+]

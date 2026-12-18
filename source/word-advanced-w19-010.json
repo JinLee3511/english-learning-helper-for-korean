@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "economic downturn",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경기 침체",
+  "meaning_en": "A period when the economy gets worse.",
+  "examples": [
+   {
+    "en": "Many shops closed during the <b>economic downturn</b>.",
+    "ko": "경기 침체기에 많은 가게가 문을 닫았다."
+   }
+  ],
+  "note": "downturn은 하락이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "economic recovery",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경기 회복",
+  "meaning_en": "The economy improving after a bad period.",
+  "examples": [
+   {
+    "en": "Signs of <b>economic recovery</b> are appearing.",
+    "ko": "경기 회복의 조짐이 보이고 있다."
+   }
+  ],
+  "note": "recovery는 회복이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "economic slowdown",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경기 둔화",
+  "meaning_en": "A period when the economy grows more slowly.",
+  "examples": [
+   {
+    "en": "Experts warn of an <b>economic slowdown</b>.",
+    "ko": "전문가들이 경기 둔화를 경고한다."
+   }
+  ],
+  "note": "slowdown은 둔화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market value",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "시장 가치, 시가",
+  "meaning_en": "The price something would sell for.",
+  "examples": [
+   {
+    "en": "The <b>market value</b> of the house has doubled.",
+    "ko": "그 집의 시세가 두 배로 올랐다."
+   }
+  ],
+  "note": "value는 가치예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "market demand",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "시장 수요",
+  "meaning_en": "How much people want to buy a product.",
+  "examples": [
+   {
+    "en": "We adjust production to <b>market demand</b>.",
+    "ko": "시장 수요에 맞춰 생산량을 조절한다."
+   }
+  ],
+  "note": "supply는 공급이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "consumer demand",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소비자 수요",
+  "meaning_en": "What customers want to buy.",
+  "examples": [
+   {
+    "en": "<b>Consumer demand</b> for electric cars is rising.",
+    "ko": "전기차에 대한 소비자 수요가 늘고 있다."
+   }
+  ],
+  "note": "consumer는 소비자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "consumer spending",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소비 지출",
+  "meaning_en": "Money that people spend on goods.",
+  "examples": [
+   {
+    "en": "<b>Consumer spending</b> fell last month.",
+    "ko": "지난달 소비 지출이 줄었다."
+   }
+  ],
+  "note": "spending은 지출이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "household debt",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "가계 부채",
+  "meaning_en": "Money that families owe.",
+  "examples": [
+   {
+    "en": "<b>Household debt</b> has reached a record high.",
+    "ko": "가계 부채가 사상 최고치를 기록했다."
+   }
+  ],
+  "note": "household는 가구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public debt",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "국가 채무",
+  "meaning_en": "Money a government owes.",
+  "examples": [
+   {
+    "en": "The country's <b>public debt</b> keeps growing.",
+    "ko": "그 나라의 국가 채무가 계속 늘고 있다."
+   }
+  ],
+  "note": "national debt도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax break",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "세금 감면",
+  "meaning_en": "A reduction in tax.",
+  "examples": [
+   {
+    "en": "Families with kids get a <b>tax break</b>.",
+    "ko": "자녀가 있는 가정은 세금 감면을 받는다."
+   }
+  ],
+  "note": "break는 혜택이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wage gap",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "임금 격차",
+  "meaning_en": "The difference in pay between groups.",
+  "examples": [
+   {
+    "en": "The <b>wage gap</b> between big and small firms is large.",
+    "ko": "대기업과 중소기업의 임금 격차가 크다."
+   }
+  ],
+  "note": "wage는 임금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gender pay gap",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "성별 임금 격차",
+  "meaning_en": "The difference in pay between men and women.",
+  "examples": [
+   {
+    "en": "The report highlights the <b>gender pay gap</b>.",
+    "ko": "그 보고서는 성별 임금 격차를 조명한다."
+   }
+  ],
+  "note": "gender는 성별이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social welfare",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사회 복지",
+  "meaning_en": "Government help for people in need.",
+  "examples": [
+   {
+    "en": "The country spends a lot on <b>social welfare</b>.",
+    "ko": "그 나라는 사회 복지에 많은 돈을 쓴다."
+   }
+  ],
+  "note": "welfare는 복지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "job creation",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "일자리 창출",
+  "meaning_en": "Making new jobs.",
+  "examples": [
+   {
+    "en": "The plan focuses on <b>job creation</b>.",
+    "ko": "그 계획은 일자리 창출에 초점을 맞춘다."
+   }
+  ],
+  "note": "create jobs는 동사 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "labor market",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "노동 시장",
+  "meaning_en": "The supply and demand for workers.",
+  "examples": [
+   {
+    "en": "The <b>labor market</b> is tight right now.",
+    "ko": "지금은 노동 시장이 빡빡하다."
+   }
+  ],
+  "note": "영국 철자는 labour예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "general strike",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "총파업",
+  "meaning_en": "A strike by workers in many industries.",
+  "examples": [
+   {
+    "en": "Unions called a <b>general strike</b>.",
+    "ko": "노조가 총파업을 선언했다."
+   }
+  ],
+  "note": "strike는 파업이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "manufacturing sector",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "제조업 분야",
+  "meaning_en": "Industries that make goods.",
+  "examples": [
+   {
+    "en": "The <b>manufacturing sector</b> is shrinking.",
+    "ko": "제조업 분야가 축소되고 있다."
+   }
+  ],
+  "note": "sector는 부문이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "service sector",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "서비스업",
+  "meaning_en": "Industries that provide services, not goods.",
+  "examples": [
+   {
+    "en": "Most jobs are now in the <b>service sector</b>.",
+    "ko": "이제 대부분의 일자리는 서비스업에 있다."
+   }
+  ],
+  "note": "tertiary sector라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "private sector",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "민간 부문",
+  "meaning_en": "Businesses not owned by the government.",
+  "examples": [
+   {
+    "en": "She left government for the <b>private sector</b>.",
+    "ko": "그녀는 공직을 떠나 민간 기업으로 갔다."
+   }
+  ],
+  "note": "public sector는 공공 부문이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public sector",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "공공 부문",
+  "meaning_en": "Organizations run by the government.",
+  "examples": [
+   {
+    "en": "<b>Public sector</b> workers got a raise.",
+    "ko": "공공 부문 근로자들의 임금이 올랐다."
+   }
+  ],
+  "note": "공무원, 공기업 등이 포함돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tech sector",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기술 업계",
+  "meaning_en": "Companies in technology.",
+  "examples": [
+   {
+    "en": "The <b>tech sector</b> led the stock market rally.",
+    "ko": "기술 업계가 주식 시장 상승을 이끌었다."
+   }
+  ],
+  "note": "tech는 technology의 줄임말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "startup ecosystem",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "스타트업 생태계",
+  "meaning_en": "The network supporting new companies.",
+  "examples": [
+   {
+    "en": "Seoul has a growing <b>startup ecosystem</b>.",
+    "ko": "서울은 스타트업 생태계가 성장하고 있다."
+   }
+  ],
+  "note": "ecosystem은 생태계예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "initial public offering",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "기업 공개, 상장",
+  "meaning_en": "A company's first sale of shares to the public.",
+  "examples": [
+   {
+    "en": "The firm's <b>initial public offering</b> raised $2 billion.",
+    "ko": "그 회사는 상장으로 20억 달러를 조달했다."
+   }
+  ],
+  "note": "IPO로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "corporate merger",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기업 합병",
+  "meaning_en": "Two companies joining into one.",
+  "examples": [
+   {
+    "en": "The <b>corporate merger</b> created a giant.",
+    "ko": "기업 합병으로 거대 기업이 탄생했다."
+   }
+  ],
+  "note": "merger는 합병이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "net profit",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "순이익",
+  "meaning_en": "Profit after all costs are paid.",
+  "examples": [
+   {
+    "en": "<b>Net profit</b> rose by 10%.",
+    "ko": "순이익이 10% 증가했다."
+   }
+  ],
+  "note": "gross profit은 매출 총이익이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gross income",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "총소득",
+  "meaning_en": "Income before taxes and deductions.",
+  "examples": [
+   {
+    "en": "Your <b>gross income</b> is higher than your take-home pay.",
+    "ko": "총소득은 실수령액보다 높다."
+   }
+  ],
+  "note": "gross는 총(總)이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cost-benefit analysis",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "비용 편익 분석",
+  "meaning_en": "Comparing the costs and benefits of a decision.",
+  "examples": [
+   {
+    "en": "We did a <b>cost-benefit analysis</b> first.",
+    "ko": "먼저 비용 편익 분석을 했다."
+   }
+  ],
+  "note": "비즈니스 의사 결정 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "target market",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "목표 시장",
+  "meaning_en": "The group of customers a product is aimed at.",
+  "examples": [
+   {
+    "en": "Our <b>target market</b> is people in their twenties.",
+    "ko": "우리의 목표 시장은 20대다."
+   }
+  ],
+  "note": "target은 목표예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "global market",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "세계 시장",
+  "meaning_en": "Trade across the whole world.",
+  "examples": [
+   {
+    "en": "They compete in the <b>global market</b>.",
+    "ko": "그들은 세계 시장에서 경쟁한다."
+   }
+  ],
+  "note": "global은 세계적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "black market",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "암시장",
+  "meaning_en": "Illegal trading of goods.",
+  "examples": [
+   {
+    "en": "Concert tickets were sold on the <b>black market</b>.",
+    "ko": "콘서트 표가 암시장에서 팔렸다."
+   }
+  ],
+  "note": "black은 불법의라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "housing market",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "주택 시장",
+  "meaning_en": "The buying and selling of homes.",
+  "examples": [
+   {
+    "en": "The <b>housing market</b> is cooling down.",
+    "ko": "주택 시장이 식어 가고 있다."
+   }
+  ],
+  "note": "housing은 주택이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "property market",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "부동산 시장",
+  "meaning_en": "The market for buildings and land.",
+  "examples": [
+   {
+    "en": "Foreign buyers boosted the <b>property market</b>.",
+    "ko": "외국인 구매자들이 부동산 시장을 부양했다."
+   }
+  ],
+  "note": "property는 재산, 부동산이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "credit history",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "신용 기록",
+  "meaning_en": "Your past record of borrowing and repaying.",
+  "examples": [
+   {
+    "en": "A good <b>credit history</b> helps you get a loan.",
+    "ko": "좋은 신용 기록은 대출받는 데 도움이 된다."
+   }
+  ],
+  "note": "credit score는 신용 점수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debt collector",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "채권 추심원",
+  "meaning_en": "A person who collects unpaid debts.",
+  "examples": [
+   {
+    "en": "A <b>debt collector</b> called again.",
+    "ko": "빚 독촉 전화가 또 왔다."
+   }
+  ],
+  "note": "collect는 걷다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "asset management",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자산 운용",
+  "meaning_en": "Managing investments for clients.",
+  "examples": [
+   {
+    "en": "She works in <b>asset management</b>.",
+    "ko": "그녀는 자산 운용 업계에서 일한다."
+   }
+  ],
+  "note": "asset은 자산이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wealth management",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "자산 관리",
+  "meaning_en": "Financial services for rich clients.",
+  "examples": [
+   {
+    "en": "The bank offers <b>wealth management</b> services.",
+    "ko": "그 은행은 자산 관리 서비스를 제공한다."
+   }
+  ],
+  "note": "wealth는 부예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dividend payment",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "배당금 지급",
+  "meaning_en": "Money paid to shareholders from profits.",
+  "examples": [
+   {
+    "en": "The company announced a <b>dividend payment</b>.",
+    "ko": "회사가 배당금 지급을 발표했다."
+   }
+  ],
+  "note": "dividend는 배당금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chief executive",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "최고 경영자",
+  "meaning_en": "The person in charge of a company.",
+  "examples": [
+   {
+    "en": "The <b>chief executive</b> resigned last week.",
+    "ko": "최고 경영자가 지난주에 사임했다."
+   }
+  ],
+  "note": "CEO는 chief executive officer예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "annual general meeting",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "정기 주주 총회",
+  "meaning_en": "A yearly meeting of a company's shareholders.",
+  "examples": [
+   {
+    "en": "The vote will happen at the <b>annual general meeting</b>.",
+    "ko": "표결은 정기 주주 총회에서 진행된다."
+   }
+  ],
+  "note": "AGM으로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quarterly earnings",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "분기 실적",
+  "meaning_en": "A company's profits over three months.",
+  "examples": [
+   {
+    "en": "<b>Quarterly earnings</b> beat expectations.",
+    "ko": "분기 실적이 예상을 웃돌았다."
+   }
+  ],
+  "note": "quarter는 분기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "earnings report",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "실적 보고서",
+  "meaning_en": "A report of a company's profits.",
+  "examples": [
+   {
+    "en": "Investors are waiting for the <b>earnings report</b>.",
+    "ko": "투자자들이 실적 발표를 기다리고 있다."
+   }
+  ],
+  "note": "earnings는 수익이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "financial statement",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "재무제표",
+  "meaning_en": "A formal record of a company's finances.",
+  "examples": [
+   {
+    "en": "Auditors checked the <b>financial statements</b>.",
+    "ko": "감사인들이 재무제표를 확인했다."
+   }
+  ],
+  "note": "statement는 명세서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "audit report",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "감사 보고서",
+  "meaning_en": "A report from an official check of accounts.",
+  "examples": [
+   {
+    "en": "The <b>audit report</b> found several errors.",
+    "ko": "감사 보고서에서 여러 오류가 발견됐다."
+   }
+  ],
+  "note": "audit은 감사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "corporate fraud",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기업 사기",
+  "meaning_en": "Illegal, dishonest acts by a company.",
+  "examples": [
+   {
+    "en": "The CEO was jailed for <b>corporate fraud</b>.",
+    "ko": "CEO가 기업 사기로 수감됐다."
+   }
+  ],
+  "note": "fraud는 사기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "kickback",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "리베이트, 뒷돈",
+  "meaning_en": "An illegal payment for helping arrange a deal.",
+  "examples": [
+   {
+    "en": "The official accepted <b>kickbacks</b> from contractors.",
+    "ko": "그 공무원은 업체들로부터 뒷돈을 받았다."
+   }
+  ],
+  "note": "bribe는 뇌물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "slush fund",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "비자금",
+  "meaning_en": "Money kept secretly for illegal uses.",
+  "examples": [
+   {
+    "en": "Investigators found a hidden <b>slush fund</b>.",
+    "ko": "수사관들이 숨겨진 비자금을 찾아냈다."
+   }
+  ],
+  "note": "slush는 진창이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fiduciary duty",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "신의 성실 의무",
+  "meaning_en": "A legal duty to act in someone else's best interest.",
+  "examples": [
+   {
+    "en": "Directors have a <b>fiduciary duty</b> to shareholders.",
+    "ko": "이사들은 주주에 대한 신의 성실 의무가 있다."
+   }
+  ],
+  "note": "법률, 금융 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "consumer protection",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "소비자 보호",
+  "meaning_en": "Laws that protect buyers.",
+  "examples": [
+   {
+    "en": "The agency handles <b>consumer protection</b>.",
+    "ko": "그 기관은 소비자 보호를 담당한다."
+   }
+  ],
+  "note": "protection은 보호예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "product liability",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "제조물 책임",
+  "meaning_en": "A maker's legal responsibility for faulty products.",
+  "examples": [
+   {
+    "en": "The case involves <b>product liability</b>.",
+    "ko": "그 사건은 제조물 책임과 관련이 있다."
+   }
+  ],
+  "note": "liability는 법적 책임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "legal action",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "법적 조치",
+  "meaning_en": "Using the courts to settle a problem.",
+  "examples": [
+   {
+    "en": "We may take <b>legal action</b>.",
+    "ko": "법적 조치를 취할 수도 있습니다."
+   }
+  ],
+  "note": "take legal action처럼 써요."
+ }
+]

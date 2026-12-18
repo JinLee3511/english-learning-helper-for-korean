@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "spare room",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "남는 방, 손님방",
+  "meaning_en": "An extra bedroom.",
+  "examples": [
+   {
+    "en": "You can sleep in the <b>spare room</b>.",
+    "ko": "손님방에서 자면 돼."
+   }
+  ],
+  "note": "spare는 여분의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spare time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "여가 시간",
+  "meaning_en": "Time when you are not working.",
+  "examples": [
+   {
+    "en": "What do you do in your <b>spare time</b>?",
+    "ko": "여가 시간에 뭐 해?"
+   }
+  ],
+  "note": "free time과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "free time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자유 시간",
+  "meaning_en": "Time to do what you like.",
+  "examples": [
+   {
+    "en": "I don't have much <b>free time</b> these days.",
+    "ko": "요즘 자유 시간이 별로 없어."
+   }
+  ],
+  "note": "free는 한가한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leisure time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "여가",
+  "meaning_en": "Time for relaxing and hobbies.",
+  "examples": [
+   {
+    "en": "People have more <b>leisure time</b> now.",
+    "ko": "요즘 사람들은 여가가 더 많다."
+   }
+  ],
+  "note": "leisure는 '리저'로 읽어요(미국)."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family time",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "가족과 보내는 시간",
+  "meaning_en": "Time spent together as a family.",
+  "examples": [
+   {
+    "en": "Sunday is <b>family time</b> in our house.",
+    "ko": "우리 집은 일요일이 가족 시간이야."
+   }
+  ],
+  "note": "가족끼리의 시간을 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quality time",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "소중한 시간, 함께하는 시간",
+  "meaning_en": "Time spent giving full attention to someone.",
+  "examples": [
+   {
+    "en": "I want to spend <b>quality time</b> with my kids.",
+    "ko": "아이들과 오롯이 함께하는 시간을 보내고 싶어."
+   }
+  ],
+  "note": "양보다 질을 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fairy tale",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "동화",
+  "meaning_en": "A children's story with magic.",
+  "examples": [
+   {
+    "en": "It was like a <b>fairy tale</b>.",
+    "ko": "동화 같았어."
+   }
+  ],
+  "note": "fairy는 요정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ghost story",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "귀신 이야기",
+  "meaning_en": "A scary story about ghosts.",
+  "examples": [
+   {
+    "en": "We told <b>ghost stories</b> around the fire.",
+    "ko": "우리는 모닥불가에서 귀신 이야기를 했다."
+   }
+  ],
+  "note": "ghost는 유령이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "love story",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "사랑 이야기",
+  "meaning_en": "A story about romance.",
+  "examples": [
+   {
+    "en": "It's a sweet <b>love story</b>.",
+    "ko": "달콤한 사랑 이야기야."
+   }
+  ],
+  "note": "romance movie와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "success story",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "성공 사례",
+  "meaning_en": "A person or thing that has done very well.",
+  "examples": [
+   {
+    "en": "The company is a real <b>success story</b>.",
+    "ko": "그 회사는 진정한 성공 사례다."
+   }
+  ],
+  "note": "success는 성공이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "short story",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "단편 소설",
+  "meaning_en": "A brief work of fiction.",
+  "examples": [
+   {
+    "en": "She writes <b>short stories</b>.",
+    "ko": "그녀는 단편 소설을 쓴다."
+   }
+  ],
+  "note": "novel은 장편 소설이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "true story",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "실화",
+  "meaning_en": "A story about real events.",
+  "examples": [
+   {
+    "en": "The film is based on a <b>true story</b>.",
+    "ko": "그 영화는 실화를 바탕으로 했다."
+   }
+  ],
+  "note": "true는 사실인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cover story",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "커버스토리, 핑계",
+  "meaning_en": "The main story in a magazine; a lie to hide the truth.",
+  "examples": [
+   {
+    "en": "She was the <b>cover story</b> this month.",
+    "ko": "그녀가 이번 달 커버스토리였다."
+   }
+  ],
+  "note": "거짓 해명이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "front page",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "1면",
+  "meaning_en": "The first page of a newspaper.",
+  "examples": [
+   {
+    "en": "The story made the <b>front page</b>.",
+    "ko": "그 기사가 1면에 실렸다."
+   }
+  ],
+  "note": "front-page news는 1면 기사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "back page",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "뒷면, 마지막 면",
+  "meaning_en": "The last page of a newspaper or magazine.",
+  "examples": [
+   {
+    "en": "Sports news is on the <b>back page</b>.",
+    "ko": "스포츠 뉴스는 마지막 면에 있어."
+   }
+  ],
+  "note": "back은 뒤쪽이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top floor",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "꼭대기 층",
+  "meaning_en": "The highest floor of a building.",
+  "examples": [
+   {
+    "en": "We live on the <b>top floor</b>.",
+    "ko": "우리는 꼭대기 층에 살아."
+   }
+  ],
+  "note": "top은 맨 위예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ground floor",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "1층",
+  "meaning_en": "The floor at street level (British).",
+  "examples": [
+   {
+    "en": "The cafe is on the <b>ground floor</b>.",
+    "ko": "카페는 1층에 있어."
+   }
+  ],
+  "note": "미국은 first floor라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first floor",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "1층(미국), 2층(영국)",
+  "meaning_en": "The first level of a building.",
+  "examples": [
+   {
+    "en": "The restroom is on the <b>first floor</b>.",
+    "ko": "화장실은 1층에 있어요."
+   }
+  ],
+  "note": "영국에선 2층이라는 점에 주의하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top shelf",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "맨 위 선반",
+  "meaning_en": "The highest shelf.",
+  "examples": [
+   {
+    "en": "The glasses are on the <b>top shelf</b>.",
+    "ko": "유리잔은 맨 위 선반에 있어."
+   }
+  ],
+  "note": "top-shelf는 최고급이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top drawer",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "맨 위 서랍",
+  "meaning_en": "The highest drawer.",
+  "examples": [
+   {
+    "en": "The keys are in the <b>top drawer</b>.",
+    "ko": "열쇠는 맨 위 서랍에 있어."
+   }
+  ],
+  "note": "drawer는 서랍이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "front seat",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "앞좌석",
+  "meaning_en": "A seat at the front of a car.",
+  "examples": [
+   {
+    "en": "Can I sit in the <b>front seat</b>?",
+    "ko": "앞자리에 앉아도 돼?"
+   }
+  ],
+  "note": "shotgun이라고 외치기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "back seat",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "뒷좌석",
+  "meaning_en": "A seat at the back of a car.",
+  "examples": [
+   {
+    "en": "The kids are in the <b>back seat</b>.",
+    "ko": "아이들은 뒷좌석에 있어."
+   }
+  ],
+  "note": "take a back seat는 한발 물러나다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "window table",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "창가 자리",
+  "meaning_en": "A restaurant table by the window.",
+  "examples": [
+   {
+    "en": "Could we have a <b>window table</b>?",
+    "ko": "창가 자리로 주실 수 있나요?"
+   }
+  ],
+  "note": "window seat는 비행기 창가석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "corner table",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "구석 자리",
+  "meaning_en": "A table in the corner of a room.",
+  "examples": [
+   {
+    "en": "We sat at a quiet <b>corner table</b>.",
+    "ko": "우리는 조용한 구석 자리에 앉았다."
+   }
+  ],
+  "note": "corner는 구석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bedside table",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "침대 옆 탁자",
+  "meaning_en": "A small table next to a bed.",
+  "examples": [
+   {
+    "en": "My phone is on the <b>bedside table</b>.",
+    "ko": "폰은 침대 옆 탁자에 있어."
+   }
+  ],
+  "note": "nightstand라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "last chance",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "마지막 기회",
+  "meaning_en": "The final opportunity.",
+  "examples": [
+   {
+    "en": "This is your <b>last chance</b>.",
+    "ko": "이게 마지막 기회야."
+   }
+  ],
+  "note": "last-minute은 막판의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "second chance",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "두 번째 기회",
+  "meaning_en": "Another opportunity after failing.",
+  "examples": [
+   {
+    "en": "Everyone deserves a <b>second chance</b>.",
+    "ko": "누구나 다시 한번 기회를 받을 자격이 있어."
+   }
+  ],
+  "note": "give someone a second chance처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "final decision",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최종 결정",
+  "meaning_en": "The last, fixed decision.",
+  "examples": [
+   {
+    "en": "The <b>final decision</b> is yours.",
+    "ko": "최종 결정은 네가 해."
+   }
+  ],
+  "note": "final은 최종의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "final answer",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최종 답변",
+  "meaning_en": "The answer you will not change.",
+  "examples": [
+   {
+    "en": "Is that your <b>final answer</b>?",
+    "ko": "그게 최종 답이야?"
+   }
+  ],
+  "note": "퀴즈쇼 단골 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrong way",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "잘못된 길, 반대 방향",
+  "meaning_en": "The incorrect direction or method.",
+  "examples": [
+   {
+    "en": "We're going the <b>wrong way</b>.",
+    "ko": "우리 길 잘못 가고 있어."
+   }
+  ],
+  "note": "the wrong way round는 거꾸로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "right direction",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "올바른 방향",
+  "meaning_en": "The correct way.",
+  "examples": [
+   {
+    "en": "This is a step in the <b>right direction</b>.",
+    "ko": "이건 올바른 방향으로 한 걸음 나아간 거야."
+   }
+  ],
+  "note": "step in the right direction은 진전이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "opposite direction",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "반대 방향",
+  "meaning_en": "The direction facing the other way.",
+  "examples": [
+   {
+    "en": "He walked off in the <b>opposite direction</b>.",
+    "ko": "그는 반대 방향으로 걸어갔다."
+   }
+  ],
+  "note": "opposite은 반대의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "opposite side",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "반대편",
+  "meaning_en": "The side facing this one.",
+  "examples": [
+   {
+    "en": "The bank is on the <b>opposite side</b> of the street.",
+    "ko": "은행은 길 반대편에 있어."
+   }
+  ],
+  "note": "across the street과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "other side",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "다른 쪽, 상대편",
+  "meaning_en": "The second of two sides.",
+  "examples": [
+   {
+    "en": "There are two sides to every story. Let's hear the <b>other side</b>.",
+    "ko": "모든 이야기엔 양면이 있어. 상대편 얘기도 들어 보자."
+   }
+  ],
+  "note": "on the other hand는 반면에예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dark side",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어두운 면",
+  "meaning_en": "The bad or hidden side of something.",
+  "examples": [
+   {
+    "en": "Fame has a <b>dark side</b>.",
+    "ko": "명성에는 어두운 면이 있다."
+   }
+  ],
+  "note": "bright side는 밝은 면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good side",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "좋은 면, 호감",
+  "meaning_en": "The positive part; someone's favor.",
+  "examples": [
+   {
+    "en": "Stay on the boss's <b>good side</b>.",
+    "ko": "상사 눈 밖에 나지 않게 해."
+   }
+  ],
+  "note": "get on someone's good side는 환심을 사다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "best part",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가장 좋은 부분",
+  "meaning_en": "The most enjoyable part.",
+  "examples": [
+   {
+    "en": "The <b>best part</b> was the ending.",
+    "ko": "제일 좋았던 건 결말이었어."
+   }
+  ],
+  "note": "the best part is ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "worst part",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최악인 부분",
+  "meaning_en": "The most unpleasant part.",
+  "examples": [
+   {
+    "en": "The <b>worst part</b> is waiting.",
+    "ko": "제일 힘든 건 기다리는 거야."
+   }
+  ],
+  "note": "worst는 bad의 최상급이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hard part",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어려운 부분",
+  "meaning_en": "The difficult part.",
+  "examples": [
+   {
+    "en": "The <b>hard part</b> is getting started.",
+    "ko": "어려운 건 시작하는 거야."
+   }
+  ],
+  "note": "The hard part is over는 고비는 넘겼어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "easy part",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "쉬운 부분",
+  "meaning_en": "The simple part.",
+  "examples": [
+   {
+    "en": "That was the <b>easy part</b>.",
+    "ko": "그건 쉬운 부분이었어."
+   }
+  ],
+  "note": "hard part의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fun part",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "재미있는 부분",
+  "meaning_en": "The enjoyable part.",
+  "examples": [
+   {
+    "en": "Now comes the <b>fun part</b>.",
+    "ko": "이제 재미있는 부분이야."
+   }
+  ],
+  "note": "fun은 재미예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "main point",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "요점",
+  "meaning_en": "The most important idea.",
+  "examples": [
+   {
+    "en": "What's the <b>main point</b> of the article?",
+    "ko": "그 기사의 요점이 뭐야?"
+   }
+  ],
+  "note": "main idea와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whole point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "핵심, 요지",
+  "meaning_en": "The basic reason for something.",
+  "examples": [
+   {
+    "en": "That's the <b>whole point</b>!",
+    "ko": "그게 바로 핵심이야!"
+   }
+  ],
+  "note": "What's the point?는 무슨 소용이야?예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "valid point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "타당한 지적",
+  "meaning_en": "A reasonable argument.",
+  "examples": [
+   {
+    "en": "You make a <b>valid point</b>.",
+    "ko": "타당한 지적이야."
+   }
+  ],
+  "note": "valid는 타당한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "starting point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "출발점",
+  "meaning_en": "Where something begins.",
+  "examples": [
+   {
+    "en": "This list is a good <b>starting point</b>.",
+    "ko": "이 목록이 좋은 출발점이 될 거야."
+   }
+  ],
+  "note": "start는 시작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최고의 순간, 하이라이트",
+  "meaning_en": "The best moment.",
+  "examples": [
+   {
+    "en": "The concert was the <b>high point</b> of the trip.",
+    "ko": "그 콘서트가 여행의 하이라이트였다."
+   }
+  ],
+  "note": "highlight와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low point",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "최악의 시기",
+  "meaning_en": "The worst moment.",
+  "examples": [
+   {
+    "en": "Losing my job was a <b>low point</b>.",
+    "ko": "직장을 잃은 게 최악의 시기였다."
+   }
+  ],
+  "note": "high point의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weak point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "약점",
+  "meaning_en": "A part that is not strong.",
+  "examples": [
+   {
+    "en": "Math is my <b>weak point</b>.",
+    "ko": "수학이 내 약점이야."
+   }
+  ],
+  "note": "weakness도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong point",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강점",
+  "meaning_en": "A good quality or skill.",
+  "examples": [
+   {
+    "en": "Patience is not my <b>strong point</b>.",
+    "ko": "인내심은 내 강점이 아니야."
+   }
+  ],
+  "note": "strength도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sore point",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "아픈 곳, 민감한 문제",
+  "meaning_en": "A subject that upsets someone.",
+  "examples": [
+   {
+    "en": "Money is a <b>sore point</b> for him.",
+    "ko": "돈은 그에게 민감한 문제다."
+   }
+  ],
+  "note": "sore는 아픈이에요."
+ }
+]

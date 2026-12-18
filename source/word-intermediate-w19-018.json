@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "whole picture",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전체 그림",
+  "meaning_en": "The complete situation.",
+  "examples": [
+   {
+    "en": "We need to see the <b>whole picture</b>.",
+    "ko": "전체 그림을 봐야 해."
+   }
+  ],
+  "note": "big picture와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear picture",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "명확한 그림",
+  "meaning_en": "A good understanding.",
+  "examples": [
+   {
+    "en": "Now I have a <b>clear picture</b> of the problem.",
+    "ko": "이제 문제가 뭔지 명확히 알겠어."
+   }
+  ],
+  "note": "get a clear picture는 정확히 파악하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rough draft",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "초안",
+  "meaning_en": "An early, unfinished version.",
+  "examples": [
+   {
+    "en": "Here's a <b>rough draft</b> of my essay.",
+    "ko": "이게 내 에세이 초안이야."
+   }
+  ],
+  "note": "draft는 초안이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first draft",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "첫 번째 초고",
+  "meaning_en": "The first version of a piece of writing.",
+  "examples": [
+   {
+    "en": "I finished the <b>first draft</b> last night.",
+    "ko": "어젯밤에 초고를 끝냈어."
+   }
+  ],
+  "note": "final draft는 최종본이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rough estimate",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "대략적인 추정치",
+  "meaning_en": "An approximate calculation.",
+  "examples": [
+   {
+    "en": "Can you give me a <b>rough estimate</b>?",
+    "ko": "대략 얼마인지 알려 줄래요?"
+   }
+  ],
+  "note": "estimate는 추정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "round number",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어림수, 딱 떨어지는 수",
+  "meaning_en": "A number ending in zero.",
+  "examples": [
+   {
+    "en": "Let's say 100, just to keep it a <b>round number</b>.",
+    "ko": "깔끔하게 100으로 하자."
+   }
+  ],
+  "note": "round는 딱 떨어지는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "odd number",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "홀수",
+  "meaning_en": "A number like 1, 3, 5.",
+  "examples": [
+   {
+    "en": "Seven is an <b>odd number</b>.",
+    "ko": "7은 홀수다."
+   }
+  ],
+  "note": "odd는 이상한이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "even number",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "짝수",
+  "meaning_en": "A number like 2, 4, 6.",
+  "examples": [
+   {
+    "en": "Pick an <b>even number</b>.",
+    "ko": "짝수를 하나 골라."
+   }
+  ],
+  "note": "even은 평평한이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lucky number",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "행운의 숫자",
+  "meaning_en": "A number thought to bring good luck.",
+  "examples": [
+   {
+    "en": "Seven is my <b>lucky number</b>.",
+    "ko": "7은 내 행운의 숫자야."
+   }
+  ],
+  "note": "lucky는 운 좋은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "phone number",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전화번호",
+  "meaning_en": "The number you dial to call someone.",
+  "examples": [
+   {
+    "en": "Can I get your <b>phone number</b>?",
+    "ko": "전화번호 알려 줄래요?"
+   }
+  ],
+  "note": "number만 써도 통해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serial number",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "일련번호",
+  "meaning_en": "A unique number on a product.",
+  "examples": [
+   {
+    "en": "Write down the <b>serial number</b> on the back.",
+    "ko": "뒷면에 있는 일련번호를 적어 둬."
+   }
+  ],
+  "note": "serial은 연속된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fire exit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "비상구",
+  "meaning_en": "A door to use if there is a fire.",
+  "examples": [
+   {
+    "en": "Don't block the <b>fire exit</b>.",
+    "ko": "비상구를 막지 마세요."
+   }
+  ],
+  "note": "emergency exit도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "main entrance",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "정문",
+  "meaning_en": "The principal way into a building.",
+  "examples": [
+   {
+    "en": "Meet me at the <b>main entrance</b>.",
+    "ko": "정문에서 만나."
+   }
+  ],
+  "note": "entrance는 입구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "back entrance",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "뒷문",
+  "meaning_en": "A way in at the back of a building.",
+  "examples": [
+   {
+    "en": "Deliveries use the <b>back entrance</b>.",
+    "ko": "배달은 뒷문을 이용해요."
+   }
+  ],
+  "note": "back door도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underground parking",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지하 주차장",
+  "meaning_en": "A parking area below ground.",
+  "examples": [
+   {
+    "en": "There's <b>underground parking</b> below the mall.",
+    "ko": "쇼핑몰 아래에 지하 주차장이 있어."
+   }
+  ],
+  "note": "parking garage도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bus lane",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "버스 전용 차선",
+  "meaning_en": "A road lane only for buses.",
+  "examples": [
+   {
+    "en": "Cars can't drive in the <b>bus lane</b>.",
+    "ko": "승용차는 버스 전용 차선을 달릴 수 없다."
+   }
+  ],
+  "note": "lane은 차선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fast lane",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "추월 차선, 바쁘게 사는 삶",
+  "meaning_en": "The lane for faster cars; a busy, exciting life.",
+  "examples": [
+   {
+    "en": "He lives his life in the <b>fast lane</b>.",
+    "ko": "그는 정신없이 바쁘게 산다."
+   }
+  ],
+  "note": "비유적으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slow lane",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "저속 차선",
+  "meaning_en": "The lane for slower cars.",
+  "examples": [
+   {
+    "en": "Trucks should stay in the <b>slow lane</b>.",
+    "ko": "트럭은 저속 차선을 지켜야 한다."
+   }
+  ],
+  "note": "fast lane의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "side street",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "골목길",
+  "meaning_en": "A small street off a main road.",
+  "examples": [
+   {
+    "en": "The restaurant is on a <b>side street</b>.",
+    "ko": "그 식당은 골목길에 있어."
+   }
+  ],
+  "note": "alley는 좁은 골목이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "main road",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "큰길, 간선 도로",
+  "meaning_en": "A large, important road.",
+  "examples": [
+   {
+    "en": "Turn left onto the <b>main road</b>.",
+    "ko": "큰길로 좌회전해."
+   }
+  ],
+  "note": "main street은 중심가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dirt road",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "비포장도로",
+  "meaning_en": "A road without pavement.",
+  "examples": [
+   {
+    "en": "We drove down a bumpy <b>dirt road</b>.",
+    "ko": "덜컹거리는 비포장도로를 달렸다."
+   }
+  ],
+  "note": "dirt는 흙이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "country road",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "시골길",
+  "meaning_en": "A road in the countryside.",
+  "examples": [
+   {
+    "en": "We took a <b>country road</b> to avoid traffic.",
+    "ko": "차 막히는 걸 피하려고 시골길로 갔다."
+   }
+  ],
+  "note": "country는 시골이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "winding road",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "구불구불한 길",
+  "meaning_en": "A road with many curves.",
+  "examples": [
+   {
+    "en": "The <b>winding road</b> made me carsick.",
+    "ko": "구불구불한 길 때문에 멀미가 났다."
+   }
+  ],
+  "note": "wind는 '와인드'로 읽으면 구불구불하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bumpy road",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "울퉁불퉁한 길",
+  "meaning_en": "A road with many holes or bumps.",
+  "examples": [
+   {
+    "en": "It was a <b>bumpy road</b> to success.",
+    "ko": "성공까지 험난한 길이었다."
+   }
+  ],
+  "note": "비유적으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "traffic accident",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "교통사고",
+  "meaning_en": "A crash involving vehicles.",
+  "examples": [
+   {
+    "en": "He was injured in a <b>traffic accident</b>.",
+    "ko": "그는 교통사고로 다쳤다."
+   }
+  ],
+  "note": "car accident도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "car crash",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "자동차 충돌 사고",
+  "meaning_en": "A collision involving a car.",
+  "examples": [
+   {
+    "en": "Nobody was hurt in the <b>car crash</b>.",
+    "ko": "그 차 사고로 다친 사람은 없었다."
+   }
+  ],
+  "note": "crash는 충돌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speeding fine",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "과속 벌금",
+  "meaning_en": "Money you pay for driving too fast.",
+  "examples": [
+   {
+    "en": "I got a <b>speeding fine</b> last week.",
+    "ko": "지난주에 과속 벌금을 받았어."
+   }
+  ],
+  "note": "speeding ticket도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parking fine",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "주차 위반 벌금",
+  "meaning_en": "Money you pay for parking illegally.",
+  "examples": [
+   {
+    "en": "I had to pay a <b>parking fine</b>.",
+    "ko": "주차 위반 벌금을 내야 했어."
+   }
+  ],
+  "note": "parking ticket도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "driving lesson",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "운전 연수",
+  "meaning_en": "A lesson in how to drive.",
+  "examples": [
+   {
+    "en": "I'm taking <b>driving lessons</b>.",
+    "ko": "운전 연수를 받고 있어."
+   }
+  ],
+  "note": "driving test는 운전면허 시험이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "learner driver",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "초보 운전자, 연수생",
+  "meaning_en": "Someone learning to drive.",
+  "examples": [
+   {
+    "en": "Be patient with <b>learner drivers</b>.",
+    "ko": "초보 운전자에게 너그러워져."
+   }
+  ],
+  "note": "영국에서 L자 표시를 달아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "road map",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "도로 지도, 로드맵",
+  "meaning_en": "A map of roads; a plan for the future.",
+  "examples": [
+   {
+    "en": "The company shared its <b>road map</b> for next year.",
+    "ko": "회사가 내년 로드맵을 공유했다."
+   }
+  ],
+  "note": "계획이라는 뜻으로도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "subway map",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "지하철 노선도",
+  "meaning_en": "A map showing subway lines.",
+  "examples": [
+   {
+    "en": "Let me check the <b>subway map</b>.",
+    "ko": "지하철 노선도 좀 확인할게."
+   }
+  ],
+  "note": "metro map이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tourist season",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "관광 성수기",
+  "meaning_en": "The time of year when many tourists visit.",
+  "examples": [
+   {
+    "en": "Hotels are expensive during <b>tourist season</b>.",
+    "ko": "관광 성수기엔 호텔이 비싸."
+   }
+  ],
+  "note": "season은 철이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high season",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "성수기",
+  "meaning_en": "The busiest time for travel.",
+  "examples": [
+   {
+    "en": "Flights cost more in <b>high season</b>.",
+    "ko": "성수기엔 항공권이 더 비싸."
+   }
+  ],
+  "note": "peak season도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low season",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비수기",
+  "meaning_en": "The quietest time for travel.",
+  "examples": [
+   {
+    "en": "We traveled in the <b>low season</b> to save money.",
+    "ko": "돈 아끼려고 비수기에 여행했어."
+   }
+  ],
+  "note": "off-season도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dry season",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "건기",
+  "meaning_en": "A period with little rain.",
+  "examples": [
+   {
+    "en": "Visit during the <b>dry season</b>.",
+    "ko": "건기에 방문하세요."
+   }
+  ],
+  "note": "rainy season은 우기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flu season",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "독감철",
+  "meaning_en": "The time of year when flu is common.",
+  "examples": [
+   {
+    "en": "Get a shot before <b>flu season</b>.",
+    "ko": "독감철 전에 예방 주사를 맞아."
+   }
+  ],
+  "note": "flu는 독감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exam season",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "시험 기간",
+  "meaning_en": "The period when exams are held.",
+  "examples": [
+   {
+    "en": "The library is packed during <b>exam season</b>.",
+    "ko": "시험 기간엔 도서관이 꽉 차."
+   }
+  ],
+  "note": "finals week는 기말고사 주간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wedding season",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "결혼 시즌",
+  "meaning_en": "The time of year when many weddings happen.",
+  "examples": [
+   {
+    "en": "It's <b>wedding season</b>, so I'm broke.",
+    "ko": "결혼 시즌이라 돈이 없어."
+   }
+  ],
+  "note": "축의금이 많이 나가는 시기죠."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spring cleaning",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "봄맞이 대청소",
+  "meaning_en": "A thorough cleaning of the house in spring.",
+  "examples": [
+   {
+    "en": "We did some <b>spring cleaning</b> last weekend.",
+    "ko": "지난 주말에 봄맞이 대청소를 했어."
+   }
+  ],
+  "note": "정리를 비유할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "summer job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "여름 아르바이트",
+  "meaning_en": "A temporary job during summer vacation.",
+  "examples": [
+   {
+    "en": "I had a <b>summer job</b> at a beach cafe.",
+    "ko": "해변 카페에서 여름 알바를 했어."
+   }
+  ],
+  "note": "seasonal job은 계절제 일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "summer camp",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "여름 캠프",
+  "meaning_en": "A camp for children during summer.",
+  "examples": [
+   {
+    "en": "My kids are at <b>summer camp</b>.",
+    "ko": "아이들은 여름 캠프에 가 있어."
+   }
+  ],
+  "note": "camp는 야영이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "winter clothes",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "겨울옷",
+  "meaning_en": "Warm clothes for cold weather.",
+  "examples": [
+   {
+    "en": "It's time to take out my <b>winter clothes</b>.",
+    "ko": "겨울옷을 꺼낼 때가 됐어."
+   }
+  ],
+  "note": "clothes는 항상 복수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "warm clothes",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "따뜻한 옷",
+  "meaning_en": "Clothes that keep you warm.",
+  "examples": [
+   {
+    "en": "Pack <b>warm clothes</b> for the trip.",
+    "ko": "여행 갈 때 따뜻한 옷을 챙겨."
+   }
+  ],
+  "note": "warm은 따뜻한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work clothes",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "작업복, 출근복",
+  "meaning_en": "Clothes worn for work.",
+  "examples": [
+   {
+    "en": "I changed out of my <b>work clothes</b>.",
+    "ko": "출근복을 갈아입었다."
+   }
+  ],
+  "note": "uniform은 제복이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swimwear",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "수영복류",
+  "meaning_en": "Clothes for swimming.",
+  "examples": [
+   {
+    "en": "The store has a big <b>swimwear</b> section.",
+    "ko": "그 가게엔 수영복 코너가 커."
+   }
+  ],
+  "note": "swimsuit은 수영복 한 벌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rain coat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "비옷",
+  "meaning_en": "A coat that keeps you dry.",
+  "examples": [
+   {
+    "en": "Wear a <b>rain coat</b>, it's pouring.",
+    "ko": "비옷 입어, 비가 쏟아져."
+   }
+  ],
+  "note": "raincoat로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "down jacket",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "패딩, 다운 재킷",
+  "meaning_en": "A warm jacket filled with feathers.",
+  "examples": [
+   {
+    "en": "I bought a long <b>down jacket</b>.",
+    "ko": "롱패딩을 샀어."
+   }
+  ],
+  "note": "한국의 패딩은 영어로 down jacket이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leather jacket",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가죽 재킷",
+  "meaning_en": "A jacket made of leather.",
+  "examples": [
+   {
+    "en": "He looks cool in a <b>leather jacket</b>.",
+    "ko": "그는 가죽 재킷이 잘 어울려."
+   }
+  ],
+  "note": "leather는 가죽이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "barber shop",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이발소",
+  "meaning_en": "A shop where men get their hair cut.",
+  "examples": [
+   {
+    "en": "I go to the <b>barber shop</b> once a month.",
+    "ko": "한 달에 한 번 이발소에 가."
+   }
+  ],
+  "note": "barber는 이발사예요."
+ }
+]

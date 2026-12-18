@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "build consensus",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "공감대를 형성하다",
+  "meaning_en": "To get people to agree gradually.",
+  "examples": [
+   {
+    "en": "A good leader <b>builds consensus</b>.",
+    "ko": "좋은 리더는 공감대를 형성한다."
+   }
+  ],
+  "note": "consensus building은 합의 도출이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "forge an alliance",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "동맹을 맺다",
+  "meaning_en": "To create a partnership with effort.",
+  "examples": [
+   {
+    "en": "The parties <b>forged an alliance</b> before the vote.",
+    "ko": "정당들이 투표 전에 동맹을 맺었다."
+   }
+  ],
+  "note": "forge는 쇠를 벼리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "restore ties",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관계를 복원하다",
+  "meaning_en": "To rebuild a relationship between countries.",
+  "examples": [
+   {
+    "en": "The two nations <b>restored</b> diplomatic <b>ties</b>.",
+    "ko": "양국이 외교 관계를 복원했다."
+   }
+  ],
+  "note": "ties는 유대, 관계예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cut ties",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관계를 끊다",
+  "meaning_en": "To end a relationship completely.",
+  "examples": [
+   {
+    "en": "The brand <b>cut ties</b> with the celebrity.",
+    "ko": "그 브랜드는 그 연예인과 관계를 끊었다."
+   }
+  ],
+  "note": "sever ties보다 일상적이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "expel diplomats",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "외교관을 추방하다",
+  "meaning_en": "To force diplomats to leave a country.",
+  "examples": [
+   {
+    "en": "Both countries <b>expelled diplomats</b>.",
+    "ko": "양국이 외교관을 추방했다."
+   }
+  ],
+  "note": "expel은 쫓아내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "veto a bill",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법안에 거부권을 행사하다",
+  "meaning_en": "To officially reject a proposed law.",
+  "examples": [
+   {
+    "en": "The president <b>vetoed the bill</b>.",
+    "ko": "대통령이 법안에 거부권을 행사했다."
+   }
+  ],
+  "note": "veto는 거부권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pass a motion",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "안건을 통과시키다",
+  "meaning_en": "To approve a formal proposal in a meeting.",
+  "examples": [
+   {
+    "en": "The board <b>passed the motion</b> unanimously.",
+    "ko": "이사회가 만장일치로 안건을 통과시켰다."
+   }
+  ],
+  "note": "motion은 동의, 안건이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abstain from voting",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기권하다",
+  "meaning_en": "To choose not to vote.",
+  "examples": [
+   {
+    "en": "Three members <b>abstained from voting</b>.",
+    "ko": "위원 세 명이 기권했다."
+   }
+  ],
+  "note": "abstention은 기권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lodge an appeal",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "항소를 제기하다",
+  "meaning_en": "To formally ask for a decision to be changed.",
+  "examples": [
+   {
+    "en": "Her lawyers <b>lodged an appeal</b>.",
+    "ko": "그녀의 변호인단이 항소를 제기했다."
+   }
+  ],
+  "note": "lodge는 정식으로 제출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "issue an apology",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공식 사과하다",
+  "meaning_en": "To formally say sorry.",
+  "examples": [
+   {
+    "en": "The airline <b>issued an apology</b> to passengers.",
+    "ko": "항공사가 승객들에게 공식 사과했다."
+   }
+  ],
+  "note": "issue는 발표하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "demand an apology",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사과를 요구하다",
+  "meaning_en": "To insist that someone says sorry.",
+  "examples": [
+   {
+    "en": "Fans <b>demanded an apology</b> from the club.",
+    "ko": "팬들이 구단에 사과를 요구했다."
+   }
+  ],
+  "note": "demand는 요구하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pay tribute",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경의를 표하다",
+  "meaning_en": "To show respect and praise.",
+  "examples": [
+   {
+    "en": "Thousands <b>paid tribute</b> to the late actor.",
+    "ko": "수천 명이 고인이 된 배우에게 경의를 표했다."
+   }
+  ],
+  "note": "pay tribute to ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lay a wreath",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "헌화하다",
+  "meaning_en": "To place flowers at a memorial.",
+  "examples": [
+   {
+    "en": "The president <b>laid a wreath</b> at the monument.",
+    "ko": "대통령이 기념비에 헌화했다."
+   }
+  ],
+  "note": "wreath는 화환이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "observe a minute's silence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "1분간 묵념하다",
+  "meaning_en": "To stay silent for a minute in memory of someone.",
+  "examples": [
+   {
+    "en": "Players <b>observed a minute's silence</b> before the match.",
+    "ko": "선수들이 경기 전 1분간 묵념했다."
+   }
+  ],
+  "note": "observe는 지키다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stage a protest",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "시위를 벌이다",
+  "meaning_en": "To organize a public demonstration.",
+  "examples": [
+   {
+    "en": "Students <b>staged a protest</b> outside the office.",
+    "ko": "학생들이 사무실 밖에서 시위를 벌였다."
+   }
+  ],
+  "note": "stage는 무대에 올리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stage a walkout",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "집단 퇴장하다, 파업하다",
+  "meaning_en": "To leave work or a meeting as a protest.",
+  "examples": [
+   {
+    "en": "Nurses <b>staged a walkout</b> over pay.",
+    "ko": "간호사들이 임금 문제로 집단 퇴장했다."
+   }
+  ],
+  "note": "walkout은 파업, 퇴장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "go on strike",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "파업에 들어가다",
+  "meaning_en": "To stop working as a protest.",
+  "examples": [
+   {
+    "en": "Train drivers <b>went on strike</b>.",
+    "ko": "기관사들이 파업에 들어갔다."
+   }
+  ],
+  "note": "on strike는 파업 중이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "call off a strike",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "파업을 철회하다",
+  "meaning_en": "To cancel a planned strike.",
+  "examples": [
+   {
+    "en": "The union <b>called off the strike</b> after a deal.",
+    "ko": "타결 이후 노조가 파업을 철회했다."
+   }
+  ],
+  "note": "call off는 취소하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cross a picket line",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "파업 대열을 뚫고 출근하다",
+  "meaning_en": "To go to work despite a strike.",
+  "examples": [
+   {
+    "en": "Few workers <b>crossed the picket line</b>.",
+    "ko": "파업 대열을 넘어 출근한 직원은 거의 없었다."
+   }
+  ],
+  "note": "picket line은 파업 감시선이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fuel inflation",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "물가 상승을 부추기다",
+  "meaning_en": "To make prices rise faster.",
+  "examples": [
+   {
+    "en": "Rising oil prices <b>fuel inflation</b>.",
+    "ko": "유가 상승이 물가를 끌어올린다."
+   }
+  ],
+  "note": "fuel은 부채질하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trigger a recession",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경기 침체를 촉발하다",
+  "meaning_en": "To cause an economic downturn.",
+  "examples": [
+   {
+    "en": "Higher rates could <b>trigger a recession</b>.",
+    "ko": "금리 인상이 경기 침체를 촉발할 수 있다."
+   }
+  ],
+  "note": "trigger는 방아쇠예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "avert a crisis",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "위기를 피하다",
+  "meaning_en": "To prevent a crisis from happening.",
+  "examples": [
+   {
+    "en": "Quick action <b>averted a crisis</b>.",
+    "ko": "신속한 조치로 위기를 피했다."
+   }
+  ],
+  "note": "avert는 막다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weather a crisis",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "위기를 견뎌 내다",
+  "meaning_en": "To survive a difficult period.",
+  "examples": [
+   {
+    "en": "The company <b>weathered the crisis</b>.",
+    "ko": "회사는 위기를 견뎌 냈다."
+   }
+  ],
+  "note": "weather the storm도 같은 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "defuse a crisis",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "위기를 진정시키다",
+  "meaning_en": "To make a dangerous situation calmer.",
+  "examples": [
+   {
+    "en": "Diplomats worked to <b>defuse the crisis</b>.",
+    "ko": "외교관들이 위기를 진정시키려 애썼다."
+   }
+  ],
+  "note": "defuse는 폭탄 뇌관을 제거하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heighten tensions",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "긴장을 고조시키다",
+  "meaning_en": "To make a situation more tense.",
+  "examples": [
+   {
+    "en": "The missile test <b>heightened tensions</b>.",
+    "ko": "미사일 시험이 긴장을 고조시켰다."
+   }
+  ],
+  "note": "heighten은 높이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inflame tensions",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "갈등에 불을 지피다",
+  "meaning_en": "To make conflict much worse.",
+  "examples": [
+   {
+    "en": "His comments <b>inflamed tensions</b>.",
+    "ko": "그의 발언이 갈등에 불을 지폈다."
+   }
+  ],
+  "note": "inflame은 불붙이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "quell unrest",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소요를 진압하다",
+  "meaning_en": "To stop public disorder.",
+  "examples": [
+   {
+    "en": "Troops were sent to <b>quell</b> the <b>unrest</b>.",
+    "ko": "소요 진압을 위해 군대가 파견됐다."
+   }
+  ],
+  "note": "quell은 진압하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "provoke outrage",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공분을 일으키다",
+  "meaning_en": "To cause strong public anger.",
+  "examples": [
+   {
+    "en": "The decision <b>provoked outrage</b>.",
+    "ko": "그 결정은 공분을 일으켰다."
+   }
+  ],
+  "note": "provoke는 유발하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "face backlash",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "역풍을 맞다",
+  "meaning_en": "To receive strong negative reactions.",
+  "examples": [
+   {
+    "en": "The company <b>faced backlash</b> over the ad.",
+    "ko": "회사는 그 광고로 역풍을 맞았다."
+   }
+  ],
+  "note": "backlash는 반발이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dampen hopes",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기대를 꺾다",
+  "meaning_en": "To make people less hopeful.",
+  "examples": [
+   {
+    "en": "The bad data <b>dampened hopes</b> of recovery.",
+    "ko": "나쁜 지표가 회복 기대를 꺾었다."
+   }
+  ],
+  "note": "dampen은 축축하게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raise hopes",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기대를 높이다",
+  "meaning_en": "To make people more hopeful.",
+  "examples": [
+   {
+    "en": "The talks <b>raised hopes</b> for peace.",
+    "ko": "회담이 평화에 대한 기대를 높였다."
+   }
+  ],
+  "note": "raise는 올리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enact legislation",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법을 제정하다",
+  "meaning_en": "To make a law official.",
+  "examples": [
+   {
+    "en": "Congress <b>enacted legislation</b> to protect workers.",
+    "ko": "의회가 노동자 보호법을 제정했다."
+   }
+  ],
+  "note": "enact는 제정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tighten regulations",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "규제를 강화하다",
+  "meaning_en": "To make rules stricter.",
+  "examples": [
+   {
+    "en": "The EU <b>tightened regulations</b> on plastics.",
+    "ko": "EU가 플라스틱 규제를 강화했다."
+   }
+  ],
+  "note": "tighten은 조이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "open an investigation",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "수사에 착수하다",
+  "meaning_en": "To start investigating officially.",
+  "examples": [
+   {
+    "en": "Police have <b>opened an investigation</b>.",
+    "ko": "경찰이 수사에 착수했다."
+   }
+  ],
+  "note": "launch an investigation도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "topple a government",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정부를 무너뜨리다",
+  "meaning_en": "To cause a government to lose power.",
+  "examples": [
+   {
+    "en": "Mass protests <b>toppled the government</b>.",
+    "ko": "대규모 시위가 정부를 무너뜨렸다."
+   }
+  ],
+  "note": "topple은 넘어뜨리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "declare independence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "독립을 선언하다",
+  "meaning_en": "To announce a country is independent.",
+  "examples": [
+   {
+    "en": "The region <b>declared independence</b> in 1991.",
+    "ko": "그 지역은 1991년에 독립을 선언했다."
+   }
+  ],
+  "note": "declaration of independence는 독립 선언이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "recall an ambassador",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "대사를 소환하다",
+  "meaning_en": "To order an ambassador to come home.",
+  "examples": [
+   {
+    "en": "The country <b>recalled its ambassador</b> in protest.",
+    "ko": "그 나라는 항의 표시로 대사를 소환했다."
+   }
+  ],
+  "note": "recall은 불러들이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hike interest rates",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "금리를 인상하다",
+  "meaning_en": "To raise interest rates sharply.",
+  "examples": [
+   {
+    "en": "The central bank <b>hiked interest rates</b> again.",
+    "ko": "중앙은행이 또 금리를 인상했다."
+   }
+  ],
+  "note": "hike는 신문에서 쓰는 인상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "attract investment",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "투자를 유치하다",
+  "meaning_en": "To get people to invest money.",
+  "examples": [
+   {
+    "en": "The city wants to <b>attract</b> foreign <b>investment</b>.",
+    "ko": "시는 외국인 투자를 유치하고 싶어 한다."
+   }
+  ],
+  "note": "attract는 끌어들이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "file for bankruptcy",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "파산 신청을 하다",
+  "meaning_en": "To officially ask to be declared bankrupt.",
+  "examples": [
+   {
+    "en": "The retailer <b>filed for bankruptcy</b>.",
+    "ko": "그 소매업체가 파산 신청을 했다."
+   }
+  ],
+  "note": "bankrupt는 형용사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "preserve biodiversity",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "생물 다양성을 보존하다",
+  "meaning_en": "To protect the variety of living things.",
+  "examples": [
+   {
+    "en": "Wetlands help <b>preserve biodiversity</b>.",
+    "ko": "습지는 생물 다양성 보존에 도움이 된다."
+   }
+  ],
+  "note": "biodiversity는 생물 다양성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pool resources",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "자원을 한데 모으다",
+  "meaning_en": "To combine money or effort.",
+  "examples": [
+   {
+    "en": "The neighbors <b>pooled resources</b> to buy a mower.",
+    "ko": "이웃들이 돈을 모아 잔디깎이를 샀다."
+   }
+  ],
+  "note": "pool은 모으다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "drain resources",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "자원을 고갈시키다",
+  "meaning_en": "To use up money or energy.",
+  "examples": [
+   {
+    "en": "The project <b>drained</b> our <b>resources</b>.",
+    "ko": "그 프로젝트가 우리 자원을 고갈시켰다."
+   }
+  ],
+  "note": "drain은 빼내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "divert funds",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "자금을 전용하다",
+  "meaning_en": "To use money for a different purpose.",
+  "examples": [
+   {
+    "en": "They <b>diverted funds</b> to the new project.",
+    "ko": "그들은 자금을 새 프로젝트로 돌렸다."
+   }
+  ],
+  "note": "divert는 돌리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "embezzle funds",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "자금을 횡령하다",
+  "meaning_en": "To steal money you are trusted with.",
+  "examples": [
+   {
+    "en": "The manager <b>embezzled funds</b> for years.",
+    "ko": "그 관리자는 수년간 자금을 횡령했다."
+   }
+  ],
+  "note": "embezzlement는 횡령이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raise capital",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "자본을 조달하다",
+  "meaning_en": "To get money to start or grow a business.",
+  "examples": [
+   {
+    "en": "The startup <b>raised capital</b> from investors.",
+    "ko": "그 스타트업은 투자자들에게서 자본을 조달했다."
+   }
+  ],
+  "note": "capital은 자본이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inject capital",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "자본을 투입하다",
+  "meaning_en": "To put money into a business.",
+  "examples": [
+   {
+    "en": "The government <b>injected capital</b> into the banks.",
+    "ko": "정부가 은행에 자본을 투입했다."
+   }
+  ],
+  "note": "inject는 주입하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "freeze assets",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "자산을 동결하다",
+  "meaning_en": "To stop someone from using their money.",
+  "examples": [
+   {
+    "en": "The court <b>froze</b> his <b>assets</b>.",
+    "ko": "법원이 그의 자산을 동결했다."
+   }
+  ],
+  "note": "asset freeze는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "seize assets",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "자산을 압류하다",
+  "meaning_en": "To take property by legal force.",
+  "examples": [
+   {
+    "en": "Authorities <b>seized</b> the gang's <b>assets</b>.",
+    "ko": "당국이 조직의 자산을 압류했다."
+   }
+  ],
+  "note": "seize는 붙잡다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "liquidate assets",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "자산을 처분하다",
+  "meaning_en": "To sell property to get cash.",
+  "examples": [
+   {
+    "en": "The firm had to <b>liquidate</b> its <b>assets</b>.",
+    "ko": "회사는 자산을 처분해야 했다."
+   }
+  ],
+  "note": "liquid는 유동성 있는이에요."
+ }
+]

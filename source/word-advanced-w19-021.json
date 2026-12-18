@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "write off debt",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "부채를 탕감하다",
+  "meaning_en": "To cancel a debt.",
+  "examples": [
+   {
+    "en": "The bank <b>wrote off</b> the <b>debt</b>.",
+    "ko": "은행이 그 부채를 탕감했다."
+   }
+  ],
+  "note": "write-off는 대손 처리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "restructure debt",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "채무를 재조정하다",
+  "meaning_en": "To change the terms of a debt.",
+  "examples": [
+   {
+    "en": "The country needs to <b>restructure</b> its <b>debt</b>.",
+    "ko": "그 나라는 채무를 재조정해야 한다."
+   }
+  ],
+  "note": "restructure는 구조 조정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "default on a loan",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "대출금을 갚지 못하다",
+  "meaning_en": "To fail to repay a loan.",
+  "examples": [
+   {
+    "en": "Many people <b>defaulted on</b> their <b>loans</b>.",
+    "ko": "많은 사람이 대출금을 갚지 못했다."
+   }
+  ],
+  "note": "default는 채무 불이행이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "service a debt",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "부채 이자를 갚다",
+  "meaning_en": "To pay interest on a debt.",
+  "examples": [
+   {
+    "en": "They can barely <b>service the debt</b>.",
+    "ko": "그들은 부채 이자도 간신히 갚는다."
+   }
+  ],
+  "note": "debt service는 원리금 상환이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "float a company",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "회사를 상장하다",
+  "meaning_en": "To sell company shares to the public.",
+  "examples": [
+   {
+    "en": "They plan to <b>float the company</b> next year.",
+    "ko": "그들은 내년에 회사를 상장할 계획이다."
+   }
+  ],
+  "note": "영국식 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "go public",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "상장하다, 공개하다",
+  "meaning_en": "To start selling shares, or to reveal information.",
+  "examples": [
+   {
+    "en": "The startup will <b>go public</b> in March.",
+    "ko": "그 스타트업은 3월에 상장한다."
+   }
+  ],
+  "note": "비밀을 공개한다는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "issue shares",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "주식을 발행하다",
+  "meaning_en": "To create and sell new shares.",
+  "examples": [
+   {
+    "en": "The firm <b>issued</b> new <b>shares</b> to raise money.",
+    "ko": "회사는 자금 조달을 위해 신주를 발행했다."
+   }
+  ],
+  "note": "share는 주식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "buy back shares",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "자사주를 매입하다",
+  "meaning_en": "For a company to buy its own stock.",
+  "examples": [
+   {
+    "en": "Apple <b>bought back shares</b> worth billions.",
+    "ko": "애플이 수십억 달러어치 자사주를 매입했다."
+   }
+  ],
+  "note": "buyback은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "post a loss",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "적자를 기록하다",
+  "meaning_en": "To report losing money.",
+  "examples": [
+   {
+    "en": "The airline <b>posted a loss</b> for the year.",
+    "ko": "그 항공사는 연간 적자를 기록했다."
+   }
+  ],
+  "note": "post는 발표하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "post a profit",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "흑자를 기록하다",
+  "meaning_en": "To report making money.",
+  "examples": [
+   {
+    "en": "The company <b>posted a</b> record <b>profit</b>.",
+    "ko": "회사가 사상 최대 흑자를 기록했다."
+   }
+  ],
+  "note": "post a loss의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "turn a profit",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "이익을 내다",
+  "meaning_en": "To start making money.",
+  "examples": [
+   {
+    "en": "The café <b>turned a profit</b> in its first year.",
+    "ko": "그 카페는 첫해에 이익을 냈다."
+   }
+  ],
+  "note": "turn은 만들어 내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "report earnings",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "실적을 발표하다",
+  "meaning_en": "To announce company profits.",
+  "examples": [
+   {
+    "en": "Tech giants <b>report earnings</b> this week.",
+    "ko": "대형 기술 기업들이 이번 주 실적을 발표한다."
+   }
+  ],
+  "note": "earnings season은 실적 시즌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "miss targets",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "목표에 못 미치다",
+  "meaning_en": "To fail to reach goals.",
+  "examples": [
+   {
+    "en": "The team <b>missed</b> its sales <b>targets</b>.",
+    "ko": "팀이 판매 목표에 못 미쳤다."
+   }
+  ],
+  "note": "hit targets는 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exceed forecasts",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "예상치를 웃돌다",
+  "meaning_en": "To be better than predicted.",
+  "examples": [
+   {
+    "en": "Sales <b>exceeded forecasts</b>.",
+    "ko": "매출이 예상치를 웃돌았다."
+   }
+  ],
+  "note": "forecast는 예측이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "revise forecasts",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "전망을 수정하다",
+  "meaning_en": "To change predictions.",
+  "examples": [
+   {
+    "en": "The bank <b>revised</b> its growth <b>forecasts</b>.",
+    "ko": "은행이 성장 전망을 수정했다."
+   }
+  ],
+  "note": "revise up/down처럼 방향을 붙여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cut forecasts",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "전망치를 낮추다",
+  "meaning_en": "To lower predictions.",
+  "examples": [
+   {
+    "en": "The IMF <b>cut</b> its <b>forecasts</b> for Asia.",
+    "ko": "IMF가 아시아 전망치를 낮췄다."
+   }
+  ],
+  "note": "downgrade와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hedge risks",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "위험을 회피하다",
+  "meaning_en": "To protect against possible losses.",
+  "examples": [
+   {
+    "en": "Investors buy gold to <b>hedge risks</b>.",
+    "ko": "투자자들은 위험 회피를 위해 금을 산다."
+   }
+  ],
+  "note": "hedge는 울타리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mitigate risks",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "위험을 완화하다",
+  "meaning_en": "To make risks less serious.",
+  "examples": [
+   {
+    "en": "We took steps to <b>mitigate</b> the <b>risks</b>.",
+    "ko": "우리는 위험을 완화하기 위한 조치를 취했다."
+   }
+  ],
+  "note": "mitigate는 경감하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "assess risks",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "위험을 평가하다",
+  "meaning_en": "To judge how dangerous something is.",
+  "examples": [
+   {
+    "en": "Engineers <b>assessed</b> the <b>risks</b> carefully.",
+    "ko": "엔지니어들이 위험을 신중히 평가했다."
+   }
+  ],
+  "note": "risk assessment는 위험 평가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "offset costs",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "비용을 상쇄하다",
+  "meaning_en": "To balance costs with gains.",
+  "examples": [
+   {
+    "en": "Savings will <b>offset</b> the <b>costs</b>.",
+    "ko": "절감액이 비용을 상쇄할 것이다."
+   }
+  ],
+  "note": "offset은 상쇄하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pass on costs",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "비용을 전가하다",
+  "meaning_en": "To make customers pay higher costs.",
+  "examples": [
+   {
+    "en": "Shops <b>passed on</b> the <b>costs</b> to shoppers.",
+    "ko": "가게들이 비용을 소비자에게 전가했다."
+   }
+  ],
+  "note": "pass on은 넘기다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "absorb costs",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "비용을 떠안다",
+  "meaning_en": "To pay extra costs yourself.",
+  "examples": [
+   {
+    "en": "The company will <b>absorb the costs</b>.",
+    "ko": "회사가 비용을 떠안을 것이다."
+   }
+  ],
+  "note": "absorb는 흡수하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "expand operations",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사업을 확장하다",
+  "meaning_en": "To grow a business into new areas.",
+  "examples": [
+   {
+    "en": "They <b>expanded operations</b> to Europe.",
+    "ko": "그들은 유럽으로 사업을 확장했다."
+   }
+  ],
+  "note": "operations는 사업, 운영이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "outsource production",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "생산을 외주화하다",
+  "meaning_en": "To have another company make your products.",
+  "examples": [
+   {
+    "en": "Many firms <b>outsource production</b> to Asia.",
+    "ko": "많은 기업이 아시아에 생산을 외주화한다."
+   }
+  ],
+  "note": "outsource는 외부에 맡기다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ramp up production",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "생산을 늘리다",
+  "meaning_en": "To increase production quickly.",
+  "examples": [
+   {
+    "en": "The factory <b>ramped up production</b>.",
+    "ko": "공장이 생산을 늘렸다."
+   }
+  ],
+  "note": "ramp up은 급속히 늘리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "halt production",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "생산을 중단하다",
+  "meaning_en": "To stop making products.",
+  "examples": [
+   {
+    "en": "The strike <b>halted production</b>.",
+    "ko": "파업으로 생산이 중단됐다."
+   }
+  ],
+  "note": "halt는 멈추다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "roll out a product",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제품을 출시하다",
+  "meaning_en": "To introduce a new product gradually.",
+  "examples": [
+   {
+    "en": "They will <b>roll out the product</b> nationwide.",
+    "ko": "그들은 제품을 전국에 출시할 것이다."
+   }
+  ],
+  "note": "rollout은 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spearhead a campaign",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "캠페인을 선도하다",
+  "meaning_en": "To lead an effort.",
+  "examples": [
+   {
+    "en": "She <b>spearheaded a campaign</b> for clean water.",
+    "ko": "그녀는 깨끗한 물을 위한 캠페인을 이끌었다."
+   }
+  ],
+  "note": "spearhead는 창끝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mount a challenge",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "도전장을 내밀다",
+  "meaning_en": "To start an organized attempt to compete.",
+  "examples": [
+   {
+    "en": "He <b>mounted a challenge</b> for the leadership.",
+    "ko": "그는 당 대표 자리에 도전장을 내밀었다."
+   }
+  ],
+  "note": "mount는 시작하다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rise to the challenge",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "난관에 맞서 해내다",
+  "meaning_en": "To deal successfully with a difficulty.",
+  "examples": [
+   {
+    "en": "The team <b>rose to the challenge</b>.",
+    "ko": "팀은 난관에 맞서 해냈다."
+   }
+  ],
+  "note": "칭찬할 때 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "compound a problem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문제를 악화시키다",
+  "meaning_en": "To make a problem worse.",
+  "examples": [
+   {
+    "en": "Lying only <b>compounded the problem</b>.",
+    "ko": "거짓말은 문제를 악화시켰을 뿐이다."
+   }
+  ],
+  "note": "compound는 복리라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "alleviate poverty",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "빈곤을 완화하다",
+  "meaning_en": "To reduce poverty.",
+  "examples": [
+   {
+    "en": "Education helps <b>alleviate poverty</b>.",
+    "ko": "교육은 빈곤 완화에 도움이 된다."
+   }
+  ],
+  "note": "alleviate는 덜어 주다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "eradicate poverty",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "빈곤을 퇴치하다",
+  "meaning_en": "To end poverty completely.",
+  "examples": [
+   {
+    "en": "The UN aims to <b>eradicate poverty</b>.",
+    "ko": "유엔은 빈곤 퇴치를 목표로 한다."
+   }
+  ],
+  "note": "eradicate는 근절하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "combat crime",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "범죄와 싸우다",
+  "meaning_en": "To fight against crime.",
+  "examples": [
+   {
+    "en": "The city hired more police to <b>combat crime</b>.",
+    "ko": "시는 범죄 퇴치를 위해 경찰을 더 고용했다."
+   }
+  ],
+  "note": "combat은 전투예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "curb emissions",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "배출을 억제하다",
+  "meaning_en": "To limit pollution released.",
+  "examples": [
+   {
+    "en": "Countries agreed to <b>curb emissions</b>.",
+    "ko": "각국이 배출 억제에 합의했다."
+   }
+  ],
+  "note": "curb는 억제하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "offset emissions",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "배출량을 상쇄하다",
+  "meaning_en": "To balance pollution by doing something good.",
+  "examples": [
+   {
+    "en": "Planting trees can <b>offset emissions</b>.",
+    "ko": "나무 심기로 배출량을 상쇄할 수 있다."
+   }
+  ],
+  "note": "carbon offset은 탄소 상쇄예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conserve energy",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "에너지를 절약하다",
+  "meaning_en": "To use less energy.",
+  "examples": [
+   {
+    "en": "Turn off lights to <b>conserve energy</b>.",
+    "ko": "에너지 절약을 위해 불을 꺼."
+   }
+  ],
+  "note": "conserve는 보존하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "generate electricity",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "전기를 생산하다",
+  "meaning_en": "To produce electrical power.",
+  "examples": [
+   {
+    "en": "Wind farms <b>generate electricity</b>.",
+    "ko": "풍력 발전소는 전기를 생산한다."
+   }
+  ],
+  "note": "generate는 발생시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "protect habitats",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "서식지를 보호하다",
+  "meaning_en": "To keep animals' homes safe.",
+  "examples": [
+   {
+    "en": "We must <b>protect</b> natural <b>habitats</b>.",
+    "ko": "우리는 자연 서식지를 보호해야 한다."
+   }
+  ],
+  "note": "habitat은 서식지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "restore ecosystems",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "생태계를 복원하다",
+  "meaning_en": "To bring nature back to health.",
+  "examples": [
+   {
+    "en": "The project aims to <b>restore ecosystems</b>.",
+    "ko": "그 사업은 생태계 복원을 목표로 한다."
+   }
+  ],
+  "note": "ecosystem은 생태계예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "neutralize a threat",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "위협을 제거하다",
+  "meaning_en": "To make a danger harmless.",
+  "examples": [
+   {
+    "en": "Security forces <b>neutralized the threat</b>.",
+    "ko": "보안군이 위협을 제거했다."
+   }
+  ],
+  "note": "neutralize는 무력화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "avert disaster",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "참사를 막다",
+  "meaning_en": "To prevent a disaster.",
+  "examples": [
+   {
+    "en": "The pilot's skill <b>averted disaster</b>.",
+    "ko": "조종사의 기량이 참사를 막았다."
+   }
+  ],
+  "note": "narrowly avert는 간신히 막다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inflict damage",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "피해를 입히다",
+  "meaning_en": "To cause harm.",
+  "examples": [
+   {
+    "en": "The storm <b>inflicted</b> heavy <b>damage</b>.",
+    "ko": "폭풍이 큰 피해를 입혔다."
+   }
+  ],
+  "note": "inflict는 가하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sustain injuries",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "부상을 입다",
+  "meaning_en": "To be injured.",
+  "examples": [
+   {
+    "en": "Two people <b>sustained</b> minor <b>injuries</b>.",
+    "ko": "두 명이 경상을 입었다."
+   }
+  ],
+  "note": "뉴스에서 쓰는 격식 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "suffer losses",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "손실을 입다",
+  "meaning_en": "To lose money or people.",
+  "examples": [
+   {
+    "en": "Farmers <b>suffered</b> huge <b>losses</b>.",
+    "ko": "농민들이 큰 손실을 입었다."
+   }
+  ],
+  "note": "suffer는 겪다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incur losses",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "손실을 보다",
+  "meaning_en": "To lose money as a result of something.",
+  "examples": [
+   {
+    "en": "The firm <b>incurred losses</b> last quarter.",
+    "ko": "회사는 지난 분기에 손실을 봤다."
+   }
+  ],
+  "note": "incur는 초래하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "claim lives",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "목숨을 앗아 가다",
+  "meaning_en": "To cause deaths.",
+  "examples": [
+   {
+    "en": "The earthquake <b>claimed</b> hundreds of <b>lives</b>.",
+    "ko": "지진으로 수백 명이 목숨을 잃었다."
+   }
+  ],
+  "note": "claim은 앗아 가다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "save lives",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "생명을 구하다",
+  "meaning_en": "To stop people from dying.",
+  "examples": [
+   {
+    "en": "Seat belts <b>save lives</b>.",
+    "ko": "안전벨트는 생명을 구한다."
+   }
+  ],
+  "note": "lifesaver는 구세주예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "evacuate residents",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "주민을 대피시키다",
+  "meaning_en": "To move people away from danger.",
+  "examples": [
+   {
+    "en": "Police <b>evacuated residents</b> near the fire.",
+    "ko": "경찰이 화재 인근 주민을 대피시켰다."
+   }
+  ],
+  "note": "evacuation은 대피예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raise the alarm",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경보를 울리다, 경고하다",
+  "meaning_en": "To warn people about danger.",
+  "examples": [
+   {
+    "en": "A neighbor <b>raised the alarm</b>.",
+    "ko": "한 이웃이 경보를 울렸다."
+   }
+  ],
+  "note": "sound the alarm과 같아요."
+ }
+]

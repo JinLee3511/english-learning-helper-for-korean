@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "ease sanctions",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "제재를 완화하다",
+  "meaning_en": "To make sanctions less strict.",
+  "examples": [
+   {
+    "en": "The US agreed to <b>ease sanctions</b>.",
+    "ko": "미국이 제재 완화에 동의했다."
+   }
+  ],
+  "note": "sanction은 제재예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impose a ban",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "금지 조치를 내리다",
+  "meaning_en": "To officially forbid something.",
+  "examples": [
+   {
+    "en": "The city <b>imposed a ban</b> on fireworks.",
+    "ko": "시가 폭죽 금지 조치를 내렸다."
+   }
+  ],
+  "note": "impose는 부과하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lift a ban",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "금지를 해제하다",
+  "meaning_en": "To end an official ban.",
+  "examples": [
+   {
+    "en": "The government <b>lifted the ban</b> on imports.",
+    "ko": "정부가 수입 금지를 해제했다."
+   }
+  ],
+  "note": "lift는 들어 올리다, 해제하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impose a tax",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "세금을 부과하다",
+  "meaning_en": "To make people pay a new tax.",
+  "examples": [
+   {
+    "en": "They <b>imposed a tax</b> on sugary drinks.",
+    "ko": "그들은 설탕 음료에 세금을 부과했다."
+   }
+  ],
+  "note": "impose A on B 구조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "levy a tax",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "세금을 징수하다",
+  "meaning_en": "To officially demand a tax.",
+  "examples": [
+   {
+    "en": "The state <b>levies a tax</b> on fuel.",
+    "ko": "주 정부는 연료에 세금을 징수한다."
+   }
+  ],
+  "note": "levy는 격식 있는 부과하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cut taxes",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "세금을 인하하다",
+  "meaning_en": "To lower taxes.",
+  "examples": [
+   {
+    "en": "The party promised to <b>cut taxes</b>.",
+    "ko": "그 당은 감세를 약속했다."
+   }
+  ],
+  "note": "tax cut은 명사로 감세예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "evade taxes",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "탈세하다",
+  "meaning_en": "To illegally avoid paying taxes.",
+  "examples": [
+   {
+    "en": "The businessman was jailed for <b>evading taxes</b>.",
+    "ko": "그 사업가는 탈세로 수감됐다."
+   }
+  ],
+  "note": "tax evasion은 불법, tax avoidance는 합법적 절세예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "amend a law",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법을 개정하다",
+  "meaning_en": "To change part of a law.",
+  "examples": [
+   {
+    "en": "Lawmakers voted to <b>amend the law</b>.",
+    "ko": "국회의원들이 법 개정안에 찬성표를 던졌다."
+   }
+  ],
+  "note": "amendment는 개정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "uphold the law",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법을 수호하다",
+  "meaning_en": "To make sure the law is obeyed.",
+  "examples": [
+   {
+    "en": "Judges must <b>uphold the law</b>.",
+    "ko": "판사는 법을 수호해야 한다."
+   }
+  ],
+  "note": "uphold는 지지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flout the rules",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "규칙을 대놓고 무시하다",
+  "meaning_en": "To openly break the rules.",
+  "examples": [
+   {
+    "en": "Some drivers <b>flout the rules</b>.",
+    "ko": "일부 운전자들은 규칙을 대놓고 무시한다."
+   }
+  ],
+  "note": "flout와 flaunt(과시하다)를 혼동하지 마세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "settle a lawsuit",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소송을 합의로 끝내다",
+  "meaning_en": "To end a legal case by agreement.",
+  "examples": [
+   {
+    "en": "The company <b>settled the lawsuit</b> for $2 million.",
+    "ko": "회사는 200만 달러에 소송을 합의했다."
+   }
+  ],
+  "note": "settle out of court는 법정 밖 합의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "face charges",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기소되다, 혐의를 받다",
+  "meaning_en": "To be accused of a crime officially.",
+  "examples": [
+   {
+    "en": "He <b>faces charges</b> of fraud.",
+    "ko": "그는 사기 혐의로 기소될 처지다."
+   }
+  ],
+  "note": "charge는 혐의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bring charges",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기소하다",
+  "meaning_en": "To officially accuse someone of a crime.",
+  "examples": [
+   {
+    "en": "Prosecutors decided not to <b>bring charges</b>.",
+    "ko": "검찰은 기소하지 않기로 했다."
+   }
+  ],
+  "note": "bring charges against ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "file charges",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "고소하다",
+  "meaning_en": "To make an official accusation.",
+  "examples": [
+   {
+    "en": "She <b>filed charges</b> against her neighbor.",
+    "ko": "그녀는 이웃을 고소했다."
+   }
+  ],
+  "note": "미국에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grant bail",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보석을 허가하다",
+  "meaning_en": "To let an accused person leave jail before trial.",
+  "examples": [
+   {
+    "en": "The judge <b>granted bail</b>.",
+    "ko": "판사가 보석을 허가했다."
+   }
+  ],
+  "note": "bail은 보석금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deny bail",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보석을 불허하다",
+  "meaning_en": "To refuse to release someone before trial.",
+  "examples": [
+   {
+    "en": "He was <b>denied bail</b>.",
+    "ko": "그는 보석이 불허됐다."
+   }
+  ],
+  "note": "수동태로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "post bail",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보석금을 내다",
+  "meaning_en": "To pay money so someone can leave jail.",
+  "examples": [
+   {
+    "en": "His family <b>posted bail</b>.",
+    "ko": "그의 가족이 보석금을 냈다."
+   }
+  ],
+  "note": "make bail이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hand down a sentence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "형을 선고하다",
+  "meaning_en": "To officially give a punishment.",
+  "examples": [
+   {
+    "en": "The court <b>handed down</b> a ten-year <b>sentence</b>.",
+    "ko": "법원이 징역 10년을 선고했다."
+   }
+  ],
+  "note": "sentence는 문장 말고 형벌이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reduce a sentence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "형을 감형하다",
+  "meaning_en": "To make a punishment shorter.",
+  "examples": [
+   {
+    "en": "His <b>sentence</b> was <b>reduced</b> on appeal.",
+    "ko": "그는 항소심에서 감형됐다."
+   }
+  ],
+  "note": "reduce는 줄이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "commute a sentence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "형을 감형하다(행정)",
+  "meaning_en": "To officially change a punishment to a lighter one.",
+  "examples": [
+   {
+    "en": "The president <b>commuted</b> her <b>sentence</b>.",
+    "ko": "대통령이 그녀의 형을 감형했다."
+   }
+  ],
+  "note": "commute는 통근하다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "appeal a verdict",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "판결에 항소하다",
+  "meaning_en": "To ask a higher court to change a decision.",
+  "examples": [
+   {
+    "en": "The defense will <b>appeal the verdict</b>.",
+    "ko": "피고 측은 판결에 항소할 것이다."
+   }
+  ],
+  "note": "verdict는 평결이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overturn a verdict",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "판결을 뒤집다",
+  "meaning_en": "To cancel a court decision.",
+  "examples": [
+   {
+    "en": "The higher court <b>overturned the verdict</b>.",
+    "ko": "상급 법원이 판결을 뒤집었다."
+   }
+  ],
+  "note": "overturn은 뒤집다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "return a verdict",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "평결을 내리다",
+  "meaning_en": "For a jury to announce its decision.",
+  "examples": [
+   {
+    "en": "The jury <b>returned a verdict</b> of guilty.",
+    "ko": "배심원단이 유죄 평결을 내렸다."
+   }
+  ],
+  "note": "reach a verdict와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "issue a warrant",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "영장을 발부하다",
+  "meaning_en": "To officially authorize an arrest or search.",
+  "examples": [
+   {
+    "en": "A judge <b>issued a warrant</b> for his arrest.",
+    "ko": "판사가 그의 체포 영장을 발부했다."
+   }
+  ],
+  "note": "warrant는 영장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "execute a warrant",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "영장을 집행하다",
+  "meaning_en": "To carry out an arrest or search warrant.",
+  "examples": [
+   {
+    "en": "Officers <b>executed the warrant</b> at dawn.",
+    "ko": "경찰이 새벽에 영장을 집행했다."
+   }
+  ],
+  "note": "execute는 집행하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "obtain a warrant",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "영장을 받아 내다",
+  "meaning_en": "To get legal permission to search or arrest.",
+  "examples": [
+   {
+    "en": "Police need to <b>obtain a warrant</b> first.",
+    "ko": "경찰은 먼저 영장을 받아야 한다."
+   }
+  ],
+  "note": "obtain은 얻다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conduct an inquiry",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "조사를 벌이다",
+  "meaning_en": "To officially investigate something.",
+  "examples": [
+   {
+    "en": "The ministry will <b>conduct an inquiry</b>.",
+    "ko": "부처가 조사를 벌일 예정이다."
+   }
+  ],
+  "note": "inquiry는 조사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "obstruct justice",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사법을 방해하다",
+  "meaning_en": "To illegally interfere with an investigation.",
+  "examples": [
+   {
+    "en": "He was accused of <b>obstructing justice</b>.",
+    "ko": "그는 사법 방해 혐의를 받았다."
+   }
+  ],
+  "note": "obstruction of justice는 명사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pervert the course of justice",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사법 절차를 방해하다",
+  "meaning_en": "To act to prevent a fair legal outcome.",
+  "examples": [
+   {
+    "en": "She was charged with <b>perverting the course of justice</b>.",
+    "ko": "그녀는 사법 절차 방해 혐의로 기소됐다."
+   }
+  ],
+  "note": "영국 법률 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "seek asylum",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "망명을 신청하다",
+  "meaning_en": "To ask another country for protection.",
+  "examples": [
+   {
+    "en": "Thousands <b>seek asylum</b> every year.",
+    "ko": "매년 수천 명이 망명을 신청한다."
+   }
+  ],
+  "note": "asylum seeker는 망명 신청자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grant asylum",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "망명을 허가하다",
+  "meaning_en": "To give someone protection in your country.",
+  "examples": [
+   {
+    "en": "Canada <b>granted</b> him <b>asylum</b>.",
+    "ko": "캐나다가 그의 망명을 허가했다."
+   }
+  ],
+  "note": "grant는 허가하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deport immigrants",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "이민자를 추방하다",
+  "meaning_en": "To force immigrants to leave a country.",
+  "examples": [
+   {
+    "en": "The policy aims to <b>deport</b> illegal <b>immigrants</b>.",
+    "ko": "그 정책은 불법 이민자 추방을 목표로 한다."
+   }
+  ],
+  "note": "deportation은 추방이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "call an election",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "선거를 실시하다",
+  "meaning_en": "To announce that an election will happen.",
+  "examples": [
+   {
+    "en": "The prime minister <b>called an</b> early <b>election</b>.",
+    "ko": "총리가 조기 선거를 발표했다."
+   }
+  ],
+  "note": "snap election은 기습 조기 선거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rig an election",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "선거를 조작하다",
+  "meaning_en": "To dishonestly control election results.",
+  "examples": [
+   {
+    "en": "They were accused of <b>rigging the election</b>.",
+    "ko": "그들은 선거 조작 혐의를 받았다."
+   }
+  ],
+  "note": "rig는 조작하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "contest an election",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "선거에 출마하다, 결과에 이의를 제기하다",
+  "meaning_en": "To run in or challenge an election.",
+  "examples": [
+   {
+    "en": "He plans to <b>contest the election</b> results.",
+    "ko": "그는 선거 결과에 이의를 제기할 계획이다."
+   }
+  ],
+  "note": "문맥에 따라 뜻이 달라져요."
+ },
+ {
+  "level": "advanced",
+  "expression": "win a landslide",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "압승하다",
+  "meaning_en": "To win an election by a huge margin.",
+  "examples": [
+   {
+    "en": "The party <b>won a landslide</b>.",
+    "ko": "그 당이 압승했다."
+   }
+  ],
+  "note": "landslide는 산사태예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "concede defeat",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "패배를 인정하다",
+  "meaning_en": "To admit you have lost.",
+  "examples": [
+   {
+    "en": "The candidate <b>conceded defeat</b> last night.",
+    "ko": "그 후보는 어젯밤 패배를 인정했다."
+   }
+  ],
+  "note": "concession speech는 패배 연설이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overthrow a regime",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정권을 전복하다",
+  "meaning_en": "To remove a government by force.",
+  "examples": [
+   {
+    "en": "Rebels tried to <b>overthrow the regime</b>.",
+    "ko": "반군이 정권 전복을 시도했다."
+   }
+  ],
+  "note": "regime은 주로 부정적인 정권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stage a coup",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "쿠데타를 일으키다",
+  "meaning_en": "To take power by force.",
+  "examples": [
+   {
+    "en": "The army <b>staged a coup</b>.",
+    "ko": "군이 쿠데타를 일으켰다."
+   }
+  ],
+  "note": "coup의 p는 발음하지 않아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impose a curfew",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "통행금지를 실시하다",
+  "meaning_en": "To order people to stay indoors at night.",
+  "examples": [
+   {
+    "en": "Authorities <b>imposed a curfew</b> after the riots.",
+    "ko": "폭동 이후 당국이 통행금지를 실시했다."
+   }
+  ],
+  "note": "curfew는 통금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lift a curfew",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "통행금지를 해제하다",
+  "meaning_en": "To end a curfew.",
+  "examples": [
+   {
+    "en": "The <b>curfew</b> was <b>lifted</b> a week later.",
+    "ko": "통행금지는 일주일 뒤 해제됐다."
+   }
+  ],
+  "note": "lift는 해제하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ratify a treaty",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "조약을 비준하다",
+  "meaning_en": "To formally approve a treaty.",
+  "examples": [
+   {
+    "en": "Parliament <b>ratified the treaty</b>.",
+    "ko": "의회가 조약을 비준했다."
+   }
+  ],
+  "note": "ratify는 비준하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "violate a treaty",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "조약을 위반하다",
+  "meaning_en": "To break the terms of a treaty.",
+  "examples": [
+   {
+    "en": "Both sides accused each other of <b>violating the treaty</b>.",
+    "ko": "양측이 서로 조약 위반을 주장했다."
+   }
+  ],
+  "note": "violate는 위반하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "negotiate a deal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "협상을 벌이다",
+  "meaning_en": "To discuss terms to reach an agreement.",
+  "examples": [
+   {
+    "en": "They're <b>negotiating a</b> trade <b>deal</b>.",
+    "ko": "그들은 무역 협상을 벌이고 있다."
+   }
+  ],
+  "note": "negotiate는 협상하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "seal a deal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약을 성사시키다",
+  "meaning_en": "To finalize an agreement.",
+  "examples": [
+   {
+    "en": "A handshake <b>sealed the deal</b>.",
+    "ko": "악수로 계약이 성사됐다."
+   }
+  ],
+  "note": "seal은 봉인하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clinch a deal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "거래를 따내다",
+  "meaning_en": "To successfully win an agreement.",
+  "examples": [
+   {
+    "en": "She <b>clinched the deal</b> with a great pitch.",
+    "ko": "그녀는 멋진 발표로 거래를 따냈다."
+   }
+  ],
+  "note": "clinch는 결정짓다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "break off talks",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "회담을 중단하다",
+  "meaning_en": "To stop negotiations suddenly.",
+  "examples": [
+   {
+    "en": "The union <b>broke off talks</b> with management.",
+    "ko": "노조가 사측과의 회담을 중단했다."
+   }
+  ],
+  "note": "break off는 끊다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "resume talks",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "회담을 재개하다",
+  "meaning_en": "To start negotiations again.",
+  "examples": [
+   {
+    "en": "The two countries agreed to <b>resume talks</b>.",
+    "ko": "양국이 회담 재개에 합의했다."
+   }
+  ],
+  "note": "resume은 재개하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stall talks",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "협상을 교착시키다",
+  "meaning_en": "To stop negotiations from moving forward.",
+  "examples": [
+   {
+    "en": "Disagreements <b>stalled the talks</b>.",
+    "ko": "이견으로 협상이 교착됐다."
+   }
+  ],
+  "note": "talks stalled처럼 자동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reach consensus",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "합의에 이르다",
+  "meaning_en": "To reach general agreement.",
+  "examples": [
+   {
+    "en": "The committee failed to <b>reach consensus</b>.",
+    "ko": "위원회는 합의에 이르지 못했다."
+   }
+  ],
+  "note": "consensus는 의견 일치예요."
+ }
+]

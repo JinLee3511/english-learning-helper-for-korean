@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "mentally exhausted",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "정신적으로 지친",
+  "meaning_en": "Very tired in the mind.",
+  "examples": [
+   {
+    "en": "I'm <b>mentally exhausted</b> from studying.",
+    "ko": "공부하느라 정신적으로 지쳤어."
+   }
+  ],
+  "note": "physically는 육체적으로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pose a threat",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "위협이 되다",
+  "meaning_en": "To be a danger.",
+  "examples": [
+   {
+    "en": "The storm <b>poses a threat</b> to the coast.",
+    "ko": "폭풍이 해안에 위협이 되고 있다."
+   }
+  ],
+  "note": "pose는 제기하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pose a risk",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "위험을 초래하다",
+  "meaning_en": "To create a danger.",
+  "examples": [
+   {
+    "en": "Old wiring can <b>pose a</b> fire <b>risk</b>.",
+    "ko": "낡은 배선은 화재 위험이 될 수 있다."
+   }
+  ],
+  "note": "risk는 위험이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pose a challenge",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "난관이 되다",
+  "meaning_en": "To be a difficult problem.",
+  "examples": [
+   {
+    "en": "The new rules <b>pose a challenge</b> for small firms.",
+    "ko": "새 규정은 소규모 업체에 난관이 된다."
+   }
+  ],
+  "note": "challenge는 도전 과제예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exert pressure",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "압력을 가하다",
+  "meaning_en": "To push someone to do something.",
+  "examples": [
+   {
+    "en": "Parents <b>exert</b> a lot of <b>pressure</b> on kids.",
+    "ko": "부모들은 아이들에게 큰 압박을 준다."
+   }
+  ],
+  "note": "exert는 가하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exert influence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "영향력을 행사하다",
+  "meaning_en": "To use power to affect something.",
+  "examples": [
+   {
+    "en": "Big companies <b>exert influence</b> on politics.",
+    "ko": "대기업은 정치에 영향력을 행사한다."
+   }
+  ],
+  "note": "influence는 영향력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bear in mind",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "명심하다",
+  "meaning_en": "To remember and consider.",
+  "examples": [
+   {
+    "en": "<b>Bear in mind</b> that the shop closes early.",
+    "ko": "가게가 일찍 닫는다는 걸 명심해."
+   }
+  ],
+  "note": "keep in mind와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "draw criticism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "비판을 받다",
+  "meaning_en": "To cause people to criticize.",
+  "examples": [
+   {
+    "en": "The ad <b>drew criticism</b> online.",
+    "ko": "그 광고는 온라인에서 비판을 받았다."
+   }
+  ],
+  "note": "draw는 끌어내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "attract criticism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "비판을 불러일으키다",
+  "meaning_en": "To make people criticize you.",
+  "examples": [
+   {
+    "en": "His comments <b>attracted criticism</b>.",
+    "ko": "그의 발언은 비판을 불러일으켰다."
+   }
+  ],
+  "note": "draw criticism과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "face criticism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "비판에 직면하다",
+  "meaning_en": "To be criticized.",
+  "examples": [
+   {
+    "en": "The minister <b>faced criticism</b> over the delay.",
+    "ko": "장관은 지연 문제로 비판에 직면했다."
+   }
+  ],
+  "note": "face는 직면하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "voice concern",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "우려를 표명하다",
+  "meaning_en": "To say you are worried.",
+  "examples": [
+   {
+    "en": "Experts <b>voiced concern</b> about the plan.",
+    "ko": "전문가들이 그 계획에 우려를 표명했다."
+   }
+  ],
+  "note": "voice는 표명하다라는 동사도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raise concerns",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "우려를 낳다",
+  "meaning_en": "To make people worried.",
+  "examples": [
+   {
+    "en": "The report <b>raised concerns</b> about safety.",
+    "ko": "그 보고서는 안전 문제에 대한 우려를 낳았다."
+   }
+  ],
+  "note": "raise는 일으키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "address concerns",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "우려를 해소하다",
+  "meaning_en": "To deal with people's worries.",
+  "examples": [
+   {
+    "en": "We will <b>address</b> your <b>concerns</b>.",
+    "ko": "여러분의 우려를 해소하겠습니다."
+   }
+  ],
+  "note": "address는 다루다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "address an issue",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "문제를 다루다",
+  "meaning_en": "To deal with a problem.",
+  "examples": [
+   {
+    "en": "We need to <b>address</b> this <b>issue</b> now.",
+    "ko": "이 문제를 지금 다뤄야 해."
+   }
+  ],
+  "note": "issue는 쟁점이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tackle a problem",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "문제에 달려들다",
+  "meaning_en": "To try hard to solve a problem.",
+  "examples": [
+   {
+    "en": "The city is <b>tackling the problem</b> of traffic.",
+    "ko": "시는 교통 문제 해결에 나서고 있다."
+   }
+  ],
+  "note": "tackle은 태클하다, 씨름하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "resolve a conflict",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "갈등을 해결하다",
+  "meaning_en": "To end a disagreement.",
+  "examples": [
+   {
+    "en": "Talking helps <b>resolve conflicts</b>.",
+    "ko": "대화는 갈등 해결에 도움이 된다."
+   }
+  ],
+  "note": "resolve는 해결하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "settle a dispute",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "분쟁을 해결하다",
+  "meaning_en": "To end an argument.",
+  "examples": [
+   {
+    "en": "They <b>settled the dispute</b> out of court.",
+    "ko": "그들은 법정 밖에서 분쟁을 해결했다."
+   }
+  ],
+  "note": "dispute는 분쟁이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strike a balance",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "균형을 맞추다",
+  "meaning_en": "To find a good middle point.",
+  "examples": [
+   {
+    "en": "It's hard to <b>strike a balance</b> between work and family.",
+    "ko": "일과 가정 사이의 균형을 맞추기는 어렵다."
+   }
+  ],
+  "note": "strike는 이루다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strike a deal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "거래를 성사시키다",
+  "meaning_en": "To make an agreement.",
+  "examples": [
+   {
+    "en": "The two companies <b>struck a deal</b>.",
+    "ko": "두 회사가 거래를 성사시켰다."
+   }
+  ],
+  "note": "make a deal보다 극적인 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "break a deadlock",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "교착 상태를 깨다",
+  "meaning_en": "To end a situation where no progress is made.",
+  "examples": [
+   {
+    "en": "New proposals <b>broke the deadlock</b>.",
+    "ko": "새 제안으로 교착 상태가 풀렸다."
+   }
+  ],
+  "note": "deadlock은 교착 상태예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gain momentum",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "탄력을 받다",
+  "meaning_en": "To grow stronger and faster.",
+  "examples": [
+   {
+    "en": "The campaign is <b>gaining momentum</b>.",
+    "ko": "그 캠페인은 탄력을 받고 있다."
+   }
+  ],
+  "note": "momentum은 추진력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lose momentum",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "동력을 잃다",
+  "meaning_en": "To slow down and become weaker.",
+  "examples": [
+   {
+    "en": "The project <b>lost momentum</b> after the summer.",
+    "ko": "여름이 지나자 프로젝트가 동력을 잃었다."
+   }
+  ],
+  "note": "gain momentum의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "build momentum",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "추진력을 쌓다",
+  "meaning_en": "To gradually grow stronger.",
+  "examples": [
+   {
+    "en": "Small wins help <b>build momentum</b>.",
+    "ko": "작은 성공이 추진력을 쌓는 데 도움이 된다."
+   }
+  ],
+  "note": "build는 쌓다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take precedence",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "우선하다",
+  "meaning_en": "To be more important.",
+  "examples": [
+   {
+    "en": "Safety <b>takes precedence</b> over speed.",
+    "ko": "안전이 속도보다 우선한다."
+   }
+  ],
+  "note": "precedence는 우선권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take effect",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "효력이 생기다, 효과가 나타나다",
+  "meaning_en": "To start working.",
+  "examples": [
+   {
+    "en": "The medicine will <b>take effect</b> in an hour.",
+    "ko": "약은 한 시간 후에 효과가 나타날 거야."
+   }
+  ],
+  "note": "effect는 효과예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come into effect",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "시행되다",
+  "meaning_en": "To start being used officially.",
+  "examples": [
+   {
+    "en": "The new law <b>comes into effect</b> next month.",
+    "ko": "새 법은 다음 달부터 시행된다."
+   }
+  ],
+  "note": "go into effect도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come into force",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "발효되다",
+  "meaning_en": "To become legally active.",
+  "examples": [
+   {
+    "en": "The treaty <b>came into force</b> in 2020.",
+    "ko": "그 조약은 2020년에 발효됐다."
+   }
+  ],
+  "note": "force는 효력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "implement a policy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정책을 시행하다",
+  "meaning_en": "To put a policy into action.",
+  "examples": [
+   {
+    "en": "The school <b>implemented a</b> new <b>policy</b>.",
+    "ko": "학교가 새 정책을 시행했다."
+   }
+  ],
+  "note": "implement는 시행하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "adopt a policy",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "정책을 채택하다",
+  "meaning_en": "To decide to use a policy.",
+  "examples": [
+   {
+    "en": "The company <b>adopted a</b> no-phone <b>policy</b>.",
+    "ko": "회사가 휴대폰 금지 정책을 채택했다."
+   }
+  ],
+  "note": "adopt는 채택하다, 입양하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enforce a law",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법을 집행하다",
+  "meaning_en": "To make sure a law is obeyed.",
+  "examples": [
+   {
+    "en": "Police are there to <b>enforce the law</b>.",
+    "ko": "경찰은 법을 집행하기 위해 있다."
+   }
+  ],
+  "note": "enforcement는 집행이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pass a law",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법을 통과시키다",
+  "meaning_en": "To approve a law officially.",
+  "examples": [
+   {
+    "en": "Congress <b>passed a</b> new <b>law</b>.",
+    "ko": "의회가 새 법을 통과시켰다."
+   }
+  ],
+  "note": "pass는 통과시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pass a bill",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법안을 통과시키다",
+  "meaning_en": "To approve a proposed law.",
+  "examples": [
+   {
+    "en": "The assembly <b>passed the bill</b> yesterday.",
+    "ko": "국회가 어제 법안을 통과시켰다."
+   }
+  ],
+  "note": "bill은 법안이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "repeal a law",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법을 폐지하다",
+  "meaning_en": "To officially end a law.",
+  "examples": [
+   {
+    "en": "They voted to <b>repeal the law</b>.",
+    "ko": "그들은 그 법을 폐지하기로 표결했다."
+   }
+  ],
+  "note": "repeal은 폐지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "file a lawsuit",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소송을 제기하다",
+  "meaning_en": "To start a legal case.",
+  "examples": [
+   {
+    "en": "She <b>filed a lawsuit</b> against the company.",
+    "ko": "그녀는 회사를 상대로 소송을 제기했다."
+   }
+  ],
+  "note": "sue와 같은 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "file a complaint",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "고소하다, 민원을 제기하다",
+  "meaning_en": "To make an official complaint.",
+  "examples": [
+   {
+    "en": "He <b>filed a complaint</b> with the police.",
+    "ko": "그는 경찰에 고소장을 냈다."
+   }
+  ],
+  "note": "file은 제출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lodge a complaint",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "정식으로 항의하다",
+  "meaning_en": "To make a formal complaint.",
+  "examples": [
+   {
+    "en": "Customers <b>lodged a complaint</b> about the noise.",
+    "ko": "고객들이 소음에 대해 정식으로 항의했다."
+   }
+  ],
+  "note": "lodge는 제출하다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carry out research",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구를 수행하다",
+  "meaning_en": "To do research.",
+  "examples": [
+   {
+    "en": "They <b>carried out research</b> on sleep.",
+    "ko": "그들은 수면에 대한 연구를 수행했다."
+   }
+  ],
+  "note": "carry out은 수행하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conduct research",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구를 실시하다",
+  "meaning_en": "To do research formally.",
+  "examples": [
+   {
+    "en": "We <b>conduct research</b> in many fields.",
+    "ko": "저희는 여러 분야에서 연구를 실시합니다."
+   }
+  ],
+  "note": "conduct는 실시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "collect data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 수집하다",
+  "meaning_en": "To gather information.",
+  "examples": [
+   {
+    "en": "We <b>collected data</b> from 2,000 users.",
+    "ko": "사용자 2,000명의 데이터를 수집했다."
+   }
+  ],
+  "note": "data는 보통 셀 수 없게 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "analyze data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 분석하다",
+  "meaning_en": "To study information carefully.",
+  "examples": [
+   {
+    "en": "Her job is to <b>analyze data</b>.",
+    "ko": "그녀의 일은 데이터를 분석하는 거야."
+   }
+  ],
+  "note": "analysis는 분석이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "publish findings",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구 결과를 발표하다",
+  "meaning_en": "To make research results public.",
+  "examples": [
+   {
+    "en": "The team <b>published</b> its <b>findings</b> in a journal.",
+    "ko": "연구팀은 학술지에 결과를 발표했다."
+   }
+  ],
+  "note": "findings는 연구 결과예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "set a precedent",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "선례를 남기다",
+  "meaning_en": "To create an example for the future.",
+  "examples": [
+   {
+    "en": "This case <b>sets a precedent</b>.",
+    "ko": "이 사건은 선례를 남긴다."
+   }
+  ],
+  "note": "precedent는 선례예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "meet criteria",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기준을 충족하다",
+  "meaning_en": "To fulfill the required standards.",
+  "examples": [
+   {
+    "en": "Only five applicants <b>met the criteria</b>.",
+    "ko": "지원자 다섯 명만 기준을 충족했다."
+   }
+  ],
+  "note": "criteria는 criterion의 복수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raise standards",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "기준을 높이다",
+  "meaning_en": "To make quality higher.",
+  "examples": [
+   {
+    "en": "We need to <b>raise standards</b> in schools.",
+    "ko": "학교의 수준을 높여야 한다."
+   }
+  ],
+  "note": "standard는 기준이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lower standards",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기준을 낮추다",
+  "meaning_en": "To accept lower quality.",
+  "examples": [
+   {
+    "en": "Don't <b>lower</b> your <b>standards</b>.",
+    "ko": "눈높이를 낮추지 마."
+   }
+  ],
+  "note": "raise standards의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "maintain standards",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "수준을 유지하다",
+  "meaning_en": "To keep quality the same.",
+  "examples": [
+   {
+    "en": "It's hard to <b>maintain standards</b> with fewer staff.",
+    "ko": "인원이 적으면 수준을 유지하기 어렵다."
+   }
+  ],
+  "note": "maintain은 유지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deplete resources",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "자원을 고갈시키다",
+  "meaning_en": "To use up resources.",
+  "examples": [
+   {
+    "en": "Overfishing <b>depletes</b> ocean <b>resources</b>.",
+    "ko": "남획은 해양 자원을 고갈시킨다."
+   }
+  ],
+  "note": "deplete는 고갈시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "secure funding",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "자금을 확보하다",
+  "meaning_en": "To get money for a project.",
+  "examples": [
+   {
+    "en": "The startup <b>secured funding</b> from investors.",
+    "ko": "그 스타트업은 투자자들로부터 자금을 확보했다."
+   }
+  ],
+  "note": "secure는 확보하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cut funding",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지원금을 삭감하다",
+  "meaning_en": "To reduce money given to something.",
+  "examples": [
+   {
+    "en": "The government <b>cut funding</b> for the arts.",
+    "ko": "정부가 예술 지원금을 삭감했다."
+   }
+  ],
+  "note": "funding은 자금 지원이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "boost the economy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경제를 활성화하다",
+  "meaning_en": "To make the economy stronger.",
+  "examples": [
+   {
+    "en": "Tourism can <b>boost the</b> local <b>economy</b>.",
+    "ko": "관광은 지역 경제를 활성화할 수 있다."
+   }
+  ],
+  "note": "boost는 북돋우다예요."
+ }
+]

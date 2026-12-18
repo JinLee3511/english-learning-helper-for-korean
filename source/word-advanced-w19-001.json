@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "deeply concerned",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "깊이 우려하는",
+  "meaning_en": "Very worried.",
+  "examples": [
+   {
+    "en": "We are <b>deeply concerned</b> about the delays.",
+    "ko": "지연 사태에 깊이 우려하고 있습니다."
+   }
+  ],
+  "note": "공식 발표에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deeply moved",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "깊이 감동한",
+  "meaning_en": "Strongly touched emotionally.",
+  "examples": [
+   {
+    "en": "I was <b>deeply moved</b> by her speech.",
+    "ko": "그녀의 연설에 깊이 감동했다."
+   }
+  ],
+  "note": "move는 감동시키다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deeply rooted",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "뿌리 깊은",
+  "meaning_en": "Firmly established for a long time.",
+  "examples": [
+   {
+    "en": "These beliefs are <b>deeply rooted</b> in our culture.",
+    "ko": "이 믿음은 우리 문화에 뿌리 깊이 박혀 있다."
+   }
+  ],
+  "note": "root는 뿌리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deeply regret",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "깊이 후회하다, 유감스럽게 생각하다",
+  "meaning_en": "To feel very sorry about something.",
+  "examples": [
+   {
+    "en": "I <b>deeply regret</b> what I said.",
+    "ko": "내가 한 말을 깊이 후회해."
+   }
+  ],
+  "note": "공식 사과에도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "highly unlikely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가능성이 매우 낮은",
+  "meaning_en": "Very improbable.",
+  "examples": [
+   {
+    "en": "It's <b>highly unlikely</b> that he'll come.",
+    "ko": "그가 올 가능성은 매우 낮아."
+   }
+  ],
+  "note": "very unlikely보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "highly likely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가능성이 매우 높은",
+  "meaning_en": "Very probable.",
+  "examples": [
+   {
+    "en": "Rain is <b>highly likely</b> this afternoon.",
+    "ko": "오늘 오후에 비 올 가능성이 매우 높다."
+   }
+  ],
+  "note": "likely는 ~할 것 같은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "highly recommended",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강력 추천되는",
+  "meaning_en": "Strongly suggested by many.",
+  "examples": [
+   {
+    "en": "This restaurant is <b>highly recommended</b>.",
+    "ko": "이 식당은 강력 추천받는 곳이야."
+   }
+  ],
+  "note": "리뷰에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "highly qualified",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "자격이 매우 뛰어난",
+  "meaning_en": "Having excellent training and skills.",
+  "examples": [
+   {
+    "en": "All our teachers are <b>highly qualified</b>.",
+    "ko": "우리 강사들은 모두 자격이 뛰어나요."
+   }
+  ],
+  "note": "qualified는 자격을 갖춘이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "highly effective",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "매우 효과적인",
+  "meaning_en": "Working very well.",
+  "examples": [
+   {
+    "en": "The new drug is <b>highly effective</b>.",
+    "ko": "그 신약은 매우 효과적이다."
+   }
+  ],
+  "note": "effective는 효과적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "highly respected",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "매우 존경받는",
+  "meaning_en": "Admired by many people.",
+  "examples": [
+   {
+    "en": "She's a <b>highly respected</b> scientist.",
+    "ko": "그녀는 매우 존경받는 과학자다."
+   }
+  ],
+  "note": "respected는 존경받는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "utterly exhausted",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "완전히 녹초가 된",
+  "meaning_en": "Extremely tired.",
+  "examples": [
+   {
+    "en": "I was <b>utterly exhausted</b> after the move.",
+    "ko": "이사하고 나서 완전히 녹초가 됐어."
+   }
+  ],
+  "note": "utterly는 완전히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "totally unacceptable",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "절대 용납할 수 없는",
+  "meaning_en": "Not allowable at all.",
+  "examples": [
+   {
+    "en": "This behavior is <b>totally unacceptable</b>.",
+    "ko": "이런 행동은 절대 용납할 수 없어."
+   }
+  ],
+  "note": "unacceptable은 받아들일 수 없는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "entirely different",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완전히 다른",
+  "meaning_en": "Not at all the same.",
+  "examples": [
+   {
+    "en": "That's an <b>entirely different</b> matter.",
+    "ko": "그건 완전히 다른 문제야."
+   }
+  ],
+  "note": "completely different와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fully aware",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "충분히 알고 있는",
+  "meaning_en": "Completely knowing something.",
+  "examples": [
+   {
+    "en": "I'm <b>fully aware</b> of the risks.",
+    "ko": "위험은 충분히 알고 있어."
+   }
+  ],
+  "note": "aware of와 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fully booked",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "예약이 다 찬",
+  "meaning_en": "Having no more space for reservations.",
+  "examples": [
+   {
+    "en": "Sorry, we're <b>fully booked</b> tonight.",
+    "ko": "죄송하지만 오늘 밤은 예약이 다 찼어요."
+   }
+  ],
+  "note": "호텔, 식당에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "painfully slow",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "답답할 정도로 느린",
+  "meaning_en": "So slow that it is frustrating.",
+  "examples": [
+   {
+    "en": "The internet is <b>painfully slow</b> today.",
+    "ko": "오늘 인터넷이 답답할 정도로 느려."
+   }
+  ],
+  "note": "painfully는 몹시예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "painfully aware",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "뼈저리게 의식하는",
+  "meaning_en": "Very conscious of something unpleasant.",
+  "examples": [
+   {
+    "en": "I'm <b>painfully aware</b> of my mistakes.",
+    "ko": "내 실수를 뼈저리게 알고 있어."
+   }
+  ],
+  "note": "불편한 자각을 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strongly oppose",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "강력히 반대하다",
+  "meaning_en": "To disagree very much.",
+  "examples": [
+   {
+    "en": "Residents <b>strongly oppose</b> the new road.",
+    "ko": "주민들이 새 도로에 강력히 반대한다."
+   }
+  ],
+  "note": "opposition은 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strongly suggest",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강력히 권하다",
+  "meaning_en": "To advise firmly.",
+  "examples": [
+   {
+    "en": "I <b>strongly suggest</b> you see a doctor.",
+    "ko": "병원에 가 보길 강력히 권해."
+   }
+  ],
+  "note": "suggest -ing나 that절을 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strongly disagree",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강하게 반대하다",
+  "meaning_en": "To have a very different opinion.",
+  "examples": [
+   {
+    "en": "I <b>strongly disagree</b> with that idea.",
+    "ko": "그 생각에 강하게 반대해."
+   }
+  ],
+  "note": "strongly agree의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "firmly believe",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "굳게 믿다",
+  "meaning_en": "To believe with certainty.",
+  "examples": [
+   {
+    "en": "I <b>firmly believe</b> in hard work.",
+    "ko": "나는 노력의 힘을 굳게 믿어."
+   }
+  ],
+  "note": "firm은 단단한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vaguely remember",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어렴풋이 기억하다",
+  "meaning_en": "To remember only a little.",
+  "examples": [
+   {
+    "en": "I <b>vaguely remember</b> meeting him.",
+    "ko": "그를 만난 게 어렴풋이 기억나."
+   }
+  ],
+  "note": "vague는 모호한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sincerely apologize",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "진심으로 사과하다",
+  "meaning_en": "To say sorry honestly.",
+  "examples": [
+   {
+    "en": "We <b>sincerely apologize</b> for the trouble.",
+    "ko": "불편을 드려 진심으로 사과드립니다."
+   }
+  ],
+  "note": "공식 사과문에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "readily available",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "쉽게 구할 수 있는",
+  "meaning_en": "Easy to get.",
+  "examples": [
+   {
+    "en": "This information is <b>readily available</b> online.",
+    "ko": "이 정보는 온라인에서 쉽게 구할 수 있다."
+   }
+  ],
+  "note": "readily는 손쉽게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "widely used",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "널리 사용되는",
+  "meaning_en": "Used by many people.",
+  "examples": [
+   {
+    "en": "English is <b>widely used</b> in business.",
+    "ko": "영어는 비즈니스에서 널리 쓰인다."
+   }
+  ],
+  "note": "widely는 널리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "widely known",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "널리 알려진",
+  "meaning_en": "Known by many people.",
+  "examples": [
+   {
+    "en": "It's <b>widely known</b> that he's moving.",
+    "ko": "그가 이사한다는 건 널리 알려져 있다."
+   }
+  ],
+  "note": "well known과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "widely accepted",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "널리 받아들여지는",
+  "meaning_en": "Agreed with by most people.",
+  "examples": [
+   {
+    "en": "The theory is now <b>widely accepted</b>.",
+    "ko": "그 이론은 이제 널리 받아들여진다."
+   }
+  ],
+  "note": "accept는 받아들이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "closely related",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "밀접하게 관련된",
+  "meaning_en": "Strongly connected.",
+  "examples": [
+   {
+    "en": "The two problems are <b>closely related</b>.",
+    "ko": "두 문제는 밀접하게 관련돼 있다."
+   }
+  ],
+  "note": "related to와 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "closely linked",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "긴밀히 연결된",
+  "meaning_en": "Strongly connected.",
+  "examples": [
+   {
+    "en": "Stress and sleep are <b>closely linked</b>.",
+    "ko": "스트레스와 수면은 긴밀히 연결돼 있다."
+   }
+  ],
+  "note": "link는 연결이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "closely monitor",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "면밀히 감시하다",
+  "meaning_en": "To watch carefully.",
+  "examples": [
+   {
+    "en": "Doctors will <b>closely monitor</b> her condition.",
+    "ko": "의사들이 그녀의 상태를 면밀히 지켜볼 것이다."
+   }
+  ],
+  "note": "monitor는 감시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heavily influenced",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 영향을 받은",
+  "meaning_en": "Strongly affected by something.",
+  "examples": [
+   {
+    "en": "His music is <b>heavily influenced</b> by jazz.",
+    "ko": "그의 음악은 재즈의 영향을 크게 받았다."
+   }
+  ],
+  "note": "influence는 영향이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heavily criticized",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "거센 비판을 받은",
+  "meaning_en": "Strongly criticized.",
+  "examples": [
+   {
+    "en": "The decision was <b>heavily criticized</b>.",
+    "ko": "그 결정은 거센 비판을 받았다."
+   }
+  ],
+  "note": "criticize는 비판하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heavily dependent",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "크게 의존하는",
+  "meaning_en": "Relying a lot on something.",
+  "examples": [
+   {
+    "en": "The country is <b>heavily dependent</b> on oil.",
+    "ko": "그 나라는 석유에 크게 의존한다."
+   }
+  ],
+  "note": "dependent on과 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deeply divided",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "깊이 분열된",
+  "meaning_en": "Strongly split in opinion.",
+  "examples": [
+   {
+    "en": "The country is <b>deeply divided</b> over the issue.",
+    "ko": "그 문제로 나라가 깊이 분열돼 있다."
+   }
+  ],
+  "note": "divide는 나누다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sharply criticize",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "날카롭게 비판하다",
+  "meaning_en": "To criticize strongly.",
+  "examples": [
+   {
+    "en": "The press <b>sharply criticized</b> the plan.",
+    "ko": "언론이 그 계획을 날카롭게 비판했다."
+   }
+  ],
+  "note": "sharp는 날카로운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "steadily increase",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "꾸준히 증가하다",
+  "meaning_en": "To grow at a regular rate.",
+  "examples": [
+   {
+    "en": "Prices have <b>steadily increased</b>.",
+    "ko": "물가가 꾸준히 올랐다."
+   }
+  ],
+  "note": "steady는 꾸준한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sharply decline",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "급격히 감소하다",
+  "meaning_en": "To fall quickly.",
+  "examples": [
+   {
+    "en": "Sales <b>sharply declined</b> last quarter.",
+    "ko": "지난 분기 매출이 급감했다."
+   }
+  ],
+  "note": "decline은 감소하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dramatically improve",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "극적으로 개선되다",
+  "meaning_en": "To get much better.",
+  "examples": [
+   {
+    "en": "Her health <b>dramatically improved</b>.",
+    "ko": "그녀의 건강이 극적으로 좋아졌다."
+   }
+  ],
+  "note": "dramatic은 극적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rapidly growing",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "빠르게 성장하는",
+  "meaning_en": "Increasing quickly.",
+  "examples": [
+   {
+    "en": "It's a <b>rapidly growing</b> industry.",
+    "ko": "그건 빠르게 성장하는 산업이다."
+   }
+  ],
+  "note": "rapid는 빠른이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "slightly different",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "약간 다른",
+  "meaning_en": "A little bit different.",
+  "examples": [
+   {
+    "en": "The two colors are <b>slightly different</b>.",
+    "ko": "두 색깔은 약간 달라."
+   }
+  ],
+  "note": "slightly는 약간이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perfectly normal",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지극히 정상적인",
+  "meaning_en": "Completely usual.",
+  "examples": [
+   {
+    "en": "It's <b>perfectly normal</b> to feel nervous.",
+    "ko": "긴장하는 건 지극히 정상이야."
+   }
+  ],
+  "note": "perfectly는 완전히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perfectly clear",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아주 분명한",
+  "meaning_en": "Completely clear.",
+  "examples": [
+   {
+    "en": "Let me make this <b>perfectly clear</b>.",
+    "ko": "이 점을 아주 분명히 해 둘게."
+   }
+  ],
+  "note": "불만을 강조할 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fairly common",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "꽤 흔한",
+  "meaning_en": "Quite usual.",
+  "examples": [
+   {
+    "en": "This kind of mistake is <b>fairly common</b>.",
+    "ko": "이런 실수는 꽤 흔해."
+   }
+  ],
+  "note": "fairly는 꽤예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "critically acclaimed",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "평단의 극찬을 받은",
+  "meaning_en": "Praised by critics.",
+  "examples": [
+   {
+    "en": "It's a <b>critically acclaimed</b> film.",
+    "ko": "그건 평단의 극찬을 받은 영화다."
+   }
+  ],
+  "note": "acclaim은 찬사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "politically correct",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "정치적으로 올바른",
+  "meaning_en": "Avoiding words that might offend groups.",
+  "examples": [
+   {
+    "en": "Is that term <b>politically correct</b>?",
+    "ko": "그 용어는 정치적으로 올바른가?"
+   }
+  ],
+  "note": "PC라고 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "socially acceptable",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사회적으로 용인되는",
+  "meaning_en": "Approved of by society.",
+  "examples": [
+   {
+    "en": "Smoking is less <b>socially acceptable</b> now.",
+    "ko": "흡연은 이제 사회적으로 덜 용인된다."
+   }
+  ],
+  "note": "acceptable은 용인할 수 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "morally wrong",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "도덕적으로 잘못된",
+  "meaning_en": "Bad according to moral rules.",
+  "examples": [
+   {
+    "en": "Lying to customers is <b>morally wrong</b>.",
+    "ko": "고객에게 거짓말하는 건 도덕적으로 잘못이다."
+   }
+  ],
+  "note": "moral은 도덕적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "legally binding",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "법적 구속력이 있는",
+  "meaning_en": "Required by law to be followed.",
+  "examples": [
+   {
+    "en": "This contract is <b>legally binding</b>.",
+    "ko": "이 계약은 법적 구속력이 있다."
+   }
+  ],
+  "note": "bind는 묶다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "financially stable",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "재정적으로 안정된",
+  "meaning_en": "Having enough money and security.",
+  "examples": [
+   {
+    "en": "We want to be <b>financially stable</b> first.",
+    "ko": "우선 재정적으로 안정되고 싶어."
+   }
+  ],
+  "note": "stable은 안정된이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emotionally drained",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "감정적으로 지친",
+  "meaning_en": "Feeling empty and tired emotionally.",
+  "examples": [
+   {
+    "en": "I'm <b>emotionally drained</b> after this week.",
+    "ko": "이번 주가 지나고 감정적으로 지쳤어."
+   }
+  ],
+  "note": "drain은 고갈시키다예요."
+ }
+]

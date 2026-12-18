@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "pledge support",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지지를 약속하다",
+  "meaning_en": "To promise to support.",
+  "examples": [
+   {
+    "en": "Several countries <b>pledged support</b> for the plan.",
+    "ko": "여러 나라가 그 계획에 대한 지지를 약속했다."
+   }
+  ],
+  "note": "pledge는 서약하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lend support",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "힘을 보태다",
+  "meaning_en": "To give help or encouragement.",
+  "examples": [
+   {
+    "en": "Celebrities <b>lent</b> their <b>support</b> to the cause.",
+    "ko": "유명인들이 그 운동에 힘을 보탰다."
+   }
+  ],
+  "note": "lend는 빌려주다, 보태다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tarnish an image",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "이미지를 실추시키다",
+  "meaning_en": "To damage someone's reputation.",
+  "examples": [
+   {
+    "en": "The scandal <b>tarnished</b> the brand's <b>image</b>.",
+    "ko": "그 스캔들이 브랜드 이미지를 실추시켰다."
+   }
+  ],
+  "note": "tarnish는 녹슬게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "acutely aware",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "절실히 의식하는",
+  "meaning_en": "Very sharply conscious of something.",
+  "examples": [
+   {
+    "en": "I'm <b>acutely aware</b> of the time pressure.",
+    "ko": "시간 압박을 절실히 느끼고 있어."
+   }
+  ],
+  "note": "acute는 예리한, 극심한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "keenly aware",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "예민하게 의식하는",
+  "meaning_en": "Very conscious of something.",
+  "examples": [
+   {
+    "en": "She's <b>keenly aware</b> of her responsibilities.",
+    "ko": "그녀는 자신의 책임을 예민하게 의식하고 있다."
+   }
+  ],
+  "note": "keen은 예리한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blissfully unaware",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "까맣게 모르는",
+  "meaning_en": "Happily not knowing about a problem.",
+  "examples": [
+   {
+    "en": "He was <b>blissfully unaware</b> of the danger.",
+    "ko": "그는 위험을 까맣게 모른 채 태평했다."
+   }
+  ],
+  "note": "bliss는 더없는 행복이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intrinsically linked",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "본질적으로 연결된",
+  "meaning_en": "Connected by their basic nature.",
+  "examples": [
+   {
+    "en": "Health and happiness are <b>intrinsically linked</b>.",
+    "ko": "건강과 행복은 본질적으로 연결돼 있다."
+   }
+  ],
+  "note": "intrinsic은 본질적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fundamentally different",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "근본적으로 다른",
+  "meaning_en": "Different at a basic level.",
+  "examples": [
+   {
+    "en": "Our views are <b>fundamentally different</b>.",
+    "ko": "우리 관점은 근본적으로 달라."
+   }
+  ],
+  "note": "fundamental은 근본적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "radically different",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완전히 다른",
+  "meaning_en": "Extremely different.",
+  "examples": [
+   {
+    "en": "The new design is <b>radically different</b>.",
+    "ko": "새 디자인은 완전히 달라졌다."
+   }
+  ],
+  "note": "radical은 급진적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vastly different",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엄청나게 다른",
+  "meaning_en": "Very different.",
+  "examples": [
+   {
+    "en": "Life in the city is <b>vastly different</b>.",
+    "ko": "도시 생활은 엄청나게 다르다."
+   }
+  ],
+  "note": "vast는 막대한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "marginally better",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아주 약간 나은",
+  "meaning_en": "Only slightly better.",
+  "examples": [
+   {
+    "en": "This year's results are <b>marginally better</b>.",
+    "ko": "올해 결과는 아주 약간 나아졌다."
+   }
+  ],
+  "note": "marginal은 미미한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "considerably higher",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "상당히 높은",
+  "meaning_en": "Much higher.",
+  "examples": [
+   {
+    "en": "Prices are <b>considerably higher</b> in Seoul.",
+    "ko": "서울은 물가가 상당히 높다."
+   }
+  ],
+  "note": "considerable은 상당한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exceedingly rare",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "극히 드문",
+  "meaning_en": "Extremely uncommon.",
+  "examples": [
+   {
+    "en": "Such cases are <b>exceedingly rare</b>.",
+    "ko": "그런 사례는 극히 드물다."
+   }
+  ],
+  "note": "exceedingly는 대단히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overwhelmingly positive",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "압도적으로 긍정적인",
+  "meaning_en": "Very largely positive.",
+  "examples": [
+   {
+    "en": "The reviews were <b>overwhelmingly positive</b>.",
+    "ko": "평가는 압도적으로 긍정적이었다."
+   }
+  ],
+  "note": "overwhelming은 압도적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "narrowly missed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아깝게 놓친",
+  "meaning_en": "Failed by a very small amount.",
+  "examples": [
+   {
+    "en": "He <b>narrowly missed</b> the train.",
+    "ko": "그는 기차를 아깝게 놓쳤다."
+   }
+  ],
+  "note": "narrowly는 간신히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "narrowly avoided",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가까스로 피한",
+  "meaning_en": "Just managed to avoid.",
+  "examples": [
+   {
+    "en": "We <b>narrowly avoided</b> an accident.",
+    "ko": "우리는 가까스로 사고를 피했다."
+   }
+  ],
+  "note": "avoid는 피하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "narrowly escaped",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "간신히 모면한",
+  "meaning_en": "Just managed to escape.",
+  "examples": [
+   {
+    "en": "She <b>narrowly escaped</b> injury.",
+    "ko": "그녀는 간신히 부상을 면했다."
+   }
+  ],
+  "note": "narrow escape는 구사일생이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "barely survived",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "간신히 살아남은",
+  "meaning_en": "Only just survived.",
+  "examples": [
+   {
+    "en": "The small shop <b>barely survived</b> the crisis.",
+    "ko": "그 작은 가게는 위기에서 간신히 살아남았다."
+   }
+  ],
+  "note": "barely는 겨우예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wildly popular",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엄청나게 인기 있는",
+  "meaning_en": "Extremely popular.",
+  "examples": [
+   {
+    "en": "The show became <b>wildly popular</b>.",
+    "ko": "그 프로그램은 엄청난 인기를 끌었다."
+   }
+  ],
+  "note": "wildly는 엄청나게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hopelessly lost",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "완전히 길을 잃은",
+  "meaning_en": "Totally lost.",
+  "examples": [
+   {
+    "en": "We were <b>hopelessly lost</b> in the old town.",
+    "ko": "우리는 구시가지에서 완전히 길을 잃었다."
+   }
+  ],
+  "note": "hopeless는 가망 없는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "urgently needed",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "긴급히 필요한",
+  "meaning_en": "Needed right away.",
+  "examples": [
+   {
+    "en": "Blood donors are <b>urgently needed</b>.",
+    "ko": "헌혈자가 긴급히 필요하다."
+   }
+  ],
+  "note": "urgent는 긴급한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sorely missed",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "몹시 그리운",
+  "meaning_en": "Missed very much.",
+  "examples": [
+   {
+    "en": "He will be <b>sorely missed</b>.",
+    "ko": "그는 몹시 그리울 것이다."
+   }
+  ],
+  "note": "추모나 송별 때 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "richly deserved",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "충분히 받을 만한",
+  "meaning_en": "Fully earned.",
+  "examples": [
+   {
+    "en": "It was a <b>richly deserved</b> win.",
+    "ko": "충분히 받을 만한 승리였다."
+   }
+  ],
+  "note": "deserve는 받을 만하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carefully considered",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신중히 검토된",
+  "meaning_en": "Thought about with care.",
+  "examples": [
+   {
+    "en": "It was a <b>carefully considered</b> decision.",
+    "ko": "그건 신중히 검토한 결정이었다."
+   }
+  ],
+  "note": "consider는 고려하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "poorly designed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "설계가 엉성한",
+  "meaning_en": "Badly planned or made.",
+  "examples": [
+   {
+    "en": "The app is <b>poorly designed</b>.",
+    "ko": "그 앱은 설계가 엉성하다."
+   }
+  ],
+  "note": "poorly는 형편없이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "badly damaged",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "심하게 파손된",
+  "meaning_en": "Seriously harmed.",
+  "examples": [
+   {
+    "en": "The car was <b>badly damaged</b> in the crash.",
+    "ko": "사고로 차가 심하게 파손됐다."
+   }
+  ],
+  "note": "badly는 심하게라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "seriously injured",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "중상을 입은",
+  "meaning_en": "Hurt very badly.",
+  "examples": [
+   {
+    "en": "Two people were <b>seriously injured</b>.",
+    "ko": "두 명이 중상을 입었다."
+   }
+  ],
+  "note": "minor injury는 경상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "critically ill",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "위독한",
+  "meaning_en": "So sick that you may die.",
+  "examples": [
+   {
+    "en": "The patient is <b>critically ill</b>.",
+    "ko": "환자가 위독하다."
+   }
+  ],
+  "note": "critical condition은 위독한 상태예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "terminally ill",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "불치병 말기인",
+  "meaning_en": "Having a disease that will cause death.",
+  "examples": [
+   {
+    "en": "She cared for her <b>terminally ill</b> mother.",
+    "ko": "그녀는 말기 환자인 어머니를 돌봤다."
+   }
+  ],
+  "note": "terminal은 말기의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chronically ill",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "만성 질환을 앓는",
+  "meaning_en": "Having a long-lasting illness.",
+  "examples": [
+   {
+    "en": "Many elderly people are <b>chronically ill</b>.",
+    "ko": "많은 노인이 만성 질환을 앓는다."
+   }
+  ],
+  "note": "chronic은 만성의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mildly surprised",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "조금 놀란",
+  "meaning_en": "A little surprised.",
+  "examples": [
+   {
+    "en": "I was <b>mildly surprised</b> by the result.",
+    "ko": "결과에 조금 놀랐어."
+   }
+  ],
+  "note": "mild는 가벼운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pleasantly surprised",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "기분 좋게 놀란",
+  "meaning_en": "Happily surprised.",
+  "examples": [
+   {
+    "en": "I was <b>pleasantly surprised</b> by the food.",
+    "ko": "음식이 생각보다 좋아서 놀랐어."
+   }
+  ],
+  "note": "기대 이상일 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "genuinely interested",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "진심으로 관심 있는",
+  "meaning_en": "Truly interested.",
+  "examples": [
+   {
+    "en": "She seemed <b>genuinely interested</b> in my work.",
+    "ko": "그녀는 내 일에 진심으로 관심 있어 보였다."
+   }
+  ],
+  "note": "genuine은 진짜의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "openly critical",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공공연히 비판적인",
+  "meaning_en": "Criticizing without hiding it.",
+  "examples": [
+   {
+    "en": "He's <b>openly critical</b> of the government.",
+    "ko": "그는 정부에 공공연히 비판적이다."
+   }
+  ],
+  "note": "openly는 공개적으로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "publicly criticized",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공개적으로 비판받은",
+  "meaning_en": "Criticized in public.",
+  "examples": [
+   {
+    "en": "The CEO was <b>publicly criticized</b> by investors.",
+    "ko": "CEO가 투자자들에게 공개적으로 비판받았다."
+   }
+  ],
+  "note": "publicly는 공개적으로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "privately owned",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "개인 소유의",
+  "meaning_en": "Belonging to a person or private company.",
+  "examples": [
+   {
+    "en": "The island is <b>privately owned</b>.",
+    "ko": "그 섬은 개인 소유다."
+   }
+  ],
+  "note": "state-owned는 국영의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "publicly funded",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "공적 자금으로 운영되는",
+  "meaning_en": "Paid for by the government.",
+  "examples": [
+   {
+    "en": "It's a <b>publicly funded</b> hospital.",
+    "ko": "그건 공공 자금으로 운영되는 병원이다."
+   }
+  ],
+  "note": "fund는 자금을 대다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "internationally recognized",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "국제적으로 인정받는",
+  "meaning_en": "Accepted around the world.",
+  "examples": [
+   {
+    "en": "She's an <b>internationally recognized</b> artist.",
+    "ko": "그녀는 국제적으로 인정받는 예술가다."
+   }
+  ],
+  "note": "recognize는 인정하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nationally televised",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "전국에 방송된",
+  "meaning_en": "Shown on TV across the country.",
+  "examples": [
+   {
+    "en": "The debate was <b>nationally televised</b>.",
+    "ko": "그 토론은 전국에 방송됐다."
+   }
+  ],
+  "note": "televise는 방송하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "locally sourced",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "지역에서 조달한",
+  "meaning_en": "Bought from nearby producers.",
+  "examples": [
+   {
+    "en": "We only use <b>locally sourced</b> ingredients.",
+    "ko": "저희는 지역 식재료만 사용합니다."
+   }
+  ],
+  "note": "source는 조달하다라는 동사도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ethically sourced",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "윤리적으로 조달된",
+  "meaning_en": "Produced in a fair, responsible way.",
+  "examples": [
+   {
+    "en": "Their coffee is <b>ethically sourced</b>.",
+    "ko": "그들의 커피는 윤리적으로 조달된다."
+   }
+  ],
+  "note": "ethical은 윤리적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "freshly baked",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "갓 구운",
+  "meaning_en": "Just baked.",
+  "examples": [
+   {
+    "en": "The smell of <b>freshly baked</b> bread filled the room.",
+    "ko": "갓 구운 빵 냄새가 방 안에 가득했다."
+   }
+  ],
+  "note": "freshly는 갓 ~한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "newly appointed",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "새로 임명된",
+  "meaning_en": "Recently given a job or position.",
+  "examples": [
+   {
+    "en": "The <b>newly appointed</b> minister gave a speech.",
+    "ko": "새로 임명된 장관이 연설했다."
+   }
+  ],
+  "note": "appoint는 임명하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "recently published",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최근 출간된",
+  "meaning_en": "Made public recently.",
+  "examples": [
+   {
+    "en": "I read her <b>recently published</b> novel.",
+    "ko": "그녀의 최근 출간된 소설을 읽었다."
+   }
+  ],
+  "note": "publish는 출간하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "technically possible",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기술적으로 가능한",
+  "meaning_en": "Able to be done in terms of methods.",
+  "examples": [
+   {
+    "en": "It's <b>technically possible</b>, but very expensive.",
+    "ko": "기술적으로는 가능하지만 아주 비싸다."
+   }
+  ],
+  "note": "technically는 엄밀히 말하면이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "theoretically possible",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "이론적으로 가능한",
+  "meaning_en": "Possible in theory, not yet in practice.",
+  "examples": [
+   {
+    "en": "Time travel is <b>theoretically possible</b>.",
+    "ko": "시간 여행은 이론적으로 가능하다."
+   }
+  ],
+  "note": "theory는 이론이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "statistically significant",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "통계적으로 유의미한",
+  "meaning_en": "Unlikely to have happened by chance.",
+  "examples": [
+   {
+    "en": "The difference was <b>statistically significant</b>.",
+    "ko": "그 차이는 통계적으로 유의미했다."
+   }
+  ],
+  "note": "연구 논문에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scientifically proven",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "과학적으로 입증된",
+  "meaning_en": "Shown to be true by science.",
+  "examples": [
+   {
+    "en": "It's not <b>scientifically proven</b>.",
+    "ko": "그건 과학적으로 입증되지 않았다."
+   }
+  ],
+  "note": "prove는 입증하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "clinically tested",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "임상 시험을 거친",
+  "meaning_en": "Tested on patients under medical supervision.",
+  "examples": [
+   {
+    "en": "The cream is <b>clinically tested</b>.",
+    "ko": "그 크림은 임상 테스트를 거쳤다."
+   }
+  ],
+  "note": "clinical은 임상의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "medically necessary",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "의학적으로 필요한",
+  "meaning_en": "Needed for health reasons.",
+  "examples": [
+   {
+    "en": "The surgery was <b>medically necessary</b>.",
+    "ko": "그 수술은 의학적으로 필요했다."
+   }
+  ],
+  "note": "보험 관련 문서에 자주 나와요."
+ }
+]

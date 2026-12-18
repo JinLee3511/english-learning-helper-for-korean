@@ -1,0 +1,737 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "surprise ending",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "반전 결말",
+  "meaning_en": "An ending nobody expected.",
+  "examples": [
+   {
+    "en": "The movie has a great <b>surprise ending</b>.",
+    "ko": "그 영화는 반전 결말이 끝내줘."
+   }
+  ],
+  "note": "twist ending도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dead end job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "장래성 없는 일",
+  "meaning_en": "A job with no chance of promotion.",
+  "examples": [
+   {
+    "en": "He's stuck in a <b>dead end job</b>.",
+    "ko": "그는 장래성 없는 일에 묶여 있다."
+   }
+  ],
+  "note": "dead end는 막다른 길이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dream job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "꿈의 직장",
+  "meaning_en": "The job you would most like to have.",
+  "examples": [
+   {
+    "en": "Working at a zoo is my <b>dream job</b>.",
+    "ko": "동물원에서 일하는 게 내 꿈의 직업이야."
+   }
+  ],
+  "note": "dream은 이상적인이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "첫 직장",
+  "meaning_en": "The first job someone has.",
+  "examples": [
+   {
+    "en": "My <b>first job</b> was at a bakery.",
+    "ko": "내 첫 직장은 빵집이었어."
+   }
+  ],
+  "note": "first는 첫 번째예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "full-time worker",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "정규직 근로자",
+  "meaning_en": "Someone working a full week.",
+  "examples": [
+   {
+    "en": "<b>Full-time workers</b> get health insurance.",
+    "ko": "정규직 근로자는 건강 보험을 받는다."
+   }
+  ],
+  "note": "part-time worker는 시간제 근로자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hard worker",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "성실한 사람",
+  "meaning_en": "Someone who works with a lot of effort.",
+  "examples": [
+   {
+    "en": "She's a <b>hard worker</b>.",
+    "ko": "그녀는 정말 성실해."
+   }
+  ],
+  "note": "hard-working은 근면한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "office worker",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사무직 근로자, 회사원",
+  "meaning_en": "Someone who works in an office.",
+  "examples": [
+   {
+    "en": "Many <b>office workers</b> eat lunch at their desks.",
+    "ko": "많은 회사원이 책상에서 점심을 먹는다."
+   }
+  ],
+  "note": "white-collar worker와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "factory worker",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "공장 노동자",
+  "meaning_en": "Someone who works in a factory.",
+  "examples": [
+   {
+    "en": "His father was a <b>factory worker</b>.",
+    "ko": "그의 아버지는 공장 노동자였다."
+   }
+  ],
+  "note": "factory는 공장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "social worker",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사회 복지사",
+  "meaning_en": "Someone who helps people with social problems.",
+  "examples": [
+   {
+    "en": "A <b>social worker</b> visited the family.",
+    "ko": "사회 복지사가 그 가족을 방문했다."
+   }
+  ],
+  "note": "social work는 사회 복지 일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "aid worker",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "구호 요원",
+  "meaning_en": "Someone who helps people in disasters or poverty.",
+  "examples": [
+   {
+    "en": "<b>Aid workers</b> delivered food to the village.",
+    "ko": "구호 요원들이 마을에 식량을 전달했다."
+   }
+  ],
+  "note": "aid는 원조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "health worker",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "보건 의료 종사자",
+  "meaning_en": "Someone who works in health care.",
+  "examples": [
+   {
+    "en": "<b>Health workers</b> got the vaccine first.",
+    "ko": "의료 종사자들이 먼저 백신을 맞았다."
+   }
+  ],
+  "note": "healthcare worker라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "care worker",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "요양 보호사",
+  "meaning_en": "Someone who looks after elderly or disabled people.",
+  "examples": [
+   {
+    "en": "She works as a <b>care worker</b>.",
+    "ko": "그녀는 요양 보호사로 일한다."
+   }
+  ],
+  "note": "caregiver와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "delivery worker",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "배달원",
+  "meaning_en": "Someone who delivers goods.",
+  "examples": [
+   {
+    "en": "<b>Delivery workers</b> are busy during holidays.",
+    "ko": "명절엔 배달원들이 바쁘다."
+   }
+  ],
+  "note": "delivery driver라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sales clerk",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "판매원",
+  "meaning_en": "Someone who sells things in a store.",
+  "examples": [
+   {
+    "en": "The <b>sales clerk</b> helped me find a size.",
+    "ko": "판매원이 사이즈 찾는 걸 도와줬다."
+   }
+  ],
+  "note": "clerk은 점원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bank clerk",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "은행원",
+  "meaning_en": "Someone who serves customers at a bank.",
+  "examples": [
+   {
+    "en": "The <b>bank clerk</b> checked my ID.",
+    "ko": "은행원이 내 신분증을 확인했다."
+   }
+  ],
+  "note": "teller라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "store clerk",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가게 점원",
+  "meaning_en": "Someone who works at a store counter.",
+  "examples": [
+   {
+    "en": "Ask the <b>store clerk</b> for help.",
+    "ko": "가게 점원에게 도움을 요청해."
+   }
+  ],
+  "note": "cashier는 계산원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shop assistant",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "점원",
+  "meaning_en": "Someone who helps customers in a shop (British).",
+  "examples": [
+   {
+    "en": "The <b>shop assistant</b> was very kind.",
+    "ko": "점원이 아주 친절했어."
+   }
+  ],
+  "note": "영국 영어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "personal assistant",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "개인 비서",
+  "meaning_en": "Someone who helps one person with tasks.",
+  "examples": [
+   {
+    "en": "Her <b>personal assistant</b> manages her schedule.",
+    "ko": "그녀의 개인 비서가 일정을 관리한다."
+   }
+  ],
+  "note": "PA로 줄여 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "research assistant",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구 조교",
+  "meaning_en": "Someone who helps with research.",
+  "examples": [
+   {
+    "en": "He works as a <b>research assistant</b> at the university.",
+    "ko": "그는 대학에서 연구 조교로 일한다."
+   }
+  ],
+  "note": "assistant는 보조원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "store manager",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "점장",
+  "meaning_en": "The person in charge of a store.",
+  "examples": [
+   {
+    "en": "I'd like to speak to the <b>store manager</b>.",
+    "ko": "점장님과 얘기하고 싶어요."
+   }
+  ],
+  "note": "manager는 관리자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "branch manager",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "지점장",
+  "meaning_en": "The person in charge of a branch.",
+  "examples": [
+   {
+    "en": "She was promoted to <b>branch manager</b>.",
+    "ko": "그녀는 지점장으로 승진했다."
+   }
+  ],
+  "note": "branch는 지점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "project manager",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "프로젝트 매니저",
+  "meaning_en": "The person who leads a project.",
+  "examples": [
+   {
+    "en": "Our <b>project manager</b> set the deadline.",
+    "ko": "프로젝트 매니저가 마감일을 정했다."
+   }
+  ],
+  "note": "PM으로 줄여 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "account manager",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객 담당자",
+  "meaning_en": "The person in charge of a client's account.",
+  "examples": [
+   {
+    "en": "Your <b>account manager</b> will contact you.",
+    "ko": "담당자가 연락드릴 거예요."
+   }
+  ],
+  "note": "account는 거래처라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "general manager",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "총지배인",
+  "meaning_en": "The top manager of a business.",
+  "examples": [
+   {
+    "en": "The hotel's <b>general manager</b> greeted us.",
+    "ko": "호텔 총지배인이 우리를 맞이했다."
+   }
+  ],
+  "note": "GM으로 줄여 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sales manager",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "영업부장",
+  "meaning_en": "The manager of a sales team.",
+  "examples": [
+   {
+    "en": "The <b>sales manager</b> set new targets.",
+    "ko": "영업부장이 새 목표를 정했다."
+   }
+  ],
+  "note": "sales는 영업이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "office manager",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사무 관리자",
+  "meaning_en": "The person who runs an office.",
+  "examples": [
+   {
+    "en": "Ask the <b>office manager</b> for supplies.",
+    "ko": "사무용품은 사무 관리자에게 요청해."
+   }
+  ],
+  "note": "총무 담당과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hiring manager",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "채용 담당자",
+  "meaning_en": "The person who decides who to hire.",
+  "examples": [
+   {
+    "en": "The <b>hiring manager</b> called me back.",
+    "ko": "채용 담당자가 다시 전화했다."
+   }
+  ],
+  "note": "hire는 고용하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "team member",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "팀원",
+  "meaning_en": "A person in a team.",
+  "examples": [
+   {
+    "en": "Every <b>team member</b> has a role.",
+    "ko": "팀원마다 역할이 있다."
+   }
+  ],
+  "note": "member는 구성원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "staff member",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직원",
+  "meaning_en": "A person who works for an organization.",
+  "examples": [
+   {
+    "en": "A <b>staff member</b> will help you.",
+    "ko": "직원이 도와드릴 거예요."
+   }
+  ],
+  "note": "staff는 직원 전체예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family member",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "가족 구성원",
+  "meaning_en": "A relative.",
+  "examples": [
+   {
+    "en": "Only <b>family members</b> may visit.",
+    "ko": "가족만 면회할 수 있습니다."
+   }
+  ],
+  "note": "relative는 친척이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "board member",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "이사",
+  "meaning_en": "A member of a board of directors.",
+  "examples": [
+   {
+    "en": "She's a <b>board member</b> of the charity.",
+    "ko": "그녀는 그 자선 단체의 이사다."
+   }
+  ],
+  "note": "board는 이사회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "founding member",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "창립 멤버",
+  "meaning_en": "One of the people who started a group.",
+  "examples": [
+   {
+    "en": "He's a <b>founding member</b> of the band.",
+    "ko": "그는 그 밴드의 창립 멤버다."
+   }
+  ],
+  "note": "found는 설립하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "new member",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신입 회원",
+  "meaning_en": "Someone who just joined.",
+  "examples": [
+   {
+    "en": "Please welcome our <b>new member</b>.",
+    "ko": "새 회원을 환영해 주세요."
+   }
+  ],
+  "note": "newcomer는 신참이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "academic year",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "학년도",
+  "meaning_en": "The year of study at a school or university.",
+  "examples": [
+   {
+    "en": "The <b>academic year</b> begins in September.",
+    "ko": "학년도는 9월에 시작한다."
+   }
+  ],
+  "note": "school year와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "online learning",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "온라인 학습",
+  "meaning_en": "Studying over the internet.",
+  "examples": [
+   {
+    "en": "<b>Online learning</b> became common during the pandemic.",
+    "ko": "팬데믹 동안 온라인 학습이 흔해졌다."
+   }
+  ],
+  "note": "e-learning이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "classical music",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "클래식 음악",
+  "meaning_en": "Traditional Western music like Mozart.",
+  "examples": [
+   {
+    "en": "I listen to <b>classical music</b> while studying.",
+    "ko": "공부할 때 클래식 음악을 들어."
+   }
+  ],
+  "note": "클래식은 영어로 classical이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "science fiction",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "공상 과학 소설",
+  "meaning_en": "Stories about future science and technology.",
+  "examples": [
+   {
+    "en": "He loves <b>science fiction</b> movies.",
+    "ko": "그는 SF 영화를 좋아해."
+   }
+  ],
+  "note": "sci-fi로 줄여 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "film director",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "영화감독",
+  "meaning_en": "The person who directs a movie.",
+  "examples": [
+   {
+    "en": "She wants to be a <b>film director</b>.",
+    "ko": "그녀는 영화감독이 되고 싶어 한다."
+   }
+  ],
+  "note": "director는 감독이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "national flag",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "국기",
+  "meaning_en": "The official flag of a country.",
+  "examples": [
+   {
+    "en": "The <b>national flag</b> of Korea is the Taegukgi.",
+    "ko": "한국의 국기는 태극기다."
+   }
+  ],
+  "note": "flag는 깃발이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "national anthem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "국가",
+  "meaning_en": "The official song of a country.",
+  "examples": [
+   {
+    "en": "Everyone stood for the <b>national anthem</b>.",
+    "ko": "모두 국가가 나올 때 일어섰다."
+   }
+  ],
+  "note": "anthem은 찬가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "national holiday",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "국경일, 공휴일",
+  "meaning_en": "A day off for the whole country.",
+  "examples": [
+   {
+    "en": "Chuseok is a <b>national holiday</b>.",
+    "ko": "추석은 공휴일이다."
+   }
+  ],
+  "note": "public holiday도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rescue team",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "구조대",
+  "meaning_en": "A group that saves people in danger.",
+  "examples": [
+   {
+    "en": "The <b>rescue team</b> found the hikers.",
+    "ko": "구조대가 등산객들을 찾았다."
+   }
+  ],
+  "note": "rescue는 구조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sea creature",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바다 생물",
+  "meaning_en": "An animal that lives in the sea.",
+  "examples": [
+   {
+    "en": "Octopuses are clever <b>sea creatures</b>.",
+    "ko": "문어는 영리한 바다 생물이다."
+   }
+  ],
+  "note": "creature는 생물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meteor shower",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "유성우",
+  "meaning_en": "Many shooting stars at once.",
+  "examples": [
+   {
+    "en": "We watched the <b>meteor shower</b> at night.",
+    "ko": "밤에 유성우를 봤다."
+   }
+  ],
+  "note": "meteor는 유성이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solar eclipse",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일식",
+  "meaning_en": "When the moon blocks the sun.",
+  "examples": [
+   {
+    "en": "A <b>solar eclipse</b> will happen next month.",
+    "ko": "다음 달에 일식이 있다."
+   }
+  ],
+  "note": "eclipse는 식(蝕)이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lunar eclipse",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "월식",
+  "meaning_en": "When the earth blocks light to the moon.",
+  "examples": [
+   {
+    "en": "The moon turned red during the <b>lunar eclipse</b>.",
+    "ko": "월식 때 달이 붉게 변했다."
+   }
+  ],
+  "note": "lunar는 달의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sea breeze",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "바닷바람",
+  "meaning_en": "A cool wind from the sea.",
+  "examples": [
+   {
+    "en": "We enjoyed the <b>sea breeze</b> on the beach.",
+    "ko": "해변에서 바닷바람을 즐겼다."
+   }
+  ],
+  "note": "breeze는 산들바람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "life cycle",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "생애 주기",
+  "meaning_en": "The stages of life of a living thing.",
+  "examples": [
+   {
+    "en": "We studied the <b>life cycle</b> of a butterfly.",
+    "ko": "나비의 생애 주기를 배웠다."
+   }
+  ],
+  "note": "cycle은 주기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "twist ending",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "반전 결말",
+  "meaning_en": "An unexpected ending to a story.",
+  "examples": [
+   {
+    "en": "I didn't see the <b>twist ending</b> coming.",
+    "ko": "그 반전 결말은 전혀 예상 못 했어."
+   }
+  ],
+  "note": "surprise ending과 같아요."
+ }
+]

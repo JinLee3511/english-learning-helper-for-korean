@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "bad mood",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "기분이 안 좋음",
+  "meaning_en": "A state of feeling unhappy or annoyed.",
+  "examples": [
+   {
+    "en": "Sorry, I'm in a <b>bad mood</b> today.",
+    "ko": "미안, 오늘 기분이 안 좋아."
+   }
+  ],
+  "note": "in a bad mood처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good mood",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "기분이 좋음",
+  "meaning_en": "A happy feeling.",
+  "examples": [
+   {
+    "en": "You're in a <b>good mood</b> today!",
+    "ko": "오늘 기분 좋아 보이네!"
+   }
+  ],
+  "note": "in a good mood처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "foul mood",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "몹시 언짢은 기분",
+  "meaning_en": "A very bad mood.",
+  "examples": [
+   {
+    "en": "He's been in a <b>foul mood</b> all morning.",
+    "ko": "그는 아침 내내 기분이 몹시 언짢았다."
+   }
+  ],
+  "note": "foul은 더러운, 고약한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad temper",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "나쁜 성질",
+  "meaning_en": "A tendency to get angry easily.",
+  "examples": [
+   {
+    "en": "He has a <b>bad temper</b>.",
+    "ko": "그는 성질이 나빠."
+   }
+  ],
+  "note": "temper는 성질이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "short temper",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "급한 성미",
+  "meaning_en": "A tendency to get angry quickly.",
+  "examples": [
+   {
+    "en": "My boss has a <b>short temper</b>.",
+    "ko": "우리 상사는 성미가 급해."
+   }
+  ],
+  "note": "short-tempered는 성질 급한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad habit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "나쁜 버릇",
+  "meaning_en": "Something bad you do regularly.",
+  "examples": [
+   {
+    "en": "Biting your nails is a <b>bad habit</b>.",
+    "ko": "손톱 물어뜯는 건 나쁜 버릇이야."
+   }
+  ],
+  "note": "break a bad habit은 나쁜 버릇을 고치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good habit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "좋은 습관",
+  "meaning_en": "Something good you do regularly.",
+  "examples": [
+   {
+    "en": "Reading every day is a <b>good habit</b>.",
+    "ko": "매일 책 읽는 건 좋은 습관이야."
+   }
+  ],
+  "note": "form a habit은 습관을 들이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "healthy habit",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "건강한 습관",
+  "meaning_en": "A regular behavior good for your health.",
+  "examples": [
+   {
+    "en": "Drinking water is a <b>healthy habit</b>.",
+    "ko": "물 마시는 건 건강한 습관이야."
+   }
+  ],
+  "note": "healthy는 건강에 좋은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "daily routine",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일과, 일상",
+  "meaning_en": "What you do every day.",
+  "examples": [
+   {
+    "en": "Exercise is part of my <b>daily routine</b>.",
+    "ko": "운동은 내 일과의 일부야."
+   }
+  ],
+  "note": "routine은 일상적인 순서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "night routine",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "밤 루틴",
+  "meaning_en": "Things you do before bed.",
+  "examples": [
+   {
+    "en": "My <b>night routine</b> includes reading.",
+    "ko": "내 밤 루틴엔 독서가 있어."
+   }
+  ],
+  "note": "morning routine은 아침 루틴이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bedtime routine",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "잠자리 루틴",
+  "meaning_en": "Steps done every night before sleeping.",
+  "examples": [
+   {
+    "en": "A <b>bedtime routine</b> helps kids sleep.",
+    "ko": "잠자리 루틴은 아이들이 잠드는 데 도움이 된다."
+   }
+  ],
+  "note": "bedtime은 잘 시간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "busy schedule",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "바쁜 일정",
+  "meaning_en": "A plan with many things to do.",
+  "examples": [
+   {
+    "en": "Thanks for coming despite your <b>busy schedule</b>.",
+    "ko": "바쁘신 와중에 와 주셔서 감사합니다."
+   }
+  ],
+  "note": "schedule은 일정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tight schedule",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "빡빡한 일정",
+  "meaning_en": "A schedule with little free time.",
+  "examples": [
+   {
+    "en": "We're on a <b>tight schedule</b>.",
+    "ko": "우리 일정이 빡빡해."
+   }
+  ],
+  "note": "tight는 빡빡한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "packed schedule",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "꽉 찬 일정",
+  "meaning_en": "A schedule full of activities.",
+  "examples": [
+   {
+    "en": "I have a <b>packed schedule</b> this week.",
+    "ko": "이번 주 일정이 꽉 차 있어."
+   }
+  ],
+  "note": "packed는 꽉 찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flexible schedule",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "유연한 일정",
+  "meaning_en": "A schedule that can change easily.",
+  "examples": [
+   {
+    "en": "The job offers a <b>flexible schedule</b>.",
+    "ko": "그 일은 근무 시간이 유연하다."
+   }
+  ],
+  "note": "flexible은 유연한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "late night",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "늦은 밤",
+  "meaning_en": "The hours near midnight.",
+  "examples": [
+   {
+    "en": "I had a <b>late night</b>, so I'm tired.",
+    "ko": "어젯밤 늦게 자서 피곤해."
+   }
+  ],
+  "note": "late-night snack은 야식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "early morning",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이른 아침",
+  "meaning_en": "The first hours of the day.",
+  "examples": [
+   {
+    "en": "I go jogging in the <b>early morning</b>.",
+    "ko": "나는 이른 아침에 조깅해."
+   }
+  ],
+  "note": "dawn은 새벽이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sleepless night",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "잠 못 이루는 밤",
+  "meaning_en": "A night when you can't sleep.",
+  "examples": [
+   {
+    "en": "I spent a <b>sleepless night</b> worrying.",
+    "ko": "걱정하느라 잠 못 이루는 밤을 보냈어."
+   }
+  ],
+  "note": "sleepless는 잠 못 자는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "big night",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "중요한 밤",
+  "meaning_en": "An important evening.",
+  "examples": [
+   {
+    "en": "Tonight's the <b>big night</b>!",
+    "ko": "오늘이 바로 그 중요한 밤이야!"
+   }
+  ],
+  "note": "공연, 데이트 등을 앞두고 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "special occasion",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "특별한 날",
+  "meaning_en": "An important event.",
+  "examples": [
+   {
+    "en": "I save this dress for <b>special occasions</b>.",
+    "ko": "이 원피스는 특별한 날을 위해 아껴 둬."
+   }
+  ],
+  "note": "occasion은 행사, 때예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family gathering",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "가족 모임",
+  "meaning_en": "A time when relatives meet.",
+  "examples": [
+   {
+    "en": "We have a big <b>family gathering</b> on Chuseok.",
+    "ko": "추석에 큰 가족 모임이 있어."
+   }
+  ],
+  "note": "gathering은 모임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "class reunion",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "동창회",
+  "meaning_en": "A meeting of former classmates.",
+  "examples": [
+   {
+    "en": "I saw my old friends at the <b>class reunion</b>.",
+    "ko": "동창회에서 옛 친구들을 만났어."
+   }
+  ],
+  "note": "reunion은 재회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "welcome party",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "환영회",
+  "meaning_en": "A party to welcome someone new.",
+  "examples": [
+   {
+    "en": "We threw a <b>welcome party</b> for the new staff.",
+    "ko": "신입 직원 환영회를 열었다."
+   }
+  ],
+  "note": "farewell party는 송별회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dinner party",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "저녁 파티",
+  "meaning_en": "A social meal at someone's home.",
+  "examples": [
+   {
+    "en": "We're having a <b>dinner party</b> on Saturday.",
+    "ko": "토요일에 저녁 파티를 열어."
+   }
+  ],
+  "note": "host는 주최하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pajama party",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "파자마 파티",
+  "meaning_en": "A party where kids sleep over at a friend's house.",
+  "examples": [
+   {
+    "en": "My daughter is at a <b>pajama party</b>.",
+    "ko": "딸은 파자마 파티에 가 있어."
+   }
+  ],
+  "note": "sleepover라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wedding reception",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "결혼식 피로연",
+  "meaning_en": "The party after a wedding ceremony.",
+  "examples": [
+   {
+    "en": "The <b>wedding reception</b> was at a hotel.",
+    "ko": "피로연은 호텔에서 열렸다."
+   }
+  ],
+  "note": "reception은 환영 연회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "birthday present",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "생일 선물",
+  "meaning_en": "A gift for someone's birthday.",
+  "examples": [
+   {
+    "en": "What should I get her for a <b>birthday present</b>?",
+    "ko": "생일 선물로 뭘 사 줘야 할까?"
+   }
+  ],
+  "note": "birthday gift도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "birthday wish",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "생일 소원",
+  "meaning_en": "A wish made on your birthday.",
+  "examples": [
+   {
+    "en": "Make a <b>birthday wish</b> and blow out the candles.",
+    "ko": "생일 소원 빌고 촛불 꺼."
+   }
+  ],
+  "note": "make a wish는 소원을 빌다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Christmas gift",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "크리스마스 선물",
+  "meaning_en": "A present given at Christmas.",
+  "examples": [
+   {
+    "en": "I bought my <b>Christmas gifts</b> early.",
+    "ko": "크리스마스 선물을 일찍 샀어."
+   }
+  ],
+  "note": "Christmas present도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thank-you note",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "감사 쪽지",
+  "meaning_en": "A short message to say thanks.",
+  "examples": [
+   {
+    "en": "She sent a <b>thank-you note</b> after the interview.",
+    "ko": "그녀는 면접 후 감사 쪽지를 보냈다."
+   }
+  ],
+  "note": "note는 짧은 편지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get-well card",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "쾌유 카드",
+  "meaning_en": "A card wishing someone a quick recovery.",
+  "examples": [
+   {
+    "en": "We signed a <b>get-well card</b> for our teacher.",
+    "ko": "선생님께 쾌유 카드를 써 드렸다."
+   }
+  ],
+  "note": "get well soon은 빨리 나아예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "awkward silence",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "어색한 침묵",
+  "meaning_en": "A silence that makes people uncomfortable.",
+  "examples": [
+   {
+    "en": "There was an <b>awkward silence</b> after his joke.",
+    "ko": "그의 농담 뒤에 어색한 침묵이 흘렀다."
+   }
+  ],
+  "note": "awkward는 어색한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "awkward moment",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "어색한 순간",
+  "meaning_en": "A moment that feels embarrassing.",
+  "examples": [
+   {
+    "en": "That was an <b>awkward moment</b>.",
+    "ko": "그거 진짜 어색한 순간이었어."
+   }
+  ],
+  "note": "awkward는 어색한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "proud moment",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "자랑스러운 순간",
+  "meaning_en": "A time when you feel proud.",
+  "examples": [
+   {
+    "en": "Graduation was a <b>proud moment</b> for my parents.",
+    "ko": "졸업식은 부모님께 자랑스러운 순간이었다."
+   }
+  ],
+  "note": "proud는 자랑스러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "precious moment",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "소중한 순간",
+  "meaning_en": "A very valuable moment.",
+  "examples": [
+   {
+    "en": "Enjoy these <b>precious moments</b> with your kids.",
+    "ko": "아이들과의 소중한 순간을 즐겨."
+   }
+  ],
+  "note": "precious는 소중한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "special moment",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "특별한 순간",
+  "meaning_en": "A memorable moment.",
+  "examples": [
+   {
+    "en": "It was a <b>special moment</b> for both of us.",
+    "ko": "우리 둘에게 특별한 순간이었다."
+   }
+  ],
+  "note": "special은 특별한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad luck",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "불운",
+  "meaning_en": "Unfortunate events.",
+  "examples": [
+   {
+    "en": "What <b>bad luck</b>!",
+    "ko": "운도 없지!"
+   }
+  ],
+  "note": "good luck은 행운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pure luck",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "순전한 운",
+  "meaning_en": "Success due only to chance.",
+  "examples": [
+   {
+    "en": "It was <b>pure luck</b> that I found it.",
+    "ko": "그걸 찾은 건 순전히 운이었어."
+   }
+  ],
+  "note": "pure는 순수한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lucky break",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "행운의 기회",
+  "meaning_en": "A fortunate opportunity.",
+  "examples": [
+   {
+    "en": "Getting that job was a <b>lucky break</b>.",
+    "ko": "그 일자리를 얻은 건 운 좋은 기회였다."
+   }
+  ],
+  "note": "break는 기회라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "big break",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "출세의 기회",
+  "meaning_en": "An important chance that leads to success.",
+  "examples": [
+   {
+    "en": "Her <b>big break</b> came with that movie.",
+    "ko": "그 영화로 그녀에게 큰 기회가 찾아왔다."
+   }
+  ],
+  "note": "연예계에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "short break",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "짧은 휴식",
+  "meaning_en": "A quick rest.",
+  "examples": [
+   {
+    "en": "Let's take a <b>short break</b>.",
+    "ko": "잠깐 쉬자."
+   }
+  ],
+  "note": "break는 휴식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "summer break",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "여름 방학",
+  "meaning_en": "The summer holiday from school.",
+  "examples": [
+   {
+    "en": "What are you doing over <b>summer break</b>?",
+    "ko": "여름 방학에 뭐 해?"
+   }
+  ],
+  "note": "summer vacation도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bathroom break",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "화장실 가는 시간",
+  "meaning_en": "A short pause to use the toilet.",
+  "examples": [
+   {
+    "en": "Let's stop for a <b>bathroom break</b>.",
+    "ko": "화장실 갈 겸 잠깐 쉬자."
+   }
+  ],
+  "note": "restroom break라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mental break",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "머리 식히는 시간",
+  "meaning_en": "A rest for your mind.",
+  "examples": [
+   {
+    "en": "I need a <b>mental break</b> from work.",
+    "ko": "일에서 벗어나 머리 좀 식혀야겠어."
+   }
+  ],
+  "note": "mental은 정신의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clean break",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "깔끔한 결별",
+  "meaning_en": "Ending something completely.",
+  "examples": [
+   {
+    "en": "After the breakup, she wanted a <b>clean break</b>.",
+    "ko": "이별 후 그녀는 깔끔하게 정리하고 싶었다."
+   }
+  ],
+  "note": "break는 단절이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fresh start",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새 출발",
+  "meaning_en": "A chance to begin again.",
+  "examples": [
+   {
+    "en": "Moving here was a <b>fresh start</b> for us.",
+    "ko": "여기로 이사 온 건 우리에게 새 출발이었다."
+   }
+  ],
+  "note": "fresh는 새로운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "new beginning",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새로운 시작",
+  "meaning_en": "A new start.",
+  "examples": [
+   {
+    "en": "Every New Year feels like a <b>new beginning</b>.",
+    "ko": "새해마다 새로운 시작처럼 느껴져."
+   }
+  ],
+  "note": "beginning은 시작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "happy ending",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "해피엔딩",
+  "meaning_en": "A good ending to a story.",
+  "examples": [
+   {
+    "en": "I love movies with a <b>happy ending</b>.",
+    "ko": "나는 해피엔딩 영화가 좋아."
+   }
+  ],
+  "note": "sad ending은 새드엔딩이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sad ending",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "슬픈 결말",
+  "meaning_en": "An unhappy ending to a story.",
+  "examples": [
+   {
+    "en": "The book has a <b>sad ending</b>.",
+    "ko": "그 책은 결말이 슬퍼."
+   }
+  ],
+  "note": "tragic ending은 비극적 결말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "open ending",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "열린 결말",
+  "meaning_en": "An ending that leaves questions unanswered.",
+  "examples": [
+   {
+    "en": "The drama had an <b>open ending</b>.",
+    "ko": "그 드라마는 열린 결말이었다."
+   }
+  ],
+  "note": "open-ended는 열린 결말의예요."
+ }
+]

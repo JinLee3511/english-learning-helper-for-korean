@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "between",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 사이에",
+  "meaning_en": "In the space that separates two things.",
+  "examples": [
+   {
+    "en": "The bank is <b>between</b> the cafe and the school.",
+    "ko": "은행은 카페와 학교 사이에 있어."
+   }
+  ],
+  "note": "셋 이상이면 보통 among을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "without",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 없이",
+  "meaning_en": "Not having something.",
+  "examples": [
+   {
+    "en": "I can't live <b>without</b> coffee.",
+    "ko": "커피 없인 못 살아."
+   }
+  ],
+  "note": "with의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "across",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~을 가로질러, 건너편에",
+  "meaning_en": "From one side to the other.",
+  "examples": [
+   {
+    "en": "The store is <b>across</b> the street.",
+    "ko": "가게는 길 건너편에 있어."
+   }
+  ],
+  "note": "walk across는 걸어서 건너다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "along",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~을 따라",
+  "meaning_en": "Following the length of something.",
+  "examples": [
+   {
+    "en": "We walked <b>along</b> the river.",
+    "ko": "우리는 강을 따라 걸었다."
+   }
+  ],
+  "note": "get along은 잘 지내다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "among",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 사이에, ~ 중에",
+  "meaning_en": "In the middle of a group.",
+  "examples": [
+   {
+    "en": "She's popular <b>among</b> students.",
+    "ko": "그녀는 학생들 사이에서 인기가 많아."
+   }
+  ],
+  "note": "셋 이상일 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "against",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~에 반대하여, ~에 기대어",
+  "meaning_en": "Opposing; touching for support.",
+  "examples": [
+   {
+    "en": "I'm <b>against</b> the idea.",
+    "ko": "나는 그 생각에 반대야."
+   }
+  ],
+  "note": "lean against는 ~에 기대다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "toward",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 쪽으로",
+  "meaning_en": "In the direction of.",
+  "examples": [
+   {
+    "en": "The dog ran <b>toward</b> me.",
+    "ko": "개가 나한테 달려왔다."
+   }
+  ],
+  "note": "영국은 towards를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "beside",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 옆에",
+  "meaning_en": "Next to.",
+  "examples": [
+   {
+    "en": "Sit <b>beside</b> me.",
+    "ko": "내 옆에 앉아."
+   }
+  ],
+  "note": "besides는 게다가예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "underneath",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 밑에",
+  "meaning_en": "Directly under.",
+  "examples": [
+   {
+    "en": "I found my keys <b>underneath</b> the sofa.",
+    "ko": "소파 밑에서 열쇠를 찾았어."
+   }
+  ],
+  "note": "under보다 '바로 밑'을 강조해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "though",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "그래도, 하지만",
+  "meaning_en": "However (at the end of a sentence).",
+  "examples": [
+   {
+    "en": "It's expensive. It's good, <b>though</b>.",
+    "ko": "비싸. 그래도 좋아."
+   }
+  ],
+  "note": "문장 끝에 붙여 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "although",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "비록 ~이지만",
+  "meaning_en": "Even though.",
+  "examples": [
+   {
+    "en": "<b>Although</b> it rained, we went out.",
+    "ko": "비가 왔지만 우리는 나갔다."
+   }
+  ],
+  "note": "접속사로 문장을 이어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "however",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "하지만, 그러나",
+  "meaning_en": "But (more formal).",
+  "examples": [
+   {
+    "en": "It's cheap. <b>However</b>, it's not good.",
+    "ko": "싸다. 하지만 좋지는 않다."
+   }
+  ],
+  "note": "글에서 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "on time",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "제시간에",
+  "meaning_en": "At the planned time.",
+  "examples": [
+   {
+    "en": "The train arrived <b>on time</b>.",
+    "ko": "기차가 제시간에 도착했다."
+   }
+  ],
+  "note": "in time은 늦지 않게예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "in time",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "늦지 않게",
+  "meaning_en": "Early enough.",
+  "examples": [
+   {
+    "en": "We got there just <b>in time</b>.",
+    "ko": "딱 늦지 않게 도착했어."
+   }
+  ],
+  "note": "on time은 정각에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "anywhere",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "어디든, 아무 데도",
+  "meaning_en": "In any place.",
+  "examples": [
+   {
+    "en": "You can sit <b>anywhere</b>.",
+    "ko": "아무 데나 앉아도 돼."
+   }
+  ],
+  "note": "부정문에선 아무 데도예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "everywhere",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "모든 곳에",
+  "meaning_en": "In all places.",
+  "examples": [
+   {
+    "en": "I looked <b>everywhere</b> for my phone.",
+    "ko": "폰을 찾느라 온 데를 다 뒤졌어."
+   }
+  ],
+  "note": "every + where예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "somewhere",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "어딘가에",
+  "meaning_en": "In some place.",
+  "examples": [
+   {
+    "en": "I left my bag <b>somewhere</b>.",
+    "ko": "가방을 어딘가에 두고 왔어."
+   }
+  ],
+  "note": "somewhere else는 다른 데예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "someday",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "언젠가",
+  "meaning_en": "At some time in the future.",
+  "examples": [
+   {
+    "en": "I want to visit Paris <b>someday</b>.",
+    "ko": "언젠가 파리에 가 보고 싶어."
+   }
+  ],
+  "note": "some day로 띄어 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "at first",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "처음에는",
+  "meaning_en": "At the beginning.",
+  "examples": [
+   {
+    "en": "<b>At first</b>, I didn't like it.",
+    "ko": "처음엔 그게 별로였어."
+   }
+  ],
+  "note": "first of all은 우선이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "in fact",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "사실은",
+  "meaning_en": "Actually.",
+  "examples": [
+   {
+    "en": "<b>In fact</b>, I've never been there.",
+    "ko": "사실 거기 가 본 적 없어."
+   }
+  ],
+  "note": "actually와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "by accident",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "우연히, 실수로",
+  "meaning_en": "Not on purpose.",
+  "examples": [
+   {
+    "en": "I deleted the file <b>by accident</b>.",
+    "ko": "실수로 파일을 지웠어."
+   }
+  ],
+  "note": "on purpose의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "by chance",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "우연히",
+  "meaning_en": "Without planning.",
+  "examples": [
+   {
+    "en": "We met <b>by chance</b> at the mall.",
+    "ko": "우리는 쇼핑몰에서 우연히 만났어."
+   }
+  ],
+  "note": "by any chance는 혹시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "indoors",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "실내에서",
+  "meaning_en": "Inside a building.",
+  "examples": [
+   {
+    "en": "Let's stay <b>indoors</b> today.",
+    "ko": "오늘은 실내에 있자."
+   }
+  ],
+  "note": "outdoors의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "outdoors",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "야외에서",
+  "meaning_en": "Outside.",
+  "examples": [
+   {
+    "en": "Kids should play <b>outdoors</b>.",
+    "ko": "아이들은 밖에서 놀아야 해."
+   }
+  ],
+  "note": "the great outdoors는 대자연이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "train station",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "기차역",
+  "meaning_en": "A place where trains stop.",
+  "examples": [
+   {
+    "en": "Where's the <b>train station</b>?",
+    "ko": "기차역이 어디예요?"
+   }
+  ],
+  "note": "station만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "credit card",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "신용카드",
+  "meaning_en": "A card for buying now and paying later.",
+  "examples": [
+   {
+    "en": "Can I pay with a <b>credit card</b>?",
+    "ko": "신용카드로 계산할 수 있어요?"
+   }
+  ],
+  "note": "debit card는 체크카드예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "high school",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "고등학교",
+  "meaning_en": "A school for ages about 15 to 18.",
+  "examples": [
+   {
+    "en": "We met in <b>high school</b>.",
+    "ko": "우리는 고등학교 때 만났어."
+   }
+  ],
+  "note": "high schooler는 고등학생이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "middle school",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "중학교",
+  "meaning_en": "A school between elementary and high school.",
+  "examples": [
+   {
+    "en": "My sister is in <b>middle school</b>.",
+    "ko": "여동생은 중학생이야."
+   }
+  ],
+  "note": "junior high라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "elementary school",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "초등학교",
+  "meaning_en": "The first school for young children.",
+  "examples": [
+   {
+    "en": "I walked to <b>elementary school</b>.",
+    "ko": "나는 초등학교에 걸어 다녔어."
+   }
+  ],
+  "note": "영국은 primary school이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dictionary",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "사전",
+  "meaning_en": "A book that explains words.",
+  "examples": [
+   {
+    "en": "Look it up in the <b>dictionary</b>.",
+    "ko": "사전에서 찾아봐."
+   }
+  ],
+  "note": "look up은 찾아보다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "blackboard",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "칠판",
+  "meaning_en": "A dark board you write on with chalk.",
+  "examples": [
+   {
+    "en": "The teacher wrote on the <b>blackboard</b>.",
+    "ko": "선생님이 칠판에 썼다."
+   }
+  ],
+  "note": "whiteboard는 화이트보드예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "vitamin",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "비타민",
+  "meaning_en": "A substance in food that keeps you healthy.",
+  "examples": [
+   {
+    "en": "I take <b>vitamins</b> every morning.",
+    "ko": "매일 아침 비타민을 먹어."
+   }
+  ],
+  "note": "'바이타민'으로 읽어요(미국)."
+ },
+ {
+  "level": "beginner",
+  "expression": "mask",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "마스크, 가면",
+  "meaning_en": "A covering for the face.",
+  "examples": [
+   {
+    "en": "Wear a <b>mask</b> when you're sick.",
+    "ko": "아플 땐 마스크를 써."
+   }
+  ],
+  "note": "Halloween mask는 핼러윈 가면이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "jogging",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "조깅",
+  "meaning_en": "Running slowly for exercise.",
+  "examples": [
+   {
+    "en": "I go <b>jogging</b> every morning.",
+    "ko": "나는 매일 아침 조깅해."
+   }
+  ],
+  "note": "go jogging처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "running shoes",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "운동화, 러닝화",
+  "meaning_en": "Shoes made for running.",
+  "examples": [
+   {
+    "en": "I need new <b>running shoes</b>.",
+    "ko": "새 러닝화가 필요해."
+   }
+  ],
+  "note": "sneakers도 운동화예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shopping mall",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "쇼핑몰",
+  "meaning_en": "A large building with many stores.",
+  "examples": [
+   {
+    "en": "Let's meet at the <b>shopping mall</b>.",
+    "ko": "쇼핑몰에서 만나자."
+   }
+  ],
+  "note": "mall만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "grocery store",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "식료품점, 마트",
+  "meaning_en": "A store that sells food.",
+  "examples": [
+   {
+    "en": "I stopped by the <b>grocery store</b>.",
+    "ko": "마트에 들렀어."
+   }
+  ],
+  "note": "groceries는 장 본 식료품이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "department store",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "백화점",
+  "meaning_en": "A big store with many sections.",
+  "examples": [
+   {
+    "en": "The <b>department store</b> has a big sale.",
+    "ko": "백화점이 큰 세일을 해."
+   }
+  ],
+  "note": "department는 부서, 매장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fast food",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "패스트푸드",
+  "meaning_en": "Food that is made and served quickly.",
+  "examples": [
+   {
+    "en": "I try not to eat <b>fast food</b>.",
+    "ko": "패스트푸드는 안 먹으려고 해."
+   }
+  ],
+  "note": "junk food는 불량 식품이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shopping bag",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "쇼핑백",
+  "meaning_en": "A bag for carrying things you buy.",
+  "examples": [
+   {
+    "en": "Do you need a <b>shopping bag</b>?",
+    "ko": "쇼핑백 필요하세요?"
+   }
+  ],
+  "note": "plastic bag은 비닐봉지예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "single room",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "싱글룸, 1인실",
+  "meaning_en": "A hotel room for one person.",
+  "examples": [
+   {
+    "en": "I booked a <b>single room</b>.",
+    "ko": "1인실을 예약했어요."
+   }
+  ],
+  "note": "twin room은 침대 두 개 방이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "double room",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "더블룸, 2인실",
+  "meaning_en": "A hotel room with a bed for two.",
+  "examples": [
+   {
+    "en": "Is a <b>double room</b> available?",
+    "ko": "더블룸 있나요?"
+   }
+  ],
+  "note": "침대 하나에 두 명이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bank account",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "은행 계좌",
+  "meaning_en": "An arrangement to keep money at a bank.",
+  "examples": [
+   {
+    "en": "I opened a new <b>bank account</b>.",
+    "ko": "새 은행 계좌를 만들었어."
+   }
+  ],
+  "note": "open an account는 계좌를 열다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cash machine",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "현금 인출기",
+  "meaning_en": "A machine that gives out money.",
+  "examples": [
+   {
+    "en": "Is there a <b>cash machine</b> nearby?",
+    "ko": "근처에 현금 인출기 있어요?"
+   }
+  ],
+  "note": "ATM이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tour guide",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "관광 가이드",
+  "meaning_en": "A person who shows tourists around.",
+  "examples": [
+   {
+    "en": "Our <b>tour guide</b> was very funny.",
+    "ko": "우리 가이드는 아주 재미있었어."
+   }
+  ],
+  "note": "guide만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "newborn baby",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "신생아",
+  "meaning_en": "A baby that was just born.",
+  "examples": [
+   {
+    "en": "The <b>newborn baby</b> sleeps all day.",
+    "ko": "신생아는 하루 종일 잔다."
+   }
+  ],
+  "note": "newborn만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "college student",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "대학생",
+  "meaning_en": "A student at a college or university.",
+  "examples": [
+   {
+    "en": "My brother is a <b>college student</b>.",
+    "ko": "형은 대학생이야."
+   }
+  ],
+  "note": "미국은 대학을 college라고 많이 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "local food",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "현지 음식",
+  "meaning_en": "Food that is typical of a place.",
+  "examples": [
+   {
+    "en": "I always try <b>local food</b> when I travel.",
+    "ko": "여행 가면 항상 현지 음식을 먹어 봐."
+   }
+  ],
+  "note": "local은 그 지역의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "train ticket",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "기차표",
+  "meaning_en": "A ticket for a train ride.",
+  "examples": [
+   {
+    "en": "I bought a <b>train ticket</b> to Busan.",
+    "ko": "부산 가는 기차표를 샀어."
+   }
+  ],
+  "note": "bus ticket은 버스표예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hotel lobby",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "호텔 로비",
+  "meaning_en": "The entrance hall of a hotel.",
+  "examples": [
+   {
+    "en": "Let's meet in the <b>hotel lobby</b>.",
+    "ko": "호텔 로비에서 만나자."
+   }
+  ],
+  "note": "lobby는 현관 홀이에요."
+ }
+]

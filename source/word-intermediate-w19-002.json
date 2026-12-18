@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "drive-through",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "드라이브스루",
+  "meaning_en": "A place where you buy food without leaving your car.",
+  "examples": [
+   {
+    "en": "Let's grab coffee at the <b>drive-through</b>.",
+    "ko": "드라이브스루에서 커피 사 가자."
+   }
+  ],
+  "note": "drive-thru로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dessert menu",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "디저트 메뉴",
+  "meaning_en": "A list of sweet dishes at a restaurant.",
+  "examples": [
+   {
+    "en": "Could we see the <b>dessert menu</b>?",
+    "ko": "디저트 메뉴 볼 수 있을까요?"
+   }
+  ],
+  "note": "식당에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bill splitting",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "더치페이, 계산 나누기",
+  "meaning_en": "Dividing the cost of a meal among people.",
+  "examples": [
+   {
+    "en": "<b>Bill splitting</b> is common among friends.",
+    "ko": "친구끼리 나눠 내는 게 흔해."
+   }
+  ],
+  "note": "split the bill은 나눠 내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dietary restriction",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "식이 제한",
+  "meaning_en": "Foods a person cannot or will not eat.",
+  "examples": [
+   {
+    "en": "Do you have any <b>dietary restrictions</b>?",
+    "ko": "못 드시는 음식 있으세요?"
+   }
+  ],
+  "note": "식당 예약 때 자주 물어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frozen food",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "냉동식품",
+  "meaning_en": "Food kept frozen until cooking.",
+  "examples": [
+   {
+    "en": "I live on <b>frozen food</b>.",
+    "ko": "나는 냉동식품으로 버텨."
+   }
+  ],
+  "note": "frozen은 얼린이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recipe book",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "요리책",
+  "meaning_en": "A book of cooking instructions.",
+  "examples": [
+   {
+    "en": "My mom has an old <b>recipe book</b>.",
+    "ko": "엄마는 오래된 요리책이 있어."
+   }
+  ],
+  "note": "cookbook과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cooking class",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "요리 교실",
+  "meaning_en": "A lesson where you learn to cook.",
+  "examples": [
+   {
+    "en": "I signed up for a <b>cooking class</b>.",
+    "ko": "요리 수업에 등록했어."
+   }
+  ],
+  "note": "sign up은 등록하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "electric fan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "선풍기",
+  "meaning_en": "A machine with blades that moves air.",
+  "examples": [
+   {
+    "en": "Turn on the <b>electric fan</b>.",
+    "ko": "선풍기 켜."
+   }
+  ],
+  "note": "fan만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "power outlet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "콘센트",
+  "meaning_en": "A place in the wall to plug things in.",
+  "examples": [
+   {
+    "en": "Is there a <b>power outlet</b> near my seat?",
+    "ko": "제 자리 근처에 콘센트 있어요?"
+   }
+  ],
+  "note": "영국은 socket이라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "battery charger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "충전기",
+  "meaning_en": "A device that refills a battery.",
+  "examples": [
+   {
+    "en": "I forgot my <b>battery charger</b>.",
+    "ko": "충전기를 깜빡했어."
+   }
+  ],
+  "note": "charger만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "coat hanger",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "옷걸이",
+  "meaning_en": "A curved tool for hanging clothes.",
+  "examples": [
+   {
+    "en": "Can I borrow a <b>coat hanger</b>?",
+    "ko": "옷걸이 하나 빌려도 돼?"
+   }
+  ],
+  "note": "hanger만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "escalator",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "에스컬레이터",
+  "meaning_en": "Moving stairs.",
+  "examples": [
+   {
+    "en": "Take the <b>escalator</b> to the third floor.",
+    "ko": "에스컬레이터 타고 3층으로 가."
+   }
+  ],
+  "note": "elevator는 승강기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apartment building",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아파트 건물",
+  "meaning_en": "A building with many homes.",
+  "examples": [
+   {
+    "en": "I live in a tall <b>apartment building</b>.",
+    "ko": "나는 높은 아파트에 살아."
+   }
+  ],
+  "note": "영국은 block of flats라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "housewarming party",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "집들이",
+  "meaning_en": "A party in a new home.",
+  "examples": [
+   {
+    "en": "We're having a <b>housewarming party</b> Saturday.",
+    "ko": "토요일에 집들이 해."
+   }
+  ],
+  "note": "선물로 휴지를 가져가기도 하죠."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monthly payment",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "월 납입금, 할부금",
+  "meaning_en": "Money paid each month for something.",
+  "examples": [
+   {
+    "en": "The <b>monthly payment</b> for the car is high.",
+    "ko": "차 할부금이 비싸."
+   }
+  ],
+  "note": "installment는 할부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job interview",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "면접",
+  "meaning_en": "A meeting to see if you suit a job.",
+  "examples": [
+   {
+    "en": "I have a <b>job interview</b> tomorrow.",
+    "ko": "내일 면접이 있어."
+   }
+  ],
+  "note": "interview만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job title",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직함",
+  "meaning_en": "The name of a person's position.",
+  "examples": [
+   {
+    "en": "What's your <b>job title</b>?",
+    "ko": "직함이 어떻게 되세요?"
+   }
+  ],
+  "note": "명함에 써 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job seeker",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "구직자",
+  "meaning_en": "Someone looking for work.",
+  "examples": [
+   {
+    "en": "The fair attracted many <b>job seekers</b>.",
+    "ko": "그 박람회에 구직자가 많이 왔다."
+   }
+  ],
+  "note": "seek는 찾다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work experience",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "경력",
+  "meaning_en": "Jobs you have done before.",
+  "examples": [
+   {
+    "en": "Do you have any <b>work experience</b>?",
+    "ko": "경력 있으세요?"
+   }
+  ],
+  "note": "이력서에 꼭 쓰는 항목이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "full-time job",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "정규직, 풀타임 일",
+  "meaning_en": "A job with a normal full working week.",
+  "examples": [
+   {
+    "en": "She finally got a <b>full-time job</b>.",
+    "ko": "그녀는 마침내 정규직을 얻었다."
+   }
+  ],
+  "note": "full-time은 상근의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "part-time job",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "아르바이트",
+  "meaning_en": "A job with fewer hours than full-time.",
+  "examples": [
+   {
+    "en": "I have a <b>part-time job</b> at a cafe.",
+    "ko": "카페에서 알바해."
+   }
+  ],
+  "note": "아르바이트는 독일어에서 온 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "side job",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부업",
+  "meaning_en": "Extra work besides your main job.",
+  "examples": [
+   {
+    "en": "He drives a taxi as a <b>side job</b>.",
+    "ko": "그는 부업으로 택시를 몰아."
+   }
+  ],
+  "note": "side hustle이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paid vacation",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "유급 휴가",
+  "meaning_en": "Time off that you still get paid for.",
+  "examples": [
+   {
+    "en": "We get two weeks of <b>paid vacation</b>.",
+    "ko": "우리는 유급 휴가가 2주야."
+   }
+  ],
+  "note": "paid time off(PTO)라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overtime pay",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "초과 근무 수당",
+  "meaning_en": "Extra money for working extra hours.",
+  "examples": [
+   {
+    "en": "Do you get <b>overtime pay</b>?",
+    "ko": "야근 수당 받아?"
+   }
+  ],
+  "note": "overtime은 초과 근무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay raise",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "임금 인상",
+  "meaning_en": "An increase in salary.",
+  "examples": [
+   {
+    "en": "I asked my boss for a <b>pay raise</b>.",
+    "ko": "상사한테 월급 인상을 요청했어."
+   }
+  ],
+  "note": "영국은 pay rise라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay slip",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "급여 명세서",
+  "meaning_en": "A paper showing your pay and deductions.",
+  "examples": [
+   {
+    "en": "Check your <b>pay slip</b> carefully.",
+    "ko": "급여 명세서를 꼼꼼히 확인해."
+   }
+  ],
+  "note": "미국은 pay stub이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "team leader",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "팀장",
+  "meaning_en": "The person in charge of a team.",
+  "examples": [
+   {
+    "en": "Our <b>team leader</b> is on vacation.",
+    "ko": "우리 팀장님은 휴가 중이야."
+   }
+  ],
+  "note": "team lead라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "new hire",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "신입 사원",
+  "meaning_en": "A person who recently joined a company.",
+  "examples": [
+   {
+    "en": "The <b>new hires</b> start on Monday.",
+    "ko": "신입들은 월요일에 출근해."
+   }
+  ],
+  "note": "hire는 고용하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "staff meeting",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직원 회의",
+  "meaning_en": "A meeting of all the employees.",
+  "examples": [
+   {
+    "en": "We have a <b>staff meeting</b> every Monday.",
+    "ko": "매주 월요일에 직원 회의가 있어."
+   }
+  ],
+  "note": "staff는 직원들이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "office supplies",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사무용품",
+  "meaning_en": "Pens, paper and other things for office work.",
+  "examples": [
+   {
+    "en": "We're out of <b>office supplies</b>.",
+    "ko": "사무용품이 다 떨어졌어."
+   }
+  ],
+  "note": "stationery는 문구류예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work schedule",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "근무 일정",
+  "meaning_en": "The days and times you work.",
+  "examples": [
+   {
+    "en": "My <b>work schedule</b> changes every week.",
+    "ko": "내 근무 일정은 매주 바뀌어."
+   }
+  ],
+  "note": "schedule은 일정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shift work",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "교대 근무",
+  "meaning_en": "Work done in changing time periods.",
+  "examples": [
+   {
+    "en": "Nurses often do <b>shift work</b>.",
+    "ko": "간호사들은 교대 근무를 자주 해."
+   }
+  ],
+  "note": "night shift는 야간 근무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "office building",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사무실 건물, 오피스 빌딩",
+  "meaning_en": "A building with offices.",
+  "examples": [
+   {
+    "en": "Our <b>office building</b> has twenty floors.",
+    "ko": "우리 회사 건물은 20층이야."
+   }
+  ],
+  "note": "office tower라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "branch office",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "지점, 지사",
+  "meaning_en": "A local office of a larger company.",
+  "examples": [
+   {
+    "en": "She works at the Busan <b>branch office</b>.",
+    "ko": "그녀는 부산 지점에서 일해."
+   }
+  ],
+  "note": "headquarters는 본사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "company policy",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회사 방침",
+  "meaning_en": "The rules of a company.",
+  "examples": [
+   {
+    "en": "Sorry, it's <b>company policy</b>.",
+    "ko": "죄송해요, 회사 방침이에요."
+   }
+  ],
+  "note": "policy는 정책이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "career path",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "진로, 경력 경로",
+  "meaning_en": "The series of jobs in someone's working life.",
+  "examples": [
+   {
+    "en": "I'm not sure about my <b>career path</b>.",
+    "ko": "내 진로를 잘 모르겠어."
+   }
+  ],
+  "note": "career는 직업 경력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "career goal",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "직업 목표",
+  "meaning_en": "What you want to achieve in your job.",
+  "examples": [
+   {
+    "en": "What's your <b>career goal</b>?",
+    "ko": "직업적 목표가 뭐예요?"
+   }
+  ],
+  "note": "면접 단골 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soft skills",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "소프트 스킬, 대인 능력",
+  "meaning_en": "People skills like communication and teamwork.",
+  "examples": [
+   {
+    "en": "<b>Soft skills</b> matter as much as knowledge.",
+    "ko": "대인 능력은 지식만큼 중요해."
+   }
+  ],
+  "note": "hard skills는 전문 기술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hard skills",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "전문 기술",
+  "meaning_en": "Specific, teachable job skills.",
+  "examples": [
+   {
+    "en": "Coding is one of my <b>hard skills</b>.",
+    "ko": "코딩이 내 전문 기술 중 하나야."
+   }
+  ],
+  "note": "자격증처럼 측정 가능한 능력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "customer service",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "고객 서비스",
+  "meaning_en": "Help given to customers.",
+  "examples": [
+   {
+    "en": "I called <b>customer service</b> about the refund.",
+    "ko": "환불 건으로 고객 센터에 전화했어."
+   }
+  ],
+  "note": "customer support라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sales team",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "영업팀",
+  "meaning_en": "The group that sells a company's products.",
+  "examples": [
+   {
+    "en": "The <b>sales team</b> hit its target.",
+    "ko": "영업팀이 목표를 달성했다."
+   }
+  ],
+  "note": "hit a target은 목표를 달성하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "marketing team",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "마케팅팀",
+  "meaning_en": "The group that promotes products.",
+  "examples": [
+   {
+    "en": "The <b>marketing team</b> made a new ad.",
+    "ko": "마케팅팀이 새 광고를 만들었다."
+   }
+  ],
+  "note": "ad는 광고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "HR department",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "인사부",
+  "meaning_en": "The department dealing with employees.",
+  "examples": [
+   {
+    "en": "Ask the <b>HR department</b> about your leave.",
+    "ko": "휴가는 인사부에 물어봐."
+   }
+  ],
+  "note": "HR은 human resources예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accounting department",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "회계부",
+  "meaning_en": "The department that handles money records.",
+  "examples": [
+   {
+    "en": "Send your receipts to the <b>accounting department</b>.",
+    "ko": "영수증은 회계부로 보내."
+   }
+  ],
+  "note": "accountant는 회계사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "IT department",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "IT 부서, 전산실",
+  "meaning_en": "The department that handles computers.",
+  "examples": [
+   {
+    "en": "Call the <b>IT department</b> if your laptop breaks.",
+    "ko": "노트북 고장 나면 IT 부서에 전화해."
+   }
+  ],
+  "note": "IT는 information technology예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "client meeting",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "고객 미팅",
+  "meaning_en": "A meeting with a customer of a business.",
+  "examples": [
+   {
+    "en": "I have a <b>client meeting</b> at two.",
+    "ko": "2시에 고객 미팅이 있어."
+   }
+  ],
+  "note": "client는 고객, 의뢰인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brand image",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "브랜드 이미지",
+  "meaning_en": "How people see a brand.",
+  "examples": [
+   {
+    "en": "The scandal hurt their <b>brand image</b>.",
+    "ko": "그 스캔들이 브랜드 이미지를 해쳤다."
+   }
+  ],
+  "note": "image는 '이미지'로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trade show",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "무역 박람회",
+  "meaning_en": "An event where companies show products.",
+  "examples": [
+   {
+    "en": "We met the buyer at a <b>trade show</b>.",
+    "ko": "무역 박람회에서 바이어를 만났어."
+   }
+  ],
+  "note": "expo라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sales target",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "판매 목표",
+  "meaning_en": "The amount of sales a team aims for.",
+  "examples": [
+   {
+    "en": "We missed our <b>sales target</b> this month.",
+    "ko": "이번 달 판매 목표를 못 채웠어."
+   }
+  ],
+  "note": "quota라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "video call",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영상 통화",
+  "meaning_en": "A call where you can see each other.",
+  "examples": [
+   {
+    "en": "Let's do a <b>video call</b> tonight.",
+    "ko": "오늘 밤에 영상 통화하자."
+   }
+  ],
+  "note": "FaceTime처럼 써요."
+ }
+]

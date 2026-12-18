@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "smartphone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스마트폰",
+  "meaning_en": "A mobile phone that works like a small computer.",
+  "examples": [
+   {
+    "en": "I got a new <b>smartphone</b>.",
+    "ko": "새 스마트폰을 샀어."
+   }
+  ],
+  "note": "phone만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "headphones",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "헤드폰",
+  "meaning_en": "Devices worn over the ears to listen.",
+  "examples": [
+   {
+    "en": "I wear <b>headphones</b> on the subway.",
+    "ko": "지하철에서 헤드폰을 써."
+   }
+  ],
+  "note": "보통 복수형으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "video game",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "비디오 게임",
+  "meaning_en": "A game played on a screen.",
+  "examples": [
+   {
+    "en": "My son plays <b>video games</b> too much.",
+    "ko": "아들이 게임을 너무 많이 해."
+   }
+  ],
+  "note": "game만 써도 통해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "movie theater",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영화관",
+  "meaning_en": "A building where you watch movies.",
+  "examples": [
+   {
+    "en": "Let's meet in front of the <b>movie theater</b>.",
+    "ko": "영화관 앞에서 만나자."
+   }
+  ],
+  "note": "영국은 cinema라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "TV show",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "TV 프로그램",
+  "meaning_en": "A program on television.",
+  "examples": [
+   {
+    "en": "What's your favorite <b>TV show</b>?",
+    "ko": "좋아하는 TV 프로가 뭐야?"
+   }
+  ],
+  "note": "program이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "newspaper",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "신문",
+  "meaning_en": "Printed pages of daily news.",
+  "examples": [
+   {
+    "en": "My dad reads the <b>newspaper</b> every morning.",
+    "ko": "아빠는 매일 아침 신문을 읽어."
+   }
+  ],
+  "note": "paper로 줄여 말하기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "magazine",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잡지",
+  "meaning_en": "A thin book with stories and pictures, published regularly.",
+  "examples": [
+   {
+    "en": "I read a fashion <b>magazine</b>.",
+    "ko": "패션 잡지를 읽어."
+   }
+  ],
+  "note": "weekly magazine은 주간지예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "emoji",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "이모지",
+  "meaning_en": "A small picture used in messages.",
+  "examples": [
+   {
+    "en": "She replied with a heart <b>emoji</b>.",
+    "ko": "그녀는 하트 이모지로 답했다."
+   }
+  ],
+  "note": "일본어에서 온 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sticker",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스티커",
+  "meaning_en": "A small picture with glue on the back.",
+  "examples": [
+   {
+    "en": "The kids love <b>stickers</b>.",
+    "ko": "아이들은 스티커를 좋아해."
+   }
+  ],
+  "note": "메신저 스티커도 sticker예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "microphone",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "마이크",
+  "meaning_en": "A device that makes your voice louder or records it.",
+  "examples": [
+   {
+    "en": "Speak into the <b>microphone</b>.",
+    "ko": "마이크에 대고 말하세요."
+   }
+  ],
+  "note": "mic로 줄여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "text message",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문자 메시지",
+  "meaning_en": "A short written message sent by phone.",
+  "examples": [
+   {
+    "en": "I'll send you a <b>text message</b>.",
+    "ko": "문자 보낼게."
+   }
+  ],
+  "note": "text만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "horror movie",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공포 영화",
+  "meaning_en": "A movie made to scare people.",
+  "examples": [
+   {
+    "en": "I can't watch <b>horror movies</b> alone.",
+    "ko": "공포 영화는 혼자 못 봐."
+   }
+  ],
+  "note": "scary movie라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "action movie",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "액션 영화",
+  "meaning_en": "A movie with fights and car chases.",
+  "examples": [
+   {
+    "en": "He loves <b>action movies</b>.",
+    "ko": "그는 액션 영화를 좋아해."
+   }
+  ],
+  "note": "chase는 추격이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "movie ticket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영화표",
+  "meaning_en": "A ticket to see a movie.",
+  "examples": [
+   {
+    "en": "I bought two <b>movie tickets</b>.",
+    "ko": "영화표 두 장 샀어."
+   }
+  ],
+  "note": "book tickets는 예매하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "weather forecast",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "일기 예보",
+  "meaning_en": "A report on what the weather will be.",
+  "examples": [
+   {
+    "en": "The <b>weather forecast</b> says it will rain.",
+    "ko": "일기 예보에서 비 온대."
+   }
+  ],
+  "note": "forecast는 예측이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cave",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "동굴",
+  "meaning_en": "A large hole in a hill or under the ground.",
+  "examples": [
+   {
+    "en": "Bats live in the <b>cave</b>.",
+    "ko": "박쥐들이 동굴에 산다."
+   }
+  ],
+  "note": "caveman은 원시인이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "full moon",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "보름달",
+  "meaning_en": "The moon when it looks like a full circle.",
+  "examples": [
+   {
+    "en": "There's a <b>full moon</b> tonight.",
+    "ko": "오늘 밤 보름달이 떠."
+   }
+  ],
+  "note": "추석에 보름달을 봐요."
+ },
+ {
+  "level": "beginner",
+  "expression": "heavy rain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "폭우, 많은 비",
+  "meaning_en": "A lot of rain.",
+  "examples": [
+   {
+    "en": "<b>Heavy rain</b> is expected tomorrow.",
+    "ko": "내일 많은 비가 예상돼요."
+   }
+  ],
+  "note": "heavy를 써요(big 아님)."
+ },
+ {
+  "level": "beginner",
+  "expression": "light rain",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "약한 비, 이슬비",
+  "meaning_en": "A small amount of rain.",
+  "examples": [
+   {
+    "en": "It's just <b>light rain</b>.",
+    "ko": "그냥 약한 비야."
+   }
+  ],
+  "note": "drizzle이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "snowstorm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "눈보라",
+  "meaning_en": "A storm with a lot of snow and wind.",
+  "examples": [
+   {
+    "en": "The <b>snowstorm</b> closed the roads.",
+    "ko": "눈보라 때문에 도로가 막혔다."
+   }
+  ],
+  "note": "blizzard는 심한 눈보라예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dishes",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "설거지거리, 그릇들",
+  "meaning_en": "Plates and bowls to be washed.",
+  "examples": [
+   {
+    "en": "It's your turn to do the <b>dishes</b>.",
+    "ko": "이번엔 네가 설거지할 차례야."
+   }
+  ],
+  "note": "do the dishes는 설거지하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "puppy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "강아지",
+  "meaning_en": "A young dog.",
+  "examples": [
+   {
+    "en": "We adopted a <b>puppy</b>.",
+    "ko": "우리는 강아지를 입양했어."
+   }
+  ],
+  "note": "dog은 개예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kitten",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "새끼 고양이",
+  "meaning_en": "A young cat.",
+  "examples": [
+   {
+    "en": "The <b>kitten</b> is so cute.",
+    "ko": "새끼 고양이가 너무 귀여워."
+   }
+  ],
+  "note": "cat은 고양이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "goldfish",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "금붕어",
+  "meaning_en": "A small orange fish kept as a pet.",
+  "examples": [
+   {
+    "en": "I have two <b>goldfish</b>.",
+    "ko": "나는 금붕어 두 마리를 키워."
+   }
+  ],
+  "note": "복수형도 goldfish예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hamster",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "햄스터",
+  "meaning_en": "A small furry pet animal.",
+  "examples": [
+   {
+    "en": "My <b>hamster</b> runs on its wheel all night.",
+    "ko": "우리 햄스터는 밤새 쳇바퀴를 돌아."
+   }
+  ],
+  "note": "'햄스터'로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "parrot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "앵무새",
+  "meaning_en": "A colorful bird that can copy words.",
+  "examples": [
+   {
+    "en": "The <b>parrot</b> said hello.",
+    "ko": "앵무새가 안녕이라고 말했다."
+   }
+  ],
+  "note": "parrot은 따라 하다라는 동사도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "soccer field",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "축구장",
+  "meaning_en": "A field where soccer is played.",
+  "examples": [
+   {
+    "en": "The kids are on the <b>soccer field</b>.",
+    "ko": "아이들이 축구장에 있어."
+   }
+  ],
+  "note": "영국은 football pitch라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "baseball game",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "야구 경기",
+  "meaning_en": "A game of baseball.",
+  "examples": [
+   {
+    "en": "Let's go to a <b>baseball game</b>.",
+    "ko": "야구 보러 가자."
+   }
+  ],
+  "note": "game은 경기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tennis court",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "테니스장",
+  "meaning_en": "A place where tennis is played.",
+  "examples": [
+   {
+    "en": "The <b>tennis court</b> is free now.",
+    "ko": "테니스장 지금 비어 있어."
+   }
+  ],
+  "note": "court는 코트예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pet shop",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "애완동물 가게",
+  "meaning_en": "A store that sells pets and pet supplies.",
+  "examples": [
+   {
+    "en": "We bought fish food at the <b>pet shop</b>.",
+    "ko": "애완동물 가게에서 물고기 밥을 샀어."
+   }
+  ],
+  "note": "pet store라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "theme park",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "테마파크, 놀이공원",
+  "meaning_en": "A large park with rides.",
+  "examples": [
+   {
+    "en": "We spent all day at the <b>theme park</b>.",
+    "ko": "하루 종일 놀이공원에 있었어."
+   }
+  ],
+  "note": "amusement park와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "roller coaster",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "롤러코스터",
+  "meaning_en": "A fast ride with steep drops.",
+  "examples": [
+   {
+    "en": "I'm scared of <b>roller coasters</b>.",
+    "ko": "나는 롤러코스터가 무서워."
+   }
+  ],
+  "note": "감정 기복을 비유할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "water park",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "워터파크",
+  "meaning_en": "A park with water slides and pools.",
+  "examples": [
+   {
+    "en": "We went to a <b>water park</b> in summer.",
+    "ko": "여름에 워터파크에 갔어."
+   }
+  ],
+  "note": "water slide는 물 미끄럼틀이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "aquarium",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "수족관",
+  "meaning_en": "A building where you can see sea animals.",
+  "examples": [
+   {
+    "en": "The kids loved the sharks at the <b>aquarium</b>.",
+    "ko": "아이들은 수족관의 상어를 좋아했어."
+   }
+  ],
+  "note": "집의 어항도 aquarium이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "recycling",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "재활용",
+  "meaning_en": "Making used things into new things.",
+  "examples": [
+   {
+    "en": "Put the cans in the <b>recycling</b>.",
+    "ko": "캔은 재활용에 넣어."
+   }
+  ],
+  "note": "recycle은 재활용하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "marathon",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "마라톤",
+  "meaning_en": "A long running race of about 42 km.",
+  "examples": [
+   {
+    "en": "She ran her first <b>marathon</b>.",
+    "ko": "그녀는 첫 마라톤을 뛰었다."
+   }
+  ],
+  "note": "드라마 몰아보기도 marathon이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "grocery shopping",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "장보기",
+  "meaning_en": "Buying food for the home.",
+  "examples": [
+   {
+    "en": "I do my <b>grocery shopping</b> on Sundays.",
+    "ko": "일요일마다 장을 봐."
+   }
+  ],
+  "note": "go grocery shopping처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sports team",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스포츠 팀",
+  "meaning_en": "A team that plays a sport.",
+  "examples": [
+   {
+    "en": "Which <b>sports team</b> do you support?",
+    "ko": "어느 팀 응원해?"
+   }
+  ],
+  "note": "support는 응원하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sports fan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스포츠 팬",
+  "meaning_en": "Someone who loves watching sports.",
+  "examples": [
+   {
+    "en": "My dad is a big <b>sports fan</b>.",
+    "ko": "아빠는 스포츠를 엄청 좋아하셔."
+   }
+  ],
+  "note": "big fan은 열성 팬이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "merry-go-round",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "회전목마",
+  "meaning_en": "A ride with toy horses that go around.",
+  "examples": [
+   {
+    "en": "My daughter rode the <b>merry-go-round</b>.",
+    "ko": "딸이 회전목마를 탔어."
+   }
+  ],
+  "note": "carousel이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hide-and-seek",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "숨바꼭질",
+  "meaning_en": "A game where one person looks for others who hide.",
+  "examples": [
+   {
+    "en": "Let's play <b>hide-and-seek</b>!",
+    "ko": "숨바꼭질하자!"
+   }
+  ],
+  "note": "seek는 찾다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "basketball court",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "농구장",
+  "meaning_en": "A place where basketball is played.",
+  "examples": [
+   {
+    "en": "We shot hoops at the <b>basketball court</b>.",
+    "ko": "농구장에서 슛 연습을 했어."
+   }
+  ],
+  "note": "shoot hoops는 농구하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "science museum",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "과학관",
+  "meaning_en": "A museum about science.",
+  "examples": [
+   {
+    "en": "The <b>science museum</b> has a big robot.",
+    "ko": "과학관에 큰 로봇이 있어."
+   }
+  ],
+  "note": "history museum은 역사박물관이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "history museum",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "역사박물관",
+  "meaning_en": "A museum about the past.",
+  "examples": [
+   {
+    "en": "We visited the <b>history museum</b> on our school trip.",
+    "ko": "수학여행 때 역사박물관에 갔어."
+   }
+  ],
+  "note": "museum은 박물관이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rain shower",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소나기",
+  "meaning_en": "A short period of rain.",
+  "examples": [
+   {
+    "en": "We waited out the <b>rain shower</b> in a cafe.",
+    "ko": "카페에서 소나기가 그치길 기다렸어."
+   }
+  ],
+  "note": "shower만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "starry sky",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "별이 빛나는 하늘",
+  "meaning_en": "A night sky full of stars.",
+  "examples": [
+   {
+    "en": "We lay down and looked at the <b>starry sky</b>.",
+    "ko": "우리는 누워서 별이 가득한 하늘을 봤다."
+   }
+  ],
+  "note": "starry는 별이 많은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mountain top",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "산꼭대기",
+  "meaning_en": "The highest point of a mountain.",
+  "examples": [
+   {
+    "en": "The view from the <b>mountain top</b> was amazing.",
+    "ko": "산꼭대기에서 본 경치가 굉장했어."
+   }
+  ],
+  "note": "peak, summit도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dog walk",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "개 산책",
+  "meaning_en": "Taking a dog out for a walk.",
+  "examples": [
+   {
+    "en": "I take a <b>dog walk</b> every evening.",
+    "ko": "매일 저녁 개 산책을 시켜."
+   }
+  ],
+  "note": "walk the dog은 개를 산책시키다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "final score",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "최종 점수",
+  "meaning_en": "The score at the end of a game.",
+  "examples": [
+   {
+    "en": "The <b>final score</b> was 3 to 1.",
+    "ko": "최종 점수는 3대 1이었어."
+   }
+  ],
+  "note": "3 to 1로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "electric car",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전기차",
+  "meaning_en": "A car that runs on electricity.",
+  "examples": [
+   {
+    "en": "We're thinking of buying an <b>electric car</b>.",
+    "ko": "전기차를 살까 생각 중이야."
+   }
+  ],
+  "note": "EV라고도 해요."
+ }
+]

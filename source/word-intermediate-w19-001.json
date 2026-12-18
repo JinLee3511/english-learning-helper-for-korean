@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "strongly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "강하게, 강력히",
+  "meaning_en": "In a powerful or firm way.",
+  "examples": [
+   {
+    "en": "I <b>strongly</b> recommend this book.",
+    "ko": "이 책을 강력히 추천해."
+   }
+  ],
+  "note": "strongly believe는 굳게 믿다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frequently",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "자주, 빈번히",
+  "meaning_en": "Often.",
+  "examples": [
+   {
+    "en": "He <b>frequently</b> travels for work.",
+    "ko": "그는 출장을 자주 다녀."
+   }
+  ],
+  "note": "often보다 조금 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "normally",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "보통은, 평소에는",
+  "meaning_en": "Usually.",
+  "examples": [
+   {
+    "en": "I <b>normally</b> wake up at seven.",
+    "ko": "나는 보통 7시에 일어나."
+   }
+  ],
+  "note": "평소와 다를 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surely",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "틀림없이, 설마",
+  "meaning_en": "Certainly; used to show surprise.",
+  "examples": [
+   {
+    "en": "<b>Surely</b> you're not serious.",
+    "ko": "설마 진심은 아니겠지."
+   }
+  ],
+  "note": "놀람을 나타낼 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incredibly",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "엄청나게, 믿을 수 없을 만큼",
+  "meaning_en": "Extremely.",
+  "examples": [
+   {
+    "en": "The view was <b>incredibly</b> beautiful.",
+    "ko": "경치가 엄청나게 아름다웠어."
+   }
+  ],
+  "note": "very보다 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pretty much",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "거의, 대체로",
+  "meaning_en": "Almost; mostly.",
+  "examples": [
+   {
+    "en": "I'm <b>pretty much</b> done.",
+    "ko": "거의 다 했어."
+   }
+  ],
+  "note": "회화에서 아주 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "therefore",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "그러므로",
+  "meaning_en": "For that reason.",
+  "examples": [
+   {
+    "en": "He was sick and <b>therefore</b> stayed home.",
+    "ko": "그는 아파서 집에 있었다."
+   }
+  ],
+  "note": "글에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "afterwards",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "그 후에",
+  "meaning_en": "Later; after that.",
+  "examples": [
+   {
+    "en": "We had dinner and went for a walk <b>afterwards</b>.",
+    "ko": "저녁 먹고 그 후에 산책했어."
+   }
+  ],
+  "note": "미국은 afterward도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beforehand",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "미리, 사전에",
+  "meaning_en": "Before something happens.",
+  "examples": [
+   {
+    "en": "Let me know <b>beforehand</b>.",
+    "ko": "미리 알려 줘."
+   }
+  ],
+  "note": "in advance와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sooner or later",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "조만간, 언젠가는",
+  "meaning_en": "At some time in the future.",
+  "examples": [
+   {
+    "en": "<b>Sooner or later</b>, you'll have to decide.",
+    "ko": "조만간 결정해야 할 거야."
+   }
+  ],
+  "note": "피할 수 없다는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "so far",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "지금까지",
+  "meaning_en": "Until now.",
+  "examples": [
+   {
+    "en": "<b>So far</b>, so good.",
+    "ko": "지금까진 순조로워."
+   }
+  ],
+  "note": "현재완료와 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at most",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "많아야, 기껏해야",
+  "meaning_en": "Not more than.",
+  "examples": [
+   {
+    "en": "It'll take an hour <b>at most</b>.",
+    "ko": "기껏해야 한 시간 걸릴 거야."
+   }
+  ],
+  "note": "at least는 적어도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on purpose",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "일부러",
+  "meaning_en": "Intentionally.",
+  "examples": [
+   {
+    "en": "Did you do that <b>on purpose</b>?",
+    "ko": "그거 일부러 그랬어?"
+   }
+  ],
+  "note": "by accident의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in advance",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "미리",
+  "meaning_en": "Before the time.",
+  "examples": [
+   {
+    "en": "Book your tickets <b>in advance</b>.",
+    "ko": "표는 미리 예매해."
+   }
+  ],
+  "note": "선불은 pay in advance예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "upward",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "위쪽으로",
+  "meaning_en": "Toward a higher place or level.",
+  "examples": [
+   {
+    "en": "Prices are moving <b>upward</b>.",
+    "ko": "가격이 오르고 있다."
+   }
+  ],
+  "note": "영국은 upwards도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "downward",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "아래쪽으로",
+  "meaning_en": "Toward a lower place or level.",
+  "examples": [
+   {
+    "en": "The road slopes <b>downward</b>.",
+    "ko": "길이 아래로 기울어져 있다."
+   }
+  ],
+  "note": "upward의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wherever",
+  "type": "단어 · 부사",
+  "context": "일상",
+  "meaning_ko": "어디든지",
+  "meaning_en": "In any place.",
+  "examples": [
+   {
+    "en": "Sit <b>wherever</b> you like.",
+    "ko": "아무 데나 앉아."
+   }
+  ],
+  "note": "where + ever예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whoever",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "누구든지",
+  "meaning_en": "Any person who.",
+  "examples": [
+   {
+    "en": "<b>Whoever</b> wins gets a prize.",
+    "ko": "이기는 사람은 누구든 상을 받아."
+   }
+  ],
+  "note": "대명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unless",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~하지 않으면",
+  "meaning_en": "Except if.",
+  "examples": [
+   {
+    "en": "Don't call <b>unless</b> it's urgent.",
+    "ko": "급한 거 아니면 전화하지 마."
+   }
+  ],
+  "note": "접속사로 if not과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whether",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~인지 아닌지",
+  "meaning_en": "If (used for choices).",
+  "examples": [
+   {
+    "en": "I don't know <b>whether</b> he's coming.",
+    "ko": "그가 오는지 모르겠어."
+   }
+  ],
+  "note": "접속사로 if와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "despite",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~에도 불구하고",
+  "meaning_en": "Even though there is.",
+  "examples": [
+   {
+    "en": "We went out <b>despite</b> the rain.",
+    "ko": "비가 왔는데도 우리는 나갔다."
+   }
+  ],
+  "note": "in spite of와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "throughout",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 내내, 도처에",
+  "meaning_en": "During all of; in every part of.",
+  "examples": [
+   {
+    "en": "It rained <b>throughout</b> the day.",
+    "ko": "하루 종일 비가 왔다."
+   }
+  ],
+  "note": "through보다 전체를 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beyond",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 너머, ~을 넘어서",
+  "meaning_en": "Farther than; more than.",
+  "examples": [
+   {
+    "en": "It's <b>beyond</b> my control.",
+    "ko": "그건 내가 어쩔 수 없는 일이야."
+   }
+  ],
+  "note": "beyond belief는 믿기지 않는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "within",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 이내에, ~ 안에",
+  "meaning_en": "Inside a time or space limit.",
+  "examples": [
+   {
+    "en": "Reply <b>within</b> 24 hours.",
+    "ko": "24시간 안에 답장해."
+   }
+  ],
+  "note": "within walking distance는 걸어갈 거리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beneath",
+  "type": "단어 · 전치사",
+  "context": "일상",
+  "meaning_ko": "~ 아래에",
+  "meaning_en": "Under.",
+  "examples": [
+   {
+    "en": "The cat sleeps <b>beneath</b> the table.",
+    "ko": "고양이가 탁자 아래에서 잔다."
+   }
+  ],
+  "note": "under보다 문어적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "invent",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "발명하다, 지어내다",
+  "meaning_en": "To create something new; to make up.",
+  "examples": [
+   {
+    "en": "Who <b>invented</b> the telephone?",
+    "ko": "전화기는 누가 발명했어?"
+   }
+  ],
+  "note": "invention은 발명이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "search",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "찾다, 검색하다",
+  "meaning_en": "To look carefully for something.",
+  "examples": [
+   {
+    "en": "I <b>searched</b> the whole house.",
+    "ko": "집 안을 샅샅이 찾아봤어."
+   }
+  ],
+  "note": "search for ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "separate",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "분리하다, 헤어지다",
+  "meaning_en": "To divide; to stop living together.",
+  "examples": [
+   {
+    "en": "<b>Separate</b> the whites from the colors.",
+    "ko": "흰 빨래와 색깔 빨래를 나눠."
+   }
+  ],
+  "note": "형용사로 별개의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "actual",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "실제의",
+  "meaning_en": "Real.",
+  "examples": [
+   {
+    "en": "The <b>actual</b> price was higher.",
+    "ko": "실제 가격은 더 높았다."
+   }
+  ],
+  "note": "actually는 사실은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "excellent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "훌륭한",
+  "meaning_en": "Extremely good.",
+  "examples": [
+   {
+    "en": "That's an <b>excellent</b> idea.",
+    "ko": "그거 아주 훌륭한 생각이다."
+   }
+  ],
+  "note": "great보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "modern",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "현대의, 최신의",
+  "meaning_en": "Of the present time.",
+  "examples": [
+   {
+    "en": "I like <b>modern</b> design.",
+    "ko": "나는 현대적인 디자인이 좋아."
+   }
+  ],
+  "note": "modern art는 현대 미술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "possible",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "가능한",
+  "meaning_en": "Able to happen or be done.",
+  "examples": [
+   {
+    "en": "Is it <b>possible</b> to change my seat?",
+    "ko": "자리 바꿀 수 있을까요?"
+   }
+  ],
+  "note": "as soon as possible은 가능한 한 빨리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "social",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "사회의, 사교적인",
+  "meaning_en": "Relating to society or meeting people.",
+  "examples": [
+   {
+    "en": "She's very <b>social</b>.",
+    "ko": "그녀는 아주 사교적이야."
+   }
+  ],
+  "note": "social media는 소셜 미디어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sudden",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "갑작스러운",
+  "meaning_en": "Happening quickly without warning.",
+  "examples": [
+   {
+    "en": "There was a <b>sudden</b> noise.",
+    "ko": "갑자기 소리가 났다."
+   }
+  ],
+  "note": "all of a sudden은 갑자기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "various",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "다양한",
+  "meaning_en": "Several different.",
+  "examples": [
+   {
+    "en": "The store sells <b>various</b> items.",
+    "ko": "그 가게는 다양한 물건을 판다."
+   }
+  ],
+  "note": "variety는 다양성이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "violent",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "폭력적인, 격렬한",
+  "meaning_en": "Using force to hurt.",
+  "examples": [
+   {
+    "en": "The movie is too <b>violent</b> for kids.",
+    "ko": "그 영화는 아이들에게 너무 폭력적이야."
+   }
+  ],
+  "note": "violence는 폭력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parking space",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주차 공간",
+  "meaning_en": "A place to park one car.",
+  "examples": [
+   {
+    "en": "I couldn't find a <b>parking space</b>.",
+    "ko": "주차할 자리를 못 찾았어."
+   }
+  ],
+  "note": "parking spot도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "road sign",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도로 표지판",
+  "meaning_en": "A sign giving information to drivers.",
+  "examples": [
+   {
+    "en": "I missed the <b>road sign</b>.",
+    "ko": "도로 표지판을 놓쳤어."
+   }
+  ],
+  "note": "traffic sign이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toll gate",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "요금소, 톨게이트",
+  "meaning_en": "A place where you pay to use a road.",
+  "examples": [
+   {
+    "en": "Slow down before the <b>toll gate</b>.",
+    "ko": "요금소 전에 속도를 줄여."
+   }
+  ],
+  "note": "toll은 통행료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check-in counter",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "체크인 카운터",
+  "meaning_en": "The desk where you check in for a flight.",
+  "examples": [
+   {
+    "en": "Go to the <b>check-in counter</b> first.",
+    "ko": "먼저 체크인 카운터로 가."
+   }
+  ],
+  "note": "공항에서 짐도 맡겨요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carry-on bag",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "기내 반입 가방",
+  "meaning_en": "A small bag you take onto a plane.",
+  "examples": [
+   {
+    "en": "Only one <b>carry-on bag</b> is allowed.",
+    "ko": "기내 가방은 하나만 돼요."
+   }
+  ],
+  "note": "checked bag은 부치는 짐이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guest house",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "게스트하우스",
+  "meaning_en": "A small, simple place to stay.",
+  "examples": [
+   {
+    "en": "We stayed at a cozy <b>guest house</b>.",
+    "ko": "아늑한 게스트하우스에 묵었어."
+   }
+  ],
+  "note": "guesthouse로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel agency",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여행사",
+  "meaning_en": "A business that arranges trips.",
+  "examples": [
+   {
+    "en": "I booked it through a <b>travel agency</b>.",
+    "ko": "여행사를 통해 예약했어."
+   }
+  ],
+  "note": "travel agent는 여행사 직원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "package tour",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "패키지여행",
+  "meaning_en": "A trip where travel and hotels are arranged for you.",
+  "examples": [
+   {
+    "en": "My parents prefer <b>package tours</b>.",
+    "ko": "부모님은 패키지여행을 더 좋아하셔."
+   }
+  ],
+  "note": "자유 여행은 independent travel이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monthly rent",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "월세",
+  "meaning_en": "Money paid each month to live somewhere.",
+  "examples": [
+   {
+    "en": "The <b>monthly rent</b> is too high.",
+    "ko": "월세가 너무 비싸."
+   }
+  ],
+  "note": "전세는 영어로 설명이 필요해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cash register",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "계산대, 금전 등록기",
+  "meaning_en": "A machine in a store for taking payments.",
+  "examples": [
+   {
+    "en": "Please pay at the <b>cash register</b>.",
+    "ko": "계산대에서 결제하세요."
+   }
+  ],
+  "note": "checkout이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "online shopping",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "온라인 쇼핑",
+  "meaning_en": "Buying things on the internet.",
+  "examples": [
+   {
+    "en": "<b>Online shopping</b> saves me time.",
+    "ko": "온라인 쇼핑하면 시간이 절약돼."
+   }
+  ],
+  "note": "shop online은 동사 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "best seller",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "베스트셀러",
+  "meaning_en": "A product that sells very well.",
+  "examples": [
+   {
+    "en": "This book is a <b>best seller</b>.",
+    "ko": "이 책은 베스트셀러야."
+   }
+  ],
+  "note": "bestseller로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sale price",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "할인 가격",
+  "meaning_en": "A reduced price.",
+  "examples": [
+   {
+    "en": "I got it at the <b>sale price</b>.",
+    "ko": "할인가에 샀어."
+   }
+  ],
+  "note": "regular price는 정가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "outlet store",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "아웃렛 매장",
+  "meaning_en": "A store selling brand goods cheaply.",
+  "examples": [
+   {
+    "en": "We drove to an <b>outlet store</b>.",
+    "ko": "차 타고 아웃렛에 갔어."
+   }
+  ],
+  "note": "outlet은 콘센트라는 뜻도 있어요."
+ }
+]

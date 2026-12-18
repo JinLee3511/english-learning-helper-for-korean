@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "deep sleep",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "깊은 잠",
+  "meaning_en": "Sleep from which it is hard to wake.",
+  "examples": [
+   {
+    "en": "I fell into a <b>deep sleep</b>.",
+    "ko": "깊은 잠에 빠졌어."
+   }
+  ],
+  "note": "light sleep은 얕은 잠이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sound asleep",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "푹 잠든",
+  "meaning_en": "Sleeping deeply.",
+  "examples": [
+   {
+    "en": "The baby is <b>sound asleep</b>.",
+    "ko": "아기가 푹 잠들었어."
+   }
+  ],
+  "note": "sound는 깊은이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fast asleep",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깊이 잠든",
+  "meaning_en": "Completely asleep.",
+  "examples": [
+   {
+    "en": "He was <b>fast asleep</b> on the sofa.",
+    "ko": "그는 소파에서 곯아떨어져 있었다."
+   }
+  ],
+  "note": "fast는 단단히라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bitterly cold",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "살을 에는 듯이 추운",
+  "meaning_en": "Extremely cold.",
+  "examples": [
+   {
+    "en": "It was <b>bitterly cold</b> this morning.",
+    "ko": "오늘 아침은 살을 에는 듯이 추웠다."
+   }
+  ],
+  "note": "bitter는 쓴, 혹독한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boiling hot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "찌는 듯이 더운",
+  "meaning_en": "Extremely hot.",
+  "examples": [
+   {
+    "en": "It's <b>boiling hot</b> in here.",
+    "ko": "여기 너무 더워."
+   }
+  ],
+  "note": "boil은 끓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freezing cold",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "꽁꽁 얼 정도로 추운",
+  "meaning_en": "Very cold.",
+  "examples": [
+   {
+    "en": "The water is <b>freezing cold</b>.",
+    "ko": "물이 얼음장처럼 차가워."
+   }
+  ],
+  "note": "freeze는 얼다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pouring rain",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "퍼붓는 비",
+  "meaning_en": "Very heavy rain.",
+  "examples": [
+   {
+    "en": "We walked home in the <b>pouring rain</b>.",
+    "ko": "우리는 퍼붓는 비를 맞으며 집에 걸어왔다."
+   }
+  ],
+  "note": "pour는 붓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong wind",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강풍",
+  "meaning_en": "Wind that blows hard.",
+  "examples": [
+   {
+    "en": "<b>Strong winds</b> closed the bridge.",
+    "ko": "강풍 때문에 다리가 통제됐다."
+   }
+  ],
+  "note": "heavy wind보다 strong을 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gentle breeze",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "산들바람",
+  "meaning_en": "A soft, light wind.",
+  "examples": [
+   {
+    "en": "A <b>gentle breeze</b> came through the window.",
+    "ko": "창문으로 산들바람이 들어왔다."
+   }
+  ],
+  "note": "breeze는 미풍이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bright sunshine",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "밝은 햇살",
+  "meaning_en": "Strong, clear light from the sun.",
+  "examples": [
+   {
+    "en": "We sat in the <b>bright sunshine</b>.",
+    "ko": "우리는 밝은 햇살 아래 앉았다."
+   }
+  ],
+  "note": "sunshine은 햇빛이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear sky",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "맑은 하늘",
+  "meaning_en": "A sky with no clouds.",
+  "examples": [
+   {
+    "en": "There's a <b>clear sky</b> tonight.",
+    "ko": "오늘 밤 하늘이 맑아."
+   }
+  ],
+  "note": "clear skies로도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thick fog",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "짙은 안개",
+  "meaning_en": "Fog that is hard to see through.",
+  "examples": [
+   {
+    "en": "Flights were delayed by <b>thick fog</b>.",
+    "ko": "짙은 안개로 항공편이 지연됐다."
+   }
+  ],
+  "note": "heavy fog도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heavy snow",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "폭설",
+  "meaning_en": "A lot of snow.",
+  "examples": [
+   {
+    "en": "<b>Heavy snow</b> is expected tonight.",
+    "ko": "오늘 밤 폭설이 예상돼요."
+   }
+  ],
+  "note": "heavy rain처럼 heavy를 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high price",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "비싼 가격",
+  "meaning_en": "A large amount of money for something.",
+  "examples": [
+   {
+    "en": "Quality comes at a <b>high price</b>.",
+    "ko": "품질에는 비싼 대가가 따른다."
+   }
+  ],
+  "note": "expensive price는 어색해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low price",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "저렴한 가격",
+  "meaning_en": "A small amount of money for something.",
+  "examples": [
+   {
+    "en": "They sell good food at <b>low prices</b>.",
+    "ko": "거기는 좋은 음식을 싼 가격에 팔아."
+   }
+  ],
+  "note": "cheap price보다 자연스러워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fair price",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "적정 가격",
+  "meaning_en": "A reasonable price.",
+  "examples": [
+   {
+    "en": "I think that's a <b>fair price</b>.",
+    "ko": "적당한 가격인 것 같아."
+   }
+  ],
+  "note": "fair는 공정한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "full price",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "정가",
+  "meaning_en": "The price without a discount.",
+  "examples": [
+   {
+    "en": "I never pay <b>full price</b> for clothes.",
+    "ko": "나는 옷을 절대 정가에 안 사."
+   }
+  ],
+  "note": "regular price도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good value",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가성비가 좋음",
+  "meaning_en": "Worth the money you pay.",
+  "examples": [
+   {
+    "en": "This lunch set is <b>good value</b>.",
+    "ko": "이 점심 세트는 가성비가 좋아."
+   }
+  ],
+  "note": "value for money도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "great deal",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "좋은 거래, 아주 싸게 산 것",
+  "meaning_en": "A very good price.",
+  "examples": [
+   {
+    "en": "I got a <b>great deal</b> on this laptop.",
+    "ko": "이 노트북 아주 싸게 샀어."
+   }
+  ],
+  "note": "a great deal of는 많은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rough idea",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "대략적인 생각",
+  "meaning_en": "A general understanding, not exact.",
+  "examples": [
+   {
+    "en": "Can you give me a <b>rough idea</b> of the cost?",
+    "ko": "비용이 대략 얼마인지 알려 줄래요?"
+   }
+  ],
+  "note": "rough는 대략적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vague idea",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "막연한 생각",
+  "meaning_en": "An unclear idea.",
+  "examples": [
+   {
+    "en": "I only have a <b>vague idea</b> of what to do.",
+    "ko": "뭘 해야 할지 막연하게만 알아."
+   }
+  ],
+  "note": "vague는 모호한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear idea",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "분명한 생각",
+  "meaning_en": "A definite understanding.",
+  "examples": [
+   {
+    "en": "Do you have a <b>clear idea</b> of your goals?",
+    "ko": "목표가 분명해?"
+   }
+  ],
+  "note": "clear는 분명한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bright idea",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기발한 생각",
+  "meaning_en": "A clever idea.",
+  "examples": [
+   {
+    "en": "Whose <b>bright idea</b> was this?",
+    "ko": "이건 누구의 기발한 생각이야?"
+   }
+  ],
+  "note": "비꼴 때도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brilliant idea",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "훌륭한 아이디어",
+  "meaning_en": "An excellent idea.",
+  "examples": [
+   {
+    "en": "That's a <b>brilliant idea</b>!",
+    "ko": "그거 정말 훌륭한 아이디어다!"
+   }
+  ],
+  "note": "영국 영어에서 특히 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "old friend",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "오랜 친구",
+  "meaning_en": "A friend you have known for a long time.",
+  "examples": [
+   {
+    "en": "I ran into an <b>old friend</b> today.",
+    "ko": "오늘 오랜 친구를 우연히 만났어."
+   }
+  ],
+  "note": "나이 많은 친구라는 뜻이 아니에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "true friend",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "진정한 친구",
+  "meaning_en": "A loyal and honest friend.",
+  "examples": [
+   {
+    "en": "A <b>true friend</b> tells you the truth.",
+    "ko": "진정한 친구는 사실대로 말해 줘."
+   }
+  ],
+  "note": "real friend와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad influence",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "나쁜 영향을 주는 사람",
+  "meaning_en": "Someone who makes you behave badly.",
+  "examples": [
+   {
+    "en": "My parents think he's a <b>bad influence</b>.",
+    "ko": "부모님은 그가 나쁜 물을 들인다고 생각해."
+   }
+  ],
+  "note": "influence는 영향이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good influence",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "좋은 영향을 주는 사람",
+  "meaning_en": "Someone who makes you behave well.",
+  "examples": [
+   {
+    "en": "She's a <b>good influence</b> on her brother.",
+    "ko": "그녀는 남동생에게 좋은 영향을 줘."
+   }
+  ],
+  "note": "be a good influence on ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong influence",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강한 영향",
+  "meaning_en": "A big effect on someone.",
+  "examples": [
+   {
+    "en": "My teacher had a <b>strong influence</b> on me.",
+    "ko": "선생님은 나에게 큰 영향을 주셨다."
+   }
+  ],
+  "note": "have an influence on ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "major problem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 문제",
+  "meaning_en": "An important or serious problem.",
+  "examples": [
+   {
+    "en": "Traffic is a <b>major problem</b> in this city.",
+    "ko": "교통이 이 도시의 큰 문제야."
+   }
+  ],
+  "note": "major는 주요한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "minor problem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사소한 문제",
+  "meaning_en": "A small, unimportant problem.",
+  "examples": [
+   {
+    "en": "It's just a <b>minor problem</b>.",
+    "ko": "그냥 사소한 문제야."
+   }
+  ],
+  "note": "minor는 작은, 덜 중요한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serious problem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "심각한 문제",
+  "meaning_en": "A problem that is bad or dangerous.",
+  "examples": [
+   {
+    "en": "Climate change is a <b>serious problem</b>.",
+    "ko": "기후 변화는 심각한 문제다."
+   }
+  ],
+  "note": "big problem보다 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "common problem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "흔한 문제",
+  "meaning_en": "A problem that many people have.",
+  "examples": [
+   {
+    "en": "Back pain is a <b>common problem</b>.",
+    "ko": "허리 통증은 흔한 문제야."
+   }
+  ],
+  "note": "common은 흔한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "main reason",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주된 이유",
+  "meaning_en": "The most important reason.",
+  "examples": [
+   {
+    "en": "The <b>main reason</b> I moved was work.",
+    "ko": "이사한 주된 이유는 일이었어."
+   }
+  ],
+  "note": "main은 주요한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good reason",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "타당한 이유",
+  "meaning_en": "A sensible reason.",
+  "examples": [
+   {
+    "en": "She left for a <b>good reason</b>.",
+    "ko": "그녀는 그럴 만한 이유가 있어서 떠났어."
+   }
+  ],
+  "note": "for good reason은 당연히예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "real reason",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "진짜 이유",
+  "meaning_en": "The true reason.",
+  "examples": [
+   {
+    "en": "What's the <b>real reason</b> you quit?",
+    "ko": "그만둔 진짜 이유가 뭐야?"
+   }
+  ],
+  "note": "real은 진짜의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "big mistake",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 실수",
+  "meaning_en": "A serious error.",
+  "examples": [
+   {
+    "en": "Quitting was a <b>big mistake</b>.",
+    "ko": "그만둔 건 큰 실수였어."
+   }
+  ],
+  "note": "huge mistake는 더 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "common mistake",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "흔한 실수",
+  "meaning_en": "An error that many people make.",
+  "examples": [
+   {
+    "en": "This is a <b>common mistake</b> for learners.",
+    "ko": "이건 학습자들이 흔히 하는 실수야."
+   }
+  ],
+  "note": "학습자 오류를 말할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "honest mistake",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "고의가 아닌 실수",
+  "meaning_en": "An error made without bad intent.",
+  "examples": [
+   {
+    "en": "Don't be angry; it was an <b>honest mistake</b>.",
+    "ko": "화내지 마, 일부러 그런 거 아니야."
+   }
+  ],
+  "note": "honest는 정직한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "careless mistake",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "부주의한 실수",
+  "meaning_en": "An error made by not paying attention.",
+  "examples": [
+   {
+    "en": "I made a <b>careless mistake</b> on the test.",
+    "ko": "시험에서 덤벙대다 실수했어."
+   }
+  ],
+  "note": "careless는 부주의한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "costly mistake",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "대가가 큰 실수",
+  "meaning_en": "An error that costs a lot.",
+  "examples": [
+   {
+    "en": "That was a <b>costly mistake</b>.",
+    "ko": "그건 대가가 큰 실수였어."
+   }
+  ],
+  "note": "costly는 비용이 많이 드는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "huge success",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "대성공",
+  "meaning_en": "A very big success.",
+  "examples": [
+   {
+    "en": "The concert was a <b>huge success</b>.",
+    "ko": "콘서트는 대성공이었다."
+   }
+  ],
+  "note": "big hit도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "great success",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 성공",
+  "meaning_en": "A very good result.",
+  "examples": [
+   {
+    "en": "The event was a <b>great success</b>.",
+    "ko": "행사는 큰 성공을 거뒀다."
+   }
+  ],
+  "note": "success는 성공이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "complete failure",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완전한 실패",
+  "meaning_en": "A total lack of success.",
+  "examples": [
+   {
+    "en": "The plan was a <b>complete failure</b>.",
+    "ko": "그 계획은 완전히 실패했다."
+   }
+  ],
+  "note": "failure는 실패예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "total disaster",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완전히 엉망",
+  "meaning_en": "Something that goes very badly.",
+  "examples": [
+   {
+    "en": "The party was a <b>total disaster</b>.",
+    "ko": "파티는 완전히 엉망이었다."
+   }
+  ],
+  "note": "disaster는 재앙이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "narrow escape",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "구사일생",
+  "meaning_en": "Escaping danger just barely.",
+  "examples": [
+   {
+    "en": "We had a <b>narrow escape</b> from the fire.",
+    "ko": "우리는 화재에서 간신히 탈출했다."
+   }
+  ],
+  "note": "close call과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hard work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "힘든 일, 노력",
+  "meaning_en": "Work that needs a lot of effort.",
+  "examples": [
+   {
+    "en": "Thanks for all your <b>hard work</b>.",
+    "ko": "그동안 수고 많았어요."
+   }
+  ],
+  "note": "Hard work pays off는 노력은 보상받는다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deep thought",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깊은 생각",
+  "meaning_en": "Serious, careful thinking.",
+  "examples": [
+   {
+    "en": "She was lost in <b>deep thought</b>.",
+    "ko": "그녀는 깊은 생각에 잠겨 있었다."
+   }
+  ],
+  "note": "lost in thought는 생각에 잠긴이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deep voice",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "낮고 굵은 목소리",
+  "meaning_en": "A low voice.",
+  "examples": [
+   {
+    "en": "He has a very <b>deep voice</b>.",
+    "ko": "그는 목소리가 아주 낮고 굵어."
+   }
+  ],
+  "note": "low voice와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high voice",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "높은 목소리",
+  "meaning_en": "A voice with a high pitch.",
+  "examples": [
+   {
+    "en": "She sings in a <b>high voice</b>.",
+    "ko": "그녀는 높은 목소리로 노래해."
+   }
+  ],
+  "note": "high-pitched voice도 써요."
+ }
+]

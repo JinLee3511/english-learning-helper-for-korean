@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "place a bet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "돈을 걸다",
+  "meaning_en": "To risk money on a result.",
+  "examples": [
+   {
+    "en": "He <b>placed a bet</b> on the game.",
+    "ko": "그는 그 경기에 돈을 걸었다."
+   }
+  ],
+  "note": "bet은 내기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "place an ad",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "광고를 내다",
+  "meaning_en": "To put an advertisement somewhere.",
+  "examples": [
+   {
+    "en": "We <b>placed an ad</b> in the local paper.",
+    "ko": "지역 신문에 광고를 냈다."
+   }
+  ],
+  "note": "ad는 advertisement의 줄임말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sign a petition",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "청원에 서명하다",
+  "meaning_en": "To add your name to a formal request.",
+  "examples": [
+   {
+    "en": "Over 10,000 people <b>signed the petition</b>.",
+    "ko": "만 명 넘게 청원에 서명했다."
+   }
+  ],
+  "note": "petition은 청원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sign a lease",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "임대차 계약을 하다",
+  "meaning_en": "To sign a rental agreement.",
+  "examples": [
+   {
+    "en": "We <b>signed a</b> one-year <b>lease</b>.",
+    "ko": "1년짜리 임대 계약을 했다."
+   }
+  ],
+  "note": "lease는 임대차 계약이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "submit a form",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "양식을 제출하다",
+  "meaning_en": "To hand in a completed form.",
+  "examples": [
+   {
+    "en": "<b>Submit the form</b> online by Monday.",
+    "ko": "월요일까지 온라인으로 양식을 제출하세요."
+   }
+  ],
+  "note": "submit은 제출하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "win an election",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "선거에서 이기다",
+  "meaning_en": "To get the most votes.",
+  "examples": [
+   {
+    "en": "She <b>won the election</b> easily.",
+    "ko": "그녀는 선거에서 쉽게 이겼다."
+   }
+  ],
+  "note": "lose an election은 낙선하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "win the lottery",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "복권에 당첨되다",
+  "meaning_en": "To get the prize in a lottery.",
+  "examples": [
+   {
+    "en": "What would you do if you <b>won the lottery</b>?",
+    "ko": "복권에 당첨되면 뭐 할 거야?"
+   }
+  ],
+  "note": "lottery ticket은 복권이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "win a battle",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "싸움에서 이기다",
+  "meaning_en": "To succeed in a fight or struggle.",
+  "examples": [
+   {
+    "en": "We <b>won the battle</b> but not the war.",
+    "ko": "싸움에선 이겼지만 전쟁은 아니야."
+   }
+  ],
+  "note": "battle은 전투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "win support",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지지를 얻다",
+  "meaning_en": "To get people to agree with you.",
+  "examples": [
+   {
+    "en": "The plan <b>won support</b> from parents.",
+    "ko": "그 계획은 학부모들의 지지를 얻었다."
+   }
+  ],
+  "note": "gain support도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "win trust",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "신뢰를 얻다",
+  "meaning_en": "To make people trust you.",
+  "examples": [
+   {
+    "en": "It takes time to <b>win</b> someone's <b>trust</b>.",
+    "ko": "남의 신뢰를 얻는 데는 시간이 걸려."
+   }
+  ],
+  "note": "earn trust도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "earn money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈을 벌다",
+  "meaning_en": "To get money by working.",
+  "examples": [
+   {
+    "en": "I <b>earn money</b> by tutoring.",
+    "ko": "과외로 돈을 벌어."
+   }
+  ],
+  "note": "make money도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "earn a living",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "생계를 꾸리다",
+  "meaning_en": "To make enough to live.",
+  "examples": [
+   {
+    "en": "He <b>earns a living</b> as a chef.",
+    "ko": "그는 요리사로 생계를 꾸린다."
+   }
+  ],
+  "note": "make a living도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "earn respect",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "존경을 얻다",
+  "meaning_en": "To be respected because of what you do.",
+  "examples": [
+   {
+    "en": "She <b>earned</b> the <b>respect</b> of her team.",
+    "ko": "그녀는 팀원들의 존경을 얻었다."
+   }
+  ],
+  "note": "respect는 존중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "earn trust",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "신뢰를 얻다",
+  "meaning_en": "To become trusted.",
+  "examples": [
+   {
+    "en": "You have to <b>earn</b> their <b>trust</b>.",
+    "ko": "그들의 신뢰를 얻어야 해."
+   }
+  ],
+  "note": "lose trust는 신뢰를 잃다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "earn a degree",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "학위를 취득하다",
+  "meaning_en": "To complete a university degree.",
+  "examples": [
+   {
+    "en": "She <b>earned a degree</b> in nursing.",
+    "ko": "그녀는 간호학 학위를 취득했다."
+   }
+  ],
+  "note": "get a degree도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancel an order",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "주문을 취소하다",
+  "meaning_en": "To stop an order.",
+  "examples": [
+   {
+    "en": "I'd like to <b>cancel my order</b>.",
+    "ko": "주문을 취소하고 싶어요."
+   }
+  ],
+  "note": "cancellation은 취소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancel a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 취소하다",
+  "meaning_en": "To call off a meeting.",
+  "examples": [
+   {
+    "en": "The boss <b>canceled the meeting</b>.",
+    "ko": "상사가 회의를 취소했다."
+   }
+  ],
+  "note": "call off도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "confirm a booking",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "예약을 확인하다",
+  "meaning_en": "To make a reservation certain.",
+  "examples": [
+   {
+    "en": "I called to <b>confirm my booking</b>.",
+    "ko": "예약 확인하려고 전화했어요."
+   }
+  ],
+  "note": "confirm은 확정하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "open an account",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "계좌를 개설하다",
+  "meaning_en": "To start a bank account.",
+  "examples": [
+   {
+    "en": "I want to <b>open an account</b>.",
+    "ko": "계좌를 개설하고 싶어요."
+   }
+  ],
+  "note": "account는 계좌예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "close an account",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "계좌를 해지하다",
+  "meaning_en": "To end a bank account.",
+  "examples": [
+   {
+    "en": "I <b>closed</b> my old <b>account</b>.",
+    "ko": "예전 계좌를 해지했어."
+   }
+  ],
+  "note": "open an account의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apply for a job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일자리에 지원하다",
+  "meaning_en": "To ask formally for a job.",
+  "examples": [
+   {
+    "en": "I <b>applied for a job</b> at that company.",
+    "ko": "그 회사에 지원했어."
+   }
+  ],
+  "note": "application은 지원서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apply for a visa",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비자를 신청하다",
+  "meaning_en": "To ask for permission to enter a country.",
+  "examples": [
+   {
+    "en": "You need to <b>apply for a visa</b> first.",
+    "ko": "먼저 비자를 신청해야 해요."
+   }
+  ],
+  "note": "visa는 '비자'로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "attend a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의에 참석하다",
+  "meaning_en": "To go to a meeting.",
+  "examples": [
+   {
+    "en": "I couldn't <b>attend the meeting</b>.",
+    "ko": "회의에 참석하지 못했어."
+   }
+  ],
+  "note": "attend to는 처리하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "attend a class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "수업에 출석하다",
+  "meaning_en": "To go to a class.",
+  "examples": [
+   {
+    "en": "You must <b>attend</b> every <b>class</b>.",
+    "ko": "모든 수업에 출석해야 해."
+   }
+  ],
+  "note": "attendance는 출석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "attend a wedding",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "결혼식에 참석하다",
+  "meaning_en": "To go to a wedding.",
+  "examples": [
+   {
+    "en": "I'm <b>attending a wedding</b> in Busan.",
+    "ko": "부산에서 하는 결혼식에 가."
+   }
+  ],
+  "note": "attend 뒤에 to를 안 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "avoid a problem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문제를 피하다",
+  "meaning_en": "To stop a problem from happening.",
+  "examples": [
+   {
+    "en": "Plan ahead to <b>avoid problems</b>.",
+    "ko": "문제를 피하려면 미리 계획해."
+   }
+  ],
+  "note": "avoid -ing는 ~하는 걸 피하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "avoid traffic",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "교통 체증을 피하다",
+  "meaning_en": "To travel when roads are not busy.",
+  "examples": [
+   {
+    "en": "Leave early to <b>avoid traffic</b>.",
+    "ko": "차 막히는 걸 피하려면 일찍 나가."
+   }
+  ],
+  "note": "traffic은 교통량이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "call a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 소집하다",
+  "meaning_en": "To ask people to come to a meeting.",
+  "examples": [
+   {
+    "en": "The manager <b>called a meeting</b>.",
+    "ko": "매니저가 회의를 소집했다."
+   }
+  ],
+  "note": "call은 소집하다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "call an ambulance",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "구급차를 부르다",
+  "meaning_en": "To phone for emergency medical help.",
+  "examples": [
+   {
+    "en": "<b>Call an ambulance</b>!",
+    "ko": "구급차 불러!"
+   }
+  ],
+  "note": "ambulance는 '앰뷸런스'로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cause damage",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "피해를 입히다",
+  "meaning_en": "To harm something.",
+  "examples": [
+   {
+    "en": "The flood <b>caused</b> serious <b>damage</b>.",
+    "ko": "홍수가 심각한 피해를 입혔다."
+   }
+  ],
+  "note": "damage는 셀 수 없어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cause trouble",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "말썽을 일으키다",
+  "meaning_en": "To create problems.",
+  "examples": [
+   {
+    "en": "Stop <b>causing trouble</b>.",
+    "ko": "말썽 좀 그만 피워."
+   }
+  ],
+  "note": "troublemaker는 말썽꾼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cause a problem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문제를 일으키다",
+  "meaning_en": "To make a problem happen.",
+  "examples": [
+   {
+    "en": "The new update <b>caused a problem</b>.",
+    "ko": "새 업데이트가 문제를 일으켰다."
+   }
+  ],
+  "note": "cause는 원인, 일으키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "commit a crime",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "범죄를 저지르다",
+  "meaning_en": "To do something illegal.",
+  "examples": [
+   {
+    "en": "He was accused of <b>committing a crime</b>.",
+    "ko": "그는 범죄를 저지른 혐의를 받았다."
+   }
+  ],
+  "note": "commit은 저지르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "complete a task",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "과제를 완수하다",
+  "meaning_en": "To finish a piece of work.",
+  "examples": [
+   {
+    "en": "I <b>completed</b> all my <b>tasks</b> today.",
+    "ko": "오늘 할 일을 다 끝냈어."
+   }
+  ],
+  "note": "task는 업무, 과제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "conduct a survey",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "설문 조사를 실시하다",
+  "meaning_en": "To carry out a survey.",
+  "examples": [
+   {
+    "en": "We <b>conducted a survey</b> of 500 people.",
+    "ko": "500명을 대상으로 설문 조사를 실시했다."
+   }
+  ],
+  "note": "do a survey보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "create a plan",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계획을 세우다",
+  "meaning_en": "To make a plan.",
+  "examples": [
+   {
+    "en": "Let's <b>create a plan</b> for the launch.",
+    "ko": "출시 계획을 세워 보자."
+   }
+  ],
+  "note": "make a plan과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cut costs",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "비용을 줄이다",
+  "meaning_en": "To spend less money.",
+  "examples": [
+   {
+    "en": "The company is trying to <b>cut costs</b>.",
+    "ko": "회사가 비용을 줄이려 하고 있다."
+   }
+  ],
+  "note": "cost-cutting은 비용 절감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deliver a package",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "택배를 배달하다",
+  "meaning_en": "To bring a parcel to someone.",
+  "examples": [
+   {
+    "en": "They <b>delivered the package</b> this morning.",
+    "ko": "오늘 아침에 택배가 왔어."
+   }
+  ],
+  "note": "delivery는 배달이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deliver a speech",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "연설하다",
+  "meaning_en": "To give a formal speech.",
+  "examples": [
+   {
+    "en": "He <b>delivered a speech</b> to the graduates.",
+    "ko": "그는 졸업생들에게 연설했다."
+   }
+  ],
+  "note": "give a speech보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "develop a skill",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "기술을 기르다",
+  "meaning_en": "To get better at something.",
+  "examples": [
+   {
+    "en": "Reading helps you <b>develop</b> language <b>skills</b>.",
+    "ko": "독서는 언어 능력을 기르는 데 도움이 돼."
+   }
+  ],
+  "note": "develop은 발전시키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop a class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "수강을 취소하다",
+  "meaning_en": "To stop taking a class.",
+  "examples": [
+   {
+    "en": "I <b>dropped a class</b> this semester.",
+    "ko": "이번 학기에 한 과목을 드롭했어."
+   }
+  ],
+  "note": "drop out은 중퇴하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "earn points",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "포인트를 적립하다",
+  "meaning_en": "To collect reward points.",
+  "examples": [
+   {
+    "en": "You <b>earn points</b> every time you shop.",
+    "ko": "쇼핑할 때마다 포인트가 쌓여요."
+   }
+  ],
+  "note": "points는 적립금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "enter a password",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "비밀번호를 입력하다",
+  "meaning_en": "To type a password.",
+  "examples": [
+   {
+    "en": "<b>Enter your password</b> to log in.",
+    "ko": "로그인하려면 비밀번호를 입력하세요."
+   }
+  ],
+  "note": "enter는 입력하다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fix a problem",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문제를 고치다",
+  "meaning_en": "To solve a problem.",
+  "examples": [
+   {
+    "en": "The update <b>fixed the problem</b>.",
+    "ko": "업데이트로 문제가 고쳐졌다."
+   }
+  ],
+  "note": "fix는 고치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hit a target",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "목표를 달성하다",
+  "meaning_en": "To reach a goal.",
+  "examples": [
+   {
+    "en": "We <b>hit</b> our <b>target</b> early.",
+    "ko": "우리는 목표를 일찍 달성했다."
+   }
+  ],
+  "note": "meet a target도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hit traffic",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "차가 막히다",
+  "meaning_en": "To get stuck in heavy traffic.",
+  "examples": [
+   {
+    "en": "We <b>hit traffic</b> on the way.",
+    "ko": "오는 길에 차가 막혔어."
+   }
+  ],
+  "note": "get stuck in traffic도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heavy traffic",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "교통 체증",
+  "meaning_en": "A lot of cars on the road.",
+  "examples": [
+   {
+    "en": "There's <b>heavy traffic</b> downtown.",
+    "ko": "시내에 차가 많이 막혀."
+   }
+  ],
+  "note": "big traffic은 틀린 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "진한 커피",
+  "meaning_en": "Coffee with a lot of flavor.",
+  "examples": [
+   {
+    "en": "I need some <b>strong coffee</b>.",
+    "ko": "진한 커피가 필요해."
+   }
+  ],
+  "note": "dark coffee보다 자연스러워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weak tea",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "연한 차",
+  "meaning_en": "Tea with little flavor.",
+  "examples": [
+   {
+    "en": "I prefer <b>weak tea</b>.",
+    "ko": "나는 연한 차가 좋아."
+   }
+  ],
+  "note": "strong의 반대로 weak을 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heavy smoker",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "골초",
+  "meaning_en": "Someone who smokes a lot.",
+  "examples": [
+   {
+    "en": "My uncle was a <b>heavy smoker</b>.",
+    "ko": "삼촌은 골초였다."
+   }
+  ],
+  "note": "heavy drinker는 술고래예요."
+ }
+]

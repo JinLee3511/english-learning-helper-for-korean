@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "million",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "백만",
+  "meaning_en": "The number 1,000,000.",
+  "examples": [
+   {
+    "en": "The video got a <b>million</b> views.",
+    "ko": "그 영상은 조회수 백만을 찍었다."
+   }
+  ],
+  "note": "millions of는 수백만의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "zero",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "영, 0",
+  "meaning_en": "The number 0.",
+  "examples": [
+   {
+    "en": "It's <b>zero</b> degrees outside.",
+    "ko": "밖은 0도야."
+   }
+  ],
+  "note": "전화번호에선 oh라고도 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "first",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "첫 번째의",
+  "meaning_en": "Coming before all others.",
+  "examples": [
+   {
+    "en": "Is this your <b>first</b> time in Korea?",
+    "ko": "한국은 처음이에요?"
+   }
+  ],
+  "note": "부사로 먼저예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "next",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "다음의",
+  "meaning_en": "Coming right after.",
+  "examples": [
+   {
+    "en": "See you <b>next</b> week.",
+    "ko": "다음 주에 봐."
+   }
+  ],
+  "note": "next to는 ~의 옆에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "other",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "다른",
+  "meaning_en": "Different; not this one.",
+  "examples": [
+   {
+    "en": "Do you have any <b>other</b> colors?",
+    "ko": "다른 색 있어요?"
+   }
+  ],
+  "note": "the other는 나머지 하나예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "another",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "또 하나의",
+  "meaning_en": "One more; a different one.",
+  "examples": [
+   {
+    "en": "Can I have <b>another</b> cookie?",
+    "ko": "쿠키 하나 더 먹어도 돼?"
+   }
+  ],
+  "note": "an + other가 붙은 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "every",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "모든, 매",
+  "meaning_en": "Each one of a group.",
+  "examples": [
+   {
+    "en": "I run <b>every</b> morning.",
+    "ko": "나는 매일 아침 달려."
+   }
+  ],
+  "note": "뒤에 단수 명사가 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "each",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "각각의",
+  "meaning_en": "Every one separately.",
+  "examples": [
+   {
+    "en": "<b>Each</b> student has a book.",
+    "ko": "학생마다 책이 한 권씩 있어."
+   }
+  ],
+  "note": "each other는 서로예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "both",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "둘 다의",
+  "meaning_en": "The two together.",
+  "examples": [
+   {
+    "en": "<b>Both</b> answers are correct.",
+    "ko": "두 답 다 맞아."
+   }
+  ],
+  "note": "both A and B는 A와 B 둘 다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "all",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "모든",
+  "meaning_en": "The whole amount or number.",
+  "examples": [
+   {
+    "en": "<b>All</b> my friends came.",
+    "ko": "친구들이 다 왔어."
+   }
+  ],
+  "note": "That's all은 그게 다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "some",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "약간의, 몇몇의",
+  "meaning_en": "An amount that is not exact.",
+  "examples": [
+   {
+    "en": "I need <b>some</b> water.",
+    "ko": "물이 좀 필요해."
+   }
+  ],
+  "note": "의문문에선 보통 any를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "any",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "어떤, 조금이라도",
+  "meaning_en": "Some, in questions and negatives.",
+  "examples": [
+   {
+    "en": "Do you have <b>any</b> questions?",
+    "ko": "질문 있어요?"
+   }
+  ],
+  "note": "부정문에서도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "many",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "많은",
+  "meaning_en": "A large number of.",
+  "examples": [
+   {
+    "en": "There are <b>many</b> cafes here.",
+    "ko": "여기 카페가 많아."
+   }
+  ],
+  "note": "셀 수 있는 명사에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "much",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "많은",
+  "meaning_en": "A large amount of.",
+  "examples": [
+   {
+    "en": "I don't have <b>much</b> time.",
+    "ko": "시간이 많지 않아."
+   }
+  ],
+  "note": "셀 수 없는 명사에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "few",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "거의 없는, 몇 안 되는",
+  "meaning_en": "Not many.",
+  "examples": [
+   {
+    "en": "<b>Few</b> people came.",
+    "ko": "온 사람이 거의 없었어."
+   }
+  ],
+  "note": "a few는 몇몇의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "little",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "작은, 거의 없는",
+  "meaning_en": "Small; not much.",
+  "examples": [
+   {
+    "en": "She has a <b>little</b> dog.",
+    "ko": "그녀는 작은 개를 키워."
+   }
+  ],
+  "note": "a little은 조금이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "more",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "더 많은",
+  "meaning_en": "A larger amount.",
+  "examples": [
+   {
+    "en": "Can I have <b>more</b> rice?",
+    "ko": "밥 더 먹어도 돼요?"
+   }
+  ],
+  "note": "many, much의 비교급이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "most",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "대부분의, 가장 많은",
+  "meaning_en": "Almost all; the largest amount.",
+  "examples": [
+   {
+    "en": "<b>Most</b> people like music.",
+    "ko": "대부분의 사람은 음악을 좋아해."
+   }
+  ],
+  "note": "the most는 가장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "less",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "더 적은",
+  "meaning_en": "A smaller amount.",
+  "examples": [
+   {
+    "en": "I want to spend <b>less</b> money.",
+    "ko": "돈을 덜 쓰고 싶어."
+   }
+  ],
+  "note": "more의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "enough",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "충분한",
+  "meaning_en": "As much as needed.",
+  "examples": [
+   {
+    "en": "Do we have <b>enough</b> chairs?",
+    "ko": "의자 충분해?"
+   }
+  ],
+  "note": "부사일 땐 형용사 뒤에 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "quick",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "빠른",
+  "meaning_en": "Done in a short time.",
+  "examples": [
+   {
+    "en": "Can I ask a <b>quick</b> question?",
+    "ko": "짧게 하나 물어봐도 돼?"
+   }
+  ],
+  "note": "quick lunch는 간단한 점심이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "glad",
+  "type": "단어 · 형용사",
+  "context": "감정",
+  "meaning_ko": "기쁜",
+  "meaning_en": "Happy about something.",
+  "examples": [
+   {
+    "en": "I'm <b>glad</b> you came.",
+    "ko": "와 줘서 기뻐."
+   }
+  ],
+  "note": "명사 앞에는 잘 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "handsome",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "잘생긴",
+  "meaning_en": "Good-looking, usually for men.",
+  "examples": [
+   {
+    "en": "He's very <b>handsome</b>.",
+    "ko": "그는 아주 잘생겼어."
+   }
+  ],
+  "note": "여성에겐 보통 pretty나 beautiful을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "strange",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "이상한, 낯선",
+  "meaning_en": "Unusual; not known.",
+  "examples": [
+   {
+    "en": "That's <b>strange</b>.",
+    "ko": "그거 이상하다."
+   }
+  ],
+  "note": "stranger는 낯선 사람이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "special",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "특별한",
+  "meaning_en": "Different and better than usual.",
+  "examples": [
+   {
+    "en": "Today is a <b>special</b> day.",
+    "ko": "오늘은 특별한 날이야."
+   }
+  ],
+  "note": "today's special은 오늘의 메뉴예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "simple",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "간단한, 단순한",
+  "meaning_en": "Easy; not complicated.",
+  "examples": [
+   {
+    "en": "The rules are <b>simple</b>.",
+    "ko": "규칙은 간단해."
+   }
+  ],
+  "note": "simply는 그냥, 단순히예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "main",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "주요한, 가장 큰",
+  "meaning_en": "Most important.",
+  "examples": [
+   {
+    "en": "What's the <b>main</b> idea?",
+    "ko": "요지가 뭐야?"
+   }
+  ],
+  "note": "main dish는 메인 요리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "closed",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "닫힌, 영업이 끝난",
+  "meaning_en": "Not open.",
+  "examples": [
+   {
+    "en": "The store is <b>closed</b> today.",
+    "ko": "가게가 오늘 문 닫았어."
+   }
+  ],
+  "note": "open의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "broken",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "고장 난, 깨진",
+  "meaning_en": "Damaged; not working.",
+  "examples": [
+   {
+    "en": "My phone is <b>broken</b>.",
+    "ko": "폰이 고장 났어."
+   }
+  ],
+  "note": "break의 과거분사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sunny",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "화창한",
+  "meaning_en": "Full of sunshine.",
+  "examples": [
+   {
+    "en": "It's <b>sunny</b> today.",
+    "ko": "오늘 화창하다."
+   }
+  ],
+  "note": "sun + ny예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cloudy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "흐린",
+  "meaning_en": "Covered with clouds.",
+  "examples": [
+   {
+    "en": "It's <b>cloudy</b> and cool.",
+    "ko": "흐리고 선선해."
+   }
+  ],
+  "note": "cloud + y예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rainy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "비가 오는",
+  "meaning_en": "Having a lot of rain.",
+  "examples": [
+   {
+    "en": "I stay home on <b>rainy</b> days.",
+    "ko": "비 오는 날엔 집에 있어."
+   }
+  ],
+  "note": "rainy season은 장마철이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "windy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "바람이 부는",
+  "meaning_en": "With a lot of wind.",
+  "examples": [
+   {
+    "en": "It's too <b>windy</b> to ride a bike.",
+    "ko": "자전거 타기엔 바람이 너무 세."
+   }
+  ],
+  "note": "wind + y예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "snowy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "눈이 오는",
+  "meaning_en": "With a lot of snow.",
+  "examples": [
+   {
+    "en": "It was a <b>snowy</b> night.",
+    "ko": "눈이 오는 밤이었다."
+   }
+  ],
+  "note": "snow + y예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "foggy",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "안개 낀",
+  "meaning_en": "Full of fog.",
+  "examples": [
+   {
+    "en": "Drive slowly, it's <b>foggy</b>.",
+    "ko": "안개 꼈으니 천천히 운전해."
+   }
+  ],
+  "note": "fog는 안개예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pink",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "분홍색의",
+  "meaning_en": "A light red color.",
+  "examples": [
+   {
+    "en": "She wore a <b>pink</b> dress.",
+    "ko": "그녀는 분홍 원피스를 입었다."
+   }
+  ],
+  "note": "명사로 분홍색이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "purple",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "보라색의",
+  "meaning_en": "A mix of red and blue.",
+  "examples": [
+   {
+    "en": "I like <b>purple</b> flowers.",
+    "ko": "나는 보라색 꽃이 좋아."
+   }
+  ],
+  "note": "violet보다 흔히 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "brown",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "갈색의",
+  "meaning_en": "The color of chocolate or wood.",
+  "examples": [
+   {
+    "en": "He has <b>brown</b> eyes.",
+    "ko": "그는 눈이 갈색이야."
+   }
+  ],
+  "note": "brown rice는 현미예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gray",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "회색의",
+  "meaning_en": "Between black and white.",
+  "examples": [
+   {
+    "en": "The sky is <b>gray</b>.",
+    "ko": "하늘이 회색이야."
+   }
+  ],
+  "note": "영국 철자는 grey예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "black",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "검은색의",
+  "meaning_en": "The darkest color.",
+  "examples": [
+   {
+    "en": "I drink <b>black</b> coffee.",
+    "ko": "나는 블랙커피를 마셔."
+   }
+  ],
+  "note": "black-and-white는 흑백이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "white",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "흰색의",
+  "meaning_en": "The color of snow.",
+  "examples": [
+   {
+    "en": "She has <b>white</b> sneakers.",
+    "ko": "그녀는 흰 운동화를 신어."
+   }
+  ],
+  "note": "white lie는 선의의 거짓말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "yellow",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "노란색의",
+  "meaning_en": "The color of a banana.",
+  "examples": [
+   {
+    "en": "The leaves turned <b>yellow</b>.",
+    "ko": "잎이 노랗게 변했다."
+   }
+  ],
+  "note": "yellow card는 경고예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "green",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "초록색의",
+  "meaning_en": "The color of grass.",
+  "examples": [
+   {
+    "en": "Wait for the <b>green</b> light.",
+    "ko": "초록불을 기다려."
+   }
+  ],
+  "note": "green tea는 녹차예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "blue",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "파란색의, 우울한",
+  "meaning_en": "The color of the sky; sad.",
+  "examples": [
+   {
+    "en": "The sky is so <b>blue</b> today.",
+    "ko": "오늘 하늘이 정말 파래."
+   }
+  ],
+  "note": "feel blue는 우울하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "red",
+  "type": "단어 · 형용사",
+  "context": "일상",
+  "meaning_ko": "빨간색의",
+  "meaning_en": "The color of blood.",
+  "examples": [
+   {
+    "en": "Stop at the <b>red</b> light.",
+    "ko": "빨간불에 멈춰."
+   }
+  ],
+  "note": "red wine은 레드 와인이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kilometer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "킬로미터",
+  "meaning_en": "A unit of length, 1,000 meters.",
+  "examples": [
+   {
+    "en": "The station is one <b>kilometer</b> away.",
+    "ko": "역은 1킬로 떨어져 있어."
+   }
+  ],
+  "note": "km로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "centimeter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "센티미터",
+  "meaning_en": "A unit of length, one hundredth of a meter.",
+  "examples": [
+   {
+    "en": "I'm 170 <b>centimeters</b> tall.",
+    "ko": "나는 키가 170센티야."
+   }
+  ],
+  "note": "cm로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gram",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "그램",
+  "meaning_en": "A small unit of weight.",
+  "examples": [
+   {
+    "en": "Add 200 <b>grams</b> of flour.",
+    "ko": "밀가루 200그램을 넣어."
+   }
+  ],
+  "note": "g로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "liter",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "리터",
+  "meaning_en": "A unit of liquid, 1,000 ml.",
+  "examples": [
+   {
+    "en": "Drink two <b>liters</b> of water a day.",
+    "ko": "하루에 물 2리터를 마셔."
+   }
+  ],
+  "note": "영국 철자는 litre예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "won",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "원 (한국 화폐)",
+  "meaning_en": "The money of Korea.",
+  "examples": [
+   {
+    "en": "This coffee is five thousand <b>won</b>.",
+    "ko": "이 커피는 5천 원이에요."
+   }
+  ],
+  "note": "복수형도 won이에요."
+ }
+]

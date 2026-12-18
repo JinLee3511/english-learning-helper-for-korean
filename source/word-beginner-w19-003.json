@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "meat",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "고기",
+  "meaning_en": "Animal flesh eaten as food.",
+  "examples": [
+   {
+    "en": "I don't eat much <b>meat</b>.",
+    "ko": "나는 고기를 많이 안 먹어."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pork",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "돼지고기",
+  "meaning_en": "Meat from a pig.",
+  "examples": [
+   {
+    "en": "Samgyeopsal is grilled <b>pork</b> belly.",
+    "ko": "삼겹살은 구운 돼지 뱃살이에요."
+   }
+  ],
+  "note": "beef는 소고기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pizza",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "피자",
+  "meaning_en": "A flat round bread with cheese and toppings.",
+  "examples": [
+   {
+    "en": "Let's order <b>pizza</b>.",
+    "ko": "피자 시키자."
+   }
+  ],
+  "note": "a slice of pizza는 피자 한 조각이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cake",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "케이크",
+  "meaning_en": "A sweet baked food.",
+  "examples": [
+   {
+    "en": "We had chocolate <b>cake</b> for dessert.",
+    "ko": "디저트로 초콜릿 케이크를 먹었다."
+   }
+  ],
+  "note": "piece of cake는 식은 죽 먹기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tea",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "차",
+  "meaning_en": "A hot drink made from leaves.",
+  "examples": [
+   {
+    "en": "Would you like some <b>tea</b>?",
+    "ko": "차 좀 드실래요?"
+   }
+  ],
+  "note": "green tea는 녹차예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "coffee",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "커피",
+  "meaning_en": "A hot drink made from roasted beans.",
+  "examples": [
+   {
+    "en": "I need <b>coffee</b> in the morning.",
+    "ko": "아침엔 커피가 필요해."
+   }
+  ],
+  "note": "coffee shop은 카페예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "water",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "물",
+  "meaning_en": "The clear liquid we drink.",
+  "examples": [
+   {
+    "en": "Can I get some <b>water</b>?",
+    "ko": "물 좀 주실래요?"
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "orange",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "오렌지, 주황색",
+  "meaning_en": "A round orange fruit; the color.",
+  "examples": [
+   {
+    "en": "I squeezed an <b>orange</b>.",
+    "ko": "오렌지를 짰다."
+   }
+  ],
+  "note": "색 이름으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bean",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "콩",
+  "meaning_en": "A seed eaten as a vegetable.",
+  "examples": [
+   {
+    "en": "Kimchi stew with <b>beans</b> is tasty.",
+    "ko": "콩 들어간 김치찌개가 맛있어."
+   }
+  ],
+  "note": "coffee bean은 커피콩이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spoon",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "숟가락",
+  "meaning_en": "A tool for eating soup.",
+  "examples": [
+   {
+    "en": "Can I have a <b>spoon</b>?",
+    "ko": "숟가락 하나 주실래요?"
+   }
+  ],
+  "note": "teaspoon은 찻숟가락이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fork",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "포크",
+  "meaning_en": "A tool with points for eating.",
+  "examples": [
+   {
+    "en": "Use a <b>fork</b> for the salad.",
+    "ko": "샐러드는 포크로 먹어."
+   }
+  ],
+  "note": "길이 갈라지는 곳도 fork예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "knife",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "칼",
+  "meaning_en": "A tool with a blade for cutting.",
+  "examples": [
+   {
+    "en": "Be careful with that <b>knife</b>.",
+    "ko": "그 칼 조심해."
+   }
+  ],
+  "note": "복수형은 knives예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bowl",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "그릇, 사발",
+  "meaning_en": "A deep round dish.",
+  "examples": [
+   {
+    "en": "She ate a <b>bowl</b> of noodles.",
+    "ko": "그녀는 국수 한 그릇을 먹었다."
+   }
+  ],
+  "note": "rice bowl은 밥그릇이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tablet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "태블릿, 알약",
+  "meaning_en": "A flat touchscreen computer; a pill.",
+  "examples": [
+   {
+    "en": "I read books on my <b>tablet</b>.",
+    "ko": "나는 태블릿으로 책을 읽어."
+   }
+  ],
+  "note": "약 한 알도 tablet이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "radio",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "라디오",
+  "meaning_en": "A device for listening to broadcasts.",
+  "examples": [
+   {
+    "en": "I heard the song on the <b>radio</b>.",
+    "ko": "라디오에서 그 노래를 들었다."
+   }
+  ],
+  "note": "on the radio처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "screen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화면",
+  "meaning_en": "The flat surface that shows images.",
+  "examples": [
+   {
+    "en": "My phone <b>screen</b> is cracked.",
+    "ko": "내 폰 화면이 깨졌어."
+   }
+  ],
+  "note": "screen time은 화면 보는 시간이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "internet",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "인터넷",
+  "meaning_en": "The worldwide computer network.",
+  "examples": [
+   {
+    "en": "The <b>internet</b> is slow today.",
+    "ko": "오늘 인터넷이 느려."
+   }
+  ],
+  "note": "online은 인터넷상의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "email",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "이메일",
+  "meaning_en": "A message sent by computer.",
+  "examples": [
+   {
+    "en": "I'll send you an <b>email</b>.",
+    "ko": "이메일 보낼게요."
+   }
+  ],
+  "note": "동사로 이메일을 보내다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "phone call",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "전화 통화",
+  "meaning_en": "A conversation on the phone.",
+  "examples": [
+   {
+    "en": "I have to make a <b>phone call</b>.",
+    "ko": "전화 한 통 해야 해."
+   }
+  ],
+  "note": "make a call도 같은 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "address",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "주소",
+  "meaning_en": "Where someone lives or a place is.",
+  "examples": [
+   {
+    "en": "What's your <b>address</b>?",
+    "ko": "주소가 어떻게 돼요?"
+   }
+  ],
+  "note": "email address는 이메일 주소예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "home",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "집, 가정",
+  "meaning_en": "The place where you live.",
+  "examples": [
+   {
+    "en": "I'm going <b>home</b> now.",
+    "ko": "나 이제 집에 가."
+   }
+  ],
+  "note": "go home에는 to를 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cold",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "감기, 추위",
+  "meaning_en": "A common illness; low temperature.",
+  "examples": [
+   {
+    "en": "I have a <b>cold</b>.",
+    "ko": "감기 걸렸어."
+   }
+  ],
+  "note": "catch a cold는 감기에 걸리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dark",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "어둠",
+  "meaning_en": "The absence of light.",
+  "examples": [
+   {
+    "en": "Kids are often afraid of the <b>dark</b>.",
+    "ko": "아이들은 어둠을 무서워하곤 한다."
+   }
+  ],
+  "note": "형용사로 어두운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sound",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소리",
+  "meaning_en": "Something you hear.",
+  "examples": [
+   {
+    "en": "What's that <b>sound</b>?",
+    "ko": "저게 무슨 소리야?"
+   }
+  ],
+  "note": "That sounds good은 좋아요예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "help",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도움",
+  "meaning_en": "Something done to make things easier.",
+  "examples": [
+   {
+    "en": "Thanks for your <b>help</b>.",
+    "ko": "도와줘서 고마워."
+   }
+  ],
+  "note": "Help!는 살려 주세요예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hope",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "희망",
+  "meaning_en": "A feeling that something good will happen.",
+  "examples": [
+   {
+    "en": "Don't lose <b>hope</b>.",
+    "ko": "희망을 잃지 마."
+   }
+  ],
+  "note": "동사로 바라다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "war",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전쟁",
+  "meaning_en": "Fighting between countries.",
+  "examples": [
+   {
+    "en": "The <b>war</b> lasted four years.",
+    "ko": "그 전쟁은 4년 동안 계속됐다."
+   }
+  ],
+  "note": "peace는 평화예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "part",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "부분, 일부",
+  "meaning_en": "A piece of a whole.",
+  "examples": [
+   {
+    "en": "This is the best <b>part</b> of the movie.",
+    "ko": "여기가 영화에서 제일 좋은 부분이야."
+   }
+  ],
+  "note": "part-time은 시간제예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "piece",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "조각, 한 개",
+  "meaning_en": "A part of something.",
+  "examples": [
+   {
+    "en": "Can I have a <b>piece</b> of cake?",
+    "ko": "케이크 한 조각 먹어도 돼?"
+   }
+  ],
+  "note": "a piece of advice처럼 셀 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "side",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "쪽, 옆, 편",
+  "meaning_en": "The left or right part; a position.",
+  "examples": [
+   {
+    "en": "Sit on this <b>side</b>.",
+    "ko": "이쪽에 앉아."
+   }
+  ],
+  "note": "side dish는 반찬이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "top",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "꼭대기, 위",
+  "meaning_en": "The highest part.",
+  "examples": [
+   {
+    "en": "We climbed to the <b>top</b>.",
+    "ko": "우리는 꼭대기까지 올라갔다."
+   }
+  ],
+  "note": "윗옷도 top이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "middle",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "가운데, 중간",
+  "meaning_en": "The center point.",
+  "examples": [
+   {
+    "en": "Stand in the <b>middle</b>.",
+    "ko": "가운데 서."
+   }
+  ],
+  "note": "middle school은 중학교예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "end",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "끝",
+  "meaning_en": "The last part.",
+  "examples": [
+   {
+    "en": "Wait until the <b>end</b> of the movie.",
+    "ko": "영화 끝날 때까지 기다려."
+   }
+  ],
+  "note": "in the end는 결국이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "start",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시작",
+  "meaning_en": "The beginning.",
+  "examples": [
+   {
+    "en": "It was hard at the <b>start</b>.",
+    "ko": "처음엔 힘들었어."
+   }
+  ],
+  "note": "동사로 시작하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "inside",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "안, 내부",
+  "meaning_en": "The inner part.",
+  "examples": [
+   {
+    "en": "The <b>inside</b> of the box was empty.",
+    "ko": "상자 안은 비어 있었다."
+   }
+  ],
+  "note": "부사로 안에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "front",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "앞, 정면",
+  "meaning_en": "The part facing forward.",
+  "examples": [
+   {
+    "en": "Let's sit in the <b>front</b>.",
+    "ko": "앞쪽에 앉자."
+   }
+  ],
+  "note": "in front of는 ~의 앞에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "center",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "중심, 센터",
+  "meaning_en": "The middle point; a place for an activity.",
+  "examples": [
+   {
+    "en": "The hotel is in the city <b>center</b>.",
+    "ko": "호텔은 시내 중심에 있어."
+   }
+  ],
+  "note": "영국 철자는 centre예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "가다",
+  "meaning_en": "To move to another place.",
+  "examples": [
+   {
+    "en": "Let's <b>go</b> home.",
+    "ko": "집에 가자."
+   }
+  ],
+  "note": "과거형은 went예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "come",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "오다",
+  "meaning_en": "To move toward the speaker.",
+  "examples": [
+   {
+    "en": "Can you <b>come</b> here?",
+    "ko": "이리 올래?"
+   }
+  ],
+  "note": "과거형은 came이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "eat",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "먹다",
+  "meaning_en": "To put food in your mouth and swallow.",
+  "examples": [
+   {
+    "en": "What do you want to <b>eat</b>?",
+    "ko": "뭐 먹고 싶어?"
+   }
+  ],
+  "note": "과거형은 ate예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drink",
+  "type": "단어 · 동사",
+  "context": "음식",
+  "meaning_ko": "마시다",
+  "meaning_en": "To take liquid into your mouth.",
+  "examples": [
+   {
+    "en": "<b>Drink</b> more water.",
+    "ko": "물을 더 마셔."
+   }
+  ],
+  "note": "명사로 음료예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "walk",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "걷다",
+  "meaning_en": "To move on foot.",
+  "examples": [
+   {
+    "en": "I <b>walk</b> to school.",
+    "ko": "나는 학교에 걸어가."
+   }
+  ],
+  "note": "take a walk는 산책하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sit",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "앉다",
+  "meaning_en": "To rest on a seat.",
+  "examples": [
+   {
+    "en": "Please <b>sit</b> here.",
+    "ko": "여기 앉으세요."
+   }
+  ],
+  "note": "과거형은 sat이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "open",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "열다",
+  "meaning_en": "To make something not closed.",
+  "examples": [
+   {
+    "en": "Can you <b>open</b> the window?",
+    "ko": "창문 좀 열어 줄래?"
+   }
+  ],
+  "note": "형용사로 열린이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "read",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "읽다",
+  "meaning_en": "To look at words and understand them.",
+  "examples": [
+   {
+    "en": "I <b>read</b> before bed.",
+    "ko": "나는 자기 전에 책을 읽어."
+   }
+  ],
+  "note": "과거형도 read지만 '레드'로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "write",
+  "type": "단어 · 동사",
+  "context": "학교",
+  "meaning_ko": "쓰다",
+  "meaning_en": "To put words on paper or a screen.",
+  "examples": [
+   {
+    "en": "<b>Write</b> your name here.",
+    "ko": "여기에 이름을 쓰세요."
+   }
+  ],
+  "note": "과거형은 wrote예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "speak",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "말하다",
+  "meaning_en": "To say words; to use a language.",
+  "examples": [
+   {
+    "en": "Do you <b>speak</b> English?",
+    "ko": "영어 하세요?"
+   }
+  ],
+  "note": "언어에는 speak를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "talk",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "이야기하다",
+  "meaning_en": "To have a conversation.",
+  "examples": [
+   {
+    "en": "Can we <b>talk</b> later?",
+    "ko": "이따 얘기할 수 있어?"
+   }
+  ],
+  "note": "talk to someone처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "say",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "말하다",
+  "meaning_en": "To speak words.",
+  "examples": [
+   {
+    "en": "What did you <b>say</b>?",
+    "ko": "뭐라고 했어?"
+   }
+  ],
+  "note": "과거형은 said예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tell",
+  "type": "단어 · 동사",
+  "context": "일상",
+  "meaning_ko": "말해 주다, 알려 주다",
+  "meaning_en": "To give information to someone.",
+  "examples": [
+   {
+    "en": "<b>Tell</b> me the truth.",
+    "ko": "사실대로 말해."
+   }
+  ],
+  "note": "tell 다음엔 사람이 와요."
+ }
+]

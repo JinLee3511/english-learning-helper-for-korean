@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "lesson",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "수업, 교훈",
+  "meaning_en": "A period of teaching; something learned.",
+  "examples": [
+   {
+    "en": "I take piano <b>lessons</b>.",
+    "ko": "나는 피아노 레슨을 받아."
+   }
+  ],
+  "note": "learn a lesson은 교훈을 얻다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "exam",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "시험",
+  "meaning_en": "An important test.",
+  "examples": [
+   {
+    "en": "Good luck on your <b>exam</b>!",
+    "ko": "시험 잘 봐!"
+   }
+  ],
+  "note": "examination의 줄임말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "child",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아이",
+  "meaning_en": "A young person.",
+  "examples": [
+   {
+    "en": "She has one <b>child</b>.",
+    "ko": "그녀는 아이가 하나 있어요."
+   }
+  ],
+  "note": "복수형은 children이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "boy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소년, 남자아이",
+  "meaning_en": "A male child.",
+  "examples": [
+   {
+    "en": "The <b>boy</b> is playing soccer.",
+    "ko": "남자아이가 축구를 하고 있다."
+   }
+  ],
+  "note": "boyfriend는 남자친구예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "girl",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "소녀, 여자아이",
+  "meaning_en": "A female child.",
+  "examples": [
+   {
+    "en": "That <b>girl</b> is my sister.",
+    "ko": "저 여자애가 내 여동생이야."
+   }
+  ],
+  "note": "girlfriend는 여자친구예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "woman",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여자, 여성",
+  "meaning_en": "An adult female.",
+  "examples": [
+   {
+    "en": "The <b>woman</b> at the desk helped me.",
+    "ko": "안내 데스크의 여자분이 도와줬다."
+   }
+  ],
+  "note": "복수형은 women이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "people",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사람들",
+  "meaning_en": "Men, women and children.",
+  "examples": [
+   {
+    "en": "Many <b>people</b> came to the show.",
+    "ko": "많은 사람들이 공연에 왔다."
+   }
+  ],
+  "note": "person의 복수형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "person",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "사람",
+  "meaning_en": "A human being.",
+  "examples": [
+   {
+    "en": "She's a kind <b>person</b>.",
+    "ko": "그녀는 친절한 사람이야."
+   }
+  ],
+  "note": "in person은 직접이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "king",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "왕",
+  "meaning_en": "A male ruler of a country.",
+  "examples": [
+   {
+    "en": "The <b>king</b> lived in a castle.",
+    "ko": "왕은 성에서 살았다."
+   }
+  ],
+  "note": "queen은 여왕이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "queen",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "여왕, 왕비",
+  "meaning_en": "A female ruler or a king's wife.",
+  "examples": [
+   {
+    "en": "The <b>queen</b> waved to the crowd.",
+    "ko": "여왕이 군중에게 손을 흔들었다."
+   }
+  ],
+  "note": "체스의 퀸도 queen이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "prince",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "왕자",
+  "meaning_en": "The son of a king or queen.",
+  "examples": [
+   {
+    "en": "The <b>prince</b> married a farmer's daughter.",
+    "ko": "왕자는 농부의 딸과 결혼했다."
+   }
+  ],
+  "note": "동화에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "princess",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공주",
+  "meaning_en": "The daughter of a king or queen.",
+  "examples": [
+   {
+    "en": "My niece wants to be a <b>princess</b>.",
+    "ko": "조카는 공주가 되고 싶어 해."
+   }
+  ],
+  "note": "prince + ess예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "market",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "시장",
+  "meaning_en": "A place where people buy and sell things.",
+  "examples": [
+   {
+    "en": "I bought fruit at the <b>market</b>.",
+    "ko": "시장에서 과일을 샀다."
+   }
+  ],
+  "note": "stock market은 주식 시장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ocean",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "바다, 대양",
+  "meaning_en": "A very large area of sea.",
+  "examples": [
+   {
+    "en": "The <b>ocean</b> was calm today.",
+    "ko": "오늘 바다는 잔잔했다."
+   }
+  ],
+  "note": "sea보다 큰 바다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hill",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "언덕",
+  "meaning_en": "A small mountain.",
+  "examples": [
+   {
+    "en": "We walked up the <b>hill</b>.",
+    "ko": "우리는 언덕을 걸어 올라갔다."
+   }
+  ],
+  "note": "uphill은 오르막이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tree",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "나무",
+  "meaning_en": "A tall plant with a trunk and branches.",
+  "examples": [
+   {
+    "en": "Let's sit under the <b>tree</b>.",
+    "ko": "나무 밑에 앉자."
+   }
+  ],
+  "note": "Christmas tree는 크리스마스트리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flower",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "꽃",
+  "meaning_en": "The colorful part of a plant.",
+  "examples": [
+   {
+    "en": "He gave her <b>flowers</b>.",
+    "ko": "그는 그녀에게 꽃을 줬다."
+   }
+  ],
+  "note": "flower shop은 꽃집이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "grass",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "풀, 잔디",
+  "meaning_en": "Green plants covering the ground.",
+  "examples": [
+   {
+    "en": "Don't walk on the <b>grass</b>.",
+    "ko": "잔디에 들어가지 마세요."
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "leaf",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "잎, 나뭇잎",
+  "meaning_en": "A flat green part of a plant.",
+  "examples": [
+   {
+    "en": "A <b>leaf</b> fell on my head.",
+    "ko": "나뭇잎이 내 머리에 떨어졌다."
+   }
+  ],
+  "note": "복수형은 leaves예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "바위, 돌",
+  "meaning_en": "A large hard piece of stone.",
+  "examples": [
+   {
+    "en": "He sat on a big <b>rock</b>.",
+    "ko": "그는 큰 바위에 앉았다."
+   }
+  ],
+  "note": "rock music은 록 음악이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sand",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "모래",
+  "meaning_en": "Tiny grains on a beach.",
+  "examples": [
+   {
+    "en": "The kids played in the <b>sand</b>.",
+    "ko": "아이들은 모래에서 놀았다."
+   }
+  ],
+  "note": "sandcastle은 모래성이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ice",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "얼음",
+  "meaning_en": "Frozen water.",
+  "examples": [
+   {
+    "en": "Can I get some <b>ice</b>?",
+    "ko": "얼음 좀 주시겠어요?"
+   }
+  ],
+  "note": "ice cream은 아이스크림이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "smoke",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "연기",
+  "meaning_en": "Gray gas from something burning.",
+  "examples": [
+   {
+    "en": "I see <b>smoke</b> from the kitchen!",
+    "ko": "부엌에서 연기가 나!"
+   }
+  ],
+  "note": "동사로 담배 피우다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "air",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공기",
+  "meaning_en": "The gas we breathe.",
+  "examples": [
+   {
+    "en": "Let's get some fresh <b>air</b>.",
+    "ko": "바람 좀 쐬자."
+   }
+  ],
+  "note": "by air는 비행기로예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "earth",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지구, 흙",
+  "meaning_en": "The planet we live on; soil.",
+  "examples": [
+   {
+    "en": "The <b>Earth</b> goes around the sun.",
+    "ko": "지구는 태양 주위를 돈다."
+   }
+  ],
+  "note": "행성은 대문자로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "animal",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "동물",
+  "meaning_en": "A living creature that is not a plant.",
+  "examples": [
+   {
+    "en": "What's your favorite <b>animal</b>?",
+    "ko": "좋아하는 동물이 뭐야?"
+   }
+  ],
+  "note": "wild animal은 야생 동물이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sheep",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "양",
+  "meaning_en": "A farm animal with thick wool.",
+  "examples": [
+   {
+    "en": "The <b>sheep</b> are eating grass.",
+    "ko": "양들이 풀을 먹고 있다."
+   }
+  ],
+  "note": "복수형도 sheep이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "vacation",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "방학, 휴가",
+  "meaning_en": "Time off from work or school.",
+  "examples": [
+   {
+    "en": "We're going on <b>vacation</b> next week.",
+    "ko": "우리는 다음 주에 휴가 가."
+   }
+  ],
+  "note": "영국은 holiday를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plan",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "계획",
+  "meaning_en": "An idea of what you will do.",
+  "examples": [
+   {
+    "en": "What's the <b>plan</b> for today?",
+    "ko": "오늘 계획이 뭐야?"
+   }
+  ],
+  "note": "동사로 계획하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dream",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "꿈",
+  "meaning_en": "Images in your sleep; a hope.",
+  "examples": [
+   {
+    "en": "I had a strange <b>dream</b>.",
+    "ko": "이상한 꿈을 꿨어."
+   }
+  ],
+  "note": "have a dream은 꿈을 꾸다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "toy",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장난감",
+  "meaning_en": "An object children play with.",
+  "examples": [
+   {
+    "en": "The kids share their <b>toys</b>.",
+    "ko": "아이들이 장난감을 같이 가지고 논다."
+   }
+  ],
+  "note": "toy store는 장난감 가게예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ball",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공",
+  "meaning_en": "A round object used in games.",
+  "examples": [
+   {
+    "en": "Throw me the <b>ball</b>!",
+    "ko": "공 던져 줘!"
+   }
+  ],
+  "note": "ball은 무도회라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "doll",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "인형",
+  "meaning_en": "A toy that looks like a person.",
+  "examples": [
+   {
+    "en": "She loves her new <b>doll</b>.",
+    "ko": "그녀는 새 인형을 아주 좋아한다."
+   }
+  ],
+  "note": "동물 인형은 stuffed animal이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bike",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "자전거",
+  "meaning_en": "A bicycle.",
+  "examples": [
+   {
+    "en": "I ride my <b>bike</b> to school.",
+    "ko": "나는 자전거 타고 학교 가."
+   }
+  ],
+  "note": "bicycle의 줄임말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "boat",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "배, 보트",
+  "meaning_en": "A small vessel for travel on water.",
+  "examples": [
+   {
+    "en": "We rented a <b>boat</b> on the lake.",
+    "ko": "호수에서 보트를 빌렸다."
+   }
+  ],
+  "note": "ship보다 작은 배예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ship",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "배, 선박",
+  "meaning_en": "A large boat.",
+  "examples": [
+   {
+    "en": "The <b>ship</b> left the port.",
+    "ko": "배가 항구를 떠났다."
+   }
+  ],
+  "note": "동사로 배송하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "truck",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "트럭",
+  "meaning_en": "A large vehicle for carrying goods.",
+  "examples": [
+   {
+    "en": "A big <b>truck</b> blocked the road.",
+    "ko": "큰 트럭이 길을 막았다."
+   }
+  ],
+  "note": "영국은 lorry라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "subway",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지하철",
+  "meaning_en": "An underground train.",
+  "examples": [
+   {
+    "en": "I take the <b>subway</b> to work.",
+    "ko": "나는 지하철로 출근해."
+   }
+  ],
+  "note": "영국은 underground나 tube예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "roof",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지붕",
+  "meaning_en": "The top covering of a building.",
+  "examples": [
+   {
+    "en": "There's a cat on the <b>roof</b>.",
+    "ko": "지붕에 고양이가 있어."
+   }
+  ],
+  "note": "rooftop은 옥상이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cap",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "모자, 뚜껑",
+  "meaning_en": "A soft hat with a front visor; a lid.",
+  "examples": [
+   {
+    "en": "He wore a baseball <b>cap</b>.",
+    "ko": "그는 야구 모자를 썼다."
+   }
+  ],
+  "note": "병뚜껑도 cap이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shoe",
+  "type": "단어 · 명사",
+  "context": "쇼핑",
+  "meaning_ko": "신발",
+  "meaning_en": "A covering for your foot.",
+  "examples": [
+   {
+    "en": "Take off your <b>shoes</b>, please.",
+    "ko": "신발 벗어 주세요."
+   }
+  ],
+  "note": "보통 복수형 shoes로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "양말",
+  "meaning_en": "Soft cloth worn on the foot.",
+  "examples": [
+   {
+    "en": "I lost one <b>sock</b> again.",
+    "ko": "양말 한 짝을 또 잃어버렸어."
+   }
+  ],
+  "note": "보통 복수형 socks로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "glove",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "장갑",
+  "meaning_en": "A covering for your hand.",
+  "examples": [
+   {
+    "en": "Wear <b>gloves</b>, it's cold.",
+    "ko": "장갑 껴, 추워."
+   }
+  ],
+  "note": "mitten은 벙어리장갑이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "belt",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "벨트, 허리띠",
+  "meaning_en": "A strip worn around the waist.",
+  "examples": [
+   {
+    "en": "This <b>belt</b> is too tight.",
+    "ko": "이 벨트 너무 꽉 껴."
+   }
+  ],
+  "note": "seat belt는 안전벨트예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "button",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "단추, 버튼",
+  "meaning_en": "A small fastener; a thing you press.",
+  "examples": [
+   {
+    "en": "Press the red <b>button</b>.",
+    "ko": "빨간 버튼을 눌러."
+   }
+  ],
+  "note": "셔츠 단추도 button이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rice",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "쌀, 밥",
+  "meaning_en": "Small white grains you cook and eat.",
+  "examples": [
+   {
+    "en": "Koreans eat <b>rice</b> with most meals.",
+    "ko": "한국인은 대부분 식사에 밥을 먹는다."
+   }
+  ],
+  "note": "fried rice는 볶음밥이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bread",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "빵",
+  "meaning_en": "Food made from flour and baked.",
+  "examples": [
+   {
+    "en": "I had <b>bread</b> for breakfast.",
+    "ko": "아침으로 빵을 먹었다."
+   }
+  ],
+  "note": "a loaf of bread는 빵 한 덩이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "egg",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "달걀",
+  "meaning_en": "An oval thing laid by a hen.",
+  "examples": [
+   {
+    "en": "How do you like your <b>eggs</b>?",
+    "ko": "달걀은 어떻게 해 드릴까요?"
+   }
+  ],
+  "note": "boiled egg는 삶은 달걀이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "milk",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "우유",
+  "meaning_en": "White liquid from cows.",
+  "examples": [
+   {
+    "en": "Do you want <b>milk</b> in your coffee?",
+    "ko": "커피에 우유 넣을래?"
+   }
+  ],
+  "note": "셀 수 없는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cheese",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "치즈",
+  "meaning_en": "Food made from milk.",
+  "examples": [
+   {
+    "en": "This pizza has a lot of <b>cheese</b>.",
+    "ko": "이 피자는 치즈가 많아."
+   }
+  ],
+  "note": "사진 찍을 때 Say cheese!라고 해요."
+ }
+]

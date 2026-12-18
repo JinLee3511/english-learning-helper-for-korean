@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "render assistance",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "도움을 제공하다",
+  "meaning_en": "To give help formally.",
+  "examples": [
+   {
+    "en": "Volunteers <b>rendered assistance</b> to the victims.",
+    "ko": "자원봉사자들이 피해자들에게 도움을 제공했다."
+   }
+  ],
+  "note": "render는 제공하다라는 격식체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "render services",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "용역을 제공하다",
+  "meaning_en": "To provide professional work.",
+  "examples": [
+   {
+    "en": "Payment is due once services are <b>rendered</b>.",
+    "ko": "용역 제공 후 대금이 청구됩니다."
+   }
+  ],
+  "note": "계약서 문구에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exercise caution",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주의를 기울이다",
+  "meaning_en": "To be careful.",
+  "examples": [
+   {
+    "en": "Drivers should <b>exercise caution</b> on icy roads.",
+    "ko": "운전자는 빙판길에서 주의해야 한다."
+   }
+  ],
+  "note": "exercise는 발휘하다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exercise restraint",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "자제하다",
+  "meaning_en": "To control yourself.",
+  "examples": [
+   {
+    "en": "Both sides were urged to <b>exercise restraint</b>.",
+    "ko": "양측에 자제가 촉구됐다."
+   }
+  ],
+  "note": "restraint는 자제예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exercise a right",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "권리를 행사하다",
+  "meaning_en": "To use a right you have.",
+  "examples": [
+   {
+    "en": "Citizens <b>exercise</b> their <b>right</b> to vote.",
+    "ko": "시민들은 투표권을 행사한다."
+   }
+  ],
+  "note": "right는 권리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "waive a fee",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "수수료를 면제하다",
+  "meaning_en": "To not charge a fee.",
+  "examples": [
+   {
+    "en": "The bank agreed to <b>waive the fee</b>.",
+    "ko": "은행이 수수료를 면제해 주기로 했다."
+   }
+  ],
+  "note": "waive는 포기하다, 면제하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "waive a right",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "권리를 포기하다",
+  "meaning_en": "To give up a right voluntarily.",
+  "examples": [
+   {
+    "en": "He <b>waived his right</b> to a lawyer.",
+    "ko": "그는 변호인 선임권을 포기했다."
+   }
+  ],
+  "note": "waiver는 권리 포기 각서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "forfeit a right",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "권리를 상실하다",
+  "meaning_en": "To lose a right as a penalty.",
+  "examples": [
+   {
+    "en": "If you're late, you <b>forfeit</b> your <b>right</b> to a refund.",
+    "ko": "늦으면 환불받을 권리를 잃습니다."
+   }
+  ],
+  "note": "forfeit은 몰수당하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "uphold a decision",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "결정을 유지하다",
+  "meaning_en": "To support and keep a decision.",
+  "examples": [
+   {
+    "en": "The court <b>upheld the decision</b>.",
+    "ko": "법원은 원심을 유지했다."
+   }
+  ],
+  "note": "uphold는 지지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overturn a decision",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "결정을 뒤집다",
+  "meaning_en": "To change a decision completely.",
+  "examples": [
+   {
+    "en": "The board <b>overturned the decision</b>.",
+    "ko": "이사회가 그 결정을 뒤집었다."
+   }
+  ],
+  "note": "overturn은 뒤엎다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overturn a ruling",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "판결을 파기하다",
+  "meaning_en": "To cancel a court's judgment.",
+  "examples": [
+   {
+    "en": "The Supreme Court <b>overturned the ruling</b>.",
+    "ko": "대법원이 그 판결을 파기했다."
+   }
+  ],
+  "note": "ruling은 판결이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "challenge a ruling",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "판결에 이의를 제기하다",
+  "meaning_en": "To formally question a judgment.",
+  "examples": [
+   {
+    "en": "The company will <b>challenge the ruling</b>.",
+    "ko": "회사는 그 판결에 이의를 제기할 것이다."
+   }
+  ],
+  "note": "challenge는 이의를 제기하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "appeal a decision",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "결정에 항소하다",
+  "meaning_en": "To ask a higher court to change a decision.",
+  "examples": [
+   {
+    "en": "They plan to <b>appeal the decision</b>.",
+    "ko": "그들은 그 결정에 항소할 계획이다."
+   }
+  ],
+  "note": "appeal은 항소하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reverse a decision",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "결정을 번복하다",
+  "meaning_en": "To change a decision to the opposite.",
+  "examples": [
+   {
+    "en": "The school <b>reversed</b> its <b>decision</b> after protests.",
+    "ko": "항의가 이어지자 학교는 결정을 번복했다."
+   }
+  ],
+  "note": "reverse는 뒤집다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rescind an offer",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제안을 철회하다",
+  "meaning_en": "To cancel an offer officially.",
+  "examples": [
+   {
+    "en": "The company <b>rescinded</b> the job <b>offer</b>.",
+    "ko": "회사가 채용 제안을 철회했다."
+   }
+  ],
+  "note": "rescind는 철회하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "retract a statement",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "발언을 철회하다",
+  "meaning_en": "To take back something you said.",
+  "examples": [
+   {
+    "en": "The politician <b>retracted</b> his <b>statement</b>.",
+    "ko": "그 정치인은 발언을 철회했다."
+   }
+  ],
+  "note": "retract는 철회하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "issue a warning",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경고를 발령하다",
+  "meaning_en": "To give an official warning.",
+  "examples": [
+   {
+    "en": "Authorities <b>issued a</b> heat <b>warning</b>.",
+    "ko": "당국이 폭염 경보를 발령했다."
+   }
+  ],
+  "note": "issue는 발령하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heed a warning",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경고에 귀 기울이다",
+  "meaning_en": "To pay attention to a warning.",
+  "examples": [
+   {
+    "en": "Nobody <b>heeded the warning</b>.",
+    "ko": "아무도 그 경고에 귀 기울이지 않았다."
+   }
+  ],
+  "note": "heed는 주의하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ignore a warning",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "경고를 무시하다",
+  "meaning_en": "To not pay attention to a warning.",
+  "examples": [
+   {
+    "en": "He <b>ignored</b> the doctor's <b>warning</b>.",
+    "ko": "그는 의사의 경고를 무시했다."
+   }
+  ],
+  "note": "ignore는 무시하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "issue a recall",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "리콜을 실시하다",
+  "meaning_en": "To ask buyers to return a faulty product.",
+  "examples": [
+   {
+    "en": "The carmaker <b>issued a recall</b> for 10,000 cars.",
+    "ko": "자동차 회사가 1만 대에 대해 리콜을 실시했다."
+   }
+  ],
+  "note": "recall은 회수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "recall a product",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "제품을 회수하다",
+  "meaning_en": "To ask buyers to return an item.",
+  "examples": [
+   {
+    "en": "They <b>recalled the product</b> over safety fears.",
+    "ko": "안전 우려로 제품을 회수했다."
+   }
+  ],
+  "note": "recall은 기억해 내다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "launch an inquiry",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "조사에 착수하다",
+  "meaning_en": "To start an official investigation.",
+  "examples": [
+   {
+    "en": "The government <b>launched an inquiry</b> into the accident.",
+    "ko": "정부가 사고 조사에 착수했다."
+   }
+  ],
+  "note": "inquiry는 조사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conduct an audit",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "감사를 실시하다",
+  "meaning_en": "To officially check accounts.",
+  "examples": [
+   {
+    "en": "An outside firm will <b>conduct an audit</b>.",
+    "ko": "외부 업체가 회계 감사를 실시할 것이다."
+   }
+  ],
+  "note": "audit은 회계 감사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "submit a proposal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제안서를 제출하다",
+  "meaning_en": "To hand in a formal plan.",
+  "examples": [
+   {
+    "en": "<b>Submit</b> your <b>proposal</b> by the end of the month.",
+    "ko": "월말까지 제안서를 제출하세요."
+   }
+  ],
+  "note": "proposal은 제안이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reject a proposal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제안을 거부하다",
+  "meaning_en": "To say no to a formal plan.",
+  "examples": [
+   {
+    "en": "The committee <b>rejected the proposal</b>.",
+    "ko": "위원회는 그 제안을 거부했다."
+   }
+  ],
+  "note": "reject는 거절하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "table a motion",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "안건을 상정하다",
+  "meaning_en": "To formally present a proposal for discussion.",
+  "examples": [
+   {
+    "en": "She <b>tabled a motion</b> to cut fees.",
+    "ko": "그녀는 수수료 인하 안건을 상정했다."
+   }
+  ],
+  "note": "미국에선 table이 보류하다라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "second a motion",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "동의에 재청하다",
+  "meaning_en": "To formally support a proposal in a meeting.",
+  "examples": [
+   {
+    "en": "I'd like to <b>second the motion</b>.",
+    "ko": "그 안건에 재청합니다."
+   }
+  ],
+  "note": "회의 진행 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cast a vote",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "표를 던지다",
+  "meaning_en": "To vote.",
+  "examples": [
+   {
+    "en": "Millions <b>cast</b> their <b>votes</b> yesterday.",
+    "ko": "어제 수백만 명이 투표했다."
+   }
+  ],
+  "note": "cast는 던지다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cast doubt",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "의문을 제기하다",
+  "meaning_en": "To make people less sure about something.",
+  "examples": [
+   {
+    "en": "New evidence <b>casts doubt</b> on his story.",
+    "ko": "새 증거가 그의 진술에 의문을 던진다."
+   }
+  ],
+  "note": "cast doubt on ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cast a shadow",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "그늘을 드리우다",
+  "meaning_en": "To make something seem less happy.",
+  "examples": [
+   {
+    "en": "The scandal <b>cast a shadow</b> over the event.",
+    "ko": "그 스캔들이 행사에 그늘을 드리웠다."
+   }
+  ],
+  "note": "shadow는 그림자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "raise doubts",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "의구심을 불러일으키다",
+  "meaning_en": "To make people doubt something.",
+  "examples": [
+   {
+    "en": "The delay <b>raised doubts</b> about the project.",
+    "ko": "지연으로 프로젝트에 대한 의구심이 커졌다."
+   }
+  ],
+  "note": "doubt는 의심이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dispel doubts",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "의혹을 해소하다",
+  "meaning_en": "To make doubts disappear.",
+  "examples": [
+   {
+    "en": "The report <b>dispelled</b> any <b>doubts</b>.",
+    "ko": "그 보고서가 모든 의혹을 해소했다."
+   }
+  ],
+  "note": "dispel은 떨쳐 버리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dispel a myth",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "통념을 깨다",
+  "meaning_en": "To show that a common belief is false.",
+  "examples": [
+   {
+    "en": "This study <b>dispels the myth</b> that carbs are bad.",
+    "ko": "이 연구는 탄수화물이 나쁘다는 통념을 깬다."
+   }
+  ],
+  "note": "myth는 근거 없는 믿음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "debunk a myth",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "잘못된 믿음을 폭로하다",
+  "meaning_en": "To show that a belief is untrue.",
+  "examples": [
+   {
+    "en": "Scientists <b>debunked the myth</b>.",
+    "ko": "과학자들이 그 잘못된 믿음을 바로잡았다."
+   }
+  ],
+  "note": "debunk는 틀렸음을 밝히다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "draw inferences",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "추론하다",
+  "meaning_en": "To reach conclusions from evidence.",
+  "examples": [
+   {
+    "en": "We can <b>draw inferences</b> from the data.",
+    "ko": "데이터로부터 추론할 수 있다."
+   }
+  ],
+  "note": "inference는 추론이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weigh options",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "선택지를 저울질하다",
+  "meaning_en": "To think carefully about choices.",
+  "examples": [
+   {
+    "en": "Take time to <b>weigh</b> your <b>options</b>.",
+    "ko": "시간을 두고 선택지를 따져 봐."
+   }
+  ],
+  "note": "weigh는 무게를 달다, 따져 보다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weigh the pros and cons",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "장단점을 따지다",
+  "meaning_en": "To consider the good and bad points.",
+  "examples": [
+   {
+    "en": "Let's <b>weigh the pros and cons</b> first.",
+    "ko": "먼저 장단점을 따져 보자."
+   }
+  ],
+  "note": "pros and cons는 장단점이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "explore options",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "여러 방안을 모색하다",
+  "meaning_en": "To look at possible choices.",
+  "examples": [
+   {
+    "en": "We're <b>exploring options</b> for expansion.",
+    "ko": "확장 방안을 모색하고 있다."
+   }
+  ],
+  "note": "explore는 탐색하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exhaust options",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "모든 방법을 다 써 보다",
+  "meaning_en": "To try every possible choice.",
+  "examples": [
+   {
+    "en": "We've <b>exhausted</b> all our <b>options</b>.",
+    "ko": "우리는 모든 방법을 다 써 봤다."
+   }
+  ],
+  "note": "exhaust는 다 써 버리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "keep options open",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "선택의 여지를 남겨 두다",
+  "meaning_en": "To avoid deciding too early.",
+  "examples": [
+   {
+    "en": "I'm <b>keeping my options open</b>.",
+    "ko": "선택의 여지를 남겨 두고 있어."
+   }
+  ],
+  "note": "주어에 맞춰 my/his로 바꿔요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rule out a possibility",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "가능성을 배제하다",
+  "meaning_en": "To decide something cannot happen.",
+  "examples": [
+   {
+    "en": "Police haven't <b>ruled out the possibility</b> of murder.",
+    "ko": "경찰은 살인 가능성을 배제하지 않았다."
+   }
+  ],
+  "note": "rule out은 배제하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "open up possibilities",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가능성을 열다",
+  "meaning_en": "To create new chances.",
+  "examples": [
+   {
+    "en": "The internet <b>opened up</b> new <b>possibilities</b>.",
+    "ko": "인터넷이 새로운 가능성을 열었다."
+   }
+  ],
+  "note": "open up은 열어 주다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "create opportunities",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기회를 창출하다",
+  "meaning_en": "To make chances available.",
+  "examples": [
+   {
+    "en": "The project will <b>create opportunities</b> for young people.",
+    "ko": "그 사업은 청년들에게 기회를 만들어 줄 것이다."
+   }
+  ],
+  "note": "opportunity는 기회예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pursue a career",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "경력을 쌓아 가다",
+  "meaning_en": "To work toward success in a job.",
+  "examples": [
+   {
+    "en": "She moved to Seoul to <b>pursue a career</b> in music.",
+    "ko": "그녀는 음악 경력을 쌓으려고 서울로 이사했다."
+   }
+  ],
+  "note": "pursue는 추구하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pursue a goal",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "목표를 추구하다",
+  "meaning_en": "To try to achieve a goal.",
+  "examples": [
+   {
+    "en": "Keep <b>pursuing</b> your <b>goals</b>.",
+    "ko": "목표를 계속 추구해."
+   }
+  ],
+  "note": "chase a goal도 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pursue a dream",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "꿈을 좇다",
+  "meaning_en": "To try hard to make a dream come true.",
+  "examples": [
+   {
+    "en": "He quit his job to <b>pursue his dream</b>.",
+    "ko": "그는 꿈을 좇으려고 일을 그만뒀다."
+   }
+  ],
+  "note": "follow your dream도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abandon a plan",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "계획을 포기하다",
+  "meaning_en": "To give up a plan.",
+  "examples": [
+   {
+    "en": "They <b>abandoned the plan</b> due to costs.",
+    "ko": "비용 때문에 그들은 계획을 포기했다."
+   }
+  ],
+  "note": "abandon은 버리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scrap a plan",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "계획을 폐기하다",
+  "meaning_en": "To cancel a plan completely.",
+  "examples": [
+   {
+    "en": "The city <b>scrapped the plan</b> for a new stadium.",
+    "ko": "시는 새 경기장 계획을 폐기했다."
+   }
+  ],
+  "note": "scrap은 폐기하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shelve a plan",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계획을 보류하다",
+  "meaning_en": "To delay a plan indefinitely.",
+  "examples": [
+   {
+    "en": "The project was <b>shelved</b> for now.",
+    "ko": "그 프로젝트는 일단 보류됐다."
+   }
+  ],
+  "note": "shelf에 올려 두는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "unveil a plan",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "계획을 공개하다",
+  "meaning_en": "To announce a plan publicly.",
+  "examples": [
+   {
+    "en": "The CEO <b>unveiled a</b> new <b>plan</b>.",
+    "ko": "CEO가 새 계획을 공개했다."
+   }
+  ],
+  "note": "unveil은 베일을 벗기다예요."
+ }
+]

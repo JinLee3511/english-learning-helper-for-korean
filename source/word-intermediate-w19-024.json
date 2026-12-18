@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "pack a suitcase",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여행 가방을 싸다",
+  "meaning_en": "To put things in a suitcase for a trip.",
+  "examples": [
+   {
+    "en": "I still need to <b>pack</b> my <b>suitcase</b>.",
+    "ko": "아직 여행 가방을 싸야 해."
+   }
+  ],
+  "note": "pack은 짐을 싸다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unpack a suitcase",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여행 가방을 풀다",
+  "meaning_en": "To take things out of a suitcase.",
+  "examples": [
+   {
+    "en": "I was too tired to <b>unpack</b> my <b>suitcase</b>.",
+    "ko": "너무 피곤해서 가방을 못 풀었어."
+   }
+  ],
+  "note": "un-은 반대 동작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take a day trip",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "당일치기 여행을 가다",
+  "meaning_en": "To visit a place and return the same day.",
+  "examples": [
+   {
+    "en": "We <b>took a day trip</b> to the beach.",
+    "ko": "우리는 해변으로 당일치기 여행을 갔다."
+   }
+  ],
+  "note": "day trip은 당일 여행이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buy souvenirs",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "기념품을 사다",
+  "meaning_en": "To buy things to remember a trip.",
+  "examples": [
+   {
+    "en": "I <b>bought souvenirs</b> for my friends.",
+    "ko": "친구들 줄 기념품을 샀다."
+   }
+  ],
+  "note": "souvenir는 기념품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancel a reservation",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "예약을 취소하다",
+  "meaning_en": "To say you will not use a booking.",
+  "examples": [
+   {
+    "en": "I need to <b>cancel</b> my <b>reservation</b>.",
+    "ko": "예약을 취소해야 해요."
+   }
+  ],
+  "note": "cancellation fee는 취소 수수료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "load the dishwasher",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "식기세척기에 그릇을 넣다",
+  "meaning_en": "To put dirty dishes into a dishwasher.",
+  "examples": [
+   {
+    "en": "Can you <b>load the dishwasher</b>?",
+    "ko": "식기세척기에 그릇 좀 넣어 줄래?"
+   }
+  ],
+  "note": "unload는 꺼내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change a light bulb",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전구를 갈다",
+  "meaning_en": "To replace a light bulb.",
+  "examples": [
+   {
+    "en": "I need a ladder to <b>change the light bulb</b>.",
+    "ko": "전구 갈려면 사다리가 필요해."
+   }
+  ],
+  "note": "bulb는 구근이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gain experience",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "경험을 쌓다",
+  "meaning_en": "To learn by doing something.",
+  "examples": [
+   {
+    "en": "Internships help you <b>gain experience</b>.",
+    "ko": "인턴십은 경험을 쌓는 데 도움이 된다."
+   }
+  ],
+  "note": "gain은 얻다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill a prescription",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "처방전대로 약을 짓다",
+  "meaning_en": "To prepare medicine a doctor ordered.",
+  "examples": [
+   {
+    "en": "The pharmacy <b>filled</b> my <b>prescription</b>.",
+    "ko": "약국에서 처방약을 지어 줬다."
+   }
+  ],
+  "note": "미국식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hand in a resignation",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사표를 내다",
+  "meaning_en": "To officially tell your employer you are quitting.",
+  "examples": [
+   {
+    "en": "He <b>handed in</b> his <b>resignation</b> today.",
+    "ko": "그는 오늘 사표를 냈다."
+   }
+  ],
+  "note": "resignation letter는 사직서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reschedule a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의 일정을 바꾸다",
+  "meaning_en": "To move a meeting to another time.",
+  "examples": [
+   {
+    "en": "Can we <b>reschedule the meeting</b>?",
+    "ko": "회의 일정 좀 바꿀 수 있을까요?"
+   }
+  ],
+  "note": "re-는 다시라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make fun of",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "놀리다",
+  "meaning_en": "To laugh at someone unkindly.",
+  "examples": [
+   {
+    "en": "Don't <b>make fun of</b> him.",
+    "ko": "그 애 놀리지 마."
+   }
+  ],
+  "note": "tease와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give way",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "양보하다, 무너지다",
+  "meaning_en": "To let others go first, or to collapse.",
+  "examples": [
+   {
+    "en": "The bridge <b>gave way</b> under the weight.",
+    "ko": "다리가 무게를 못 이기고 무너졌다."
+   }
+  ],
+  "note": "영국 도로 표지판의 양보 표시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay respects",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "조의를 표하다",
+  "meaning_en": "To visit or honor someone who died.",
+  "examples": [
+   {
+    "en": "We went to <b>pay</b> our <b>respects</b>.",
+    "ko": "우리는 조의를 표하러 갔다."
+   }
+  ],
+  "note": "pay one's respects 형태로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose patience",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "인내심을 잃다",
+  "meaning_en": "To become annoyed after waiting.",
+  "examples": [
+   {
+    "en": "The teacher finally <b>lost patience</b>.",
+    "ko": "선생님이 결국 참을성을 잃었다."
+   }
+  ],
+  "note": "patience는 인내심이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "show respect",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "존중을 표하다",
+  "meaning_en": "To act politely toward someone.",
+  "examples": [
+   {
+    "en": "You should <b>show respect</b> to your elders.",
+    "ko": "어른들께 존중을 보여야 해."
+   }
+  ],
+  "note": "respect는 존중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "achieve a goal",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "목표를 이루다",
+  "meaning_en": "To succeed in doing what you planned.",
+  "examples": [
+   {
+    "en": "She <b>achieved</b> her <b>goal</b> of running a marathon.",
+    "ko": "그녀는 마라톤 완주라는 목표를 이뤘다."
+   }
+  ],
+  "note": "achieve는 성취하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "throw a party",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "파티를 열다",
+  "meaning_en": "To organize a party.",
+  "examples": [
+   {
+    "en": "Let's <b>throw a party</b> for her birthday.",
+    "ko": "그녀 생일에 파티 열자."
+   }
+  ],
+  "note": "throw는 던지다 말고 열다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "host a party",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "파티를 주최하다",
+  "meaning_en": "To hold a party at your place.",
+  "examples": [
+   {
+    "en": "We're <b>hosting a party</b> on Saturday.",
+    "ko": "우리 토요일에 파티 열어."
+   }
+  ],
+  "note": "host는 주인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "celebrate a birthday",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "생일을 축하하다",
+  "meaning_en": "To do something special on a birthday.",
+  "examples": [
+   {
+    "en": "How did you <b>celebrate</b> your <b>birthday</b>?",
+    "ko": "생일은 어떻게 보냈어?"
+   }
+  ],
+  "note": "celebrate는 기념하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blow out candles",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "촛불을 끄다",
+  "meaning_en": "To blow on candles to put them out.",
+  "examples": [
+   {
+    "en": "Make a wish and <b>blow out the candles</b>!",
+    "ko": "소원 빌고 촛불 꺼!"
+   }
+  ],
+  "note": "생일 케이크 앞에서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "open a present",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "선물을 열어 보다",
+  "meaning_en": "To unwrap a gift.",
+  "examples": [
+   {
+    "en": "Can I <b>open</b> my <b>present</b> now?",
+    "ko": "지금 선물 열어 봐도 돼?"
+   }
+  ],
+  "note": "present는 선물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrap a gift",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "선물을 포장하다",
+  "meaning_en": "To cover a present with paper.",
+  "examples": [
+   {
+    "en": "Can you <b>wrap</b> this <b>gift</b>?",
+    "ko": "이 선물 포장해 줄 수 있어요?"
+   }
+  ],
+  "note": "gift wrap은 포장지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "send a card",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "카드를 보내다",
+  "meaning_en": "To mail a greeting card.",
+  "examples": [
+   {
+    "en": "I <b>sent</b> her <b>a</b> thank-you <b>card</b>.",
+    "ko": "그녀에게 감사 카드를 보냈다."
+   }
+  ],
+  "note": "card는 연하장, 축하 카드예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "borrow money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈을 빌리다",
+  "meaning_en": "To take money you will give back.",
+  "examples": [
+   {
+    "en": "Can I <b>borrow</b> some <b>money</b>?",
+    "ko": "돈 좀 빌릴 수 있어?"
+   }
+  ],
+  "note": "borrow는 빌려 오다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lend money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈을 빌려주다",
+  "meaning_en": "To give money that will be returned.",
+  "examples": [
+   {
+    "en": "I don't like to <b>lend money</b> to friends.",
+    "ko": "친구한테 돈 빌려주는 건 싫어."
+   }
+  ],
+  "note": "lend는 빌려주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "owe money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈을 빚지다",
+  "meaning_en": "To need to pay someone back.",
+  "examples": [
+   {
+    "en": "I still <b>owe</b> him <b>money</b>.",
+    "ko": "아직 그에게 돈을 빚지고 있어."
+   }
+  ],
+  "note": "owe는 빚지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch someone's attention",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "누군가의 눈길을 끌다",
+  "meaning_en": "To make someone notice you.",
+  "examples": [
+   {
+    "en": "The bright sign <b>caught my attention</b>.",
+    "ko": "밝은 간판이 내 눈길을 끌었다."
+   }
+  ],
+  "note": "grab attention도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share an opinion",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "의견을 나누다",
+  "meaning_en": "To tell others what you think.",
+  "examples": [
+   {
+    "en": "Feel free to <b>share</b> your <b>opinion</b>.",
+    "ko": "편하게 의견 말해 주세요."
+   }
+  ],
+  "note": "opinion은 의견이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speak your mind",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "속마음을 말하다",
+  "meaning_en": "To say what you really think.",
+  "examples": [
+   {
+    "en": "Don't be afraid to <b>speak your mind</b>.",
+    "ko": "생각을 솔직하게 말하는 걸 두려워하지 마."
+   }
+  ],
+  "note": "직설적인 사람에게 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "come to mind",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "떠오르다",
+  "meaning_en": "To suddenly be thought of.",
+  "examples": [
+   {
+    "en": "Nothing <b>comes to mind</b> right now.",
+    "ko": "지금은 아무것도 안 떠올라."
+   }
+  ],
+  "note": "spring to mind도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "come to an agreement",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "합의에 이르다",
+  "meaning_en": "To finally agree.",
+  "examples": [
+   {
+    "en": "We <b>came to an agreement</b> after hours.",
+    "ko": "몇 시간 만에 합의에 이르렀다."
+   }
+  ],
+  "note": "reach an agreement와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "answer a question",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "질문에 답하다",
+  "meaning_en": "To reply to a question.",
+  "examples": [
+   {
+    "en": "Can you <b>answer</b> my <b>question</b>?",
+    "ko": "내 질문에 답해 줄래?"
+   }
+  ],
+  "note": "answer to는 쓰지 않아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ask a favor",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "부탁하다",
+  "meaning_en": "To ask someone to help you.",
+  "examples": [
+   {
+    "en": "Can I <b>ask</b> you <b>a favor</b>?",
+    "ko": "부탁 하나 해도 돼?"
+   }
+  ],
+  "note": "ask a favor of someone도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accept an apology",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "사과를 받아들이다",
+  "meaning_en": "To forgive someone who said sorry.",
+  "examples": [
+   {
+    "en": "I <b>accept</b> your <b>apology</b>.",
+    "ko": "사과 받아 줄게."
+   }
+  ],
+  "note": "apology는 사과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offer help",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "도움을 제안하다",
+  "meaning_en": "To say you will help.",
+  "examples": [
+   {
+    "en": "He <b>offered help</b> without being asked.",
+    "ko": "그는 부탁도 안 했는데 도와주겠다고 했다."
+   }
+  ],
+  "note": "offer to help처럼도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ask for help",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "도움을 청하다",
+  "meaning_en": "To request help.",
+  "examples": [
+   {
+    "en": "Don't be afraid to <b>ask for help</b>.",
+    "ko": "도움 청하는 걸 두려워하지 마."
+   }
+  ],
+  "note": "ask for ~를 요청하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "need help",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "도움이 필요하다",
+  "meaning_en": "To require assistance.",
+  "examples": [
+   {
+    "en": "Do you <b>need help</b> with that?",
+    "ko": "그거 도와줄까?"
+   }
+  ],
+  "note": "Need a hand?도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seek advice",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조언을 구하다",
+  "meaning_en": "To ask for advice.",
+  "examples": [
+   {
+    "en": "You should <b>seek advice</b> from a lawyer.",
+    "ko": "변호사에게 조언을 구해 봐."
+   }
+  ],
+  "note": "seek은 격식 있는 찾다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ignore advice",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조언을 무시하다",
+  "meaning_en": "To not follow advice.",
+  "examples": [
+   {
+    "en": "He <b>ignored</b> my <b>advice</b> and regretted it.",
+    "ko": "그는 내 조언을 무시하고 후회했다."
+   }
+  ],
+  "note": "ignore는 무시하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a suggestion",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제안하다",
+  "meaning_en": "To offer an idea.",
+  "examples": [
+   {
+    "en": "Can I <b>make a suggestion</b>?",
+    "ko": "제안 하나 해도 될까요?"
+   }
+  ],
+  "note": "do a suggestion은 틀려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a phone call",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전화를 걸다",
+  "meaning_en": "To call someone.",
+  "examples": [
+   {
+    "en": "I need to <b>make a phone call</b>.",
+    "ko": "전화 한 통 해야 해."
+   }
+  ],
+  "note": "make a call로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give a presentation",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "발표하다",
+  "meaning_en": "To present information to a group.",
+  "examples": [
+   {
+    "en": "I have to <b>give a presentation</b> tomorrow.",
+    "ko": "내일 발표해야 해."
+   }
+  ],
+  "note": "make a presentation도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give permission",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "허락하다",
+  "meaning_en": "To allow someone to do something.",
+  "examples": [
+   {
+    "en": "My parents <b>gave</b> me <b>permission</b> to go.",
+    "ko": "부모님이 가도 된다고 허락하셨다."
+   }
+  ],
+  "note": "permission은 허락이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay a compliment",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "칭찬하다",
+  "meaning_en": "To say something nice about someone.",
+  "examples": [
+   {
+    "en": "He <b>paid</b> me <b>a compliment</b> on my dress.",
+    "ko": "그가 내 옷을 칭찬했다."
+   }
+  ],
+  "note": "compliment와 complement를 혼동하지 마세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gain confidence",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자신감을 얻다",
+  "meaning_en": "To become more sure of yourself.",
+  "examples": [
+   {
+    "en": "She <b>gained confidence</b> after the speech.",
+    "ko": "그녀는 연설 이후 자신감을 얻었다."
+   }
+  ],
+  "note": "confidence는 자신감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "draw a conclusion",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "결론을 내리다",
+  "meaning_en": "To decide something based on facts.",
+  "examples": [
+   {
+    "en": "It's too early to <b>draw a conclusion</b>.",
+    "ko": "결론 내리기엔 아직 일러."
+   }
+  ],
+  "note": "jump to conclusions는 성급한 결론이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take responsibility",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "책임을 지다",
+  "meaning_en": "To accept that something is your duty or fault.",
+  "examples": [
+   {
+    "en": "He <b>took responsibility</b> for the mistake.",
+    "ko": "그는 실수에 책임을 졌다."
+   }
+  ],
+  "note": "take responsibility for ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set a record",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기록을 세우다",
+  "meaning_en": "To achieve the best result ever.",
+  "examples": [
+   {
+    "en": "She <b>set a</b> new world <b>record</b>.",
+    "ko": "그녀는 세계 신기록을 세웠다."
+   }
+  ],
+  "note": "break a record는 기록을 깨다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mild winter",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "따뜻한 겨울",
+  "meaning_en": "A winter that is not very cold.",
+  "examples": [
+   {
+    "en": "We had a <b>mild winter</b> this year.",
+    "ko": "올해는 겨울이 따뜻했다."
+   }
+  ],
+  "note": "mild는 온화한이에요."
+ }
+]

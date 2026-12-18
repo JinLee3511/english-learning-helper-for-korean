@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "change a booking",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "예약을 변경하다",
+  "meaning_en": "To move a reservation to a different time.",
+  "examples": [
+   {
+    "en": "Can I <b>change</b> my <b>booking</b> to Friday?",
+    "ko": "예약을 금요일로 바꿀 수 있나요?"
+   }
+  ],
+  "note": "booking은 영국식, reservation은 미국식에 가까워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check the menu",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "메뉴를 보다",
+  "meaning_en": "To look at what food is available.",
+  "examples": [
+   {
+    "en": "Let me <b>check the menu</b> first.",
+    "ko": "먼저 메뉴 좀 볼게."
+   }
+  ],
+  "note": "look at the menu도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay in cash",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "현금으로 내다",
+  "meaning_en": "To pay with bills and coins.",
+  "examples": [
+   {
+    "en": "Can I <b>pay in cash</b>?",
+    "ko": "현금으로 내도 돼요?"
+   }
+  ],
+  "note": "by card와 전치사가 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ask for the check",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "계산서를 달라고 하다",
+  "meaning_en": "To request the bill at a restaurant.",
+  "examples": [
+   {
+    "en": "Let's <b>ask for the check</b>.",
+    "ko": "계산서 달라고 하자."
+   }
+  ],
+  "note": "영국은 bill이라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "send back food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "음식을 돌려보내다",
+  "meaning_en": "To return a dish to the kitchen.",
+  "examples": [
+   {
+    "en": "He <b>sent back</b> the <b>food</b> because it was cold.",
+    "ko": "그는 음식이 식어서 돌려보냈다."
+   }
+  ],
+  "note": "send it back처럼도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skip breakfast",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "아침을 거르다",
+  "meaning_en": "To not eat breakfast.",
+  "examples": [
+   {
+    "en": "I often <b>skip breakfast</b>.",
+    "ko": "나는 아침을 자주 거른다."
+   }
+  ],
+  "note": "skip은 건너뛰다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heat up leftovers",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "남은 음식을 데우다",
+  "meaning_en": "To warm food from an earlier meal.",
+  "examples": [
+   {
+    "en": "I'll <b>heat up</b> some <b>leftovers</b>.",
+    "ko": "남은 음식 좀 데울게."
+   }
+  ],
+  "note": "leftovers는 항상 복수형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hang up clothes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "옷을 걸다",
+  "meaning_en": "To put clothes on hangers.",
+  "examples": [
+   {
+    "en": "<b>Hang up</b> your <b>clothes</b>, please.",
+    "ko": "옷 좀 걸어 줘."
+   }
+  ],
+  "note": "hang up은 전화를 끊다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear the cache",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "캐시를 지우다",
+  "meaning_en": "To delete stored temporary web data.",
+  "examples": [
+   {
+    "en": "Try <b>clearing the cache</b>.",
+    "ko": "캐시를 지워 봐."
+   }
+  ],
+  "note": "cache는 cash와 발음이 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "attach a file",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "파일을 첨부하다",
+  "meaning_en": "To add a file to an email.",
+  "examples": [
+   {
+    "en": "Don't forget to <b>attach the file</b>.",
+    "ko": "파일 첨부하는 거 잊지 마."
+   }
+  ],
+  "note": "attachment는 첨부 파일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forward an email",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "이메일을 전달하다",
+  "meaning_en": "To send a received email to someone else.",
+  "examples": [
+   {
+    "en": "Can you <b>forward</b> me that <b>email</b>?",
+    "ko": "그 이메일 나한테 전달해 줄래?"
+   }
+  ],
+  "note": "forward는 앞으로 보내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mute a call",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "통화 음소거를 하다",
+  "meaning_en": "To turn off your microphone on a call.",
+  "examples": [
+   {
+    "en": "Please <b>mute</b> yourself during the <b>call</b>.",
+    "ko": "통화 중에는 음소거해 주세요."
+   }
+  ],
+  "note": "You're on mute는 음소거 상태라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "join a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의에 참석하다",
+  "meaning_en": "To take part in a meeting.",
+  "examples": [
+   {
+    "en": "I'll <b>join the meeting</b> in five minutes.",
+    "ko": "5분 뒤에 회의 들어갈게."
+   }
+  ],
+  "note": "온라인 회의 접속에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "schedule a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 잡다",
+  "meaning_en": "To set a time for a meeting.",
+  "examples": [
+   {
+    "en": "Let's <b>schedule a meeting</b> for next week.",
+    "ko": "다음 주로 회의 잡자."
+   }
+  ],
+  "note": "set up a meeting도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take minutes",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의록을 작성하다",
+  "meaning_en": "To write notes of what is said in a meeting.",
+  "examples": [
+   {
+    "en": "Who's <b>taking minutes</b> today?",
+    "ko": "오늘 회의록 누가 써?"
+   }
+  ],
+  "note": "minutes는 회의록이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a deadline",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "마감을 놓치다",
+  "meaning_en": "To not finish something on time.",
+  "examples": [
+   {
+    "en": "We can't <b>miss</b> this <b>deadline</b>.",
+    "ko": "이번 마감은 놓치면 안 돼."
+   }
+  ],
+  "note": "meet a deadline은 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extend a deadline",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "마감을 연장하다",
+  "meaning_en": "To give more time.",
+  "examples": [
+   {
+    "en": "Can we <b>extend the deadline</b>?",
+    "ko": "마감 연장할 수 있을까요?"
+   }
+  ],
+  "note": "extension은 연장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "request time off",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "휴가를 신청하다",
+  "meaning_en": "To ask for days off work.",
+  "examples": [
+   {
+    "en": "I <b>requested time off</b> for July.",
+    "ko": "7월에 휴가를 신청했다."
+   }
+  ],
+  "note": "time off는 쉬는 시간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work overtime",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "야근하다, 초과 근무하다",
+  "meaning_en": "To work extra hours.",
+  "examples": [
+   {
+    "en": "I had to <b>work overtime</b> all week.",
+    "ko": "일주일 내내 야근해야 했어."
+   }
+  ],
+  "note": "overtime pay는 초과 수당이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work remotely",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "원격 근무하다",
+  "meaning_en": "To work away from the office.",
+  "examples": [
+   {
+    "en": "I <b>work remotely</b> on Fridays.",
+    "ko": "나는 금요일마다 원격 근무해."
+   }
+  ],
+  "note": "work from home과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ask for a raise",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "월급 인상을 요청하다",
+  "meaning_en": "To request higher pay.",
+  "examples": [
+   {
+    "en": "I'm going to <b>ask for a raise</b>.",
+    "ko": "월급 올려 달라고 할 거야."
+   }
+  ],
+  "note": "영국은 pay rise라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get promoted",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "승진하다",
+  "meaning_en": "To move to a higher position at work.",
+  "examples": [
+   {
+    "en": "She <b>got promoted</b> to manager.",
+    "ko": "그녀는 매니저로 승진했다."
+   }
+  ],
+  "note": "promotion은 승진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "update a resume",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "이력서를 업데이트하다",
+  "meaning_en": "To add new information to your CV.",
+  "examples": [
+   {
+    "en": "I need to <b>update</b> my <b>resume</b>.",
+    "ko": "이력서 업데이트해야 해."
+   }
+  ],
+  "note": "영국은 CV라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "land a job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일자리를 구하다",
+  "meaning_en": "To succeed in getting a job.",
+  "examples": [
+   {
+    "en": "He <b>landed a job</b> at a bank.",
+    "ko": "그는 은행에 취직했다."
+   }
+  ],
+  "note": "land는 착륙하다, 따내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose a job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직장을 잃다",
+  "meaning_en": "To stop having a job.",
+  "examples": [
+   {
+    "en": "Many people <b>lost</b> their <b>jobs</b> last year.",
+    "ko": "작년에 많은 사람이 일자리를 잃었다."
+   }
+  ],
+  "note": "be laid off는 해고되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "switch careers",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직업을 바꾸다",
+  "meaning_en": "To change to a different profession.",
+  "examples": [
+   {
+    "en": "She <b>switched careers</b> at 40.",
+    "ko": "그녀는 마흔에 직업을 바꿨다."
+   }
+  ],
+  "note": "career change는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "learn a skill",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "기술을 배우다",
+  "meaning_en": "To start being able to do something new.",
+  "examples": [
+   {
+    "en": "It's never too late to <b>learn a</b> new <b>skill</b>.",
+    "ko": "새 기술을 배우기에 늦은 때는 없다."
+   }
+  ],
+  "note": "skill은 기술, 능력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "improve a skill",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "실력을 키우다",
+  "meaning_en": "To get better at something.",
+  "examples": [
+   {
+    "en": "How can I <b>improve</b> my writing <b>skills</b>?",
+    "ko": "글쓰기 실력을 어떻게 키울 수 있을까?"
+   }
+  ],
+  "note": "improve는 향상시키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "practice a skill",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "기술을 연습하다",
+  "meaning_en": "To do something repeatedly to get better.",
+  "examples": [
+   {
+    "en": "You need to <b>practice</b> the <b>skill</b> daily.",
+    "ko": "그 기술은 매일 연습해야 해."
+   }
+  ],
+  "note": "영국은 동사를 practise로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sign up for a class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "수업에 등록하다",
+  "meaning_en": "To register for a course.",
+  "examples": [
+   {
+    "en": "I <b>signed up for a</b> yoga <b>class</b>.",
+    "ko": "요가 수업에 등록했어."
+   }
+  ],
+  "note": "sign up은 가입하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pass an exam",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "시험에 합격하다",
+  "meaning_en": "To succeed in a test.",
+  "examples": [
+   {
+    "en": "She <b>passed the exam</b> easily.",
+    "ko": "그녀는 쉽게 시험에 합격했다."
+   }
+  ],
+  "note": "pass는 통과하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fail an exam",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "시험에 떨어지다",
+  "meaning_en": "To not pass a test.",
+  "examples": [
+   {
+    "en": "I <b>failed the exam</b> by two points.",
+    "ko": "2점 차로 시험에 떨어졌다."
+   }
+  ],
+  "note": "flunk는 구어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cram for a test",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "벼락치기하다",
+  "meaning_en": "To study a lot right before a test.",
+  "examples": [
+   {
+    "en": "I stayed up all night <b>cramming for the test</b>.",
+    "ko": "시험 벼락치기하느라 밤을 새웠다."
+   }
+  ],
+  "note": "cram은 쑤셔 넣다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hand in homework",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "숙제를 제출하다",
+  "meaning_en": "To give homework to the teacher.",
+  "examples": [
+   {
+    "en": "Please <b>hand in</b> your <b>homework</b> by Friday.",
+    "ko": "금요일까지 숙제 내세요."
+   }
+  ],
+  "note": "turn in도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a shot",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "주사를 맞다",
+  "meaning_en": "To receive an injection.",
+  "examples": [
+   {
+    "en": "I <b>got a</b> flu <b>shot</b> yesterday.",
+    "ko": "어제 독감 주사를 맞았다."
+   }
+  ],
+  "note": "영국은 jab이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sprain an ankle",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "발목을 삐다",
+  "meaning_en": "To twist and hurt your ankle.",
+  "examples": [
+   {
+    "en": "I <b>sprained</b> my <b>ankle</b> playing soccer.",
+    "ko": "축구하다가 발목을 삐었다."
+   }
+  ],
+  "note": "sprain은 삐다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stay hydrated",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "수분을 충분히 섭취하다",
+  "meaning_en": "To drink enough water.",
+  "examples": [
+   {
+    "en": "<b>Stay hydrated</b> when it's hot.",
+    "ko": "더울 때는 물을 충분히 마셔."
+   }
+  ],
+  "note": "hydrate는 수분을 공급하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stretch my legs",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "다리 좀 펴다, 잠깐 걷다",
+  "meaning_en": "To walk around after sitting a long time.",
+  "examples": [
+   {
+    "en": "I'm going out to <b>stretch my legs</b>.",
+    "ko": "다리 좀 펴러 나갈게."
+   }
+  ],
+  "note": "오래 앉아 있다가 쓰는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go for a jog",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "조깅하러 가다",
+  "meaning_en": "To go running slowly for exercise.",
+  "examples": [
+   {
+    "en": "Let's <b>go for a jog</b> in the morning.",
+    "ko": "아침에 조깅하러 가자."
+   }
+  ],
+  "note": "go for a run도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lift weights",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "웨이트 운동을 하다",
+  "meaning_en": "To exercise with heavy weights.",
+  "examples": [
+   {
+    "en": "He <b>lifts weights</b> three times a week.",
+    "ko": "그는 일주일에 세 번 웨이트를 한다."
+   }
+  ],
+  "note": "weightlifting은 역도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a bus",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "버스를 놓치다",
+  "meaning_en": "To be too late for a bus.",
+  "examples": [
+   {
+    "en": "I <b>missed the bus</b> by a minute.",
+    "ko": "1분 차이로 버스를 놓쳤다."
+   }
+  ],
+  "note": "catch the bus는 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "call a cab",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "택시를 부르다",
+  "meaning_en": "To phone for a taxi.",
+  "examples": [
+   {
+    "en": "Let me <b>call a cab</b> for you.",
+    "ko": "택시 불러 줄게."
+   }
+  ],
+  "note": "cab은 taxi의 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get stuck in traffic",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차가 막혀 꼼짝 못 하다",
+  "meaning_en": "To be unable to move because of traffic.",
+  "examples": [
+   {
+    "en": "Sorry, I <b>got stuck in traffic</b>.",
+    "ko": "미안, 차가 막혀서 꼼짝 못 했어."
+   }
+  ],
+  "note": "stuck은 갇힌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take a shortcut",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지름길로 가다",
+  "meaning_en": "To go a quicker way.",
+  "examples": [
+   {
+    "en": "Let's <b>take a shortcut</b> through the park.",
+    "ko": "공원으로 질러가자."
+   }
+  ],
+  "note": "shortcut은 단축키라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose my way",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "길을 잃다",
+  "meaning_en": "To become lost.",
+  "examples": [
+   {
+    "en": "I <b>lost my way</b> in the old town.",
+    "ko": "구시가지에서 길을 잃었다."
+   }
+  ],
+  "note": "get lost와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check in luggage",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "짐을 부치다",
+  "meaning_en": "To give your bags to the airline.",
+  "examples": [
+   {
+    "en": "I need to <b>check in</b> my <b>luggage</b>.",
+    "ko": "짐을 부쳐야 해."
+   }
+  ],
+  "note": "checked baggage는 위탁 수하물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a flight",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비행기를 놓치다",
+  "meaning_en": "To arrive too late to board.",
+  "examples": [
+   {
+    "en": "We almost <b>missed our flight</b>.",
+    "ko": "우리는 비행기를 놓칠 뻔했다."
+   }
+  ],
+  "note": "miss는 놓치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get jet lag",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "시차 적응이 안 되다",
+  "meaning_en": "To feel tired after flying across time zones.",
+  "examples": [
+   {
+    "en": "I always <b>get jet lag</b> after long flights.",
+    "ko": "장거리 비행 후엔 항상 시차로 고생해."
+   }
+  ],
+  "note": "jet-lagged는 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "book a hotel",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "호텔을 예약하다",
+  "meaning_en": "To reserve a hotel room.",
+  "examples": [
+   {
+    "en": "Did you <b>book a hotel</b> yet?",
+    "ko": "호텔 예약했어?"
+   }
+  ],
+  "note": "book은 예약하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check out of a hotel",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "호텔에서 체크아웃하다",
+  "meaning_en": "To leave a hotel and pay.",
+  "examples": [
+   {
+    "en": "We <b>checked out of the hotel</b> at noon.",
+    "ko": "우리는 정오에 호텔에서 체크아웃했다."
+   }
+  ],
+  "note": "check-out time은 퇴실 시간이에요."
+ }
+]

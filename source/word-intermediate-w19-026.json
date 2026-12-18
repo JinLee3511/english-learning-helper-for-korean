@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "from time to time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "때때로",
+  "meaning_en": "Sometimes, not regularly.",
+  "examples": [
+   {
+    "en": "We still meet <b>from time to time</b>.",
+    "ko": "우리는 아직도 때때로 만난다."
+   }
+  ],
+  "note": "now and then과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at the moment",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지금은",
+  "meaning_en": "Right now.",
+  "examples": [
+   {
+    "en": "He's busy <b>at the moment</b>.",
+    "ko": "그는 지금 바빠요."
+   }
+  ],
+  "note": "currently와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "for the time being",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "당분간",
+  "meaning_en": "For now, until something changes.",
+  "examples": [
+   {
+    "en": "I'll stay here <b>for the time being</b>.",
+    "ko": "당분간 여기 있을게."
+   }
+  ],
+  "note": "임시라는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in the meantime",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "그동안에",
+  "meaning_en": "While waiting for something.",
+  "examples": [
+   {
+    "en": "Dinner is almost ready. <b>In the meantime</b>, sit down.",
+    "ko": "저녁 거의 다 됐어. 그동안 앉아 있어."
+   }
+  ],
+  "note": "meanwhile과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "by mistake",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "실수로",
+  "meaning_en": "Accidentally.",
+  "examples": [
+   {
+    "en": "I took your umbrella <b>by mistake</b>.",
+    "ko": "실수로 네 우산을 가져갔어."
+   }
+  ],
+  "note": "by accident와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in the end",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "결국",
+  "meaning_en": "Finally, after everything.",
+  "examples": [
+   {
+    "en": "<b>In the end</b>, we stayed home.",
+    "ko": "결국 우리는 집에 있었다."
+   }
+  ],
+  "note": "at the end of는 ~의 끝에예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at last",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "마침내",
+  "meaning_en": "Finally, after a long wait.",
+  "examples": [
+   {
+    "en": "<b>At last</b>, the rain stopped.",
+    "ko": "마침내 비가 그쳤다."
+   }
+  ],
+  "note": "기다림 끝의 안도감이 담겨요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on average",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "평균적으로",
+  "meaning_en": "Usually, as a typical amount.",
+  "examples": [
+   {
+    "en": "I sleep seven hours <b>on average</b>.",
+    "ko": "나는 평균 일곱 시간 잔다."
+   }
+  ],
+  "note": "average는 평균이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in general",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "대체로",
+  "meaning_en": "Usually, in most cases.",
+  "examples": [
+   {
+    "en": "<b>In general</b>, people liked the movie.",
+    "ko": "대체로 사람들은 그 영화를 좋아했다."
+   }
+  ],
+  "note": "generally와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "for example",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "예를 들어",
+  "meaning_en": "As an example.",
+  "examples": [
+   {
+    "en": "I love fruit, <b>for example</b>, mangoes.",
+    "ko": "과일 좋아해, 예를 들면 망고."
+   }
+  ],
+  "note": "for instance도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as usual",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "평소처럼",
+  "meaning_en": "In the normal way.",
+  "examples": [
+   {
+    "en": "He was late <b>as usual</b>.",
+    "ko": "그는 평소처럼 늦었다."
+   }
+  ],
+  "note": "비꼬는 느낌으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on foot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "걸어서",
+  "meaning_en": "By walking.",
+  "examples": [
+   {
+    "en": "We went there <b>on foot</b>.",
+    "ko": "우리는 거기 걸어서 갔다."
+   }
+  ],
+  "note": "by foot은 틀린 표현으로 보는 사람이 많아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on board",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "탑승한, 동참한",
+  "meaning_en": "On a vehicle, or agreeing with a plan.",
+  "examples": [
+   {
+    "en": "Is everyone <b>on board</b> with this plan?",
+    "ko": "다들 이 계획에 동의하죠?"
+   }
+  ],
+  "note": "비행기에서 Welcome on board도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in person",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "직접",
+  "meaning_en": "Physically present.",
+  "examples": [
+   {
+    "en": "I'd rather talk <b>in person</b>.",
+    "ko": "직접 만나서 얘기하고 싶어."
+   }
+  ],
+  "note": "online과 대비돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "over the phone",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전화로",
+  "meaning_en": "By telephone.",
+  "examples": [
+   {
+    "en": "We discussed it <b>over the phone</b>.",
+    "ko": "우리는 그걸 전화로 이야기했다."
+   }
+  ],
+  "note": "on the phone은 통화 중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on the way",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가는 중에",
+  "meaning_en": "While traveling somewhere.",
+  "examples": [
+   {
+    "en": "I'll buy coffee <b>on the way</b>.",
+    "ko": "가는 길에 커피 살게."
+   }
+  ],
+  "note": "in the way는 방해가 되는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in a hurry",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "서두르는",
+  "meaning_en": "Needing to move quickly.",
+  "examples": [
+   {
+    "en": "Sorry, I'm <b>in a hurry</b>.",
+    "ko": "미안, 나 급해."
+   }
+  ],
+  "note": "hurry up은 서둘러예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in a rush",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "급하게",
+  "meaning_en": "Doing something too fast.",
+  "examples": [
+   {
+    "en": "Don't make decisions <b>in a rush</b>.",
+    "ko": "급하게 결정하지 마."
+   }
+  ],
+  "note": "in a hurry와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on duty",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "근무 중인",
+  "meaning_en": "Working at your job now.",
+  "examples": [
+   {
+    "en": "The nurse <b>on duty</b> will help you.",
+    "ko": "당직 간호사가 도와줄 거예요."
+   }
+  ],
+  "note": "on call은 대기 중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "off duty",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "비번인",
+  "meaning_en": "Not working right now.",
+  "examples": [
+   {
+    "en": "The officer was <b>off duty</b>.",
+    "ko": "그 경찰관은 비번이었다."
+   }
+  ],
+  "note": "on duty의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on leave",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "휴가 중인",
+  "meaning_en": "Away from work with permission.",
+  "examples": [
+   {
+    "en": "She's <b>on</b> maternity <b>leave</b>.",
+    "ko": "그녀는 출산 휴가 중이다."
+   }
+  ],
+  "note": "sick leave는 병가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on a diet",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "다이어트 중인",
+  "meaning_en": "Eating less to lose weight.",
+  "examples": [
+   {
+    "en": "No cake for me, I'm <b>on a diet</b>.",
+    "ko": "케이크는 됐어, 다이어트 중이야."
+   }
+  ],
+  "note": "go on a diet는 다이어트를 시작하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in shape",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "몸매가 좋은, 건강한",
+  "meaning_en": "Physically fit.",
+  "examples": [
+   {
+    "en": "He keeps <b>in shape</b> by swimming.",
+    "ko": "그는 수영으로 몸을 관리한다."
+   }
+  ],
+  "note": "out of shape는 몸이 안 좋은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in charge",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "책임지고 있는",
+  "meaning_en": "Responsible for something.",
+  "examples": [
+   {
+    "en": "Who's <b>in charge</b> here?",
+    "ko": "여기 책임자가 누구예요?"
+   }
+  ],
+  "note": "in charge of ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "under control",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "통제되고 있는",
+  "meaning_en": "Being managed successfully.",
+  "examples": [
+   {
+    "en": "Don't worry, everything's <b>under control</b>.",
+    "ko": "걱정 마, 다 잘 관리되고 있어."
+   }
+  ],
+  "note": "control은 통제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of control",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "통제 불능인",
+  "meaning_en": "Impossible to manage.",
+  "examples": [
+   {
+    "en": "The fire was <b>out of control</b>.",
+    "ko": "불길이 통제 불능이었다."
+   }
+  ],
+  "note": "under control의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in danger",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "위험에 처한",
+  "meaning_en": "Likely to be harmed.",
+  "examples": [
+   {
+    "en": "The animals are <b>in danger</b>.",
+    "ko": "그 동물들은 위험에 처해 있다."
+   }
+  ],
+  "note": "endangered는 멸종 위기의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at risk",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "위험에 노출된",
+  "meaning_en": "Likely to suffer harm.",
+  "examples": [
+   {
+    "en": "Smokers are <b>at risk</b> of heart disease.",
+    "ko": "흡연자는 심장병 위험이 있다."
+   }
+  ],
+  "note": "at risk of ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on fire",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "불타는, 잘나가는",
+  "meaning_en": "Burning, or doing very well.",
+  "examples": [
+   {
+    "en": "The house is <b>on fire</b>!",
+    "ko": "집에 불났어!"
+   }
+  ],
+  "note": "You're on fire!는 너 오늘 잘나간다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in love",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "사랑에 빠진",
+  "meaning_en": "Feeling romantic love.",
+  "examples": [
+   {
+    "en": "They're very much <b>in love</b>.",
+    "ko": "그들은 깊이 사랑하고 있다."
+   }
+  ],
+  "note": "fall in love는 사랑에 빠지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in tears",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "눈물을 흘리는",
+  "meaning_en": "Crying.",
+  "examples": [
+   {
+    "en": "She left the room <b>in tears</b>.",
+    "ko": "그녀는 울면서 방을 나갔다."
+   }
+  ],
+  "note": "burst into tears는 울음을 터뜨리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of breath",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "숨이 찬",
+  "meaning_en": "Breathing hard after exercise.",
+  "examples": [
+   {
+    "en": "I was <b>out of breath</b> after the stairs.",
+    "ko": "계단 오르고 나니 숨이 찼다."
+   }
+  ],
+  "note": "breath는 명사, breathe는 동사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of reach",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손이 닿지 않는",
+  "meaning_en": "Too far to touch or get.",
+  "examples": [
+   {
+    "en": "Keep medicine <b>out of reach</b> of children.",
+    "ko": "약은 아이들 손이 닿지 않는 곳에 두세요."
+   }
+  ],
+  "note": "약 상자에 쓰여 있는 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "within reach",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손이 닿는 곳에",
+  "meaning_en": "Close enough to touch or achieve.",
+  "examples": [
+   {
+    "en": "Victory is <b>within reach</b>.",
+    "ko": "승리가 눈앞에 있다."
+   }
+  ],
+  "note": "out of reach의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "up to date",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최신의",
+  "meaning_en": "Modern or having the newest information.",
+  "examples": [
+   {
+    "en": "Keep your software <b>up to date</b>.",
+    "ko": "소프트웨어를 최신으로 유지해."
+   }
+  ],
+  "note": "명사 앞에서는 up-to-date로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of date",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "구식의, 기한이 지난",
+  "meaning_en": "Old-fashioned or expired.",
+  "examples": [
+   {
+    "en": "This map is <b>out of date</b>.",
+    "ko": "이 지도는 오래됐다."
+   }
+  ],
+  "note": "outdated와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on schedule",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일정대로",
+  "meaning_en": "At the planned time.",
+  "examples": [
+   {
+    "en": "The project is <b>on schedule</b>.",
+    "ko": "프로젝트가 일정대로 진행 중이다."
+   }
+  ],
+  "note": "behind schedule은 지연이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on budget",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "예산 범위 내인",
+  "meaning_en": "Within the planned cost.",
+  "examples": [
+   {
+    "en": "We finished on time and <b>on budget</b>.",
+    "ko": "우리는 기한과 예산을 맞춰 끝냈다."
+   }
+  ],
+  "note": "over budget은 예산 초과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in stock",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "재고가 있는",
+  "meaning_en": "Available in a store.",
+  "examples": [
+   {
+    "en": "Is this size <b>in stock</b>?",
+    "ko": "이 사이즈 재고 있어요?"
+   }
+  ],
+  "note": "out of stock은 품절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in public",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "공개적으로, 사람들 앞에서",
+  "meaning_en": "Where other people can see.",
+  "examples": [
+   {
+    "en": "He never talks about it <b>in public</b>.",
+    "ko": "그는 그 이야기를 사람들 앞에서 절대 안 한다."
+   }
+  ],
+  "note": "in private의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in private",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사적으로, 단둘이",
+  "meaning_en": "Without other people present.",
+  "examples": [
+   {
+    "en": "Can we talk <b>in private</b>?",
+    "ko": "따로 얘기할 수 있을까?"
+   }
+  ],
+  "note": "privately와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in secret",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "몰래",
+  "meaning_en": "Without others knowing.",
+  "examples": [
+   {
+    "en": "They met <b>in secret</b>.",
+    "ko": "그들은 몰래 만났다."
+   }
+  ],
+  "note": "secretly와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "by far",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "단연코",
+  "meaning_en": "By a great amount.",
+  "examples": [
+   {
+    "en": "This is <b>by far</b> the best pizza.",
+    "ko": "이게 단연코 최고의 피자야."
+   }
+  ],
+  "note": "최상급을 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "for free",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "공짜로",
+  "meaning_en": "Without paying.",
+  "examples": [
+   {
+    "en": "I got this ticket <b>for free</b>.",
+    "ko": "이 표 공짜로 받았어."
+   }
+  ],
+  "note": "free만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "for good",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "영원히",
+  "meaning_en": "Permanently.",
+  "examples": [
+   {
+    "en": "She's leaving Seoul <b>for good</b>.",
+    "ko": "그녀는 서울을 영영 떠난다."
+   }
+  ],
+  "note": "good이 좋다는 뜻이 아니에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "for now",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일단은",
+  "meaning_en": "At the present time.",
+  "examples": [
+   {
+    "en": "That's all <b>for now</b>.",
+    "ko": "일단은 여기까지예요."
+   }
+  ],
+  "note": "for the time being과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "for a while",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "한동안",
+  "meaning_en": "For some time.",
+  "examples": [
+   {
+    "en": "I haven't seen him <b>for a while</b>.",
+    "ko": "한동안 그를 못 봤어."
+   }
+  ],
+  "note": "a while은 잠시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at a loss",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "어찌할 바를 모르는",
+  "meaning_en": "Not knowing what to do or say.",
+  "examples": [
+   {
+    "en": "I was <b>at a loss</b> for words.",
+    "ko": "할 말을 잃었다."
+   }
+  ],
+  "note": "at a loss for words로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at peace",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "평온한",
+  "meaning_en": "Calm and untroubled.",
+  "examples": [
+   {
+    "en": "She finally felt <b>at peace</b>.",
+    "ko": "그녀는 마침내 평온함을 느꼈다."
+   }
+  ],
+  "note": "돌아가신 분께도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at war",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "전쟁 중인",
+  "meaning_en": "Fighting a war.",
+  "examples": [
+   {
+    "en": "The two countries were <b>at war</b>.",
+    "ko": "두 나라는 전쟁 중이었다."
+   }
+  ],
+  "note": "비유적으로 갈등 중에도 써요."
+ }
+]

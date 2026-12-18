@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "nuclear deterrent",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "핵 억지력",
+  "meaning_en": "Nuclear weapons kept to discourage attack.",
+  "examples": [
+   {
+    "en": "The country maintains a <b>nuclear deterrent</b>.",
+    "ko": "그 나라는 핵 억지력을 유지하고 있다."
+   }
+  ],
+  "note": "deter는 단념시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ceasefire agreement",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "휴전 협정",
+  "meaning_en": "An agreement to stop fighting.",
+  "examples": [
+   {
+    "en": "Both sides signed a <b>ceasefire agreement</b>.",
+    "ko": "양측이 휴전 협정에 서명했다."
+   }
+  ],
+  "note": "ceasefire는 휴전이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peace treaty",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "평화 조약",
+  "meaning_en": "A formal agreement to end a war.",
+  "examples": [
+   {
+    "en": "The war ended with a <b>peace treaty</b>.",
+    "ko": "그 전쟁은 평화 조약으로 끝났다."
+   }
+  ],
+  "note": "treaty는 조약이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "war zone",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "교전 지역",
+  "meaning_en": "An area where fighting is happening.",
+  "examples": [
+   {
+    "en": "Journalists risked their lives in the <b>war zone</b>.",
+    "ko": "기자들은 교전 지역에서 목숨을 걸었다."
+   }
+  ],
+  "note": "zone은 지역이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "front line",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "최전선",
+  "meaning_en": "The place where fighting or work is most intense.",
+  "examples": [
+   {
+    "en": "Nurses were on the <b>front line</b> during the pandemic.",
+    "ko": "팬데믹 동안 간호사들이 최전선에 있었다."
+   }
+  ],
+  "note": "비유적으로도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "civilian casualties",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "민간인 사상자",
+  "meaning_en": "Non-military people killed or hurt in war.",
+  "examples": [
+   {
+    "en": "The attack caused <b>civilian casualties</b>.",
+    "ko": "그 공격으로 민간인 사상자가 발생했다."
+   }
+  ],
+  "note": "casualty는 사상자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prisoner of war",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "전쟁 포로",
+  "meaning_en": "A soldier captured by the enemy.",
+  "examples": [
+   {
+    "en": "He was held as a <b>prisoner of war</b>.",
+    "ko": "그는 전쟁 포로로 억류됐다."
+   }
+  ],
+  "note": "POW로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "war veteran",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "참전 용사",
+  "meaning_en": "Someone who fought in a war.",
+  "examples": [
+   {
+    "en": "The <b>war veteran</b> shared his memories.",
+    "ko": "참전 용사가 자신의 기억을 들려줬다."
+   }
+  ],
+  "note": "veteran은 베테랑, 퇴역 군인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "military parade",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "열병식, 군사 퍼레이드",
+  "meaning_en": "A formal march by soldiers.",
+  "examples": [
+   {
+    "en": "The <b>military parade</b> was broadcast live.",
+    "ko": "열병식이 생중계됐다."
+   }
+  ],
+  "note": "parade는 행진이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diplomatic relations",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "외교 관계",
+  "meaning_en": "Official relations between countries.",
+  "examples": [
+   {
+    "en": "The two countries restored <b>diplomatic relations</b>.",
+    "ko": "두 나라는 외교 관계를 복원했다."
+   }
+  ],
+  "note": "diplomatic은 외교의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "territorial dispute",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "영토 분쟁",
+  "meaning_en": "A disagreement over who owns land.",
+  "examples": [
+   {
+    "en": "The islands are the subject of a <b>territorial dispute</b>.",
+    "ko": "그 섬들은 영토 분쟁의 대상이다."
+   }
+  ],
+  "note": "territory는 영토예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sovereign state",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "주권 국가",
+  "meaning_en": "An independent country with its own government.",
+  "examples": [
+   {
+    "en": "It's recognized as a <b>sovereign state</b>.",
+    "ko": "그곳은 주권 국가로 인정받는다."
+   }
+  ],
+  "note": "sovereign은 주권을 가진이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "failed state",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "실패 국가",
+  "meaning_en": "A country whose government has lost control.",
+  "examples": [
+   {
+    "en": "Experts warn it could become a <b>failed state</b>.",
+    "ko": "전문가들은 그곳이 실패 국가가 될 수 있다고 경고한다."
+   }
+  ],
+  "note": "정부 기능이 무너진 나라예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rogue state",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "불량 국가",
+  "meaning_en": "A country seen as breaking international rules.",
+  "examples": [
+   {
+    "en": "The UN condemned the <b>rogue state</b>.",
+    "ko": "유엔이 그 불량 국가를 규탄했다."
+   }
+  ],
+  "note": "rogue는 악당이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "world power",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "세계 강국",
+  "meaning_en": "A country with global influence.",
+  "examples": [
+   {
+    "en": "China has become a <b>world power</b>.",
+    "ko": "중국은 세계 강국이 됐다."
+   }
+  ],
+  "note": "superpower는 초강대국이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "balance of power",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "세력 균형",
+  "meaning_en": "A situation where no side is much stronger.",
+  "examples": [
+   {
+    "en": "The election shifted the <b>balance of power</b>.",
+    "ko": "선거로 세력 균형이 바뀌었다."
+   }
+  ],
+  "note": "국제 정치 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "power vacuum",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "권력 공백",
+  "meaning_en": "A situation where no one is in control.",
+  "examples": [
+   {
+    "en": "His death left a <b>power vacuum</b>.",
+    "ko": "그의 죽음은 권력 공백을 남겼다."
+   }
+  ],
+  "note": "vacuum은 진공이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "military regime",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군사 정권",
+  "meaning_en": "A government run by the military.",
+  "examples": [
+   {
+    "en": "The country was ruled by a <b>military regime</b>.",
+    "ko": "그 나라는 군사 정권의 통치를 받았다."
+   }
+  ],
+  "note": "regime은 정권이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coup attempt",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "쿠데타 시도",
+  "meaning_en": "A failed or planned attempt to seize power.",
+  "examples": [
+   {
+    "en": "The <b>coup attempt</b> failed within hours.",
+    "ko": "쿠데타 시도는 몇 시간 만에 실패했다."
+   }
+  ],
+  "note": "coup는 '쿠'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "civil unrest",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "사회 불안, 시민 소요",
+  "meaning_en": "Public protests and disorder.",
+  "examples": [
+   {
+    "en": "The price rises led to <b>civil unrest</b>.",
+    "ko": "물가 상승이 사회 불안으로 이어졌다."
+   }
+  ],
+  "note": "unrest는 불안이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mass protest",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "대규모 시위",
+  "meaning_en": "A protest with a very large number of people.",
+  "examples": [
+   {
+    "en": "<b>Mass protests</b> filled the streets.",
+    "ko": "대규모 시위대가 거리를 메웠다."
+   }
+  ],
+  "note": "mass는 대량의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "protest march",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "항의 행진",
+  "meaning_en": "A walk through the streets to protest.",
+  "examples": [
+   {
+    "en": "Thousands joined the <b>protest march</b>.",
+    "ko": "수천 명이 항의 행진에 참여했다."
+   }
+  ],
+  "note": "march는 행진이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sit-in",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "연좌 농성",
+  "meaning_en": "A protest where people sit and refuse to leave.",
+  "examples": [
+   {
+    "en": "Students staged a <b>sit-in</b> at the office.",
+    "ko": "학생들이 사무실에서 연좌 농성을 벌였다."
+   }
+  ],
+  "note": "stage는 벌이다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tear gas",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "최루탄, 최루 가스",
+  "meaning_en": "Gas that makes your eyes sting, used on crowds.",
+  "examples": [
+   {
+    "en": "Police fired <b>tear gas</b> at the protesters.",
+    "ko": "경찰이 시위대에 최루탄을 쐈다."
+   }
+  ],
+  "note": "tear는 '티어'(눈물)로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "riot police",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "진압 경찰",
+  "meaning_en": "Police trained to control violent crowds.",
+  "examples": [
+   {
+    "en": "<b>Riot police</b> blocked the road.",
+    "ko": "진압 경찰이 도로를 막았다."
+   }
+  ],
+  "note": "riot은 폭동이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crowd control",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군중 통제",
+  "meaning_en": "Managing large groups of people safely.",
+  "examples": [
+   {
+    "en": "<b>Crowd control</b> failed at the festival.",
+    "ko": "축제에서 군중 통제에 실패했다."
+   }
+  ],
+  "note": "crowd는 군중이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "freedom of assembly",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "집회의 자유",
+  "meaning_en": "The right to gather publicly.",
+  "examples": [
+   {
+    "en": "The constitution protects <b>freedom of assembly</b>.",
+    "ko": "헌법은 집회의 자유를 보장한다."
+   }
+  ],
+  "note": "assembly는 집회예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "right to protest",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "시위할 권리",
+  "meaning_en": "The legal right to demonstrate publicly.",
+  "examples": [
+   {
+    "en": "Citizens have the <b>right to protest</b>.",
+    "ko": "시민에게는 시위할 권리가 있다."
+   }
+  ],
+  "note": "protest는 시위예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "political prisoner",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "정치범",
+  "meaning_en": "Someone jailed for political beliefs.",
+  "examples": [
+   {
+    "en": "The group campaigns to free <b>political prisoners</b>.",
+    "ko": "그 단체는 정치범 석방 운동을 한다."
+   }
+  ],
+  "note": "prisoner는 죄수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exile",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "망명, 추방",
+  "meaning_en": "Being forced to live away from your country.",
+  "examples": [
+   {
+    "en": "The writer lived in <b>exile</b> for twenty years.",
+    "ko": "그 작가는 20년간 망명 생활을 했다."
+   }
+  ],
+  "note": "in exile은 망명 중인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "delicately balanced",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "아슬아슬하게 균형 잡힌",
+  "meaning_en": "In a balance that could easily be upset.",
+  "examples": [
+   {
+    "en": "The negotiations are <b>delicately balanced</b>.",
+    "ko": "협상이 아슬아슬하게 균형을 이루고 있다."
+   }
+  ],
+  "note": "delicate는 섬세한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "finely balanced",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "팽팽하게 맞선",
+  "meaning_en": "Very evenly matched.",
+  "examples": [
+   {
+    "en": "The game was <b>finely balanced</b> until the end.",
+    "ko": "경기는 끝까지 팽팽했다."
+   }
+  ],
+  "note": "finely는 미세하게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "randomly selected",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "무작위로 선정된",
+  "meaning_en": "Chosen by chance.",
+  "examples": [
+   {
+    "en": "Participants were <b>randomly selected</b>.",
+    "ko": "참가자들은 무작위로 선정됐다."
+   }
+  ],
+  "note": "random은 무작위의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carefully selected",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "엄선된",
+  "meaning_en": "Chosen with great care.",
+  "examples": [
+   {
+    "en": "We use <b>carefully selected</b> ingredients.",
+    "ko": "저희는 엄선된 재료를 사용합니다."
+   }
+  ],
+  "note": "select는 고르다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "specially designed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "특수 설계된",
+  "meaning_en": "Made for a particular purpose.",
+  "examples": [
+   {
+    "en": "The shoes are <b>specially designed</b> for runners.",
+    "ko": "그 신발은 달리기 선수용으로 특수 설계됐다."
+   }
+  ],
+  "note": "specially는 특별히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "art critic",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미술 평론가",
+  "meaning_en": "Someone who reviews art professionally.",
+  "examples": [
+   {
+    "en": "The <b>art critic</b> praised her new work.",
+    "ko": "미술 평론가가 그녀의 신작을 칭찬했다."
+   }
+  ],
+  "note": "critic은 평론가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "art dealer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "미술상",
+  "meaning_en": "Someone who buys and sells art.",
+  "examples": [
+   {
+    "en": "An <b>art dealer</b> bought the painting.",
+    "ko": "한 미술상이 그 그림을 샀다."
+   }
+  ],
+  "note": "dealer는 중개상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "opera singer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "오페라 가수",
+  "meaning_en": "A singer who performs in operas.",
+  "examples": [
+   {
+    "en": "She trained to be an <b>opera singer</b>.",
+    "ko": "그녀는 오페라 가수가 되려고 훈련했다."
+   }
+  ],
+  "note": "soprano는 소프라노예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "string quartet",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "현악 4중주단",
+  "meaning_en": "A group of four string players.",
+  "examples": [
+   {
+    "en": "A <b>string quartet</b> played at the wedding.",
+    "ko": "결혼식에서 현악 4중주단이 연주했다."
+   }
+  ],
+  "note": "quartet은 4중주예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "short film",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "단편 영화",
+  "meaning_en": "A film much shorter than a feature.",
+  "examples": [
+   {
+    "en": "Her <b>short film</b> won a festival prize.",
+    "ko": "그녀의 단편 영화가 영화제에서 상을 받았다."
+   }
+  ],
+  "note": "feature film은 장편 영화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "silent film",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "무성 영화",
+  "meaning_en": "A movie with no spoken dialogue.",
+  "examples": [
+   {
+    "en": "Charlie Chaplin starred in <b>silent films</b>.",
+    "ko": "찰리 채플린은 무성 영화에 출연했다."
+   }
+  ],
+  "note": "silent는 소리 없는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "foreign film",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "외국 영화",
+  "meaning_en": "A film made in another country.",
+  "examples": [
+   {
+    "en": "It won best <b>foreign film</b>.",
+    "ko": "그 영화는 최우수 외국 영화상을 받았다."
+   }
+  ],
+  "note": "international feature라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "art house film",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "예술 영화",
+  "meaning_en": "A serious, artistic film for a small audience.",
+  "examples": [
+   {
+    "en": "The cinema shows <b>art house films</b>.",
+    "ko": "그 극장은 예술 영화를 상영한다."
+   }
+  ],
+  "note": "art film이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "literary prize",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "문학상",
+  "meaning_en": "An award for writing.",
+  "examples": [
+   {
+    "en": "She won a major <b>literary prize</b>.",
+    "ko": "그녀는 주요 문학상을 받았다."
+   }
+  ],
+  "note": "prize는 상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "book launch",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "출간 기념회",
+  "meaning_en": "An event celebrating a new book.",
+  "examples": [
+   {
+    "en": "Come to my <b>book launch</b> on Friday.",
+    "ko": "금요일에 내 출간 기념회에 와."
+   }
+  ],
+  "note": "launch는 출시예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "story arc",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "이야기 흐름, 서사 구조",
+  "meaning_en": "The development of a story from beginning to end.",
+  "examples": [
+   {
+    "en": "The character has a satisfying <b>story arc</b>.",
+    "ko": "그 인물은 만족스러운 서사 구조를 가지고 있다."
+   }
+  ],
+  "note": "arc는 호(弧)예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tragic hero",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "비극적 영웅",
+  "meaning_en": "A hero who falls because of a flaw.",
+  "examples": [
+   {
+    "en": "Hamlet is a classic <b>tragic hero</b>.",
+    "ko": "햄릿은 전형적인 비극적 영웅이다."
+   }
+  ],
+  "note": "tragic은 비극적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "comic relief",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "긴장 완화용 웃음, 감초 역할",
+  "meaning_en": "Humor that lightens a serious story.",
+  "examples": [
+   {
+    "en": "The sidekick provides <b>comic relief</b>.",
+    "ko": "조수 캐릭터가 감초 역할을 한다."
+   }
+  ],
+  "note": "relief는 안도예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "artistic license",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "예술적 허용",
+  "meaning_en": "Freedom to change facts for artistic effect.",
+  "examples": [
+   {
+    "en": "The film takes some <b>artistic license</b> with history.",
+    "ko": "그 영화는 역사를 다소 각색했다."
+   }
+  ],
+  "note": "poetic license와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "creative writing",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "창작",
+  "meaning_en": "Writing stories, poems and other original work.",
+  "examples": [
+   {
+    "en": "She teaches <b>creative writing</b>.",
+    "ko": "그녀는 창작을 가르친다."
+   }
+  ],
+  "note": "creative는 창의적인이에요."
+ }
+]

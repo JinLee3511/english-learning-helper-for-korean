@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "space exploration",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "우주 탐사",
+  "meaning_en": "Discovering and studying outer space.",
+  "examples": [
+   {
+    "en": "Private companies now lead <b>space exploration</b>.",
+    "ko": "이제 민간 기업이 우주 탐사를 주도한다."
+   }
+  ],
+  "note": "exploration은 탐사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "space shuttle",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "우주 왕복선",
+  "meaning_en": "A spacecraft that can be used again.",
+  "examples": [
+   {
+    "en": "The <b>space shuttle</b> returned safely.",
+    "ko": "우주 왕복선이 무사히 귀환했다."
+   }
+  ],
+  "note": "shuttle은 왕복 교통편이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "launch pad",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "발사대, 출발점",
+  "meaning_en": "A platform for launching rockets; a starting point.",
+  "examples": [
+   {
+    "en": "The internship was a <b>launch pad</b> for her career.",
+    "ko": "그 인턴십은 그녀 경력의 발판이 됐다."
+   }
+  ],
+  "note": "비유로도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gravitational pull",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "중력의 끌림",
+  "meaning_en": "The force that pulls objects toward each other.",
+  "examples": [
+   {
+    "en": "The moon's <b>gravitational pull</b> causes tides.",
+    "ko": "달의 인력이 조수를 일으킨다."
+   }
+  ],
+  "note": "gravity는 중력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "light year",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "광년",
+  "meaning_en": "The distance light travels in a year.",
+  "examples": [
+   {
+    "en": "The star is ten <b>light years</b> away.",
+    "ko": "그 별은 10광년 떨어져 있다."
+   }
+  ],
+  "note": "거리 단위예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "speed of light",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "빛의 속도",
+  "meaning_en": "How fast light travels.",
+  "examples": [
+   {
+    "en": "Nothing travels faster than the <b>speed of light</b>.",
+    "ko": "빛보다 빠른 것은 없다."
+   }
+  ],
+  "note": "광속이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "big bang theory",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "빅뱅 이론",
+  "meaning_en": "The theory that the universe began with an explosion.",
+  "examples": [
+   {
+    "en": "The <b>big bang theory</b> explains the universe's origin.",
+    "ko": "빅뱅 이론은 우주의 기원을 설명한다."
+   }
+  ],
+  "note": "theory는 이론이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "theory of relativity",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "상대성 이론",
+  "meaning_en": "Einstein's theory about space and time.",
+  "examples": [
+   {
+    "en": "Einstein developed the <b>theory of relativity</b>.",
+    "ko": "아인슈타인은 상대성 이론을 발전시켰다."
+   }
+  ],
+  "note": "relativity는 상대성이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "laws of physics",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "물리 법칙",
+  "meaning_en": "The basic rules of how the universe works.",
+  "examples": [
+   {
+    "en": "That stunt defies the <b>laws of physics</b>.",
+    "ko": "그 묘기는 물리 법칙을 거스른다."
+   }
+  ],
+  "note": "defy는 거스르다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "law of gravity",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "중력의 법칙",
+  "meaning_en": "The rule that objects attract each other.",
+  "examples": [
+   {
+    "en": "Newton described the <b>law of gravity</b>.",
+    "ko": "뉴턴은 중력의 법칙을 설명했다."
+   }
+  ],
+  "note": "universal gravitation이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chemical reaction",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "화학 반응",
+  "meaning_en": "A process in which substances change into others.",
+  "examples": [
+   {
+    "en": "Rust is the result of a <b>chemical reaction</b>.",
+    "ko": "녹은 화학 반응의 결과다."
+   }
+  ],
+  "note": "chemistry는 화학이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "atomic structure",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "원자 구조",
+  "meaning_en": "How an atom is built.",
+  "examples": [
+   {
+    "en": "We studied <b>atomic structure</b> in chemistry.",
+    "ko": "화학 시간에 원자 구조를 배웠다."
+   }
+  ],
+  "note": "atom은 원자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "theory of evolution",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "진화론",
+  "meaning_en": "The theory that species change over time.",
+  "examples": [
+   {
+    "en": "Darwin proposed the <b>theory of evolution</b>.",
+    "ko": "다윈이 진화론을 제시했다."
+   }
+  ],
+  "note": "evolution은 진화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cell division",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "세포 분열",
+  "meaning_en": "One cell splitting into two.",
+  "examples": [
+   {
+    "en": "Growth happens through <b>cell division</b>.",
+    "ko": "성장은 세포 분열을 통해 일어난다."
+   }
+  ],
+  "note": "division은 분열이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "immune cells",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "면역 세포",
+  "meaning_en": "Cells that protect the body from disease.",
+  "examples": [
+   {
+    "en": "<b>Immune cells</b> attack the virus.",
+    "ko": "면역 세포가 바이러스를 공격한다."
+   }
+  ],
+  "note": "immune system은 면역 체계예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "white blood cells",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "백혈구",
+  "meaning_en": "Blood cells that fight infection.",
+  "examples": [
+   {
+    "en": "<b>White blood cells</b> defend the body.",
+    "ko": "백혈구는 몸을 방어한다."
+   }
+  ],
+  "note": "WBC로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "red blood cells",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "적혈구",
+  "meaning_en": "Blood cells that carry oxygen.",
+  "examples": [
+   {
+    "en": "<b>Red blood cells</b> carry oxygen to the body.",
+    "ko": "적혈구는 몸에 산소를 운반한다."
+   }
+  ],
+  "note": "RBC로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nervous system",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "신경계",
+  "meaning_en": "The network of nerves in the body.",
+  "examples": [
+   {
+    "en": "Stress affects the <b>nervous system</b>.",
+    "ko": "스트레스는 신경계에 영향을 준다."
+   }
+  ],
+  "note": "nerve는 신경이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "digestive system",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "소화계",
+  "meaning_en": "The organs that break down food.",
+  "examples": [
+   {
+    "en": "Fiber is good for your <b>digestive system</b>.",
+    "ko": "섬유질은 소화기에 좋다."
+   }
+  ],
+  "note": "digest는 소화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "circulatory system",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "순환계",
+  "meaning_en": "The heart and blood vessels.",
+  "examples": [
+   {
+    "en": "The <b>circulatory system</b> moves blood around the body.",
+    "ko": "순환계는 몸 전체에 혈액을 순환시킨다."
+   }
+  ],
+  "note": "circulate는 순환하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "central nervous system",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "중추 신경계",
+  "meaning_en": "The brain and spinal cord.",
+  "examples": [
+   {
+    "en": "The drug acts on the <b>central nervous system</b>.",
+    "ko": "그 약은 중추 신경계에 작용한다."
+   }
+  ],
+  "note": "CNS로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brain damage",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "뇌 손상",
+  "meaning_en": "Injury to the brain.",
+  "examples": [
+   {
+    "en": "The accident caused permanent <b>brain damage</b>.",
+    "ko": "그 사고로 영구적인 뇌 손상이 생겼다."
+   }
+  ],
+  "note": "damage는 손상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spinal cord",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "척수",
+  "meaning_en": "The bundle of nerves inside the spine.",
+  "examples": [
+   {
+    "en": "He injured his <b>spinal cord</b> in a fall.",
+    "ko": "그는 추락 사고로 척수를 다쳤다."
+   }
+  ],
+  "note": "spine은 척추예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vital organ",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "주요 장기",
+  "meaning_en": "An organ essential for life.",
+  "examples": [
+   {
+    "en": "The heart is a <b>vital organ</b>.",
+    "ko": "심장은 생명에 필수적인 장기다."
+   }
+  ],
+  "note": "vital은 생명 유지에 필요한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ecosystem balance",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "생태계 균형",
+  "meaning_en": "The stable relationship among living things in an area.",
+  "examples": [
+   {
+    "en": "Invasive species upset the <b>ecosystem balance</b>.",
+    "ko": "외래종은 생태계 균형을 무너뜨린다."
+   }
+  ],
+  "note": "balance는 균형이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carrying capacity",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "환경 수용력",
+  "meaning_en": "The maximum population an environment can support.",
+  "examples": [
+   {
+    "en": "The island has reached its <b>carrying capacity</b>.",
+    "ko": "그 섬은 수용 한계에 도달했다."
+   }
+  ],
+  "note": "생태학 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "native species",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "토착종",
+  "meaning_en": "A species that naturally lives in an area.",
+  "examples": [
+   {
+    "en": "They're protecting <b>native species</b>.",
+    "ko": "그들은 토착종을 보호하고 있다."
+   }
+  ],
+  "note": "invasive species는 침입종이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tidal wave",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "해일, 엄청난 물결",
+  "meaning_en": "A huge wave; a sudden large amount.",
+  "examples": [
+   {
+    "en": "A <b>tidal wave</b> of complaints followed.",
+    "ko": "불만이 해일처럼 밀려왔다."
+   }
+  ],
+  "note": "tsunami와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ocean current",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "해류",
+  "meaning_en": "A steady movement of seawater.",
+  "examples": [
+   {
+    "en": "<b>Ocean currents</b> affect the climate.",
+    "ko": "해류는 기후에 영향을 준다."
+   }
+  ],
+  "note": "current는 흐름이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade winds",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "무역풍",
+  "meaning_en": "Steady winds near the equator.",
+  "examples": [
+   {
+    "en": "Sailors relied on the <b>trade winds</b>.",
+    "ko": "선원들은 무역풍에 의지했다."
+   }
+  ],
+  "note": "항해 시대 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "jet stream",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "제트 기류",
+  "meaning_en": "Fast winds high in the atmosphere.",
+  "examples": [
+   {
+    "en": "The <b>jet stream</b> shortened our flight.",
+    "ko": "제트 기류 덕분에 비행 시간이 줄었다."
+   }
+  ],
+  "note": "jet는 분출이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weather system",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "기상 시스템",
+  "meaning_en": "A large pattern of weather.",
+  "examples": [
+   {
+    "en": "A new <b>weather system</b> is moving in.",
+    "ko": "새로운 기상 시스템이 다가오고 있다."
+   }
+  ],
+  "note": "일기 예보 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "low pressure",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "저기압",
+  "meaning_en": "An area of low air pressure, often bringing rain.",
+  "examples": [
+   {
+    "en": "An area of <b>low pressure</b> will bring storms.",
+    "ko": "저기압이 폭풍을 몰고 올 것이다."
+   }
+  ],
+  "note": "high pressure는 고기압이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "high pressure",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "고기압, 고압",
+  "meaning_en": "An area of high air pressure; strong demand.",
+  "examples": [
+   {
+    "en": "<b>High pressure</b> means clear skies this week.",
+    "ko": "고기압으로 이번 주엔 하늘이 맑겠다."
+   }
+  ],
+  "note": "high-pressure job은 압박이 심한 일이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cold front",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "한랭 전선",
+  "meaning_en": "The edge of a mass of cold air.",
+  "examples": [
+   {
+    "en": "A <b>cold front</b> will bring a drop in temperature.",
+    "ko": "한랭 전선이 기온 하강을 가져올 것이다."
+   }
+  ],
+  "note": "front는 전선이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "warm front",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "온난 전선",
+  "meaning_en": "The edge of a mass of warm air.",
+  "examples": [
+   {
+    "en": "A <b>warm front</b> is approaching from the south.",
+    "ko": "온난 전선이 남쪽에서 다가오고 있다."
+   }
+  ],
+  "note": "cold front의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tropical storm",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "열대 폭풍",
+  "meaning_en": "A strong storm forming over warm oceans.",
+  "examples": [
+   {
+    "en": "The <b>tropical storm</b> hit the island.",
+    "ko": "열대 폭풍이 그 섬을 덮쳤다."
+   }
+  ],
+  "note": "tropical은 열대의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "frost warning",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "서리 주의보",
+  "meaning_en": "An alert that frost is expected.",
+  "examples": [
+   {
+    "en": "A <b>frost warning</b> was issued for tonight.",
+    "ko": "오늘 밤 서리 주의보가 내려졌다."
+   }
+  ],
+  "note": "frost는 서리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flood warning",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "홍수 경보",
+  "meaning_en": "An alert that flooding may happen.",
+  "examples": [
+   {
+    "en": "A <b>flood warning</b> is in effect.",
+    "ko": "홍수 경보가 발효 중이다."
+   }
+  ],
+  "note": "in effect는 발효 중인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "storm warning",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "폭풍 경보",
+  "meaning_en": "An alert that a storm is coming.",
+  "examples": [
+   {
+    "en": "Ships stayed in port due to the <b>storm warning</b>.",
+    "ko": "폭풍 경보로 배들이 항구에 머물렀다."
+   }
+  ],
+  "note": "warning은 경보예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "state of alert",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "경계 태세",
+  "meaning_en": "A condition of being ready for danger.",
+  "examples": [
+   {
+    "en": "The city is on a high <b>state of alert</b>.",
+    "ko": "그 도시는 높은 경계 태세에 있다."
+   }
+  ],
+  "note": "alert는 경계예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disaster relief",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "재난 구호",
+  "meaning_en": "Help given after a disaster.",
+  "examples": [
+   {
+    "en": "The charity sent <b>disaster relief</b> supplies.",
+    "ko": "그 자선 단체가 재난 구호품을 보냈다."
+   }
+  ],
+  "note": "relief는 구호예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "search and rescue",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "수색 구조",
+  "meaning_en": "Finding and saving people in danger.",
+  "examples": [
+   {
+    "en": "<b>Search and rescue</b> teams worked all night.",
+    "ko": "수색 구조대가 밤새 작업했다."
+   }
+  ],
+  "note": "SAR로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "emergency services",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "응급 구조 기관",
+  "meaning_en": "Police, fire and ambulance services.",
+  "examples": [
+   {
+    "en": "<b>Emergency services</b> arrived within minutes.",
+    "ko": "응급 구조대가 몇 분 만에 도착했다."
+   }
+  ],
+  "note": "복수형으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "first responder",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "최초 대응자",
+  "meaning_en": "A person who arrives first at an emergency.",
+  "examples": [
+   {
+    "en": "<b>First responders</b> are true heroes.",
+    "ko": "최초 대응자들은 진정한 영웅이다."
+   }
+  ],
+  "note": "respond는 대응하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "armed forces",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군대",
+  "meaning_en": "A country's army, navy and air force.",
+  "examples": [
+   {
+    "en": "He served in the <b>armed forces</b>.",
+    "ko": "그는 군에 복무했다."
+   }
+  ],
+  "note": "military와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ground troops",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "지상군",
+  "meaning_en": "Soldiers who fight on land.",
+  "examples": [
+   {
+    "en": "They refused to send <b>ground troops</b>.",
+    "ko": "그들은 지상군 파병을 거부했다."
+   }
+  ],
+  "note": "troops는 병력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "air strike",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "공습",
+  "meaning_en": "An attack by aircraft.",
+  "examples": [
+   {
+    "en": "An <b>air strike</b> destroyed the bridge.",
+    "ko": "공습으로 다리가 파괴됐다."
+   }
+  ],
+  "note": "strike는 공격이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "military base",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군사 기지",
+  "meaning_en": "A place where armed forces are stationed.",
+  "examples": [
+   {
+    "en": "There's a US <b>military base</b> nearby.",
+    "ko": "근처에 미군 기지가 있다."
+   }
+  ],
+  "note": "base는 기지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "military service",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "군 복무",
+  "meaning_en": "Serving in the armed forces.",
+  "examples": [
+   {
+    "en": "Korean men must complete <b>military service</b>.",
+    "ko": "한국 남성은 군 복무를 마쳐야 한다."
+   }
+  ],
+  "note": "enlist는 입대하다예요."
+ }
+]

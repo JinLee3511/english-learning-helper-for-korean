@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "spoonful of sugar",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "설탕 한 숟가락",
+  "meaning_en": "The amount of sugar a spoon holds.",
+  "examples": [
+   {
+    "en": "I take one <b>spoonful of sugar</b> in my coffee.",
+    "ko": "커피에 설탕 한 숟가락 넣어."
+   }
+  ],
+  "note": "teaspoon은 찻숟가락이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "handful of nuts",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "견과류 한 줌",
+  "meaning_en": "As many nuts as you can hold in one hand.",
+  "examples": [
+   {
+    "en": "I eat a <b>handful of nuts</b> as a snack.",
+    "ko": "간식으로 견과류 한 줌 먹어."
+   }
+  ],
+  "note": "a handful of people은 몇 안 되는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crowd of people",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "인파, 많은 사람들",
+  "meaning_en": "A large group of people.",
+  "examples": [
+   {
+    "en": "A <b>crowd of people</b> gathered outside.",
+    "ko": "밖에 많은 사람들이 모였다."
+   }
+  ],
+  "note": "crowded는 붐비는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "group of friends",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "친구 무리",
+  "meaning_en": "Several friends together.",
+  "examples": [
+   {
+    "en": "I went camping with a <b>group of friends</b>.",
+    "ko": "친구들 여럿이랑 캠핑 갔어."
+   }
+  ],
+  "note": "friend group이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "team of experts",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전문가 팀",
+  "meaning_en": "A group of skilled people.",
+  "examples": [
+   {
+    "en": "A <b>team of experts</b> studied the problem.",
+    "ko": "전문가 팀이 그 문제를 연구했다."
+   }
+  ],
+  "note": "expert는 전문가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flock of birds",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새 떼",
+  "meaning_en": "A group of birds.",
+  "examples": [
+   {
+    "en": "A <b>flock of birds</b> flew over the lake.",
+    "ko": "새 떼가 호수 위를 날아갔다."
+   }
+  ],
+  "note": "양 떼도 flock이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "herd of cows",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "소 떼",
+  "meaning_en": "A group of cows.",
+  "examples": [
+   {
+    "en": "A <b>herd of cows</b> blocked the road.",
+    "ko": "소 떼가 길을 막았다."
+   }
+  ],
+  "note": "herd는 큰 짐승의 무리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pack of wolves",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "늑대 무리",
+  "meaning_en": "A group of wolves.",
+  "examples": [
+   {
+    "en": "A <b>pack of wolves</b> lives in the forest.",
+    "ko": "숲에 늑대 무리가 산다."
+   }
+  ],
+  "note": "lone wolf는 외톨이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "school of fish",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "물고기 떼",
+  "meaning_en": "A large group of fish swimming together.",
+  "examples": [
+   {
+    "en": "We saw a <b>school of fish</b> while diving.",
+    "ko": "다이빙하다 물고기 떼를 봤어."
+   }
+  ],
+  "note": "school은 물고기 떼라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swarm of bees",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "벌 떼",
+  "meaning_en": "A large group of flying bees.",
+  "examples": [
+   {
+    "en": "A <b>swarm of bees</b> chased us.",
+    "ko": "벌 떼가 우리를 쫓아왔다."
+   }
+  ],
+  "note": "swarm은 떼 지어 몰려들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "range of options",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "다양한 선택지",
+  "meaning_en": "Many different choices.",
+  "examples": [
+   {
+    "en": "We offer a wide <b>range of options</b>.",
+    "ko": "저희는 다양한 선택지를 제공합니다."
+   }
+  ],
+  "note": "a wide range of는 다양한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "variety of food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "다양한 음식",
+  "meaning_en": "Many kinds of food.",
+  "examples": [
+   {
+    "en": "The buffet has a <b>variety of food</b>.",
+    "ko": "뷔페에 다양한 음식이 있어."
+   }
+  ],
+  "note": "a variety of는 여러 가지의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "number of people",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사람 수",
+  "meaning_en": "How many people there are.",
+  "examples": [
+   {
+    "en": "The <b>number of people</b> living alone is rising.",
+    "ko": "혼자 사는 사람 수가 늘고 있다."
+   }
+  ],
+  "note": "a number of는 많은, the number of는 ~의 수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "amount of money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "금액",
+  "meaning_en": "How much money.",
+  "examples": [
+   {
+    "en": "That's a huge <b>amount of money</b>.",
+    "ko": "그건 엄청난 금액이야."
+   }
+  ],
+  "note": "셀 수 없는 것엔 amount를 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lack of sleep",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "수면 부족",
+  "meaning_en": "Not getting enough sleep.",
+  "examples": [
+   {
+    "en": "<b>Lack of sleep</b> makes me grumpy.",
+    "ko": "잠이 부족하면 짜증이 나."
+   }
+  ],
+  "note": "lack은 부족이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lack of time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시간 부족",
+  "meaning_en": "Not having enough time.",
+  "examples": [
+   {
+    "en": "Due to <b>lack of time</b>, we'll skip this part.",
+    "ko": "시간이 부족해서 이 부분은 건너뛸게요."
+   }
+  ],
+  "note": "due to는 ~ 때문에예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lack of money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈 부족",
+  "meaning_en": "Not having enough money.",
+  "examples": [
+   {
+    "en": "The project failed from <b>lack of money</b>.",
+    "ko": "자금 부족으로 프로젝트가 실패했다."
+   }
+  ],
+  "note": "lack of funds도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lack of interest",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "관심 부족",
+  "meaning_en": "Not caring much about something.",
+  "examples": [
+   {
+    "en": "The event was canceled due to <b>lack of interest</b>.",
+    "ko": "관심이 없어서 행사가 취소됐다."
+   }
+  ],
+  "note": "interest는 관심이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sign of life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "생명의 흔적, 인기척",
+  "meaning_en": "Something showing that someone is alive or present.",
+  "examples": [
+   {
+    "en": "There was no <b>sign of life</b> in the house.",
+    "ko": "그 집엔 인기척이 없었다."
+   }
+  ],
+  "note": "sign은 징후예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sign of weakness",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "약하다는 표시",
+  "meaning_en": "Something that shows you are weak.",
+  "examples": [
+   {
+    "en": "Asking for help is not a <b>sign of weakness</b>.",
+    "ko": "도움을 요청하는 건 약하다는 뜻이 아니야."
+   }
+  ],
+  "note": "weakness는 약함이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "standard of living",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "생활 수준",
+  "meaning_en": "How comfortable people's lives are.",
+  "examples": [
+   {
+    "en": "The <b>standard of living</b> has improved.",
+    "ko": "생활 수준이 향상됐다."
+   }
+  ],
+  "note": "living standard도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quality of life",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "삶의 질",
+  "meaning_en": "How good a person's life is.",
+  "examples": [
+   {
+    "en": "Exercise improves your <b>quality of life</b>.",
+    "ko": "운동은 삶의 질을 높여 줘."
+   }
+  ],
+  "note": "QOL로 줄여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "way of life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "생활 방식",
+  "meaning_en": "The way a person or group lives.",
+  "examples": [
+   {
+    "en": "Farming is a <b>way of life</b> here.",
+    "ko": "여기선 농사가 삶의 방식이야."
+   }
+  ],
+  "note": "lifestyle과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rate of growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "성장률",
+  "meaning_en": "How fast something grows.",
+  "examples": [
+   {
+    "en": "The <b>rate of growth</b> slowed this year.",
+    "ko": "올해 성장률이 둔화됐다."
+   }
+  ],
+  "note": "growth rate도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "level of stress",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "스트레스 정도",
+  "meaning_en": "How much stress someone has.",
+  "examples": [
+   {
+    "en": "Exercise lowers your <b>level of stress</b>.",
+    "ko": "운동은 스트레스 정도를 낮춰 준다."
+   }
+  ],
+  "note": "stress level도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "degree of risk",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "위험 정도",
+  "meaning_en": "How risky something is.",
+  "examples": [
+   {
+    "en": "Every investment has some <b>degree of risk</b>.",
+    "ko": "모든 투자엔 어느 정도의 위험이 있다."
+   }
+  ],
+  "note": "degree는 정도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chance of rain",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "비 올 확률",
+  "meaning_en": "How likely it is to rain.",
+  "examples": [
+   {
+    "en": "There's a 70% <b>chance of rain</b>.",
+    "ko": "비 올 확률이 70%야."
+   }
+  ],
+  "note": "chance는 가능성이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chance of success",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "성공 가능성",
+  "meaning_en": "How likely it is to succeed.",
+  "examples": [
+   {
+    "en": "What's our <b>chance of success</b>?",
+    "ko": "우리 성공 가능성이 얼마나 돼?"
+   }
+  ],
+  "note": "odds도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "risk of injury",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "부상 위험",
+  "meaning_en": "The danger of getting hurt.",
+  "examples": [
+   {
+    "en": "Warm up to reduce the <b>risk of injury</b>.",
+    "ko": "부상 위험을 줄이려면 준비 운동을 해."
+   }
+  ],
+  "note": "injury는 부상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fear of failure",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "실패에 대한 두려움",
+  "meaning_en": "Being afraid of not succeeding.",
+  "examples": [
+   {
+    "en": "Don't let <b>fear of failure</b> stop you.",
+    "ko": "실패가 두려워서 멈추지 마."
+   }
+  ],
+  "note": "failure는 실패예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fear of heights",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "고소공포증",
+  "meaning_en": "Being afraid of high places.",
+  "examples": [
+   {
+    "en": "I have a <b>fear of heights</b>.",
+    "ko": "나는 고소공포증이 있어."
+   }
+  ],
+  "note": "heights는 높은 곳이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "love of music",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "음악에 대한 사랑",
+  "meaning_en": "A strong liking for music.",
+  "examples": [
+   {
+    "en": "We share a <b>love of music</b>.",
+    "ko": "우리는 음악을 사랑한다는 공통점이 있어."
+   }
+  ],
+  "note": "love of ~는 ~에 대한 애정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "source of income",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "수입원",
+  "meaning_en": "Where money comes from.",
+  "examples": [
+   {
+    "en": "Rent is his main <b>source of income</b>.",
+    "ko": "월세가 그의 주 수입원이다."
+   }
+  ],
+  "note": "income은 소득이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "source of energy",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "에너지원",
+  "meaning_en": "Something that gives energy.",
+  "examples": [
+   {
+    "en": "Bananas are a good <b>source of energy</b>.",
+    "ko": "바나나는 좋은 에너지원이야."
+   }
+  ],
+  "note": "source는 근원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "means of transport",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "교통수단",
+  "meaning_en": "A way of traveling.",
+  "examples": [
+   {
+    "en": "The bike is my main <b>means of transport</b>.",
+    "ko": "자전거가 내 주된 교통수단이야."
+   }
+  ],
+  "note": "means는 단복수 같은 모양이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "method of payment",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "결제 수단",
+  "meaning_en": "A way of paying.",
+  "examples": [
+   {
+    "en": "What's your preferred <b>method of payment</b>?",
+    "ko": "어떤 결제 수단을 원하세요?"
+   }
+  ],
+  "note": "payment method도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "form of exercise",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "운동의 한 형태",
+  "meaning_en": "A type of physical activity.",
+  "examples": [
+   {
+    "en": "Walking is a great <b>form of exercise</b>.",
+    "ko": "걷기는 아주 좋은 운동이야."
+   }
+  ],
+  "note": "form은 형태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stroke of luck",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "뜻밖의 행운",
+  "meaning_en": "A sudden piece of good luck.",
+  "examples": [
+   {
+    "en": "By a <b>stroke of luck</b>, we found a seat.",
+    "ko": "운 좋게 자리를 찾았다."
+   }
+  ],
+  "note": "stroke는 갑자기 일어난 일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "twist of fate",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "운명의 장난",
+  "meaning_en": "An unexpected change in events.",
+  "examples": [
+   {
+    "en": "By a <b>twist of fate</b>, they met again.",
+    "ko": "운명의 장난처럼 그들은 다시 만났다."
+   }
+  ],
+  "note": "twist는 뜻밖의 전개예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change of scenery",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "분위기 전환",
+  "meaning_en": "Being in a new place for a while.",
+  "examples": [
+   {
+    "en": "I need a <b>change of scenery</b>.",
+    "ko": "분위기 전환이 필요해."
+   }
+  ],
+  "note": "scenery는 풍경이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "part-time work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "시간제 일",
+  "meaning_en": "Work for fewer hours than a full job.",
+  "examples": [
+   {
+    "en": "Many students do <b>part-time work</b>.",
+    "ko": "많은 학생이 시간제 일을 한다."
+   }
+  ],
+  "note": "part-time job과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "afraid of",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~을 무서워하는",
+  "meaning_en": "Feeling fear about something.",
+  "examples": [
+   {
+    "en": "I'm <b>afraid of</b> the dark.",
+    "ko": "나는 어둠이 무서워."
+   }
+  ],
+  "note": "be afraid of + 명사/-ing예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good at",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "~을 잘하는",
+  "meaning_en": "Able to do something well.",
+  "examples": [
+   {
+    "en": "She's <b>good at</b> math.",
+    "ko": "그녀는 수학을 잘해."
+   }
+  ],
+  "note": "be good at + 명사/-ing예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad at",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 못하는",
+  "meaning_en": "Not able to do something well.",
+  "examples": [
+   {
+    "en": "I'm <b>bad at</b> remembering names.",
+    "ko": "나는 이름을 잘 못 외워."
+   }
+  ],
+  "note": "good at의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interested in",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 관심 있는",
+  "meaning_en": "Wanting to know more about something.",
+  "examples": [
+   {
+    "en": "Are you <b>interested in</b> art?",
+    "ko": "미술에 관심 있어?"
+   }
+  ],
+  "note": "interesting은 흥미로운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "proud of",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~을 자랑스러워하는",
+  "meaning_en": "Feeling pleased about something someone did.",
+  "examples": [
+   {
+    "en": "I'm so <b>proud of</b> you.",
+    "ko": "네가 정말 자랑스러워."
+   }
+  ],
+  "note": "pride는 자부심이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tired of",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 질린",
+  "meaning_en": "Bored or annoyed by something.",
+  "examples": [
+   {
+    "en": "I'm <b>tired of</b> eating ramen.",
+    "ko": "라면 먹는 거 질렸어."
+   }
+  ],
+  "note": "tired는 피곤한이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fond of",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~을 좋아하는",
+  "meaning_en": "Liking someone or something.",
+  "examples": [
+   {
+    "en": "She's very <b>fond of</b> her cat.",
+    "ko": "그녀는 고양이를 무척 아껴."
+   }
+  ],
+  "note": "like보다 다정한 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "aware of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 알고 있는",
+  "meaning_en": "Knowing about something.",
+  "examples": [
+   {
+    "en": "Are you <b>aware of</b> the risks?",
+    "ko": "위험을 알고 있나요?"
+   }
+  ],
+  "note": "awareness는 인식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "capable of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~할 능력이 있는",
+  "meaning_en": "Able to do something.",
+  "examples": [
+   {
+    "en": "He's <b>capable of</b> much more.",
+    "ko": "그는 훨씬 더 잘할 수 있어."
+   }
+  ],
+  "note": "capable of + 명사/-ing예요."
+ }
+]

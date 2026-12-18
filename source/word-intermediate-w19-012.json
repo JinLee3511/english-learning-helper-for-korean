@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "jealous of",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~을 질투하는",
+  "meaning_en": "Wanting what someone else has.",
+  "examples": [
+   {
+    "en": "He's <b>jealous of</b> his brother.",
+    "ko": "그는 형을 질투해."
+   }
+  ],
+  "note": "envious of와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sick of",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 진절머리 나는",
+  "meaning_en": "Very tired of something.",
+  "examples": [
+   {
+    "en": "I'm <b>sick of</b> this rain.",
+    "ko": "이 비 정말 지긋지긋해."
+   }
+  ],
+  "note": "tired of보다 강해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scared of",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~을 겁내는",
+  "meaning_en": "Afraid of something.",
+  "examples": [
+   {
+    "en": "My dog is <b>scared of</b> thunder.",
+    "ko": "우리 개는 천둥을 무서워해."
+   }
+  ],
+  "note": "afraid of보다 구어적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ashamed of",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~을 부끄러워하는",
+  "meaning_en": "Feeling bad about something you did.",
+  "examples": [
+   {
+    "en": "You should be <b>ashamed of</b> yourself.",
+    "ko": "너 자신을 부끄러워해야 해."
+   }
+  ],
+  "note": "shame은 수치심이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sure of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 확신하는",
+  "meaning_en": "Certain about something.",
+  "examples": [
+   {
+    "en": "Are you <b>sure of</b> the answer?",
+    "ko": "그 답 확실해?"
+   }
+  ],
+  "note": "sure about도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "short of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~이 부족한",
+  "meaning_en": "Not having enough.",
+  "examples": [
+   {
+    "en": "We're <b>short of</b> staff today.",
+    "ko": "오늘 일손이 부족해."
+   }
+  ],
+  "note": "run short of는 ~이 떨어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "famous for",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "~로 유명한",
+  "meaning_en": "Known by many people for something.",
+  "examples": [
+   {
+    "en": "Jeonju is <b>famous for</b> bibimbap.",
+    "ko": "전주는 비빔밥으로 유명해."
+   }
+  ],
+  "note": "well known for도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ready for",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~할 준비가 된",
+  "meaning_en": "Prepared for something.",
+  "examples": [
+   {
+    "en": "Are you <b>ready for</b> the test?",
+    "ko": "시험 준비 됐어?"
+   }
+  ],
+  "note": "get ready for는 ~을 준비하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "late for",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~에 늦은",
+  "meaning_en": "Not on time for something.",
+  "examples": [
+   {
+    "en": "I was <b>late for</b> work again.",
+    "ko": "또 회사에 지각했어."
+   }
+  ],
+  "note": "late for school은 학교에 늦은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sorry for",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 대해 미안한, ~을 안쓰러워하는",
+  "meaning_en": "Feeling regret or pity.",
+  "examples": [
+   {
+    "en": "I feel <b>sorry for</b> him.",
+    "ko": "그 사람이 안됐어."
+   }
+  ],
+  "note": "sorry for -ing는 ~해서 미안하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grateful for",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 감사하는",
+  "meaning_en": "Thankful for something.",
+  "examples": [
+   {
+    "en": "I'm <b>grateful for</b> your help.",
+    "ko": "도와줘서 감사해요."
+   }
+  ],
+  "note": "thankful for도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "known for",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~로 알려진",
+  "meaning_en": "Recognized because of something.",
+  "examples": [
+   {
+    "en": "She's <b>known for</b> her kindness.",
+    "ko": "그녀는 친절하기로 알려져 있어."
+   }
+  ],
+  "note": "famous for와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "different from",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~와 다른",
+  "meaning_en": "Not the same as.",
+  "examples": [
+   {
+    "en": "My style is <b>different from</b> yours.",
+    "ko": "내 스타일은 너랑 달라."
+   }
+  ],
+  "note": "미국에선 different than도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "used to",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~하곤 했다",
+  "meaning_en": "Did regularly in the past.",
+  "examples": [
+   {
+    "en": "I <b>used to</b> live in Daegu.",
+    "ko": "나는 대구에 살았었어."
+   }
+  ],
+  "note": "be used to -ing는 ~에 익숙하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "married to",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "~와 결혼한",
+  "meaning_en": "Being the husband or wife of someone.",
+  "examples": [
+   {
+    "en": "She's <b>married to</b> a doctor.",
+    "ko": "그녀는 의사와 결혼했어."
+   }
+  ],
+  "note": "married with는 틀린 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "angry with",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에게 화난",
+  "meaning_en": "Feeling angry at a person.",
+  "examples": [
+   {
+    "en": "Are you <b>angry with</b> me?",
+    "ko": "나한테 화났어?"
+   }
+  ],
+  "note": "angry at도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "happy with",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 만족하는",
+  "meaning_en": "Pleased with something.",
+  "examples": [
+   {
+    "en": "I'm <b>happy with</b> my new job.",
+    "ko": "새 직장에 만족해."
+   }
+  ],
+  "note": "happy for는 ~에게 잘된 일로 기쁜이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pleased with",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 기뻐하는, 만족하는",
+  "meaning_en": "Satisfied with something.",
+  "examples": [
+   {
+    "en": "The boss was <b>pleased with</b> our work.",
+    "ko": "상사가 우리 작업에 만족했다."
+   }
+  ],
+  "note": "happy with보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "satisfied with",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 만족하는",
+  "meaning_en": "Happy because you got what you wanted.",
+  "examples": [
+   {
+    "en": "Are you <b>satisfied with</b> the service?",
+    "ko": "서비스에 만족하세요?"
+   }
+  ],
+  "note": "satisfaction은 만족이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bored with",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 싫증 난",
+  "meaning_en": "Not interested in something anymore.",
+  "examples": [
+   {
+    "en": "I'm <b>bored with</b> this game.",
+    "ko": "이 게임 질렸어."
+   }
+  ],
+  "note": "bored of도 구어로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "familiar with",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 익숙한, ~을 잘 아는",
+  "meaning_en": "Knowing something well.",
+  "examples": [
+   {
+    "en": "Are you <b>familiar with</b> this area?",
+    "ko": "이 동네 잘 알아?"
+   }
+  ],
+  "note": "familiar to는 ~에게 익숙한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "busy with",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~로 바쁜",
+  "meaning_en": "Having a lot to do with something.",
+  "examples": [
+   {
+    "en": "I'm <b>busy with</b> work this week.",
+    "ko": "이번 주는 일로 바빠."
+   }
+  ],
+  "note": "busy -ing도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crowded with",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "~로 붐비는",
+  "meaning_en": "Full of people or things.",
+  "examples": [
+   {
+    "en": "The beach was <b>crowded with</b> tourists.",
+    "ko": "해변이 관광객으로 붐볐다."
+   }
+  ],
+  "note": "crowd는 군중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "covered with",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~로 덮인",
+  "meaning_en": "Having something all over it.",
+  "examples": [
+   {
+    "en": "The car was <b>covered with</b> snow.",
+    "ko": "차가 눈으로 덮여 있었다."
+   }
+  ],
+  "note": "covered in도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good with",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 잘 다루는",
+  "meaning_en": "Skilled at handling people or things.",
+  "examples": [
+   {
+    "en": "She's <b>good with</b> kids.",
+    "ko": "그녀는 아이들을 잘 다뤄."
+   }
+  ],
+  "note": "good at은 ~을 잘하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "patient with",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "~에게 인내심 있는",
+  "meaning_en": "Calm and not annoyed with someone.",
+  "examples": [
+   {
+    "en": "Be <b>patient with</b> your students.",
+    "ko": "학생들에게 인내심을 가져."
+   }
+  ],
+  "note": "patient는 참을성 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "upset about",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~ 때문에 속상한",
+  "meaning_en": "Unhappy and worried about something.",
+  "examples": [
+   {
+    "en": "She's <b>upset about</b> the news.",
+    "ko": "그녀는 그 소식 때문에 속상해."
+   }
+  ],
+  "note": "upset은 '업셋'으로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "curious about",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 대해 궁금한",
+  "meaning_en": "Wanting to know about something.",
+  "examples": [
+   {
+    "en": "Kids are <b>curious about</b> everything.",
+    "ko": "아이들은 모든 게 궁금해."
+   }
+  ],
+  "note": "curiosity는 호기심이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serious about",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 대해 진지한",
+  "meaning_en": "Really meaning to do something.",
+  "examples": [
+   {
+    "en": "Are you <b>serious about</b> quitting?",
+    "ko": "진짜 그만둘 생각이야?"
+   }
+  ],
+  "note": "serious는 진지한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sad about",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~ 때문에 슬픈",
+  "meaning_en": "Unhappy because of something.",
+  "examples": [
+   {
+    "en": "I'm <b>sad about</b> leaving my friends.",
+    "ko": "친구들을 떠나는 게 슬퍼."
+   }
+  ],
+  "note": "sad for는 ~가 안돼서 슬픈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crazy about",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 푹 빠진",
+  "meaning_en": "Liking something very much.",
+  "examples": [
+   {
+    "en": "My son is <b>crazy about</b> dinosaurs.",
+    "ko": "아들은 공룡에 푹 빠져 있어."
+   }
+  ],
+  "note": "mad about도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keen on",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 열심인, ~을 좋아하는",
+  "meaning_en": "Very interested in something.",
+  "examples": [
+   {
+    "en": "I'm not very <b>keen on</b> horror films.",
+    "ko": "공포 영화는 별로 안 좋아해."
+   }
+  ],
+  "note": "영국 영어에서 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dependent on",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 의존하는",
+  "meaning_en": "Needing something to survive or work.",
+  "examples": [
+   {
+    "en": "The town is <b>dependent on</b> tourism.",
+    "ko": "그 마을은 관광업에 의존해."
+   }
+  ],
+  "note": "independent of는 ~에서 독립한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "based on",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 근거한",
+  "meaning_en": "Using something as a starting point.",
+  "examples": [
+   {
+    "en": "The movie is <b>based on</b> a true story.",
+    "ko": "그 영화는 실화를 바탕으로 했어."
+   }
+  ],
+  "note": "base는 기초예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "opposed to",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~에 반대하는",
+  "meaning_en": "Disagreeing with something.",
+  "examples": [
+   {
+    "en": "Many people are <b>opposed to</b> the plan.",
+    "ko": "많은 사람이 그 계획에 반대한다."
+   }
+  ],
+  "note": "as opposed to는 ~와 대조적으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "attached to",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 애착을 가진",
+  "meaning_en": "Fond of someone or something.",
+  "examples": [
+   {
+    "en": "I'm really <b>attached to</b> this old car.",
+    "ko": "이 낡은 차에 정이 많이 들었어."
+   }
+  ],
+  "note": "attach는 붙이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "committed to",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~에 전념하는",
+  "meaning_en": "Dedicated to something.",
+  "examples": [
+   {
+    "en": "We're <b>committed to</b> quality.",
+    "ko": "저희는 품질에 전념하고 있습니다."
+   }
+  ],
+  "note": "commitment는 헌신이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exposed to",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 노출된",
+  "meaning_en": "Not protected from something.",
+  "examples": [
+   {
+    "en": "Kids are <b>exposed to</b> too many ads.",
+    "ko": "아이들은 너무 많은 광고에 노출돼 있다."
+   }
+  ],
+  "note": "exposure는 노출이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "involved in",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 관여한",
+  "meaning_en": "Taking part in something.",
+  "examples": [
+   {
+    "en": "He was <b>involved in</b> the accident.",
+    "ko": "그는 그 사고에 연루됐다."
+   }
+  ],
+  "note": "get involved는 참여하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "engaged in",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 종사하는, 몰두한",
+  "meaning_en": "Busy doing something.",
+  "examples": [
+   {
+    "en": "They were <b>engaged in</b> a serious talk.",
+    "ko": "그들은 진지한 대화에 몰두해 있었다."
+   }
+  ],
+  "note": "engaged to는 ~와 약혼한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "absorbed in",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 몰두한",
+  "meaning_en": "Giving all your attention to something.",
+  "examples": [
+   {
+    "en": "She was <b>absorbed in</b> her book.",
+    "ko": "그녀는 책에 푹 빠져 있었다."
+   }
+  ],
+  "note": "absorb는 흡수하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rich in",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "~이 풍부한",
+  "meaning_en": "Having a lot of something.",
+  "examples": [
+   {
+    "en": "Spinach is <b>rich in</b> iron.",
+    "ko": "시금치는 철분이 풍부해."
+   }
+  ],
+  "note": "rich는 부유한이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lacking in",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~이 부족한",
+  "meaning_en": "Not having enough of something.",
+  "examples": [
+   {
+    "en": "The movie is <b>lacking in</b> action.",
+    "ko": "그 영화는 액션이 부족해."
+   }
+  ],
+  "note": "lack은 부족하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guilty of",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~의 죄가 있는",
+  "meaning_en": "Having done something wrong.",
+  "examples": [
+   {
+    "en": "He was found <b>guilty of</b> theft.",
+    "ko": "그는 절도죄로 유죄 판결을 받았다."
+   }
+  ],
+  "note": "innocent of는 ~에 대해 무죄인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "typical of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~다운, ~에게 전형적인",
+  "meaning_en": "Usual for a person or thing.",
+  "examples": [
+   {
+    "en": "It's <b>typical of</b> him to be late.",
+    "ko": "늦는 건 걔다운 일이야."
+   }
+  ],
+  "note": "typical은 전형적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "free from",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "~이 없는",
+  "meaning_en": "Without something bad.",
+  "examples": [
+   {
+    "en": "This food is <b>free from</b> additives.",
+    "ko": "이 음식에는 첨가물이 없어."
+   }
+  ],
+  "note": "free of도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "safe from",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~으로부터 안전한",
+  "meaning_en": "Protected from danger.",
+  "examples": [
+   {
+    "en": "We're <b>safe from</b> the storm here.",
+    "ko": "여기선 폭풍으로부터 안전해."
+   }
+  ],
+  "note": "safe는 안전한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "focus on",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 집중하다",
+  "meaning_en": "To give attention to one thing.",
+  "examples": [
+   {
+    "en": "<b>Focus on</b> what matters.",
+    "ko": "중요한 것에 집중해."
+   }
+  ],
+  "note": "concentrate on도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insist on",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 고집하다, 강력히 요구하다",
+  "meaning_en": "To demand firmly.",
+  "examples": [
+   {
+    "en": "She <b>insisted on</b> paying.",
+    "ko": "그녀가 자기가 내겠다고 고집했다."
+   }
+  ],
+  "note": "insist on -ing처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cope with",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 대처하다",
+  "meaning_en": "To deal with something difficult.",
+  "examples": [
+   {
+    "en": "How do you <b>cope with</b> stress?",
+    "ko": "스트레스에 어떻게 대처해?"
+   }
+  ],
+  "note": "deal with와 비슷해요."
+ }
+]

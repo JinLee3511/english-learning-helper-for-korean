@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "get free shipping",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "무료 배송을 받다",
+  "meaning_en": "To have delivery at no cost.",
+  "examples": [
+   {
+    "en": "Spend $50 to <b>get free shipping</b>.",
+    "ko": "50달러 이상 사면 무료 배송이에요."
+   }
+  ],
+  "note": "shipping은 배송이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancel a membership",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "회원권을 해지하다",
+  "meaning_en": "To end your membership.",
+  "examples": [
+   {
+    "en": "I <b>canceled</b> my gym <b>membership</b>.",
+    "ko": "헬스장 회원권을 해지했어."
+   }
+  ],
+  "note": "membership은 회원 자격이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "renew a subscription",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "구독을 갱신하다",
+  "meaning_en": "To continue a subscription for another period.",
+  "examples": [
+   {
+    "en": "It will <b>renew</b> your <b>subscription</b> automatically.",
+    "ko": "구독이 자동으로 갱신돼요."
+   }
+  ],
+  "note": "auto-renew는 자동 갱신이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancel a subscription",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "구독을 취소하다",
+  "meaning_en": "To stop paying for a regular service.",
+  "examples": [
+   {
+    "en": "I forgot to <b>cancel the subscription</b>.",
+    "ko": "구독 취소하는 걸 깜빡했어."
+   }
+  ],
+  "note": "unsubscribe는 구독을 끊다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run out of battery",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "배터리가 다 되다",
+  "meaning_en": "For a device to lose all its power.",
+  "examples": [
+   {
+    "en": "My phone <b>ran out of battery</b>.",
+    "ko": "폰 배터리가 다 됐어."
+   }
+  ],
+  "note": "My phone died도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn off notifications",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "알림을 끄다",
+  "meaning_en": "To stop an app from alerting you.",
+  "examples": [
+   {
+    "en": "I <b>turned off notifications</b> to focus.",
+    "ko": "집중하려고 알림을 껐어."
+   }
+  ],
+  "note": "notification은 알림이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a video call",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "영상 통화를 하다",
+  "meaning_en": "To call with video.",
+  "examples": [
+   {
+    "en": "Let's <b>make a video call</b> tonight.",
+    "ko": "오늘 밤에 영상 통화하자."
+   }
+  ],
+  "note": "FaceTime처럼 앱 이름을 동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run the dishwasher",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "식기세척기를 돌리다",
+  "meaning_en": "To start a dishwasher.",
+  "examples": [
+   {
+    "en": "Can you <b>run the dishwasher</b> before bed?",
+    "ko": "자기 전에 식기세척기 좀 돌려 줄래?"
+   }
+  ],
+  "note": "run은 작동시키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "move in together",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "함께 살다, 동거를 시작하다",
+  "meaning_en": "To start living in the same home.",
+  "examples": [
+   {
+    "en": "They <b>moved in together</b> last year.",
+    "ko": "그들은 작년에 함께 살기 시작했다."
+   }
+  ],
+  "note": "move in은 입주하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get engaged",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "약혼하다",
+  "meaning_en": "To agree to marry someone.",
+  "examples": [
+   {
+    "en": "My sister just <b>got engaged</b>!",
+    "ko": "우리 언니가 방금 약혼했어!"
+   }
+  ],
+  "note": "fiancé는 약혼자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "propose marriage",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "청혼하다",
+  "meaning_en": "To ask someone to marry you.",
+  "examples": [
+   {
+    "en": "He <b>proposed marriage</b> on the beach.",
+    "ko": "그는 해변에서 청혼했다."
+   }
+  ],
+  "note": "보통 propose만 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plan a wedding",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "결혼식을 준비하다",
+  "meaning_en": "To organize a wedding.",
+  "examples": [
+   {
+    "en": "<b>Planning a wedding</b> is stressful.",
+    "ko": "결혼식 준비는 스트레스야."
+   }
+  ],
+  "note": "wedding planner는 웨딩 플래너예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go on a honeymoon",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "신혼여행을 가다",
+  "meaning_en": "To take a trip after getting married.",
+  "examples": [
+   {
+    "en": "They <b>went on a honeymoon</b> to Bali.",
+    "ko": "그들은 발리로 신혼여행을 갔다."
+   }
+  ],
+  "note": "honeymoon period는 밀월 기간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "start a family",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "아이를 갖다",
+  "meaning_en": "To have your first child.",
+  "examples": [
+   {
+    "en": "They want to <b>start a family</b> soon.",
+    "ko": "그들은 곧 아이를 갖고 싶어 한다."
+   }
+  ],
+  "note": "가정을 꾸리다라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "adopt a child",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "아이를 입양하다",
+  "meaning_en": "To legally take another's child as your own.",
+  "examples": [
+   {
+    "en": "They decided to <b>adopt a child</b>.",
+    "ko": "그들은 아이를 입양하기로 했다."
+   }
+  ],
+  "note": "adopt는 반려동물에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "babysit kids",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아이를 봐 주다",
+  "meaning_en": "To look after children while parents are out.",
+  "examples": [
+   {
+    "en": "I <b>babysit</b> my neighbor's <b>kids</b>.",
+    "ko": "이웃집 아이들을 봐 줘."
+   }
+  ],
+  "note": "babysitter는 아이 돌보미예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop off the kids",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아이들을 데려다주다",
+  "meaning_en": "To take children somewhere and leave them.",
+  "examples": [
+   {
+    "en": "I <b>drop off the kids</b> at school at eight.",
+    "ko": "8시에 아이들을 학교에 데려다줘."
+   }
+  ],
+  "note": "pick up은 데리러 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "host a dinner",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "저녁 식사를 대접하다",
+  "meaning_en": "To invite people to your home for dinner.",
+  "examples": [
+   {
+    "en": "We're <b>hosting a dinner</b> for our parents.",
+    "ko": "부모님께 저녁을 대접할 거야."
+   }
+  ],
+  "note": "host는 주최하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "invite friends over",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "친구들을 집에 초대하다",
+  "meaning_en": "To ask friends to come to your home.",
+  "examples": [
+   {
+    "en": "Let's <b>invite friends over</b> this weekend.",
+    "ko": "이번 주말에 친구들 집에 부르자."
+   }
+  ],
+  "note": "over는 우리 집으로라는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "support each other",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "서로 힘이 되어 주다",
+  "meaning_en": "To help one another.",
+  "examples": [
+   {
+    "en": "Good teams <b>support each other</b>.",
+    "ko": "좋은 팀은 서로 힘이 되어 준다."
+   }
+  ],
+  "note": "each other는 서로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share feelings",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "감정을 나누다",
+  "meaning_en": "To tell someone how you feel.",
+  "examples": [
+   {
+    "en": "It's healthy to <b>share</b> your <b>feelings</b>.",
+    "ko": "감정을 나누는 건 건강한 일이야."
+   }
+  ],
+  "note": "open up과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hide feelings",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "감정을 숨기다",
+  "meaning_en": "To not show how you feel.",
+  "examples": [
+   {
+    "en": "He's good at <b>hiding</b> his <b>feelings</b>.",
+    "ko": "그는 감정을 잘 숨긴다."
+   }
+  ],
+  "note": "hide는 숨기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "show affection",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "애정을 표현하다",
+  "meaning_en": "To show love through actions.",
+  "examples": [
+   {
+    "en": "Dogs <b>show affection</b> by licking.",
+    "ko": "개는 핥아서 애정을 표현한다."
+   }
+  ],
+  "note": "affection은 애정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel homesick",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "향수병을 느끼다",
+  "meaning_en": "To miss home while away.",
+  "examples": [
+   {
+    "en": "I <b>felt homesick</b> during my first month abroad.",
+    "ko": "해외 생활 첫 달에 향수병을 느꼈다."
+   }
+  ],
+  "note": "homesickness는 향수병이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel left out",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "소외감을 느끼다",
+  "meaning_en": "To feel excluded from a group.",
+  "examples": [
+   {
+    "en": "She <b>felt left out</b> at the party.",
+    "ko": "그녀는 파티에서 소외감을 느꼈다."
+   }
+  ],
+  "note": "left out은 빠진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel relieved",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "안도하다",
+  "meaning_en": "To feel better after worry ends.",
+  "examples": [
+   {
+    "en": "I <b>felt relieved</b> when he called.",
+    "ko": "그가 전화했을 때 안도했다."
+   }
+  ],
+  "note": "relief는 안도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get annoyed",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "짜증이 나다",
+  "meaning_en": "To become slightly angry.",
+  "examples": [
+   {
+    "en": "I <b>get annoyed</b> when people are late.",
+    "ko": "사람들이 늦으면 짜증 나."
+   }
+  ],
+  "note": "annoying은 짜증 나게 하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get jealous",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "질투하다",
+  "meaning_en": "To feel upset that someone has what you want.",
+  "examples": [
+   {
+    "en": "He <b>gets jealous</b> easily.",
+    "ko": "그는 질투를 잘한다."
+   }
+  ],
+  "note": "jealousy는 질투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep hope",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "희망을 놓지 않다",
+  "meaning_en": "To continue believing things will improve.",
+  "examples": [
+   {
+    "en": "Try to <b>keep hope</b> alive.",
+    "ko": "희망을 놓지 않도록 해."
+   }
+  ],
+  "note": "keep hope alive로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "face fears",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "두려움에 맞서다",
+  "meaning_en": "To deal with things that scare you.",
+  "examples": [
+   {
+    "en": "You have to <b>face</b> your <b>fears</b>.",
+    "ko": "두려움에 맞서야 해."
+   }
+  ],
+  "note": "face는 직면하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overcome fears",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "두려움을 극복하다",
+  "meaning_en": "To stop being controlled by fear.",
+  "examples": [
+   {
+    "en": "She <b>overcame</b> her <b>fear</b> of flying.",
+    "ko": "그녀는 비행 공포를 극복했다."
+   }
+  ],
+  "note": "overcome은 극복하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deal with stress",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "스트레스에 대처하다",
+  "meaning_en": "To handle pressure.",
+  "examples": [
+   {
+    "en": "How do you <b>deal with stress</b>?",
+    "ko": "스트레스는 어떻게 풀어?"
+   }
+  ],
+  "note": "cope with stress도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "relieve stress",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "스트레스를 풀다",
+  "meaning_en": "To reduce pressure or tension.",
+  "examples": [
+   {
+    "en": "Exercise helps <b>relieve stress</b>.",
+    "ko": "운동은 스트레스 해소에 도움이 된다."
+   }
+  ],
+  "note": "stress relief는 스트레스 해소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "manage anger",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "화를 다스리다",
+  "meaning_en": "To control angry feelings.",
+  "examples": [
+   {
+    "en": "He's learning to <b>manage</b> his <b>anger</b>.",
+    "ko": "그는 화를 다스리는 법을 배우고 있다."
+   }
+  ],
+  "note": "anger management는 분노 조절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lift spirits",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "기분을 북돋우다",
+  "meaning_en": "To make someone feel happier.",
+  "examples": [
+   {
+    "en": "The good news <b>lifted</b> our <b>spirits</b>.",
+    "ko": "좋은 소식이 우리 기분을 북돋웠다."
+   }
+  ],
+  "note": "spirits는 기분, 기운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ruin the mood",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "분위기를 깨다",
+  "meaning_en": "To spoil a nice atmosphere.",
+  "examples": [
+   {
+    "en": "Sorry, I didn't mean to <b>ruin the mood</b>.",
+    "ko": "미안, 분위기 깨려던 건 아니었어."
+   }
+  ],
+  "note": "kill the mood도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set the mood",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "분위기를 잡다",
+  "meaning_en": "To create a certain atmosphere.",
+  "examples": [
+   {
+    "en": "Candles help <b>set the mood</b>.",
+    "ko": "촛불은 분위기를 잡는 데 도움이 돼."
+   }
+  ],
+  "note": "set은 조성하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prepare a meal",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "식사를 준비하다",
+  "meaning_en": "To cook food for eating.",
+  "examples": [
+   {
+    "en": "It takes an hour to <b>prepare the meal</b>.",
+    "ko": "식사 준비하는 데 한 시간 걸려."
+   }
+  ],
+  "note": "cook보다 조금 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "season food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "음식에 간을 하다",
+  "meaning_en": "To add salt, pepper or spices.",
+  "examples": [
+   {
+    "en": "Don't forget to <b>season the food</b>.",
+    "ko": "음식에 간하는 거 잊지 마."
+   }
+  ],
+  "note": "seasoning은 양념이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "taste the soup",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "국 간을 보다",
+  "meaning_en": "To try soup to check its flavor.",
+  "examples": [
+   {
+    "en": "<b>Taste the soup</b> before adding salt.",
+    "ko": "소금 넣기 전에 국 간 좀 봐."
+   }
+  ],
+  "note": "taste는 맛보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stir the sauce",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "소스를 젓다",
+  "meaning_en": "To mix a sauce with a spoon.",
+  "examples": [
+   {
+    "en": "Keep <b>stirring the sauce</b>.",
+    "ko": "소스를 계속 저어."
+   }
+  ],
+  "note": "stir는 젓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "marinate chicken",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "닭고기를 양념에 재우다",
+  "meaning_en": "To soak chicken in sauce before cooking.",
+  "examples": [
+   {
+    "en": "<b>Marinate the chicken</b> overnight.",
+    "ko": "닭고기를 하룻밤 양념에 재워."
+   }
+  ],
+  "note": "marinade는 양념장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "burn the toast",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "토스트를 태우다",
+  "meaning_en": "To cook toast too long.",
+  "examples": [
+   {
+    "en": "I <b>burned the toast</b> again.",
+    "ko": "또 토스트를 태웠어."
+   }
+  ],
+  "note": "burnt toast는 탄 토스트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dine out",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "외식하다",
+  "meaning_en": "To eat at a restaurant.",
+  "examples": [
+   {
+    "en": "We <b>dine out</b> every Friday.",
+    "ko": "우리는 금요일마다 외식해."
+   }
+  ],
+  "note": "eat out보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "count calories",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "칼로리를 계산하다",
+  "meaning_en": "To track how many calories you eat.",
+  "examples": [
+   {
+    "en": "I stopped <b>counting calories</b>.",
+    "ko": "칼로리 계산하는 거 그만뒀어."
+   }
+  ],
+  "note": "calorie는 열량이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cut out sugar",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "설탕을 끊다",
+  "meaning_en": "To stop eating sugar.",
+  "examples": [
+   {
+    "en": "I <b>cut out sugar</b> for a month.",
+    "ko": "한 달 동안 설탕을 끊었어."
+   }
+  ],
+  "note": "cut out은 끊다, 빼다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go vegan",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "비건이 되다",
+  "meaning_en": "To stop eating all animal products.",
+  "examples": [
+   {
+    "en": "She <b>went vegan</b> last year.",
+    "ko": "그녀는 작년에 비건이 됐다."
+   }
+  ],
+  "note": "vegetarian은 채식주의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share a dish",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "요리를 나눠 먹다",
+  "meaning_en": "To eat from the same plate together.",
+  "examples": [
+   {
+    "en": "Let's <b>share a dish</b> and try more.",
+    "ko": "여러 개 먹어 보게 나눠 먹자."
+   }
+  ],
+  "note": "share는 나누다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sit up straight",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "똑바로 앉다",
+  "meaning_en": "To sit with your back straight.",
+  "examples": [
+   {
+    "en": "<b>Sit up straight</b> at your desk.",
+    "ko": "책상에서 똑바로 앉아."
+   }
+  ],
+  "note": "자세 교정할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get some fresh air",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "바람을 쐬다",
+  "meaning_en": "To go outside to breathe clean air.",
+  "examples": [
+   {
+    "en": "Let's go out and <b>get some fresh air</b>.",
+    "ko": "나가서 바람 좀 쐬자."
+   }
+  ],
+  "note": "fresh air는 맑은 공기예요."
+ }
+]

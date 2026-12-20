@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "basic idea",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기본 개념",
+  "meaning_en": "The simple main point.",
+  "examples": [
+   {
+    "en": "The <b>basic idea</b> is easy to understand.",
+    "ko": "기본 개념은 이해하기 쉬워."
+   }
+  ],
+  "note": "basic은 기본적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "minor detail",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사소한 세부 사항",
+  "meaning_en": "A small, unimportant point.",
+  "examples": [
+   {
+    "en": "That's just a <b>minor detail</b>.",
+    "ko": "그건 사소한 부분일 뿐이야."
+   }
+  ],
+  "note": "minor는 작은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "important detail",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "중요한 세부 사항",
+  "meaning_en": "A small but significant point.",
+  "examples": [
+   {
+    "en": "You missed an <b>important detail</b>.",
+    "ko": "중요한 부분을 놓쳤어."
+   }
+  ],
+  "note": "detail은 세부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "simple reason",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "단순한 이유",
+  "meaning_en": "An easy-to-understand cause.",
+  "examples": [
+   {
+    "en": "I left for a <b>simple reason</b>: I was tired.",
+    "ko": "단순한 이유로 떠났어. 피곤했거든."
+   }
+  ],
+  "note": "for the simple reason that ~처럼도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "obvious reason",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "뻔한 이유",
+  "meaning_en": "A reason everyone can see.",
+  "examples": [
+   {
+    "en": "For <b>obvious reasons</b>, I can't tell you.",
+    "ko": "뻔한 이유로 말해 줄 수 없어."
+   }
+  ],
+  "note": "obvious는 명백한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "technical problem",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기술적 문제",
+  "meaning_en": "A problem with machines or systems.",
+  "examples": [
+   {
+    "en": "The flight was delayed by a <b>technical problem</b>.",
+    "ko": "비행기가 기술적 문제로 지연됐다."
+   }
+  ],
+  "note": "technical difficulties도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "health problem",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "건강 문제",
+  "meaning_en": "An illness or medical issue.",
+  "examples": [
+   {
+    "en": "He retired because of <b>health problems</b>.",
+    "ko": "그는 건강 문제로 은퇴했다."
+   }
+  ],
+  "note": "health issue도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "money problem",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈 문제",
+  "meaning_en": "Difficulty with finances.",
+  "examples": [
+   {
+    "en": "They had <b>money problems</b> for years.",
+    "ko": "그들은 수년간 돈 문제를 겪었다."
+   }
+  ],
+  "note": "financial problem이 격식 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "main cause",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "주된 원인",
+  "meaning_en": "The biggest reason something happens.",
+  "examples": [
+   {
+    "en": "Speeding is the <b>main cause</b> of accidents.",
+    "ko": "과속은 사고의 주된 원인이다."
+   }
+  ],
+  "note": "cause는 원인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "direct result",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "직접적인 결과",
+  "meaning_en": "An outcome caused immediately by something.",
+  "examples": [
+   {
+    "en": "The loss was a <b>direct result</b> of bad planning.",
+    "ko": "손실은 계획 부실의 직접적 결과였다."
+   }
+  ],
+  "note": "as a direct result of ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "final result",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최종 결과",
+  "meaning_en": "The last outcome.",
+  "examples": [
+   {
+    "en": "We'll announce the <b>final results</b> tomorrow.",
+    "ko": "최종 결과는 내일 발표합니다."
+   }
+  ],
+  "note": "result는 결과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "end result",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최종 결과물",
+  "meaning_en": "What you finally get after a process.",
+  "examples": [
+   {
+    "en": "The <b>end result</b> was worth the effort.",
+    "ko": "최종 결과물은 노력할 만한 가치가 있었다."
+   }
+  ],
+  "note": "final result와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "positive attitude",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "긍정적인 태도",
+  "meaning_en": "A hopeful way of thinking.",
+  "examples": [
+   {
+    "en": "Keep a <b>positive attitude</b>.",
+    "ko": "긍정적인 태도를 유지해."
+   }
+  ],
+  "note": "attitude는 태도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "negative attitude",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "부정적인 태도",
+  "meaning_en": "A pessimistic way of thinking.",
+  "examples": [
+   {
+    "en": "His <b>negative attitude</b> affects the team.",
+    "ko": "그의 부정적인 태도가 팀에 영향을 준다."
+   }
+  ],
+  "note": "negative는 부정적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad attitude",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "나쁜 태도",
+  "meaning_en": "An unhelpful or rude manner.",
+  "examples": [
+   {
+    "en": "He was fired for his <b>bad attitude</b>.",
+    "ko": "그는 태도가 나빠서 해고됐다."
+   }
+  ],
+  "note": "attitude problem도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slow day",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "한가한 날",
+  "meaning_en": "A day with little activity.",
+  "examples": [
+   {
+    "en": "It's a <b>slow day</b> at the shop.",
+    "ko": "오늘은 가게가 한가해."
+   }
+  ],
+  "note": "busy day의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rare occasion",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "드문 경우",
+  "meaning_en": "Something that happens infrequently.",
+  "examples": [
+   {
+    "en": "On <b>rare occasions</b>, he cooks dinner.",
+    "ko": "드물게 그가 저녁을 한다."
+   }
+  ],
+  "note": "occasion은 경우, 때예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "office party",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회사 파티",
+  "meaning_en": "A party for coworkers.",
+  "examples": [
+   {
+    "en": "Are you going to the <b>office party</b>?",
+    "ko": "회사 파티 갈 거야?"
+   }
+  ],
+  "note": "회식과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first semester",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "1학기",
+  "meaning_en": "The first half of a school year.",
+  "examples": [
+   {
+    "en": "The <b>first semester</b> starts in March.",
+    "ko": "1학기는 3월에 시작한다."
+   }
+  ],
+  "note": "semester는 학기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job opening",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "채용 공고, 빈자리",
+  "meaning_en": "An available position at a company.",
+  "examples": [
+   {
+    "en": "There's a <b>job opening</b> in marketing.",
+    "ko": "마케팅 부서에 자리가 났어."
+   }
+  ],
+  "note": "vacancy라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dream career",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "꿈의 직업",
+  "meaning_en": "The job you most want.",
+  "examples": [
+   {
+    "en": "Teaching is my <b>dream career</b>.",
+    "ko": "교사는 내 꿈의 직업이야."
+   }
+  ],
+  "note": "dream job도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "team spirit",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "팀워크 정신",
+  "meaning_en": "A feeling of loyalty within a team.",
+  "examples": [
+   {
+    "en": "The coach praised their <b>team spirit</b>.",
+    "ko": "코치는 그들의 팀 정신을 칭찬했다."
+   }
+  ],
+  "note": "spirit은 정신이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "company car",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회사 차",
+  "meaning_en": "A car provided by an employer.",
+  "examples": [
+   {
+    "en": "He drives a <b>company car</b>.",
+    "ko": "그는 회사 차를 몬다."
+   }
+  ],
+  "note": "업무용 차량이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "paid leave",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "유급 휴가",
+  "meaning_en": "Time off work with pay.",
+  "examples": [
+   {
+    "en": "We get 15 days of <b>paid leave</b>.",
+    "ko": "우리는 유급 휴가가 15일이다."
+   }
+  ],
+  "note": "unpaid leave는 무급 휴가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monthly salary",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "월급",
+  "meaning_en": "Pay received each month.",
+  "examples": [
+   {
+    "en": "My <b>monthly salary</b> is not enough.",
+    "ko": "월급이 부족해."
+   }
+  ],
+  "note": "salary는 고정급이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay cut",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "임금 삭감",
+  "meaning_en": "A reduction in pay.",
+  "examples": [
+   {
+    "en": "Everyone took a <b>pay cut</b>.",
+    "ko": "모두 임금이 깎였다."
+   }
+  ],
+  "note": "pay raise의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "day job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "본업",
+  "meaning_en": "Your main regular job.",
+  "examples": [
+   {
+    "en": "Don't quit your <b>day job</b>.",
+    "ko": "본업은 그만두지 마."
+   }
+  ],
+  "note": "부업과 대비해서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "receipt number",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "영수증 번호",
+  "meaning_en": "The number on a receipt.",
+  "examples": [
+   {
+    "en": "Can I have your <b>receipt number</b>?",
+    "ko": "영수증 번호 알려 주시겠어요?"
+   }
+  ],
+  "note": "receipt의 p는 묵음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "energy drink",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "에너지 음료",
+  "meaning_en": "A drink with caffeine to boost energy.",
+  "examples": [
+   {
+    "en": "I need an <b>energy drink</b>.",
+    "ko": "에너지 음료가 필요해."
+   }
+  ],
+  "note": "레드불 같은 음료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "early retirement",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "조기 은퇴",
+  "meaning_en": "Stopping work before the usual age.",
+  "examples": [
+   {
+    "en": "He took <b>early retirement</b> at 55.",
+    "ko": "그는 55세에 조기 은퇴했다."
+   }
+  ],
+  "note": "retire는 은퇴하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "retirement plan",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "퇴직 연금",
+  "meaning_en": "A plan to save money for retirement.",
+  "examples": [
+   {
+    "en": "Do you have a <b>retirement plan</b>?",
+    "ko": "퇴직 연금 들어 있어?"
+   }
+  ],
+  "note": "401(k)가 미국의 대표적 연금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "listen closely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "귀 기울여 듣다",
+  "meaning_en": "To listen with full attention.",
+  "examples": [
+   {
+    "en": "<b>Listen closely</b> to the instructions.",
+    "ko": "설명을 잘 들어."
+   }
+  ],
+  "note": "closely는 면밀히예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work closely",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "긴밀히 협력하다",
+  "meaning_en": "To cooperate a lot.",
+  "examples": [
+   {
+    "en": "We <b>work closely</b> with the design team.",
+    "ko": "우리는 디자인팀과 긴밀히 협력한다."
+   }
+  ],
+  "note": "work closely with ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sleep soundly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "푹 자다",
+  "meaning_en": "To sleep deeply.",
+  "examples": [
+   {
+    "en": "The baby <b>slept soundly</b> all night.",
+    "ko": "아기가 밤새 푹 잤다."
+   }
+  ],
+  "note": "sound asleep도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reply promptly",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "신속히 답하다",
+  "meaning_en": "To respond quickly.",
+  "examples": [
+   {
+    "en": "Thanks for <b>replying</b> so <b>promptly</b>.",
+    "ko": "빠르게 답해 주셔서 감사합니다."
+   }
+  ],
+  "note": "prompt는 신속한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apologize profusely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "거듭 사과하다",
+  "meaning_en": "To say sorry many times.",
+  "examples": [
+   {
+    "en": "The waiter <b>apologized profusely</b>.",
+    "ko": "웨이터가 거듭 사과했다."
+   }
+  ],
+  "note": "profusely는 아낌없이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "describe briefly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "간략히 설명하다",
+  "meaning_en": "To explain in a few words.",
+  "examples": [
+   {
+    "en": "Can you <b>describe</b> it <b>briefly</b>?",
+    "ko": "간단히 설명해 줄 수 있어?"
+   }
+  ],
+  "note": "briefly는 짧게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vary widely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "크게 다르다",
+  "meaning_en": "To be very different from case to case.",
+  "examples": [
+   {
+    "en": "Prices <b>vary widely</b>.",
+    "ko": "가격이 천차만별이다."
+   }
+  ],
+  "note": "vary는 다양하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "increase rapidly",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "급격히 증가하다",
+  "meaning_en": "To go up very fast.",
+  "examples": [
+   {
+    "en": "Sales <b>increased rapidly</b>.",
+    "ko": "매출이 급격히 늘었다."
+   }
+  ],
+  "note": "rapidly는 빠르게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change dramatically",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "극적으로 변하다",
+  "meaning_en": "To change a lot.",
+  "examples": [
+   {
+    "en": "The city has <b>changed dramatically</b>.",
+    "ko": "그 도시는 극적으로 변했다."
+   }
+  ],
+  "note": "dramatically는 극적으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "improve greatly",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "크게 향상되다",
+  "meaning_en": "To get much better.",
+  "examples": [
+   {
+    "en": "Your English has <b>improved greatly</b>.",
+    "ko": "네 영어가 많이 늘었어."
+   }
+  ],
+  "note": "greatly는 크게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grow quickly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빨리 자라다, 급성장하다",
+  "meaning_en": "To develop fast.",
+  "examples": [
+   {
+    "en": "Kids <b>grow</b> so <b>quickly</b>.",
+    "ko": "애들은 정말 빨리 커."
+   }
+  ],
+  "note": "grow up은 성장하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sincerely hope",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "진심으로 바라다",
+  "meaning_en": "To truly wish for something.",
+  "examples": [
+   {
+    "en": "I <b>sincerely hope</b> you feel better.",
+    "ko": "진심으로 쾌유를 빌어."
+   }
+  ],
+  "note": "sincerely는 진심으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "truly believe",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "진심으로 믿다",
+  "meaning_en": "To believe strongly.",
+  "examples": [
+   {
+    "en": "I <b>truly believe</b> in you.",
+    "ko": "난 진심으로 널 믿어."
+   }
+  ],
+  "note": "truly는 정말로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clearly remember",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "똑똑히 기억하다",
+  "meaning_en": "To remember well.",
+  "examples": [
+   {
+    "en": "I <b>clearly remember</b> that day.",
+    "ko": "그날을 똑똑히 기억해."
+   }
+  ],
+  "note": "vaguely remember는 어렴풋이 기억하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "barely remember",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "거의 기억나지 않다",
+  "meaning_en": "To remember very little.",
+  "examples": [
+   {
+    "en": "I <b>barely remember</b> my childhood.",
+    "ko": "어린 시절이 거의 기억나지 않아."
+   }
+  ],
+  "note": "barely는 간신히예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "totally forget",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "까맣게 잊다",
+  "meaning_en": "To forget completely.",
+  "examples": [
+   {
+    "en": "I <b>totally forgot</b> about the meeting!",
+    "ko": "회의를 까맣게 잊었어!"
+   }
+  ],
+  "note": "completely forget도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fairly easy",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "꽤 쉬운",
+  "meaning_en": "Quite easy.",
+  "examples": [
+   {
+    "en": "The test was <b>fairly easy</b>.",
+    "ko": "시험은 꽤 쉬웠다."
+   }
+  ],
+  "note": "fairly는 꽤예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extremely important",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "매우 중요한",
+  "meaning_en": "Very important.",
+  "examples": [
+   {
+    "en": "Sleep is <b>extremely important</b>.",
+    "ko": "잠은 매우 중요하다."
+   }
+  ],
+  "note": "extremely는 극도로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extremely difficult",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "매우 어려운",
+  "meaning_en": "Very hard.",
+  "examples": [
+   {
+    "en": "It was <b>extremely difficult</b> to decide.",
+    "ko": "결정하기가 매우 어려웠다."
+   }
+  ],
+  "note": "extremely hard도 같아요."
+ }
+]

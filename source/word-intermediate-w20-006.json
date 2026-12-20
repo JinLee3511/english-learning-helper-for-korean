@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "dead tired",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "녹초가 된",
+  "meaning_en": "Extremely tired.",
+  "examples": [
+   {
+    "en": "I'm <b>dead tired</b> after work.",
+    "ko": "퇴근하고 나니 녹초야."
+   }
+  ],
+  "note": "dead는 강조로 쓰였어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scorching hot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "타는 듯이 더운",
+  "meaning_en": "Extremely hot.",
+  "examples": [
+   {
+    "en": "It's <b>scorching hot</b> outside.",
+    "ko": "밖이 타는 듯이 더워."
+   }
+  ],
+  "note": "scorch는 그을리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pitch dark",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "칠흑같이 어두운",
+  "meaning_en": "Completely dark.",
+  "examples": [
+   {
+    "en": "It was <b>pitch dark</b> in the forest.",
+    "ko": "숲속은 칠흑같이 어두웠다."
+   }
+  ],
+  "note": "pitch-black도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crystal clear",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아주 분명한, 투명한",
+  "meaning_en": "Very clear.",
+  "examples": [
+   {
+    "en": "The water was <b>crystal clear</b>.",
+    "ko": "물이 수정처럼 맑았다."
+   }
+  ],
+  "note": "Is that crystal clear?는 확실히 알겠냐는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spotlessly clean",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "티끌 하나 없이 깨끗한",
+  "meaning_en": "Perfectly clean.",
+  "examples": [
+   {
+    "en": "The kitchen was <b>spotlessly clean</b>.",
+    "ko": "부엌이 티끌 하나 없이 깨끗했다."
+   }
+  ],
+  "note": "spot은 얼룩이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "happily married",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "행복한 결혼 생활을 하는",
+  "meaning_en": "In a good marriage.",
+  "examples": [
+   {
+    "en": "They've been <b>happily married</b> for 30 years.",
+    "ko": "그들은 30년간 행복하게 살았다."
+   }
+  ],
+  "note": "married는 결혼한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "newly married",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "갓 결혼한",
+  "meaning_en": "Recently married.",
+  "examples": [
+   {
+    "en": "The <b>newly married</b> couple moved to Busan.",
+    "ko": "신혼부부는 부산으로 이사했다."
+   }
+  ],
+  "note": "newlyweds는 신혼부부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well paid",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "보수가 좋은",
+  "meaning_en": "Earning good money.",
+  "examples": [
+   {
+    "en": "Engineers are <b>well paid</b>.",
+    "ko": "엔지니어는 보수가 좋다."
+   }
+  ],
+  "note": "명사 앞에선 well-paid로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "badly paid",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "보수가 낮은",
+  "meaning_en": "Earning little money.",
+  "examples": [
+   {
+    "en": "Many care workers are <b>badly paid</b>.",
+    "ko": "많은 돌봄 노동자들이 박봉이다."
+   }
+  ],
+  "note": "poorly paid도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well known",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잘 알려진",
+  "meaning_en": "Famous or familiar to many.",
+  "examples": [
+   {
+    "en": "She's <b>well known</b> in Korea.",
+    "ko": "그녀는 한국에서 잘 알려져 있다."
+   }
+  ],
+  "note": "명사 앞에선 well-known이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "little known",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잘 알려지지 않은",
+  "meaning_en": "Not famous.",
+  "examples": [
+   {
+    "en": "It's a <b>little known</b> fact.",
+    "ko": "잘 알려지지 않은 사실이야."
+   }
+  ],
+  "note": "little-known으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "commonly used",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "흔히 쓰이는",
+  "meaning_en": "Used by many people.",
+  "examples": [
+   {
+    "en": "This word is <b>commonly used</b>.",
+    "ko": "이 단어는 흔히 쓰인다."
+   }
+  ],
+  "note": "commonly는 흔히예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "easily found",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "쉽게 찾을 수 있는",
+  "meaning_en": "Simple to locate.",
+  "examples": [
+   {
+    "en": "The answer is <b>easily found</b> online.",
+    "ko": "답은 온라인에서 쉽게 찾을 수 있다."
+   }
+  ],
+  "note": "easily는 쉽게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "greatly surprised",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "크게 놀란",
+  "meaning_en": "Very surprised.",
+  "examples": [
+   {
+    "en": "I was <b>greatly surprised</b> by the news.",
+    "ko": "그 소식에 크게 놀랐다."
+   }
+  ],
+  "note": "격식 있는 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "awfully nice",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "정말 친절한",
+  "meaning_en": "Very kind.",
+  "examples": [
+   {
+    "en": "That's <b>awfully nice</b> of you.",
+    "ko": "정말 친절하시네요."
+   }
+  ],
+  "note": "awfully는 매우라는 강조어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well aware",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잘 알고 있는",
+  "meaning_en": "Fully knowing something.",
+  "examples": [
+   {
+    "en": "I'm <b>well aware</b> of the risks.",
+    "ko": "위험은 잘 알고 있어."
+   }
+  ],
+  "note": "be aware of ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "read carefully",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "꼼꼼히 읽다",
+  "meaning_en": "To read with attention.",
+  "examples": [
+   {
+    "en": "<b>Read</b> the contract <b>carefully</b>.",
+    "ko": "계약서를 꼼꼼히 읽어."
+   }
+  ],
+  "note": "carefully는 주의 깊게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "agree completely",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전적으로 동의하다",
+  "meaning_en": "To agree 100 percent.",
+  "examples": [
+   {
+    "en": "I <b>agree completely</b>.",
+    "ko": "전적으로 동의해."
+   }
+  ],
+  "note": "totally agree도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "really appreciate",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "정말 감사하다",
+  "meaning_en": "To be very thankful.",
+  "examples": [
+   {
+    "en": "I <b>really appreciate</b> your help.",
+    "ko": "도와줘서 정말 고마워."
+   }
+  ],
+  "note": "appreciate는 감사하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fully understand",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "충분히 이해하다",
+  "meaning_en": "To understand completely.",
+  "examples": [
+   {
+    "en": "I <b>fully understand</b> your situation.",
+    "ko": "네 상황 충분히 이해해."
+   }
+  ],
+  "note": "fully는 완전히예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "completely different",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완전히 다른",
+  "meaning_en": "Not similar at all.",
+  "examples": [
+   {
+    "en": "The two cities are <b>completely different</b>.",
+    "ko": "두 도시는 완전히 다르다."
+   }
+  ],
+  "note": "totally different도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incredibly lucky",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엄청나게 운이 좋은",
+  "meaning_en": "Very fortunate.",
+  "examples": [
+   {
+    "en": "We were <b>incredibly lucky</b>.",
+    "ko": "우리는 엄청나게 운이 좋았다."
+   }
+  ],
+  "note": "incredibly는 믿을 수 없을 만큼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reasonably priced",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격이 적당한",
+  "meaning_en": "At a fair price.",
+  "examples": [
+   {
+    "en": "The hotel is <b>reasonably priced</b>.",
+    "ko": "그 호텔은 가격이 적당하다."
+   }
+  ],
+  "note": "affordable과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bitterly disappointed",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "몹시 실망한",
+  "meaning_en": "Extremely disappointed.",
+  "examples": [
+   {
+    "en": "Fans were <b>bitterly disappointed</b>.",
+    "ko": "팬들은 몹시 실망했다."
+   }
+  ],
+  "note": "bitterly는 몹시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ridiculously expensive",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "터무니없이 비싼",
+  "meaning_en": "Extremely overpriced.",
+  "examples": [
+   {
+    "en": "Rent here is <b>ridiculously expensive</b>.",
+    "ko": "여기 월세는 터무니없이 비싸."
+   }
+  ],
+  "note": "ridiculous는 우스꽝스러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perfectly safe",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아주 안전한",
+  "meaning_en": "Completely safe.",
+  "examples": [
+   {
+    "en": "Don't worry, it's <b>perfectly safe</b>.",
+    "ko": "걱정 마, 아주 안전해."
+   }
+  ],
+  "note": "perfectly는 완벽하게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "steady rain",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "그치지 않는 비",
+  "meaning_en": "Rain that falls continuously.",
+  "examples": [
+   {
+    "en": "<b>Steady rain</b> fell all day.",
+    "ko": "하루 종일 비가 계속 내렸다."
+   }
+  ],
+  "note": "steady는 꾸준한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thick clouds",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "짙은 구름",
+  "meaning_en": "Dense clouds.",
+  "examples": [
+   {
+    "en": "<b>Thick clouds</b> covered the sky.",
+    "ko": "짙은 구름이 하늘을 덮었다."
+   }
+  ],
+  "note": "thick은 두꺼운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "above average",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "평균 이상인",
+  "meaning_en": "Higher than normal.",
+  "examples": [
+   {
+    "en": "Temperatures are <b>above average</b>.",
+    "ko": "기온이 평년보다 높다."
+   }
+  ],
+  "note": "below average는 평균 이하예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "record high",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사상 최고치",
+  "meaning_en": "The highest level ever.",
+  "examples": [
+   {
+    "en": "Prices hit a <b>record high</b>.",
+    "ko": "가격이 사상 최고치를 찍었다."
+   }
+  ],
+  "note": "record low는 최저치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "record low",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사상 최저치",
+  "meaning_en": "The lowest level ever.",
+  "examples": [
+   {
+    "en": "Unemployment fell to a <b>record low</b>.",
+    "ko": "실업률이 사상 최저치로 떨어졌다."
+   }
+  ],
+  "note": "record는 기록적인이라는 형용사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forest fire",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "산불",
+  "meaning_en": "A large fire in a forest.",
+  "examples": [
+   {
+    "en": "The <b>forest fire</b> burned for days.",
+    "ko": "산불이 며칠 동안 계속됐다."
+   }
+  ],
+  "note": "wildfire도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "air pollution",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "대기 오염",
+  "meaning_en": "Dirty, harmful air.",
+  "examples": [
+   {
+    "en": "<b>Air pollution</b> is bad today.",
+    "ko": "오늘 대기 오염이 심해."
+   }
+  ],
+  "note": "fine dust는 미세먼지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "plastic waste",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "플라스틱 쓰레기",
+  "meaning_en": "Thrown-away plastic.",
+  "examples": [
+   {
+    "en": "We must reduce <b>plastic waste</b>.",
+    "ko": "플라스틱 쓰레기를 줄여야 한다."
+   }
+  ],
+  "note": "waste는 쓰레기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "protect nature",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자연을 보호하다",
+  "meaning_en": "To keep the environment safe.",
+  "examples": [
+   {
+    "en": "We all need to <b>protect nature</b>.",
+    "ko": "우리 모두 자연을 보호해야 해."
+   }
+  ],
+  "note": "conservation은 보존이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go green",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "친환경적으로 살다",
+  "meaning_en": "To start living in an eco-friendly way.",
+  "examples": [
+   {
+    "en": "Our office decided to <b>go green</b>.",
+    "ko": "우리 사무실은 친환경으로 가기로 했다."
+   }
+  ],
+  "note": "green은 친환경이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a goal",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "골을 놓치다",
+  "meaning_en": "To fail to score.",
+  "examples": [
+   {
+    "en": "He <b>missed</b> an easy <b>goal</b>.",
+    "ko": "그는 쉬운 골을 놓쳤다."
+   }
+  ],
+  "note": "miss a shot도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tie a game",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "동점을 만들다",
+  "meaning_en": "To make the score equal.",
+  "examples": [
+   {
+    "en": "They <b>tied the game</b> in the last minute.",
+    "ko": "그들은 마지막 순간에 동점을 만들었다."
+   }
+  ],
+  "note": "tie는 무승부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play defense",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "수비하다",
+  "meaning_en": "To try to stop the other team scoring.",
+  "examples": [
+   {
+    "en": "Our team <b>played</b> great <b>defense</b>.",
+    "ko": "우리 팀은 수비를 잘했다."
+   }
+  ],
+  "note": "영국은 defence예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play offense",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "공격하다",
+  "meaning_en": "To try to score.",
+  "examples": [
+   {
+    "en": "They <b>play offense</b> aggressively.",
+    "ko": "그들은 공격적으로 플레이한다."
+   }
+  ],
+  "note": "offense는 공격이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make the team",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "팀에 뽑히다",
+  "meaning_en": "To be selected for a team.",
+  "examples": [
+   {
+    "en": "I finally <b>made the team</b>!",
+    "ko": "드디어 팀에 뽑혔어!"
+   }
+  ],
+  "note": "tryout은 입단 테스트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pull a muscle",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "근육이 결리다",
+  "meaning_en": "To injure a muscle by stretching it too much.",
+  "examples": [
+   {
+    "en": "I <b>pulled a muscle</b> at the gym.",
+    "ko": "헬스장에서 근육이 결렸다."
+   }
+  ],
+  "note": "strain a muscle도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run a marathon",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "마라톤을 뛰다",
+  "meaning_en": "To run a 42 km race.",
+  "examples": [
+   {
+    "en": "She <b>ran a marathon</b> last year.",
+    "ko": "그녀는 작년에 마라톤을 뛰었다."
+   }
+  ],
+  "note": "half marathon은 하프 마라톤이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "join a league",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "리그에 가입하다",
+  "meaning_en": "To become part of a sports competition group.",
+  "examples": [
+   {
+    "en": "He <b>joined a</b> soccer <b>league</b>.",
+    "ko": "그는 축구 리그에 가입했다."
+   }
+  ],
+  "note": "league는 연맹이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cheer for a team",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "팀을 응원하다",
+  "meaning_en": "To shout support for a team.",
+  "examples": [
+   {
+    "en": "We <b>cheered for</b> our <b>team</b>.",
+    "ko": "우리는 우리 팀을 응원했다."
+   }
+  ],
+  "note": "cheer는 환호하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "support a team",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "팀을 응원하다(팬)",
+  "meaning_en": "To be a fan of a team.",
+  "examples": [
+   {
+    "en": "Which <b>team</b> do you <b>support</b>?",
+    "ko": "어느 팀 응원해?"
+   }
+  ],
+  "note": "영국에서 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "watch a game live",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경기를 직관하다",
+  "meaning_en": "To watch a game in person.",
+  "examples": [
+   {
+    "en": "I've never <b>watched a game live</b>.",
+    "ko": "경기를 직관해 본 적이 없어."
+   }
+  ],
+  "note": "live는 [라이브]로 발음해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get front-row seats",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "맨 앞줄 자리를 잡다",
+  "meaning_en": "To get seats closest to the stage.",
+  "examples": [
+   {
+    "en": "We <b>got front-row seats</b>!",
+    "ko": "맨 앞줄 자리를 잡았어!"
+   }
+  ],
+  "note": "front row는 맨 앞줄이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sell out a show",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "공연을 매진시키다",
+  "meaning_en": "To sell all the tickets for a show.",
+  "examples": [
+   {
+    "en": "The band <b>sold out</b> every <b>show</b>.",
+    "ko": "그 밴드는 모든 공연을 매진시켰다."
+   }
+  ],
+  "note": "sold out은 매진된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "release an album",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "앨범을 발매하다",
+  "meaning_en": "To make an album available.",
+  "examples": [
+   {
+    "en": "She <b>released a</b> new <b>album</b> in May.",
+    "ko": "그녀는 5월에 새 앨범을 발매했다."
+   }
+  ],
+  "note": "drop an album은 구어 표현이에요."
+ }
+]

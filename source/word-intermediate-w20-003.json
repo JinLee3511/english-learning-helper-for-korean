@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "have surgery",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "수술을 받다",
+  "meaning_en": "To have a medical operation.",
+  "examples": [
+   {
+    "en": "She <b>had surgery</b> on her knee.",
+    "ko": "그녀는 무릎 수술을 받았다."
+   }
+  ],
+  "note": "operation도 수술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recover from surgery",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "수술에서 회복하다",
+  "meaning_en": "To get better after an operation.",
+  "examples": [
+   {
+    "en": "It took weeks to <b>recover from surgery</b>.",
+    "ko": "수술 후 회복하는 데 몇 주 걸렸다."
+   }
+  ],
+  "note": "recovery는 회복이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get over a cold",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "감기가 낫다",
+  "meaning_en": "To recover from a cold.",
+  "examples": [
+   {
+    "en": "I'm still <b>getting over a cold</b>.",
+    "ko": "아직 감기가 덜 나았어."
+   }
+  ],
+  "note": "get over는 극복하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose your voice",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "목이 쉬다",
+  "meaning_en": "To be unable to speak normally.",
+  "examples": [
+   {
+    "en": "I <b>lost my voice</b> after the concert.",
+    "ko": "콘서트 후에 목이 쉬었다."
+   }
+  ],
+  "note": "hoarse는 쉰 목소리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a rash",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "발진이 생기다",
+  "meaning_en": "To have red, itchy skin.",
+  "examples": [
+   {
+    "en": "I <b>got a rash</b> from the new soap.",
+    "ko": "새 비누 때문에 발진이 생겼다."
+   }
+  ],
+  "note": "rash는 성급한이라는 형용사도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get vaccinated",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "백신을 맞다",
+  "meaning_en": "To receive a vaccine.",
+  "examples": [
+   {
+    "en": "Have you <b>gotten vaccinated</b>?",
+    "ko": "백신 맞았어?"
+   }
+  ],
+  "note": "vaccine은 백신이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "book a checkup",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "건강 검진을 예약하다",
+  "meaning_en": "To schedule a routine medical exam.",
+  "examples": [
+   {
+    "en": "I need to <b>book a checkup</b>.",
+    "ko": "건강 검진 예약해야 해."
+   }
+  ],
+  "note": "checkup은 검진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill a cavity",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "충치를 때우다",
+  "meaning_en": "To repair a hole in a tooth.",
+  "examples": [
+   {
+    "en": "The dentist <b>filled</b> two <b>cavities</b>.",
+    "ko": "치과 의사가 충치 두 개를 때웠다."
+   }
+  ],
+  "note": "cavity는 충치 구멍이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pull a tooth",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "이를 뽑다",
+  "meaning_en": "To remove a tooth.",
+  "examples": [
+   {
+    "en": "The dentist had to <b>pull a tooth</b>.",
+    "ko": "치과 의사가 이를 하나 뽑아야 했다."
+   }
+  ],
+  "note": "extract는 격식 있는 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get contacts",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "콘택트렌즈를 맞추다",
+  "meaning_en": "To start wearing contact lenses.",
+  "examples": [
+   {
+    "en": "I'm thinking of <b>getting contacts</b>.",
+    "ko": "렌즈 맞출까 생각 중이야."
+   }
+  ],
+  "note": "contacts는 contact lenses의 줄임말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "need stitches",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "꿰매야 하다",
+  "meaning_en": "To need a wound sewn closed.",
+  "examples": [
+   {
+    "en": "The cut was deep, so he <b>needed stitches</b>.",
+    "ko": "상처가 깊어서 그는 꿰매야 했다."
+   }
+  ],
+  "note": "stitch는 바늘땀이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel overwhelmed",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "압도되다, 벅차다",
+  "meaning_en": "To feel there is too much to handle.",
+  "examples": [
+   {
+    "en": "I <b>feel overwhelmed</b> by all this work.",
+    "ko": "일이 너무 많아서 벅차."
+   }
+  ],
+  "note": "overwhelm은 압도하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "try a new restaurant",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "새 식당에 가 보다",
+  "meaning_en": "To eat somewhere for the first time.",
+  "examples": [
+   {
+    "en": "Let's <b>try a new restaurant</b> tonight.",
+    "ko": "오늘 밤엔 새 식당 가 보자."
+   }
+  ],
+  "note": "try는 시도하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pitch an idea",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "아이디어를 제안하다",
+  "meaning_en": "To present an idea to persuade others.",
+  "examples": [
+   {
+    "en": "She <b>pitched</b> her <b>idea</b> to investors.",
+    "ko": "그녀는 투자자들에게 아이디어를 제안했다."
+   }
+  ],
+  "note": "pitch는 홍보, 제안이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share an idea",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "아이디어를 공유하다",
+  "meaning_en": "To tell others your idea.",
+  "examples": [
+   {
+    "en": "Can I <b>share an idea</b>?",
+    "ko": "아이디어 하나 말해도 될까요?"
+   }
+  ],
+  "note": "share는 나누다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "approve a proposal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제안을 승인하다",
+  "meaning_en": "To officially accept a plan.",
+  "examples": [
+   {
+    "en": "The manager <b>approved the proposal</b>.",
+    "ko": "매니저가 제안을 승인했다."
+   }
+  ],
+  "note": "approval은 승인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "review a contract",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약서를 검토하다",
+  "meaning_en": "To read a contract carefully.",
+  "examples": [
+   {
+    "en": "Have a lawyer <b>review the contract</b>.",
+    "ko": "변호사에게 계약서를 검토받아."
+   }
+  ],
+  "note": "review는 검토하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "negotiate a salary",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "연봉을 협상하다",
+  "meaning_en": "To discuss how much you will be paid.",
+  "examples": [
+   {
+    "en": "Don't be afraid to <b>negotiate</b> your <b>salary</b>.",
+    "ko": "연봉 협상을 두려워하지 마."
+   }
+  ],
+  "note": "salary는 연봉, 월급이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interview a candidate",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "지원자를 면접하다",
+  "meaning_en": "To ask a job applicant questions.",
+  "examples": [
+   {
+    "en": "We <b>interviewed</b> five <b>candidates</b> today.",
+    "ko": "오늘 지원자 다섯 명을 면접했다."
+   }
+  ],
+  "note": "candidate는 후보자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hire staff",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직원을 채용하다",
+  "meaning_en": "To employ new workers.",
+  "examples": [
+   {
+    "en": "The store is <b>hiring staff</b> for summer.",
+    "ko": "그 가게는 여름 직원을 채용 중이다."
+   }
+  ],
+  "note": "staff는 직원 전체예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "train new staff",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "신입 직원을 교육하다",
+  "meaning_en": "To teach new employees their work.",
+  "examples": [
+   {
+    "en": "I'm in charge of <b>training new staff</b>.",
+    "ko": "나는 신입 직원 교육 담당이야."
+   }
+  ],
+  "note": "training은 교육, 연수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "onboard employees",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "신입 사원을 적응시키다",
+  "meaning_en": "To help new workers start their jobs.",
+  "examples": [
+   {
+    "en": "HR <b>onboards</b> new <b>employees</b> in the first week.",
+    "ko": "인사팀이 첫 주에 신입 사원 적응을 돕는다."
+   }
+  ],
+  "note": "onboarding은 입사 적응 과정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "receive feedback",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "피드백을 받다",
+  "meaning_en": "To get comments on your work.",
+  "examples": [
+   {
+    "en": "I <b>received</b> helpful <b>feedback</b> from my boss.",
+    "ko": "상사에게 도움 되는 피드백을 받았다."
+   }
+  ],
+  "note": "feedback은 셀 수 없어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set priorities",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "우선순위를 정하다",
+  "meaning_en": "To decide what is most important.",
+  "examples": [
+   {
+    "en": "You need to <b>set priorities</b>.",
+    "ko": "우선순위를 정해야 해."
+   }
+  ],
+  "note": "priority는 우선순위예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "delegate tasks",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "업무를 위임하다",
+  "meaning_en": "To give work to others.",
+  "examples": [
+   {
+    "en": "A good manager <b>delegates tasks</b>.",
+    "ko": "좋은 매니저는 업무를 위임한다."
+   }
+  ],
+  "note": "delegate는 대표자라는 명사도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "assign a task",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "업무를 배정하다",
+  "meaning_en": "To give someone a job to do.",
+  "examples": [
+   {
+    "en": "She <b>assigned</b> me <b>a task</b>.",
+    "ko": "그녀가 나에게 업무를 배정했다."
+   }
+  ],
+  "note": "assignment는 과제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "follow up on",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "후속 조치를 하다",
+  "meaning_en": "To check or act further on something.",
+  "examples": [
+   {
+    "en": "I'll <b>follow up on</b> that tomorrow.",
+    "ko": "그건 내일 다시 확인할게요."
+   }
+  ],
+  "note": "follow-up은 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "send a reminder",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "알림을 보내다",
+  "meaning_en": "To remind someone with a message.",
+  "examples": [
+   {
+    "en": "I'll <b>send a reminder</b> before the meeting.",
+    "ko": "회의 전에 알림 보낼게요."
+   }
+  ],
+  "note": "reminder는 상기시키는 것이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cc someone",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "참조로 넣다",
+  "meaning_en": "To add someone as a copy on an email.",
+  "examples": [
+   {
+    "en": "Please <b>cc</b> me on that email.",
+    "ko": "그 메일에 저도 참조로 넣어 주세요."
+   }
+  ],
+  "note": "cc는 carbon copy예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run late for a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의에 늦다",
+  "meaning_en": "To be late for a meeting.",
+  "examples": [
+   {
+    "en": "Sorry, I'm <b>running late for a meeting</b>.",
+    "ko": "미안, 회의에 늦을 것 같아."
+   }
+  ],
+  "note": "run late는 늦어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lead a team",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "팀을 이끌다",
+  "meaning_en": "To be in charge of a group.",
+  "examples": [
+   {
+    "en": "She <b>leads a team</b> of ten.",
+    "ko": "그녀는 열 명짜리 팀을 이끈다."
+   }
+  ],
+  "note": "team leader는 팀장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "manage a project",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "프로젝트를 관리하다",
+  "meaning_en": "To organize and control a project.",
+  "examples": [
+   {
+    "en": "He <b>manages</b> the <b>project</b> from start to end.",
+    "ko": "그가 프로젝트를 처음부터 끝까지 관리한다."
+   }
+  ],
+  "note": "project manager는 PM이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "launch a project",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "프로젝트를 시작하다",
+  "meaning_en": "To begin a new project.",
+  "examples": [
+   {
+    "en": "We <b>launched the project</b> in May.",
+    "ko": "우리는 5월에 프로젝트를 시작했다."
+   }
+  ],
+  "note": "launch는 출시하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrap up a project",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "프로젝트를 마무리하다",
+  "meaning_en": "To finish a project.",
+  "examples": [
+   {
+    "en": "Let's <b>wrap up the project</b> this week.",
+    "ko": "이번 주에 프로젝트를 마무리하자."
+   }
+  ],
+  "note": "wrap up은 끝내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "close a sale",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "판매를 성사시키다",
+  "meaning_en": "To complete a sale.",
+  "examples": [
+   {
+    "en": "He <b>closed the sale</b> in one call.",
+    "ko": "그는 전화 한 통으로 판매를 성사시켰다."
+   }
+  ],
+  "note": "close a deal도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a sale",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "물건을 팔다",
+  "meaning_en": "To sell something to a customer.",
+  "examples": [
+   {
+    "en": "I didn't <b>make a</b> single <b>sale</b> today.",
+    "ko": "오늘 하나도 못 팔았어."
+   }
+  ],
+  "note": "sale은 판매예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meet a client",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객을 만나다",
+  "meaning_en": "To have a meeting with a customer.",
+  "examples": [
+   {
+    "en": "I'm <b>meeting a client</b> at two.",
+    "ko": "2시에 고객 미팅이 있어."
+   }
+  ],
+  "note": "client는 고객, 의뢰인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "entertain clients",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객을 접대하다",
+  "meaning_en": "To take customers out for food or fun.",
+  "examples": [
+   {
+    "en": "He often <b>entertains clients</b> at dinner.",
+    "ko": "그는 자주 저녁에 고객을 접대한다."
+   }
+  ],
+  "note": "entertain은 즐겁게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give a talk",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "강연하다",
+  "meaning_en": "To speak to a group about a topic.",
+  "examples": [
+   {
+    "en": "She <b>gave a talk</b> on AI.",
+    "ko": "그녀는 AI에 대해 강연했다."
+   }
+  ],
+  "note": "talk은 강연이라는 명사도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "network with people",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "인맥을 쌓다",
+  "meaning_en": "To meet people for work connections.",
+  "examples": [
+   {
+    "en": "Conferences are great for <b>networking with people</b>.",
+    "ko": "학회는 인맥 쌓기에 좋다."
+   }
+  ],
+  "note": "networking은 인맥 형성이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ask for feedback",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "피드백을 요청하다",
+  "meaning_en": "To request comments on your work.",
+  "examples": [
+   {
+    "en": "Don't be afraid to <b>ask for feedback</b>.",
+    "ko": "피드백 요청을 두려워하지 마."
+   }
+  ],
+  "note": "ask for는 요청하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "use up vacation days",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "휴가를 다 쓰다",
+  "meaning_en": "To take all your paid days off.",
+  "examples": [
+   {
+    "en": "I <b>used up</b> all my <b>vacation days</b>.",
+    "ko": "휴가를 다 써 버렸어."
+   }
+  ],
+  "note": "use up은 다 써 버리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work a shift",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "교대 근무를 하다",
+  "meaning_en": "To work a set period of time.",
+  "examples": [
+   {
+    "en": "I <b>work</b> the night <b>shift</b> on Fridays.",
+    "ko": "금요일엔 야간 근무를 해."
+   }
+  ],
+  "note": "shift는 교대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cover a shift",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "근무를 대신 서다",
+  "meaning_en": "To work instead of a coworker.",
+  "examples": [
+   {
+    "en": "Can you <b>cover</b> my <b>shift</b> tomorrow?",
+    "ko": "내일 내 근무 대신 서 줄 수 있어?"
+   }
+  ],
+  "note": "cover for someone도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swap shifts",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "근무를 바꾸다",
+  "meaning_en": "To exchange work times with someone.",
+  "examples": [
+   {
+    "en": "Let's <b>swap shifts</b> this week.",
+    "ko": "이번 주에 근무 바꾸자."
+   }
+  ],
+  "note": "swap은 교환하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "commute to work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "출퇴근하다",
+  "meaning_en": "To travel to work regularly.",
+  "examples": [
+   {
+    "en": "I <b>commute to work</b> by train.",
+    "ko": "나는 기차로 출퇴근해."
+   }
+  ],
+  "note": "commuter는 통근자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a bonus",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "보너스를 받다",
+  "meaning_en": "To receive extra pay.",
+  "examples": [
+   {
+    "en": "Everyone <b>got a bonus</b> this year.",
+    "ko": "올해 모두 보너스를 받았다."
+   }
+  ],
+  "note": "year-end bonus는 연말 상여금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "receive a pay raise",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "임금 인상을 받다",
+  "meaning_en": "To get higher pay.",
+  "examples": [
+   {
+    "en": "She <b>received a pay raise</b> in March.",
+    "ko": "그녀는 3월에 임금이 올랐다."
+   }
+  ],
+  "note": "영국은 pay rise예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "file a report",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "보고서를 제출하다",
+  "meaning_en": "To officially submit a report.",
+  "examples": [
+   {
+    "en": "I have to <b>file a report</b> by Friday.",
+    "ko": "금요일까지 보고서를 제출해야 해."
+   }
+  ],
+  "note": "file은 정식으로 제출하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solve an issue",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "문제를 해결하다",
+  "meaning_en": "To fix a problem.",
+  "examples": [
+   {
+    "en": "IT <b>solved the issue</b> quickly.",
+    "ko": "IT팀이 문제를 빨리 해결했다."
+   }
+  ],
+  "note": "issue는 문제, 사안이에요."
+ }
+]

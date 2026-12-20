@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "pass a budget",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "예산안을 통과시키다",
+  "meaning_en": "To officially approve a spending plan.",
+  "examples": [
+   {
+    "en": "The council <b>passed the budget</b> last night.",
+    "ko": "의회가 어젯밤 예산안을 통과시켰다."
+   }
+  ],
+  "note": "budget은 예산이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cut spending",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지출을 삭감하다",
+  "meaning_en": "To spend less money.",
+  "examples": [
+   {
+    "en": "The government plans to <b>cut spending</b>.",
+    "ko": "정부는 지출을 삭감할 계획이다."
+   }
+  ],
+  "note": "spending은 지출이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lower prices",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격을 내리다",
+  "meaning_en": "To make prices cheaper.",
+  "examples": [
+   {
+    "en": "The store <b>lowered prices</b> for the sale.",
+    "ko": "그 가게는 세일을 위해 가격을 내렸다."
+   }
+  ],
+  "note": "lower는 낮추다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prices go up",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "물가가 오르다",
+  "meaning_en": "For costs to increase.",
+  "examples": [
+   {
+    "en": "<b>Prices go up</b> every year.",
+    "ko": "물가는 매년 오른다."
+   }
+  ],
+  "note": "rise도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep prices down",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "가격을 낮게 유지하다",
+  "meaning_en": "To stop prices from rising.",
+  "examples": [
+   {
+    "en": "They buy in bulk to <b>keep prices down</b>.",
+    "ko": "그들은 가격을 낮추려고 대량으로 산다."
+   }
+  ],
+  "note": "keep down은 억제하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay a fortune",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "거금을 들이다",
+  "meaning_en": "To pay a lot of money.",
+  "examples": [
+   {
+    "en": "We <b>paid a fortune</b> for the tickets.",
+    "ko": "표 사느라 거금을 들였다."
+   }
+  ],
+  "note": "fortune은 큰돈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "charge a fee",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "수수료를 받다",
+  "meaning_en": "To ask for money for a service.",
+  "examples": [
+   {
+    "en": "The bank <b>charges a fee</b> for transfers.",
+    "ko": "은행은 이체 수수료를 받는다."
+   }
+  ],
+  "note": "fee는 수수료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay interest",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "이자를 내다",
+  "meaning_en": "To pay extra money on a loan.",
+  "examples": [
+   {
+    "en": "You'll <b>pay interest</b> on the loan.",
+    "ko": "대출에 이자를 내게 될 거야."
+   }
+  ],
+  "note": "interest는 이자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "earn interest",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "이자를 받다",
+  "meaning_en": "To get money from savings.",
+  "examples": [
+   {
+    "en": "Your savings <b>earn interest</b> every month.",
+    "ko": "저축에 매달 이자가 붙는다."
+   }
+  ],
+  "note": "earn은 벌다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buy on credit",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "외상으로 사다",
+  "meaning_en": "To buy now and pay later.",
+  "examples": [
+   {
+    "en": "Don't <b>buy</b> too much <b>on credit</b>.",
+    "ko": "너무 많이 외상으로 사지 마."
+   }
+  ],
+  "note": "credit은 신용이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "max out a card",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "카드 한도를 다 쓰다",
+  "meaning_en": "To use all the credit on a card.",
+  "examples": [
+   {
+    "en": "I <b>maxed out</b> my credit <b>card</b>.",
+    "ko": "신용카드 한도를 다 썼어."
+   }
+  ],
+  "note": "max는 최대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run up a debt",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "빚을 지다",
+  "meaning_en": "To let debt increase.",
+  "examples": [
+   {
+    "en": "He <b>ran up a</b> huge <b>debt</b>.",
+    "ko": "그는 엄청난 빚을 졌다."
+   }
+  ],
+  "note": "run up은 늘리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get into debt",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "빚을 지게 되다",
+  "meaning_en": "To start owing money.",
+  "examples": [
+   {
+    "en": "Many students <b>get into debt</b>.",
+    "ko": "많은 학생이 빚을 지게 된다."
+   }
+  ],
+  "note": "in debt는 빚진 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get out of debt",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "빚에서 벗어나다",
+  "meaning_en": "To repay all you owe.",
+  "examples": [
+   {
+    "en": "It took five years to <b>get out of debt</b>.",
+    "ko": "빚에서 벗어나는 데 5년 걸렸다."
+   }
+  ],
+  "note": "debt-free는 빚 없는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live paycheck to paycheck",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "월급으로 근근이 살다",
+  "meaning_en": "To spend all your pay before the next payday.",
+  "examples": [
+   {
+    "en": "Many families <b>live paycheck to paycheck</b>.",
+    "ko": "많은 가정이 월급으로 근근이 산다."
+   }
+  ],
+  "note": "paycheck은 급료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "haggle over prices",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격을 흥정하다",
+  "meaning_en": "To argue about the price.",
+  "examples": [
+   {
+    "en": "Tourists <b>haggle over prices</b> at the market.",
+    "ko": "관광객들은 시장에서 가격을 흥정한다."
+   }
+  ],
+  "note": "haggle은 흥정하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offer a discount",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "할인을 제공하다",
+  "meaning_en": "To give a lower price.",
+  "examples": [
+   {
+    "en": "They <b>offer a discount</b> to students.",
+    "ko": "그들은 학생 할인을 해 준다."
+   }
+  ],
+  "note": "discount는 할인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ask for a discount",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "깎아 달라고 하다",
+  "meaning_en": "To request a lower price.",
+  "examples": [
+   {
+    "en": "It doesn't hurt to <b>ask for a discount</b>.",
+    "ko": "깎아 달라고 해서 손해 볼 건 없어."
+   }
+  ],
+  "note": "Can you give me a discount?도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get ripped off",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "바가지를 쓰다",
+  "meaning_en": "To pay too much because you were cheated.",
+  "examples": [
+   {
+    "en": "I think I <b>got ripped off</b>.",
+    "ko": "바가지 쓴 것 같아."
+   }
+  ],
+  "note": "rip-off는 바가지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "return for a refund",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "환불하려고 반품하다",
+  "meaning_en": "To give back an item to get your money back.",
+  "examples": [
+   {
+    "en": "I <b>returned</b> the shoes <b>for a refund</b>.",
+    "ko": "신발을 반품하고 환불받았다."
+   }
+  ],
+  "note": "refund는 환불이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep the receipt",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "영수증을 보관하다",
+  "meaning_en": "To save proof of purchase.",
+  "examples": [
+   {
+    "en": "<b>Keep the receipt</b> in case you return it.",
+    "ko": "반품할 수도 있으니 영수증 챙겨."
+   }
+  ],
+  "note": "receipt의 p는 묵음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check the label",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "라벨을 확인하다",
+  "meaning_en": "To read the information tag.",
+  "examples": [
+   {
+    "en": "<b>Check the label</b> for washing instructions.",
+    "ko": "세탁 방법은 라벨을 확인해."
+   }
+  ],
+  "note": "label은 상표, 꼬리표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check the expiration date",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "유통기한을 확인하다",
+  "meaning_en": "To look at when food expires.",
+  "examples": [
+   {
+    "en": "Always <b>check the expiration date</b>.",
+    "ko": "항상 유통기한을 확인해."
+   }
+  ],
+  "note": "영국은 use-by date라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go bad",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "상하다",
+  "meaning_en": "For food to spoil.",
+  "examples": [
+   {
+    "en": "The milk <b>went bad</b>.",
+    "ko": "우유가 상했다."
+   }
+  ],
+  "note": "spoil도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go stale",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "눅눅해지다, 딱딱해지다",
+  "meaning_en": "For bread or snacks to lose freshness.",
+  "examples": [
+   {
+    "en": "The chips <b>went stale</b>.",
+    "ko": "과자가 눅눅해졌다."
+   }
+  ],
+  "note": "stale은 신선하지 않은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "warm up soup",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "수프를 데우다",
+  "meaning_en": "To heat soup again.",
+  "examples": [
+   {
+    "en": "I'll <b>warm up</b> some <b>soup</b>.",
+    "ko": "수프 좀 데울게."
+   }
+  ],
+  "note": "warm up은 데우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freeze leftovers",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "남은 음식을 얼리다",
+  "meaning_en": "To put extra food in the freezer.",
+  "examples": [
+   {
+    "en": "You can <b>freeze</b> the <b>leftovers</b>.",
+    "ko": "남은 음식은 얼려도 돼."
+   }
+  ],
+  "note": "freezer는 냉동실이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thaw meat",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "고기를 해동하다",
+  "meaning_en": "To let frozen meat become soft.",
+  "examples": [
+   {
+    "en": "<b>Thaw the meat</b> in the fridge overnight.",
+    "ko": "고기는 냉장고에서 밤새 해동해."
+   }
+  ],
+  "note": "defrost와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "defrost the fridge",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "냉장고 성에를 제거하다",
+  "meaning_en": "To melt ice built up in a fridge.",
+  "examples": [
+   {
+    "en": "We need to <b>defrost the fridge</b>.",
+    "ko": "냉장고 성에를 제거해야 해."
+   }
+  ],
+  "note": "defrost는 해동하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "restock shelves",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "진열대를 다시 채우다",
+  "meaning_en": "To put more products on store shelves.",
+  "examples": [
+   {
+    "en": "Staff <b>restock shelves</b> every night.",
+    "ko": "직원들이 매일 밤 진열대를 다시 채운다."
+   }
+  ],
+  "note": "stock은 재고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make an appearance",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "모습을 드러내다",
+  "meaning_en": "To show up somewhere briefly.",
+  "examples": [
+   {
+    "en": "The star <b>made an appearance</b> at the party.",
+    "ko": "그 스타가 파티에 모습을 드러냈다."
+   }
+  ],
+  "note": "appearance는 출현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave an impression",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "인상을 남기다",
+  "meaning_en": "To make people remember you.",
+  "examples": [
+   {
+    "en": "Her speech <b>left an impression</b> on me.",
+    "ko": "그녀의 연설이 내게 인상을 남겼다."
+   }
+  ],
+  "note": "impression은 인상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lasting impression",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "오래 남는 인상",
+  "meaning_en": "An effect that stays in memory.",
+  "examples": [
+   {
+    "en": "The trip made a <b>lasting impression</b>.",
+    "ko": "그 여행은 오래도록 기억에 남았다."
+   }
+  ],
+  "note": "lasting은 지속되는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrong impression",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "잘못된 인상",
+  "meaning_en": "A mistaken idea about someone.",
+  "examples": [
+   {
+    "en": "I don't want to give the <b>wrong impression</b>.",
+    "ko": "오해를 사고 싶지 않아."
+   }
+  ],
+  "note": "get the wrong idea와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give the impression",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "인상을 주다",
+  "meaning_en": "To make people think something.",
+  "examples": [
+   {
+    "en": "He <b>gives the impression</b> that he's rich.",
+    "ko": "그는 부자인 것 같은 인상을 준다."
+   }
+  ],
+  "note": "give the impression that ~처럼 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a contribution",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기여하다",
+  "meaning_en": "To help achieve something.",
+  "examples": [
+   {
+    "en": "She <b>made a</b> big <b>contribution</b> to the team.",
+    "ko": "그녀는 팀에 크게 기여했다."
+   }
+  ],
+  "note": "contribute는 기여하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "do volunteer work",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자원봉사를 하다",
+  "meaning_en": "To work without pay to help others.",
+  "examples": [
+   {
+    "en": "I <b>do volunteer work</b> on weekends.",
+    "ko": "주말마다 자원봉사를 해."
+   }
+  ],
+  "note": "volunteer work는 봉사 활동이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold a fundraiser",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "모금 행사를 열다",
+  "meaning_en": "To organize an event to raise money.",
+  "examples": [
+   {
+    "en": "The school <b>held a fundraiser</b>.",
+    "ko": "학교가 모금 행사를 열었다."
+   }
+  ],
+  "note": "fundraiser는 모금 행사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold a referendum",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "국민투표를 실시하다",
+  "meaning_en": "To let the public vote on one issue.",
+  "examples": [
+   {
+    "en": "The country <b>held a referendum</b> on the issue.",
+    "ko": "그 나라는 그 문제로 국민투표를 실시했다."
+   }
+  ],
+  "note": "referendum은 국민투표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep a journal",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일기를 쓰다",
+  "meaning_en": "To write regularly about your life.",
+  "examples": [
+   {
+    "en": "I've <b>kept a journal</b> for years.",
+    "ko": "나는 수년간 일기를 써 왔다."
+   }
+  ],
+  "note": "journal은 일지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cross off a list",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "목록에서 지우다",
+  "meaning_en": "To draw a line through a done item.",
+  "examples": [
+   {
+    "en": "I <b>crossed</b> it <b>off</b> my <b>list</b>.",
+    "ko": "그건 목록에서 지웠어."
+   }
+  ],
+  "note": "check off도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stick to a plan",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "계획을 고수하다",
+  "meaning_en": "To follow a plan without changing it.",
+  "examples": [
+   {
+    "en": "Let's <b>stick to the plan</b>.",
+    "ko": "계획대로 하자."
+   }
+  ],
+  "note": "stick to는 고수하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clean out a closet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "옷장을 정리하다",
+  "meaning_en": "To remove unwanted things from a closet.",
+  "examples": [
+   {
+    "en": "I <b>cleaned out</b> my <b>closet</b> this weekend.",
+    "ko": "이번 주말에 옷장을 정리했다."
+   }
+  ],
+  "note": "clean out은 싹 치우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "declutter your room",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "방을 정리하다",
+  "meaning_en": "To remove unnecessary things.",
+  "examples": [
+   {
+    "en": "<b>Declutter your room</b> to feel calmer.",
+    "ko": "방을 정리하면 마음이 편해져."
+   }
+  ],
+  "note": "clutter는 잡동사니예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "donate old clothes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "헌 옷을 기부하다",
+  "meaning_en": "To give used clothes to charity.",
+  "examples": [
+   {
+    "en": "I <b>donated</b> my <b>old clothes</b>.",
+    "ko": "헌 옷을 기부했다."
+   }
+  ],
+  "note": "donation bin은 기부함이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sell old stuff",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "안 쓰는 물건을 팔다",
+  "meaning_en": "To sell things you no longer need.",
+  "examples": [
+   {
+    "en": "I <b>sold</b> my <b>old stuff</b> online.",
+    "ko": "안 쓰는 물건을 온라인에서 팔았다."
+   }
+  ],
+  "note": "stuff는 물건이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "move house",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이사하다",
+  "meaning_en": "To move to a new home.",
+  "examples": [
+   {
+    "en": "We're <b>moving house</b> next month.",
+    "ko": "우리 다음 달에 이사해."
+   }
+  ],
+  "note": "영국식 표현이고 미국은 move만 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hire movers",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이삿짐센터를 부르다",
+  "meaning_en": "To pay people to move your things.",
+  "examples": [
+   {
+    "en": "We <b>hired movers</b> this time.",
+    "ko": "이번엔 이삿짐센터를 불렀다."
+   }
+  ],
+  "note": "moving company는 이삿짐 업체예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change your address",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주소를 변경하다",
+  "meaning_en": "To update where you live officially.",
+  "examples": [
+   {
+    "en": "Remember to <b>change your address</b> at the bank.",
+    "ko": "은행에 주소 변경하는 거 잊지 마."
+   }
+  ],
+  "note": "address는 주소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forward mail",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "우편물을 전송하다",
+  "meaning_en": "To send mail to a new address.",
+  "examples": [
+   {
+    "en": "The post office will <b>forward</b> your <b>mail</b>.",
+    "ko": "우체국이 우편물을 새 주소로 보내 준다."
+   }
+  ],
+  "note": "forward는 전달하다예요."
+ }
+]

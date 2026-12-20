@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "rainy day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "비 오는 날",
+  "meaning_en": "A day with rain.",
+  "examples": [
+   {
+    "en": "I like to read on a <b>rainy day</b>.",
+    "ko": "비 오는 날엔 책 읽는 게 좋아."
+   }
+  ],
+  "note": "rainy는 비가 오는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sunny day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "화창한 날",
+  "meaning_en": "A day with lots of sun.",
+  "examples": [
+   {
+    "en": "It's a <b>sunny day</b>. Let's go out.",
+    "ko": "날씨 화창하다. 나가자."
+   }
+  ],
+  "note": "sunny는 햇살 좋은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "windy day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바람 부는 날",
+  "meaning_en": "A day with strong wind.",
+  "examples": [
+   {
+    "en": "It's a <b>windy day</b>, so hold your hat.",
+    "ko": "바람 부는 날이니 모자 잡아."
+   }
+  ],
+  "note": "windy는 바람 부는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cold day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "추운 날",
+  "meaning_en": "A day when it is cold.",
+  "examples": [
+   {
+    "en": "Wear a scarf on a <b>cold day</b>.",
+    "ko": "추운 날엔 목도리를 해."
+   }
+  ],
+  "note": "cold는 추운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "더운 날",
+  "meaning_en": "A day when it is hot.",
+  "examples": [
+   {
+    "en": "Ice cream is great on a <b>hot day</b>.",
+    "ko": "더운 날엔 아이스크림이 최고야."
+   }
+  ],
+  "note": "hot은 더운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "busy week",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바쁜 한 주",
+  "meaning_en": "A week with lots to do.",
+  "examples": [
+   {
+    "en": "I had a <b>busy week</b>.",
+    "ko": "바쁜 한 주였어."
+   }
+  ],
+  "note": "busy는 바쁜이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "every day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "매일",
+  "meaning_en": "Each day.",
+  "examples": [
+   {
+    "en": "I walk my dog <b>every day</b>.",
+    "ko": "나는 매일 개를 산책시켜."
+   }
+  ],
+  "note": "everyday(형용사)와 띄어쓰기가 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "every morning",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "매일 아침",
+  "meaning_en": "Each morning.",
+  "examples": [
+   {
+    "en": "I drink coffee <b>every morning</b>.",
+    "ko": "매일 아침 커피를 마셔."
+   }
+  ],
+  "note": "every + 시간은 매 ~마다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "every night",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "매일 밤",
+  "meaning_en": "Each night.",
+  "examples": [
+   {
+    "en": "I read <b>every night</b>.",
+    "ko": "매일 밤 책을 읽어."
+   }
+  ],
+  "note": "night은 밤이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "all day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "하루 종일",
+  "meaning_en": "The whole day.",
+  "examples": [
+   {
+    "en": "It rained <b>all day</b>.",
+    "ko": "하루 종일 비가 왔어."
+   }
+  ],
+  "note": "all day long도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "all night",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "밤새",
+  "meaning_en": "The whole night.",
+  "examples": [
+   {
+    "en": "I studied <b>all night</b>.",
+    "ko": "밤새 공부했어."
+   }
+  ],
+  "note": "all-nighter는 밤샘이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "once a week",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일주일에 한 번",
+  "meaning_en": "One time each week.",
+  "examples": [
+   {
+    "en": "I go swimming <b>once a week</b>.",
+    "ko": "일주일에 한 번 수영하러 가."
+   }
+  ],
+  "note": "once는 한 번이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "twice a day",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "하루에 두 번",
+  "meaning_en": "Two times each day.",
+  "examples": [
+   {
+    "en": "Brush your teeth <b>twice a day</b>.",
+    "ko": "하루에 두 번 이를 닦아."
+   }
+  ],
+  "note": "twice는 두 번이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "three times a week",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "일주일에 세 번",
+  "meaning_en": "Three times each week.",
+  "examples": [
+   {
+    "en": "I exercise <b>three times a week</b>.",
+    "ko": "일주일에 세 번 운동해."
+   }
+  ],
+  "note": "세 번부터는 times를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "right now",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지금 당장",
+  "meaning_en": "At this moment.",
+  "examples": [
+   {
+    "en": "I'm busy <b>right now</b>.",
+    "ko": "지금은 바빠."
+   }
+  ],
+  "note": "now를 강조한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "just now",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "방금",
+  "meaning_en": "A moment ago.",
+  "examples": [
+   {
+    "en": "He left <b>just now</b>.",
+    "ko": "그는 방금 나갔어."
+   }
+  ],
+  "note": "과거 시제와 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "later today",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "오늘 이따가",
+  "meaning_en": "Later in the same day.",
+  "examples": [
+   {
+    "en": "I'll call you <b>later today</b>.",
+    "ko": "오늘 이따가 전화할게."
+   }
+  ],
+  "note": "later는 나중에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tomorrow morning",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "내일 아침",
+  "meaning_en": "The morning of the next day.",
+  "examples": [
+   {
+    "en": "See you <b>tomorrow morning</b>.",
+    "ko": "내일 아침에 봐."
+   }
+  ],
+  "note": "tomorrow 앞에 the를 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "next week",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "다음 주",
+  "meaning_en": "The week after this one.",
+  "examples": [
+   {
+    "en": "I'm free <b>next week</b>.",
+    "ko": "다음 주엔 시간 있어."
+   }
+  ],
+  "note": "next 앞에 on, in을 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "last week",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지난주",
+  "meaning_en": "The week before this one.",
+  "examples": [
+   {
+    "en": "I saw him <b>last week</b>.",
+    "ko": "지난주에 그를 봤어."
+   }
+  ],
+  "note": "last는 지난이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "next year",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "내년",
+  "meaning_en": "The year after this one.",
+  "examples": [
+   {
+    "en": "I'll go to college <b>next year</b>.",
+    "ko": "내년에 대학에 가."
+   }
+  ],
+  "note": "next year 앞에 전치사가 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "last year",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "작년",
+  "meaning_en": "The year before this one.",
+  "examples": [
+   {
+    "en": "We moved here <b>last year</b>.",
+    "ko": "우리는 작년에 여기로 이사 왔어."
+   }
+  ],
+  "note": "last year 앞에 전치사가 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "뜨거운 커피",
+  "meaning_en": "Coffee that is hot.",
+  "examples": [
+   {
+    "en": "Be careful, it's <b>hot coffee</b>.",
+    "ko": "조심해, 뜨거운 커피야."
+   }
+  ],
+  "note": "iced coffee는 아이스커피예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fresh fruit",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "신선한 과일",
+  "meaning_en": "Fruit that is new and not old.",
+  "examples": [
+   {
+    "en": "I buy <b>fresh fruit</b> at the market.",
+    "ko": "시장에서 신선한 과일을 사."
+   }
+  ],
+  "note": "fresh는 신선한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fresh air",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "맑은 공기",
+  "meaning_en": "Clean air outside.",
+  "examples": [
+   {
+    "en": "Open the window for some <b>fresh air</b>.",
+    "ko": "맑은 공기 좀 들어오게 창문 열어."
+   }
+  ],
+  "note": "fresh air는 바깥 공기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot water",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "뜨거운 물",
+  "meaning_en": "Water that is hot.",
+  "examples": [
+   {
+    "en": "There's no <b>hot water</b> today.",
+    "ko": "오늘은 뜨거운 물이 안 나와."
+   }
+  ],
+  "note": "be in hot water는 곤경에 처하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cold drink",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "시원한 음료",
+  "meaning_en": "A drink that is cold.",
+  "examples": [
+   {
+    "en": "I want a <b>cold drink</b>.",
+    "ko": "시원한 음료 마시고 싶어."
+   }
+  ],
+  "note": "cold는 차가운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chocolate cake",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "초콜릿 케이크",
+  "meaning_en": "A cake made with chocolate.",
+  "examples": [
+   {
+    "en": "Let's get a <b>chocolate cake</b> for her birthday.",
+    "ko": "그녀 생일에 초콜릿 케이크를 사자."
+   }
+  ],
+  "note": "cake는 케이크예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "apple pie",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "애플파이",
+  "meaning_en": "A pie made with apples.",
+  "examples": [
+   {
+    "en": "My grandma makes great <b>apple pie</b>.",
+    "ko": "할머니는 애플파이를 정말 잘 만드셔."
+   }
+  ],
+  "note": "미국의 대표 디저트예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "school bag",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "책가방",
+  "meaning_en": "A bag for carrying school things.",
+  "examples": [
+   {
+    "en": "Don't forget your <b>school bag</b>.",
+    "ko": "책가방 잊지 마."
+   }
+  ],
+  "note": "schoolbag으로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "math class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "수학 수업",
+  "meaning_en": "A lesson about math.",
+  "examples": [
+   {
+    "en": "We have <b>math class</b> at nine.",
+    "ko": "9시에 수학 수업이 있어."
+   }
+  ],
+  "note": "class는 수업이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "English class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "영어 수업",
+  "meaning_en": "A lesson about English.",
+  "examples": [
+   {
+    "en": "I love <b>English class</b>.",
+    "ko": "나는 영어 수업이 좋아."
+   }
+  ],
+  "note": "English는 대문자로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "music class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "음악 수업",
+  "meaning_en": "A lesson about music.",
+  "examples": [
+   {
+    "en": "We sang in <b>music class</b>.",
+    "ko": "음악 시간에 노래를 불렀어."
+   }
+  ],
+  "note": "music은 음악이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "PE class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "체육 수업",
+  "meaning_en": "A lesson for sports and exercise.",
+  "examples": [
+   {
+    "en": "We played soccer in <b>PE class</b>.",
+    "ko": "체육 시간에 축구를 했어."
+   }
+  ],
+  "note": "PE는 physical education이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "new student",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "전학생, 신입생",
+  "meaning_en": "A student who just joined.",
+  "examples": [
+   {
+    "en": "We have a <b>new student</b> today.",
+    "ko": "오늘 새 학생이 왔어."
+   }
+  ],
+  "note": "new는 새로운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "last day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "마지막 날",
+  "meaning_en": "The final day.",
+  "examples": [
+   {
+    "en": "Today is my <b>last day</b> at work.",
+    "ko": "오늘이 회사 마지막 날이야."
+   }
+  ],
+  "note": "last는 마지막의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "good friend",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "좋은 친구",
+  "meaning_en": "A friend you like and trust.",
+  "examples": [
+   {
+    "en": "She's a <b>good friend</b> of mine.",
+    "ko": "그녀는 내 좋은 친구야."
+   }
+  ],
+  "note": "close friend는 친한 친구예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "new friend",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "새 친구",
+  "meaning_en": "A friend you just met.",
+  "examples": [
+   {
+    "en": "I made a <b>new friend</b> today.",
+    "ko": "오늘 새 친구를 사귀었어."
+   }
+  ],
+  "note": "make friends는 친구를 사귀다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "little brother",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "남동생",
+  "meaning_en": "A younger brother.",
+  "examples": [
+   {
+    "en": "My <b>little brother</b> is five.",
+    "ko": "내 남동생은 다섯 살이야."
+   }
+  ],
+  "note": "younger brother도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "big sister",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "언니, 누나",
+  "meaning_en": "An older sister.",
+  "examples": [
+   {
+    "en": "My <b>big sister</b> lives in Seoul.",
+    "ko": "우리 언니는 서울에 살아."
+   }
+  ],
+  "note": "older sister도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kind person",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "친절한 사람",
+  "meaning_en": "Someone who is nice to others.",
+  "examples": [
+   {
+    "en": "She's a very <b>kind person</b>.",
+    "ko": "그녀는 정말 친절한 사람이야."
+   }
+  ],
+  "note": "kind는 친절한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "funny person",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "웃긴 사람",
+  "meaning_en": "Someone who makes people laugh.",
+  "examples": [
+   {
+    "en": "My dad is a <b>funny person</b>.",
+    "ko": "우리 아빠는 웃긴 사람이야."
+   }
+  ],
+  "note": "funny는 웃긴이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "for the first time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "처음으로",
+  "meaning_en": "On the first occasion.",
+  "examples": [
+   {
+    "en": "I tried kimchi <b>for the first time</b>.",
+    "ko": "김치를 처음으로 먹어 봤어."
+   }
+  ],
+  "note": "the first time은 처음이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "first of all",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "우선",
+  "meaning_en": "Before anything else.",
+  "examples": [
+   {
+    "en": "<b>First of all</b>, thank you for coming.",
+    "ko": "우선 와 주셔서 감사합니다."
+   }
+  ],
+  "note": "이야기를 시작할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "step by step",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "한 단계씩",
+  "meaning_en": "Slowly, one part at a time.",
+  "examples": [
+   {
+    "en": "Let's do it <b>step by step</b>.",
+    "ko": "한 단계씩 해 보자."
+   }
+  ],
+  "note": "step은 단계예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "one by one",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "하나씩",
+  "meaning_en": "One at a time.",
+  "examples": [
+   {
+    "en": "The students came in <b>one by one</b>.",
+    "ko": "학생들이 한 명씩 들어왔어."
+   }
+  ],
+  "note": "하나하나라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "face to face",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "얼굴을 마주 보고",
+  "meaning_en": "In person.",
+  "examples": [
+   {
+    "en": "Let's talk <b>face to face</b>.",
+    "ko": "얼굴 보고 이야기하자."
+   }
+  ],
+  "note": "face-to-face meeting은 대면 회의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "day by day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "하루하루",
+  "meaning_en": "Every day, slowly.",
+  "examples": [
+   {
+    "en": "He's getting better <b>day by day</b>.",
+    "ko": "그는 하루하루 나아지고 있어."
+   }
+  ],
+  "note": "조금씩 변할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "side by side",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "나란히",
+  "meaning_en": "Next to each other.",
+  "examples": [
+   {
+    "en": "We walked <b>side by side</b>.",
+    "ko": "우리는 나란히 걸었어."
+   }
+  ],
+  "note": "side는 옆이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "to be honest",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "솔직히 말하면",
+  "meaning_en": "Speaking truthfully.",
+  "examples": [
+   {
+    "en": "<b>To be honest</b>, I don't like it.",
+    "ko": "솔직히 말하면 마음에 안 들어."
+   }
+  ],
+  "note": "TBH로 줄여 써요."
+ }
+]

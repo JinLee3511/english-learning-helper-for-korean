@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "from now on",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지금부터",
+  "meaning_en": "Starting now and in the future.",
+  "examples": [
+   {
+    "en": "<b>From now on</b>, I'll get up early.",
+    "ko": "지금부터 일찍 일어날 거야."
+   }
+  ],
+  "note": "결심할 때 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "again and again",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "몇 번이고",
+  "meaning_en": "Many times.",
+  "examples": [
+   {
+    "en": "I watched the movie <b>again and again</b>.",
+    "ko": "그 영화를 몇 번이고 봤어."
+   }
+  ],
+  "note": "over and over와 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "all of a sudden",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "갑자기",
+  "meaning_en": "Suddenly.",
+  "examples": [
+   {
+    "en": "<b>All of a sudden</b>, it started to rain.",
+    "ko": "갑자기 비가 오기 시작했어."
+   }
+  ],
+  "note": "suddenly와 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "here and there",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "여기저기",
+  "meaning_en": "In different places.",
+  "examples": [
+   {
+    "en": "Toys were lying <b>here and there</b>.",
+    "ko": "장난감이 여기저기 널려 있었어."
+   }
+  ],
+  "note": "순서를 바꾸지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hand in hand",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "손을 잡고",
+  "meaning_en": "Holding hands.",
+  "examples": [
+   {
+    "en": "They walked <b>hand in hand</b>.",
+    "ko": "그들은 손을 잡고 걸었어."
+   }
+  ],
+  "note": "함께 가는이라는 비유도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fall in love",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "사랑에 빠지다",
+  "meaning_en": "To start loving someone.",
+  "examples": [
+   {
+    "en": "They <b>fell in love</b> in Paris.",
+    "ko": "그들은 파리에서 사랑에 빠졌어."
+   }
+  ],
+  "note": "fall in love with ~처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "become friends",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "친구가 되다",
+  "meaning_en": "To start being friends.",
+  "examples": [
+   {
+    "en": "We <b>became friends</b> in school.",
+    "ko": "우리는 학교에서 친구가 됐어."
+   }
+  ],
+  "note": "friends는 복수형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel free",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "편하게 하다",
+  "meaning_en": "To do something without asking.",
+  "examples": [
+   {
+    "en": "<b>Feel free</b> to ask questions.",
+    "ko": "편하게 질문하세요."
+   }
+  ],
+  "note": "feel free to ~ 형태로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stay healthy",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "건강을 유지하다",
+  "meaning_en": "To keep your body well.",
+  "examples": [
+   {
+    "en": "Eat well to <b>stay healthy</b>.",
+    "ko": "건강을 지키려면 잘 먹어."
+   }
+  ],
+  "note": "healthy는 건강한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stay warm",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "따뜻하게 지내다",
+  "meaning_en": "To keep from getting cold.",
+  "examples": [
+   {
+    "en": "Wear a coat to <b>stay warm</b>.",
+    "ko": "따뜻하게 코트 입어."
+   }
+  ],
+  "note": "warm은 따뜻한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "keep trying",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "계속 노력하다",
+  "meaning_en": "To not give up.",
+  "examples": [
+   {
+    "en": "Don't give up. <b>Keep trying</b>!",
+    "ko": "포기하지 마. 계속 해 봐!"
+   }
+  ],
+  "note": "keep -ing는 계속 ~하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fall asleep",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잠들다",
+  "meaning_en": "To start sleeping.",
+  "examples": [
+   {
+    "en": "I <b>fell asleep</b> on the sofa.",
+    "ko": "소파에서 잠들었어."
+   }
+  ],
+  "note": "asleep은 잠든이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "because of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~ 때문에",
+  "meaning_en": "For the reason of.",
+  "examples": [
+   {
+    "en": "I was late <b>because of</b> the rain.",
+    "ko": "비 때문에 늦었어."
+   }
+  ],
+  "note": "because 뒤에는 문장, because of 뒤에는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "instead of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~ 대신에",
+  "meaning_en": "In place of.",
+  "examples": [
+   {
+    "en": "I drank tea <b>instead of</b> coffee.",
+    "ko": "커피 대신 차를 마셨어."
+   }
+  ],
+  "note": "instead는 대신에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "on the phone",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "통화 중인",
+  "meaning_en": "Using the phone.",
+  "examples": [
+   {
+    "en": "She's <b>on the phone</b> right now.",
+    "ko": "그녀는 지금 통화 중이야."
+   }
+  ],
+  "note": "on the phone with ~처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "on the menu",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "메뉴에 있는",
+  "meaning_en": "Listed for ordering.",
+  "examples": [
+   {
+    "en": "What's <b>on the menu</b> today?",
+    "ko": "오늘 메뉴가 뭐예요?"
+   }
+  ],
+  "note": "menu는 메뉴예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "on the left",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "왼쪽에",
+  "meaning_en": "On the left side.",
+  "examples": [
+   {
+    "en": "The bank is <b>on the left</b>.",
+    "ko": "은행은 왼쪽에 있어요."
+   }
+  ],
+  "note": "길 안내에 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "on the right",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "오른쪽에",
+  "meaning_en": "On the right side.",
+  "examples": [
+   {
+    "en": "The toilet is <b>on the right</b>.",
+    "ko": "화장실은 오른쪽에 있어요."
+   }
+  ],
+  "note": "on your right도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "at the top of",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "~의 맨 위에",
+  "meaning_en": "At the highest part of.",
+  "examples": [
+   {
+    "en": "Write your name <b>at the top of</b> the page.",
+    "ko": "페이지 맨 위에 이름을 써."
+   }
+  ],
+  "note": "top은 꼭대기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "at the bottom of",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "~의 맨 아래에",
+  "meaning_en": "At the lowest part of.",
+  "examples": [
+   {
+    "en": "The answer is <b>at the bottom of</b> the page.",
+    "ko": "답은 페이지 맨 아래에 있어."
+   }
+  ],
+  "note": "bottom은 바닥이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "in front of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~ 앞에",
+  "meaning_en": "Facing or before something.",
+  "examples": [
+   {
+    "en": "Let's meet <b>in front of</b> the school.",
+    "ko": "학교 앞에서 만나자."
+   }
+  ],
+  "note": "behind는 뒤에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "next to",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~ 옆에",
+  "meaning_en": "Beside.",
+  "examples": [
+   {
+    "en": "Sit <b>next to</b> me.",
+    "ko": "내 옆에 앉아."
+   }
+  ],
+  "note": "beside와 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chew gum",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "껌을 씹다",
+  "meaning_en": "To keep gum in your mouth and bite it.",
+  "examples": [
+   {
+    "en": "Don't <b>chew gum</b> in class.",
+    "ko": "수업 시간에 껌 씹지 마."
+   }
+  ],
+  "note": "chew는 씹다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "blow bubbles",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "비눗방울을 불다",
+  "meaning_en": "To make bubbles by blowing.",
+  "examples": [
+   {
+    "en": "The kids <b>blew bubbles</b> in the park.",
+    "ko": "아이들이 공원에서 비눗방울을 불었어."
+   }
+  ],
+  "note": "bubble은 거품이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "peel an orange",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "오렌지 껍질을 까다",
+  "meaning_en": "To take the skin off an orange.",
+  "examples": [
+   {
+    "en": "Can you <b>peel an orange</b> for me?",
+    "ko": "오렌지 좀 까 줄래?"
+   }
+  ],
+  "note": "peel은 껍질을 벗기다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slice an apple",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "사과를 썰다",
+  "meaning_en": "To cut an apple into thin pieces.",
+  "examples": [
+   {
+    "en": "Mom <b>sliced an apple</b> for us.",
+    "ko": "엄마가 사과를 썰어 주셨어."
+   }
+  ],
+  "note": "slice는 얇게 썰다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crack an egg",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "달걀을 깨다",
+  "meaning_en": "To break open an egg.",
+  "examples": [
+   {
+    "en": "<b>Crack an egg</b> into the bowl.",
+    "ko": "그릇에 달걀을 깨 넣어."
+   }
+  ],
+  "note": "crack은 금이 가다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "order dessert",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "디저트를 시키다",
+  "meaning_en": "To ask for a sweet dish after a meal.",
+  "examples": [
+   {
+    "en": "Let's <b>order dessert</b>!",
+    "ko": "디저트 시키자!"
+   }
+  ],
+  "note": "dessert와 desert(사막)를 혼동하지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ask for the menu",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "메뉴판을 달라고 하다",
+  "meaning_en": "To request the menu.",
+  "examples": [
+   {
+    "en": "Let's <b>ask for the menu</b>.",
+    "ko": "메뉴판 달라고 하자."
+   }
+  ],
+  "note": "menu는 메뉴판이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ask for water",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "물을 달라고 하다",
+  "meaning_en": "To request water.",
+  "examples": [
+   {
+    "en": "Can I <b>ask for</b> some <b>water</b>?",
+    "ko": "물 좀 주실 수 있나요?"
+   }
+  ],
+  "note": "ask for는 요청하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "open a package",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "택배를 뜯다",
+  "meaning_en": "To open a box that was delivered.",
+  "examples": [
+   {
+    "en": "I <b>opened the package</b> right away.",
+    "ko": "택배를 바로 뜯었어."
+   }
+  ],
+  "note": "package는 소포, 택배예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "post a letter",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "편지를 부치다",
+  "meaning_en": "To mail a letter.",
+  "examples": [
+   {
+    "en": "I <b>posted a letter</b> this morning.",
+    "ko": "오늘 아침에 편지를 부쳤어."
+   }
+  ],
+  "note": "미국은 mail a letter라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tip the waiter",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "웨이터에게 팁을 주다",
+  "meaning_en": "To give extra money to a server.",
+  "examples": [
+   {
+    "en": "We <b>tipped the waiter</b> 20 percent.",
+    "ko": "웨이터에게 20퍼센트 팁을 줬어."
+   }
+  ],
+  "note": "미국은 팁 문화가 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sip coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피를 홀짝이다",
+  "meaning_en": "To drink coffee slowly in small amounts.",
+  "examples": [
+   {
+    "en": "She <b>sipped</b> her <b>coffee</b> by the window.",
+    "ko": "그녀는 창가에서 커피를 홀짝였어."
+   }
+  ],
+  "note": "sip은 조금씩 마시다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "beat eggs",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "달걀을 풀다",
+  "meaning_en": "To mix eggs quickly.",
+  "examples": [
+   {
+    "en": "<b>Beat the eggs</b> in a bowl.",
+    "ko": "그릇에 달걀을 풀어."
+   }
+  ],
+  "note": "beat는 휘젓다라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go upstairs",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "위층으로 가다",
+  "meaning_en": "To go to a higher floor.",
+  "examples": [
+   {
+    "en": "I'm <b>going upstairs</b> to sleep.",
+    "ko": "자러 위층에 갈게."
+   }
+  ],
+  "note": "upstairs는 위층으로예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go downstairs",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아래층으로 가다",
+  "meaning_en": "To go to a lower floor.",
+  "examples": [
+   {
+    "en": "<b>Go downstairs</b> and open the door.",
+    "ko": "아래층에 가서 문 열어."
+   }
+  ],
+  "note": "downstairs는 아래층으로예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go inside",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "안으로 들어가다",
+  "meaning_en": "To enter a building.",
+  "examples": [
+   {
+    "en": "It's raining. Let's <b>go inside</b>.",
+    "ko": "비 온다. 안으로 들어가자."
+   }
+  ],
+  "note": "inside는 안에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go outside",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "밖으로 나가다",
+  "meaning_en": "To leave a building.",
+  "examples": [
+   {
+    "en": "Let's <b>go outside</b> and play.",
+    "ko": "밖에 나가서 놀자."
+   }
+  ],
+  "note": "outside는 밖에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "come early",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일찍 오다",
+  "meaning_en": "To arrive before the time.",
+  "examples": [
+   {
+    "en": "Please <b>come early</b> tomorrow.",
+    "ko": "내일 일찍 와 주세요."
+   }
+  ],
+  "note": "early는 일찍이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "come late",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "늦게 오다",
+  "meaning_en": "To arrive after the time.",
+  "examples": [
+   {
+    "en": "Don't <b>come late</b> again.",
+    "ko": "다시는 늦게 오지 마."
+   }
+  ],
+  "note": "late는 늦게예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sit on the floor",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바닥에 앉다",
+  "meaning_en": "To sit on the ground inside.",
+  "examples": [
+   {
+    "en": "We <b>sat on the floor</b> and ate.",
+    "ko": "우리는 바닥에 앉아서 먹었어."
+   }
+  ],
+  "note": "floor는 바닥이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sit at the table",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "식탁에 앉다",
+  "meaning_en": "To sit in a chair at a table.",
+  "examples": [
+   {
+    "en": "<b>Sit at the table</b>. Dinner's ready.",
+    "ko": "식탁에 앉아. 저녁 다 됐어."
+   }
+  ],
+  "note": "at the table은 식탁에서예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sit next to",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~ 옆에 앉다",
+  "meaning_en": "To sit beside someone.",
+  "examples": [
+   {
+    "en": "Can I <b>sit next to</b> you?",
+    "ko": "옆에 앉아도 돼?"
+   }
+  ],
+  "note": "next to는 옆에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stand by the door",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문 옆에 서다",
+  "meaning_en": "To be standing near the door.",
+  "examples": [
+   {
+    "en": "He <b>stood by the door</b>.",
+    "ko": "그는 문 옆에 서 있었어."
+   }
+  ],
+  "note": "by는 옆에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lie on the bed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "침대에 눕다",
+  "meaning_en": "To rest flat on a bed.",
+  "examples": [
+   {
+    "en": "I <b>lay on the bed</b> and read.",
+    "ko": "침대에 누워서 책을 읽었어."
+   }
+  ],
+  "note": "lie-lay-lain이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get on the bus",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "버스에 타다",
+  "meaning_en": "To enter a bus.",
+  "examples": [
+   {
+    "en": "<b>Get on the bus</b> quickly.",
+    "ko": "빨리 버스에 타."
+   }
+  ],
+  "note": "get on은 타다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get off the bus",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "버스에서 내리다",
+  "meaning_en": "To leave a bus.",
+  "examples": [
+   {
+    "en": "<b>Get off the bus</b> at the next stop.",
+    "ko": "다음 정류장에서 내려."
+   }
+  ],
+  "note": "get off는 내리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get on a plane",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비행기에 타다",
+  "meaning_en": "To board a plane.",
+  "examples": [
+   {
+    "en": "We <b>got on the plane</b> at noon.",
+    "ko": "정오에 비행기에 탔어."
+   }
+  ],
+  "note": "board도 같은 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "turn on the computer",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "컴퓨터를 켜다",
+  "meaning_en": "To start a computer.",
+  "examples": [
+   {
+    "en": "<b>Turn on the computer</b>, please.",
+    "ko": "컴퓨터 좀 켜 줘."
+   }
+  ],
+  "note": "turn on은 켜다예요."
+ }
+]

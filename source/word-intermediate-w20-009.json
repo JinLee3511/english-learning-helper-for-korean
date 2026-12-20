@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "put someone on hold",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "통화를 대기시키다",
+  "meaning_en": "To make a caller wait on the line.",
+  "examples": [
+   {
+    "en": "Sorry, can I <b>put you on hold</b>?",
+    "ko": "죄송한데 잠시 대기해 주시겠어요?"
+   }
+  ],
+  "note": "on hold는 보류 중이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hang up on someone",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "전화를 뚝 끊다",
+  "meaning_en": "To end a call rudely.",
+  "examples": [
+   {
+    "en": "She <b>hung up on</b> me!",
+    "ko": "그녀가 내 전화를 뚝 끊었어!"
+   }
+  ],
+  "note": "hang up은 전화를 끊다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pin a message",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "메시지를 고정하다",
+  "meaning_en": "To keep a message at the top of a chat.",
+  "examples": [
+   {
+    "en": "I <b>pinned the message</b> so everyone sees it.",
+    "ko": "모두 보도록 메시지를 고정했어."
+   }
+  ],
+  "note": "pin은 핀으로 꽂다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unsend a message",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "메시지를 보내기 취소하다",
+  "meaning_en": "To delete a sent message for everyone.",
+  "examples": [
+   {
+    "en": "I <b>unsent the message</b> just in time.",
+    "ko": "딱 맞춰 메시지를 취소했어."
+   }
+  ],
+  "note": "un-은 되돌리기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share your location",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "위치를 공유하다",
+  "meaning_en": "To let someone see where you are.",
+  "examples": [
+   {
+    "en": "<b>Share your location</b> so I can find you.",
+    "ko": "찾을 수 있게 위치 공유해 줘."
+   }
+  ],
+  "note": "location은 위치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn on location",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "위치 서비스를 켜다",
+  "meaning_en": "To enable GPS on a device.",
+  "examples": [
+   {
+    "en": "You need to <b>turn on location</b> for the map.",
+    "ko": "지도 쓰려면 위치를 켜야 해."
+   }
+  ],
+  "note": "location services는 위치 서비스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go offline",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "오프라인 상태가 되다",
+  "meaning_en": "To disconnect from the internet.",
+  "examples": [
+   {
+    "en": "I'm going to <b>go offline</b> for the weekend.",
+    "ko": "주말 동안 오프라인으로 지낼 거야."
+   }
+  ],
+  "note": "online의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "post a story",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "스토리를 올리다",
+  "meaning_en": "To share a short-lived post on social media.",
+  "examples": [
+   {
+    "en": "She <b>posted a story</b> from the beach.",
+    "ko": "그녀가 해변에서 스토리를 올렸다."
+   }
+  ],
+  "note": "story는 24시간 뒤 사라지는 게시물이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "update your status",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "상태 메시지를 바꾸다",
+  "meaning_en": "To change what your profile says.",
+  "examples": [
+   {
+    "en": "He <b>updated his status</b> to \"busy.\"",
+    "ko": "그는 상태를 '바쁨'으로 바꿨다."
+   }
+  ],
+  "note": "status는 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "follow back",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "맞팔하다",
+  "meaning_en": "To follow someone who follows you.",
+  "examples": [
+   {
+    "en": "Thanks for the follow! I <b>followed</b> you <b>back</b>.",
+    "ko": "팔로우 고마워! 나도 맞팔했어."
+   }
+  ],
+  "note": "F4F는 맞팔 요청이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pack a lunch",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "도시락을 싸다",
+  "meaning_en": "To prepare food to take with you.",
+  "examples": [
+   {
+    "en": "I <b>pack a lunch</b> to save money.",
+    "ko": "돈 아끼려고 도시락을 싸."
+   }
+  ],
+  "note": "packed lunch는 도시락이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "start a group chat",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "단톡방을 만들다",
+  "meaning_en": "To create a chat with several people.",
+  "examples": [
+   {
+    "en": "Let's <b>start a group chat</b> for the trip.",
+    "ko": "여행용 단톡방 만들자."
+   }
+  ],
+  "note": "group chat은 단체 채팅방이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave a group chat",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "단톡방을 나가다",
+  "meaning_en": "To exit a group conversation.",
+  "examples": [
+   {
+    "en": "I quietly <b>left the group chat</b>.",
+    "ko": "조용히 단톡방을 나왔어."
+   }
+  ],
+  "note": "leave는 떠나다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change your profile picture",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "프로필 사진을 바꾸다",
+  "meaning_en": "To update the photo on your account.",
+  "examples": [
+   {
+    "en": "She <b>changed her profile picture</b> again.",
+    "ko": "그녀가 또 프사를 바꿨다."
+   }
+  ],
+  "note": "profile pic으로 줄여 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "adjust the thermostat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "온도 조절기를 맞추다",
+  "meaning_en": "To change the heating or cooling setting.",
+  "examples": [
+   {
+    "en": "<b>Adjust the thermostat</b> to 22 degrees.",
+    "ko": "온도를 22도로 맞춰."
+   }
+  ],
+  "note": "thermostat은 온도 조절 장치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "call an electrician",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전기 기사를 부르다",
+  "meaning_en": "To phone someone to fix electrical problems.",
+  "examples": [
+   {
+    "en": "We had to <b>call an electrician</b>.",
+    "ko": "전기 기사를 불러야 했다."
+   }
+  ],
+  "note": "electrician은 전기 기술자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay a phone bill",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "휴대폰 요금을 내다",
+  "meaning_en": "To pay for phone service.",
+  "examples": [
+   {
+    "en": "Did you <b>pay the phone bill</b>?",
+    "ko": "휴대폰 요금 냈어?"
+   }
+  ],
+  "note": "bill은 청구서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "send a voice message",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "음성 메시지를 보내다",
+  "meaning_en": "To send a recorded audio message.",
+  "examples": [
+   {
+    "en": "I'll <b>send</b> you <b>a voice message</b>.",
+    "ko": "음성 메시지 보낼게."
+   }
+  ],
+  "note": "voice note라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get an oil change",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엔진 오일을 갈다",
+  "meaning_en": "To replace a car's engine oil.",
+  "examples": [
+   {
+    "en": "My car needs <b>an oil change</b>.",
+    "ko": "차 엔진 오일 갈아야 해."
+   }
+  ],
+  "note": "정비소에서 쓰는 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "read a bedtime story",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잠자리 동화를 읽어 주다",
+  "meaning_en": "To read to a child before sleep.",
+  "examples": [
+   {
+    "en": "I <b>read a bedtime story</b> every night.",
+    "ko": "매일 밤 잠자리 동화를 읽어 줘."
+   }
+  ],
+  "note": "bedtime은 잘 시간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raise your voice",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "언성을 높이다",
+  "meaning_en": "To speak louder, usually in anger.",
+  "examples": [
+   {
+    "en": "Don't <b>raise your voice</b> at me.",
+    "ko": "나한테 언성 높이지 마."
+   }
+  ],
+  "note": "yell은 소리 지르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lower your voice",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "목소리를 낮추다",
+  "meaning_en": "To speak more quietly.",
+  "examples": [
+   {
+    "en": "Please <b>lower your voice</b> in the library.",
+    "ko": "도서관에서는 목소리를 낮춰 주세요."
+   }
+  ],
+  "note": "lower는 낮추다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear your throat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "헛기침을 하다",
+  "meaning_en": "To cough lightly to get attention or speak clearly.",
+  "examples": [
+   {
+    "en": "He <b>cleared his throat</b> before speaking.",
+    "ko": "그는 말하기 전에 헛기침을 했다."
+   }
+  ],
+  "note": "throat은 목구멍이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shrug your shoulders",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어깨를 으쓱하다",
+  "meaning_en": "To raise your shoulders to show you don't know.",
+  "examples": [
+   {
+    "en": "She just <b>shrugged her shoulders</b>.",
+    "ko": "그녀는 그냥 어깨를 으쓱했다."
+   }
+  ],
+  "note": "shrug만 써도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cross your arms",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "팔짱을 끼다",
+  "meaning_en": "To fold your arms across your chest.",
+  "examples": [
+   {
+    "en": "He <b>crossed his arms</b> and frowned.",
+    "ko": "그는 팔짱을 끼고 얼굴을 찌푸렸다."
+   }
+  ],
+  "note": "fold your arms도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cross your legs",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "다리를 꼬다",
+  "meaning_en": "To put one leg over the other.",
+  "examples": [
+   {
+    "en": "Don't <b>cross your legs</b> for too long.",
+    "ko": "너무 오래 다리 꼬지 마."
+   }
+  ],
+  "note": "cross는 교차시키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roll your eyes",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "눈을 굴리다(어이없어하다)",
+  "meaning_en": "To move your eyes upward to show annoyance.",
+  "examples": [
+   {
+    "en": "Don't <b>roll your eyes</b> at me!",
+    "ko": "나한테 눈 굴리지 마!"
+   }
+  ],
+  "note": "짜증이나 어이없음을 표현해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make eye contact",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "눈을 마주치다",
+  "meaning_en": "To look into someone's eyes.",
+  "examples": [
+   {
+    "en": "<b>Make eye contact</b> during the interview.",
+    "ko": "면접 중엔 눈을 마주쳐."
+   }
+  ],
+  "note": "eye contact는 눈 맞춤이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "avoid eye contact",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "눈을 피하다",
+  "meaning_en": "To not look at someone's eyes.",
+  "examples": [
+   {
+    "en": "He <b>avoided eye contact</b> with me.",
+    "ko": "그는 내 눈을 피했다."
+   }
+  ],
+  "note": "avoid는 피하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "force a smile",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "억지로 웃다",
+  "meaning_en": "To smile when you don't want to.",
+  "examples": [
+   {
+    "en": "She <b>forced a smile</b> for the photo.",
+    "ko": "그녀는 사진 찍으려고 억지로 웃었다."
+   }
+  ],
+  "note": "fake smile은 가짜 미소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crack a smile",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "살짝 미소 짓다",
+  "meaning_en": "To smile a little, often reluctantly.",
+  "examples": [
+   {
+    "en": "He didn't even <b>crack a smile</b>.",
+    "ko": "그는 미소조차 짓지 않았다."
+   }
+  ],
+  "note": "주로 부정문으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bite your nails",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손톱을 물어뜯다",
+  "meaning_en": "To chew your fingernails.",
+  "examples": [
+   {
+    "en": "I <b>bite my nails</b> when I'm nervous.",
+    "ko": "긴장하면 손톱을 물어뜯어."
+   }
+  ],
+  "note": "nail-biting은 손에 땀을 쥐게 하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crack your knuckles",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손가락 관절을 꺾다",
+  "meaning_en": "To make your finger joints pop.",
+  "examples": [
+   {
+    "en": "Stop <b>cracking your knuckles</b>.",
+    "ko": "손가락 꺾지 마."
+   }
+  ],
+  "note": "knuckle은 손가락 관절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tap your foot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "발을 까딱거리다",
+  "meaning_en": "To hit the floor lightly with your foot.",
+  "examples": [
+   {
+    "en": "He <b>tapped his foot</b> to the music.",
+    "ko": "그는 음악에 맞춰 발을 까딱거렸다."
+   }
+  ],
+  "note": "초조함을 나타내기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give up your seat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자리를 양보하다",
+  "meaning_en": "To let someone else sit in your place.",
+  "examples": [
+   {
+    "en": "He <b>gave up his seat</b> for an old man.",
+    "ko": "그는 노인에게 자리를 양보했다."
+   }
+  ],
+  "note": "give up은 포기하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slam the door",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "문을 쾅 닫다",
+  "meaning_en": "To shut a door loudly and hard.",
+  "examples": [
+   {
+    "en": "She <b>slammed the door</b> in anger.",
+    "ko": "그녀는 화가 나서 문을 쾅 닫았다."
+   }
+  ],
+  "note": "slam은 세게 닫다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave the door open",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문을 열어 두다",
+  "meaning_en": "To not close the door.",
+  "examples": [
+   {
+    "en": "Please <b>leave the door open</b>.",
+    "ko": "문 열어 둬."
+   }
+  ],
+  "note": "가능성을 열어 두다라는 비유도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn the key",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "열쇠를 돌리다",
+  "meaning_en": "To rotate a key in a lock or ignition.",
+  "examples": [
+   {
+    "en": "<b>Turn the key</b> to the left.",
+    "ko": "열쇠를 왼쪽으로 돌려."
+   }
+  ],
+  "note": "ignition은 시동 장치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "form a line",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "줄을 서다",
+  "meaning_en": "To stand one behind another.",
+  "examples": [
+   {
+    "en": "Please <b>form a line</b> here.",
+    "ko": "여기에 줄 서 주세요."
+   }
+  ],
+  "note": "line up과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold a sign",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "팻말을 들다",
+  "meaning_en": "To carry a board with words.",
+  "examples": [
+   {
+    "en": "Protesters <b>held signs</b> outside.",
+    "ko": "시위대가 밖에서 팻말을 들었다."
+   }
+  ],
+  "note": "sign은 표지판, 팻말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raise a glass",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잔을 들다",
+  "meaning_en": "To lift a drink in celebration.",
+  "examples": [
+   {
+    "en": "Let's <b>raise a glass</b> to the couple.",
+    "ko": "두 사람을 위해 잔을 듭시다."
+   }
+  ],
+  "note": "건배 직전에 하는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "propose a toast",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "건배를 제의하다",
+  "meaning_en": "To suggest everyone drinks in honor of something.",
+  "examples": [
+   {
+    "en": "I'd like to <b>propose a toast</b>.",
+    "ko": "건배를 제의하고 싶습니다."
+   }
+  ],
+  "note": "toast는 건배라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clink glasses",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잔을 부딪치다",
+  "meaning_en": "To touch glasses together when toasting.",
+  "examples": [
+   {
+    "en": "We <b>clinked glasses</b> and said \"Cheers!\"",
+    "ko": "우리는 잔을 부딪치며 건배라고 했다."
+   }
+  ],
+  "note": "clink는 쨍 소리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "order another round",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "한 잔씩 더 시키다",
+  "meaning_en": "To order drinks again for everyone.",
+  "examples": [
+   {
+    "en": "Let's <b>order another round</b>.",
+    "ko": "한 잔씩 더 시키자."
+   }
+  ],
+  "note": "round는 한 순배예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cover the bill",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "계산을 하다",
+  "meaning_en": "To pay for everyone.",
+  "examples": [
+   {
+    "en": "Don't worry, I'll <b>cover the bill</b>.",
+    "ko": "걱정 마, 내가 계산할게."
+   }
+  ],
+  "note": "cover는 부담하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave room for dessert",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "디저트 배를 남겨 두다",
+  "meaning_en": "To not eat too much so you can have dessert.",
+  "examples": [
+   {
+    "en": "<b>Leave room for dessert</b>!",
+    "ko": "디저트 들어갈 배는 남겨 둬!"
+   }
+  ],
+  "note": "room은 공간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose your appetite",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "입맛을 잃다",
+  "meaning_en": "To stop wanting to eat.",
+  "examples": [
+   {
+    "en": "I <b>lost my appetite</b> after hearing the news.",
+    "ko": "그 소식 듣고 입맛이 없어졌다."
+   }
+  ],
+  "note": "appetite은 식욕이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work up an appetite",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "입맛이 돌게 하다",
+  "meaning_en": "To become hungry through activity.",
+  "examples": [
+   {
+    "en": "Swimming really <b>works up an appetite</b>.",
+    "ko": "수영하면 정말 배고파져."
+   }
+  ],
+  "note": "work up은 서서히 만들어 내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spoil your appetite",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "입맛을 버리다",
+  "meaning_en": "To eat something that makes you less hungry for a meal.",
+  "examples": [
+   {
+    "en": "Don't eat chips. You'll <b>spoil your appetite</b>.",
+    "ko": "과자 먹지 마. 밥맛 떨어져."
+   }
+  ],
+  "note": "부모님이 자주 하는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "satisfy a craving",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "당기는 걸 먹다",
+  "meaning_en": "To eat what you strongly want.",
+  "examples": [
+   {
+    "en": "I need chocolate to <b>satisfy</b> my <b>craving</b>.",
+    "ko": "초콜릿 당기는 거 해결해야 해."
+   }
+  ],
+  "note": "craving은 갈망이에요."
+ }
+]

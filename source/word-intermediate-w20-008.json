@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "back up a car",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 후진시키다",
+  "meaning_en": "To drive a car backward.",
+  "examples": [
+   {
+    "en": "Be careful when you <b>back up the car</b>.",
+    "ko": "차 후진할 때 조심해."
+   }
+  ],
+  "note": "reverse라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "merge into traffic",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차선에 합류하다",
+  "meaning_en": "To join a line of moving cars.",
+  "examples": [
+   {
+    "en": "It's hard to <b>merge into traffic</b> here.",
+    "ko": "여기선 차선 합류가 어려워."
+   }
+  ],
+  "note": "merge는 합치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change lanes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차선을 바꾸다",
+  "meaning_en": "To move to a different lane.",
+  "examples": [
+   {
+    "en": "Signal before you <b>change lanes</b>.",
+    "ko": "차선 바꾸기 전에 깜빡이를 켜."
+   }
+  ],
+  "note": "lane은 차선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take the highway",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "고속도로를 타다",
+  "meaning_en": "To drive on the highway.",
+  "examples": [
+   {
+    "en": "Let's <b>take the highway</b>. It's faster.",
+    "ko": "고속도로 타자. 더 빨라."
+   }
+  ],
+  "note": "영국은 motorway라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share a ride",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 같이 타다",
+  "meaning_en": "To travel in the same car with others.",
+  "examples": [
+   {
+    "en": "We <b>shared a ride</b> to the airport.",
+    "ko": "우리는 공항까지 차를 같이 탔다."
+   }
+  ],
+  "note": "ride-sharing은 승차 공유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carpool to work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "카풀로 출근하다",
+  "meaning_en": "To share a car to work with others.",
+  "examples": [
+   {
+    "en": "We <b>carpool to work</b> to save money.",
+    "ko": "돈 아끼려고 카풀로 출근해."
+   }
+  ],
+  "note": "carpool은 카풀이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hail a ride",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 잡다",
+  "meaning_en": "To get a taxi or app ride.",
+  "examples": [
+   {
+    "en": "I'll <b>hail a ride</b> from the app.",
+    "ko": "앱으로 차 잡을게."
+   }
+  ],
+  "note": "hail은 손짓해 부르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "book a ride",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차량을 예약하다",
+  "meaning_en": "To reserve a taxi or ride.",
+  "examples": [
+   {
+    "en": "<b>Book a ride</b> for 6 a.m.",
+    "ko": "오전 6시로 차를 예약해."
+   }
+  ],
+  "note": "book은 예약하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rate a driver",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기사에게 평점을 주다",
+  "meaning_en": "To give a score to a driver.",
+  "examples": [
+   {
+    "en": "Don't forget to <b>rate</b> your <b>driver</b>.",
+    "ko": "기사님 평점 주는 거 잊지 마."
+   }
+  ],
+  "note": "rating은 평점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a turn",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "길을 지나치다",
+  "meaning_en": "To drive past where you should turn.",
+  "examples": [
+   {
+    "en": "I <b>missed the turn</b> again.",
+    "ko": "또 꺾어야 할 곳을 지나쳤어."
+   }
+  ],
+  "note": "missed exit는 나들목을 놓친 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "follow the GPS",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "내비게이션을 따라가다",
+  "meaning_en": "To drive using GPS directions.",
+  "examples": [
+   {
+    "en": "Just <b>follow the GPS</b>.",
+    "ko": "그냥 내비 따라가."
+   }
+  ],
+  "note": "navigation이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go the wrong way",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "길을 잘못 들다",
+  "meaning_en": "To travel in the wrong direction.",
+  "examples": [
+   {
+    "en": "I think we <b>went the wrong way</b>.",
+    "ko": "우리 길 잘못 든 것 같아."
+   }
+  ],
+  "note": "wrong way는 역주행이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "use the crosswalk",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "횡단보도를 이용하다",
+  "meaning_en": "To cross the street at the marked place.",
+  "examples": [
+   {
+    "en": "Always <b>use the crosswalk</b>.",
+    "ko": "항상 횡단보도를 이용해."
+   }
+  ],
+  "note": "영국은 zebra crossing이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wait for the light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신호를 기다리다",
+  "meaning_en": "To wait for the traffic light to change.",
+  "examples": [
+   {
+    "en": "<b>Wait for the light</b> to turn green.",
+    "ko": "초록불로 바뀔 때까지 기다려."
+   }
+  ],
+  "note": "light는 신호등이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a manicure",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손톱 관리를 받다",
+  "meaning_en": "To have your nails done.",
+  "examples": [
+   {
+    "en": "I <b>got a manicure</b> for the wedding.",
+    "ko": "결혼식 때문에 네일을 받았다."
+   }
+  ],
+  "note": "pedicure는 발톱 관리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a massage",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "마사지를 받다",
+  "meaning_en": "To have someone rub your muscles.",
+  "examples": [
+   {
+    "en": "I <b>got a massage</b> after the hike.",
+    "ko": "등산 후에 마사지를 받았다."
+   }
+  ],
+  "note": "massage therapist는 마사지사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a facial",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "얼굴 관리를 받다",
+  "meaning_en": "To have a skin treatment.",
+  "examples": [
+   {
+    "en": "She <b>gets a facial</b> every month.",
+    "ko": "그녀는 매달 피부 관리를 받는다."
+   }
+  ],
+  "note": "facial은 얼굴 관리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a tattoo",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문신을 하다",
+  "meaning_en": "To have a design put on your skin with ink.",
+  "examples": [
+   {
+    "en": "He <b>got a tattoo</b> on his arm.",
+    "ko": "그는 팔에 문신을 했다."
+   }
+  ],
+  "note": "tattoo artist는 타투이스트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a piercing",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "피어싱을 하다",
+  "meaning_en": "To have a hole made for jewelry.",
+  "examples": [
+   {
+    "en": "She <b>got a</b> nose <b>piercing</b>.",
+    "ko": "그녀는 코 피어싱을 했다."
+   }
+  ],
+  "note": "pierce는 뚫다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grow a beard",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "턱수염을 기르다",
+  "meaning_en": "To let hair grow on your chin.",
+  "examples": [
+   {
+    "en": "He <b>grew a beard</b> over the winter.",
+    "ko": "그는 겨울 동안 턱수염을 길렀다."
+   }
+  ],
+  "note": "mustache는 콧수염이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grow out your hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "머리를 기르다",
+  "meaning_en": "To let your hair get longer.",
+  "examples": [
+   {
+    "en": "I'm <b>growing out my hair</b>.",
+    "ko": "머리 기르는 중이야."
+   }
+  ],
+  "note": "grow out은 길게 자라게 두다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "curl your hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "머리를 말다",
+  "meaning_en": "To make hair curly.",
+  "examples": [
+   {
+    "en": "She <b>curled her hair</b> for the party.",
+    "ko": "그녀는 파티를 위해 머리를 말았다."
+   }
+  ],
+  "note": "curling iron은 고데기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "straighten your hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "머리를 펴다",
+  "meaning_en": "To make hair straight.",
+  "examples": [
+   {
+    "en": "I <b>straighten my hair</b> every morning.",
+    "ko": "매일 아침 머리를 펴."
+   }
+  ],
+  "note": "flat iron은 판 고데기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take off makeup",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "화장을 지우다",
+  "meaning_en": "To remove makeup.",
+  "examples": [
+   {
+    "en": "<b>Take off</b> your <b>makeup</b> before bed.",
+    "ko": "자기 전에 화장 지워."
+   }
+  ],
+  "note": "makeup remover는 리무버예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "break in shoes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신발을 길들이다",
+  "meaning_en": "To wear new shoes until they're comfortable.",
+  "examples": [
+   {
+    "en": "I need to <b>break in</b> these <b>shoes</b>.",
+    "ko": "이 신발 길들여야 해."
+   }
+  ],
+  "note": "break in은 길들이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sew a hole",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "구멍을 꿰매다",
+  "meaning_en": "To fix a hole with needle and thread.",
+  "examples": [
+   {
+    "en": "Can you <b>sew</b> this <b>hole</b>?",
+    "ko": "이 구멍 좀 꿰매 줄래?"
+   }
+  ],
+  "note": "sew는 [소우]로 발음해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hem pants",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "바지 기장을 줄이다",
+  "meaning_en": "To shorten trousers by folding and sewing.",
+  "examples": [
+   {
+    "en": "I need to <b>hem</b> these <b>pants</b>.",
+    "ko": "이 바지 기장 줄여야 해."
+   }
+  ],
+  "note": "hem은 옷단이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shrink in the wash",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빨래하다 줄어들다",
+  "meaning_en": "To get smaller after washing.",
+  "examples": [
+   {
+    "en": "My sweater <b>shrank in the wash</b>.",
+    "ko": "스웨터가 빨래하다 줄어들었다."
+   }
+  ],
+  "note": "shrink-shrank-shrunk예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fade in the sun",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "햇빛에 바래다",
+  "meaning_en": "To lose color from sunlight.",
+  "examples": [
+   {
+    "en": "The curtains <b>faded in the sun</b>.",
+    "ko": "커튼이 햇빛에 바랬다."
+   }
+  ],
+  "note": "fade는 바래다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stain a shirt",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "셔츠에 얼룩을 묻히다",
+  "meaning_en": "To make a mark on a shirt.",
+  "examples": [
+   {
+    "en": "I <b>stained</b> my <b>shirt</b> with coffee.",
+    "ko": "커피를 셔츠에 흘렸다."
+   }
+  ],
+  "note": "stain은 얼룩이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remove a stain",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "얼룩을 빼다",
+  "meaning_en": "To clean a mark off.",
+  "examples": [
+   {
+    "en": "Vinegar helps <b>remove stains</b>.",
+    "ko": "식초는 얼룩 빼는 데 좋다."
+   }
+  ],
+  "note": "stain remover는 얼룩 제거제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dry clean",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "드라이클리닝하다",
+  "meaning_en": "To clean clothes with chemicals, not water.",
+  "examples": [
+   {
+    "en": "This suit needs to be <b>dry cleaned</b>.",
+    "ko": "이 정장은 드라이클리닝해야 해."
+   }
+  ],
+  "note": "dry cleaner's는 세탁소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "polish shoes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "구두를 닦다",
+  "meaning_en": "To shine shoes.",
+  "examples": [
+   {
+    "en": "He <b>polishes</b> his <b>shoes</b> every Sunday.",
+    "ko": "그는 일요일마다 구두를 닦는다."
+   }
+  ],
+  "note": "polish는 광택제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mend a sock",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "양말을 꿰매다",
+  "meaning_en": "To repair a sock.",
+  "examples": [
+   {
+    "en": "My grandma used to <b>mend</b> our <b>socks</b>.",
+    "ko": "할머니가 우리 양말을 꿰매 주시곤 했다."
+   }
+  ],
+  "note": "mend는 수선하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "draw the curtains",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "커튼을 치다",
+  "meaning_en": "To close or open curtains.",
+  "examples": [
+   {
+    "en": "<b>Draw the curtains</b>, it's too bright.",
+    "ko": "커튼 쳐, 너무 밝아."
+   }
+  ],
+  "note": "문맥에 따라 열다도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn up the heat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "난방 온도를 올리다",
+  "meaning_en": "To make it warmer.",
+  "examples": [
+   {
+    "en": "Can you <b>turn up the heat</b>?",
+    "ko": "난방 좀 올려 줄래?"
+   }
+  ],
+  "note": "압박을 높이다라는 비유도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "replace a battery",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "배터리를 교체하다",
+  "meaning_en": "To put in a new battery.",
+  "examples": [
+   {
+    "en": "I need to <b>replace the battery</b> in my watch.",
+    "ko": "시계 배터리를 갈아야 해."
+   }
+  ],
+  "note": "replace는 교체하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unplug a device",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기기 플러그를 뽑다",
+  "meaning_en": "To disconnect from electricity.",
+  "examples": [
+   {
+    "en": "<b>Unplug the device</b> before cleaning it.",
+    "ko": "청소 전에 기기 플러그를 뽑아."
+   }
+  ],
+  "note": "unplug는 휴식하다라는 비유도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reset a router",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "공유기를 재부팅하다",
+  "meaning_en": "To restart an internet router.",
+  "examples": [
+   {
+    "en": "Try <b>resetting the router</b>.",
+    "ko": "공유기를 재부팅해 봐."
+   }
+  ],
+  "note": "router는 공유기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "call a plumber",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "배관공을 부르다",
+  "meaning_en": "To phone someone to fix pipes.",
+  "examples": [
+   {
+    "en": "We need to <b>call a plumber</b>.",
+    "ko": "배관공 불러야 해."
+   }
+  ],
+  "note": "plumber의 b는 묵음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hire a cleaner",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "청소 도우미를 쓰다",
+  "meaning_en": "To pay someone to clean.",
+  "examples": [
+   {
+    "en": "We <b>hired a cleaner</b> twice a month.",
+    "ko": "한 달에 두 번 청소 도우미를 쓴다."
+   }
+  ],
+  "note": "cleaning lady라고도 했어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "book a repair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "수리를 예약하다",
+  "meaning_en": "To schedule a fix.",
+  "examples": [
+   {
+    "en": "I <b>booked a repair</b> for my washing machine.",
+    "ko": "세탁기 수리를 예약했다."
+   }
+  ],
+  "note": "repairman은 수리공이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a quote",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "견적을 받다",
+  "meaning_en": "To be told the price of a job.",
+  "examples": [
+   {
+    "en": "<b>Get a quote</b> from three companies.",
+    "ko": "세 업체에서 견적을 받아 봐."
+   }
+  ],
+  "note": "quote는 견적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sign up for a plan",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "요금제에 가입하다",
+  "meaning_en": "To join a service plan.",
+  "examples": [
+   {
+    "en": "I <b>signed up for a</b> new phone <b>plan</b>.",
+    "ko": "새 휴대폰 요금제에 가입했다."
+   }
+  ],
+  "note": "plan은 요금제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "switch providers",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "통신사를 바꾸다",
+  "meaning_en": "To change service companies.",
+  "examples": [
+   {
+    "en": "I <b>switched providers</b> to save money.",
+    "ko": "돈 아끼려고 통신사를 바꿨다."
+   }
+  ],
+  "note": "carrier도 통신사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancel a plan",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "요금제를 해지하다",
+  "meaning_en": "To end a service plan.",
+  "examples": [
+   {
+    "en": "There's a fee to <b>cancel the plan</b>.",
+    "ko": "요금제를 해지하면 위약금이 있어."
+   }
+  ],
+  "note": "cancellation fee는 위약금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top up a phone",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "휴대폰 요금을 충전하다",
+  "meaning_en": "To add credit to a prepaid phone.",
+  "examples": [
+   {
+    "en": "I need to <b>top up</b> my <b>phone</b>.",
+    "ko": "폰 요금 충전해야 해."
+   }
+  ],
+  "note": "top-up은 충전이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change your number",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "번호를 바꾸다",
+  "meaning_en": "To get a new phone number.",
+  "examples": [
+   {
+    "en": "I <b>changed my number</b> last month.",
+    "ko": "지난달에 번호 바꿨어."
+   }
+  ],
+  "note": "new number는 새 번호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave a voicemail",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "음성 메시지를 남기다",
+  "meaning_en": "To record a message when someone doesn't answer.",
+  "examples": [
+   {
+    "en": "Please <b>leave a voicemail</b>.",
+    "ko": "음성 메시지를 남겨 주세요."
+   }
+  ],
+  "note": "voicemail은 음성 사서함이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check voicemail",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "음성 메시지를 확인하다",
+  "meaning_en": "To listen to recorded messages.",
+  "examples": [
+   {
+    "en": "I forgot to <b>check</b> my <b>voicemail</b>.",
+    "ko": "음성 메시지 확인하는 걸 잊었어."
+   }
+  ],
+  "note": "check는 확인하다예요."
+ }
+]

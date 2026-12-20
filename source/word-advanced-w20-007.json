@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "hold steady",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "보합세를 유지하다",
+  "meaning_en": "To stay at the same level.",
+  "examples": [
+   {
+    "en": "Oil prices <b>held steady</b> this week.",
+    "ko": "이번 주 유가는 보합세를 유지했다."
+   }
+  ],
+  "note": "steady는 안정된이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peak at",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~에서 정점을 찍다",
+  "meaning_en": "To reach the highest point at a level.",
+  "examples": [
+   {
+    "en": "Inflation <b>peaked at</b> 9 percent.",
+    "ko": "물가 상승률이 9퍼센트에서 정점을 찍었다."
+   }
+  ],
+  "note": "peak은 정점이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grow exponentially",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기하급수적으로 늘다",
+  "meaning_en": "To increase faster and faster.",
+  "examples": [
+   {
+    "en": "The number of users <b>grew exponentially</b>.",
+    "ko": "사용자 수가 기하급수적으로 늘었다."
+   }
+  ],
+  "note": "exponential은 지수의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "expand rapidly",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "급속히 확장되다",
+  "meaning_en": "To get bigger quickly.",
+  "examples": [
+   {
+    "en": "The company <b>expanded rapidly</b> overseas.",
+    "ko": "그 회사는 해외로 급속히 확장했다."
+   }
+  ],
+  "note": "expand는 확장하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shrink considerably",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "상당히 줄어들다",
+  "meaning_en": "To become much smaller.",
+  "examples": [
+   {
+    "en": "The market has <b>shrunk considerably</b>.",
+    "ko": "시장이 상당히 줄어들었다."
+   }
+  ],
+  "note": "shrink-shrank-shrunk예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diminish gradually",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "서서히 줄어들다",
+  "meaning_en": "To slowly become less.",
+  "examples": [
+   {
+    "en": "The pain <b>diminished gradually</b>.",
+    "ko": "통증이 서서히 줄어들었다."
+   }
+  ],
+  "note": "diminish는 감소하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "improve markedly",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "눈에 띄게 개선되다",
+  "meaning_en": "To get clearly better.",
+  "examples": [
+   {
+    "en": "Her health has <b>improved markedly</b>.",
+    "ko": "그녀의 건강이 눈에 띄게 좋아졌다."
+   }
+  ],
+  "note": "markedly는 현저히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "recover slowly",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "더디게 회복하다",
+  "meaning_en": "To get better at a slow pace.",
+  "examples": [
+   {
+    "en": "The economy is <b>recovering slowly</b>.",
+    "ko": "경제가 더디게 회복하고 있다."
+   }
+  ],
+  "note": "recovery는 회복이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rebound strongly",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "강하게 반등하다",
+  "meaning_en": "To rise again sharply after falling.",
+  "examples": [
+   {
+    "en": "Stocks <b>rebounded strongly</b> on Monday.",
+    "ko": "월요일에 주가가 강하게 반등했다."
+   }
+  ],
+  "note": "rebound는 반등하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "actively seek",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "적극적으로 찾다",
+  "meaning_en": "To look for something with effort.",
+  "examples": [
+   {
+    "en": "We are <b>actively seeking</b> new partners.",
+    "ko": "우리는 새 파트너를 적극적으로 찾고 있다."
+   }
+  ],
+  "note": "actively는 적극적으로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "actively encourage",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "적극 장려하다",
+  "meaning_en": "To strongly support something.",
+  "examples": [
+   {
+    "en": "The school <b>actively encourages</b> reading.",
+    "ko": "학교는 독서를 적극 장려한다."
+   }
+  ],
+  "note": "encourage는 장려하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strongly encourage",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "강력히 권장하다",
+  "meaning_en": "To urge someone to do something.",
+  "examples": [
+   {
+    "en": "We <b>strongly encourage</b> you to apply early.",
+    "ko": "조기 지원을 강력히 권장합니다."
+   }
+  ],
+  "note": "격식 있는 안내문 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strictly prohibited",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엄격히 금지된",
+  "meaning_en": "Not allowed at all.",
+  "examples": [
+   {
+    "en": "Smoking is <b>strictly prohibited</b>.",
+    "ko": "흡연은 엄격히 금지됩니다."
+   }
+  ],
+  "note": "prohibit은 금지하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "expressly forbidden",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "명시적으로 금지된",
+  "meaning_en": "Clearly not allowed.",
+  "examples": [
+   {
+    "en": "Photography is <b>expressly forbidden</b>.",
+    "ko": "사진 촬영은 명시적으로 금지돼 있다."
+   }
+  ],
+  "note": "expressly는 명확히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "freely available",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자유롭게 이용 가능한",
+  "meaning_en": "Easy to get without restriction.",
+  "examples": [
+   {
+    "en": "The data is <b>freely available</b> online.",
+    "ko": "그 데이터는 온라인에서 자유롭게 이용할 수 있다."
+   }
+  ],
+  "note": "freely는 자유롭게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "publicly available",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공개된",
+  "meaning_en": "Open for anyone to see.",
+  "examples": [
+   {
+    "en": "The report is <b>publicly available</b>.",
+    "ko": "그 보고서는 공개돼 있다."
+   }
+  ],
+  "note": "publicly는 공개적으로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "openly admit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "공개적으로 인정하다",
+  "meaning_en": "To admit something without hiding it.",
+  "examples": [
+   {
+    "en": "He <b>openly admitted</b> his mistake.",
+    "ko": "그는 자기 실수를 공개적으로 인정했다."
+   }
+  ],
+  "note": "openly는 숨김없이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "freely admit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "순순히 인정하다",
+  "meaning_en": "To admit something readily.",
+  "examples": [
+   {
+    "en": "I <b>freely admit</b> I was wrong.",
+    "ko": "내가 틀렸다는 걸 순순히 인정해."
+   }
+  ],
+  "note": "freely는 기꺼이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "readily admit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "선뜻 인정하다",
+  "meaning_en": "To admit something quickly and willingly.",
+  "examples": [
+   {
+    "en": "She <b>readily admits</b> she's not perfect.",
+    "ko": "그녀는 자신이 완벽하지 않다는 걸 선뜻 인정한다."
+   }
+  ],
+  "note": "readily는 선뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tacitly approve",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "암묵적으로 승인하다",
+  "meaning_en": "To agree without saying so.",
+  "examples": [
+   {
+    "en": "The board <b>tacitly approved</b> the plan.",
+    "ko": "이사회는 그 계획을 암묵적으로 승인했다."
+   }
+  ],
+  "note": "tacit은 암묵적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blindly follow",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "맹목적으로 따르다",
+  "meaning_en": "To follow without thinking.",
+  "examples": [
+   {
+    "en": "Don't <b>blindly follow</b> the crowd.",
+    "ko": "군중을 맹목적으로 따르지 마라."
+   }
+  ],
+  "note": "blindly는 맹목적으로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vehemently deny",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "격렬히 부인하다",
+  "meaning_en": "To deny very strongly.",
+  "examples": [
+   {
+    "en": "He <b>vehemently denied</b> the charges.",
+    "ko": "그는 혐의를 격렬히 부인했다."
+   }
+  ],
+  "note": "vehement는 격렬한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "categorically deny",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "단호히 부인하다",
+  "meaning_en": "To deny completely and clearly.",
+  "examples": [
+   {
+    "en": "The company <b>categorically denied</b> the rumors.",
+    "ko": "회사는 소문을 단호히 부인했다."
+   }
+  ],
+  "note": "categorically는 단정적으로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deeply entrenched",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "뿌리 깊이 박힌",
+  "meaning_en": "Firmly established and hard to change.",
+  "examples": [
+   {
+    "en": "Sexism is <b>deeply entrenched</b> in the industry.",
+    "ko": "그 업계에는 성차별이 뿌리 깊게 박혀 있다."
+   }
+  ],
+  "note": "entrench는 확립하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inextricably linked",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "불가분의 관계인",
+  "meaning_en": "Impossible to separate.",
+  "examples": [
+   {
+    "en": "Health and wealth are <b>inextricably linked</b>.",
+    "ko": "건강과 부는 불가분의 관계다."
+   }
+  ],
+  "note": "inextricably는 떼려야 뗄 수 없게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disproportionately affected",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "불균형적으로 영향을 받은",
+  "meaning_en": "Affected more than others.",
+  "examples": [
+   {
+    "en": "The poor are <b>disproportionately affected</b>.",
+    "ko": "빈곤층이 불균형적으로 큰 영향을 받는다."
+   }
+  ],
+  "note": "proportion은 비율이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deteriorate rapidly",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "급속히 악화되다",
+  "meaning_en": "To get worse quickly.",
+  "examples": [
+   {
+    "en": "His health <b>deteriorated rapidly</b>.",
+    "ko": "그의 건강이 급속히 악화됐다."
+   }
+  ],
+  "note": "deteriorate는 악화되다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "thoroughly investigate",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "철저히 조사하다",
+  "meaning_en": "To examine completely.",
+  "examples": [
+   {
+    "en": "Police will <b>thoroughly investigate</b> the case.",
+    "ko": "경찰은 사건을 철저히 조사할 것이다."
+   }
+  ],
+  "note": "thoroughly는 철저히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grudgingly accept",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "마지못해 받아들이다",
+  "meaning_en": "To accept unwillingly.",
+  "examples": [
+   {
+    "en": "He <b>grudgingly accepted</b> the offer.",
+    "ko": "그는 마지못해 제안을 받아들였다."
+   }
+  ],
+  "note": "grudge는 원한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reluctantly agree",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "마지못해 동의하다",
+  "meaning_en": "To agree without wanting to.",
+  "examples": [
+   {
+    "en": "She <b>reluctantly agreed</b> to help.",
+    "ko": "그녀는 마지못해 돕기로 했다."
+   }
+  ],
+  "note": "reluctant는 꺼리는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wholeheartedly agree",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전적으로 동의하다",
+  "meaning_en": "To agree completely and sincerely.",
+  "examples": [
+   {
+    "en": "I <b>wholeheartedly agree</b> with you.",
+    "ko": "전적으로 동의합니다."
+   }
+  ],
+  "note": "wholehearted는 진심의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "considerably more",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "상당히 더 많은",
+  "meaning_en": "A lot more.",
+  "examples": [
+   {
+    "en": "It cost <b>considerably more</b> than expected.",
+    "ko": "예상보다 상당히 더 들었다."
+   }
+  ],
+  "note": "considerably는 상당히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "express regret",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "유감을 표명하다",
+  "meaning_en": "To say you are sorry about something.",
+  "examples": [
+   {
+    "en": "The minister <b>expressed regret</b> over the incident.",
+    "ko": "장관이 그 사건에 대해 유감을 표명했다."
+   }
+  ],
+  "note": "regret은 후회, 유감이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profound regret",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깊은 유감",
+  "meaning_en": "Very deep sorrow.",
+  "examples": [
+   {
+    "en": "It is with <b>profound regret</b> that I resign.",
+    "ko": "깊은 유감과 함께 사임합니다."
+   }
+  ],
+  "note": "profound는 깊은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bitter regret",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "쓰라린 후회",
+  "meaning_en": "Painful regret.",
+  "examples": [
+   {
+    "en": "He spoke with <b>bitter regret</b> about his past.",
+    "ko": "그는 쓰라린 후회와 함께 과거를 이야기했다."
+   }
+  ],
+  "note": "bitter는 쓴이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "heartfelt thanks",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "진심 어린 감사",
+  "meaning_en": "Sincere gratitude.",
+  "examples": [
+   {
+    "en": "Please accept my <b>heartfelt thanks</b>.",
+    "ko": "진심 어린 감사를 받아 주세요."
+   }
+  ],
+  "note": "heartfelt는 진심 어린이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sincere apologies",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "진심 어린 사과",
+  "meaning_en": "Honest apologies.",
+  "examples": [
+   {
+    "en": "Please accept our <b>sincere apologies</b>.",
+    "ko": "진심으로 사과드립니다."
+   }
+  ],
+  "note": "공식 사과문 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "offer an apology",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사과를 하다",
+  "meaning_en": "To formally say sorry.",
+  "examples": [
+   {
+    "en": "The company <b>offered an apology</b> to customers.",
+    "ko": "회사가 고객들에게 사과했다."
+   }
+  ],
+  "note": "offer는 제공하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tender an apology",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "정중히 사과하다",
+  "meaning_en": "To formally apologize.",
+  "examples": [
+   {
+    "en": "He <b>tendered an apology</b> to the board.",
+    "ko": "그는 이사회에 정중히 사과했다."
+   }
+  ],
+  "note": "tender는 제출하다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tender a resignation",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사직서를 제출하다",
+  "meaning_en": "To formally resign.",
+  "examples": [
+   {
+    "en": "The CEO <b>tendered</b> his <b>resignation</b>.",
+    "ko": "CEO가 사직서를 제출했다."
+   }
+  ],
+  "note": "tender는 정식으로 제출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "accept a resignation",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사의를 수리하다",
+  "meaning_en": "To approve someone's resignation.",
+  "examples": [
+   {
+    "en": "The president <b>accepted</b> her <b>resignation</b>.",
+    "ko": "대통령이 그녀의 사의를 수리했다."
+   }
+  ],
+  "note": "resignation은 사임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "terminate a contract",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약을 해지하다",
+  "meaning_en": "To officially end a contract.",
+  "examples": [
+   {
+    "en": "They <b>terminated the contract</b> early.",
+    "ko": "그들은 계약을 조기 해지했다."
+   }
+  ],
+  "note": "terminate는 종료하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "renew a contract",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약을 갱신하다",
+  "meaning_en": "To extend a contract.",
+  "examples": [
+   {
+    "en": "The club <b>renewed</b> his <b>contract</b>.",
+    "ko": "구단이 그의 계약을 갱신했다."
+   }
+  ],
+  "note": "renewal은 갱신이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "breach a contract",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약을 위반하다",
+  "meaning_en": "To break the terms of a contract.",
+  "examples": [
+   {
+    "en": "The supplier <b>breached the contract</b>.",
+    "ko": "공급업체가 계약을 위반했다."
+   }
+  ],
+  "note": "breach는 위반하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "honor a contract",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약을 이행하다",
+  "meaning_en": "To do what a contract says.",
+  "examples": [
+   {
+    "en": "We will <b>honor the contract</b>.",
+    "ko": "우리는 계약을 이행할 것이다."
+   }
+  ],
+  "note": "honor는 지키다라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "award a contract",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "계약을 수주하게 하다",
+  "meaning_en": "To choose a company for a contract.",
+  "examples": [
+   {
+    "en": "The city <b>awarded the contract</b> to a local firm.",
+    "ko": "시는 지역 업체에 계약을 맡겼다."
+   }
+  ],
+  "note": "award는 수여하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "win a contract",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약을 따내다",
+  "meaning_en": "To be chosen for a contract.",
+  "examples": [
+   {
+    "en": "We <b>won a</b> big <b>contract</b>.",
+    "ko": "우리는 큰 계약을 따냈다."
+   }
+  ],
+  "note": "win은 따내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bid for a contract",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약 입찰에 참여하다",
+  "meaning_en": "To offer a price to get a contract.",
+  "examples": [
+   {
+    "en": "Five firms <b>bid for the contract</b>.",
+    "ko": "다섯 개 업체가 입찰에 참여했다."
+   }
+  ],
+  "note": "bid는 입찰이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "draw up a contract",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약서를 작성하다",
+  "meaning_en": "To write a contract.",
+  "examples": [
+   {
+    "en": "Our lawyer will <b>draw up the contract</b>.",
+    "ko": "우리 변호사가 계약서를 작성할 것이다."
+   }
+  ],
+  "note": "draw up은 작성하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enter into an agreement",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "협정을 맺다",
+  "meaning_en": "To formally agree to something.",
+  "examples": [
+   {
+    "en": "The two firms <b>entered into an agreement</b>.",
+    "ko": "두 회사가 협정을 맺었다."
+   }
+  ],
+  "note": "enter into는 시작하다예요."
+ }
+]

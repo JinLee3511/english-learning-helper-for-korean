@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "undertake research",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구에 착수하다",
+  "meaning_en": "To begin and carry out research.",
+  "examples": [
+   {
+    "en": "The team <b>undertook research</b> into sleep disorders.",
+    "ko": "그 팀은 수면 장애 연구에 착수했다."
+   }
+  ],
+  "note": "undertake는 떠맡다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pioneer research",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구를 개척하다",
+  "meaning_en": "To be the first to research something.",
+  "examples": [
+   {
+    "en": "She <b>pioneered research</b> in gene therapy.",
+    "ko": "그녀는 유전자 치료 연구를 개척했다."
+   }
+  ],
+  "note": "pioneer는 선구자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "make inferences",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "추론하다",
+  "meaning_en": "To reach conclusions from evidence.",
+  "examples": [
+   {
+    "en": "Readers must <b>make inferences</b> from clues.",
+    "ko": "독자는 단서에서 추론해야 한다."
+   }
+  ],
+  "note": "inference는 추론이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "yield results",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "성과를 내다",
+  "meaning_en": "To produce outcomes.",
+  "examples": [
+   {
+    "en": "The new method <b>yielded</b> promising <b>results</b>.",
+    "ko": "새 방법은 유망한 성과를 냈다."
+   }
+  ],
+  "note": "yield는 산출하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "produce results",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "결과를 내다",
+  "meaning_en": "To lead to an outcome.",
+  "examples": [
+   {
+    "en": "Hard work <b>produces results</b>.",
+    "ko": "노력은 결과를 낸다."
+   }
+  ],
+  "note": "results-driven은 성과 중심이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "skew results",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "결과를 왜곡하다",
+  "meaning_en": "To make results inaccurate.",
+  "examples": [
+   {
+    "en": "A small sample can <b>skew the results</b>.",
+    "ko": "표본이 작으면 결과가 왜곡될 수 있다."
+   }
+  ],
+  "note": "skew는 비스듬하게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "distort results",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "결과를 왜곡하다",
+  "meaning_en": "To change results so they are misleading.",
+  "examples": [
+   {
+    "en": "Bias can <b>distort</b> the <b>results</b>.",
+    "ko": "편향이 결과를 왜곡할 수 있다."
+   }
+  ],
+  "note": "distort는 비틀다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "collect samples",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "표본을 채취하다",
+  "meaning_en": "To gather material for testing.",
+  "examples": [
+   {
+    "en": "Scientists <b>collected samples</b> from the river.",
+    "ko": "과학자들이 강에서 표본을 채취했다."
+   }
+  ],
+  "note": "sample은 표본이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "analyze samples",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "표본을 분석하다",
+  "meaning_en": "To examine material in detail.",
+  "examples": [
+   {
+    "en": "The lab will <b>analyze the samples</b>.",
+    "ko": "실험실에서 표본을 분석할 것이다."
+   }
+  ],
+  "note": "analysis는 분석이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "control variables",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "변인을 통제하다",
+  "meaning_en": "To keep factors constant in an experiment.",
+  "examples": [
+   {
+    "en": "You must <b>control</b> all other <b>variables</b>.",
+    "ko": "다른 모든 변인을 통제해야 한다."
+   }
+  ],
+  "note": "variable은 변수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "isolate a variable",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "변수를 분리하다",
+  "meaning_en": "To study one factor separately.",
+  "examples": [
+   {
+    "en": "It's hard to <b>isolate</b> a single <b>variable</b>.",
+    "ko": "변수 하나만 분리하기는 어렵다."
+   }
+  ],
+  "note": "isolate는 고립시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "establish a link",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연관성을 입증하다",
+  "meaning_en": "To show two things are connected.",
+  "examples": [
+   {
+    "en": "Studies <b>established a link</b> between smoking and cancer.",
+    "ko": "연구들은 흡연과 암의 연관성을 입증했다."
+   }
+  ],
+  "note": "link는 연결 고리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prove causation",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "인과 관계를 증명하다",
+  "meaning_en": "To show one thing causes another.",
+  "examples": [
+   {
+    "en": "Correlation doesn't <b>prove causation</b>.",
+    "ko": "상관관계가 인과관계를 증명하진 않는다."
+   }
+  ],
+  "note": "cause and effect는 인과예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "present findings",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구 결과를 발표하다",
+  "meaning_en": "To share research results.",
+  "examples": [
+   {
+    "en": "She <b>presented</b> her <b>findings</b> at the conference.",
+    "ko": "그녀는 학회에서 연구 결과를 발표했다."
+   }
+  ],
+  "note": "findings는 연구 결과예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "widely held belief",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "널리 퍼진 믿음",
+  "meaning_en": "An idea many people accept.",
+  "examples": [
+   {
+    "en": "It's a <b>widely held belief</b> that carrots help eyesight.",
+    "ko": "당근이 시력에 좋다는 건 널리 퍼진 믿음이다."
+   }
+  ],
+  "note": "widely held는 널리 받아들여지는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deeply held belief",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깊은 신념",
+  "meaning_en": "A belief someone feels strongly.",
+  "examples": [
+   {
+    "en": "Respect your colleagues' <b>deeply held beliefs</b>.",
+    "ko": "동료들의 깊은 신념을 존중해라."
+   }
+  ],
+  "note": "deeply는 깊이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "firmly held view",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "확고한 견해",
+  "meaning_en": "An opinion someone strongly keeps.",
+  "examples": [
+   {
+    "en": "He has a <b>firmly held view</b> on education.",
+    "ko": "그는 교육에 대해 확고한 견해가 있다."
+   }
+  ],
+  "note": "firmly는 단단히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prevailing view",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지배적인 견해",
+  "meaning_en": "The opinion most people share now.",
+  "examples": [
+   {
+    "en": "The <b>prevailing view</b> is that rates will rise.",
+    "ko": "금리가 오를 거라는 게 지배적인 견해다."
+   }
+  ],
+  "note": "prevail은 우세하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "received wisdom",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "통념",
+  "meaning_en": "What most people believe is true.",
+  "examples": [
+   {
+    "en": "<b>Received wisdom</b> says breakfast is essential.",
+    "ko": "통념상 아침 식사는 필수다."
+   }
+  ],
+  "note": "conventional wisdom과 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lateral thinking",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "수평적 사고",
+  "meaning_en": "Solving problems in creative ways.",
+  "examples": [
+   {
+    "en": "This puzzle requires <b>lateral thinking</b>.",
+    "ko": "이 퍼즐은 수평적 사고가 필요하다."
+   }
+  ],
+  "note": "창의적 발상법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abstract thinking",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "추상적 사고",
+  "meaning_en": "Thinking about ideas, not concrete things.",
+  "examples": [
+   {
+    "en": "Math develops <b>abstract thinking</b>.",
+    "ko": "수학은 추상적 사고를 길러 준다."
+   }
+  ],
+  "note": "abstract는 추상적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sound judgment",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "건전한 판단력",
+  "meaning_en": "Good, sensible decision-making.",
+  "examples": [
+   {
+    "en": "Leaders need <b>sound judgment</b>.",
+    "ko": "리더에겐 건전한 판단력이 필요하다."
+   }
+  ],
+  "note": "sound는 건전한이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reserve judgment",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "판단을 보류하다",
+  "meaning_en": "To wait before forming an opinion.",
+  "examples": [
+   {
+    "en": "I'll <b>reserve judgment</b> until I see it.",
+    "ko": "직접 보기 전까지 판단을 보류할게."
+   }
+  ],
+  "note": "reserve는 남겨 두다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pass judgment",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "섣불리 평가하다",
+  "meaning_en": "To criticize or judge someone.",
+  "examples": [
+   {
+    "en": "Don't <b>pass judgment</b> on others.",
+    "ko": "남을 함부로 판단하지 마."
+   }
+  ],
+  "note": "judgmental은 비판적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exercise judgment",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "판단력을 발휘하다",
+  "meaning_en": "To use your ability to decide well.",
+  "examples": [
+   {
+    "en": "Officers must <b>exercise judgment</b> in the field.",
+    "ko": "경찰관은 현장에서 판단력을 발휘해야 한다."
+   }
+  ],
+  "note": "exercise는 행사하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wield influence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "영향력을 행사하다",
+  "meaning_en": "To have and use power over others.",
+  "examples": [
+   {
+    "en": "Lobbyists <b>wield</b> great <b>influence</b>.",
+    "ko": "로비스트들은 큰 영향력을 행사한다."
+   }
+  ],
+  "note": "wield는 휘두르다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mount pressure",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "압박이 커지다",
+  "meaning_en": "For pressure to increase.",
+  "examples": [
+   {
+    "en": "Pressure is <b>mounting</b> on the CEO to resign.",
+    "ko": "CEO에 대한 사임 압박이 커지고 있다."
+   }
+  ],
+  "note": "mount는 증가하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bow to pressure",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "압력에 굴복하다",
+  "meaning_en": "To give in to demands.",
+  "examples": [
+   {
+    "en": "The company <b>bowed to pressure</b> and recalled the product.",
+    "ko": "회사는 압력에 굴복해 제품을 리콜했다."
+   }
+  ],
+  "note": "bow는 머리를 숙이다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "succumb to pressure",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "압박에 무너지다",
+  "meaning_en": "To finally give in to pressure.",
+  "examples": [
+   {
+    "en": "He <b>succumbed to pressure</b> from his family.",
+    "ko": "그는 가족의 압박에 무너졌다."
+   }
+  ],
+  "note": "succumb은 굴복하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "resist pressure",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "압력에 버티다",
+  "meaning_en": "To not give in to demands.",
+  "examples": [
+   {
+    "en": "The judge <b>resisted pressure</b> from politicians.",
+    "ko": "판사는 정치인들의 압력에 버텼다."
+   }
+  ],
+  "note": "resist는 저항하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come under scrutiny",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정밀 조사를 받다",
+  "meaning_en": "To be examined closely.",
+  "examples": [
+   {
+    "en": "The deal <b>came under scrutiny</b>.",
+    "ko": "그 거래는 정밀 조사를 받았다."
+   }
+  ],
+  "note": "scrutiny는 면밀한 검토예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come under attack",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공격을 받다",
+  "meaning_en": "To be criticized or attacked.",
+  "examples": [
+   {
+    "en": "The policy <b>came under attack</b> from critics.",
+    "ko": "그 정책은 비평가들의 공격을 받았다."
+   }
+  ],
+  "note": "under attack은 공격받는 중이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "draw fire",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "비난을 사다",
+  "meaning_en": "To attract criticism.",
+  "examples": [
+   {
+    "en": "His remarks <b>drew fire</b> from both parties.",
+    "ko": "그의 발언은 양당의 비난을 샀다."
+   }
+  ],
+  "note": "fire는 포화, 비난이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "open fire",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "발포하다",
+  "meaning_en": "To start shooting.",
+  "examples": [
+   {
+    "en": "Soldiers <b>opened fire</b> on the crowd.",
+    "ko": "군인들이 군중을 향해 발포했다."
+   }
+  ],
+  "note": "cease fire는 사격 중지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "attract attention",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "이목을 끌다",
+  "meaning_en": "To make people notice.",
+  "examples": [
+   {
+    "en": "The protest <b>attracted</b> national <b>attention</b>.",
+    "ko": "그 시위는 전국적인 이목을 끌었다."
+   }
+  ],
+  "note": "attract는 끌어당기다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "divert attention",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관심을 딴 데로 돌리다",
+  "meaning_en": "To make people focus on something else.",
+  "examples": [
+   {
+    "en": "The scandal <b>diverted attention</b> from the economy.",
+    "ko": "스캔들이 경제에서 관심을 돌렸다."
+   }
+  ],
+  "note": "divert는 우회시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "devote attention",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "관심을 쏟다",
+  "meaning_en": "To give time and focus to something.",
+  "examples": [
+   {
+    "en": "We must <b>devote</b> more <b>attention</b> to safety.",
+    "ko": "안전에 더 관심을 쏟아야 한다."
+   }
+  ],
+  "note": "devote는 바치다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pay close attention",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "세심한 주의를 기울이다",
+  "meaning_en": "To watch or listen very carefully.",
+  "examples": [
+   {
+    "en": "<b>Pay close attention</b> to the details.",
+    "ko": "세부 사항에 세심한 주의를 기울여라."
+   }
+  ],
+  "note": "close는 면밀한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "focus attention",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "주의를 집중하다",
+  "meaning_en": "To direct your concentration.",
+  "examples": [
+   {
+    "en": "Let's <b>focus</b> our <b>attention</b> on solutions.",
+    "ko": "해결책에 주의를 집중하자."
+   }
+  ],
+  "note": "focus on ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "undivided attention",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "온전한 관심",
+  "meaning_en": "Full focus on one thing.",
+  "examples": [
+   {
+    "en": "You have my <b>undivided attention</b>.",
+    "ko": "온전히 집중해서 듣고 있어요."
+   }
+  ],
+  "note": "undivided는 나뉘지 않은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blur the distinction",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "구분을 모호하게 하다",
+  "meaning_en": "To make a difference less clear.",
+  "examples": [
+   {
+    "en": "Social media <b>blurs the distinction</b> between news and ads.",
+    "ko": "소셜 미디어는 뉴스와 광고의 구분을 흐린다."
+   }
+  ],
+  "note": "blur는 흐리게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fine distinction",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "미묘한 구분",
+  "meaning_en": "A very small difference.",
+  "examples": [
+   {
+    "en": "There's a <b>fine distinction</b> between confidence and arrogance.",
+    "ko": "자신감과 오만 사이엔 미묘한 차이가 있다."
+   }
+  ],
+  "note": "fine은 미세한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bear witness",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증언하다, 목격하다",
+  "meaning_en": "To see or testify about something.",
+  "examples": [
+   {
+    "en": "The ruins <b>bear witness</b> to the war.",
+    "ko": "폐허는 전쟁을 증언한다."
+   }
+  ],
+  "note": "bear witness to ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "delegate authority",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "권한을 위임하다",
+  "meaning_en": "To give power to someone else.",
+  "examples": [
+   {
+    "en": "Good managers <b>delegate authority</b>.",
+    "ko": "좋은 관리자는 권한을 위임한다."
+   }
+  ],
+  "note": "delegate는 위임하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "undermine authority",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "권위를 실추시키다",
+  "meaning_en": "To weaken someone's power.",
+  "examples": [
+   {
+    "en": "Don't <b>undermine</b> my <b>authority</b> in front of the team.",
+    "ko": "팀 앞에서 내 권위를 깎아내리지 마."
+   }
+  ],
+  "note": "undermine은 약화시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "assert authority",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "권위를 내세우다",
+  "meaning_en": "To show you are in charge.",
+  "examples": [
+   {
+    "en": "The new manager tried to <b>assert</b> her <b>authority</b>.",
+    "ko": "새 관리자는 권위를 세우려 했다."
+   }
+  ],
+  "note": "assert는 주장하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "challenge authority",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "권위에 도전하다",
+  "meaning_en": "To question those in power.",
+  "examples": [
+   {
+    "en": "Teenagers often <b>challenge authority</b>.",
+    "ko": "십대들은 자주 권위에 도전한다."
+   }
+  ],
+  "note": "challenge는 이의를 제기하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in a position of authority",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "권한 있는 자리에",
+  "meaning_en": "In a role with power over others.",
+  "examples": [
+   {
+    "en": "People <b>in a position of authority</b> must be fair.",
+    "ko": "권한 있는 자리의 사람은 공정해야 한다."
+   }
+  ],
+  "note": "position은 지위예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "abuse of power",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "권력 남용",
+  "meaning_en": "Using power wrongly.",
+  "examples": [
+   {
+    "en": "He was accused of <b>abuse of power</b>.",
+    "ko": "그는 권력 남용 혐의를 받았다."
+   }
+  ],
+  "note": "abuse는 남용이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "seize power",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "권력을 장악하다",
+  "meaning_en": "To take control by force.",
+  "examples": [
+   {
+    "en": "The general <b>seized power</b> in a coup.",
+    "ko": "그 장군은 쿠데타로 권력을 장악했다."
+   }
+  ],
+  "note": "seize는 움켜쥐다예요."
+ }
+]

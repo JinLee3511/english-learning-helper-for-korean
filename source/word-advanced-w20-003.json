@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "political agenda",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정치적 의제",
+  "meaning_en": "The goals a politician or party wants to achieve.",
+  "examples": [
+   {
+    "en": "Healthcare is high on the <b>political agenda</b>.",
+    "ko": "의료는 정치적 의제의 우선순위에 있다."
+   }
+  ],
+  "note": "agenda는 안건이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hidden agenda",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "숨은 의도",
+  "meaning_en": "A secret plan or motive.",
+  "examples": [
+   {
+    "en": "I suspect he has a <b>hidden agenda</b>.",
+    "ko": "그에게 숨은 의도가 있는 것 같아."
+   }
+  ],
+  "note": "ulterior motive와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "policy shift",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정책 전환",
+  "meaning_en": "A change in official policy.",
+  "examples": [
+   {
+    "en": "The <b>policy shift</b> surprised investors.",
+    "ko": "정책 전환은 투자자들을 놀라게 했다."
+   }
+  ],
+  "note": "shift는 변화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "policy reversal",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정책 번복",
+  "meaning_en": "Changing a policy back completely.",
+  "examples": [
+   {
+    "en": "Critics called it a humiliating <b>policy reversal</b>.",
+    "ko": "비판자들은 그것을 굴욕적인 정책 번복이라 불렀다."
+   }
+  ],
+  "note": "reversal은 뒤집기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "u-turn on policy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정책 유턴",
+  "meaning_en": "A sudden complete change of policy.",
+  "examples": [
+   {
+    "en": "The government made a <b>U-turn on policy</b>.",
+    "ko": "정부가 정책을 180도 바꿨다."
+   }
+  ],
+  "note": "영국 언론에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overhaul the system",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "제도를 전면 개편하다",
+  "meaning_en": "To completely change and improve a system.",
+  "examples": [
+   {
+    "en": "They plan to <b>overhaul the</b> tax <b>system</b>.",
+    "ko": "그들은 세제를 전면 개편할 계획이다."
+   }
+  ],
+  "note": "overhaul은 정밀 점검이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cut red tape",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "불필요한 규제를 없애다",
+  "meaning_en": "To remove excessive bureaucracy.",
+  "examples": [
+   {
+    "en": "The new law aims to <b>cut red tape</b> for startups.",
+    "ko": "새 법은 스타트업 규제 완화를 목표로 한다."
+   }
+  ],
+  "note": "red tape는 관료적 형식주의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "regulatory framework",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "규제 체계",
+  "meaning_en": "The set of rules governing an industry.",
+  "examples": [
+   {
+    "en": "Crypto lacks a clear <b>regulatory framework</b>.",
+    "ko": "암호화폐는 명확한 규제 체계가 없다."
+   }
+  ],
+  "note": "framework는 틀이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "legal loophole",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법의 허점",
+  "meaning_en": "A gap in the law that lets people avoid it.",
+  "examples": [
+   {
+    "en": "They used a <b>legal loophole</b> to avoid tax.",
+    "ko": "그들은 법의 허점을 이용해 세금을 피했다."
+   }
+  ],
+  "note": "loophole은 빠져나갈 구멍이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "exploit a loophole",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "허점을 악용하다",
+  "meaning_en": "To take advantage of a gap in rules.",
+  "examples": [
+   {
+    "en": "Companies <b>exploit loopholes</b> in the law.",
+    "ko": "기업들은 법의 허점을 악용한다."
+   }
+  ],
+  "note": "exploit은 이용하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "close a loophole",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "허점을 막다",
+  "meaning_en": "To fix a gap in the rules.",
+  "examples": [
+   {
+    "en": "The new rule <b>closes</b> the tax <b>loophole</b>.",
+    "ko": "새 규정은 세금 허점을 막는다."
+   }
+  ],
+  "note": "close는 막다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tax burden",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "조세 부담",
+  "meaning_en": "The amount of tax people must pay.",
+  "examples": [
+   {
+    "en": "The reform eases the <b>tax burden</b> on families.",
+    "ko": "개혁은 가계의 조세 부담을 덜어 준다."
+   }
+  ],
+  "note": "burden은 짐이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "economic stimulus",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경기 부양책",
+  "meaning_en": "Government action to boost the economy.",
+  "examples": [
+   {
+    "en": "They passed a huge <b>economic stimulus</b>.",
+    "ko": "그들은 대규모 경기 부양책을 통과시켰다."
+   }
+  ],
+  "note": "stimulus는 자극이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "trade barrier",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "무역 장벽",
+  "meaning_en": "A rule that limits international trade.",
+  "examples": [
+   {
+    "en": "Tariffs are a common <b>trade barrier</b>.",
+    "ko": "관세는 흔한 무역 장벽이다."
+   }
+  ],
+  "note": "tariff는 관세예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "living standards",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "생활 수준",
+  "meaning_en": "The level of comfort people live with.",
+  "examples": [
+   {
+    "en": "<b>Living standards</b> have risen sharply.",
+    "ko": "생활 수준이 크게 높아졌다."
+   }
+  ],
+  "note": "standard of living과 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cost of borrowing",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "차입 비용",
+  "meaning_en": "How expensive it is to take loans.",
+  "examples": [
+   {
+    "en": "Higher rates increase the <b>cost of borrowing</b>.",
+    "ko": "금리 인상은 차입 비용을 높인다."
+   }
+  ],
+  "note": "borrowing은 차입이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "job losses",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "일자리 감소",
+  "meaning_en": "Jobs that disappear.",
+  "examples": [
+   {
+    "en": "The factory closure led to 500 <b>job losses</b>.",
+    "ko": "공장 폐쇄로 500개의 일자리가 사라졌다."
+   }
+  ],
+  "note": "layoffs와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "wage growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "임금 상승",
+  "meaning_en": "The increase in pay over time.",
+  "examples": [
+   {
+    "en": "<b>Wage growth</b> has not kept up with inflation.",
+    "ko": "임금 상승이 물가를 따라가지 못했다."
+   }
+  ],
+  "note": "wage는 시급, 임금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vote of confidence",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "신임 표시",
+  "meaning_en": "A show of support.",
+  "examples": [
+   {
+    "en": "The promotion was a <b>vote of confidence</b> in her.",
+    "ko": "승진은 그녀에 대한 신임의 표시였다."
+   }
+  ],
+  "note": "일상에서도 비유적으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "vote of no confidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "불신임 투표",
+  "meaning_en": "A vote to remove a leader.",
+  "examples": [
+   {
+    "en": "The government lost a <b>vote of no confidence</b>.",
+    "ko": "정부가 불신임 투표에서 졌다."
+   }
+  ],
+  "note": "의회 제도에서 쓰는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "streamline the process",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "절차를 간소화하다",
+  "meaning_en": "To make a process simpler and faster.",
+  "examples": [
+   {
+    "en": "We need to <b>streamline the</b> approval <b>process</b>.",
+    "ko": "승인 절차를 간소화해야 한다."
+   }
+  ],
+  "note": "streamline은 유선형으로 만들다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bureaucratic hurdles",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관료주의적 장애물",
+  "meaning_en": "Obstacles caused by official procedures.",
+  "examples": [
+   {
+    "en": "Startups face many <b>bureaucratic hurdles</b>.",
+    "ko": "스타트업은 많은 관료주의적 장애물에 부딪힌다."
+   }
+  ],
+  "note": "hurdle은 장애물이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "consumer confidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소비자 신뢰지수",
+  "meaning_en": "How optimistic shoppers feel about the economy.",
+  "examples": [
+   {
+    "en": "<b>Consumer confidence</b> fell sharply.",
+    "ko": "소비자 신뢰지수가 급락했다."
+   }
+  ],
+  "note": "경제 기사 단골 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "disposable income",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "가처분 소득",
+  "meaning_en": "Money left after taxes and bills.",
+  "examples": [
+   {
+    "en": "Rising rents cut <b>disposable income</b>.",
+    "ko": "월세 상승이 가처분 소득을 줄였다."
+   }
+  ],
+  "note": "disposable은 쓸 수 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stifle innovation",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "혁신을 억누르다",
+  "meaning_en": "To prevent new ideas from developing.",
+  "examples": [
+   {
+    "en": "Too many rules <b>stifle innovation</b>.",
+    "ko": "규제가 너무 많으면 혁신이 억눌린다."
+   }
+  ],
+  "note": "stifle은 질식시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "drive innovation",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "혁신을 이끌다",
+  "meaning_en": "To push new ideas forward.",
+  "examples": [
+   {
+    "en": "Competition <b>drives innovation</b>.",
+    "ko": "경쟁이 혁신을 이끈다."
+   }
+  ],
+  "note": "drive는 추진하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "spur growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "성장을 촉진하다",
+  "meaning_en": "To encourage economic growth.",
+  "examples": [
+   {
+    "en": "Tax cuts are meant to <b>spur growth</b>.",
+    "ko": "감세는 성장을 촉진하기 위한 것이다."
+   }
+  ],
+  "note": "spur는 박차예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hamper growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "성장을 저해하다",
+  "meaning_en": "To slow down growth.",
+  "examples": [
+   {
+    "en": "High rates <b>hamper growth</b>.",
+    "ko": "고금리는 성장을 저해한다."
+   }
+  ],
+  "note": "hamper는 방해하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sustain growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "성장을 유지하다",
+  "meaning_en": "To keep growth going.",
+  "examples": [
+   {
+    "en": "Can China <b>sustain</b> its <b>growth</b>?",
+    "ko": "중국이 성장세를 유지할 수 있을까?"
+   }
+  ],
+  "note": "sustain은 지속시키다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deepen ties",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "유대를 강화하다",
+  "meaning_en": "To make relations closer.",
+  "examples": [
+   {
+    "en": "The two nations agreed to <b>deepen ties</b>.",
+    "ko": "양국은 유대를 강화하기로 했다."
+   }
+  ],
+  "note": "deepen은 깊게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bolster ties",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관계를 공고히 하다",
+  "meaning_en": "To strengthen relations.",
+  "examples": [
+   {
+    "en": "The visit aims to <b>bolster ties</b> with Japan.",
+    "ko": "그 방문은 일본과의 관계를 공고히 하려는 것이다."
+   }
+  ],
+  "note": "bolster는 강화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sour relations",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관계를 악화시키다",
+  "meaning_en": "To make relations worse.",
+  "examples": [
+   {
+    "en": "The dispute <b>soured relations</b> between them.",
+    "ko": "그 분쟁은 양측 관계를 악화시켰다."
+   }
+  ],
+  "note": "sour는 시큼한, 상하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "thaw in relations",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관계 해빙",
+  "meaning_en": "An improvement after a cold period.",
+  "examples": [
+   {
+    "en": "The summit signaled a <b>thaw in relations</b>.",
+    "ko": "정상회담은 관계 해빙을 알렸다."
+   }
+  ],
+  "note": "thaw는 녹다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diplomatic row",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "외교 갈등",
+  "meaning_en": "A public disagreement between countries.",
+  "examples": [
+   {
+    "en": "The comments sparked a <b>diplomatic row</b>.",
+    "ko": "그 발언이 외교 갈등을 촉발했다."
+   }
+  ],
+  "note": "row는 [라우]로 발음하면 말다툼이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diplomatic channels",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "외교 경로",
+  "meaning_en": "Official communication between governments.",
+  "examples": [
+   {
+    "en": "The issue will be resolved through <b>diplomatic channels</b>.",
+    "ko": "그 문제는 외교 경로를 통해 해결될 것이다."
+   }
+  ],
+  "note": "channel은 경로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bilateral talks",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "양자 회담",
+  "meaning_en": "Talks between two countries.",
+  "examples": [
+   {
+    "en": "The leaders held <b>bilateral talks</b>.",
+    "ko": "정상들이 양자 회담을 가졌다."
+   }
+  ],
+  "note": "bi-는 둘을 뜻해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "multilateral talks",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "다자 회담",
+  "meaning_en": "Talks among several countries.",
+  "examples": [
+   {
+    "en": "<b>Multilateral talks</b> resumed in Geneva.",
+    "ko": "제네바에서 다자 회담이 재개됐다."
+   }
+  ],
+  "note": "multi-는 여럿을 뜻해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "peace accord",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "평화 협정",
+  "meaning_en": "A formal agreement to end conflict.",
+  "examples": [
+   {
+    "en": "The two sides signed a <b>peace accord</b>.",
+    "ko": "양측이 평화 협정에 서명했다."
+   }
+  ],
+  "note": "accord는 협정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "humanitarian crisis",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "인도적 위기",
+  "meaning_en": "A situation where many people need urgent help.",
+  "examples": [
+   {
+    "en": "The war caused a <b>humanitarian crisis</b>.",
+    "ko": "전쟁이 인도적 위기를 초래했다."
+   }
+  ],
+  "note": "humanitarian은 인도주의적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mass exodus",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "대탈출",
+  "meaning_en": "Many people leaving at once.",
+  "examples": [
+   {
+    "en": "There was a <b>mass exodus</b> from the city.",
+    "ko": "도시에서 대규모 탈출이 있었다."
+   }
+  ],
+  "note": "exodus는 집단 이동이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "displaced persons",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "난민, 실향민",
+  "meaning_en": "People forced to leave their homes.",
+  "examples": [
+   {
+    "en": "Thousands of <b>displaced persons</b> need shelter.",
+    "ko": "수천 명의 실향민이 거처가 필요하다."
+   }
+  ],
+  "note": "displace는 쫓아내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "war crimes",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "전쟁 범죄",
+  "meaning_en": "Serious crimes committed during war.",
+  "examples": [
+   {
+    "en": "He was charged with <b>war crimes</b>.",
+    "ko": "그는 전쟁 범죄로 기소됐다."
+   }
+  ],
+  "note": "criminal은 범죄자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "armed conflict",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "무력 충돌",
+  "meaning_en": "Fighting with weapons.",
+  "examples": [
+   {
+    "en": "<b>Armed conflict</b> broke out on the border.",
+    "ko": "국경에서 무력 충돌이 발생했다."
+   }
+  ],
+  "note": "armed는 무장한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "military intervention",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "군사 개입",
+  "meaning_en": "Using armed forces in another country.",
+  "examples": [
+   {
+    "en": "Some called for <b>military intervention</b>.",
+    "ko": "일부는 군사 개입을 요구했다."
+   }
+  ],
+  "note": "intervene은 개입하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "arms deal",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "무기 거래",
+  "meaning_en": "An agreement to sell weapons.",
+  "examples": [
+   {
+    "en": "The two countries signed an <b>arms deal</b>.",
+    "ko": "두 나라가 무기 거래에 서명했다."
+   }
+  ],
+  "note": "arms는 무기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weapons of mass destruction",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "대량 살상 무기",
+  "meaning_en": "Weapons that can kill huge numbers of people.",
+  "examples": [
+   {
+    "en": "The treaty bans <b>weapons of mass destruction</b>.",
+    "ko": "그 조약은 대량 살상 무기를 금지한다."
+   }
+  ],
+  "note": "WMD로 줄여 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "act of terrorism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "테러 행위",
+  "meaning_en": "A violent act to create fear for political aims.",
+  "examples": [
+   {
+    "en": "Police called it an <b>act of terrorism</b>.",
+    "ko": "경찰은 그것을 테러 행위라고 불렀다."
+   }
+  ],
+  "note": "terrorism은 테러리즘이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "terror attack",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "테러 공격",
+  "meaning_en": "A violent attack by terrorists.",
+  "examples": [
+   {
+    "en": "The city was hit by a <b>terror attack</b>.",
+    "ko": "그 도시가 테러 공격을 받았다."
+   }
+  ],
+  "note": "terrorist는 테러범이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "security threat",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "안보 위협",
+  "meaning_en": "Something that could endanger safety.",
+  "examples": [
+   {
+    "en": "Officials called it a serious <b>security threat</b>.",
+    "ko": "당국은 그것을 심각한 안보 위협이라고 했다."
+   }
+  ],
+  "note": "threat은 위협이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "border control",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "국경 통제",
+  "meaning_en": "Checking people and goods at borders.",
+  "examples": [
+   {
+    "en": "The country tightened <b>border control</b>.",
+    "ko": "그 나라는 국경 통제를 강화했다."
+   }
+  ],
+  "note": "customs는 세관이에요."
+ }
+]

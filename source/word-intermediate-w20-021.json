@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "sand the floor",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바닥을 사포질하다",
+  "meaning_en": "To smooth a floor with sandpaper.",
+  "examples": [
+   {
+    "en": "We <b>sanded the floor</b> before painting.",
+    "ko": "칠하기 전에 바닥을 사포질했다."
+   }
+  ],
+  "note": "sandpaper는 사포예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glue pieces together",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조각을 접착제로 붙이다",
+  "meaning_en": "To join parts with glue.",
+  "examples": [
+   {
+    "en": "I <b>glued the pieces together</b>.",
+    "ko": "조각들을 접착제로 붙였다."
+   }
+  ],
+  "note": "glue는 풀, 접착제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tape a box",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "상자에 테이프를 붙이다",
+  "meaning_en": "To close a box with tape.",
+  "examples": [
+   {
+    "en": "<b>Tape the box</b> shut.",
+    "ko": "상자를 테이프로 봉해."
+   }
+  ],
+  "note": "tape은 테이프예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seal an envelope",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "봉투를 봉하다",
+  "meaning_en": "To close an envelope.",
+  "examples": [
+   {
+    "en": "Don't <b>seal the envelope</b> yet.",
+    "ko": "아직 봉투 봉하지 마."
+   }
+  ],
+  "note": "envelope은 봉투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lick a stamp",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "우표에 침을 바르다",
+  "meaning_en": "To wet a stamp with your tongue.",
+  "examples": [
+   {
+    "en": "People used to <b>lick stamps</b>.",
+    "ko": "예전엔 우표에 침을 발랐다."
+   }
+  ],
+  "note": "요즘 우표는 스티커형이 많아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mail a package",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "소포를 부치다",
+  "meaning_en": "To send a package by post.",
+  "examples": [
+   {
+    "en": "I <b>mailed a package</b> to my sister.",
+    "ko": "동생에게 소포를 부쳤다."
+   }
+  ],
+  "note": "영국은 post a parcel이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ship a package",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "택배를 발송하다",
+  "meaning_en": "To send a package to a customer.",
+  "examples": [
+   {
+    "en": "We'll <b>ship the package</b> today.",
+    "ko": "오늘 택배를 발송하겠습니다."
+   }
+  ],
+  "note": "ship은 배송하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "receive a package",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "택배를 받다",
+  "meaning_en": "To get a package delivered.",
+  "examples": [
+   {
+    "en": "I <b>received a package</b> this morning.",
+    "ko": "오늘 아침 택배를 받았다."
+   }
+  ],
+  "note": "receive는 받다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sign for a package",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "택배 수령 서명을 하다",
+  "meaning_en": "To sign to show you got a delivery.",
+  "examples": [
+   {
+    "en": "Someone needs to <b>sign for the package</b>.",
+    "ko": "누군가 택배 수령 서명을 해야 해요."
+   }
+  ],
+  "note": "sign for ~에 서명하고 받다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "track a package",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "택배를 조회하다",
+  "meaning_en": "To check where a delivery is.",
+  "examples": [
+   {
+    "en": "You can <b>track the package</b> online.",
+    "ko": "택배를 온라인으로 조회할 수 있어요."
+   }
+  ],
+  "note": "tracking number는 운송장 번호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wrap a package",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "소포를 포장하다",
+  "meaning_en": "To cover a package with paper.",
+  "examples": [
+   {
+    "en": "She <b>wrapped the package</b> carefully.",
+    "ko": "그녀는 소포를 꼼꼼히 포장했다."
+   }
+  ],
+  "note": "wrapping paper는 포장지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick up a package",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "택배를 찾아오다",
+  "meaning_en": "To collect a delivery from somewhere.",
+  "examples": [
+   {
+    "en": "I need to <b>pick up a package</b> at the post office.",
+    "ko": "우체국에 가서 택배를 찾아와야 해."
+   }
+  ],
+  "note": "pick up은 가지러 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "return a package",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "택배를 반송하다",
+  "meaning_en": "To send a package back.",
+  "examples": [
+   {
+    "en": "I <b>returned the package</b> because it was damaged.",
+    "ko": "파손돼서 택배를 반송했다."
+   }
+  ],
+  "note": "return label은 반품 라벨이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set the oven",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "오븐 온도를 맞추다",
+  "meaning_en": "To choose the oven temperature.",
+  "examples": [
+   {
+    "en": "<b>Set the oven</b> to 180 degrees.",
+    "ko": "오븐을 180도로 맞춰."
+   }
+  ],
+  "note": "preheat은 예열하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grease a pan",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "팬에 기름을 바르다",
+  "meaning_en": "To put oil or butter in a pan.",
+  "examples": [
+   {
+    "en": "<b>Grease the pan</b> before baking.",
+    "ko": "굽기 전에 팬에 기름을 발라."
+   }
+  ],
+  "note": "grease는 기름이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "whisk eggs",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "달걀을 휘젓다",
+  "meaning_en": "To mix eggs quickly with a whisk.",
+  "examples": [
+   {
+    "en": "<b>Whisk the eggs</b> until fluffy.",
+    "ko": "달걀을 거품이 날 때까지 휘저어."
+   }
+  ],
+  "note": "whisk는 거품기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "knead dough",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "반죽을 치대다",
+  "meaning_en": "To press and fold dough.",
+  "examples": [
+   {
+    "en": "<b>Knead the dough</b> for ten minutes.",
+    "ko": "반죽을 10분 동안 치대."
+   }
+  ],
+  "note": "knead의 k는 묵음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roll out dough",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "반죽을 밀다",
+  "meaning_en": "To flatten dough with a rolling pin.",
+  "examples": [
+   {
+    "en": "<b>Roll out the dough</b> thinly.",
+    "ko": "반죽을 얇게 밀어."
+   }
+  ],
+  "note": "rolling pin은 밀대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "melt butter",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "버터를 녹이다",
+  "meaning_en": "To heat butter until liquid.",
+  "examples": [
+   {
+    "en": "<b>Melt the butter</b> in a pan.",
+    "ko": "팬에 버터를 녹여."
+   }
+  ],
+  "note": "melt는 녹다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "squeeze a lemon",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "레몬을 짜다",
+  "meaning_en": "To press juice out of a lemon.",
+  "examples": [
+   {
+    "en": "<b>Squeeze a lemon</b> over the fish.",
+    "ko": "생선 위에 레몬을 짜."
+   }
+  ],
+  "note": "squeeze는 짜다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drain pasta",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "파스타 물을 빼다",
+  "meaning_en": "To pour water off cooked pasta.",
+  "examples": [
+   {
+    "en": "<b>Drain the pasta</b> and add sauce.",
+    "ko": "파스타 물을 빼고 소스를 넣어."
+   }
+  ],
+  "note": "drain은 물을 빼다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rinse rice",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "쌀을 씻다",
+  "meaning_en": "To wash rice with water.",
+  "examples": [
+   {
+    "en": "<b>Rinse the rice</b> three times.",
+    "ko": "쌀을 세 번 씻어."
+   }
+  ],
+  "note": "rinse는 헹구다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carve a turkey",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "칠면조를 썰다",
+  "meaning_en": "To cut a cooked turkey into slices.",
+  "examples": [
+   {
+    "en": "Dad always <b>carves the turkey</b>.",
+    "ko": "칠면조는 항상 아빠가 썰어."
+   }
+  ],
+  "note": "추수감사절 풍경이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serve dinner",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "저녁을 차려 내다",
+  "meaning_en": "To give food to people at a meal.",
+  "examples": [
+   {
+    "en": "We'll <b>serve dinner</b> at seven.",
+    "ko": "7시에 저녁을 낼게요."
+   }
+  ],
+  "note": "serve는 음식을 내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear the plates",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "접시를 치우다",
+  "meaning_en": "To remove used plates.",
+  "examples": [
+   {
+    "en": "Can I <b>clear the plates</b>?",
+    "ko": "접시 치워 드릴까요?"
+   }
+  ],
+  "note": "clear는 치우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dry the dishes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "그릇의 물기를 닦다",
+  "meaning_en": "To wipe washed dishes dry.",
+  "examples": [
+   {
+    "en": "I'll wash, you <b>dry the dishes</b>.",
+    "ko": "내가 씻을 테니 너는 물기 닦아."
+   }
+  ],
+  "note": "dish towel은 행주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "put away the dishes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "그릇을 정리해 넣다",
+  "meaning_en": "To put dishes back in cupboards.",
+  "examples": [
+   {
+    "en": "Please <b>put away the dishes</b>.",
+    "ko": "그릇 좀 정리해 넣어 줘."
+   }
+  ],
+  "note": "put away는 치우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "load the washer",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "세탁기에 빨래를 넣다",
+  "meaning_en": "To put clothes into a washing machine.",
+  "examples": [
+   {
+    "en": "<b>Load the washer</b> before you leave.",
+    "ko": "나가기 전에 세탁기에 빨래 넣어."
+   }
+  ],
+  "note": "washer는 세탁기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sort the laundry",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빨래를 분류하다",
+  "meaning_en": "To separate clothes before washing.",
+  "examples": [
+   {
+    "en": "<b>Sort the laundry</b> by color.",
+    "ko": "빨래를 색깔별로 분류해."
+   }
+  ],
+  "note": "sort는 분류하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soak a stain",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "얼룩을 불리다",
+  "meaning_en": "To leave a stain in water to loosen it.",
+  "examples": [
+   {
+    "en": "<b>Soak the stain</b> in cold water.",
+    "ko": "얼룩을 찬물에 불려."
+   }
+  ],
+  "note": "soak는 담그다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unclog a toilet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "변기 막힌 걸 뚫다",
+  "meaning_en": "To clear a blocked toilet.",
+  "examples": [
+   {
+    "en": "I had to <b>unclog the toilet</b>.",
+    "ko": "변기 막힌 걸 뚫어야 했다."
+   }
+  ],
+  "note": "plunger는 뚫어뻥이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flush the toilet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "변기 물을 내리다",
+  "meaning_en": "To send water through a toilet.",
+  "examples": [
+   {
+    "en": "Don't forget to <b>flush the toilet</b>.",
+    "ko": "변기 물 내리는 거 잊지 마."
+   }
+  ],
+  "note": "flush는 물을 내리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change the towels",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "수건을 갈다",
+  "meaning_en": "To replace used towels.",
+  "examples": [
+   {
+    "en": "Hotels <b>change the towels</b> daily.",
+    "ko": "호텔은 매일 수건을 간다."
+   }
+  ],
+  "note": "towel은 수건이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pour a glass",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "한 잔 따르다",
+  "meaning_en": "To fill a glass with a drink.",
+  "examples": [
+   {
+    "en": "Let me <b>pour</b> you <b>a glass</b>.",
+    "ko": "한 잔 따라 줄게."
+   }
+  ],
+  "note": "pour는 따르다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top up a drink",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "잔을 채워 주다",
+  "meaning_en": "To add more to a drink.",
+  "examples": [
+   {
+    "en": "Can I <b>top up</b> your <b>drink</b>?",
+    "ko": "잔 채워 드릴까요?"
+   }
+  ],
+  "note": "top up은 가득 채우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gulp down water",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "물을 벌컥벌컥 마시다",
+  "meaning_en": "To drink water quickly.",
+  "examples": [
+   {
+    "en": "He <b>gulped down</b> the <b>water</b>.",
+    "ko": "그는 물을 벌컥벌컥 마셨다."
+   }
+  ],
+  "note": "gulp는 꿀꺽 삼키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mash potatoes",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "감자를 으깨다",
+  "meaning_en": "To crush cooked potatoes.",
+  "examples": [
+   {
+    "en": "<b>Mash the potatoes</b> with butter.",
+    "ko": "버터를 넣고 감자를 으깨."
+   }
+  ],
+  "note": "mashed potatoes는 으깬 감자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toss a salad",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "샐러드를 버무리다",
+  "meaning_en": "To mix salad ingredients.",
+  "examples": [
+   {
+    "en": "<b>Toss the salad</b> with dressing.",
+    "ko": "드레싱으로 샐러드를 버무려."
+   }
+  ],
+  "note": "toss는 가볍게 섞다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dress a salad",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "샐러드에 드레싱을 뿌리다",
+  "meaning_en": "To add dressing to a salad.",
+  "examples": [
+   {
+    "en": "<b>Dress the salad</b> just before serving.",
+    "ko": "내기 직전에 샐러드에 드레싱을 뿌려."
+   }
+  ],
+  "note": "dress는 양념하다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sprinkle salt",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "소금을 뿌리다",
+  "meaning_en": "To scatter a little salt.",
+  "examples": [
+   {
+    "en": "<b>Sprinkle</b> some <b>salt</b> on top.",
+    "ko": "위에 소금을 조금 뿌려."
+   }
+  ],
+  "note": "sprinkle은 흩뿌리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "add pepper",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "후추를 넣다",
+  "meaning_en": "To put pepper in food.",
+  "examples": [
+   {
+    "en": "<b>Add pepper</b> to taste.",
+    "ko": "입맛에 맞게 후추를 넣어."
+   }
+  ],
+  "note": "to taste는 기호에 맞게예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reheat food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "음식을 다시 데우다",
+  "meaning_en": "To heat cooked food again.",
+  "examples": [
+   {
+    "en": "You can <b>reheat</b> the <b>food</b> in the microwave.",
+    "ko": "음식은 전자레인지에 다시 데워도 돼."
+   }
+  ],
+  "note": "re-는 다시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "microwave leftovers",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "남은 음식을 전자레인지에 돌리다",
+  "meaning_en": "To heat leftovers in a microwave.",
+  "examples": [
+   {
+    "en": "I <b>microwaved</b> the <b>leftovers</b>.",
+    "ko": "남은 음식을 전자레인지에 돌렸다."
+   }
+  ],
+  "note": "microwave는 동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check into a hotel",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "호텔에 체크인하다",
+  "meaning_en": "To arrive and register at a hotel.",
+  "examples": [
+   {
+    "en": "We <b>checked into the hotel</b> at three.",
+    "ko": "3시에 호텔에 체크인했다."
+   }
+  ],
+  "note": "check out of는 체크아웃이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "request a late checkout",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "늦은 체크아웃을 요청하다",
+  "meaning_en": "To ask to leave a hotel later.",
+  "examples": [
+   {
+    "en": "Can I <b>request a late checkout</b>?",
+    "ko": "체크아웃 늦게 해도 될까요?"
+   }
+  ],
+  "note": "checkout은 퇴실이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tip the driver",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "기사에게 팁을 주다",
+  "meaning_en": "To give extra money to a driver.",
+  "examples": [
+   {
+    "en": "Don't forget to <b>tip the driver</b>.",
+    "ko": "기사님께 팁 드리는 거 잊지 마."
+   }
+  ],
+  "note": "tip은 팁을 주다라는 동사도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "order an appetizer",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "애피타이저를 시키다",
+  "meaning_en": "To order a small first dish.",
+  "examples": [
+   {
+    "en": "Let's <b>order an appetizer</b> to share.",
+    "ko": "나눠 먹을 애피타이저 시키자."
+   }
+  ],
+  "note": "영국은 starter라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share an appetizer",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "애피타이저를 나눠 먹다",
+  "meaning_en": "To eat a starter together.",
+  "examples": [
+   {
+    "en": "We <b>shared an appetizer</b>.",
+    "ko": "우리는 애피타이저를 나눠 먹었다."
+   }
+  ],
+  "note": "share는 나누다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "split the check",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "더치페이하다",
+  "meaning_en": "To divide the restaurant bill.",
+  "examples": [
+   {
+    "en": "Let's <b>split the check</b>.",
+    "ko": "각자 내자."
+   }
+  ],
+  "note": "check는 미국식 계산서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "refill coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피를 리필하다",
+  "meaning_en": "To fill a coffee cup again.",
+  "examples": [
+   {
+    "en": "Can I <b>refill</b> my <b>coffee</b>?",
+    "ko": "커피 리필해도 돼요?"
+   }
+  ],
+  "note": "free refill은 무료 리필이에요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "clean up your inbox",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "받은 편지함을 정리하다",
+  "meaning_en": "To delete or sort emails.",
+  "examples": [
+   {
+    "en": "I spent an hour <b>cleaning up my inbox</b>.",
+    "ko": "받은 편지함 정리하는 데 한 시간 걸렸다."
+   }
+  ],
+  "note": "inbox zero는 받은 편지함 비우기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set up a call",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "통화 일정을 잡다",
+  "meaning_en": "To arrange a phone or video call.",
+  "examples": [
+   {
+    "en": "Let's <b>set up a call</b> next week.",
+    "ko": "다음 주에 통화 일정 잡읍시다."
+   }
+  ],
+  "note": "set up은 준비하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dial in",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전화로 회의에 접속하다",
+  "meaning_en": "To join a meeting by phone.",
+  "examples": [
+   {
+    "en": "You can <b>dial in</b> using this number.",
+    "ko": "이 번호로 전화 접속할 수 있어요."
+   }
+  ],
+  "note": "dial-in number는 접속 번호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take a call",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전화를 받다",
+  "meaning_en": "To answer a phone call, often at work.",
+  "examples": [
+   {
+    "en": "Sorry, I need to <b>take this call</b>.",
+    "ko": "죄송해요, 이 전화 받아야 해요."
+   }
+  ],
+  "note": "회의 중 양해를 구할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "screen calls",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전화를 가려 받다",
+  "meaning_en": "To check who is calling before answering.",
+  "examples": [
+   {
+    "en": "I <b>screen calls</b> from unknown numbers.",
+    "ko": "모르는 번호는 가려 받아."
+   }
+  ],
+  "note": "screen은 걸러 내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "return an email",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "이메일에 답장하다",
+  "meaning_en": "To reply to an email.",
+  "examples": [
+   {
+    "en": "Sorry I didn't <b>return your email</b> sooner.",
+    "ko": "더 빨리 답장 못 드려 죄송해요."
+   }
+  ],
+  "note": "reply to an email과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "request a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 요청하다",
+  "meaning_en": "To ask for a meeting.",
+  "examples": [
+   {
+    "en": "I'd like to <b>request a meeting</b> with you.",
+    "ko": "회의를 요청드리고 싶습니다."
+   }
+  ],
+  "note": "request는 요청하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accept an invitation",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "초대에 응하다",
+  "meaning_en": "To say yes to an invite.",
+  "examples": [
+   {
+    "en": "We're happy to <b>accept</b> your <b>invitation</b>.",
+    "ko": "기꺼이 초대에 응하겠습니다."
+   }
+  ],
+  "note": "invitation은 초대장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "RSVP to an invitation",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "초대에 참석 여부를 알리다",
+  "meaning_en": "To reply whether you will attend.",
+  "examples": [
+   {
+    "en": "Please <b>RSVP to the invitation</b> by Friday.",
+    "ko": "금요일까지 참석 여부를 알려 주세요."
+   }
+  ],
+  "note": "RSVP는 프랑스어 '답장 바랍니다'의 줄임말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "send an invite",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "초대장을 보내다",
+  "meaning_en": "To invite someone, often digitally.",
+  "examples": [
+   {
+    "en": "I'll <b>send</b> you <b>an invite</b> for the meeting.",
+    "ko": "회의 초대장 보내 드릴게요."
+   }
+  ],
+  "note": "invite는 초대장이라는 명사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 진행하다",
+  "meaning_en": "To lead a meeting.",
+  "examples": [
+   {
+    "en": "Who's <b>running the meeting</b> today?",
+    "ko": "오늘 회의 진행 누가 해?"
+   }
+  ],
+  "note": "run은 운영하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chair a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 주재하다",
+  "meaning_en": "To be in charge of a formal meeting.",
+  "examples": [
+   {
+    "en": "The director will <b>chair the meeting</b>.",
+    "ko": "이사님이 회의를 주재하실 거예요."
+   }
+  ],
+  "note": "chair는 의장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "adjourn a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 휴회하다",
+  "meaning_en": "To formally end or pause a meeting.",
+  "examples": [
+   {
+    "en": "Let's <b>adjourn the meeting</b> until tomorrow.",
+    "ko": "회의를 내일까지 휴회합시다."
+   }
+  ],
+  "note": "adjourn은 연기하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stay on topic",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "주제에서 벗어나지 않다",
+  "meaning_en": "To keep talking about the main subject.",
+  "examples": [
+   {
+    "en": "Let's try to <b>stay on topic</b>.",
+    "ko": "주제에서 벗어나지 않도록 합시다."
+   }
+  ],
+  "note": "topic은 주제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go off topic",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주제에서 벗어나다",
+  "meaning_en": "To start talking about something unrelated.",
+  "examples": [
+   {
+    "en": "Sorry, I <b>went off topic</b>.",
+    "ko": "미안, 얘기가 딴 데로 샜네."
+   }
+  ],
+  "note": "off-topic은 주제에서 벗어난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stick to the agenda",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "안건대로 진행하다",
+  "meaning_en": "To follow the planned meeting topics.",
+  "examples": [
+   {
+    "en": "We need to <b>stick to the agenda</b>.",
+    "ko": "안건대로 진행해야 해요."
+   }
+  ],
+  "note": "agenda는 의제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sum up a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 요약하다",
+  "meaning_en": "To give a short summary of a meeting.",
+  "examples": [
+   {
+    "en": "Can someone <b>sum up the meeting</b>?",
+    "ko": "누가 회의 내용 좀 요약해 줄래요?"
+   }
+  ],
+  "note": "sum up은 요약하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carry the team",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "팀을 먹여 살리다",
+  "meaning_en": "To do most of the team's work.",
+  "examples": [
+   {
+    "en": "She basically <b>carried the team</b> this year.",
+    "ko": "올해는 사실상 그녀가 팀을 먹여 살렸다."
+   }
+  ],
+  "note": "게임 용어로도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "build a team",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "팀을 꾸리다",
+  "meaning_en": "To gather and develop a group of people.",
+  "examples": [
+   {
+    "en": "It takes time to <b>build a</b> strong <b>team</b>.",
+    "ko": "강한 팀을 꾸리는 데는 시간이 걸린다."
+   }
+  ],
+  "note": "team building은 팀워크 다지기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "save costs",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "비용을 아끼다",
+  "meaning_en": "To reduce spending.",
+  "examples": [
+   {
+    "en": "We switched suppliers to <b>save costs</b>.",
+    "ko": "비용을 아끼려고 공급업체를 바꿨다."
+   }
+  ],
+  "note": "cost saving은 비용 절감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reduce waste",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "낭비를 줄이다",
+  "meaning_en": "To create less waste.",
+  "examples": [
+   {
+    "en": "The new process <b>reduces waste</b>.",
+    "ko": "새 공정은 낭비를 줄인다."
+   }
+  ],
+  "note": "waste는 낭비, 쓰레기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "handle complaints",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "불만을 처리하다",
+  "meaning_en": "To deal with customer complaints.",
+  "examples": [
+   {
+    "en": "She <b>handles complaints</b> very well.",
+    "ko": "그녀는 불만 처리를 아주 잘한다."
+   }
+  ],
+  "note": "complaint는 불만이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deal with customers",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객을 응대하다",
+  "meaning_en": "To interact with customers.",
+  "examples": [
+   {
+    "en": "I <b>deal with customers</b> all day.",
+    "ko": "하루 종일 고객을 응대해."
+   }
+  ],
+  "note": "deal with는 다루다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serve customers",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "손님을 맞이하다",
+  "meaning_en": "To help customers in a shop or restaurant.",
+  "examples": [
+   {
+    "en": "We <b>serve</b> over 200 <b>customers</b> a day.",
+    "ko": "우리는 하루 200명 넘는 손님을 받는다."
+   }
+  ],
+  "note": "serve는 시중들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "satisfy customers",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객을 만족시키다",
+  "meaning_en": "To make customers happy.",
+  "examples": [
+   {
+    "en": "Our goal is to <b>satisfy</b> every <b>customer</b>.",
+    "ko": "우리 목표는 모든 고객을 만족시키는 것이다."
+   }
+  ],
+  "note": "customer satisfaction은 고객 만족이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "win customers",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객을 얻다",
+  "meaning_en": "To gain new customers.",
+  "examples": [
+   {
+    "en": "Good service helps <b>win customers</b>.",
+    "ko": "좋은 서비스는 고객을 얻는 데 도움이 된다."
+   }
+  ],
+  "note": "win은 얻다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose customers",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객을 잃다",
+  "meaning_en": "To have customers stop buying from you.",
+  "examples": [
+   {
+    "en": "High prices made us <b>lose customers</b>.",
+    "ko": "비싼 가격 때문에 고객을 잃었다."
+   }
+  ],
+  "note": "churn은 고객 이탈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "attract customers",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객을 끌어모으다",
+  "meaning_en": "To draw people to buy.",
+  "examples": [
+   {
+    "en": "The sale <b>attracted</b> many <b>customers</b>.",
+    "ko": "세일이 많은 고객을 끌어모았다."
+   }
+  ],
+  "note": "attract는 끌다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "retain customers",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고객을 유지하다",
+  "meaning_en": "To keep existing customers.",
+  "examples": [
+   {
+    "en": "It's cheaper to <b>retain customers</b> than find new ones.",
+    "ko": "새 고객을 찾는 것보다 기존 고객 유지가 싸다."
+   }
+  ],
+  "note": "retain은 보유하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "build a brand",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "브랜드를 구축하다",
+  "meaning_en": "To create a strong company image.",
+  "examples": [
+   {
+    "en": "It took ten years to <b>build the brand</b>.",
+    "ko": "브랜드를 구축하는 데 10년이 걸렸다."
+   }
+  ],
+  "note": "brand는 상표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "promote a product",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제품을 홍보하다",
+  "meaning_en": "To advertise a product.",
+  "examples": [
+   {
+    "en": "Influencers <b>promote products</b> online.",
+    "ko": "인플루언서들은 온라인에서 제품을 홍보한다."
+   }
+  ],
+  "note": "promotion은 판촉이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "advertise a product",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제품을 광고하다",
+  "meaning_en": "To tell the public about a product to sell it.",
+  "examples": [
+   {
+    "en": "They <b>advertise</b> the <b>product</b> on TV.",
+    "ko": "그들은 TV에 제품을 광고한다."
+   }
+  ],
+  "note": "advertisement는 광고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "market a product",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제품을 마케팅하다",
+  "meaning_en": "To plan how to sell a product.",
+  "examples": [
+   {
+    "en": "How should we <b>market the product</b>?",
+    "ko": "제품을 어떻게 마케팅해야 할까?"
+   }
+  ],
+  "note": "market은 판매하다라는 동사도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sell a product",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제품을 팔다",
+  "meaning_en": "To exchange a product for money.",
+  "examples": [
+   {
+    "en": "We <b>sell</b> our <b>products</b> online.",
+    "ko": "우리는 온라인으로 제품을 판다."
+   }
+  ],
+  "note": "seller는 판매자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "price a product",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제품 가격을 책정하다",
+  "meaning_en": "To decide how much something costs.",
+  "examples": [
+   {
+    "en": "It's hard to <b>price a</b> new <b>product</b>.",
+    "ko": "신제품 가격 책정은 어렵다."
+   }
+  ],
+  "note": "pricing은 가격 책정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "test a product",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제품을 시험하다",
+  "meaning_en": "To check a product works.",
+  "examples": [
+   {
+    "en": "We <b>test</b> every <b>product</b> before launch.",
+    "ko": "출시 전에 모든 제품을 시험한다."
+   }
+  ],
+  "note": "beta test는 베타 테스트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "update a website",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "웹사이트를 업데이트하다",
+  "meaning_en": "To add new content to a website.",
+  "examples": [
+   {
+    "en": "We <b>update the website</b> weekly.",
+    "ko": "매주 웹사이트를 업데이트한다."
+   }
+  ],
+  "note": "website는 웹사이트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run a campaign",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "캠페인을 진행하다",
+  "meaning_en": "To organize a series of actions for a goal.",
+  "examples": [
+   {
+    "en": "We're <b>running a campaign</b> on social media.",
+    "ko": "소셜 미디어에서 캠페인을 진행 중이다."
+   }
+  ],
+  "note": "campaign은 운동, 캠페인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "post an ad",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "광고를 올리다",
+  "meaning_en": "To put an advertisement online.",
+  "examples": [
+   {
+    "en": "I <b>posted an ad</b> to sell my bike.",
+    "ko": "자전거 팔려고 광고를 올렸다."
+   }
+  ],
+  "note": "ad는 광고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run an ad",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "광고를 내보내다",
+  "meaning_en": "To show an advertisement for a period.",
+  "examples": [
+   {
+    "en": "They <b>ran an ad</b> during the final.",
+    "ko": "그들은 결승전 중에 광고를 내보냈다."
+   }
+  ],
+  "note": "run은 게재하다라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get feedback from",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~에게서 피드백을 받다",
+  "meaning_en": "To receive opinions from someone.",
+  "examples": [
+   {
+    "en": "We <b>got feedback from</b> users.",
+    "ko": "사용자들에게서 피드백을 받았다."
+   }
+  ],
+  "note": "feedback은 의견이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill out a survey",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "설문에 응답하다",
+  "meaning_en": "To answer questions on a survey.",
+  "examples": [
+   {
+    "en": "Please <b>fill out</b> this short <b>survey</b>.",
+    "ko": "이 짧은 설문에 응답해 주세요."
+   }
+  ],
+  "note": "survey는 설문 조사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "present data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 발표하다",
+  "meaning_en": "To show data to an audience.",
+  "examples": [
+   {
+    "en": "She <b>presented</b> the <b>data</b> clearly.",
+    "ko": "그녀는 데이터를 명확하게 발표했다."
+   }
+  ],
+  "note": "present는 발표하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 공유하다",
+  "meaning_en": "To give data to others.",
+  "examples": [
+   {
+    "en": "We don't <b>share</b> your <b>data</b>.",
+    "ko": "당신의 데이터를 공유하지 않습니다."
+   }
+  ],
+  "note": "data sharing은 정보 공유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a chart",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "차트를 만들다",
+  "meaning_en": "To create a graph.",
+  "examples": [
+   {
+    "en": "Let's <b>make a chart</b> of the sales.",
+    "ko": "매출 차트를 만들자."
+   }
+  ],
+  "note": "chart는 도표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "enter data",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "데이터를 입력하다",
+  "meaning_en": "To type information into a system.",
+  "examples": [
+   {
+    "en": "My job is to <b>enter data</b> all day.",
+    "ko": "내 일은 하루 종일 데이터 입력하는 거야."
+   }
+  ],
+  "note": "data entry는 데이터 입력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "balance the books",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "장부를 맞추다",
+  "meaning_en": "To make income and expenses match.",
+  "examples": [
+   {
+    "en": "We need to <b>balance the books</b> by month's end.",
+    "ko": "월말까지 장부를 맞춰야 한다."
+   }
+  ],
+  "note": "books는 회계 장부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep the books",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "장부를 기록하다",
+  "meaning_en": "To record a business's money.",
+  "examples": [
+   {
+    "en": "My sister <b>keeps the books</b> for the shop.",
+    "ko": "언니가 가게 장부를 관리해."
+   }
+  ],
+  "note": "bookkeeper는 경리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "file taxes",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "세금 신고를 하다",
+  "meaning_en": "To submit your tax return.",
+  "examples": [
+   {
+    "en": "I <b>file taxes</b> every April.",
+    "ko": "나는 매년 4월에 세금 신고를 한다."
+   }
+  ],
+  "note": "tax return은 세금 신고서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "do your taxes",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "세금 정산을 하다",
+  "meaning_en": "To prepare and submit taxes.",
+  "examples": [
+   {
+    "en": "Have you <b>done your taxes</b> yet?",
+    "ko": "세금 정산 했어?"
+   }
+  ],
+  "note": "구어적 표현이에요."
+ }
+]

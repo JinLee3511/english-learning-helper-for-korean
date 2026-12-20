@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "claim expenses",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "경비를 청구하다",
+  "meaning_en": "To ask your company to pay back work costs.",
+  "examples": [
+   {
+    "en": "You can <b>claim expenses</b> for travel.",
+    "ko": "출장 경비를 청구할 수 있어요."
+   }
+  ],
+  "note": "expense는 비용이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "submit receipts",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "영수증을 제출하다",
+  "meaning_en": "To hand in proof of what you paid.",
+  "examples": [
+   {
+    "en": "<b>Submit receipts</b> by the end of the month.",
+    "ko": "월말까지 영수증을 제출하세요."
+   }
+  ],
+  "note": "submit은 제출하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get reimbursed",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "비용을 환급받다",
+  "meaning_en": "To be paid back for money you spent.",
+  "examples": [
+   {
+    "en": "I <b>got reimbursed</b> for the taxi.",
+    "ko": "택시비를 환급받았다."
+   }
+  ],
+  "note": "reimburse는 상환하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "process payroll",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "급여를 처리하다",
+  "meaning_en": "To calculate and pay employees' wages.",
+  "examples": [
+   {
+    "en": "HR <b>processes payroll</b> on the 25th.",
+    "ko": "인사팀이 25일에 급여를 처리한다."
+   }
+  ],
+  "note": "payroll은 급여 대장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "issue an invoice",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "청구서를 발행하다",
+  "meaning_en": "To create a bill for a customer.",
+  "examples": [
+   {
+    "en": "We'll <b>issue an invoice</b> after delivery.",
+    "ko": "배송 후에 청구서를 발행하겠습니다."
+   }
+  ],
+  "note": "invoice는 청구서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "send an invoice",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "청구서를 보내다",
+  "meaning_en": "To send a bill to a client.",
+  "examples": [
+   {
+    "en": "I <b>sent the invoice</b> yesterday.",
+    "ko": "어제 청구서를 보냈어요."
+   }
+  ],
+  "note": "bill과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay an invoice",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "청구서 대금을 지불하다",
+  "meaning_en": "To pay a bill from a business.",
+  "examples": [
+   {
+    "en": "Please <b>pay the invoice</b> within 30 days.",
+    "ko": "30일 이내에 대금을 지불해 주세요."
+   }
+  ],
+  "note": "due date는 납부 기한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chase a payment",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "대금을 독촉하다",
+  "meaning_en": "To remind someone to pay.",
+  "examples": [
+   {
+    "en": "I had to <b>chase the payment</b> for weeks.",
+    "ko": "몇 주 동안 대금을 독촉해야 했다."
+   }
+  ],
+  "note": "chase는 쫓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a payment",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "납부를 놓치다",
+  "meaning_en": "To fail to pay on time.",
+  "examples": [
+   {
+    "en": "If you <b>miss a payment</b>, you'll be charged a fee.",
+    "ko": "납부를 놓치면 수수료가 부과돼요."
+   }
+  ],
+  "note": "late fee는 연체료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meet expectations",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기대에 부응하다",
+  "meaning_en": "To be as good as expected.",
+  "examples": [
+   {
+    "en": "The hotel didn't <b>meet</b> our <b>expectations</b>.",
+    "ko": "호텔이 기대에 못 미쳤다."
+   }
+  ],
+  "note": "expectation은 기대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "exceed expectations",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기대를 뛰어넘다",
+  "meaning_en": "To be better than expected.",
+  "examples": [
+   {
+    "en": "Sales <b>exceeded expectations</b>.",
+    "ko": "매출이 기대를 뛰어넘었다."
+   }
+  ],
+  "note": "exceed는 초과하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall short of expectations",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기대에 못 미치다",
+  "meaning_en": "To not be as good as hoped.",
+  "examples": [
+   {
+    "en": "The movie <b>fell short of expectations</b>.",
+    "ko": "그 영화는 기대에 못 미쳤다."
+   }
+  ],
+  "note": "fall short of는 ~에 미치지 못하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set expectations",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기대치를 정하다",
+  "meaning_en": "To make clear what you expect.",
+  "examples": [
+   {
+    "en": "Let's <b>set expectations</b> at the start.",
+    "ko": "처음에 기대치를 분명히 하자."
+   }
+  ],
+  "note": "set은 정하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take initiative",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "주도적으로 나서다",
+  "meaning_en": "To act without being told.",
+  "examples": [
+   {
+    "en": "She always <b>takes initiative</b>.",
+    "ko": "그녀는 항상 주도적으로 나선다."
+   }
+  ],
+  "note": "initiative는 주도권이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "show leadership",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "리더십을 발휘하다",
+  "meaning_en": "To act like a leader.",
+  "examples": [
+   {
+    "en": "He <b>showed leadership</b> during the crisis.",
+    "ko": "그는 위기 동안 리더십을 발휘했다."
+   }
+  ],
+  "note": "leadership은 지도력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "boost productivity",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "생산성을 높이다",
+  "meaning_en": "To help people do more work.",
+  "examples": [
+   {
+    "en": "Short breaks <b>boost productivity</b>.",
+    "ko": "짧은 휴식은 생산성을 높인다."
+   }
+  ],
+  "note": "productivity는 생산성이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "improve efficiency",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "효율을 높이다",
+  "meaning_en": "To make work faster and less wasteful.",
+  "examples": [
+   {
+    "en": "The software <b>improves efficiency</b>.",
+    "ko": "그 소프트웨어는 효율을 높인다."
+   }
+  ],
+  "note": "efficiency는 효율이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "create a spreadsheet",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "스프레드시트를 만들다",
+  "meaning_en": "To make a table of data in a program.",
+  "examples": [
+   {
+    "en": "I <b>created a spreadsheet</b> for the budget.",
+    "ko": "예산용 스프레드시트를 만들었다."
+   }
+  ],
+  "note": "엑셀 같은 표 파일이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "update a spreadsheet",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "스프레드시트를 업데이트하다",
+  "meaning_en": "To add new data to a spreadsheet.",
+  "examples": [
+   {
+    "en": "Please <b>update the spreadsheet</b> daily.",
+    "ko": "스프레드시트를 매일 업데이트해 주세요."
+   }
+  ],
+  "note": "update는 갱신하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep up with demand",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "수요를 따라가다",
+  "meaning_en": "To produce enough for what people want.",
+  "examples": [
+   {
+    "en": "The factory can't <b>keep up with demand</b>.",
+    "ko": "공장이 수요를 따라가지 못한다."
+   }
+  ],
+  "note": "demand는 수요예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on behalf of",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~을 대신하여",
+  "meaning_en": "Representing someone.",
+  "examples": [
+   {
+    "en": "I'm calling <b>on behalf of</b> my company.",
+    "ko": "저희 회사를 대표해 전화드립니다."
+   }
+  ],
+  "note": "on someone's behalf로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "to some extent",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어느 정도",
+  "meaning_en": "Partly.",
+  "examples": [
+   {
+    "en": "I agree with you <b>to some extent</b>.",
+    "ko": "어느 정도는 네 말에 동의해."
+   }
+  ],
+  "note": "to a certain extent도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "last but not least",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "마지막이지만 중요한",
+  "meaning_en": "Last in order, but still important.",
+  "examples": [
+   {
+    "en": "And <b>last but not least</b>, thank you, Mom.",
+    "ko": "그리고 마지막으로 엄마, 고마워요."
+   }
+  ],
+  "note": "발표, 감사 인사 끝에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first and foremost",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "무엇보다도",
+  "meaning_en": "Most importantly.",
+  "examples": [
+   {
+    "en": "<b>First and foremost</b>, safety comes first.",
+    "ko": "무엇보다도 안전이 우선이다."
+   }
+  ],
+  "note": "foremost는 가장 중요한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in the short term",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "단기적으로",
+  "meaning_en": "For a short period.",
+  "examples": [
+   {
+    "en": "<b>In the short term</b>, prices may rise.",
+    "ko": "단기적으로는 가격이 오를 수 있다."
+   }
+  ],
+  "note": "in the long term의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at the expense of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 희생하여",
+  "meaning_en": "While causing loss to something.",
+  "examples": [
+   {
+    "en": "He succeeded <b>at the expense of</b> his health.",
+    "ko": "그는 건강을 희생해서 성공했다."
+   }
+  ],
+  "note": "expense는 비용, 희생이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in line with",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~에 맞춰",
+  "meaning_en": "In agreement with.",
+  "examples": [
+   {
+    "en": "Salaries rose <b>in line with</b> inflation.",
+    "ko": "급여가 물가에 맞춰 올랐다."
+   }
+  ],
+  "note": "line은 선, 방침이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in light of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 비추어",
+  "meaning_en": "Because of or considering.",
+  "examples": [
+   {
+    "en": "<b>In light of</b> the news, we changed our plans.",
+    "ko": "그 소식에 비추어 우리는 계획을 바꿨다."
+   }
+  ],
+  "note": "영국은 in the light of도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "allergic reaction",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "알레르기 반응",
+  "meaning_en": "A bad body response to something.",
+  "examples": [
+   {
+    "en": "She had an <b>allergic reaction</b> to peanuts.",
+    "ko": "그녀는 땅콩 알레르기 반응을 보였다."
+   }
+  ],
+  "note": "allergic은 알레르기가 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "memory loss",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "기억 상실",
+  "meaning_en": "Being unable to remember things.",
+  "examples": [
+   {
+    "en": "The injury caused <b>memory loss</b>.",
+    "ko": "그 부상으로 기억을 잃었다."
+   }
+  ],
+  "note": "amnesia는 기억 상실증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hearing loss",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "청력 손실",
+  "meaning_en": "Being unable to hear well.",
+  "examples": [
+   {
+    "en": "Loud music can cause <b>hearing loss</b>.",
+    "ko": "시끄러운 음악은 청력 손실을 일으킬 수 있다."
+   }
+  ],
+  "note": "hearing은 청력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "field of study",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "전공 분야",
+  "meaning_en": "A subject area you study.",
+  "examples": [
+   {
+    "en": "What's your <b>field of study</b>?",
+    "ko": "전공 분야가 뭐예요?"
+   }
+  ],
+  "note": "major와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cause and effect",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "원인과 결과",
+  "meaning_en": "How one thing makes another happen.",
+  "examples": [
+   {
+    "en": "Kids learn about <b>cause and effect</b>.",
+    "ko": "아이들은 인과 관계를 배운다."
+   }
+  ],
+  "note": "인과 관계라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slightly worse",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조금 더 나쁜",
+  "meaning_en": "A little worse.",
+  "examples": [
+   {
+    "en": "The weather is <b>slightly worse</b> today.",
+    "ko": "오늘은 날씨가 조금 더 나쁘다."
+   }
+  ],
+  "note": "slightly는 약간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "seriously consider",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "진지하게 고려하다",
+  "meaning_en": "To think carefully about something.",
+  "examples": [
+   {
+    "en": "I'm <b>seriously considering</b> moving abroad.",
+    "ko": "해외 이주를 진지하게 고려 중이야."
+   }
+  ],
+  "note": "consider는 고려하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "widely available",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "쉽게 구할 수 있는",
+  "meaning_en": "Easy to find or buy.",
+  "examples": [
+   {
+    "en": "The book is <b>widely available</b>.",
+    "ko": "그 책은 쉽게 구할 수 있다."
+   }
+  ],
+  "note": "available은 이용 가능한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "remain stable",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "안정세를 유지하다",
+  "meaning_en": "To stay the same.",
+  "examples": [
+   {
+    "en": "Prices have <b>remained stable</b>.",
+    "ko": "가격이 안정세를 유지했다."
+   }
+  ],
+  "note": "stable은 안정적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop dramatically",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "급락하다",
+  "meaning_en": "To fall a lot.",
+  "examples": [
+   {
+    "en": "Temperatures <b>dropped dramatically</b> overnight.",
+    "ko": "밤새 기온이 급락했다."
+   }
+  ],
+  "note": "drop은 떨어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strongly advise",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강력히 권하다",
+  "meaning_en": "To strongly recommend.",
+  "examples": [
+   {
+    "en": "I <b>strongly advise</b> you to see a doctor.",
+    "ko": "병원에 가 보길 강력히 권해."
+   }
+  ],
+  "note": "advise는 조언하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as soon as possible",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "가능한 한 빨리",
+  "meaning_en": "At the earliest time.",
+  "examples": [
+   {
+    "en": "Please reply <b>as soon as possible</b>.",
+    "ko": "가능한 한 빨리 답해 주세요."
+   }
+  ],
+  "note": "ASAP로 줄여 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as long as",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~하는 한",
+  "meaning_en": "Only if.",
+  "examples": [
+   {
+    "en": "You can go <b>as long as</b> you're back by ten.",
+    "ko": "10시까지 돌아오기만 하면 가도 돼."
+   }
+  ],
+  "note": "조건을 나타내요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as well as",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~뿐만 아니라",
+  "meaning_en": "And also.",
+  "examples": [
+   {
+    "en": "She speaks French <b>as well as</b> English.",
+    "ko": "그녀는 영어뿐만 아니라 프랑스어도 한다."
+   }
+  ],
+  "note": "not only A but also B와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as a result",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "그 결과",
+  "meaning_en": "Because of that.",
+  "examples": [
+   {
+    "en": "It rained. <b>As a result</b>, the game was canceled.",
+    "ko": "비가 왔다. 그 결과 경기가 취소됐다."
+   }
+  ],
+  "note": "therefore와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as a rule",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "대개, 원칙적으로",
+  "meaning_en": "Usually.",
+  "examples": [
+   {
+    "en": "<b>As a rule</b>, I don't drink coffee at night.",
+    "ko": "원칙적으로 밤에는 커피를 안 마셔."
+   }
+  ],
+  "note": "generally와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as expected",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "예상대로",
+  "meaning_en": "In the way people thought.",
+  "examples": [
+   {
+    "en": "<b>As expected</b>, he was late.",
+    "ko": "예상대로 그는 늦었다."
+   }
+  ],
+  "note": "expect는 예상하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as planned",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "계획대로",
+  "meaning_en": "In the way it was planned.",
+  "examples": [
+   {
+    "en": "Everything went <b>as planned</b>.",
+    "ko": "모든 게 계획대로 됐다."
+   }
+  ],
+  "note": "planned는 계획된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as promised",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "약속대로",
+  "meaning_en": "In the way promised.",
+  "examples": [
+   {
+    "en": "<b>As promised</b>, here's the report.",
+    "ko": "약속대로 보고서 여기 있어요."
+   }
+  ],
+  "note": "이메일 첫 문장으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "as of today",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "오늘부로",
+  "meaning_en": "Starting from today.",
+  "examples": [
+   {
+    "en": "<b>As of today</b>, the office is closed.",
+    "ko": "오늘부로 사무실이 문을 닫습니다."
+   }
+  ],
+  "note": "as of + 날짜는 ~부로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at all times",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "항상",
+  "meaning_en": "Always.",
+  "examples": [
+   {
+    "en": "Keep your ID with you <b>at all times</b>.",
+    "ko": "신분증을 항상 소지하세요."
+   }
+  ],
+  "note": "안내문에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at any rate",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어쨌든",
+  "meaning_en": "Anyway.",
+  "examples": [
+   {
+    "en": "<b>At any rate</b>, we tried our best.",
+    "ko": "어쨌든 우리는 최선을 다했다."
+   }
+  ],
+  "note": "anyway보다 격식 있어요."
+ }
+]

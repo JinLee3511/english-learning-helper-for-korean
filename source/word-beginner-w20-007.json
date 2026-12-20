@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "take a bus",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "버스를 타다",
+  "meaning_en": "To travel by bus.",
+  "examples": [
+   {
+    "en": "I <b>take a bus</b> to school.",
+    "ko": "버스 타고 학교에 가."
+   }
+  ],
+  "note": "take는 타다라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take a train",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "기차를 타다",
+  "meaning_en": "To travel by train.",
+  "examples": [
+   {
+    "en": "We <b>took a train</b> to Busan.",
+    "ko": "우리는 기차 타고 부산에 갔어."
+   }
+  ],
+  "note": "train은 기차예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take a plane",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비행기를 타다",
+  "meaning_en": "To travel by plane.",
+  "examples": [
+   {
+    "en": "We <b>took a plane</b> to Jeju.",
+    "ko": "비행기 타고 제주도에 갔어."
+   }
+  ],
+  "note": "fly도 같은 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take an umbrella",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "우산을 가져가다",
+  "meaning_en": "To carry an umbrella with you.",
+  "examples": [
+   {
+    "en": "<b>Take an umbrella</b>. It might rain.",
+    "ko": "우산 가져가. 비 올지도 몰라."
+   }
+  ],
+  "note": "umbrella는 우산이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bring an umbrella",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "우산을 가져오다",
+  "meaning_en": "To have an umbrella with you when you come.",
+  "examples": [
+   {
+    "en": "Did you <b>bring an umbrella</b>?",
+    "ko": "우산 가져왔어?"
+   }
+  ],
+  "note": "bring은 가져오다, take는 가져가다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bring lunch",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "점심을 싸 오다",
+  "meaning_en": "To carry your lunch from home.",
+  "examples": [
+   {
+    "en": "I <b>bring lunch</b> to work.",
+    "ko": "회사에 점심을 싸 와."
+   }
+  ],
+  "note": "bring은 가져오다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "carry a bag",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가방을 들다",
+  "meaning_en": "To hold a bag while moving.",
+  "examples": [
+   {
+    "en": "Can you <b>carry</b> this <b>bag</b>?",
+    "ko": "이 가방 좀 들어 줄래?"
+   }
+  ],
+  "note": "carry는 나르다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "open a box",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "상자를 열다",
+  "meaning_en": "To make a box open.",
+  "examples": [
+   {
+    "en": "Let's <b>open the box</b>!",
+    "ko": "상자 열어 보자!"
+   }
+  ],
+  "note": "box는 상자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "find my keys",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "열쇠를 찾다",
+  "meaning_en": "To locate your keys.",
+  "examples": [
+   {
+    "en": "I can't <b>find my keys</b>.",
+    "ko": "열쇠를 못 찾겠어."
+   }
+  ],
+  "note": "key는 열쇠예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose my phone",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "휴대폰을 잃어버리다",
+  "meaning_en": "To not know where your phone is.",
+  "examples": [
+   {
+    "en": "I <b>lost my phone</b> on the bus.",
+    "ko": "버스에서 폰을 잃어버렸어."
+   }
+  ],
+  "note": "lose-lost-lost예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "find a seat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자리를 찾다",
+  "meaning_en": "To look for and get a place to sit.",
+  "examples": [
+   {
+    "en": "Let's <b>find a seat</b> near the window.",
+    "ko": "창가 쪽 자리 찾자."
+   }
+  ],
+  "note": "seat는 좌석이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "find a job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일자리를 구하다",
+  "meaning_en": "To get work.",
+  "examples": [
+   {
+    "en": "He <b>found a job</b> at a bank.",
+    "ko": "그는 은행에 일자리를 구했어."
+   }
+  ],
+  "note": "job은 일, 직업이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "look for a job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일자리를 찾다",
+  "meaning_en": "To search for work.",
+  "examples": [
+   {
+    "en": "I'm <b>looking for a job</b>.",
+    "ko": "일자리 찾는 중이야."
+   }
+  ],
+  "note": "look for는 찾다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wait for the bus",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "버스를 기다리다",
+  "meaning_en": "To stay until the bus comes.",
+  "examples": [
+   {
+    "en": "We <b>waited for the bus</b> for 20 minutes.",
+    "ko": "버스를 20분 동안 기다렸어."
+   }
+  ],
+  "note": "wait for ~를 기다리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wait for a friend",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "친구를 기다리다",
+  "meaning_en": "To stay until a friend comes.",
+  "examples": [
+   {
+    "en": "I'm <b>waiting for a friend</b>.",
+    "ko": "친구 기다리는 중이에요."
+   }
+  ],
+  "note": "wait는 기다리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "meet at the station",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "역에서 만나다",
+  "meaning_en": "To get together at a station.",
+  "examples": [
+   {
+    "en": "Let's <b>meet at the station</b> at six.",
+    "ko": "6시에 역에서 만나자."
+   }
+  ],
+  "note": "station은 역이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "meet for coffee",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "만나서 커피를 마시다",
+  "meaning_en": "To get together to drink coffee.",
+  "examples": [
+   {
+    "en": "Let's <b>meet for coffee</b> tomorrow.",
+    "ko": "내일 만나서 커피 마시자."
+   }
+  ],
+  "note": "meet for lunch도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go out for dinner",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "저녁 먹으러 나가다",
+  "meaning_en": "To eat dinner at a restaurant.",
+  "examples": [
+   {
+    "en": "Let's <b>go out for dinner</b> tonight.",
+    "ko": "오늘 밤에 저녁 먹으러 나가자."
+   }
+  ],
+  "note": "go out은 외출하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sleep late",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "늦잠 자다",
+  "meaning_en": "To sleep longer than usual in the morning.",
+  "examples": [
+   {
+    "en": "I <b>slept late</b> on Sunday.",
+    "ko": "일요일에 늦잠 잤어."
+   }
+  ],
+  "note": "sleep in도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a nightmare",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "악몽을 꾸다",
+  "meaning_en": "To have a bad dream.",
+  "examples": [
+   {
+    "en": "I <b>had a nightmare</b> last night.",
+    "ko": "어젯밤에 악몽을 꿨어."
+   }
+  ],
+  "note": "nightmare는 악몽이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "brush your hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "머리를 빗다",
+  "meaning_en": "To use a brush on your hair.",
+  "examples": [
+   {
+    "en": "<b>Brush your hair</b> before school.",
+    "ko": "학교 가기 전에 머리 빗어."
+   }
+  ],
+  "note": "hairbrush는 빗이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "comb your hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "머리를 빗다(빗으로)",
+  "meaning_en": "To use a comb on your hair.",
+  "examples": [
+   {
+    "en": "He <b>combed his hair</b> neatly.",
+    "ko": "그는 머리를 단정하게 빗었어."
+   }
+  ],
+  "note": "comb의 b는 소리 나지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "put on a coat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "코트를 입다",
+  "meaning_en": "To dress in a coat.",
+  "examples": [
+   {
+    "en": "<b>Put on a coat</b>. It's cold.",
+    "ko": "코트 입어. 추워."
+   }
+  ],
+  "note": "put on은 입다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take off your shoes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신발을 벗다",
+  "meaning_en": "To remove your shoes.",
+  "examples": [
+   {
+    "en": "Please <b>take off your shoes</b> inside.",
+    "ko": "안에서는 신발을 벗어 주세요."
+   }
+  ],
+  "note": "take off는 벗다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "put on your shoes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신발을 신다",
+  "meaning_en": "To wear your shoes.",
+  "examples": [
+   {
+    "en": "<b>Put on your shoes</b>. Let's go.",
+    "ko": "신발 신어. 가자."
+   }
+  ],
+  "note": "put on은 신다, 입다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear a hat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "모자를 쓰다",
+  "meaning_en": "To have a hat on your head.",
+  "examples": [
+   {
+    "en": "<b>Wear a hat</b> in the sun.",
+    "ko": "햇볕에서는 모자를 써."
+   }
+  ],
+  "note": "wear는 착용하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear a coat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "코트를 입고 있다",
+  "meaning_en": "To have a coat on.",
+  "examples": [
+   {
+    "en": "She's <b>wearing a</b> red <b>coat</b>.",
+    "ko": "그녀는 빨간 코트를 입고 있어."
+   }
+  ],
+  "note": "wear는 상태를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear a dress",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "원피스를 입다",
+  "meaning_en": "To have a dress on.",
+  "examples": [
+   {
+    "en": "I'll <b>wear a dress</b> to the party.",
+    "ko": "파티에 원피스 입고 갈 거야."
+   }
+  ],
+  "note": "dress는 원피스예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear jeans",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "청바지를 입다",
+  "meaning_en": "To have jeans on.",
+  "examples": [
+   {
+    "en": "I <b>wear jeans</b> every day.",
+    "ko": "나는 매일 청바지를 입어."
+   }
+  ],
+  "note": "jeans는 항상 복수예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear a uniform",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "교복을 입다",
+  "meaning_en": "To wear special school or work clothes.",
+  "examples": [
+   {
+    "en": "We <b>wear a uniform</b> at school.",
+    "ko": "우리는 학교에서 교복을 입어."
+   }
+  ],
+  "note": "uniform은 제복, 교복이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sell a car",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 팔다",
+  "meaning_en": "To give a car for money.",
+  "examples": [
+   {
+    "en": "I want to <b>sell</b> my <b>car</b>.",
+    "ko": "차를 팔고 싶어."
+   }
+  ],
+  "note": "sell-sold-sold예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rent a room",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "방을 빌리다",
+  "meaning_en": "To pay to stay in a room.",
+  "examples": [
+   {
+    "en": "I <b>rented a room</b> near the school.",
+    "ko": "학교 근처에 방을 얻었어."
+   }
+  ],
+  "note": "rent는 세를 내다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "boil eggs",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "달걀을 삶다",
+  "meaning_en": "To cook eggs in hot water.",
+  "examples": [
+   {
+    "en": "I <b>boil eggs</b> for breakfast.",
+    "ko": "아침으로 달걀을 삶아."
+   }
+  ],
+  "note": "boil은 끓이다, 삶다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cut the cake",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "케이크를 자르다",
+  "meaning_en": "To slice a cake.",
+  "examples": [
+   {
+    "en": "Let's <b>cut the cake</b>!",
+    "ko": "케이크 자르자!"
+   }
+  ],
+  "note": "생일 파티에서 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "eat a snack",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "간식을 먹다",
+  "meaning_en": "To have a small amount of food.",
+  "examples": [
+   {
+    "en": "I <b>eat a snack</b> at three.",
+    "ko": "3시에 간식을 먹어."
+   }
+  ],
+  "note": "snack은 간식이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drink coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피를 마시다",
+  "meaning_en": "To have coffee.",
+  "examples": [
+   {
+    "en": "I <b>drink coffee</b> every morning.",
+    "ko": "매일 아침 커피를 마셔."
+   }
+  ],
+  "note": "coffee는 셀 수 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drink tea",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "차를 마시다",
+  "meaning_en": "To have tea.",
+  "examples": [
+   {
+    "en": "My mom <b>drinks tea</b> at night.",
+    "ko": "엄마는 밤에 차를 드셔."
+   }
+  ],
+  "note": "green tea는 녹차예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "be quiet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조용히 하다",
+  "meaning_en": "To not make noise.",
+  "examples": [
+   {
+    "en": "Please <b>be quiet</b> in the library.",
+    "ko": "도서관에서는 조용히 해 주세요."
+   }
+  ],
+  "note": "quiet은 조용한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cup of coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피 한 잔",
+  "meaning_en": "One cup filled with coffee.",
+  "examples": [
+   {
+    "en": "Would you like a <b>cup of coffee</b>?",
+    "ko": "커피 한 잔 드릴까요?"
+   }
+  ],
+  "note": "a cup of ~는 한 잔이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "glass of milk",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "우유 한 잔",
+  "meaning_en": "One glass filled with milk.",
+  "examples": [
+   {
+    "en": "I drink a <b>glass of milk</b> before bed.",
+    "ko": "자기 전에 우유 한 잔 마셔."
+   }
+  ],
+  "note": "glass는 유리잔이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bowl of soup",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "수프 한 그릇",
+  "meaning_en": "One bowl filled with soup.",
+  "examples": [
+   {
+    "en": "I had a <b>bowl of soup</b> for lunch.",
+    "ko": "점심으로 수프 한 그릇 먹었어."
+   }
+  ],
+  "note": "bowl은 그릇이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "piece of bread",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "빵 한 조각",
+  "meaning_en": "One piece of bread.",
+  "examples": [
+   {
+    "en": "Can I have a <b>piece of bread</b>?",
+    "ko": "빵 한 조각 먹어도 돼?"
+   }
+  ],
+  "note": "bread는 셀 수 없어서 piece를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bottle of water",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "물 한 병",
+  "meaning_en": "One bottle filled with water.",
+  "examples": [
+   {
+    "en": "I need a <b>bottle of water</b>.",
+    "ko": "물 한 병 필요해."
+   }
+  ],
+  "note": "bottle은 병이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "box of chocolates",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "초콜릿 한 상자",
+  "meaning_en": "A box filled with chocolates.",
+  "examples": [
+   {
+    "en": "He gave me a <b>box of chocolates</b>.",
+    "ko": "그가 나에게 초콜릿 한 상자를 줬어."
+   }
+  ],
+  "note": "box는 상자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bag of chips",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "과자 한 봉지",
+  "meaning_en": "One bag of potato chips.",
+  "examples": [
+   {
+    "en": "I ate a whole <b>bag of chips</b>.",
+    "ko": "과자 한 봉지를 다 먹었어."
+   }
+  ],
+  "note": "영국은 crisps라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "slice of cake",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "케이크 한 조각",
+  "meaning_en": "One piece of cake.",
+  "examples": [
+   {
+    "en": "Can I have a <b>slice of cake</b>?",
+    "ko": "케이크 한 조각 먹어도 돼?"
+   }
+  ],
+  "note": "slice는 얇은 조각이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plate of pasta",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "파스타 한 접시",
+  "meaning_en": "One plate filled with pasta.",
+  "examples": [
+   {
+    "en": "I ordered a <b>plate of pasta</b>.",
+    "ko": "파스타 한 접시를 시켰어."
+   }
+  ],
+  "note": "plate는 접시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a little bit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조금",
+  "meaning_en": "A small amount.",
+  "examples": [
+   {
+    "en": "I'm <b>a little bit</b> tired.",
+    "ko": "나 조금 피곤해."
+   }
+  ],
+  "note": "a bit만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a long time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "오랫동안",
+  "meaning_en": "A lot of time.",
+  "examples": [
+   {
+    "en": "I waited <b>a long time</b>.",
+    "ko": "오래 기다렸어."
+   }
+  ],
+  "note": "for a long time으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a great time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아주 즐거운 시간",
+  "meaning_en": "A very fun time.",
+  "examples": [
+   {
+    "en": "We had <b>a great time</b>!",
+    "ko": "정말 즐거웠어!"
+   }
+  ],
+  "note": "have a great time으로 써요."
+ }
+]

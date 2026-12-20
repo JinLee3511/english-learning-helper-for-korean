@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "speak English",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "영어로 말하다",
+  "meaning_en": "To talk in English.",
+  "examples": [
+   {
+    "en": "Do you <b>speak English</b>?",
+    "ko": "영어 할 줄 아세요?"
+   }
+  ],
+  "note": "speak + 언어로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "practice English",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "영어를 연습하다",
+  "meaning_en": "To use English often to get better.",
+  "examples": [
+   {
+    "en": "I <b>practice English</b> with my friend.",
+    "ko": "친구랑 영어 연습을 해."
+   }
+  ],
+  "note": "practice는 연습하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "study math",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "수학을 공부하다",
+  "meaning_en": "To learn math.",
+  "examples": [
+   {
+    "en": "I <b>study math</b> every night.",
+    "ko": "매일 밤 수학을 공부해."
+   }
+  ],
+  "note": "영국은 maths라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pass the test",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "시험에 통과하다",
+  "meaning_en": "To succeed in a test.",
+  "examples": [
+   {
+    "en": "I <b>passed the test</b>!",
+    "ko": "시험에 붙었어!"
+   }
+  ],
+  "note": "pass는 통과하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fail the test",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "시험에 떨어지다",
+  "meaning_en": "To not pass a test.",
+  "examples": [
+   {
+    "en": "He <b>failed the test</b> again.",
+    "ko": "그는 또 시험에 떨어졌어."
+   }
+  ],
+  "note": "fail은 실패하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get good grades",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "좋은 성적을 받다",
+  "meaning_en": "To receive high marks at school.",
+  "examples": [
+   {
+    "en": "She always <b>gets good grades</b>.",
+    "ko": "그녀는 항상 성적이 좋아."
+   }
+  ],
+  "note": "grade는 성적이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go to the library",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "도서관에 가다",
+  "meaning_en": "To visit a library.",
+  "examples": [
+   {
+    "en": "I <b>go to the library</b> on weekends.",
+    "ko": "주말마다 도서관에 가."
+   }
+  ],
+  "note": "library는 도서관이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ride the bus",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "버스를 타다",
+  "meaning_en": "To travel by bus.",
+  "examples": [
+   {
+    "en": "I <b>ride the bus</b> to work.",
+    "ko": "버스 타고 출근해."
+   }
+  ],
+  "note": "take the bus도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drive a car",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 운전하다",
+  "meaning_en": "To control a car.",
+  "examples": [
+   {
+    "en": "Can you <b>drive a car</b>?",
+    "ko": "운전할 줄 알아?"
+   }
+  ],
+  "note": "driver는 운전자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "park the car",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 주차하다",
+  "meaning_en": "To leave your car in a place.",
+  "examples": [
+   {
+    "en": "Where can I <b>park the car</b>?",
+    "ko": "차를 어디에 주차할 수 있어요?"
+   }
+  ],
+  "note": "parking lot은 주차장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cross the road",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "길을 건너다",
+  "meaning_en": "To go to the other side of a road.",
+  "examples": [
+   {
+    "en": "Look both ways before you <b>cross the road</b>.",
+    "ko": "길 건너기 전에 양쪽을 봐."
+   }
+  ],
+  "note": "cross는 건너다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go home",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "집에 가다",
+  "meaning_en": "To go to your house.",
+  "examples": [
+   {
+    "en": "I want to <b>go home</b>.",
+    "ko": "집에 가고 싶어."
+   }
+  ],
+  "note": "home 앞에 to를 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go to the park",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "공원에 가다",
+  "meaning_en": "To visit a park.",
+  "examples": [
+   {
+    "en": "Let's <b>go to the park</b>.",
+    "ko": "공원에 가자."
+   }
+  ],
+  "note": "park는 공원이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go to the beach",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "해변에 가다",
+  "meaning_en": "To visit the beach.",
+  "examples": [
+   {
+    "en": "We <b>go to the beach</b> every summer.",
+    "ko": "우리는 여름마다 해변에 가."
+   }
+  ],
+  "note": "beach는 해변이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "climb a mountain",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "산에 오르다",
+  "meaning_en": "To go up a mountain.",
+  "examples": [
+   {
+    "en": "We <b>climbed a mountain</b> on Saturday.",
+    "ko": "토요일에 산에 올랐어."
+   }
+  ],
+  "note": "climb의 b는 소리 나지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "visit a friend",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "친구 집에 놀러 가다",
+  "meaning_en": "To go see a friend.",
+  "examples": [
+   {
+    "en": "I <b>visited a friend</b> in Busan.",
+    "ko": "부산에 사는 친구를 만나러 갔어."
+   }
+  ],
+  "note": "visit은 방문하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "call the doctor",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "의사를 부르다",
+  "meaning_en": "To phone a doctor.",
+  "examples": [
+   {
+    "en": "You should <b>call the doctor</b>.",
+    "ko": "의사한테 전화해 봐."
+   }
+  ],
+  "note": "doctor는 의사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go to the hospital",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "병원에 가다",
+  "meaning_en": "To visit a hospital.",
+  "examples": [
+   {
+    "en": "She <b>went to the hospital</b> yesterday.",
+    "ko": "그녀는 어제 병원에 갔어."
+   }
+  ],
+  "note": "영국은 the 없이 go to hospital이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "open the window",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "창문을 열다",
+  "meaning_en": "To make a window open.",
+  "examples": [
+   {
+    "en": "Can I <b>open the window</b>?",
+    "ko": "창문 열어도 돼?"
+   }
+  ],
+  "note": "window는 창문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "turn on the light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "불을 켜다",
+  "meaning_en": "To switch on a lamp.",
+  "examples": [
+   {
+    "en": "Please <b>turn on the light</b>.",
+    "ko": "불 좀 켜 줘."
+   }
+  ],
+  "note": "light는 불, 조명이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "clean my room",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "내 방을 청소하다",
+  "meaning_en": "To tidy your bedroom.",
+  "examples": [
+   {
+    "en": "I <b>clean my room</b> every Saturday.",
+    "ko": "토요일마다 방을 청소해."
+   }
+  ],
+  "note": "clean은 청소하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a headache",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "머리가 아프다",
+  "meaning_en": "To have pain in your head.",
+  "examples": [
+   {
+    "en": "I <b>have a headache</b>.",
+    "ko": "머리가 아파."
+   }
+  ],
+  "note": "ache는 통증이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a fever",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "열이 나다",
+  "meaning_en": "To have a high body temperature.",
+  "examples": [
+   {
+    "en": "My son <b>has a fever</b>.",
+    "ko": "아들이 열이 나."
+   }
+  ],
+  "note": "fever는 열이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel cold",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "춥다",
+  "meaning_en": "To feel that it's cold.",
+  "examples": [
+   {
+    "en": "I <b>feel cold</b>. Close the window.",
+    "ko": "추워. 창문 닫아 줘."
+   }
+  ],
+  "note": "cold는 추운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel hot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "덥다",
+  "meaning_en": "To feel that it's hot.",
+  "examples": [
+   {
+    "en": "I <b>feel hot</b> in this sweater.",
+    "ko": "이 스웨터 입으니까 더워."
+   }
+  ],
+  "note": "hot은 더운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel good",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "기분이 좋다",
+  "meaning_en": "To feel happy or healthy.",
+  "examples": [
+   {
+    "en": "I <b>feel good</b> today.",
+    "ko": "오늘 기분 좋아."
+   }
+  ],
+  "note": "feel well은 몸이 좋다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel bad",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "미안하다, 기분이 안 좋다",
+  "meaning_en": "To feel sorry or unhappy.",
+  "examples": [
+   {
+    "en": "I <b>feel bad</b> about yesterday.",
+    "ko": "어제 일 미안해."
+   }
+  ],
+  "note": "feel bad for ~는 안쓰럽다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "look tired",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "피곤해 보이다",
+  "meaning_en": "To seem tired.",
+  "examples": [
+   {
+    "en": "You <b>look tired</b>. Go to bed.",
+    "ko": "피곤해 보여. 가서 자."
+   }
+  ],
+  "note": "look + 형용사는 ~해 보이다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "look nice",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "멋져 보이다",
+  "meaning_en": "To seem attractive.",
+  "examples": [
+   {
+    "en": "You <b>look nice</b> today!",
+    "ko": "오늘 멋져 보인다!"
+   }
+  ],
+  "note": "칭찬할 때 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "smell good",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "좋은 냄새가 나다",
+  "meaning_en": "To have a nice smell.",
+  "examples": [
+   {
+    "en": "This soup <b>smells good</b>.",
+    "ko": "이 수프 냄새 좋다."
+   }
+  ],
+  "note": "smell + 형용사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "taste good",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "맛있다",
+  "meaning_en": "To have a nice flavor.",
+  "examples": [
+   {
+    "en": "This cake <b>tastes good</b>.",
+    "ko": "이 케이크 맛있어."
+   }
+  ],
+  "note": "taste + 형용사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sound good",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "좋은 생각이다",
+  "meaning_en": "To seem like a good idea.",
+  "examples": [
+   {
+    "en": "Pizza tonight? <b>Sounds good</b>!",
+    "ko": "오늘 밤 피자? 좋아!"
+   }
+  ],
+  "note": "제안에 동의할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get hungry",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "배고파지다",
+  "meaning_en": "To start feeling hungry.",
+  "examples": [
+   {
+    "en": "I <b>get hungry</b> at four.",
+    "ko": "4시쯤 되면 배고파져."
+   }
+  ],
+  "note": "get + 형용사는 ~해지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get tired",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "피곤해지다",
+  "meaning_en": "To start feeling tired.",
+  "examples": [
+   {
+    "en": "I <b>get tired</b> easily.",
+    "ko": "나는 쉽게 피곤해져."
+   }
+  ],
+  "note": "tired는 피곤한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get cold",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "추워지다, 식다",
+  "meaning_en": "To become cold.",
+  "examples": [
+   {
+    "en": "Your coffee will <b>get cold</b>.",
+    "ko": "커피 식겠다."
+   }
+  ],
+  "note": "날씨에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get wet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "젖다",
+  "meaning_en": "To become covered with water.",
+  "examples": [
+   {
+    "en": "I <b>got wet</b> in the rain.",
+    "ko": "비에 젖었어."
+   }
+  ],
+  "note": "wet은 젖은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get a gift",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "선물을 받다",
+  "meaning_en": "To receive a present.",
+  "examples": [
+   {
+    "en": "I <b>got a gift</b> from my aunt.",
+    "ko": "이모한테 선물을 받았어."
+   }
+  ],
+  "note": "get은 받다라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get a letter",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "편지를 받다",
+  "meaning_en": "To receive a letter.",
+  "examples": [
+   {
+    "en": "I <b>got a letter</b> from my pen pal.",
+    "ko": "펜팔한테 편지를 받았어."
+   }
+  ],
+  "note": "receive a letter도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get sick",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "아프다",
+  "meaning_en": "To become ill.",
+  "examples": [
+   {
+    "en": "I <b>got sick</b> after the trip.",
+    "ko": "여행 갔다 와서 아팠어."
+   }
+  ],
+  "note": "sick은 아픈이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get bored",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지루해지다",
+  "meaning_en": "To start feeling bored.",
+  "examples": [
+   {
+    "en": "Kids <b>get bored</b> easily.",
+    "ko": "아이들은 쉽게 지루해해."
+   }
+  ],
+  "note": "boring은 지루하게 하는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get home late",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "집에 늦게 들어가다",
+  "meaning_en": "To arrive home late.",
+  "examples": [
+   {
+    "en": "I <b>got home late</b> last night.",
+    "ko": "어젯밤에 집에 늦게 들어갔어."
+   }
+  ],
+  "note": "late는 늦게예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a dog",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "개를 키우다",
+  "meaning_en": "To own a dog.",
+  "examples": [
+   {
+    "en": "Do you <b>have a dog</b>?",
+    "ko": "개 키워?"
+   }
+  ],
+  "note": "have는 가지다, 키우다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a cat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "고양이를 키우다",
+  "meaning_en": "To own a cat.",
+  "examples": [
+   {
+    "en": "We <b>have</b> two <b>cats</b>.",
+    "ko": "우리는 고양이 두 마리를 키워."
+   }
+  ],
+  "note": "cat은 고양이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a brother",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "형제가 있다",
+  "meaning_en": "To have a male sibling.",
+  "examples": [
+   {
+    "en": "I <b>have a</b> younger <b>brother</b>.",
+    "ko": "나는 남동생이 있어."
+   }
+  ],
+  "note": "brother는 형, 오빠, 남동생이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a sister",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "자매가 있다",
+  "meaning_en": "To have a female sibling.",
+  "examples": [
+   {
+    "en": "She <b>has</b> two <b>sisters</b>.",
+    "ko": "그녀는 자매가 둘이야."
+   }
+  ],
+  "note": "sister는 언니, 누나, 여동생이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시간이 있다",
+  "meaning_en": "To be free.",
+  "examples": [
+   {
+    "en": "Do you <b>have time</b> to talk?",
+    "ko": "얘기할 시간 있어?"
+   }
+  ],
+  "note": "Do you have the time?은 몇 시냐는 질문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have money",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "돈이 있다",
+  "meaning_en": "To own some money.",
+  "examples": [
+   {
+    "en": "I don't <b>have money</b> right now.",
+    "ko": "지금 돈이 없어."
+   }
+  ],
+  "note": "money는 셀 수 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a car",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차가 있다",
+  "meaning_en": "To own a car.",
+  "examples": [
+   {
+    "en": "Do you <b>have a car</b>?",
+    "ko": "차 있어?"
+   }
+  ],
+  "note": "car는 자동차예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a good day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "좋은 하루를 보내다",
+  "meaning_en": "To enjoy your day.",
+  "examples": [
+   {
+    "en": "<b>Have a good day</b>!",
+    "ko": "좋은 하루 보내!"
+   }
+  ],
+  "note": "헤어질 때 하는 인사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a nice weekend",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주말 잘 보내다",
+  "meaning_en": "To enjoy the weekend.",
+  "examples": [
+   {
+    "en": "<b>Have a nice weekend</b>!",
+    "ko": "주말 잘 보내!"
+   }
+  ],
+  "note": "금요일 인사로 자주 써요."
+ }
+]

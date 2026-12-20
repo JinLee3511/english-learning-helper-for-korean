@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "border dispute",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "국경 분쟁",
+  "meaning_en": "A disagreement over where a border lies.",
+  "examples": [
+   {
+    "en": "The two nations have a long-running <b>border dispute</b>.",
+    "ko": "두 나라는 오랜 국경 분쟁을 겪고 있다."
+   }
+  ],
+  "note": "dispute는 분쟁이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public spending",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공공 지출",
+  "meaning_en": "Money spent by the government.",
+  "examples": [
+   {
+    "en": "<b>Public spending</b> on health has increased.",
+    "ko": "보건 분야 공공 지출이 늘었다."
+   }
+  ],
+  "note": "public expenditure도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public services",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공공 서비스",
+  "meaning_en": "Services provided by the government.",
+  "examples": [
+   {
+    "en": "Cuts to <b>public services</b> angered voters.",
+    "ko": "공공 서비스 삭감이 유권자들을 화나게 했다."
+   }
+  ],
+  "note": "병원, 학교, 교통 등을 말해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "public scrutiny",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "대중의 감시",
+  "meaning_en": "Close examination by the public.",
+  "examples": [
+   {
+    "en": "Celebrities live under constant <b>public scrutiny</b>.",
+    "ko": "연예인들은 끊임없는 대중의 감시 속에 산다."
+   }
+  ],
+  "note": "scrutiny는 정밀 조사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in the public eye",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "세간의 주목을 받는",
+  "meaning_en": "Well known and watched by the public.",
+  "examples": [
+   {
+    "en": "Politicians are always <b>in the public eye</b>.",
+    "ko": "정치인은 늘 세간의 주목을 받는다."
+   }
+  ],
+  "note": "eye는 시선이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social cohesion",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사회적 결속",
+  "meaning_en": "The unity among members of a society.",
+  "examples": [
+   {
+    "en": "Inequality threatens <b>social cohesion</b>.",
+    "ko": "불평등은 사회적 결속을 위협한다."
+   }
+  ],
+  "note": "cohesion은 결합력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social fabric",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사회 구조",
+  "meaning_en": "The relationships that hold a society together.",
+  "examples": [
+   {
+    "en": "Poverty can tear the <b>social fabric</b>.",
+    "ko": "빈곤은 사회 구조를 찢을 수 있다."
+   }
+  ],
+  "note": "fabric은 천, 구조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social unrest",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사회 불안",
+  "meaning_en": "Public anger and disorder.",
+  "examples": [
+   {
+    "en": "High prices led to <b>social unrest</b>.",
+    "ko": "고물가가 사회 불안을 불러왔다."
+   }
+  ],
+  "note": "unrest는 불안, 소요예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "social stigma",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "사회적 낙인",
+  "meaning_en": "Shame attached to something by society.",
+  "examples": [
+   {
+    "en": "There's still a <b>social stigma</b> around mental illness.",
+    "ko": "정신 질환에는 여전히 사회적 낙인이 있다."
+   }
+  ],
+  "note": "stigma는 오명이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rural exodus",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "이농 현상",
+  "meaning_en": "People leaving the countryside for cities.",
+  "examples": [
+   {
+    "en": "The <b>rural exodus</b> left many villages empty.",
+    "ko": "이농 현상으로 많은 마을이 텅 비었다."
+   }
+  ],
+  "note": "rural은 시골의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "housing shortage",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "주택 부족",
+  "meaning_en": "Not enough homes for people.",
+  "examples": [
+   {
+    "en": "The city faces a severe <b>housing shortage</b>.",
+    "ko": "그 도시는 심각한 주택 부족을 겪고 있다."
+   }
+  ],
+  "note": "shortage는 부족이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "soaring rents",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "치솟는 월세",
+  "meaning_en": "Rents that rise very quickly.",
+  "examples": [
+   {
+    "en": "<b>Soaring rents</b> are pushing young people out.",
+    "ko": "치솟는 월세가 젊은이들을 밀어내고 있다."
+   }
+  ],
+  "note": "soar는 치솟다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ecological footprint",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "생태 발자국",
+  "meaning_en": "The impact a person has on the environment.",
+  "examples": [
+   {
+    "en": "We should reduce our <b>ecological footprint</b>.",
+    "ko": "우리는 생태 발자국을 줄여야 한다."
+   }
+  ],
+  "note": "carbon footprint와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sustainable development",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지속 가능한 발전",
+  "meaning_en": "Growth that doesn't harm future generations.",
+  "examples": [
+   {
+    "en": "The UN promotes <b>sustainable development</b>.",
+    "ko": "유엔은 지속 가능한 발전을 장려한다."
+   }
+  ],
+  "note": "sustainable은 지속 가능한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "foster cooperation",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "협력을 증진하다",
+  "meaning_en": "To encourage working together.",
+  "examples": [
+   {
+    "en": "The program aims to <b>foster cooperation</b> between schools.",
+    "ko": "그 프로그램은 학교 간 협력 증진을 목표로 한다."
+   }
+  ],
+  "note": "foster는 촉진하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "human rights abuses",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "인권 침해",
+  "meaning_en": "Violations of people's basic rights.",
+  "examples": [
+   {
+    "en": "The report documents <b>human rights abuses</b>.",
+    "ko": "그 보고서는 인권 침해를 기록하고 있다."
+   }
+  ],
+  "note": "abuse는 남용, 학대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ageing population",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "고령화 인구",
+  "meaning_en": "A population with more older people.",
+  "examples": [
+   {
+    "en": "Korea has a rapidly <b>ageing population</b>.",
+    "ko": "한국은 인구 고령화가 빠르다."
+   }
+  ],
+  "note": "미국은 aging으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "environmental degradation",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "환경 악화",
+  "meaning_en": "Damage to the natural environment.",
+  "examples": [
+   {
+    "en": "Mining causes <b>environmental degradation</b>.",
+    "ko": "채굴은 환경 악화를 초래한다."
+   }
+  ],
+  "note": "degradation은 저하예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "allay concerns",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "우려를 불식시키다",
+  "meaning_en": "To make worries smaller.",
+  "examples": [
+   {
+    "en": "The CEO tried to <b>allay concerns</b> about layoffs.",
+    "ko": "CEO는 감원에 대한 우려를 불식시키려 했다."
+   }
+  ],
+  "note": "allay는 가라앉히다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "assuage fears",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "두려움을 달래다",
+  "meaning_en": "To calm someone's fears.",
+  "examples": [
+   {
+    "en": "The doctor <b>assuaged</b> her <b>fears</b>.",
+    "ko": "의사가 그녀의 두려움을 달래 주었다."
+   }
+  ],
+  "note": "assuage는 완화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dispel rumors",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소문을 일축하다",
+  "meaning_en": "To show rumors are false.",
+  "examples": [
+   {
+    "en": "The company issued a statement to <b>dispel rumors</b>.",
+    "ko": "회사는 소문을 일축하는 성명을 냈다."
+   }
+  ],
+  "note": "dispel은 떨쳐 버리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "beyond doubt",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "의심할 여지 없이",
+  "meaning_en": "Certainly true.",
+  "examples": [
+   {
+    "en": "His guilt was proved <b>beyond doubt</b>.",
+    "ko": "그의 유죄는 의심의 여지 없이 입증됐다."
+   }
+  ],
+  "note": "beyond는 ~을 넘어서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "without a shadow of doubt",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "추호의 의심도 없이",
+  "meaning_en": "With complete certainty.",
+  "examples": [
+   {
+    "en": "She is, <b>without a shadow of doubt</b>, the best.",
+    "ko": "그녀는 추호의 의심도 없이 최고다."
+   }
+  ],
+  "note": "강한 확신을 나타내요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lingering doubts",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "남아 있는 의혹",
+  "meaning_en": "Doubts that remain.",
+  "examples": [
+   {
+    "en": "There are still <b>lingering doubts</b> about his story.",
+    "ko": "그의 이야기엔 여전히 의혹이 남아 있다."
+   }
+  ],
+  "note": "linger는 남아 있다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nagging doubts",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "떨쳐지지 않는 의심",
+  "meaning_en": "Small doubts that keep bothering you.",
+  "examples": [
+   {
+    "en": "I had <b>nagging doubts</b> about the deal.",
+    "ko": "그 거래에 대해 자꾸 의심이 들었다."
+   }
+  ],
+  "note": "nag는 잔소리하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "voice skepticism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "회의적인 입장을 밝히다",
+  "meaning_en": "To say you doubt something.",
+  "examples": [
+   {
+    "en": "Experts <b>voiced skepticism</b> about the plan.",
+    "ko": "전문가들은 그 계획에 회의적인 입장을 밝혔다."
+   }
+  ],
+  "note": "영국은 scepticism으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "table a proposal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "안건을 상정하다",
+  "meaning_en": "To formally present a proposal for discussion.",
+  "examples": [
+   {
+    "en": "She <b>tabled a proposal</b> at the meeting.",
+    "ko": "그녀는 회의에 안건을 상정했다."
+   }
+  ],
+  "note": "미국에서는 보류하다라는 뜻이 되기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "draw up a plan",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계획을 세우다",
+  "meaning_en": "To prepare a detailed plan.",
+  "examples": [
+   {
+    "en": "We need to <b>draw up a plan</b>.",
+    "ko": "계획을 세워야 한다."
+   }
+  ],
+  "note": "draw up은 작성하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "devise a strategy",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전략을 고안하다",
+  "meaning_en": "To create a plan carefully.",
+  "examples": [
+   {
+    "en": "They <b>devised a strategy</b> to win.",
+    "ko": "그들은 이기기 위한 전략을 고안했다."
+   }
+  ],
+  "note": "devise는 고안하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "implement a strategy",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전략을 실행하다",
+  "meaning_en": "To put a strategy into action.",
+  "examples": [
+   {
+    "en": "It's time to <b>implement the strategy</b>.",
+    "ko": "전략을 실행할 때다."
+   }
+  ],
+  "note": "implement는 시행하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pursue a strategy",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전략을 추구하다",
+  "meaning_en": "To follow a strategy over time.",
+  "examples": [
+   {
+    "en": "The firm <b>pursued a strategy</b> of rapid growth.",
+    "ko": "그 회사는 빠른 성장 전략을 추구했다."
+   }
+  ],
+  "note": "pursue는 추구하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "formulate a policy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정책을 수립하다",
+  "meaning_en": "To create a policy carefully.",
+  "examples": [
+   {
+    "en": "The ministry <b>formulated a</b> new <b>policy</b>.",
+    "ko": "부처가 새 정책을 수립했다."
+   }
+  ],
+  "note": "formulate는 공식화하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "enforce a policy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정책을 시행하다",
+  "meaning_en": "To make sure a policy is followed.",
+  "examples": [
+   {
+    "en": "Schools must <b>enforce the policy</b> strictly.",
+    "ko": "학교는 그 정책을 엄격히 시행해야 한다."
+   }
+  ],
+  "note": "enforce는 집행하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "reverse a policy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정책을 뒤집다",
+  "meaning_en": "To change a policy back.",
+  "examples": [
+   {
+    "en": "The new government <b>reversed the policy</b>.",
+    "ko": "새 정부가 그 정책을 뒤집었다."
+   }
+  ],
+  "note": "reverse는 뒤집다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pursue a policy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정책을 추진하다",
+  "meaning_en": "To follow a policy.",
+  "examples": [
+   {
+    "en": "The country <b>pursued a policy</b> of neutrality.",
+    "ko": "그 나라는 중립 정책을 추진했다."
+   }
+  ],
+  "note": "pursue는 밀고 나가다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "adopt an approach",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "접근법을 채택하다",
+  "meaning_en": "To start using a method.",
+  "examples": [
+   {
+    "en": "We <b>adopted a</b> new <b>approach</b> to training.",
+    "ko": "우리는 교육에 새로운 접근법을 채택했다."
+   }
+  ],
+  "note": "adopt는 채택하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take an approach",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "방식을 취하다",
+  "meaning_en": "To handle something in a particular way.",
+  "examples": [
+   {
+    "en": "Let's <b>take a</b> different <b>approach</b>.",
+    "ko": "다른 방식을 취해 보자."
+   }
+  ],
+  "note": "approach는 접근법이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "holistic approach",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "전체론적 접근",
+  "meaning_en": "A method that looks at the whole picture.",
+  "examples": [
+   {
+    "en": "Doctors now take a <b>holistic approach</b> to health.",
+    "ko": "의사들은 이제 건강에 전체론적으로 접근한다."
+   }
+  ],
+  "note": "holistic은 전체적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pragmatic approach",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "실용적 접근",
+  "meaning_en": "A practical, realistic method.",
+  "examples": [
+   {
+    "en": "We need a <b>pragmatic approach</b> to this.",
+    "ko": "이 문제엔 실용적인 접근이 필요하다."
+   }
+  ],
+  "note": "pragmatic은 실용적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cautious approach",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "신중한 접근",
+  "meaning_en": "A careful method.",
+  "examples": [
+   {
+    "en": "The bank is taking a <b>cautious approach</b>.",
+    "ko": "은행은 신중한 접근을 취하고 있다."
+   }
+  ],
+  "note": "cautious는 조심스러운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hands-on approach",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직접 관여하는 방식",
+  "meaning_en": "A method where you are actively involved.",
+  "examples": [
+   {
+    "en": "The CEO has a <b>hands-on approach</b>.",
+    "ko": "CEO는 직접 챙기는 스타일이다."
+   }
+  ],
+  "note": "hands-on은 실무형이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "one-size-fits-all approach",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "획일적 방식",
+  "meaning_en": "One method used for everyone.",
+  "examples": [
+   {
+    "en": "A <b>one-size-fits-all approach</b> doesn't work in education.",
+    "ko": "교육에서 획일적 방식은 통하지 않는다."
+   }
+  ],
+  "note": "비판할 때 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "root and branch",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "철저한, 근본적인",
+  "meaning_en": "Complete and thorough.",
+  "examples": [
+   {
+    "en": "The system needs <b>root and branch</b> reform.",
+    "ko": "그 제도는 근본적인 개혁이 필요하다."
+   }
+  ],
+  "note": "뿌리와 가지 모두라는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "from the ground up",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "처음부터, 밑바닥부터",
+  "meaning_en": "Starting from the very beginning.",
+  "examples": [
+   {
+    "en": "They built the company <b>from the ground up</b>.",
+    "ko": "그들은 회사를 밑바닥부터 일궜다."
+   }
+  ],
+  "note": "ground는 땅이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "on a case-by-case basis",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사안별로",
+  "meaning_en": "Dealing with each situation separately.",
+  "examples": [
+   {
+    "en": "Requests are handled <b>on a case-by-case basis</b>.",
+    "ko": "요청은 사안별로 처리된다."
+   }
+  ],
+  "note": "basis는 기준이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in the foreseeable future",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "가까운 장래에",
+  "meaning_en": "In the near future that we can predict.",
+  "examples": [
+   {
+    "en": "Prices won't fall <b>in the foreseeable future</b>.",
+    "ko": "가까운 장래에 가격이 떨어지진 않을 것이다."
+   }
+  ],
+  "note": "foreseeable은 예측 가능한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in due course",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "머지않아, 때가 되면",
+  "meaning_en": "At the right time, eventually.",
+  "examples": [
+   {
+    "en": "You will be informed <b>in due course</b>.",
+    "ko": "때가 되면 알려 드리겠습니다."
+   }
+  ],
+  "note": "공식 안내문에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in the wake of",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~의 여파로",
+  "meaning_en": "Following and because of an event.",
+  "examples": [
+   {
+    "en": "<b>In the wake of</b> the scandal, he resigned.",
+    "ko": "스캔들의 여파로 그는 사임했다."
+   }
+  ],
+  "note": "wake는 배가 지나간 자국이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "on the verge of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~하기 직전에",
+  "meaning_en": "Very close to doing something.",
+  "examples": [
+   {
+    "en": "She was <b>on the verge of</b> tears.",
+    "ko": "그녀는 울기 직전이었다."
+   }
+  ],
+  "note": "verge는 가장자리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "on the brink of",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~의 벼랑 끝에",
+  "meaning_en": "Very close to something bad.",
+  "examples": [
+   {
+    "en": "The company is <b>on the brink of</b> collapse.",
+    "ko": "그 회사는 붕괴 직전이다."
+   }
+  ],
+  "note": "brink는 벼랑 끝이에요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "visual impairment",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "시각 장애",
+  "meaning_en": "Difficulty seeing.",
+  "examples": [
+   {
+    "en": "The app helps people with <b>visual impairment</b>.",
+    "ko": "그 앱은 시각 장애인을 돕는다."
+   }
+  ],
+  "note": "impairment는 장애, 손상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "physical disability",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "신체장애",
+  "meaning_en": "A condition limiting body movement.",
+  "examples": [
+   {
+    "en": "The building is accessible to people with <b>physical disabilities</b>.",
+    "ko": "그 건물은 신체장애인도 이용할 수 있다."
+   }
+  ],
+  "note": "disability는 장애예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "care home",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "요양원",
+  "meaning_en": "A place where elderly people live and get care.",
+  "examples": [
+   {
+    "en": "My grandmother lives in a <b>care home</b>.",
+    "ko": "할머니는 요양원에 사신다."
+   }
+  ],
+  "note": "nursing home도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "end-of-life care",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "임종 돌봄",
+  "meaning_en": "Care for people who are dying.",
+  "examples": [
+   {
+    "en": "Nurses provide <b>end-of-life care</b> with compassion.",
+    "ko": "간호사들은 연민을 담아 임종 돌봄을 제공한다."
+   }
+  ],
+  "note": "hospice는 호스피스예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "state of the art",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "최첨단의",
+  "meaning_en": "The most modern and advanced.",
+  "examples": [
+   {
+    "en": "The lab uses <b>state of the art</b> equipment.",
+    "ko": "그 실험실은 최첨단 장비를 쓴다."
+   }
+  ],
+  "note": "명사 앞에선 state-of-the-art로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "groundbreaking discovery",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "획기적인 발견",
+  "meaning_en": "A discovery that changes everything.",
+  "examples": [
+   {
+    "en": "It was a <b>groundbreaking discovery</b> in physics.",
+    "ko": "그것은 물리학의 획기적인 발견이었다."
+   }
+  ],
+  "note": "groundbreaking은 획기적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "frame of reference",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "판단 기준",
+  "meaning_en": "The ideas you use to understand something.",
+  "examples": [
+   {
+    "en": "We have different <b>frames of reference</b>.",
+    "ko": "우리는 판단 기준이 서로 다르다."
+   }
+  ],
+  "note": "reference는 참조예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "body of evidence",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "일련의 증거",
+  "meaning_en": "A large collection of evidence.",
+  "examples": [
+   {
+    "en": "A growing <b>body of evidence</b> supports the theory.",
+    "ko": "점점 늘어나는 증거가 그 이론을 뒷받침한다."
+   }
+  ],
+  "note": "body는 집합체라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "body of research",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "연구 축적물",
+  "meaning_en": "A large amount of research on a topic.",
+  "examples": [
+   {
+    "en": "There's a large <b>body of research</b> on sleep.",
+    "ko": "수면에 관한 연구는 방대하게 축적되어 있다."
+   }
+  ],
+  "note": "body of work는 작품 전체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "line of inquiry",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "조사 방향",
+  "meaning_en": "A direction of investigation.",
+  "examples": [
+   {
+    "en": "Police are pursuing a new <b>line of inquiry</b>.",
+    "ko": "경찰은 새로운 방향으로 수사를 진행 중이다."
+   }
+  ],
+  "note": "inquiry는 조사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "area of expertise",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전문 분야",
+  "meaning_en": "A field you know a lot about.",
+  "examples": [
+   {
+    "en": "Tax law is my <b>area of expertise</b>.",
+    "ko": "세법이 내 전문 분야다."
+   }
+  ],
+  "note": "expertise는 전문 지식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "school of thought",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "학파, 사고방식",
+  "meaning_en": "A particular way of thinking shared by a group.",
+  "examples": [
+   {
+    "en": "There are two <b>schools of thought</b> on this.",
+    "ko": "이 문제엔 두 가지 견해가 있다."
+   }
+  ],
+  "note": "school은 학파라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "frame of mind",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "마음 상태",
+  "meaning_en": "Your mood or mental state.",
+  "examples": [
+   {
+    "en": "I'm not in the right <b>frame of mind</b> to decide.",
+    "ko": "지금은 결정할 마음 상태가 아니야."
+   }
+  ],
+  "note": "state of mind와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "course of action",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "행동 방침",
+  "meaning_en": "A plan for what to do.",
+  "examples": [
+   {
+    "en": "What's the best <b>course of action</b>?",
+    "ko": "최선의 행동 방침은 뭘까?"
+   }
+  ],
+  "note": "course는 방향이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plan of action",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "실행 계획",
+  "meaning_en": "A detailed plan to achieve something.",
+  "examples": [
+   {
+    "en": "We need a clear <b>plan of action</b>.",
+    "ko": "명확한 실행 계획이 필요하다."
+   }
+  ],
+  "note": "action plan도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chain of events",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "일련의 사건",
+  "meaning_en": "Events where each one causes the next.",
+  "examples": [
+   {
+    "en": "The mistake set off a <b>chain of events</b>.",
+    "ko": "그 실수가 연쇄적인 사건을 일으켰다."
+   }
+  ],
+  "note": "chain은 사슬이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sequence of events",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사건의 순서",
+  "meaning_en": "The order in which things happened.",
+  "examples": [
+   {
+    "en": "Police are trying to establish the <b>sequence of events</b>.",
+    "ko": "경찰은 사건 경위를 파악하려 하고 있다."
+   }
+  ],
+  "note": "sequence는 순서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "turn of events",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사태의 변화",
+  "meaning_en": "An unexpected change.",
+  "examples": [
+   {
+    "en": "In a surprising <b>turn of events</b>, he won.",
+    "ko": "뜻밖의 반전으로 그가 이겼다."
+   }
+  ],
+  "note": "turn은 전환이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "course of events",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사태의 추이",
+  "meaning_en": "The way things develop.",
+  "examples": [
+   {
+    "en": "Nobody could change the <b>course of events</b>.",
+    "ko": "아무도 사태의 흐름을 바꿀 수 없었다."
+   }
+  ],
+  "note": "course는 진행이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "order of magnitude",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "자릿수, 규모의 차이",
+  "meaning_en": "A level of size, often a factor of ten.",
+  "examples": [
+   {
+    "en": "The new chip is an <b>order of magnitude</b> faster.",
+    "ko": "새 칩은 열 배나 빠르다."
+   }
+  ],
+  "note": "과학, 기술 글에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "law and order",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법질서",
+  "meaning_en": "A state where laws are obeyed.",
+  "examples": [
+   {
+    "en": "The mayor promised to restore <b>law and order</b>.",
+    "ko": "시장은 법질서를 회복하겠다고 약속했다."
+   }
+  ],
+  "note": "정치 구호로 자주 쓰여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "underlying condition",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "기저 질환",
+  "meaning_en": "An existing health problem.",
+  "examples": [
+   {
+    "en": "Patients with <b>underlying conditions</b> are at higher risk.",
+    "ko": "기저 질환이 있는 환자는 위험이 더 크다."
+   }
+  ],
+  "note": "underlying은 근본적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "medical breakthrough",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "의학적 돌파구",
+  "meaning_en": "A major advance in medicine.",
+  "examples": [
+   {
+    "en": "The vaccine was a <b>medical breakthrough</b>.",
+    "ko": "그 백신은 의학적 돌파구였다."
+   }
+  ],
+  "note": "breakthrough는 돌파구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prescribe medication",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "약을 처방하다",
+  "meaning_en": "To order medicine for a patient.",
+  "examples": [
+   {
+    "en": "The doctor <b>prescribed medication</b> for my allergy.",
+    "ko": "의사가 알레르기 약을 처방했다."
+   }
+  ],
+  "note": "prescription은 처방전이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "administer a drug",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "약을 투여하다",
+  "meaning_en": "To give medicine to a patient.",
+  "examples": [
+   {
+    "en": "Nurses <b>administer</b> the <b>drug</b> every four hours.",
+    "ko": "간호사들이 네 시간마다 약을 투여한다."
+   }
+  ],
+  "note": "administer는 투여하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "weakened immune system",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "약해진 면역 체계",
+  "meaning_en": "A body less able to fight illness.",
+  "examples": [
+   {
+    "en": "Stress can lead to a <b>weakened immune system</b>.",
+    "ko": "스트레스는 면역력 약화로 이어질 수 있다."
+   }
+  ],
+  "note": "immune은 면역의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strenuously deny",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "강력히 부인하다",
+  "meaning_en": "To deny with great effort.",
+  "examples": [
+   {
+    "en": "He <b>strenuously denied</b> the accusations.",
+    "ko": "그는 혐의를 강력히 부인했다."
+   }
+  ],
+  "note": "strenuously는 격렬하게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flatly refuse",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "단호히 거절하다",
+  "meaning_en": "To refuse completely.",
+  "examples": [
+   {
+    "en": "She <b>flatly refused</b> to apologize.",
+    "ko": "그녀는 사과를 단호히 거절했다."
+   }
+  ],
+  "note": "flatly는 딱 잘라예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flatly deny",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "딱 잘라 부인하다",
+  "meaning_en": "To deny completely.",
+  "examples": [
+   {
+    "en": "The minister <b>flatly denied</b> the report.",
+    "ko": "장관은 그 보도를 딱 잘라 부인했다."
+   }
+  ],
+  "note": "flat은 단호한이라는 뜻도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "adamantly refuse",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "완강히 거부하다",
+  "meaning_en": "To refuse very firmly.",
+  "examples": [
+   {
+    "en": "He <b>adamantly refused</b> to resign.",
+    "ko": "그는 사임을 완강히 거부했다."
+   }
+  ],
+  "note": "adamant는 단호한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "staunchly oppose",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "확고하게 반대하다",
+  "meaning_en": "To oppose firmly and loyally.",
+  "examples": [
+   {
+    "en": "The party <b>staunchly opposes</b> the bill.",
+    "ko": "그 당은 법안에 확고히 반대한다."
+   }
+  ],
+  "note": "staunch는 확고한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fiercely oppose",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "격렬히 반대하다",
+  "meaning_en": "To oppose very strongly.",
+  "examples": [
+   {
+    "en": "Residents <b>fiercely opposed</b> the new airport.",
+    "ko": "주민들은 신공항에 격렬히 반대했다."
+   }
+  ],
+  "note": "fierce는 맹렬한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bitterly oppose",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "극렬히 반대하다",
+  "meaning_en": "To oppose with strong anger.",
+  "examples": [
+   {
+    "en": "Unions <b>bitterly opposed</b> the reform.",
+    "ko": "노조들은 개혁에 극렬히 반대했다."
+   }
+  ],
+  "note": "bitterly는 몹시예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "strongly condemn",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "강력히 규탄하다",
+  "meaning_en": "To criticize very strongly.",
+  "examples": [
+   {
+    "en": "Leaders <b>strongly condemned</b> the attack.",
+    "ko": "정상들이 공격을 강력히 규탄했다."
+   }
+  ],
+  "note": "condemn은 규탄하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "roundly condemned",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사방에서 비난받은",
+  "meaning_en": "Criticized by many people.",
+  "examples": [
+   {
+    "en": "The decision was <b>roundly condemned</b>.",
+    "ko": "그 결정은 사방에서 비난받았다."
+   }
+  ],
+  "note": "roundly는 철저히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "openly criticize",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공개적으로 비판하다",
+  "meaning_en": "To criticize in public.",
+  "examples": [
+   {
+    "en": "He <b>openly criticized</b> his own party.",
+    "ko": "그는 자기 당을 공개적으로 비판했다."
+   }
+  ],
+  "note": "openly는 드러내 놓고예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "widely criticized",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "널리 비판받은",
+  "meaning_en": "Criticized by many.",
+  "examples": [
+   {
+    "en": "The plan was <b>widely criticized</b>.",
+    "ko": "그 계획은 널리 비판받았다."
+   }
+  ],
+  "note": "widely는 널리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "widely acclaimed",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "널리 호평받은",
+  "meaning_en": "Praised by many.",
+  "examples": [
+   {
+    "en": "Her novel was <b>widely acclaimed</b>.",
+    "ko": "그녀의 소설은 널리 호평받았다."
+   }
+  ],
+  "note": "acclaim은 찬사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "highly regarded",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "높이 평가받는",
+  "meaning_en": "Respected and admired.",
+  "examples": [
+   {
+    "en": "He's a <b>highly regarded</b> surgeon.",
+    "ko": "그는 높이 평가받는 외과의다."
+   }
+  ],
+  "note": "regard는 여기다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "widely regarded",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "널리 인정받는",
+  "meaning_en": "Considered by many people.",
+  "examples": [
+   {
+    "en": "She is <b>widely regarded</b> as the best.",
+    "ko": "그녀는 최고로 널리 인정받는다."
+   }
+  ],
+  "note": "be widely regarded as ~처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "generally accepted",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "일반적으로 인정되는",
+  "meaning_en": "Agreed by most people.",
+  "examples": [
+   {
+    "en": "It's <b>generally accepted</b> that exercise is healthy.",
+    "ko": "운동이 건강에 좋다는 건 일반적으로 인정된다."
+   }
+  ],
+  "note": "generally는 대체로예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "firmly established",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "확고히 자리 잡은",
+  "meaning_en": "Solidly in place.",
+  "examples": [
+   {
+    "en": "The brand is <b>firmly established</b> in Asia.",
+    "ko": "그 브랜드는 아시아에 확고히 자리 잡았다."
+   }
+  ],
+  "note": "establish는 확립하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "well established",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "정평이 난, 확립된",
+  "meaning_en": "Existing and accepted for a long time.",
+  "examples": [
+   {
+    "en": "It's a <b>well established</b> fact.",
+    "ko": "그건 잘 확립된 사실이다."
+   }
+  ],
+  "note": "명사 앞에선 well-established예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "profoundly affected",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "깊은 영향을 받은",
+  "meaning_en": "Deeply influenced.",
+  "examples": [
+   {
+    "en": "I was <b>profoundly affected</b> by the film.",
+    "ko": "나는 그 영화에 깊은 영향을 받았다."
+   }
+  ],
+  "note": "profoundly는 깊이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "severely affected",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "심각한 피해를 입은",
+  "meaning_en": "Badly damaged or harmed.",
+  "examples": [
+   {
+    "en": "The region was <b>severely affected</b> by floods.",
+    "ko": "그 지역은 홍수로 심각한 피해를 입었다."
+   }
+  ],
+  "note": "severely는 심하게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "adversely affected",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "악영향을 받은",
+  "meaning_en": "Harmed or influenced negatively.",
+  "examples": [
+   {
+    "en": "Sales were <b>adversely affected</b> by the strike.",
+    "ko": "매출이 파업으로 악영향을 받았다."
+   }
+  ],
+  "note": "adversely는 불리하게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "markedly different",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "현저히 다른",
+  "meaning_en": "Clearly different.",
+  "examples": [
+   {
+    "en": "The results were <b>markedly different</b>.",
+    "ko": "결과가 현저히 달랐다."
+   }
+  ],
+  "note": "markedly는 두드러지게예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gradually decline",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "점차 감소하다",
+  "meaning_en": "To go down slowly.",
+  "examples": [
+   {
+    "en": "Birth rates <b>gradually declined</b>.",
+    "ko": "출생률이 점차 감소했다."
+   }
+  ],
+  "note": "decline은 감소하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "plummet dramatically",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "폭락하다",
+  "meaning_en": "To fall very fast and far.",
+  "examples": [
+   {
+    "en": "Shares <b>plummeted dramatically</b> after the news.",
+    "ko": "소식 이후 주가가 폭락했다."
+   }
+  ],
+  "note": "plummet은 곤두박질치다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fluctuate wildly",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "크게 요동치다",
+  "meaning_en": "To go up and down a lot.",
+  "examples": [
+   {
+    "en": "Prices <b>fluctuate wildly</b> in winter.",
+    "ko": "겨울에는 가격이 크게 요동친다."
+   }
+  ],
+  "note": "fluctuate는 변동하다예요."
+ }
+]

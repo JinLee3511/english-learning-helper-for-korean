@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "soft spot",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "약한 마음, 애정",
+  "meaning_en": "A special fondness for someone or something.",
+  "examples": [
+   {
+    "en": "I have a <b>soft spot</b> for old movies.",
+    "ko": "나는 옛날 영화에 약하다."
+   }
+  ],
+  "note": "have a soft spot for로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "false alarm",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "헛소동, 잘못된 경보",
+  "meaning_en": "A warning about something that doesn't happen.",
+  "examples": [
+   {
+    "en": "Relax, it was just a <b>false alarm</b>.",
+    "ko": "진정해, 그냥 헛소동이었어."
+   }
+  ],
+  "note": "화재경보 오작동에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "last resort",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "최후의 수단",
+  "meaning_en": "The final option when all else fails.",
+  "examples": [
+   {
+    "en": "Borrowing money is my <b>last resort</b>.",
+    "ko": "돈을 빌리는 건 최후의 수단이다."
+   }
+  ],
+  "note": "as a last resort로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "small print",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "작은 글씨의 세부 조항",
+  "meaning_en": "Important details written in tiny letters.",
+  "examples": [
+   {
+    "en": "Always read the <b>small print</b> before signing.",
+    "ko": "서명하기 전에 깨알 같은 조항을 꼭 읽어라."
+   }
+  ],
+  "note": "fine print와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hot topic",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "뜨거운 화제",
+  "meaning_en": "A subject many people are discussing.",
+  "examples": [
+   {
+    "en": "AI is a <b>hot topic</b> these days.",
+    "ko": "요즘 AI는 뜨거운 화제다."
+   }
+  ],
+  "note": "hot은 '인기 있는'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sore subject",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "아픈 주제",
+  "meaning_en": "A topic that makes someone upset.",
+  "examples": [
+   {
+    "en": "Money is a <b>sore subject</b> in their house.",
+    "ko": "그 집에서 돈은 민감한 얘기다."
+   }
+  ],
+  "note": "sore는 아픈, 쓰라린이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "touchy subject",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "민감한 주제",
+  "meaning_en": "A topic that needs care to discuss.",
+  "examples": [
+   {
+    "en": "Politics can be a <b>touchy subject</b> at dinner.",
+    "ko": "저녁 자리에서 정치는 민감한 주제일 수 있다."
+   }
+  ],
+  "note": "touchy는 예민한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "practical joke",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "짓궂은 장난",
+  "meaning_en": "A trick played on someone to make others laugh.",
+  "examples": [
+   {
+    "en": "They played a <b>practical joke</b> on the new guy.",
+    "ko": "그들은 신입에게 짓궂은 장난을 쳤다."
+   }
+  ],
+  "note": "prank와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad joke",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "썰렁한 농담",
+  "meaning_en": "A joke that isn't funny.",
+  "examples": [
+   {
+    "en": "Sorry, that was a <b>bad joke</b>.",
+    "ko": "미안, 썰렁한 농담이었어."
+   }
+  ],
+  "note": "dad joke는 아재 개그예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cheap shot",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "비겁한 공격",
+  "meaning_en": "An unfair, mean comment or attack.",
+  "examples": [
+   {
+    "en": "Bringing up his divorce was a <b>cheap shot</b>.",
+    "ko": "그의 이혼 얘기를 꺼낸 건 비겁한 짓이었다."
+   }
+  ],
+  "note": "원래 스포츠의 반칙에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low blow",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "비열한 짓",
+  "meaning_en": "An unfair remark that hurts someone.",
+  "examples": [
+   {
+    "en": "Mocking her accent was a <b>low blow</b>.",
+    "ko": "그녀의 억양을 놀린 건 비열했다."
+   }
+  ],
+  "note": "권투의 벨트 아래 가격에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mixed signals",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "애매한 신호",
+  "meaning_en": "Messages that seem to mean different things.",
+  "examples": [
+   {
+    "en": "He keeps sending me <b>mixed signals</b>.",
+    "ko": "그는 계속 헷갈리게 행동한다."
+   }
+  ],
+  "note": "send mixed signals로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cold feet",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "막판에 겁먹음",
+  "meaning_en": "Sudden fear before doing something big.",
+  "examples": [
+   {
+    "en": "He got <b>cold feet</b> the night before the wedding.",
+    "ko": "그는 결혼식 전날 밤 겁을 먹었다."
+   }
+  ],
+  "note": "get cold feet로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wild guess",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "막연한 추측",
+  "meaning_en": "A guess made with no information.",
+  "examples": [
+   {
+    "en": "This is just a <b>wild guess</b>, but is it Tuesday?",
+    "ko": "그냥 막 찍는 건데, 화요일이야?"
+   }
+  ],
+  "note": "wild는 '근거 없는'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "educated guess",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "근거 있는 추측",
+  "meaning_en": "A guess based on some knowledge.",
+  "examples": [
+   {
+    "en": "Can you make an <b>educated guess</b> about the price?",
+    "ko": "가격을 대략 추측해 볼 수 있어?"
+   }
+  ],
+  "note": "wild guess의 반대 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "firm believer",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "굳게 믿는 사람",
+  "meaning_en": "Someone who strongly believes in something.",
+  "examples": [
+   {
+    "en": "I'm a <b>firm believer</b> in hard work.",
+    "ko": "나는 노력의 힘을 굳게 믿는다."
+   }
+  ],
+  "note": "be a firm believer in으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "narrow mind",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "편협한 마음",
+  "meaning_en": "A way of thinking that won't accept new ideas.",
+  "examples": [
+   {
+    "en": "A <b>narrow mind</b> stops you from growing.",
+    "ko": "편협한 생각은 성장을 막는다."
+   }
+  ],
+  "note": "형용사는 narrow-minded예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "open mind",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "열린 마음",
+  "meaning_en": "Willingness to consider new ideas.",
+  "examples": [
+   {
+    "en": "Try to keep an <b>open mind</b>.",
+    "ko": "열린 마음을 가지려고 해 봐."
+   }
+  ],
+  "note": "keep an open mind로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quick temper",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "급한 성미",
+  "meaning_en": "A tendency to get angry fast.",
+  "examples": [
+   {
+    "en": "He has a <b>quick temper</b>, so be careful.",
+    "ko": "그는 성미가 급하니 조심해."
+   }
+  ],
+  "note": "hot temper라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thick skin",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "둔감함, 맷집",
+  "meaning_en": "The ability to ignore criticism.",
+  "examples": [
+   {
+    "en": "You need <b>thick skin</b> to work in politics.",
+    "ko": "정치를 하려면 맷집이 있어야 한다."
+   }
+  ],
+  "note": "thick-skinned는 둔감한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thin skin",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "예민함",
+  "meaning_en": "Being easily hurt by criticism.",
+  "examples": [
+   {
+    "en": "With such <b>thin skin</b>, he hates feedback.",
+    "ko": "워낙 예민해서 그는 피드백을 싫어한다."
+   }
+  ],
+  "note": "thin-skinned는 예민한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "heavy heart",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "무거운 마음",
+  "meaning_en": "A feeling of deep sadness.",
+  "examples": [
+   {
+    "en": "She said goodbye with a <b>heavy heart</b>.",
+    "ko": "그녀는 무거운 마음으로 작별 인사를 했다."
+   }
+  ],
+  "note": "with a heavy heart로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "broken heart",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "상심",
+  "meaning_en": "Deep sadness, often after love ends.",
+  "examples": [
+   {
+    "en": "Time heals a <b>broken heart</b>.",
+    "ko": "시간이 상처받은 마음을 치유한다."
+   }
+  ],
+  "note": "heartbroken은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "warm welcome",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "따뜻한 환영",
+  "meaning_en": "A friendly greeting for a newcomer.",
+  "examples": [
+   {
+    "en": "Thank you for the <b>warm welcome</b>.",
+    "ko": "따뜻하게 환영해 주셔서 감사합니다."
+   }
+  ],
+  "note": "give someone a warm welcome으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "warm smile",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "따뜻한 미소",
+  "meaning_en": "A kind, friendly smile.",
+  "examples": [
+   {
+    "en": "The nurse greeted us with a <b>warm smile</b>.",
+    "ko": "간호사가 따뜻한 미소로 우리를 맞았다."
+   }
+  ],
+  "note": "bright smile은 환한 미소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fake smile",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "억지웃음",
+  "meaning_en": "A smile that isn't real.",
+  "examples": [
+   {
+    "en": "I could tell it was a <b>fake smile</b>.",
+    "ko": "그게 가짜 미소라는 걸 알 수 있었다."
+   }
+  ],
+  "note": "fake는 가짜의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forced smile",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "억지 미소",
+  "meaning_en": "A smile made with effort, not joy.",
+  "examples": [
+   {
+    "en": "She gave a <b>forced smile</b> for the photo.",
+    "ko": "그녀는 사진을 위해 억지로 웃었다."
+   }
+  ],
+  "note": "force는 억지로 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nervous laugh",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "긴장한 웃음",
+  "meaning_en": "A laugh that shows you feel uneasy.",
+  "examples": [
+   {
+    "en": "He gave a <b>nervous laugh</b> and looked away.",
+    "ko": "그는 어색하게 웃고 고개를 돌렸다."
+   }
+  ],
+  "note": "nervous는 긴장한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dead silence",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "쥐 죽은 듯한 고요",
+  "meaning_en": "Complete quiet.",
+  "examples": [
+   {
+    "en": "There was <b>dead silence</b> after the announcement.",
+    "ko": "발표 후 쥐 죽은 듯 조용해졌다."
+   }
+  ],
+  "note": "dead는 '완전한'의 뜻으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "early start",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "이른 출발",
+  "meaning_en": "Beginning early in the day.",
+  "examples": [
+   {
+    "en": "We have an <b>early start</b> tomorrow.",
+    "ko": "내일은 일찍 출발해야 해."
+   }
+  ],
+  "note": "get an early start로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "late start",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "늦은 시작",
+  "meaning_en": "Beginning later than usual or planned.",
+  "examples": [
+   {
+    "en": "We got a <b>late start</b> because of the rain.",
+    "ko": "비 때문에 늦게 출발했다."
+   }
+  ],
+  "note": "early start의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "false start",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "부정 출발, 헛시작",
+  "meaning_en": "A start that fails and must be done again.",
+  "examples": [
+   {
+    "en": "After a <b>false start</b>, the project took off.",
+    "ko": "한 번 헛발을 디딘 뒤 프로젝트가 순항했다."
+   }
+  ],
+  "note": "육상 용어에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slow start",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "느린 출발",
+  "meaning_en": "A beginning with little progress.",
+  "examples": [
+   {
+    "en": "The team had a <b>slow start</b> this season.",
+    "ko": "그 팀은 이번 시즌 출발이 느렸다."
+   }
+  ],
+  "note": "get off to a slow start로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "off day",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "컨디션 안 좋은 날",
+  "meaning_en": "A day when you don't perform well.",
+  "examples": [
+   {
+    "en": "Sorry, I'm having an <b>off day</b>.",
+    "ko": "미안, 오늘 컨디션이 영 아니야."
+   }
+  ],
+  "note": "day off(쉬는 날)와 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lazy day",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "느긋한 날",
+  "meaning_en": "A day spent relaxing and doing little.",
+  "examples": [
+   {
+    "en": "Sunday is my <b>lazy day</b>.",
+    "ko": "일요일은 나의 뒹굴뒹굴하는 날이다."
+   }
+  ],
+  "note": "lazy Sunday라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "guest room",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "손님방",
+  "meaning_en": "A bedroom for visitors.",
+  "examples": [
+   {
+    "en": "You can sleep in the <b>guest room</b>.",
+    "ko": "손님방에서 자면 돼."
+   }
+  ],
+  "note": "spare room이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "messy room",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "지저분한 방",
+  "meaning_en": "A room that isn't tidy.",
+  "examples": [
+   {
+    "en": "Mom yelled about my <b>messy room</b>.",
+    "ko": "엄마가 내 방이 지저분하다고 소리쳤다."
+   }
+  ],
+  "note": "tidy room은 깔끔한 방이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cozy place",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "아늑한 곳",
+  "meaning_en": "A warm, comfortable place.",
+  "examples": [
+   {
+    "en": "This café is a <b>cozy place</b> to read.",
+    "ko": "이 카페는 책 읽기 좋은 아늑한 곳이다."
+   }
+  ],
+  "note": "영국은 cosy로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "noisy neighbors",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "시끄러운 이웃",
+  "meaning_en": "People next door who make a lot of noise.",
+  "examples": [
+   {
+    "en": "Our <b>noisy neighbors</b> keep us up at night.",
+    "ko": "시끄러운 이웃 때문에 밤에 잠을 못 잔다."
+   }
+  ],
+  "note": "층간소음 얘기에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "next-door neighbor",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "옆집 사람",
+  "meaning_en": "The person who lives right beside you.",
+  "examples": [
+   {
+    "en": "Our <b>next-door neighbor</b> watered our plants.",
+    "ko": "옆집 사람이 우리 화분에 물을 줬다."
+   }
+  ],
+  "note": "next door는 바로 옆집이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "electric bill",
+  "type": "단어 · 명사",
+  "context": "돈",
+  "meaning_ko": "전기 요금",
+  "meaning_en": "The bill for electricity.",
+  "examples": [
+   {
+    "en": "The <b>electric bill</b> doubled in summer.",
+    "ko": "여름에 전기 요금이 두 배가 됐다."
+   }
+  ],
+  "note": "gas bill은 가스 요금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "daily special",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "오늘의 특선",
+  "meaning_en": "A dish a restaurant offers only that day.",
+  "examples": [
+   {
+    "en": "What's the <b>daily special</b>?",
+    "ko": "오늘의 특선 메뉴가 뭐예요?"
+   }
+  ],
+  "note": "today's special이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crash diet",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "급격한 다이어트",
+  "meaning_en": "A diet that cuts calories very fast.",
+  "examples": [
+   {
+    "en": "<b>Crash diets</b> rarely work for long.",
+    "ko": "급격한 다이어트는 오래가지 못한다."
+   }
+  ],
+  "note": "crash는 급격한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "empty calories",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "영양가 없는 칼로리",
+  "meaning_en": "Calories from food with little nutrition.",
+  "examples": [
+   {
+    "en": "Soda is full of <b>empty calories</b>.",
+    "ko": "탄산음료는 영양가 없는 칼로리 덩어리다."
+   }
+  ],
+  "note": "junk food 얘기에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "healthy snack",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "건강한 간식",
+  "meaning_en": "A small, nutritious food between meals.",
+  "examples": [
+   {
+    "en": "Nuts make a great <b>healthy snack</b>.",
+    "ko": "견과류는 훌륭한 건강 간식이다."
+   }
+  ],
+  "note": "snack은 간식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weekly meeting",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "주간 회의",
+  "meaning_en": "A meeting held once a week.",
+  "examples": [
+   {
+    "en": "The <b>weekly meeting</b> starts at nine on Monday.",
+    "ko": "주간 회의는 월요일 9시에 시작한다."
+   }
+  ],
+  "note": "monthly는 월간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "casual Friday",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "금요일 자율 복장",
+  "meaning_en": "A Friday when workers can dress casually.",
+  "examples": [
+   {
+    "en": "Jeans are fine on <b>casual Friday</b>.",
+    "ko": "금요일 자율 복장 날엔 청바지도 괜찮다."
+   }
+  ],
+  "note": "dress-down Friday라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "day shift",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "주간 근무",
+  "meaning_en": "Working hours during the day.",
+  "examples": [
+   {
+    "en": "She switched to the <b>day shift</b>.",
+    "ko": "그녀는 주간 근무로 바꿨다."
+   }
+  ],
+  "note": "night shift는 야간 근무예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "team lunch",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "팀 점심 회식",
+  "meaning_en": "A lunch shared by a work team.",
+  "examples": [
+   {
+    "en": "We have a <b>team lunch</b> every Friday.",
+    "ko": "우리는 매주 금요일 팀 점심을 먹는다."
+   }
+  ],
+  "note": "team dinner는 저녁 회식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "office gossip",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "사내 뒷담화",
+  "meaning_en": "Talk about coworkers' private lives.",
+  "examples": [
+   {
+    "en": "Try to stay out of <b>office gossip</b>.",
+    "ko": "사내 뒷담화에는 끼지 않도록 해."
+   }
+  ],
+  "note": "gossip은 소문, 험담이에요."
+ }
+]

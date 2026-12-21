@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "come to terms with",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "받아들이다, 수용하다",
+  "meaning_en": "To accept a difficult fact.",
+  "examples": [
+   {
+    "en": "She slowly <b>came to terms with</b> her loss.",
+    "ko": "그녀는 상실을 천천히 받아들였다."
+   }
+  ],
+  "note": "슬픔·현실을 받아들일 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come to grips with",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "씨름하다, 이해하다",
+  "meaning_en": "To start dealing with a hard problem.",
+  "examples": [
+   {
+    "en": "I'm still <b>coming to grips with</b> the new system.",
+    "ko": "아직 새 시스템을 익히느라 씨름 중이다."
+   }
+  ],
+  "note": "get to grips with도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come to light",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "드러나다",
+  "meaning_en": "To become known.",
+  "examples": [
+   {
+    "en": "New evidence has <b>come to light</b>.",
+    "ko": "새로운 증거가 드러났다."
+   }
+  ],
+  "note": "bring to light는 밝혀내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "go out of business",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "폐업하다",
+  "meaning_en": "To close because a company fails.",
+  "examples": [
+   {
+    "en": "The old bookstore <b>went out of business</b>.",
+    "ko": "그 오래된 서점은 문을 닫았다."
+   }
+  ],
+  "note": "shut down과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "go into detail",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "자세히 설명하다",
+  "meaning_en": "To explain something fully.",
+  "examples": [
+   {
+    "en": "I won't <b>go into detail</b>, but it was a mess.",
+    "ko": "자세히는 말 안 할게, 아무튼 엉망이었어."
+   }
+  ],
+  "note": "go into detail about으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "run the risk of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~할 위험을 무릅쓰다",
+  "meaning_en": "To do something that might lead to a bad result.",
+  "examples": [
+   {
+    "en": "If you wait, you <b>run the risk of</b> losing the seat.",
+    "ko": "기다리면 자리를 놓칠 위험이 있다."
+   }
+  ],
+  "note": "뒤에 -ing가 와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "run counter to",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~에 반하다",
+  "meaning_en": "To go against something.",
+  "examples": [
+   {
+    "en": "The plan <b>runs counter to</b> our values.",
+    "ko": "그 계획은 우리 가치관에 어긋난다."
+   }
+  ],
+  "note": "contrary to와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take into account",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고려하다",
+  "meaning_en": "To consider something when deciding.",
+  "examples": [
+   {
+    "en": "Please <b>take into account</b> the time difference.",
+    "ko": "시차를 고려해 주세요."
+   }
+  ],
+  "note": "take A into account 형태도 많아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take for granted",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "당연하게 여기다",
+  "meaning_en": "To not value something because it's always there.",
+  "examples": [
+   {
+    "en": "Don't <b>take</b> your health <b>for granted</b>.",
+    "ko": "건강을 당연하게 여기지 마."
+   }
+  ],
+  "note": "take A for granted 형태로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take issue with",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "이의를 제기하다",
+  "meaning_en": "To disagree with something.",
+  "examples": [
+   {
+    "en": "Many readers <b>took issue with</b> the article.",
+    "ko": "많은 독자가 그 기사에 이의를 제기했다."
+   }
+  ],
+  "note": "object to와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take a toll on",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "타격을 주다",
+  "meaning_en": "To slowly cause harm.",
+  "examples": [
+   {
+    "en": "Stress <b>took a toll on</b> his health.",
+    "ko": "스트레스가 그의 건강을 해쳤다."
+   }
+  ],
+  "note": "toll은 대가, 희생이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "take center stage",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "주목받다",
+  "meaning_en": "To become the main focus.",
+  "examples": [
+   {
+    "en": "Climate issues <b>took center stage</b> at the summit.",
+    "ko": "정상회의에서 기후 문제가 중심 의제가 됐다."
+   }
+  ],
+  "note": "무대 중앙에서 나온 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "put into practice",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "실천에 옮기다",
+  "meaning_en": "To actually do what you planned.",
+  "examples": [
+   {
+    "en": "It's time to <b>put</b> the theory <b>into practice</b>.",
+    "ko": "이론을 실천에 옮길 때다."
+   }
+  ],
+  "note": "practice는 실행이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "put an end to",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "끝내다",
+  "meaning_en": "To stop something completely.",
+  "examples": [
+   {
+    "en": "The new law will <b>put an end to</b> the practice.",
+    "ko": "새 법이 그 관행을 끝낼 것이다."
+   }
+  ],
+  "note": "bring to an end도 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bring to light",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "밝혀내다",
+  "meaning_en": "To reveal hidden facts.",
+  "examples": [
+   {
+    "en": "The report <b>brought to light</b> serious problems.",
+    "ko": "그 보고서가 심각한 문제를 밝혀냈다."
+   }
+  ],
+  "note": "come to light는 드러나다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bring to a halt",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "멈추게 하다",
+  "meaning_en": "To make something stop.",
+  "examples": [
+   {
+    "en": "The strike <b>brought</b> production <b>to a halt</b>.",
+    "ko": "파업으로 생산이 중단됐다."
+   }
+  ],
+  "note": "halt는 정지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bring into question",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "의문을 제기하다",
+  "meaning_en": "To make people doubt something.",
+  "examples": [
+   {
+    "en": "The error <b>brings into question</b> the whole study.",
+    "ko": "그 오류로 연구 전체가 의심받게 됐다."
+   }
+  ],
+  "note": "call into question도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "set in motion",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시작하게 하다",
+  "meaning_en": "To start a process.",
+  "examples": [
+   {
+    "en": "One email <b>set in motion</b> a chain of events.",
+    "ko": "이메일 하나가 일련의 사건을 일으켰다."
+   }
+  ],
+  "note": "motion은 움직임이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "keep abreast of",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~에 뒤처지지 않다",
+  "meaning_en": "To stay informed about changes.",
+  "examples": [
+   {
+    "en": "Doctors must <b>keep abreast of</b> new research.",
+    "ko": "의사는 새 연구를 늘 따라가야 한다."
+   }
+  ],
+  "note": "abreast는 나란히예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lay the groundwork",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기초를 다지다",
+  "meaning_en": "To prepare for future work.",
+  "examples": [
+   {
+    "en": "These talks <b>lay the groundwork</b> for a deal.",
+    "ko": "이 회담이 합의의 토대를 마련한다."
+   }
+  ],
+  "note": "groundwork는 기초 작업이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lay off workers",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "직원을 해고하다",
+  "meaning_en": "To end jobs because there isn't enough work.",
+  "examples": [
+   {
+    "en": "The factory <b>laid off</b> 200 <b>workers</b>.",
+    "ko": "공장은 200명을 해고했다."
+   }
+  ],
+  "note": "명사는 layoff예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lose sight of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 잊다, 놓치다",
+  "meaning_en": "To forget what is important.",
+  "examples": [
+   {
+    "en": "Don't <b>lose sight of</b> your main goal.",
+    "ko": "주된 목표를 잊지 마."
+   }
+  ],
+  "note": "keep sight of는 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gain traction",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "인기를 얻다, 탄력받다",
+  "meaning_en": "To start becoming popular or accepted.",
+  "examples": [
+   {
+    "en": "The idea is <b>gaining traction</b> online.",
+    "ko": "그 아이디어가 온라인에서 호응을 얻고 있다."
+   }
+  ],
+  "note": "traction은 접지력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hold sway",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지배하다, 영향력이 있다",
+  "meaning_en": "To have strong influence.",
+  "examples": [
+   {
+    "en": "Old traditions still <b>hold sway</b> in the village.",
+    "ko": "그 마을에선 아직도 옛 전통이 힘을 발휘한다."
+   }
+  ],
+  "note": "sway는 영향력이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in the absence of",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~이 없을 때",
+  "meaning_en": "When something is missing.",
+  "examples": [
+   {
+    "en": "<b>In the absence of</b> the manager, I'll decide.",
+    "ko": "매니저가 없으니 내가 결정할게."
+   }
+  ],
+  "note": "absence는 부재예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "on the grounds that",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~라는 이유로",
+  "meaning_en": "For the reason that.",
+  "examples": [
+   {
+    "en": "He refused <b>on the grounds that</b> it was unfair.",
+    "ko": "그는 그것이 불공평하다는 이유로 거절했다."
+   }
+  ],
+  "note": "grounds는 근거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "to the detriment of",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "~에 손해가 되게",
+  "meaning_en": "In a way that harms something.",
+  "examples": [
+   {
+    "en": "He worked hard <b>to the detriment of</b> his health.",
+    "ko": "그는 건강을 해칠 만큼 일했다."
+   }
+  ],
+  "note": "detriment는 손해예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "at the behest of",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~의 요청으로",
+  "meaning_en": "Because someone asked or ordered.",
+  "examples": [
+   {
+    "en": "The study was done <b>at the behest of</b> the government.",
+    "ko": "그 연구는 정부의 요청으로 진행됐다."
+   }
+  ],
+  "note": "behest는 명령, 요청이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "to some degree",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어느 정도",
+  "meaning_en": "Partly; not completely.",
+  "examples": [
+   {
+    "en": "I agree with you <b>to some degree</b>.",
+    "ko": "어느 정도는 동의해."
+   }
+  ],
+  "note": "to some extent와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in retrospect",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "돌이켜 보면",
+  "meaning_en": "Looking back on the past.",
+  "examples": [
+   {
+    "en": "<b>In retrospect</b>, I should have said no.",
+    "ko": "돌이켜 보면 거절했어야 했다."
+   }
+  ],
+  "note": "retrospective는 회고전이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "as a matter of course",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "당연한 절차로",
+  "meaning_en": "As a normal, expected thing.",
+  "examples": [
+   {
+    "en": "Bags are checked <b>as a matter of course</b>.",
+    "ko": "가방 검사는 당연한 절차다."
+   }
+  ],
+  "note": "routinely와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grow accustomed to",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 익숙해지다",
+  "meaning_en": "To slowly get used to something.",
+  "examples": [
+   {
+    "en": "I <b>grew accustomed to</b> the cold weather.",
+    "ko": "추운 날씨에 차츰 익숙해졌다."
+   }
+  ],
+  "note": "get used to보다 격식 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "put into perspective",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "객관적으로 보게 하다",
+  "meaning_en": "To help see how important something really is.",
+  "examples": [
+   {
+    "en": "Her illness <b>put</b> my problems <b>into perspective</b>.",
+    "ko": "그녀의 병을 보니 내 고민이 별것 아니게 느껴졌다."
+   }
+  ],
+  "note": "perspective는 관점이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hold accountable",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "책임을 묻다",
+  "meaning_en": "To make someone answer for their actions.",
+  "examples": [
+   {
+    "en": "Leaders must be <b>held accountable</b>.",
+    "ko": "지도자들은 책임을 져야 한다."
+   }
+  ],
+  "note": "hold someone accountable for로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "at the outset",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "처음에",
+  "meaning_en": "At the very beginning.",
+  "examples": [
+   {
+    "en": "Make the rules clear <b>at the outset</b>.",
+    "ko": "처음부터 규칙을 분명히 해라."
+   }
+  ],
+  "note": "from the outset도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "on the record",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공식적으로",
+  "meaning_en": "Said publicly and allowed to be reported.",
+  "examples": [
+   {
+    "en": "He spoke <b>on the record</b> about the deal.",
+    "ko": "그는 그 거래에 대해 공식적으로 발언했다."
+   }
+  ],
+  "note": "off the record는 비공식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in good faith",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "선의로",
+  "meaning_en": "Honestly, with good intentions.",
+  "examples": [
+   {
+    "en": "We signed the deal <b>in good faith</b>.",
+    "ko": "우리는 선의로 계약에 서명했다."
+   }
+  ],
+  "note": "bona fide와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in bad faith",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "악의로",
+  "meaning_en": "Dishonestly, meaning to deceive.",
+  "examples": [
+   {
+    "en": "They negotiated <b>in bad faith</b>.",
+    "ko": "그들은 불성실하게 협상했다."
+   }
+  ],
+  "note": "in good faith의 반대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "without exception",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "예외 없이",
+  "meaning_en": "In every case.",
+  "examples": [
+   {
+    "en": "All staff, <b>without exception</b>, must attend.",
+    "ko": "모든 직원은 예외 없이 참석해야 한다."
+   }
+  ],
+  "note": "bar none과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "without prejudice",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "권리를 침해하지 않고",
+  "meaning_en": "Without affecting legal rights.",
+  "examples": [
+   {
+    "en": "The offer is made <b>without prejudice</b>.",
+    "ko": "이 제안은 권리 침해 없이 이루어진다."
+   }
+  ],
+  "note": "법률 문서 용어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "with hindsight",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지나고 보니",
+  "meaning_en": "Knowing now what you didn't know then.",
+  "examples": [
+   {
+    "en": "<b>With hindsight</b>, the signs were clear.",
+    "ko": "지나고 보니 징후가 분명했다."
+   }
+  ],
+  "note": "in hindsight와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in principle",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "원칙적으로",
+  "meaning_en": "In theory, though details may differ.",
+  "examples": [
+   {
+    "en": "They agreed <b>in principle</b> to the merger.",
+    "ko": "그들은 원칙적으로 합병에 동의했다."
+   }
+  ],
+  "note": "agree in principle로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "in essence",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "본질적으로",
+  "meaning_en": "At its most basic level.",
+  "examples": [
+   {
+    "en": "<b>In essence</b>, the plan is about saving time.",
+    "ko": "본질적으로 그 계획은 시간을 아끼는 것이다."
+   }
+  ],
+  "note": "essentially와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "by contrast",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "대조적으로",
+  "meaning_en": "Showing a clear difference.",
+  "examples": [
+   {
+    "en": "Sales rose; profits, <b>by contrast</b>, fell.",
+    "ko": "매출은 늘었지만 대조적으로 이익은 줄었다."
+   }
+  ],
+  "note": "in contrast도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "by extension",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "더 나아가",
+  "meaning_en": "Following the same idea further.",
+  "examples": [
+   {
+    "en": "Bad roads hurt drivers and, <b>by extension</b>, businesses.",
+    "ko": "나쁜 도로는 운전자와, 나아가 기업에도 피해를 준다."
+   }
+  ],
+  "note": "extension은 확장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "by definition",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "정의상, 당연히",
+  "meaning_en": "Because of what something is.",
+  "examples": [
+   {
+    "en": "A secret is, <b>by definition</b>, not shared.",
+    "ko": "비밀은 정의상 공유되지 않는다."
+   }
+  ],
+  "note": "논리를 강조할 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "by all accounts",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "모두의 말에 따르면",
+  "meaning_en": "According to what everyone says.",
+  "examples": [
+   {
+    "en": "<b>By all accounts</b>, the party was a success.",
+    "ko": "다들 말하길 파티는 성공적이었다."
+   }
+  ],
+  "note": "account는 설명, 이야기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "a level playing field",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "공정한 경쟁의 장",
+  "meaning_en": "A situation where everyone has an equal chance.",
+  "examples": [
+   {
+    "en": "New rules create <b>a level playing field</b>.",
+    "ko": "새 규정이 공정한 경쟁 환경을 만든다."
+   }
+  ],
+  "note": "level은 평평한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "a token gesture",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "형식적인 행동",
+  "meaning_en": "A small act done only for show.",
+  "examples": [
+   {
+    "en": "The apology was just <b>a token gesture</b>.",
+    "ko": "그 사과는 형식적인 제스처에 불과했다."
+   }
+  ],
+  "note": "token은 상징적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "a sweeping generalization",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "지나친 일반화",
+  "meaning_en": "A broad statement that ignores exceptions.",
+  "examples": [
+   {
+    "en": "Saying all teens are lazy is <b>a sweeping generalization</b>.",
+    "ko": "모든 10대가 게으르다는 건 지나친 일반화다."
+   }
+  ],
+  "note": "sweeping은 전면적인이에요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "ardent supporter",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "열렬한 지지자",
+  "meaning_en": "A very passionate backer.",
+  "examples": [
+   {
+    "en": "He's an <b>ardent supporter</b> of local farmers.",
+    "ko": "그는 지역 농민의 열렬한 지지자다."
+   }
+  ],
+  "note": "ardent는 열렬한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "astute observer",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "예리한 관찰자",
+  "meaning_en": "Someone who notices things others miss.",
+  "examples": [
+   {
+    "en": "An <b>astute observer</b> would spot the flaw.",
+    "ko": "예리한 사람이라면 결함을 알아챘을 것이다."
+   }
+  ],
+  "note": "astute는 기민한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "avid reader",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "열렬한 독서가",
+  "meaning_en": "Someone who reads a lot with enthusiasm.",
+  "examples": [
+   {
+    "en": "My grandfather is an <b>avid reader</b>.",
+    "ko": "할아버지는 책을 정말 많이 읽으신다."
+   }
+  ],
+  "note": "avid fan도 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blatant disregard",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "노골적인 무시",
+  "meaning_en": "Open and obvious lack of respect.",
+  "examples": [
+   {
+    "en": "The company showed <b>blatant disregard</b> for safety.",
+    "ko": "그 회사는 안전을 노골적으로 무시했다."
+   }
+  ],
+  "note": "blatant는 뻔뻔한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cautious optimism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "조심스러운 낙관",
+  "meaning_en": "Hope mixed with careful doubt.",
+  "examples": [
+   {
+    "en": "Experts expressed <b>cautious optimism</b> about the economy.",
+    "ko": "전문가들은 경제에 조심스러운 낙관을 내비쳤다."
+   }
+  ],
+  "note": "cautiously optimistic으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "covert operation",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "비밀 작전",
+  "meaning_en": "A secret mission.",
+  "examples": [
+   {
+    "en": "The <b>covert operation</b> lasted two years.",
+    "ko": "그 비밀 작전은 2년간 이어졌다."
+   }
+  ],
+  "note": "covert는 은밀한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crippling debt",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "감당할 수 없는 빚",
+  "meaning_en": "Debt so heavy it ruins your life.",
+  "examples": [
+   {
+    "en": "Many graduates face <b>crippling debt</b>.",
+    "ko": "많은 졸업생이 감당 못 할 빚에 시달린다."
+   }
+  ],
+  "note": "crippling은 치명적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cursory glance",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "대충 훑어봄",
+  "meaning_en": "A very quick, shallow look.",
+  "examples": [
+   {
+    "en": "He gave the contract a <b>cursory glance</b>.",
+    "ko": "그는 계약서를 대충 훑어봤다."
+   }
+  ],
+  "note": "cursory는 피상적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "daunting task",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "벅찬 일",
+  "meaning_en": "A job that seems very hard.",
+  "examples": [
+   {
+    "en": "Moving abroad alone is a <b>daunting task</b>.",
+    "ko": "혼자 해외로 이사하는 건 벅찬 일이다."
+   }
+  ],
+  "note": "daunt는 겁먹게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "deep-seated fear",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "뿌리 깊은 두려움",
+  "meaning_en": "A fear held for a long time.",
+  "examples": [
+   {
+    "en": "She has a <b>deep-seated fear</b> of failure.",
+    "ko": "그녀는 실패에 대한 뿌리 깊은 두려움이 있다."
+   }
+  ],
+  "note": "deep-rooted와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "discerning customer",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "안목 있는 고객",
+  "meaning_en": "A buyer with good judgment.",
+  "examples": [
+   {
+    "en": "The shop caters to <b>discerning customers</b>.",
+    "ko": "그 가게는 안목 있는 고객을 상대한다."
+   }
+  ],
+  "note": "discern은 분별하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dwindling numbers",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "줄어드는 수",
+  "meaning_en": "Amounts that are slowly getting smaller.",
+  "examples": [
+   {
+    "en": "The village has <b>dwindling numbers</b> of young people.",
+    "ko": "그 마을은 젊은이 수가 줄고 있다."
+   }
+  ],
+  "note": "dwindle은 점점 줄다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "eclectic mix",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "다양한 조합",
+  "meaning_en": "A varied blend from many sources.",
+  "examples": [
+   {
+    "en": "The café plays an <b>eclectic mix</b> of music.",
+    "ko": "그 카페는 다양한 장르의 음악을 튼다."
+   }
+  ],
+  "note": "eclectic은 절충적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "embryonic stage",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "초기 단계",
+  "meaning_en": "A very early stage of development.",
+  "examples": [
+   {
+    "en": "The project is still at an <b>embryonic stage</b>.",
+    "ko": "그 프로젝트는 아직 걸음마 단계다."
+   }
+  ],
+  "note": "embryo는 배아예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fledgling business",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "신생 사업",
+  "meaning_en": "A new business that is just starting.",
+  "examples": [
+   {
+    "en": "She runs a <b>fledgling business</b> from home.",
+    "ko": "그녀는 집에서 막 시작한 사업을 운영한다."
+   }
+  ],
+  "note": "fledgling은 갓 날기 시작한 새예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fervent hope",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "간절한 바람",
+  "meaning_en": "A very strong hope.",
+  "examples": [
+   {
+    "en": "It is our <b>fervent hope</b> that peace will last.",
+    "ko": "평화가 지속되기를 간절히 바란다."
+   }
+  ],
+  "note": "fervent는 열렬한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "flagrant violation",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "명백한 위반",
+  "meaning_en": "An obvious breaking of a rule.",
+  "examples": [
+   {
+    "en": "This is a <b>flagrant violation</b> of the agreement.",
+    "ko": "이건 합의의 명백한 위반이다."
+   }
+  ],
+  "note": "flagrant는 극악한, 노골적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fleeting moment",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "찰나",
+  "meaning_en": "A moment that passes very fast.",
+  "examples": [
+   {
+    "en": "For a <b>fleeting moment</b>, I thought I saw her.",
+    "ko": "찰나 그녀를 본 것 같았다."
+   }
+  ],
+  "note": "fleeting은 순식간의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "futile attempt",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "헛된 시도",
+  "meaning_en": "An effort that cannot succeed.",
+  "examples": [
+   {
+    "en": "He made a <b>futile attempt</b> to catch the bus.",
+    "ko": "그는 버스를 잡으려 했지만 헛수고였다."
+   }
+  ],
+  "note": "futile은 소용없는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "glowing review",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "극찬하는 평",
+  "meaning_en": "A very positive review.",
+  "examples": [
+   {
+    "en": "The film got <b>glowing reviews</b>.",
+    "ko": "그 영화는 극찬을 받았다."
+   }
+  ],
+  "note": "rave review도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grave concern",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "심각한 우려",
+  "meaning_en": "Very serious worry.",
+  "examples": [
+   {
+    "en": "The report raises <b>grave concern</b> about safety.",
+    "ko": "보고서는 안전에 대한 심각한 우려를 제기한다."
+   }
+  ],
+  "note": "grave는 중대한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gruelling schedule",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "살인적인 일정",
+  "meaning_en": "A very tiring timetable.",
+  "examples": [
+   {
+    "en": "The band kept up a <b>gruelling schedule</b> on tour.",
+    "ko": "밴드는 투어 중 살인적인 일정을 소화했다."
+   }
+  ],
+  "note": "미국은 grueling으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "haphazard approach",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "무계획적 접근",
+  "meaning_en": "A way of doing things with no order.",
+  "examples": [
+   {
+    "en": "His <b>haphazard approach</b> caused many errors.",
+    "ko": "그의 주먹구구식 방식이 많은 실수를 낳았다."
+   }
+  ],
+  "note": "haphazard는 되는대로의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hefty fine",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "무거운 벌금",
+  "meaning_en": "A large penalty payment.",
+  "examples": [
+   {
+    "en": "The company paid a <b>hefty fine</b>.",
+    "ko": "회사는 거액의 벌금을 냈다."
+   }
+  ],
+  "note": "hefty는 크고 무거운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "illustrious career",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "빛나는 경력",
+  "meaning_en": "A famous and admired working life.",
+  "examples": [
+   {
+    "en": "He retired after an <b>illustrious career</b>.",
+    "ko": "그는 빛나는 경력을 뒤로하고 은퇴했다."
+   }
+  ],
+  "note": "illustrious는 저명한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incessant noise",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "끊임없는 소음",
+  "meaning_en": "Noise that never stops.",
+  "examples": [
+   {
+    "en": "The <b>incessant noise</b> kept me awake.",
+    "ko": "끝없는 소음 때문에 잠을 못 잤다."
+   }
+  ],
+  "note": "incessant는 끊임없는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intrinsic value",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "본질적 가치",
+  "meaning_en": "Worth that comes from the thing itself.",
+  "examples": [
+   {
+    "en": "Art has <b>intrinsic value</b> beyond money.",
+    "ko": "예술에는 돈을 넘어선 본질적 가치가 있다."
+   }
+  ],
+  "note": "extrinsic은 외적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lavish lifestyle",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "호화로운 생활",
+  "meaning_en": "A way of living with expensive things.",
+  "examples": [
+   {
+    "en": "He couldn't afford his <b>lavish lifestyle</b>.",
+    "ko": "그는 호화로운 생활을 감당할 수 없었다."
+   }
+  ],
+  "note": "lavish는 사치스러운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lucrative contract",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "수익성 좋은 계약",
+  "meaning_en": "A deal that earns a lot of money.",
+  "examples": [
+   {
+    "en": "The player signed a <b>lucrative contract</b>.",
+    "ko": "그 선수는 거액의 계약을 맺었다."
+   }
+  ],
+  "note": "lucrative는 수지맞는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nascent industry",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "신생 산업",
+  "meaning_en": "An industry that has just begun.",
+  "examples": [
+   {
+    "en": "Space tourism is a <b>nascent industry</b>.",
+    "ko": "우주 관광은 이제 막 생긴 산업이다."
+   }
+  ],
+  "note": "nascent는 발생기의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nominal fee",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "소액의 수수료",
+  "meaning_en": "A very small charge.",
+  "examples": [
+   {
+    "en": "Members pay a <b>nominal fee</b> each year.",
+    "ko": "회원은 매년 소액의 회비를 낸다."
+   }
+  ],
+  "note": "nominal은 명목상의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ominous sign",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "불길한 징조",
+  "meaning_en": "A sign that something bad will happen.",
+  "examples": [
+   {
+    "en": "Dark clouds were an <b>ominous sign</b>.",
+    "ko": "먹구름은 불길한 징조였다."
+   }
+  ],
+  "note": "ominous는 불길한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overt hostility",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "노골적인 적대감",
+  "meaning_en": "Open and obvious unfriendliness.",
+  "examples": [
+   {
+    "en": "There was <b>overt hostility</b> between the teams.",
+    "ko": "두 팀 사이에 노골적인 적대감이 있었다."
+   }
+  ],
+  "note": "overt는 공공연한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "palpable tension",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "손에 잡힐 듯한 긴장감",
+  "meaning_en": "Tension so strong you can feel it.",
+  "examples": [
+   {
+    "en": "The <b>tension</b> in the room was <b>palpable</b>.",
+    "ko": "방 안의 긴장감이 손에 잡힐 듯했다."
+   }
+  ],
+  "note": "palpable은 뚜렷한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "paltry sum",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "쥐꼬리만 한 돈",
+  "meaning_en": "A very small amount of money.",
+  "examples": [
+   {
+    "en": "They offered a <b>paltry sum</b> for the land.",
+    "ko": "그들은 그 땅에 쥐꼬리만 한 돈을 제시했다."
+   }
+  ],
+  "note": "paltry는 하찮은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "perennial problem",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "고질적인 문제",
+  "meaning_en": "A problem that keeps coming back.",
+  "examples": [
+   {
+    "en": "Parking is a <b>perennial problem</b> here.",
+    "ko": "여기서 주차는 고질적인 문제다."
+   }
+  ],
+  "note": "perennial은 다년생의, 영원한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pervasive influence",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "만연한 영향",
+  "meaning_en": "An influence found everywhere.",
+  "examples": [
+   {
+    "en": "Social media has a <b>pervasive influence</b> on teens.",
+    "ko": "SNS는 10대에게 광범위한 영향을 미친다."
+   }
+  ],
+  "note": "pervasive는 널리 퍼진이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "pivotal role",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "중추적 역할",
+  "meaning_en": "A very important part in what happens.",
+  "examples": [
+   {
+    "en": "She played a <b>pivotal role</b> in the deal.",
+    "ko": "그녀는 그 거래에서 중추적 역할을 했다."
+   }
+  ],
+  "note": "pivot은 축이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "poignant moment",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "가슴 뭉클한 순간",
+  "meaning_en": "A moment that makes you feel sad and moved.",
+  "examples": [
+   {
+    "en": "Their reunion was a <b>poignant moment</b>.",
+    "ko": "그들의 재회는 가슴 뭉클한 순간이었다."
+   }
+  ],
+  "note": "poignant는 가슴 아픈이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "prolific writer",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "다작 작가",
+  "meaning_en": "An author who writes a great deal.",
+  "examples": [
+   {
+    "en": "She is a <b>prolific writer</b> with forty novels.",
+    "ko": "그녀는 소설 40편을 쓴 다작 작가다."
+   }
+  ],
+  "note": "prolific은 다산의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rigorous testing",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "엄격한 테스트",
+  "meaning_en": "Very careful and strict checks.",
+  "examples": [
+   {
+    "en": "The drug went through <b>rigorous testing</b>.",
+    "ko": "그 약은 엄격한 시험을 거쳤다."
+   }
+  ],
+  "note": "rigorous는 철저한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "robust economy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "탄탄한 경제",
+  "meaning_en": "A strong, healthy economy.",
+  "examples": [
+   {
+    "en": "A <b>robust economy</b> creates more jobs.",
+    "ko": "탄탄한 경제는 일자리를 더 만든다."
+   }
+  ],
+  "note": "robust는 튼튼한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scathing criticism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "신랄한 비판",
+  "meaning_en": "Very harsh criticism.",
+  "examples": [
+   {
+    "en": "The plan drew <b>scathing criticism</b>.",
+    "ko": "그 계획은 신랄한 비판을 받았다."
+   }
+  ],
+  "note": "scathing은 통렬한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "shrewd businessman",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "빈틈없는 사업가",
+  "meaning_en": "A clever, practical person in business.",
+  "examples": [
+   {
+    "en": "Her father was a <b>shrewd businessman</b>.",
+    "ko": "그녀의 아버지는 수완 좋은 사업가였다."
+   }
+  ],
+  "note": "shrewd는 약삭빠른이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sluggish growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "부진한 성장",
+  "meaning_en": "Slow economic growth.",
+  "examples": [
+   {
+    "en": "<b>Sluggish growth</b> worries investors.",
+    "ko": "부진한 성장이 투자자들을 걱정시킨다."
+   }
+  ],
+  "note": "sluggish는 굼뜬이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "staunch ally",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "확고한 동맹",
+  "meaning_en": "A very loyal partner.",
+  "examples": [
+   {
+    "en": "The two nations are <b>staunch allies</b>.",
+    "ko": "두 나라는 굳건한 동맹이다."
+   }
+  ],
+  "note": "staunch는 충실한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tacit agreement",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "암묵적 합의",
+  "meaning_en": "An agreement understood without words.",
+  "examples": [
+   {
+    "en": "There was a <b>tacit agreement</b> not to discuss it.",
+    "ko": "그 얘기는 하지 않기로 암묵적으로 합의돼 있었다."
+   }
+  ],
+  "note": "tacit은 무언의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tangible results",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "가시적인 성과",
+  "meaning_en": "Results you can clearly see or measure.",
+  "examples": [
+   {
+    "en": "We need <b>tangible results</b> by June.",
+    "ko": "6월까지 가시적인 성과가 필요하다."
+   }
+  ],
+  "note": "tangible은 만질 수 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tenuous link",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "빈약한 연관성",
+  "meaning_en": "A very weak connection.",
+  "examples": [
+   {
+    "en": "There's only a <b>tenuous link</b> between the cases.",
+    "ko": "두 사건 사이에는 빈약한 연관성밖에 없다."
+   }
+  ],
+  "note": "tenuous는 미약한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "thriving community",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "번창하는 공동체",
+  "meaning_en": "A group of people doing very well together.",
+  "examples": [
+   {
+    "en": "The town has a <b>thriving</b> arts <b>community</b>.",
+    "ko": "그 마을에는 활기찬 예술가 공동체가 있다."
+   }
+  ],
+  "note": "thrive는 번성하다예요."
+ }
+]

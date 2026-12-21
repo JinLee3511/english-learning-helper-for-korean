@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "heated floor",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "난방되는 바닥",
+  "meaning_en": "A floor warmed from below.",
+  "examples": [
+   {
+    "en": "Korean homes usually have a <b>heated floor</b>.",
+    "ko": "한국 집은 보통 바닥 난방이 된다."
+   }
+  ],
+  "note": "ondol을 영어로 설명할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cozy blanket",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "포근한 담요",
+  "meaning_en": "A soft, warm blanket.",
+  "examples": [
+   {
+    "en": "I curled up under a <b>cozy blanket</b>.",
+    "ko": "포근한 담요를 덮고 웅크렸다."
+   }
+  ],
+  "note": "cozy는 아늑한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "comfy sofa",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "편한 소파",
+  "meaning_en": "A comfortable couch.",
+  "examples": [
+   {
+    "en": "This <b>comfy sofa</b> is perfect for naps.",
+    "ko": "이 편한 소파는 낮잠 자기 딱이다."
+   }
+  ],
+  "note": "comfy는 comfortable의 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "king-size bed",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "킹사이즈 침대",
+  "meaning_en": "A very large bed.",
+  "examples": [
+   {
+    "en": "The hotel room had a <b>king-size bed</b>.",
+    "ko": "호텔 방에 킹사이즈 침대가 있었다."
+   }
+  ],
+  "note": "queen-size는 퀸사이즈예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clothes dryer",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "건조기",
+  "meaning_en": "A machine that dries laundry.",
+  "examples": [
+   {
+    "en": "Our <b>clothes dryer</b> shrank my sweater.",
+    "ko": "건조기 때문에 스웨터가 줄었다."
+   }
+  ],
+  "note": "dryer만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shared house",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "셰어하우스",
+  "meaning_en": "A house where several people rent rooms.",
+  "examples": [
+   {
+    "en": "I live in a <b>shared house</b> with four others.",
+    "ko": "나는 네 명과 셰어하우스에 산다."
+   }
+  ],
+  "note": "house share라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quiet hours",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "정숙 시간",
+  "meaning_en": "Times when noise isn't allowed.",
+  "examples": [
+   {
+    "en": "<b>Quiet hours</b> start at 10 p.m. in our dorm.",
+    "ko": "기숙사 정숙 시간은 밤 10시부터다."
+   }
+  ],
+  "note": "기숙사·아파트 규칙에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clogged drain",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "막힌 배수구",
+  "meaning_en": "A drain that water can't pass through.",
+  "examples": [
+   {
+    "en": "We called a plumber about the <b>clogged drain</b>.",
+    "ko": "막힌 배수구 때문에 배관공을 불렀다."
+   }
+  ],
+  "note": "clog는 막히다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "peeling paint",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "벗겨지는 페인트",
+  "meaning_en": "Paint coming off a wall in pieces.",
+  "examples": [
+   {
+    "en": "The old house had <b>peeling paint</b> everywhere.",
+    "ko": "그 오래된 집은 곳곳에 페인트가 벗겨져 있었다."
+   }
+  ],
+  "note": "peel은 껍질을 벗기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cracked wall",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "금이 간 벽",
+  "meaning_en": "A wall with a crack in it.",
+  "examples": [
+   {
+    "en": "The earthquake left a <b>cracked wall</b>.",
+    "ko": "지진으로 벽에 금이 갔다."
+   }
+  ],
+  "note": "crack은 금, 균열이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "home repair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "집수리",
+  "meaning_en": "Fixing things in a house.",
+  "examples": [
+   {
+    "en": "He's good at <b>home repair</b>.",
+    "ko": "그는 집수리를 잘한다."
+   }
+  ],
+  "note": "home improvement는 집 개선이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "DIY project",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "DIY 작업",
+  "meaning_en": "Something you build or fix yourself.",
+  "examples": [
+   {
+    "en": "Painting the fence was a fun <b>DIY project</b>.",
+    "ko": "울타리 칠하기는 재미있는 DIY 작업이었다."
+   }
+  ],
+  "note": "DIY는 do it yourself의 줄임말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "interior design",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "인테리어 디자인",
+  "meaning_en": "The art of decorating the inside of a building.",
+  "examples": [
+   {
+    "en": "She studied <b>interior design</b> in college.",
+    "ko": "그녀는 대학에서 인테리어 디자인을 전공했다."
+   }
+  ],
+  "note": "영어로 interior만 쓰면 '내부'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "house plant",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "실내 화초",
+  "meaning_en": "A plant kept indoors.",
+  "examples": [
+   {
+    "en": "<b>House plants</b> make a room feel fresh.",
+    "ko": "실내 화초는 방을 산뜻하게 만든다."
+   }
+  ],
+  "note": "houseplant로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "room temperature",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "상온",
+  "meaning_en": "The normal temperature inside a room.",
+  "examples": [
+   {
+    "en": "Serve the cheese at <b>room temperature</b>.",
+    "ko": "치즈는 상온에서 내세요."
+   }
+  ],
+  "note": "요리법에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deep regret",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "깊은 후회",
+  "meaning_en": "Very strong sorrow about something you did.",
+  "examples": [
+   {
+    "en": "He spoke with <b>deep regret</b> about the accident.",
+    "ko": "그는 사고에 대해 깊은 후회를 담아 말했다."
+   }
+  ],
+  "note": "regret은 후회예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slight regret",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "약간의 후회",
+  "meaning_en": "A small feeling of being sorry.",
+  "examples": [
+   {
+    "en": "I felt a <b>slight regret</b> after buying it.",
+    "ko": "그걸 사고 나서 살짝 후회했다."
+   }
+  ],
+  "note": "slight는 약간의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "no regrets",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "후회 없음",
+  "meaning_en": "Feeling no sorrow about a choice.",
+  "examples": [
+   {
+    "en": "I quit my job and have <b>no regrets</b>.",
+    "ko": "회사를 그만뒀지만 후회는 없다."
+   }
+  ],
+  "note": "No regrets!는 '후회 없어!'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sudden urge",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "갑작스러운 충동",
+  "meaning_en": "A quick, strong wish to do something.",
+  "examples": [
+   {
+    "en": "I had a <b>sudden urge</b> to eat ice cream.",
+    "ko": "갑자기 아이스크림이 먹고 싶어졌다."
+   }
+  ],
+  "note": "urge는 충동이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong urge",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "강한 충동",
+  "meaning_en": "A powerful desire.",
+  "examples": [
+   {
+    "en": "I felt a <b>strong urge</b> to call her.",
+    "ko": "그녀에게 전화하고 싶은 충동이 강하게 들었다."
+   }
+  ],
+  "note": "resist the urge는 충동을 참다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "growing anger",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "커지는 분노",
+  "meaning_en": "Anger that is getting stronger.",
+  "examples": [
+   {
+    "en": "There is <b>growing anger</b> over the price rise.",
+    "ko": "가격 인상에 분노가 커지고 있다."
+   }
+  ],
+  "note": "growing은 커지는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mild annoyance",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "살짝 짜증",
+  "meaning_en": "A small feeling of irritation.",
+  "examples": [
+   {
+    "en": "She looked at him with <b>mild annoyance</b>.",
+    "ko": "그녀는 살짝 짜증 난 얼굴로 그를 봤다."
+   }
+  ],
+  "note": "annoyance는 짜증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "constant worry",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "끊임없는 걱정",
+  "meaning_en": "Worry that never stops.",
+  "examples": [
+   {
+    "en": "Money is a <b>constant worry</b> for them.",
+    "ko": "그들에게 돈은 끝없는 걱정거리다."
+   }
+  ],
+  "note": "constant는 지속적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deep sorrow",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "깊은 슬픔",
+  "meaning_en": "Very great sadness.",
+  "examples": [
+   {
+    "en": "The town felt <b>deep sorrow</b> after the loss.",
+    "ko": "그 상실 후 마을은 깊은 슬픔에 잠겼다."
+   }
+  ],
+  "note": "sorrow는 슬픔이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pure joy",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "순수한 기쁨",
+  "meaning_en": "Complete happiness.",
+  "examples": [
+   {
+    "en": "The kids screamed with <b>pure joy</b>.",
+    "ko": "아이들은 순수한 기쁨에 소리를 질렀다."
+   }
+  ],
+  "note": "pure는 순수한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "great relief",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "큰 안도",
+  "meaning_en": "A strong feeling of comfort after worry.",
+  "examples": [
+   {
+    "en": "It was a <b>great relief</b> to hear she was safe.",
+    "ko": "그녀가 무사하다는 소식에 크게 안도했다."
+   }
+  ],
+  "note": "What a relief!는 다행이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "huge relief",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "엄청난 안도",
+  "meaning_en": "A very big sense of relief.",
+  "examples": [
+   {
+    "en": "Passing the test was a <b>huge relief</b>.",
+    "ko": "시험에 합격해서 정말 안심됐다."
+   }
+  ],
+  "note": "huge는 엄청난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sense of loss",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "상실감",
+  "meaning_en": "A feeling that something important is gone.",
+  "examples": [
+   {
+    "en": "After moving, I felt a <b>sense of loss</b>.",
+    "ko": "이사 후 상실감을 느꼈다."
+   }
+  ],
+  "note": "loss는 잃음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sense of purpose",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "목적의식",
+  "meaning_en": "A feeling that your life has meaning.",
+  "examples": [
+   {
+    "en": "Volunteering gave him a <b>sense of purpose</b>.",
+    "ko": "봉사 활동이 그에게 목적의식을 줬다."
+   }
+  ],
+  "note": "purpose는 목적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "emotional support",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "정서적 지지",
+  "meaning_en": "Comfort and care from others.",
+  "examples": [
+   {
+    "en": "Friends gave me <b>emotional support</b>.",
+    "ko": "친구들이 정서적으로 힘이 돼 줬다."
+   }
+  ],
+  "note": "emotional support animal도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "moral support",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "정신적 응원",
+  "meaning_en": "Encouragement without practical help.",
+  "examples": [
+   {
+    "en": "I came along for <b>moral support</b>.",
+    "ko": "응원하려고 따라왔어."
+   }
+  ],
+  "note": "실질적 도움 말고 마음의 응원이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stress relief",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "스트레스 해소",
+  "meaning_en": "Ways to reduce stress.",
+  "examples": [
+   {
+    "en": "Running is my <b>stress relief</b>.",
+    "ko": "달리기가 내 스트레스 해소법이다."
+   }
+  ],
+  "note": "relieve stress는 동사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "can-do attitude",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "하면 된다는 태도",
+  "meaning_en": "A confident, positive way of facing tasks.",
+  "examples": [
+   {
+    "en": "We want people with a <b>can-do attitude</b>.",
+    "ko": "우리는 해낼 수 있다는 자세를 가진 사람을 원한다."
+   }
+  ],
+  "note": "채용 공고에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mutual respect",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "상호 존중",
+  "meaning_en": "Respect that two people share.",
+  "examples": [
+   {
+    "en": "A good team runs on <b>mutual respect</b>.",
+    "ko": "좋은 팀은 상호 존중으로 굴러간다."
+   }
+  ],
+  "note": "mutual은 상호의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mutual trust",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "상호 신뢰",
+  "meaning_en": "Trust shared by two sides.",
+  "examples": [
+   {
+    "en": "Marriage needs <b>mutual trust</b>.",
+    "ko": "결혼에는 상호 신뢰가 필요하다."
+   }
+  ],
+  "note": "trust each other와 같은 의미예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blind trust",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "맹목적인 신뢰",
+  "meaning_en": "Trust without question.",
+  "examples": [
+   {
+    "en": "Don't put <b>blind trust</b> in online reviews.",
+    "ko": "온라인 후기를 맹목적으로 믿지 마라."
+   }
+  ],
+  "note": "blind는 맹목적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "broken trust",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "깨진 신뢰",
+  "meaning_en": "Trust that has been damaged.",
+  "examples": [
+   {
+    "en": "<b>Broken trust</b> is hard to repair.",
+    "ko": "깨진 신뢰는 회복하기 어렵다."
+   }
+  ],
+  "note": "break someone's trust로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "married couple",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "부부",
+  "meaning_en": "Two people married to each other.",
+  "examples": [
+   {
+    "en": "A <b>married couple</b> moved in next door.",
+    "ko": "옆집에 부부가 이사 왔다."
+   }
+  ],
+  "note": "couple만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "newlywed couple",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "신혼부부",
+  "meaning_en": "A couple who just got married.",
+  "examples": [
+   {
+    "en": "The <b>newlywed couple</b> went to Hawaii.",
+    "ko": "신혼부부는 하와이로 갔다."
+   }
+  ],
+  "note": "newlyweds만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "elderly couple",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "노부부",
+  "meaning_en": "An old married couple.",
+  "examples": [
+   {
+    "en": "An <b>elderly couple</b> runs the bakery.",
+    "ko": "노부부가 그 빵집을 운영한다."
+   }
+  ],
+  "note": "elderly는 연세 드신이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eldest son",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "장남",
+  "meaning_en": "The oldest son in a family.",
+  "examples": [
+   {
+    "en": "As the <b>eldest son</b>, he felt responsible.",
+    "ko": "장남으로서 그는 책임감을 느꼈다."
+   }
+  ],
+  "note": "eldest는 맏이의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "youngest daughter",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "막내딸",
+  "meaning_en": "The youngest girl in a family.",
+  "examples": [
+   {
+    "en": "Their <b>youngest daughter</b> just started school.",
+    "ko": "그들의 막내딸이 막 학교에 들어갔다."
+   }
+  ],
+  "note": "youngest는 막내의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "father-in-law",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "시아버지, 장인",
+  "meaning_en": "The father of your husband or wife.",
+  "examples": [
+   {
+    "en": "My <b>father-in-law</b> loves fishing.",
+    "ko": "우리 시아버지는 낚시를 좋아하신다."
+   }
+  ],
+  "note": "mother-in-law는 시어머니, 장모예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "distant relative",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "먼 친척",
+  "meaning_en": "A family member not closely related.",
+  "examples": [
+   {
+    "en": "He's a <b>distant relative</b> on my mom's side.",
+    "ko": "그는 엄마 쪽 먼 친척이다."
+   }
+  ],
+  "note": "distant는 먼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "close relative",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "가까운 친척",
+  "meaning_en": "A family member closely related.",
+  "examples": [
+   {
+    "en": "Only <b>close relatives</b> came to the funeral.",
+    "ko": "가까운 친척만 장례식에 왔다."
+   }
+  ],
+  "note": "close family도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "working mom",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "워킹맘",
+  "meaning_en": "A mother who has a job.",
+  "examples": [
+   {
+    "en": "Being a <b>working mom</b> is a juggling act.",
+    "ko": "워킹맘으로 사는 건 곡예와 같다."
+   }
+  ],
+  "note": "working mother라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "online friend",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "온라인 친구",
+  "meaning_en": "A friend you know mainly from the internet.",
+  "examples": [
+   {
+    "en": "I finally met my <b>online friend</b> in person.",
+    "ko": "드디어 온라인 친구를 직접 만났다."
+   }
+  ],
+  "note": "internet friend도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "circle of friends",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "친구 무리",
+  "meaning_en": "The group of people you are friends with.",
+  "examples": [
+   {
+    "en": "She has a small <b>circle of friends</b>.",
+    "ko": "그녀는 친구가 많지 않다."
+   }
+  ],
+  "note": "social circle도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sense of achievement",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "성취감",
+  "meaning_en": "A good feeling from doing something hard.",
+  "examples": [
+   {
+    "en": "Finishing the marathon gave me a <b>sense of achievement</b>.",
+    "ko": "마라톤 완주로 성취감을 느꼈다."
+   }
+  ],
+  "note": "achievement는 성취예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unrequited love",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "짝사랑",
+  "meaning_en": "Love that isn't returned.",
+  "examples": [
+   {
+    "en": "The song is about <b>unrequited love</b>.",
+    "ko": "그 노래는 짝사랑에 관한 것이다."
+   }
+  ],
+  "note": "one-sided love와 같아요."
+ }
+]

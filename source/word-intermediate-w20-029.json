@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "extra cash",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "여윳돈",
+  "meaning_en": "Money beyond what you need.",
+  "examples": [
+   {
+    "en": "I tutor on weekends for <b>extra cash</b>.",
+    "ko": "여윳돈을 벌려고 주말에 과외를 한다."
+   }
+  ],
+  "note": "extra money와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spare change",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "잔돈",
+  "meaning_en": "A few coins you don't need.",
+  "examples": [
+   {
+    "en": "Do you have any <b>spare change</b>?",
+    "ko": "잔돈 좀 있어?"
+   }
+  ],
+  "note": "거리에서 돈을 청할 때도 들려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loose change",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "동전",
+  "meaning_en": "Coins in your pocket or bag.",
+  "examples": [
+   {
+    "en": "I found some <b>loose change</b> in the sofa.",
+    "ko": "소파에서 동전 몇 개를 찾았다."
+   }
+  ],
+  "note": "loose는 흩어진이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bank loan",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "은행 대출",
+  "meaning_en": "Money borrowed from a bank.",
+  "examples": [
+   {
+    "en": "They took out a <b>bank loan</b> to open the café.",
+    "ko": "그들은 카페를 열려고 은행 대출을 받았다."
+   }
+  ],
+  "note": "take out a loan으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "car loan",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "자동차 대출",
+  "meaning_en": "A loan used to buy a car.",
+  "examples": [
+   {
+    "en": "I'm still paying off my <b>car loan</b>.",
+    "ko": "아직 자동차 대출을 갚고 있다."
+   }
+  ],
+  "note": "auto loan이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "home loan",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "주택 담보 대출",
+  "meaning_en": "A loan used to buy a house.",
+  "examples": [
+   {
+    "en": "Interest rates on <b>home loans</b> went up.",
+    "ko": "주택 대출 금리가 올랐다."
+   }
+  ],
+  "note": "mortgage와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hidden cost",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "숨은 비용",
+  "meaning_en": "A cost that isn't obvious at first.",
+  "examples": [
+   {
+    "en": "Owning a pet has many <b>hidden costs</b>.",
+    "ko": "반려동물을 키우면 숨은 비용이 많다."
+   }
+  ],
+  "note": "hidden fees와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "booking fee",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "예약 수수료",
+  "meaning_en": "An extra charge for making a reservation.",
+  "examples": [
+   {
+    "en": "The tickets have a small <b>booking fee</b>.",
+    "ko": "티켓에는 약간의 예매 수수료가 붙는다."
+   }
+  ],
+  "note": "reservation fee도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "service fee",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "서비스 수수료",
+  "meaning_en": "A charge for a service.",
+  "examples": [
+   {
+    "en": "The app adds a <b>service fee</b> to each order.",
+    "ko": "그 앱은 주문마다 서비스 수수료를 붙인다."
+   }
+  ],
+  "note": "service charge도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "price increase",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격 인상",
+  "meaning_en": "A rise in price.",
+  "examples": [
+   {
+    "en": "Customers complained about the <b>price increase</b>.",
+    "ko": "고객들이 가격 인상에 불만을 표했다."
+   }
+  ],
+  "note": "price hike는 구어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "price drop",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격 하락",
+  "meaning_en": "A fall in price.",
+  "examples": [
+   {
+    "en": "There's been a big <b>price drop</b> on TVs.",
+    "ko": "TV 가격이 크게 내렸다."
+   }
+  ],
+  "note": "price cut도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rising prices",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "물가 상승",
+  "meaning_en": "Prices that keep going up.",
+  "examples": [
+   {
+    "en": "<b>Rising prices</b> make life harder.",
+    "ko": "물가 상승이 생활을 힘들게 한다."
+   }
+  ],
+  "note": "inflation과 비슷한 일상어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "discount code",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "할인 코드",
+  "meaning_en": "A code that lowers the price online.",
+  "examples": [
+   {
+    "en": "Enter the <b>discount code</b> at checkout.",
+    "ko": "결제할 때 할인 코드를 입력하세요."
+   }
+  ],
+  "note": "coupon code와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "promo code",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "프로모션 코드",
+  "meaning_en": "A code for a special deal.",
+  "examples": [
+   {
+    "en": "I used a <b>promo code</b> to get 20% off.",
+    "ko": "프로모션 코드로 20% 할인받았다."
+   }
+  ],
+  "note": "promo는 promotion의 줄임말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "special offer",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "특가 행사",
+  "meaning_en": "A deal for a limited time.",
+  "examples": [
+   {
+    "en": "There's a <b>special offer</b> on coffee today.",
+    "ko": "오늘 커피 특가 행사가 있다."
+   }
+  ],
+  "note": "on special offer로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "limited offer",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "한정 행사",
+  "meaning_en": "A deal available only for a short time.",
+  "examples": [
+   {
+    "en": "It's a <b>limited offer</b>, so hurry.",
+    "ko": "한정 행사니까 서둘러."
+   }
+  ],
+  "note": "limited-time offer라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "great value",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가성비 좋음",
+  "meaning_en": "Very good quality for the price.",
+  "examples": [
+   {
+    "en": "This hotel is <b>great value</b>.",
+    "ko": "이 호텔은 가성비가 좋다."
+   }
+  ],
+  "note": "good value도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "value for money",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가성비",
+  "meaning_en": "Getting good quality for what you pay.",
+  "examples": [
+   {
+    "en": "The lunch set is good <b>value for money</b>.",
+    "ko": "점심 세트는 가성비가 좋다."
+   }
+  ],
+  "note": "영국에서 특히 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "financial trouble",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "재정난",
+  "meaning_en": "Problems with money.",
+  "examples": [
+   {
+    "en": "The company is in <b>financial trouble</b>.",
+    "ko": "그 회사는 재정난에 빠져 있다."
+   }
+  ],
+  "note": "financial difficulties도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tight budget",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "빠듯한 예산",
+  "meaning_en": "A small amount of money to spend.",
+  "examples": [
+   {
+    "en": "We're traveling on a <b>tight budget</b>.",
+    "ko": "우리는 빠듯한 예산으로 여행 중이다."
+   }
+  ],
+  "note": "on a tight budget으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family budget",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "가계 예산",
+  "meaning_en": "The money a family plans to spend.",
+  "examples": [
+   {
+    "en": "Food takes up most of our <b>family budget</b>.",
+    "ko": "식비가 가계 예산의 대부분을 차지한다."
+   }
+  ],
+  "note": "household budget도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "monthly budget",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "월 예산",
+  "meaning_en": "The amount you plan to spend each month.",
+  "examples": [
+   {
+    "en": "I made a <b>monthly budget</b> to save money.",
+    "ko": "돈을 모으려고 월 예산을 세웠다."
+   }
+  ],
+  "note": "budget은 예산이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "living expenses",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "생활비",
+  "meaning_en": "Money needed for daily life.",
+  "examples": [
+   {
+    "en": "<b>Living expenses</b> in Seoul are high.",
+    "ko": "서울의 생활비는 비싸다."
+   }
+  ],
+  "note": "cost of living과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "daily expenses",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "일상 지출",
+  "meaning_en": "Money spent every day.",
+  "examples": [
+   {
+    "en": "I track my <b>daily expenses</b> in an app.",
+    "ko": "앱으로 일상 지출을 기록한다."
+   }
+  ],
+  "note": "expense는 비용이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel expenses",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "여행 경비, 출장비",
+  "meaning_en": "Money spent on traveling.",
+  "examples": [
+   {
+    "en": "The company covers <b>travel expenses</b>.",
+    "ko": "회사가 출장비를 부담한다."
+   }
+  ],
+  "note": "business travel에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "medical expenses",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "의료비",
+  "meaning_en": "Money spent on health care.",
+  "examples": [
+   {
+    "en": "Insurance helps with <b>medical expenses</b>.",
+    "ko": "보험이 의료비에 도움이 된다."
+   }
+  ],
+  "note": "medical bills와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "household chores",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "집안일",
+  "meaning_en": "Jobs done at home like cleaning.",
+  "examples": [
+   {
+    "en": "We share the <b>household chores</b>.",
+    "ko": "우리는 집안일을 나눠서 한다."
+   }
+  ],
+  "note": "chores만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "household income",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "가구 소득",
+  "meaning_en": "The total money a household earns.",
+  "examples": [
+   {
+    "en": "Average <b>household income</b> rose last year.",
+    "ko": "작년 평균 가구 소득이 올랐다."
+   }
+  ],
+  "note": "household는 가구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "average income",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "평균 소득",
+  "meaning_en": "The typical amount people earn.",
+  "examples": [
+   {
+    "en": "Rent takes half the <b>average income</b>.",
+    "ko": "월세가 평균 소득의 절반을 차지한다."
+   }
+  ],
+  "note": "average는 평균의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low income",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "저소득",
+  "meaning_en": "Earning little money.",
+  "examples": [
+   {
+    "en": "The program helps <b>low-income</b> families.",
+    "ko": "그 프로그램은 저소득 가정을 돕는다."
+   }
+  ],
+  "note": "명사 앞에서는 low-income으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "high income",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "고소득",
+  "meaning_en": "Earning a lot of money.",
+  "examples": [
+   {
+    "en": "<b>High-income</b> earners pay more tax.",
+    "ko": "고소득자는 세금을 더 낸다."
+   }
+  ],
+  "note": "명사 앞에서는 high-income으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extra income",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "부수입",
+  "meaning_en": "Money earned besides your main job.",
+  "examples": [
+   {
+    "en": "She sells crafts for <b>extra income</b>.",
+    "ko": "그녀는 부수입을 위해 공예품을 판다."
+   }
+  ],
+  "note": "side income과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stock price",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "주가",
+  "meaning_en": "The price of a company's shares.",
+  "examples": [
+   {
+    "en": "The <b>stock price</b> jumped after the news.",
+    "ko": "그 소식 이후 주가가 급등했다."
+   }
+  ],
+  "note": "share price라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "house price",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "집값",
+  "meaning_en": "The cost of buying a house.",
+  "examples": [
+   {
+    "en": "<b>House prices</b> keep rising.",
+    "ko": "집값이 계속 오르고 있다."
+   }
+  ],
+  "note": "housing prices도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rent increase",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "월세 인상",
+  "meaning_en": "A rise in the rent you pay.",
+  "examples": [
+   {
+    "en": "The landlord announced a <b>rent increase</b>.",
+    "ko": "집주인이 월세 인상을 통보했다."
+   }
+  ],
+  "note": "rent hike도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first home",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "첫 집",
+  "meaning_en": "The first house you buy.",
+  "examples": [
+   {
+    "en": "They saved for years to buy their <b>first home</b>.",
+    "ko": "그들은 첫 집을 사려고 수년간 저축했다."
+   }
+  ],
+  "note": "first-time buyer는 생애 첫 구매자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "car payment",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "자동차 할부금",
+  "meaning_en": "Money paid each month for a car.",
+  "examples": [
+   {
+    "en": "My <b>car payment</b> is due tomorrow.",
+    "ko": "자동차 할부금이 내일 빠져나간다."
+   }
+  ],
+  "note": "monthly payment의 한 종류예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "phone plan",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "휴대폰 요금제",
+  "meaning_en": "A monthly deal for phone service.",
+  "examples": [
+   {
+    "en": "I switched to a cheaper <b>phone plan</b>.",
+    "ko": "더 싼 휴대폰 요금제로 바꿨다."
+   }
+  ],
+  "note": "mobile plan이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unlimited data",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "무제한 데이터",
+  "meaning_en": "Mobile internet with no limit.",
+  "examples": [
+   {
+    "en": "My plan includes <b>unlimited data</b>.",
+    "ko": "내 요금제에는 무제한 데이터가 포함돼 있다."
+   }
+  ],
+  "note": "data plan은 데이터 요금제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "signal strength",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "신호 세기",
+  "meaning_en": "How strong your phone signal is.",
+  "examples": [
+   {
+    "en": "<b>Signal strength</b> is weak in the basement.",
+    "ko": "지하에서는 신호가 약하다."
+   }
+  ],
+  "note": "signal은 신호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dead zone",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "통신 불가 지역",
+  "meaning_en": "An area with no phone signal.",
+  "examples": [
+   {
+    "en": "The tunnel is a <b>dead zone</b>.",
+    "ko": "터널은 통화가 안 되는 구역이다."
+   }
+  ],
+  "note": "dead spot이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "battery saver",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "절전 모드",
+  "meaning_en": "A phone setting that uses less power.",
+  "examples": [
+   {
+    "en": "Turn on <b>battery saver</b> to last longer.",
+    "ko": "오래 쓰려면 절전 모드를 켜."
+   }
+  ],
+  "note": "low power mode라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mobile payment",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "모바일 결제",
+  "meaning_en": "Paying with your phone.",
+  "examples": [
+   {
+    "en": "Most shops accept <b>mobile payment</b> now.",
+    "ko": "이제 대부분 가게가 모바일 결제를 받는다."
+   }
+  ],
+  "note": "pay with your phone도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong password",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "강력한 비밀번호",
+  "meaning_en": "A password that is hard to guess.",
+  "examples": [
+   {
+    "en": "Use a <b>strong password</b> with numbers and symbols.",
+    "ko": "숫자와 기호를 넣은 강력한 비밀번호를 써라."
+   }
+  ],
+  "note": "weak password는 취약한 비밀번호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "news feed",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "뉴스 피드",
+  "meaning_en": "The list of updates on a social media app.",
+  "examples": [
+   {
+    "en": "My <b>news feed</b> is full of ads.",
+    "ko": "내 피드가 광고로 가득하다."
+   }
+  ],
+  "note": "feed만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "headline news",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "주요 뉴스",
+  "meaning_en": "The most important news stories.",
+  "examples": [
+   {
+    "en": "The storm made <b>headline news</b>.",
+    "ko": "그 폭풍은 주요 뉴스로 보도됐다."
+   }
+  ],
+  "note": "make headlines는 대서특필되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top story",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "톱뉴스",
+  "meaning_en": "The most important story in the news.",
+  "examples": [
+   {
+    "en": "The election is today's <b>top story</b>.",
+    "ko": "선거가 오늘의 톱뉴스다."
+   }
+  ],
+  "note": "lead story라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live broadcast",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "생방송",
+  "meaning_en": "A program shown as it happens.",
+  "examples": [
+   {
+    "en": "The concert was a <b>live broadcast</b>.",
+    "ko": "그 콘서트는 생방송이었다."
+   }
+  ],
+  "note": "broadcast live는 생중계하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "self-confidence",
+  "type": "단어 · 명사",
+  "context": "감정",
+  "meaning_ko": "자신감",
+  "meaning_en": "Belief in your own abilities.",
+  "examples": [
+   {
+    "en": "Public speaking built her <b>self-confidence</b>.",
+    "ko": "발표 경험이 그녀의 자신감을 키웠다."
+   }
+  ],
+  "note": "confidence만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "affordable price",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "적당한 가격",
+  "meaning_en": "A price people can pay.",
+  "examples": [
+   {
+    "en": "The shop sells clothes at an <b>affordable price</b>.",
+    "ko": "그 가게는 적당한 가격에 옷을 판다."
+   }
+  ],
+  "note": "affordable은 감당할 수 있는이에요."
+ }
+]

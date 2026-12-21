@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "ulterior motive",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "속셈",
+  "meaning_en": "A hidden reason for doing something.",
+  "examples": [
+   {
+    "en": "I suspect he has an <b>ulterior motive</b>.",
+    "ko": "그에게 다른 속셈이 있는 것 같다."
+   }
+  ],
+  "note": "ulterior는 숨은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stark warning",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "엄중한 경고",
+  "meaning_en": "A clear and serious warning.",
+  "examples": [
+   {
+    "en": "Scientists issued a <b>stark warning</b> about rising seas.",
+    "ko": "과학자들은 해수면 상승에 엄중히 경고했다."
+   }
+  ],
+  "note": "stark는 냉엄한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dire warning",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "심각한 경고",
+  "meaning_en": "A warning about something terrible.",
+  "examples": [
+   {
+    "en": "The doctor gave a <b>dire warning</b> about smoking.",
+    "ko": "의사는 흡연에 대해 심각하게 경고했다."
+   }
+  ],
+  "note": "dire는 끔찍한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "candid admission",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "솔직한 시인",
+  "meaning_en": "An honest statement of a fault.",
+  "examples": [
+   {
+    "en": "His <b>candid admission</b> surprised everyone.",
+    "ko": "그의 솔직한 시인에 모두 놀랐다."
+   }
+  ],
+  "note": "admission은 인정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scant attention",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "거의 주목하지 않음",
+  "meaning_en": "Very little attention.",
+  "examples": [
+   {
+    "en": "The issue received <b>scant attention</b> in the press.",
+    "ko": "그 문제는 언론의 관심을 거의 받지 못했다."
+   }
+  ],
+  "note": "scant는 부족한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "undue influence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "부당한 영향력",
+  "meaning_en": "Unfair pressure on someone's decision.",
+  "examples": [
+   {
+    "en": "The judge rejected claims of <b>undue influence</b>.",
+    "ko": "판사는 부당한 영향력 행사 주장을 기각했다."
+   }
+  ],
+  "note": "undue는 과도한, 부당한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mounting evidence",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "늘어나는 증거",
+  "meaning_en": "More and more proof.",
+  "examples": [
+   {
+    "en": "There is <b>mounting evidence</b> that sugar is harmful.",
+    "ko": "설탕이 해롭다는 증거가 쌓이고 있다."
+   }
+  ],
+  "note": "mounting은 증가하는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "widespread criticism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "광범위한 비판",
+  "meaning_en": "Criticism from many people.",
+  "examples": [
+   {
+    "en": "The decision drew <b>widespread criticism</b>.",
+    "ko": "그 결정은 광범위한 비판을 받았다."
+   }
+  ],
+  "note": "widespread는 널리 퍼진이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "tough stance",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "강경한 입장",
+  "meaning_en": "A strict position on an issue.",
+  "examples": [
+   {
+    "en": "The mayor took a <b>tough stance</b> on crime.",
+    "ko": "시장은 범죄에 강경한 입장을 취했다."
+   }
+  ],
+  "note": "stance는 입장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hard line",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "강경 노선",
+  "meaning_en": "A firm, uncompromising position.",
+  "examples": [
+   {
+    "en": "The union is taking a <b>hard line</b> in talks.",
+    "ko": "노조는 협상에서 강경 노선을 취하고 있다."
+   }
+  ],
+  "note": "hardliner는 강경파예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "firm stance",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "확고한 입장",
+  "meaning_en": "A position you won't change.",
+  "examples": [
+   {
+    "en": "She kept a <b>firm stance</b> against the plan.",
+    "ko": "그녀는 그 계획에 확고히 반대했다."
+   }
+  ],
+  "note": "tough stance와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lenient sentence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관대한 형량",
+  "meaning_en": "A light punishment from a court.",
+  "examples": [
+   {
+    "en": "Critics said it was too <b>lenient a sentence</b>.",
+    "ko": "비평가들은 형량이 너무 가볍다고 했다."
+   }
+  ],
+  "note": "lenient는 관대한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "harsh sentence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "가혹한 형량",
+  "meaning_en": "A severe punishment from a court.",
+  "examples": [
+   {
+    "en": "He received a <b>harsh sentence</b> for a minor crime.",
+    "ko": "그는 경범죄로 가혹한 형을 받았다."
+   }
+  ],
+  "note": "harsh는 가혹한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "gentlemen's agreement",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "신사협정",
+  "meaning_en": "An unwritten deal based on trust.",
+  "examples": [
+   {
+    "en": "They had a <b>gentlemen's agreement</b> not to compete.",
+    "ko": "그들은 서로 경쟁하지 않기로 신사협정을 맺었다."
+   }
+  ],
+  "note": "문서 없이 신뢰로 맺은 약속이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "political will",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정치적 의지",
+  "meaning_en": "Leaders' determination to act.",
+  "examples": [
+   {
+    "en": "Change requires <b>political will</b>.",
+    "ko": "변화에는 정치적 의지가 필요하다."
+   }
+  ],
+  "note": "lack of political will로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "media frenzy",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "언론의 광란",
+  "meaning_en": "Wild, excited news coverage.",
+  "examples": [
+   {
+    "en": "The wedding caused a <b>media frenzy</b>.",
+    "ko": "그 결혼식은 언론의 광적인 보도를 불렀다."
+   }
+  ],
+  "note": "frenzy는 광분이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "smear campaign",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "흑색선전",
+  "meaning_en": "An organized effort to damage someone's reputation.",
+  "examples": [
+   {
+    "en": "She was the target of a <b>smear campaign</b>.",
+    "ko": "그녀는 흑색선전의 표적이 됐다."
+   }
+  ],
+  "note": "smear는 더럽히다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "charm offensive",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "환심 공세",
+  "meaning_en": "A planned effort to win people over by being nice.",
+  "examples": [
+   {
+    "en": "The new CEO launched a <b>charm offensive</b>.",
+    "ko": "새 CEO는 환심 사기 공세를 펼쳤다."
+   }
+  ],
+  "note": "offensive는 공격이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fact-finding mission",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "진상 조사단",
+  "meaning_en": "A trip made to learn the facts.",
+  "examples": [
+   {
+    "en": "The UN sent a <b>fact-finding mission</b>.",
+    "ko": "유엔은 진상 조사단을 파견했다."
+   }
+  ],
+  "note": "fact-finding은 사실 조사의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "goodwill gesture",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "선의의 표시",
+  "meaning_en": "An action meant to show friendly intent.",
+  "examples": [
+   {
+    "en": "They released prisoners as a <b>goodwill gesture</b>.",
+    "ko": "그들은 선의의 표시로 수감자를 석방했다."
+   }
+  ],
+  "note": "gesture of goodwill로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "olive branch",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "화해의 손짓",
+  "meaning_en": "An offer of peace.",
+  "examples": [
+   {
+    "en": "He sent flowers as an <b>olive branch</b>.",
+    "ko": "그는 화해의 의미로 꽃을 보냈다."
+   }
+  ],
+  "note": "offer an olive branch로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "moral high ground",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "도덕적 우위",
+  "meaning_en": "A position of seeming morally better.",
+  "examples": [
+   {
+    "en": "Both sides claim the <b>moral high ground</b>.",
+    "ko": "양측 모두 도덕적 우위를 주장한다."
+   }
+  ],
+  "note": "take the moral high ground로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "herd mentality",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "군중 심리",
+  "meaning_en": "The tendency to follow what everyone else does.",
+  "examples": [
+   {
+    "en": "<b>Herd mentality</b> drives market bubbles.",
+    "ko": "군중 심리가 시장 거품을 만든다."
+   }
+  ],
+  "note": "herd는 짐승의 무리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diminishing returns",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "수확 체감",
+  "meaning_en": "Smaller benefits from each extra effort.",
+  "examples": [
+   {
+    "en": "After ten hours, studying hits <b>diminishing returns</b>.",
+    "ko": "열 시간이 넘으면 공부 효율이 떨어진다."
+   }
+  ],
+  "note": "law of diminishing returns가 원래 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "law of averages",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "평균의 법칙",
+  "meaning_en": "The idea that luck evens out over time.",
+  "examples": [
+   {
+    "en": "By the <b>law of averages</b>, we'll win soon.",
+    "ko": "평균의 법칙대로라면 곧 이길 거야."
+   }
+  ],
+  "note": "확률이 결국 맞춰진다는 믿음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "straw man",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "허수아비 논법",
+  "meaning_en": "A weak version of an argument set up to be easily attacked.",
+  "examples": [
+   {
+    "en": "That's a <b>straw man</b>; I never said that.",
+    "ko": "그건 허수아비 공격이야. 난 그런 말 한 적 없어."
+   }
+  ],
+  "note": "straw man argument라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "status symbol",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "신분의 상징",
+  "meaning_en": "Something owned to show wealth or rank.",
+  "examples": [
+   {
+    "en": "A luxury car is a <b>status symbol</b>.",
+    "ko": "고급차는 지위의 상징이다."
+   }
+  ],
+  "note": "status는 지위예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cult following",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "열성 팬층",
+  "meaning_en": "A small but devoted group of fans.",
+  "examples": [
+   {
+    "en": "The show has a <b>cult following</b>.",
+    "ko": "그 프로그램에는 열성 팬층이 있다."
+   }
+  ],
+  "note": "cult film은 컬트 영화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "overnight success",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "하룻밤 사이의 성공",
+  "meaning_en": "Sudden fame or success.",
+  "examples": [
+   {
+    "en": "Her <b>overnight success</b> took ten years of work.",
+    "ko": "그녀의 '하룻밤 성공'은 10년의 노력 끝에 나왔다."
+   }
+  ],
+  "note": "반어적으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "household name",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "누구나 아는 이름",
+  "meaning_en": "A person or brand everyone knows.",
+  "examples": [
+   {
+    "en": "The brand became a <b>household name</b>.",
+    "ko": "그 브랜드는 누구나 아는 이름이 됐다."
+   }
+  ],
+  "note": "household는 가정이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "rising star",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "떠오르는 별",
+  "meaning_en": "Someone quickly becoming successful.",
+  "examples": [
+   {
+    "en": "She's a <b>rising star</b> in the company.",
+    "ko": "그녀는 회사에서 떠오르는 인재다."
+   }
+  ],
+  "note": "up-and-comer도 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "has-been",
+  "type": "단어 · 명사",
+  "context": "영화·드라마",
+  "meaning_ko": "한물간 사람",
+  "meaning_en": "Someone no longer famous or successful.",
+  "examples": [
+   {
+    "en": "Critics called him a <b>has-been</b>.",
+    "ko": "비평가들은 그를 한물간 사람이라 불렀다."
+   }
+  ],
+  "note": "낮잡는 말이니 조심해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "uphill struggle",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "힘겨운 싸움",
+  "meaning_en": "A long, difficult effort.",
+  "examples": [
+   {
+    "en": "Learning Korean was an <b>uphill struggle</b> for him.",
+    "ko": "그에게 한국어 배우기는 힘겨운 싸움이었다."
+   }
+  ],
+  "note": "uphill battle과 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "half-hearted attempt",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "성의 없는 시도",
+  "meaning_en": "An effort made without real interest.",
+  "examples": [
+   {
+    "en": "He made a <b>half-hearted attempt</b> to apologize.",
+    "ko": "그는 성의 없이 사과하는 시늉만 했다."
+   }
+  ],
+  "note": "half-hearted는 마지못한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brute force",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완력, 무식한 방법",
+  "meaning_en": "Pure strength without skill.",
+  "examples": [
+   {
+    "en": "They opened the door by <b>brute force</b>.",
+    "ko": "그들은 힘으로 문을 열었다."
+   }
+  ],
+  "note": "brute-force approach는 무차별 대입이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "steely resolve",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "강철 같은 결의",
+  "meaning_en": "Very strong determination.",
+  "examples": [
+   {
+    "en": "She faced the crisis with <b>steely resolve</b>.",
+    "ko": "그녀는 강철 같은 결의로 위기에 맞섰다."
+   }
+  ],
+  "note": "steely는 강철 같은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "false modesty",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "거짓 겸손",
+  "meaning_en": "Pretending to be modest.",
+  "examples": [
+   {
+    "en": "Spare me the <b>false modesty</b>.",
+    "ko": "가식적인 겸손은 그만둬."
+   }
+  ],
+  "note": "modesty는 겸손이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "feigned interest",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "관심 있는 척",
+  "meaning_en": "Pretended interest.",
+  "examples": [
+   {
+    "en": "He listened with <b>feigned interest</b>.",
+    "ko": "그는 관심 있는 척하며 들었다."
+   }
+  ],
+  "note": "feign은 ~인 척하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "thinly veiled threat",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "노골적인 협박",
+  "meaning_en": "A threat that is barely hidden.",
+  "examples": [
+   {
+    "en": "His comment was a <b>thinly veiled threat</b>.",
+    "ko": "그의 말은 사실상 협박이었다."
+   }
+  ],
+  "note": "veiled는 베일에 싸인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "throwaway remark",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "무심코 던진 말",
+  "meaning_en": "A comment made without much thought.",
+  "examples": [
+   {
+    "en": "It was just a <b>throwaway remark</b>.",
+    "ko": "그건 그냥 무심코 던진 말이었어."
+   }
+  ],
+  "note": "throwaway는 버리는, 대수롭지 않은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "off-the-cuff remark",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "즉흥적인 발언",
+  "meaning_en": "A comment made without preparation.",
+  "examples": [
+   {
+    "en": "His <b>off-the-cuff remark</b> went viral.",
+    "ko": "그의 즉흥 발언이 화제가 됐다."
+   }
+  ],
+  "note": "off the cuff는 즉석에서예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "scathing remark",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "신랄한 발언",
+  "meaning_en": "A very harsh comment.",
+  "examples": [
+   {
+    "en": "She made a <b>scathing remark</b> about the food.",
+    "ko": "그녀는 음식에 대해 신랄한 말을 했다."
+   }
+  ],
+  "note": "scathing은 통렬한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "veiled criticism",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "은근한 비판",
+  "meaning_en": "Criticism expressed indirectly.",
+  "examples": [
+   {
+    "en": "The speech contained <b>veiled criticism</b> of the president.",
+    "ko": "그 연설에는 대통령에 대한 은근한 비판이 담겨 있었다."
+   }
+  ],
+  "note": "thinly veiled는 거의 드러난이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lapse in judgment",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "판단 착오",
+  "meaning_en": "A moment of poor decision-making.",
+  "examples": [
+   {
+    "en": "He called the mistake a <b>lapse in judgment</b>.",
+    "ko": "그는 그 실수를 판단 착오라고 했다."
+   }
+  ],
+  "note": "lapse는 일시적 실수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "error of judgment",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "판단 오류",
+  "meaning_en": "A wrong decision.",
+  "examples": [
+   {
+    "en": "Hiring him was an <b>error of judgment</b>.",
+    "ko": "그를 고용한 건 판단 실수였다."
+   }
+  ],
+  "note": "격식 있는 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "utter chaos",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완전한 혼돈",
+  "meaning_en": "Total disorder.",
+  "examples": [
+   {
+    "en": "The station was in <b>utter chaos</b> after the storm.",
+    "ko": "폭풍 뒤 역은 아수라장이었다."
+   }
+  ],
+  "note": "utter는 완전한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grim reality",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "냉혹한 현실",
+  "meaning_en": "A harsh, unpleasant truth.",
+  "examples": [
+   {
+    "en": "They faced the <b>grim reality</b> of losing their home.",
+    "ko": "그들은 집을 잃는 냉혹한 현실에 직면했다."
+   }
+  ],
+  "note": "grim은 암울한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sober assessment",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "냉철한 평가",
+  "meaning_en": "A calm, realistic judgment.",
+  "examples": [
+   {
+    "en": "We need a <b>sober assessment</b> of the risks.",
+    "ko": "위험을 냉철하게 평가해야 한다."
+   }
+  ],
+  "note": "sober는 술 취하지 않은, 냉정한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "stiff competition",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "치열한 경쟁",
+  "meaning_en": "Strong rivalry.",
+  "examples": [
+   {
+    "en": "The startup faces <b>stiff competition</b>.",
+    "ko": "그 스타트업은 치열한 경쟁에 직면해 있다."
+   }
+  ],
+  "note": "stiff는 뻣뻣한, 힘든이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "sheer determination",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "순전한 의지",
+  "meaning_en": "Pure, strong will.",
+  "examples": [
+   {
+    "en": "He finished the race through <b>sheer determination</b>.",
+    "ko": "그는 순전히 의지로 경주를 완주했다."
+   }
+  ],
+  "note": "sheer는 순전한이에요."
+ }
+]

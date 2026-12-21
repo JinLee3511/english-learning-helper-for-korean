@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "well educated",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "교육을 잘 받은",
+  "meaning_en": "Having a good education.",
+  "examples": [
+   {
+    "en": "The staff are friendly and <b>well educated</b>.",
+    "ko": "직원들은 친절하고 교육 수준이 높다."
+   }
+  ],
+  "note": "명사 앞에서는 well-educated로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well dressed",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "옷을 잘 차려입은",
+  "meaning_en": "Wearing nice clothes.",
+  "examples": [
+   {
+    "en": "A <b>well dressed</b> man opened the door.",
+    "ko": "옷을 잘 차려입은 남자가 문을 열었다."
+   }
+  ],
+  "note": "명사 앞에서는 well-dressed로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well organized",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "잘 정리된, 체계적인",
+  "meaning_en": "Arranged in a clear, tidy way.",
+  "examples": [
+   {
+    "en": "The event was <b>well organized</b>.",
+    "ko": "그 행사는 체계적으로 진행됐다."
+   }
+  ],
+  "note": "organized는 정리된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "poorly organized",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "엉성하게 준비된",
+  "meaning_en": "Badly planned or arranged.",
+  "examples": [
+   {
+    "en": "The conference was <b>poorly organized</b>.",
+    "ko": "그 회의는 준비가 엉성했다."
+   }
+  ],
+  "note": "well organized의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brand-new",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "완전히 새것인",
+  "meaning_en": "Completely new and never used.",
+  "examples": [
+   {
+    "en": "He bought a <b>brand-new</b> laptop.",
+    "ko": "그는 새 노트북을 샀다."
+   }
+  ],
+  "note": "brand new로 띄어 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freshly made",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "갓 만든",
+  "meaning_en": "Made just a moment ago.",
+  "examples": [
+   {
+    "en": "The juice is <b>freshly made</b> every morning.",
+    "ko": "주스는 매일 아침 갓 짜서 만든다."
+   }
+  ],
+  "note": "freshly baked는 갓 구운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deep-fried",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "기름에 튀긴",
+  "meaning_en": "Cooked by fully dipping in hot oil.",
+  "examples": [
+   {
+    "en": "I love <b>deep-fried</b> chicken.",
+    "ko": "나는 튀긴 닭을 정말 좋아한다."
+   }
+  ],
+  "note": "fry는 튀기다, 볶다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stir-fried",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "볶은",
+  "meaning_en": "Cooked quickly in a hot pan while stirring.",
+  "examples": [
+   {
+    "en": "We had <b>stir-fried</b> vegetables for dinner.",
+    "ko": "저녁으로 채소볶음을 먹었다."
+   }
+  ],
+  "note": "stir는 젓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well-done steak",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "완전히 익힌 스테이크",
+  "meaning_en": "Steak cooked all the way through.",
+  "examples": [
+   {
+    "en": "I'll have a <b>well-done steak</b>, please.",
+    "ko": "스테이크는 웰던으로 주세요."
+   }
+  ],
+  "note": "medium rare는 살짝 익힌 것이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ice-cold",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "얼음처럼 차가운",
+  "meaning_en": "Extremely cold.",
+  "examples": [
+   {
+    "en": "Nothing beats an <b>ice-cold</b> drink in summer.",
+    "ko": "여름엔 얼음처럼 찬 음료가 최고다."
+   }
+  ],
+  "note": "ice-cold water로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "piping hot",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "아주 뜨거운",
+  "meaning_en": "Very hot, usually food.",
+  "examples": [
+   {
+    "en": "The soup arrived <b>piping hot</b>.",
+    "ko": "수프가 아주 뜨겁게 나왔다."
+   }
+  ],
+  "note": "김이 모락모락 나는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bone dry",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바싹 마른",
+  "meaning_en": "Completely dry.",
+  "examples": [
+   {
+    "en": "The river was <b>bone dry</b> in summer.",
+    "ko": "여름에 강이 바싹 말랐다."
+   }
+  ],
+  "note": "bone-dry로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soaking wet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "흠뻑 젖은",
+  "meaning_en": "Completely wet.",
+  "examples": [
+   {
+    "en": "I got <b>soaking wet</b> in the rain.",
+    "ko": "비를 맞아서 흠뻑 젖었다."
+   }
+  ],
+  "note": "drenched와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "completely agree",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전적으로 동의하다",
+  "meaning_en": "To agree fully.",
+  "examples": [
+   {
+    "en": "I <b>completely agree</b> with you.",
+    "ko": "전적으로 동의해."
+   }
+  ],
+  "note": "I couldn't agree more도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "desperately need",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "절실히 필요하다",
+  "meaning_en": "To need something very badly.",
+  "examples": [
+   {
+    "en": "The town <b>desperately needs</b> a hospital.",
+    "ko": "그 마을은 병원이 절실히 필요하다."
+   }
+  ],
+  "note": "desperate는 필사적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "surprisingly easy",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "의외로 쉬운",
+  "meaning_en": "Easier than expected.",
+  "examples": [
+   {
+    "en": "The test was <b>surprisingly easy</b>.",
+    "ko": "시험이 의외로 쉬웠다."
+   }
+  ],
+  "note": "surprisingly는 놀랍게도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "incredibly hard",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엄청나게 어려운",
+  "meaning_en": "Extremely difficult.",
+  "examples": [
+   {
+    "en": "Learning to ski was <b>incredibly hard</b>.",
+    "ko": "스키 배우기는 엄청 어려웠다."
+   }
+  ],
+  "note": "incredibly는 믿을 수 없을 만큼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "completely exhausted",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "완전히 지친",
+  "meaning_en": "Extremely tired.",
+  "examples": [
+   {
+    "en": "I'm <b>completely exhausted</b> after work.",
+    "ko": "퇴근하고 나니 완전히 녹초다."
+   }
+  ],
+  "note": "worn out과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "absolutely sure",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완전히 확신하는",
+  "meaning_en": "Totally certain.",
+  "examples": [
+   {
+    "en": "Are you <b>absolutely sure</b> about this?",
+    "ko": "이거 정말 확실해?"
+   }
+  ],
+  "note": "positive도 확신하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eventually agree",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "결국 동의하다",
+  "meaning_en": "To agree after some time.",
+  "examples": [
+   {
+    "en": "My parents <b>eventually agreed</b> to let me go.",
+    "ko": "부모님은 결국 가도 된다고 하셨다."
+   }
+  ],
+  "note": "eventually는 결국이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold someone's attention",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "주의를 끌어 두다",
+  "meaning_en": "To keep someone interested.",
+  "examples": [
+   {
+    "en": "The movie couldn't <b>hold my attention</b>.",
+    "ko": "그 영화는 내 흥미를 붙잡지 못했다."
+   }
+  ],
+  "note": "keep someone's attention도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get someone's attention",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주의를 끌다",
+  "meaning_en": "To make someone notice you.",
+  "examples": [
+   {
+    "en": "I waved to <b>get his attention</b>.",
+    "ko": "그의 주의를 끌려고 손을 흔들었다."
+   }
+  ],
+  "note": "catch someone's attention과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grab attention",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "시선을 사로잡다",
+  "meaning_en": "To quickly attract notice.",
+  "examples": [
+   {
+    "en": "A good headline <b>grabs attention</b>.",
+    "ko": "좋은 헤드라인은 시선을 사로잡는다."
+   }
+  ],
+  "note": "attention-grabbing은 눈길을 끄는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spark interest",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "흥미를 불러일으키다",
+  "meaning_en": "To make people curious.",
+  "examples": [
+   {
+    "en": "The trip <b>sparked</b> her <b>interest</b> in history.",
+    "ko": "그 여행이 그녀의 역사에 대한 흥미를 불러일으켰다."
+   }
+  ],
+  "note": "spark는 불꽃이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "avoid a question",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "질문을 피하다",
+  "meaning_en": "To not answer a question.",
+  "examples": [
+   {
+    "en": "He kept <b>avoiding the question</b>.",
+    "ko": "그는 계속 질문을 피했다."
+   }
+  ],
+  "note": "evade a question도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dodge a question",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "질문을 얼버무리다",
+  "meaning_en": "To cleverly avoid answering.",
+  "examples": [
+   {
+    "en": "The minister <b>dodged the question</b> again.",
+    "ko": "장관은 또 질문을 얼버무렸다."
+   }
+  ],
+  "note": "dodge는 피하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crack a code",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "암호를 풀다",
+  "meaning_en": "To solve a secret code.",
+  "examples": [
+   {
+    "en": "It took weeks to <b>crack the code</b>.",
+    "ko": "암호를 푸는 데 몇 주가 걸렸다."
+   }
+  ],
+  "note": "비유적으로 비결을 알아내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "find a solution",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "해결책을 찾다",
+  "meaning_en": "To discover a way to fix a problem.",
+  "examples": [
+   {
+    "en": "We need to <b>find a solution</b> fast.",
+    "ko": "빨리 해결책을 찾아야 한다."
+   }
+  ],
+  "note": "come up with a solution도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "follow an example",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "본보기를 따르다",
+  "meaning_en": "To copy what someone else did.",
+  "examples": [
+   {
+    "en": "Kids <b>follow</b> their parents' <b>example</b>.",
+    "ko": "아이들은 부모를 본받는다."
+   }
+  ],
+  "note": "follow suit도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold a record",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기록을 보유하다",
+  "meaning_en": "To have the best result ever.",
+  "examples": [
+   {
+    "en": "She <b>holds the record</b> for the fastest swim.",
+    "ko": "그녀는 최단 수영 기록을 보유하고 있다."
+   }
+  ],
+  "note": "record holder는 기록 보유자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "start a trend",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "유행을 만들다",
+  "meaning_en": "To begin something many people copy.",
+  "examples": [
+   {
+    "en": "Her video <b>started a trend</b> online.",
+    "ko": "그녀의 영상이 온라인 유행을 만들었다."
+   }
+  ],
+  "note": "trendsetter는 유행 선도자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fix a date",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "날짜를 정하다",
+  "meaning_en": "To decide on a date.",
+  "examples": [
+   {
+    "en": "Let's <b>fix a date</b> for the meeting.",
+    "ko": "회의 날짜를 정하자."
+   }
+  ],
+  "note": "set a date와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "save the date",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "날짜를 비워 두다",
+  "meaning_en": "To keep a day free for an event.",
+  "examples": [
+   {
+    "en": "<b>Save the date</b>: our wedding is June 5th!",
+    "ko": "날짜 비워 두세요. 6월 5일에 결혼해요!"
+   }
+  ],
+  "note": "청첩장 문구로 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "receive an award",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "상을 받다",
+  "meaning_en": "To be given a prize.",
+  "examples": [
+   {
+    "en": "She <b>received an award</b> for her research.",
+    "ko": "그녀는 연구로 상을 받았다."
+   }
+  ],
+  "note": "win an award와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "present an award",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "상을 수여하다",
+  "meaning_en": "To give a prize to someone.",
+  "examples": [
+   {
+    "en": "The mayor <b>presented the award</b>.",
+    "ko": "시장이 상을 수여했다."
+   }
+  ],
+  "note": "presenter는 시상자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accept an award",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "상을 받다",
+  "meaning_en": "To take a prize officially.",
+  "examples": [
+   {
+    "en": "He thanked his mom while <b>accepting the award</b>.",
+    "ko": "그는 수상하면서 어머니께 감사를 전했다."
+   }
+  ],
+  "note": "acceptance speech는 수상 소감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "award a prize",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "상을 주다",
+  "meaning_en": "To officially give a prize.",
+  "examples": [
+   {
+    "en": "The judges <b>awarded</b> her first <b>prize</b>.",
+    "ko": "심사위원들은 그녀에게 1등 상을 줬다."
+   }
+  ],
+  "note": "award는 동사로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take first place",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "1위를 차지하다",
+  "meaning_en": "To win a competition.",
+  "examples": [
+   {
+    "en": "Our team <b>took first place</b>.",
+    "ko": "우리 팀이 1위를 차지했다."
+   }
+  ],
+  "note": "come first도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancel a game",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경기를 취소하다",
+  "meaning_en": "To stop a game from happening.",
+  "examples": [
+   {
+    "en": "They <b>canceled the game</b> due to snow.",
+    "ko": "눈 때문에 경기를 취소했다."
+   }
+  ],
+  "note": "영국은 cancelled로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "call off a game",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경기를 중단하다",
+  "meaning_en": "To cancel a game.",
+  "examples": [
+   {
+    "en": "Rain forced them to <b>call off the game</b>.",
+    "ko": "비 때문에 경기가 취소됐다."
+   }
+  ],
+  "note": "call off는 취소하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose the lead",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "선두를 빼앗기다",
+  "meaning_en": "To stop being in first place.",
+  "examples": [
+   {
+    "en": "They <b>lost the lead</b> in the final minute.",
+    "ko": "그들은 마지막 1분에 선두를 내줬다."
+   }
+  ],
+  "note": "lead는 선두예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "extend the lead",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "격차를 벌리다",
+  "meaning_en": "To increase how far ahead you are.",
+  "examples": [
+   {
+    "en": "A late goal <b>extended the lead</b>.",
+    "ko": "막판 골로 격차가 벌어졌다."
+   }
+  ],
+  "note": "extend는 늘리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "save a goal",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "골을 막아 내다",
+  "meaning_en": "To stop the ball from going in.",
+  "examples": [
+   {
+    "en": "The goalkeeper <b>saved</b> three <b>goals</b>.",
+    "ko": "골키퍼가 세 골을 막아 냈다."
+   }
+  ],
+  "note": "save만으로도 '선방'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a shot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "슛을 놓치다",
+  "meaning_en": "To fail to score.",
+  "examples": [
+   {
+    "en": "He <b>missed</b> an easy <b>shot</b>.",
+    "ko": "그는 쉬운 슛을 놓쳤다."
+   }
+  ],
+  "note": "비유적으로 기회를 놓치다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take a shot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "슛하다, 시도하다",
+  "meaning_en": "To try to score, or to try something.",
+  "examples": [
+   {
+    "en": "Go on, <b>take a shot</b>!",
+    "ko": "자, 한번 쏴 봐!"
+   }
+  ],
+  "note": "give it a shot은 시도해 보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "block a shot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "슛을 막다",
+  "meaning_en": "To stop an opponent's shot.",
+  "examples": [
+   {
+    "en": "He jumped to <b>block the shot</b>.",
+    "ko": "그는 슛을 막으려고 점프했다."
+   }
+  ],
+  "note": "농구에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose a race",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경주에서 지다",
+  "meaning_en": "To not win a race.",
+  "examples": [
+   {
+    "en": "He <b>lost the race</b> by one second.",
+    "ko": "그는 1초 차로 경주에서 졌다."
+   }
+  ],
+  "note": "win a race의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose an election",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "선거에서 지다",
+  "meaning_en": "To not win an election.",
+  "examples": [
+   {
+    "en": "The mayor <b>lost the election</b>.",
+    "ko": "시장은 선거에서 졌다."
+   }
+  ],
+  "note": "concede는 패배를 인정하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "count votes",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "개표하다",
+  "meaning_en": "To add up the votes.",
+  "examples": [
+   {
+    "en": "Officials are still <b>counting votes</b>.",
+    "ko": "관계자들이 아직 개표 중이다."
+   }
+  ],
+  "note": "vote count는 개표 결과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reach a conclusion",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "결론에 이르다",
+  "meaning_en": "To decide after thinking.",
+  "examples": [
+   {
+    "en": "We couldn't <b>reach a conclusion</b>.",
+    "ko": "우리는 결론을 내리지 못했다."
+   }
+  ],
+  "note": "come to a conclusion도 써요."
+ }
+]

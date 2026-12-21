@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "lower expectations",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "기대치를 낮추다",
+  "meaning_en": "To expect less than before.",
+  "examples": [
+   {
+    "en": "I <b>lowered</b> my <b>expectations</b> after the first episode.",
+    "ko": "첫 화를 보고 기대치를 낮췄다."
+   }
+  ],
+  "note": "lower는 동사로 낮추다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raise expectations",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "기대치를 높이다",
+  "meaning_en": "To make people expect more.",
+  "examples": [
+   {
+    "en": "The trailer <b>raised expectations</b> for the film.",
+    "ko": "예고편이 영화에 대한 기대를 높였다."
+   }
+  ],
+  "note": "raise는 올리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live up to expectations",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "기대에 부응하다",
+  "meaning_en": "To be as good as people hoped.",
+  "examples": [
+   {
+    "en": "The sequel didn't <b>live up to expectations</b>.",
+    "ko": "속편은 기대에 못 미쳤다."
+   }
+  ],
+  "note": "부정문으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "enter a competition",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "대회에 참가하다",
+  "meaning_en": "To take part in a contest.",
+  "examples": [
+   {
+    "en": "She <b>entered a</b> singing <b>competition</b>.",
+    "ko": "그녀는 노래 대회에 참가했다."
+   }
+  ],
+  "note": "enter a contest도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold a competition",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "대회를 열다",
+  "meaning_en": "To organize a contest.",
+  "examples": [
+   {
+    "en": "The school <b>held a</b> poster <b>competition</b>.",
+    "ko": "학교가 포스터 대회를 열었다."
+   }
+  ],
+  "note": "hold는 개최하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold a press conference",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "기자회견을 열다",
+  "meaning_en": "To meet reporters to give information.",
+  "examples": [
+   {
+    "en": "The coach <b>held a press conference</b> after the loss.",
+    "ko": "감독은 패배 후 기자회견을 열었다."
+   }
+  ],
+  "note": "press는 언론이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make an announcement",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "발표하다",
+  "meaning_en": "To tell people official news.",
+  "examples": [
+   {
+    "en": "The captain will <b>make an announcement</b> shortly.",
+    "ko": "기장이 곧 안내 방송을 할 겁니다."
+   }
+  ],
+  "note": "announce와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "solve a crime",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "사건을 해결하다",
+  "meaning_en": "To find out who committed a crime.",
+  "examples": [
+   {
+    "en": "The detective <b>solved the crime</b> in a day.",
+    "ko": "형사는 하루 만에 사건을 해결했다."
+   }
+  ],
+  "note": "crack a case도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "arrest a suspect",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "용의자를 체포하다",
+  "meaning_en": "To take a possible criminal into custody.",
+  "examples": [
+   {
+    "en": "Police <b>arrested a suspect</b> last night.",
+    "ko": "경찰은 어젯밤 용의자를 체포했다."
+   }
+  ],
+  "note": "suspect는 용의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "question a witness",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "목격자를 조사하다",
+  "meaning_en": "To ask a witness about what they saw.",
+  "examples": [
+   {
+    "en": "Police <b>questioned</b> every <b>witness</b>.",
+    "ko": "경찰은 목격자를 모두 조사했다."
+   }
+  ],
+  "note": "witness는 목격자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "win a case",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소송에서 이기다",
+  "meaning_en": "To succeed in a court case.",
+  "examples": [
+   {
+    "en": "Her lawyer <b>won the case</b>.",
+    "ko": "그녀의 변호사가 소송에서 이겼다."
+   }
+  ],
+  "note": "case는 소송, 사건이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose a case",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "소송에서 지다",
+  "meaning_en": "To fail in a court case.",
+  "examples": [
+   {
+    "en": "The company <b>lost the case</b> and must pay.",
+    "ko": "회사는 소송에서 져서 배상해야 한다."
+   }
+  ],
+  "note": "win a case의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go to court",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법정에 가다, 소송을 걸다",
+  "meaning_en": "To take a dispute to a judge.",
+  "examples": [
+   {
+    "en": "They may <b>go to court</b> over the contract.",
+    "ko": "그들은 계약 문제로 소송까지 갈 수도 있다."
+   }
+  ],
+  "note": "take someone to court는 고소하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go to jail",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "감옥에 가다",
+  "meaning_en": "To be sent to prison.",
+  "examples": [
+   {
+    "en": "He could <b>go to jail</b> for this.",
+    "ko": "그는 이 일로 감옥에 갈 수도 있다."
+   }
+  ],
+  "note": "go to prison과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay a penalty",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "벌금을 내다",
+  "meaning_en": "To pay money as punishment.",
+  "examples": [
+   {
+    "en": "You'll <b>pay a penalty</b> for late tax returns.",
+    "ko": "세금 신고가 늦으면 벌금을 낸다."
+   }
+  ],
+  "note": "penalty는 벌칙이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "obey the law",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법을 지키다",
+  "meaning_en": "To follow the law.",
+  "examples": [
+   {
+    "en": "Everyone must <b>obey the law</b>.",
+    "ko": "모든 사람은 법을 지켜야 한다."
+   }
+  ],
+  "note": "law-abiding은 준법의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cry for help",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "도와 달라고 외치다",
+  "meaning_en": "To shout for someone to help.",
+  "examples": [
+   {
+    "en": "We heard a child <b>crying for help</b>.",
+    "ko": "아이가 살려 달라고 외치는 소리를 들었다."
+   }
+  ],
+  "note": "명사 a cry for help는 구조 요청이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "start a fire",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "불을 피우다",
+  "meaning_en": "To make a fire begin.",
+  "examples": [
+   {
+    "en": "We <b>started a fire</b> to keep warm.",
+    "ko": "우리는 몸을 녹이려고 불을 피웠다."
+   }
+  ],
+  "note": "방화를 뜻할 때도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sound the alarm",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경종을 울리다",
+  "meaning_en": "To warn people about danger.",
+  "examples": [
+   {
+    "en": "Doctors are <b>sounding the alarm</b> about obesity.",
+    "ko": "의사들은 비만에 대해 경종을 울리고 있다."
+   }
+  ],
+  "note": "raise the alarm도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pollute the air",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공기를 오염시키다",
+  "meaning_en": "To make the air dirty.",
+  "examples": [
+   {
+    "en": "Factories <b>pollute the air</b>.",
+    "ko": "공장은 공기를 오염시킨다."
+   }
+  ],
+  "note": "air pollution은 대기 오염이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cut down trees",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "나무를 베다",
+  "meaning_en": "To chop trees so they fall.",
+  "examples": [
+   {
+    "en": "They <b>cut down trees</b> to build houses.",
+    "ko": "집을 지으려고 나무를 베었다."
+   }
+  ],
+  "note": "deforestation은 삼림 벌채예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hold a protest",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "시위를 벌이다",
+  "meaning_en": "To organize a public demonstration.",
+  "examples": [
+   {
+    "en": "Students <b>held a protest</b> outside the office.",
+    "ko": "학생들이 사무실 밖에서 시위를 벌였다."
+   }
+  ],
+  "note": "protest는 시위예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "support a cause",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "대의를 지지하다",
+  "meaning_en": "To back a goal or movement.",
+  "examples": [
+   {
+    "en": "I donate to <b>support a</b> good <b>cause</b>.",
+    "ko": "좋은 일을 지지하려고 기부한다."
+   }
+  ],
+  "note": "for a good cause는 좋은 목적으로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fight for rights",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "권리를 위해 싸우다",
+  "meaning_en": "To struggle for fair treatment.",
+  "examples": [
+   {
+    "en": "They <b>fought for</b> workers' <b>rights</b>.",
+    "ko": "그들은 노동자의 권리를 위해 싸웠다."
+   }
+  ],
+  "note": "rights는 권리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cut prices",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격을 내리다",
+  "meaning_en": "To make prices lower.",
+  "examples": [
+   {
+    "en": "Stores <b>cut prices</b> after the holidays.",
+    "ko": "연휴 후 상점들이 가격을 내렸다."
+   }
+  ],
+  "note": "slash prices는 대폭 인하예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freeze prices",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "가격을 동결하다",
+  "meaning_en": "To keep prices from changing.",
+  "examples": [
+   {
+    "en": "The company agreed to <b>freeze prices</b>.",
+    "ko": "회사는 가격을 동결하기로 했다."
+   }
+  ],
+  "note": "price freeze는 가격 동결이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "increase sales",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "매출을 늘리다",
+  "meaning_en": "To sell more.",
+  "examples": [
+   {
+    "en": "Ads helped <b>increase sales</b>.",
+    "ko": "광고 덕에 매출이 늘었다."
+   }
+  ],
+  "note": "boost sales도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "release a product",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제품을 출시하다",
+  "meaning_en": "To make a product available.",
+  "examples": [
+   {
+    "en": "They'll <b>release</b> a new <b>product</b> in May.",
+    "ko": "그들은 5월에 신제품을 출시한다."
+   }
+  ],
+  "note": "launch a product와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "start a business",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사업을 시작하다",
+  "meaning_en": "To create a new company.",
+  "examples": [
+   {
+    "en": "She <b>started a business</b> at 25.",
+    "ko": "그녀는 25살에 사업을 시작했다."
+   }
+  ],
+  "note": "set up a business도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "expand a business",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사업을 확장하다",
+  "meaning_en": "To make a business bigger.",
+  "examples": [
+   {
+    "en": "They want to <b>expand the business</b> overseas.",
+    "ko": "그들은 해외로 사업을 확장하고 싶어 한다."
+   }
+  ],
+  "note": "expand는 확장하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "close a business",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사업을 접다",
+  "meaning_en": "To shut down a company.",
+  "examples": [
+   {
+    "en": "He had to <b>close the business</b> last year.",
+    "ko": "그는 작년에 사업을 접어야 했다."
+   }
+  ],
+  "note": "close down이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "train staff",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직원을 교육하다",
+  "meaning_en": "To teach employees skills.",
+  "examples": [
+   {
+    "en": "We <b>train</b> new <b>staff</b> for two weeks.",
+    "ko": "신입 직원은 2주간 교육한다."
+   }
+  ],
+  "note": "training은 교육이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "manage a team",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "팀을 관리하다",
+  "meaning_en": "To lead and organize a team.",
+  "examples": [
+   {
+    "en": "She <b>manages a team</b> of ten.",
+    "ko": "그녀는 10명으로 된 팀을 관리한다."
+   }
+  ],
+  "note": "manager는 관리자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "motivate a team",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "팀의 의욕을 북돋다",
+  "meaning_en": "To make a team want to work hard.",
+  "examples": [
+   {
+    "en": "A good leader knows how to <b>motivate a team</b>.",
+    "ko": "좋은 리더는 팀의 의욕을 북돋는 법을 안다."
+   }
+  ],
+  "note": "motivation은 동기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set a target",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "목표를 세우다",
+  "meaning_en": "To decide on a goal number.",
+  "examples": [
+   {
+    "en": "We <b>set a target</b> of 100 new customers.",
+    "ko": "우리는 신규 고객 100명을 목표로 세웠다."
+   }
+  ],
+  "note": "target은 목표치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "carry out a plan",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계획을 실행하다",
+  "meaning_en": "To do what was planned.",
+  "examples": [
+   {
+    "en": "They <b>carried out the plan</b> perfectly.",
+    "ko": "그들은 계획을 완벽히 실행했다."
+   }
+  ],
+  "note": "carry out은 수행하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run into a problem",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "문제에 부딪히다",
+  "meaning_en": "To suddenly face a difficulty.",
+  "examples": [
+   {
+    "en": "We <b>ran into a problem</b> with the software.",
+    "ko": "소프트웨어에서 문제가 생겼다."
+   }
+  ],
+  "note": "run into trouble도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "discuss a problem",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "문제를 논의하다",
+  "meaning_en": "To talk about a problem.",
+  "examples": [
+   {
+    "en": "Let's <b>discuss the problem</b> tomorrow.",
+    "ko": "그 문제는 내일 논의하자."
+   }
+  ],
+  "note": "discuss 뒤에 about을 쓰지 않아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "report a problem",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "문제를 신고하다",
+  "meaning_en": "To tell someone about a problem.",
+  "examples": [
+   {
+    "en": "Click here to <b>report a problem</b>.",
+    "ko": "문제를 신고하려면 여기를 누르세요."
+   }
+  ],
+  "note": "앱 메뉴에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "protect the environment",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "환경을 보호하다",
+  "meaning_en": "To keep nature safe from harm.",
+  "examples": [
+   {
+    "en": "We all must <b>protect the environment</b>.",
+    "ko": "우리 모두 환경을 보호해야 한다."
+   }
+  ],
+  "note": "environmental protection은 환경 보호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "own a business",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "사업체를 소유하다",
+  "meaning_en": "To be the owner of a company.",
+  "examples": [
+   {
+    "en": "Her parents <b>own a</b> small <b>business</b>.",
+    "ko": "그녀의 부모님은 작은 가게를 운영하신다."
+   }
+  ],
+  "note": "business owner는 사업주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep your balance",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "균형을 잡다",
+  "meaning_en": "To stay steady without falling.",
+  "examples": [
+   {
+    "en": "It's hard to <b>keep your balance</b> on ice.",
+    "ko": "얼음 위에서 균형 잡기는 어렵다."
+   }
+  ],
+  "note": "lose your balance는 균형을 잃다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wink at someone",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "윙크하다",
+  "meaning_en": "To close one eye quickly at someone.",
+  "examples": [
+   {
+    "en": "He <b>winked at</b> me across the room.",
+    "ko": "그가 방 건너편에서 나에게 윙크했다."
+   }
+  ],
+  "note": "wink는 윙크예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fold your arms",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "팔짱을 끼다",
+  "meaning_en": "To cross your arms over your chest.",
+  "examples": [
+   {
+    "en": "She <b>folded her arms</b> and waited.",
+    "ko": "그녀는 팔짱을 끼고 기다렸다."
+   }
+  ],
+  "note": "cross your arms도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tap someone on the shoulder",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어깨를 톡톡 치다",
+  "meaning_en": "To touch someone's shoulder lightly.",
+  "examples": [
+   {
+    "en": "Someone <b>tapped me on the shoulder</b>.",
+    "ko": "누가 내 어깨를 톡톡 쳤다."
+   }
+  ],
+  "note": "tap은 가볍게 두드리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "point at someone",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손가락으로 가리키다",
+  "meaning_en": "To show someone with your finger.",
+  "examples": [
+   {
+    "en": "It's rude to <b>point at</b> people.",
+    "ko": "사람을 손가락으로 가리키는 건 무례하다."
+   }
+  ],
+  "note": "point to는 방향을 가리키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "glance at",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "힐끗 보다",
+  "meaning_en": "To look quickly at something.",
+  "examples": [
+   {
+    "en": "She <b>glanced at</b> her phone.",
+    "ko": "그녀는 휴대폰을 힐끗 봤다."
+   }
+  ],
+  "note": "glance는 흘긋 봄이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "peek at",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "살짝 엿보다",
+  "meaning_en": "To look quickly and secretly.",
+  "examples": [
+   {
+    "en": "Don't <b>peek at</b> the answers!",
+    "ko": "답 몰래 보지 마!"
+   }
+  ],
+  "note": "sneak a peek은 몰래 보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "frown at",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "얼굴을 찌푸리며 보다",
+  "meaning_en": "To look at someone with disapproval.",
+  "examples": [
+   {
+    "en": "The teacher <b>frowned at</b> the noisy boys.",
+    "ko": "선생님은 떠드는 남자아이들을 보고 얼굴을 찌푸렸다."
+   }
+  ],
+  "note": "frown은 찡그림이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gasp in surprise",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "놀라서 숨을 헉 들이쉬다",
+  "meaning_en": "To breathe in suddenly from shock.",
+  "examples": [
+   {
+    "en": "The crowd <b>gasped in surprise</b>.",
+    "ko": "관중이 놀라 숨을 삼켰다."
+   }
+  ],
+  "note": "gasp는 헐떡이다예요."
+ }
+]

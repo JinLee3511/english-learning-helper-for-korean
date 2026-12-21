@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "travel by train",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "기차로 여행하다",
+  "meaning_en": "To go somewhere on a train.",
+  "examples": [
+   {
+    "en": "We <b>traveled by train</b> to Busan.",
+    "ko": "우리는 기차로 부산에 갔다."
+   }
+  ],
+  "note": "by 뒤에는 a/the를 붙이지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "travel by plane",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비행기로 여행하다",
+  "meaning_en": "To go somewhere on a plane.",
+  "examples": [
+   {
+    "en": "It's faster to <b>travel by plane</b>.",
+    "ko": "비행기로 가는 게 더 빠르다."
+   }
+  ],
+  "note": "fly도 같은 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go on vacation",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "휴가를 가다",
+  "meaning_en": "To take time off and go somewhere.",
+  "examples": [
+   {
+    "en": "We <b>go on vacation</b> every August.",
+    "ko": "우리는 매년 8월에 휴가를 간다."
+   }
+  ],
+  "note": "영국은 go on holiday라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go on a trip",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여행을 가다",
+  "meaning_en": "To travel somewhere for a short time.",
+  "examples": [
+   {
+    "en": "My class <b>went on a trip</b> to Jeju.",
+    "ko": "우리 반은 제주로 여행을 갔다."
+   }
+  ],
+  "note": "take a trip도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "play games",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "게임을 하다",
+  "meaning_en": "To play for fun.",
+  "examples": [
+   {
+    "en": "The kids <b>play games</b> after dinner.",
+    "ko": "아이들은 저녁 먹고 게임을 한다."
+   }
+  ],
+  "note": "video games는 비디오 게임이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "paint a picture",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "그림을 그리다",
+  "meaning_en": "To make a picture with paint.",
+  "examples": [
+   {
+    "en": "She <b>painted a picture</b> of the sea.",
+    "ko": "그녀는 바다 그림을 그렸다."
+   }
+  ],
+  "note": "draw는 연필로 그리기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dance together",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "함께 춤추다",
+  "meaning_en": "To dance with someone.",
+  "examples": [
+   {
+    "en": "Let's <b>dance together</b>!",
+    "ko": "우리 같이 춤추자!"
+   }
+  ],
+  "note": "together는 함께예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "see a movie",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "영화를 보다",
+  "meaning_en": "To watch a film, often at a theater.",
+  "examples": [
+   {
+    "en": "Do you want to <b>see a movie</b> tonight?",
+    "ko": "오늘 밤 영화 볼래?"
+   }
+  ],
+  "note": "watch a movie도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "open the door",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문을 열다",
+  "meaning_en": "To move a door so you can go through.",
+  "examples": [
+   {
+    "en": "Can you <b>open the door</b>, please?",
+    "ko": "문 좀 열어 줄래?"
+   }
+  ],
+  "note": "close the door는 문을 닫다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get well",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "병이 낫다",
+  "meaning_en": "To become healthy again.",
+  "examples": [
+   {
+    "en": "I hope you <b>get well</b> soon.",
+    "ko": "빨리 낫길 바라."
+   }
+  ],
+  "note": "Get well soon!은 쾌유 인사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get rich",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "부자가 되다",
+  "meaning_en": "To become wealthy.",
+  "examples": [
+   {
+    "en": "He wants to <b>get rich</b> fast.",
+    "ko": "그는 빨리 부자가 되고 싶어 한다."
+   }
+  ],
+  "note": "rich는 부유한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get old",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "나이가 들다",
+  "meaning_en": "To become older.",
+  "examples": [
+   {
+    "en": "Everyone <b>gets old</b> someday.",
+    "ko": "누구나 언젠가 나이가 든다."
+   }
+  ],
+  "note": "grow old도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get dark",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어두워지다",
+  "meaning_en": "To become night.",
+  "examples": [
+   {
+    "en": "It <b>gets dark</b> early in winter.",
+    "ko": "겨울에는 일찍 어두워진다."
+   }
+  ],
+  "note": "get light는 밝아지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get late",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "늦어지다",
+  "meaning_en": "To become late in the day.",
+  "examples": [
+   {
+    "en": "It's <b>getting late</b>; let's go home.",
+    "ko": "시간이 늦었어, 집에 가자."
+   }
+  ],
+  "note": "It's getting late로 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get paid",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "돈을 받다, 월급을 받다",
+  "meaning_en": "To receive money for work.",
+  "examples": [
+   {
+    "en": "I <b>get paid</b> on the 25th.",
+    "ko": "나는 25일에 월급을 받는다."
+   }
+  ],
+  "note": "payday는 월급날이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get hurt",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "다치다",
+  "meaning_en": "To be injured.",
+  "examples": [
+   {
+    "en": "Be careful, or you'll <b>get hurt</b>.",
+    "ko": "조심해, 안 그러면 다쳐."
+   }
+  ],
+  "note": "hurt는 아프게 하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get nervous",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "긴장하다",
+  "meaning_en": "To start feeling worried.",
+  "examples": [
+   {
+    "en": "I <b>get nervous</b> before tests.",
+    "ko": "시험 전에는 긴장된다."
+   }
+  ],
+  "note": "nervous는 긴장한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get stuck",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "꼼짝 못 하게 되다",
+  "meaning_en": "To be unable to move or continue.",
+  "examples": [
+   {
+    "en": "We <b>got stuck</b> in the elevator.",
+    "ko": "우리는 엘리베이터에 갇혔다."
+   }
+  ],
+  "note": "get stuck in traffic은 차가 막히다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "get caught",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "붙잡히다, 들키다",
+  "meaning_en": "To be found doing something wrong.",
+  "examples": [
+   {
+    "en": "He <b>got caught</b> cheating on the test.",
+    "ko": "그는 시험 중 부정행위를 하다 들켰다."
+   }
+  ],
+  "note": "get caught in the rain은 비를 만나다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wrong answer",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "틀린 답",
+  "meaning_en": "An answer that is not correct.",
+  "examples": [
+   {
+    "en": "Sorry, that's the <b>wrong answer</b>.",
+    "ko": "미안, 틀린 답이야."
+   }
+  ],
+  "note": "right answer는 맞는 답이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot bath",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "뜨거운 목욕",
+  "meaning_en": "A bath with hot water.",
+  "examples": [
+   {
+    "en": "A <b>hot bath</b> helps me sleep.",
+    "ko": "뜨거운 물에 목욕하면 잠이 잘 온다."
+   }
+  ],
+  "note": "take a bath는 목욕하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "phone charger",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "휴대폰 충전기",
+  "meaning_en": "A cable to charge your phone.",
+  "examples": [
+   {
+    "en": "Can I borrow your <b>phone charger</b>?",
+    "ko": "휴대폰 충전기 좀 빌릴 수 있어?"
+   }
+  ],
+  "note": "charger만으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "car accident",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "교통사고",
+  "meaning_en": "A crash involving a car.",
+  "examples": [
+   {
+    "en": "He was in a <b>car accident</b> last year.",
+    "ko": "그는 작년에 교통사고를 당했다."
+   }
+  ],
+  "note": "car crash도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "email address",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "이메일 주소",
+  "meaning_en": "The address you use to get emails.",
+  "examples": [
+   {
+    "en": "What's your <b>email address</b>?",
+    "ko": "이메일 주소가 뭐예요?"
+   }
+  ],
+  "note": "@는 at이라고 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "user name",
+  "type": "단어 · 명사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "사용자 이름, 아이디",
+  "meaning_en": "The name you use to log in.",
+  "examples": [
+   {
+    "en": "Enter your <b>user name</b> and password.",
+    "ko": "아이디와 비밀번호를 입력하세요."
+   }
+  ],
+  "note": "ID라고 하면 신분증으로 오해할 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "online class",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "온라인 수업",
+  "meaning_en": "A class taken on the internet.",
+  "examples": [
+   {
+    "en": "I have an <b>online class</b> at 9.",
+    "ko": "9시에 온라인 수업이 있다."
+   }
+  ],
+  "note": "class는 수업이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bad grades",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "나쁜 성적",
+  "meaning_en": "Low marks in school.",
+  "examples": [
+   {
+    "en": "He got <b>bad grades</b> in math.",
+    "ko": "그는 수학 성적이 나빴다."
+   }
+  ],
+  "note": "good grades는 좋은 성적이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "back pain",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "허리 통증",
+  "meaning_en": "Pain in your back.",
+  "examples": [
+   {
+    "en": "Sitting too long gives me <b>back pain</b>.",
+    "ko": "오래 앉아 있으면 허리가 아프다."
+   }
+  ],
+  "note": "back은 등, 허리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "broken arm",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "부러진 팔",
+  "meaning_en": "An arm with a broken bone.",
+  "examples": [
+   {
+    "en": "He has a <b>broken arm</b> from soccer.",
+    "ko": "그는 축구하다 팔이 부러졌다."
+   }
+  ],
+  "note": "break my arm은 팔이 부러지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "brown rice",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "현미",
+  "meaning_en": "Rice with its brown outer layer.",
+  "examples": [
+   {
+    "en": "<b>Brown rice</b> is good for you.",
+    "ko": "현미는 몸에 좋다."
+   }
+  ],
+  "note": "white rice는 백미예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "red meat",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "붉은 고기",
+  "meaning_en": "Meat like beef or lamb.",
+  "examples": [
+   {
+    "en": "I try not to eat too much <b>red meat</b>.",
+    "ko": "붉은 고기를 너무 많이 먹지 않으려고 한다."
+   }
+  ],
+  "note": "white meat는 닭고기 같은 흰 살 고기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "white meat",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "흰 살코기",
+  "meaning_en": "Meat like chicken or turkey.",
+  "examples": [
+   {
+    "en": "Chicken breast is <b>white meat</b>.",
+    "ko": "닭가슴살은 흰 살코기다."
+   }
+  ],
+  "note": "red meat의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "salty food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "짠 음식",
+  "meaning_en": "Food with a lot of salt.",
+  "examples": [
+   {
+    "en": "<b>Salty food</b> makes me thirsty.",
+    "ko": "짠 음식을 먹으면 목이 마르다."
+   }
+  ],
+  "note": "salty는 짠이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "earache",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "귀앓이",
+  "meaning_en": "Pain in the ear.",
+  "examples": [
+   {
+    "en": "The baby is crying because of an <b>earache</b>.",
+    "ko": "아기가 귀가 아파서 울고 있다."
+   }
+  ],
+  "note": "headache, toothache와 같은 구조예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "late dinner",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "늦은 저녁",
+  "meaning_en": "An evening meal eaten late.",
+  "examples": [
+   {
+    "en": "We had a <b>late dinner</b> after the movie.",
+    "ko": "영화 보고 늦은 저녁을 먹었다."
+   }
+  ],
+  "note": "early dinner는 이른 저녁이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "eye test",
+  "type": "단어 · 명사",
+  "context": "건강",
+  "meaning_ko": "시력 검사",
+  "meaning_en": "A check to see how well you see.",
+  "examples": [
+   {
+    "en": "I need an <b>eye test</b> for my license.",
+    "ko": "면허 때문에 시력 검사를 받아야 한다."
+   }
+  ],
+  "note": "eye exam이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sports drink",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "스포츠음료",
+  "meaning_en": "A drink for people who exercise.",
+  "examples": [
+   {
+    "en": "He drank a <b>sports drink</b> after the game.",
+    "ko": "그는 경기 후 스포츠음료를 마셨다."
+   }
+  ],
+  "note": "energy drink는 에너지 음료예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "warm weather",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "따뜻한 날씨",
+  "meaning_en": "Weather that is nicely warm.",
+  "examples": [
+   {
+    "en": "I love <b>warm weather</b>.",
+    "ko": "나는 따뜻한 날씨가 좋다."
+   }
+  ],
+  "note": "warm은 따뜻한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cold weather",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "추운 날씨",
+  "meaning_en": "Weather that is cold.",
+  "examples": [
+   {
+    "en": "Wear a coat in <b>cold weather</b>.",
+    "ko": "추운 날씨에는 코트를 입어라."
+   }
+  ],
+  "note": "cold는 추운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot weather",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "더운 날씨",
+  "meaning_en": "Weather that is very warm.",
+  "examples": [
+   {
+    "en": "Drink water in <b>hot weather</b>.",
+    "ko": "더운 날씨에는 물을 마셔라."
+   }
+  ],
+  "note": "hot은 더운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "double bed",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "더블 침대",
+  "meaning_en": "A bed for two people.",
+  "examples": [
+   {
+    "en": "The room has a <b>double bed</b>.",
+    "ko": "그 방에는 더블 침대가 있다."
+   }
+  ],
+  "note": "호텔 예약에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "single bed",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "싱글 침대",
+  "meaning_en": "A bed for one person.",
+  "examples": [
+   {
+    "en": "My room has a <b>single bed</b>.",
+    "ko": "내 방에는 싱글 침대가 있다."
+   }
+  ],
+  "note": "twin room은 싱글 침대 두 개예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bed sheets",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "침대 시트",
+  "meaning_en": "Large cloths you sleep on.",
+  "examples": [
+   {
+    "en": "I change my <b>bed sheets</b> every week.",
+    "ko": "나는 매주 침대 시트를 간다."
+   }
+  ],
+  "note": "sheets만으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "door lock",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "도어락, 문 잠금장치",
+  "meaning_en": "A lock on a door.",
+  "examples": [
+   {
+    "en": "Our <b>door lock</b> uses a code.",
+    "ko": "우리 집 도어락은 비밀번호식이다."
+   }
+  ],
+  "note": "digital door lock이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "broken window",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깨진 창문",
+  "meaning_en": "A window with broken glass.",
+  "examples": [
+   {
+    "en": "Who made this <b>broken window</b>?",
+    "ko": "누가 창문을 깼어?"
+   }
+  ],
+  "note": "break a window는 창문을 깨다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "new neighbor",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새 이웃",
+  "meaning_en": "A person who just moved in nearby.",
+  "examples": [
+   {
+    "en": "We have a <b>new neighbor</b>.",
+    "ko": "새 이웃이 이사 왔다."
+   }
+  ],
+  "note": "neighbor는 이웃이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cloudy sky",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "흐린 하늘",
+  "meaning_en": "A sky full of clouds.",
+  "examples": [
+   {
+    "en": "The <b>cloudy sky</b> means rain.",
+    "ko": "흐린 하늘을 보니 비가 오겠다."
+   }
+  ],
+  "note": "cloudy는 흐린이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flower pot",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "화분",
+  "meaning_en": "A pot for growing a plant.",
+  "examples": [
+   {
+    "en": "I put the <b>flower pot</b> by the window.",
+    "ko": "화분을 창가에 놓았다."
+   }
+  ],
+  "note": "flowerpot으로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "light snow",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가벼운 눈",
+  "meaning_en": "A small amount of snow.",
+  "examples": [
+   {
+    "en": "There was <b>light snow</b> this morning.",
+    "ko": "오늘 아침 눈이 조금 내렸다."
+   }
+  ],
+  "note": "heavy snow는 폭설이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "true love",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "진정한 사랑",
+  "meaning_en": "Real and deep love.",
+  "examples": [
+   {
+    "en": "They found <b>true love</b>.",
+    "ko": "그들은 진정한 사랑을 찾았다."
+   }
+  ],
+  "note": "true는 진짜의예요."
+ }
+]

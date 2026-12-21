@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "fast car",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빠른 차",
+  "meaning_en": "A car that goes very quickly.",
+  "examples": [
+   {
+    "en": "He loves <b>fast cars</b>.",
+    "ko": "그는 빠른 차를 좋아한다."
+   }
+  ],
+  "note": "fast는 빠른이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "long line",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "긴 줄",
+  "meaning_en": "Many people waiting one after another.",
+  "examples": [
+   {
+    "en": "There's a <b>long line</b> at the bakery.",
+    "ko": "빵집에 줄이 길다."
+   }
+  ],
+  "note": "영국은 queue라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "short line",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "짧은 줄",
+  "meaning_en": "Only a few people waiting.",
+  "examples": [
+   {
+    "en": "Let's go to the <b>short line</b>.",
+    "ko": "줄 짧은 데로 가자."
+   }
+  ],
+  "note": "long line의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "big family",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "대가족",
+  "meaning_en": "A family with many people.",
+  "examples": [
+   {
+    "en": "I come from a <b>big family</b>.",
+    "ko": "나는 대가족 출신이다."
+   }
+  ],
+  "note": "large family도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "small family",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "소가족",
+  "meaning_en": "A family with few people.",
+  "examples": [
+   {
+    "en": "We're a <b>small family</b> of three.",
+    "ko": "우리는 세 식구다."
+   }
+  ],
+  "note": "big family의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "nice day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "좋은 날",
+  "meaning_en": "A day with good weather or good things.",
+  "examples": [
+   {
+    "en": "It's a <b>nice day</b> for a walk.",
+    "ko": "산책하기 좋은 날이다."
+   }
+  ],
+  "note": "Have a nice day!는 작별 인사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bad day",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "운 나쁜 날",
+  "meaning_en": "A day when things go wrong.",
+  "examples": [
+   {
+    "en": "I'm having a <b>bad day</b>.",
+    "ko": "오늘 일진이 안 좋다."
+   }
+  ],
+  "note": "rough day도 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "happy face",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "행복한 얼굴",
+  "meaning_en": "A face that shows joy.",
+  "examples": [
+   {
+    "en": "Draw a <b>happy face</b> on the card.",
+    "ko": "카드에 웃는 얼굴을 그려."
+   }
+  ],
+  "note": "smiley face는 스마일 그림이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sad face",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "슬픈 얼굴",
+  "meaning_en": "A face that shows sadness.",
+  "examples": [
+   {
+    "en": "Why the <b>sad face</b>?",
+    "ko": "왜 그렇게 슬픈 얼굴이야?"
+   }
+  ],
+  "note": "long face도 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "angry face",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "화난 얼굴",
+  "meaning_en": "A face that shows anger.",
+  "examples": [
+   {
+    "en": "He made an <b>angry face</b>.",
+    "ko": "그는 화난 얼굴을 했다."
+   }
+  ],
+  "note": "make a face는 얼굴을 찡그리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sad story",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "슬픈 이야기",
+  "meaning_en": "A story that makes you cry.",
+  "examples": [
+   {
+    "en": "The book tells a <b>sad story</b>.",
+    "ko": "그 책은 슬픈 이야기를 들려준다."
+   }
+  ],
+  "note": "story는 이야기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "favorite song",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가장 좋아하는 노래",
+  "meaning_en": "The song you like best.",
+  "examples": [
+   {
+    "en": "This is my <b>favorite song</b>!",
+    "ko": "이거 내가 제일 좋아하는 노래야!"
+   }
+  ],
+  "note": "영국은 favourite로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "favorite food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "가장 좋아하는 음식",
+  "meaning_en": "The food you like best.",
+  "examples": [
+   {
+    "en": "Pizza is my <b>favorite food</b>.",
+    "ko": "피자는 내가 제일 좋아하는 음식이다."
+   }
+  ],
+  "note": "What's your favorite food?로 자주 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "favorite color",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가장 좋아하는 색",
+  "meaning_en": "The color you like best.",
+  "examples": [
+   {
+    "en": "What's your <b>favorite color</b>?",
+    "ko": "제일 좋아하는 색이 뭐야?"
+   }
+  ],
+  "note": "영국은 colour로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "favorite movie",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "가장 좋아하는 영화",
+  "meaning_en": "The movie you like best.",
+  "examples": [
+   {
+    "en": "My <b>favorite movie</b> is an old cartoon.",
+    "ko": "내가 제일 좋아하는 영화는 옛날 만화 영화다."
+   }
+  ],
+  "note": "film이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "favorite book",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "가장 좋아하는 책",
+  "meaning_en": "The book you like best.",
+  "examples": [
+   {
+    "en": "I've read my <b>favorite book</b> ten times.",
+    "ko": "제일 좋아하는 책을 열 번 읽었다."
+   }
+  ],
+  "note": "favorite는 가장 좋아하는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "favorite season",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가장 좋아하는 계절",
+  "meaning_en": "The time of year you like best.",
+  "examples": [
+   {
+    "en": "Fall is my <b>favorite season</b>.",
+    "ko": "가을이 내가 제일 좋아하는 계절이다."
+   }
+  ],
+  "note": "season은 계절이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "school gate",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "교문",
+  "meaning_en": "The gate at the entrance of a school.",
+  "examples": [
+   {
+    "en": "I'll meet you at the <b>school gate</b>.",
+    "ko": "교문에서 만나자."
+   }
+  ],
+  "note": "gate는 문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "science test",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "과학 시험",
+  "meaning_en": "A test about science.",
+  "examples": [
+   {
+    "en": "I have a <b>science test</b> tomorrow.",
+    "ko": "내일 과학 시험이 있다."
+   }
+  ],
+  "note": "test 앞에 과목을 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spelling test",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "받아쓰기 시험",
+  "meaning_en": "A test on how to spell words.",
+  "examples": [
+   {
+    "en": "She got 100 on her <b>spelling test</b>.",
+    "ko": "그녀는 받아쓰기 시험에서 100점을 받았다."
+   }
+  ],
+  "note": "spell은 철자를 말하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dinner time",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "저녁 시간",
+  "meaning_en": "The time when people eat dinner.",
+  "examples": [
+   {
+    "en": "Come home by <b>dinner time</b>.",
+    "ko": "저녁 시간까지 집에 와."
+   }
+  ],
+  "note": "dinnertime으로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bath time",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "목욕 시간",
+  "meaning_en": "The time to take a bath.",
+  "examples": [
+   {
+    "en": "<b>Bath time</b> is at seven for the kids.",
+    "ko": "아이들 목욕 시간은 7시다."
+   }
+  ],
+  "note": "bathtime으로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "break time",
+  "type": "단어 · 명사",
+  "context": "학교",
+  "meaning_ko": "쉬는 시간",
+  "meaning_en": "A short time to rest.",
+  "examples": [
+   {
+    "en": "We play soccer at <b>break time</b>.",
+    "ko": "우리는 쉬는 시간에 축구를 한다."
+   }
+  ],
+  "note": "recess는 학교 쉬는 시간이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "birthday card",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "생일 카드",
+  "meaning_en": "A card you give on someone's birthday.",
+  "examples": [
+   {
+    "en": "I wrote my mom a <b>birthday card</b>.",
+    "ko": "엄마에게 생일 카드를 썼다."
+   }
+  ],
+  "note": "birthday present는 생일 선물이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "New Year's Day",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "새해 첫날",
+  "meaning_en": "January 1st.",
+  "examples": [
+   {
+    "en": "We eat rice cake soup on <b>New Year's Day</b>.",
+    "ko": "새해 첫날에 떡국을 먹는다."
+   }
+  ],
+  "note": "New Year's Eve는 12월 31일이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "family trip",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "가족 여행",
+  "meaning_en": "A trip taken with your family.",
+  "examples": [
+   {
+    "en": "We took a <b>family trip</b> to Gangwon-do.",
+    "ko": "우리는 강원도로 가족 여행을 갔다."
+   }
+  ],
+  "note": "family vacation도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "beach trip",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "바다 여행",
+  "meaning_en": "A trip to the beach.",
+  "examples": [
+   {
+    "en": "Let's plan a <b>beach trip</b> this summer.",
+    "ko": "이번 여름에 바다 여행을 계획하자."
+   }
+  ],
+  "note": "beach는 해변이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "picnic basket",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "소풍 바구니",
+  "meaning_en": "A basket for carrying picnic food.",
+  "examples": [
+   {
+    "en": "Mom packed the <b>picnic basket</b>.",
+    "ko": "엄마가 소풍 바구니를 쌌다."
+   }
+  ],
+  "note": "picnic은 소풍이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chocolate bar",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "초콜릿 바",
+  "meaning_en": "A long piece of chocolate.",
+  "examples": [
+   {
+    "en": "I ate a <b>chocolate bar</b> after school.",
+    "ko": "방과 후에 초콜릿 바를 먹었다."
+   }
+  ],
+  "note": "candy bar라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot soup",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "뜨거운 국",
+  "meaning_en": "Soup that is very warm.",
+  "examples": [
+   {
+    "en": "<b>Hot soup</b> is perfect on cold days.",
+    "ko": "추운 날엔 뜨거운 국이 최고다."
+   }
+  ],
+  "note": "soup은 국, 수프예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "warm milk",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "따뜻한 우유",
+  "meaning_en": "Milk that has been heated.",
+  "examples": [
+   {
+    "en": "<b>Warm milk</b> helps me sleep.",
+    "ko": "따뜻한 우유를 마시면 잠이 잘 온다."
+   }
+  ],
+  "note": "warm은 따뜻한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "black coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "블랙커피",
+  "meaning_en": "Coffee without milk or sugar.",
+  "examples": [
+   {
+    "en": "I drink <b>black coffee</b> every morning.",
+    "ko": "나는 매일 아침 블랙커피를 마신다."
+   }
+  ],
+  "note": "Americano와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fresh bread",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "갓 구운 빵",
+  "meaning_en": "Bread that was just made.",
+  "examples": [
+   {
+    "en": "I love the smell of <b>fresh bread</b>.",
+    "ko": "갓 구운 빵 냄새가 정말 좋다."
+   }
+  ],
+  "note": "fresh는 신선한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sweet apple",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "달콤한 사과",
+  "meaning_en": "An apple that tastes sweet.",
+  "examples": [
+   {
+    "en": "This is a really <b>sweet apple</b>.",
+    "ko": "이거 정말 단 사과다."
+   }
+  ],
+  "note": "sweet은 단이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sour lemon",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "신 레몬",
+  "meaning_en": "A lemon that tastes sour.",
+  "examples": [
+   {
+    "en": "A <b>sour lemon</b> made her face scrunch up.",
+    "ko": "신 레몬을 먹고 그녀가 얼굴을 찡그렸다."
+   }
+  ],
+  "note": "sour는 신이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spicy noodles",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "매운 국수",
+  "meaning_en": "Noodles with a hot taste.",
+  "examples": [
+   {
+    "en": "I can eat <b>spicy noodles</b> every day.",
+    "ko": "나는 매운 국수를 매일 먹을 수 있다."
+   }
+  ],
+  "note": "spicy는 매운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cheese pizza",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "치즈 피자",
+  "meaning_en": "Pizza with cheese on top.",
+  "examples": [
+   {
+    "en": "Let's order a <b>cheese pizza</b>.",
+    "ko": "치즈 피자 시키자."
+   }
+  ],
+  "note": "topping은 피자 위에 올리는 재료예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chicken soup",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "닭고기 수프",
+  "meaning_en": "Soup made with chicken.",
+  "examples": [
+   {
+    "en": "Mom makes <b>chicken soup</b> when I'm sick.",
+    "ko": "엄마는 내가 아프면 닭고기 수프를 만들어 주신다."
+   }
+  ],
+  "note": "감기에 좋은 음식으로 유명해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fruit salad",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "과일 샐러드",
+  "meaning_en": "A dish of mixed fruit pieces.",
+  "examples": [
+   {
+    "en": "We had <b>fruit salad</b> for dessert.",
+    "ko": "후식으로 과일 샐러드를 먹었다."
+   }
+  ],
+  "note": "salad는 샐러드예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "vegetable soup",
+  "type": "단어 · 명사",
+  "context": "음식",
+  "meaning_ko": "채소 수프",
+  "meaning_en": "Soup made with vegetables.",
+  "examples": [
+   {
+    "en": "This <b>vegetable soup</b> is very healthy.",
+    "ko": "이 채소 수프는 아주 건강하다."
+   }
+  ],
+  "note": "vegetable은 채소예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "soccer ball",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "축구공",
+  "meaning_en": "A ball used to play soccer.",
+  "examples": [
+   {
+    "en": "He kicked the <b>soccer ball</b> over the fence.",
+    "ko": "그는 축구공을 울타리 너머로 찼다."
+   }
+  ],
+  "note": "영국은 football이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tennis racket",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "테니스 라켓",
+  "meaning_en": "A tool used to hit a tennis ball.",
+  "examples": [
+   {
+    "en": "I need a new <b>tennis racket</b>.",
+    "ko": "새 테니스 라켓이 필요하다."
+   }
+  ],
+  "note": "racquet으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "park bench",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "공원 벤치",
+  "meaning_en": "A long seat in a park.",
+  "examples": [
+   {
+    "en": "We ate lunch on a <b>park bench</b>.",
+    "ko": "우리는 공원 벤치에서 점심을 먹었다."
+   }
+  ],
+  "note": "bench는 긴 의자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bus driver",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "버스 기사",
+  "meaning_en": "A person who drives a bus.",
+  "examples": [
+   {
+    "en": "The <b>bus driver</b> said hello to us.",
+    "ko": "버스 기사님이 우리에게 인사했다."
+   }
+  ],
+  "note": "driver는 운전자예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "taxi driver",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "택시 기사",
+  "meaning_en": "A person who drives a taxi.",
+  "examples": [
+   {
+    "en": "The <b>taxi driver</b> knew a shortcut.",
+    "ko": "택시 기사님이 지름길을 알고 있었다."
+   }
+  ],
+  "note": "cab driver라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mail carrier",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "우체부, 집배원",
+  "meaning_en": "A person who delivers mail.",
+  "examples": [
+   {
+    "en": "The <b>mail carrier</b> comes at noon.",
+    "ko": "집배원은 정오에 온다."
+   }
+  ],
+  "note": "mailman이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cold water",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "차가운 물",
+  "meaning_en": "Water that is cold.",
+  "examples": [
+   {
+    "en": "Can I have a glass of <b>cold water</b>?",
+    "ko": "찬물 한 잔 주실래요?"
+   }
+  ],
+  "note": "cold drink는 찬 음료예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wash your hands",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "손을 씻다",
+  "meaning_en": "To clean your hands with water and soap.",
+  "examples": [
+   {
+    "en": "<b>Wash your hands</b> before you eat.",
+    "ko": "먹기 전에 손을 씻어라."
+   }
+  ],
+  "note": "wash one's hands of는 손을 떼다라는 관용구예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dry your hands",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손을 말리다",
+  "meaning_en": "To make your wet hands dry.",
+  "examples": [
+   {
+    "en": "<b>Dry your hands</b> with this towel.",
+    "ko": "이 수건으로 손을 닦아."
+   }
+  ],
+  "note": "dry는 말리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pack a bag",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "가방을 싸다",
+  "meaning_en": "To put things into a bag for a trip.",
+  "examples": [
+   {
+    "en": "<b>Pack a bag</b>; we leave tonight.",
+    "ko": "가방 싸, 오늘 밤에 떠나."
+   }
+  ],
+  "note": "pack은 짐을 싸다예요."
+ }
+]

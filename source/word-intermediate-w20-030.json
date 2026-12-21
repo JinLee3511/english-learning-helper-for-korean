@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "delete a post",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "게시물을 삭제하다",
+  "meaning_en": "To remove something you posted online.",
+  "examples": [
+   {
+    "en": "She <b>deleted the post</b> after an hour.",
+    "ko": "그녀는 한 시간 뒤 게시물을 지웠다."
+   }
+  ],
+  "note": "take down a post도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gain followers",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "팔로워가 늘다",
+  "meaning_en": "To get more people following your account.",
+  "examples": [
+   {
+    "en": "He <b>gained</b> 1,000 <b>followers</b> in a week.",
+    "ko": "그는 일주일 만에 팔로워가 천 명 늘었다."
+   }
+  ],
+  "note": "grow your following도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose followers",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "팔로워가 줄다",
+  "meaning_en": "To have people stop following you.",
+  "examples": [
+   {
+    "en": "She <b>lost followers</b> after the ad.",
+    "ko": "그 광고 이후 그녀의 팔로워가 줄었다."
+   }
+  ],
+  "note": "unfollow는 팔로우 취소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "report a post",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "게시물을 신고하다",
+  "meaning_en": "To tell a site that a post breaks the rules.",
+  "examples": [
+   {
+    "en": "I <b>reported the post</b> for hate speech.",
+    "ko": "혐오 발언으로 그 게시물을 신고했다."
+   }
+  ],
+  "note": "report는 신고하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "send a friend request",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "친구 신청을 보내다",
+  "meaning_en": "To ask to connect on social media.",
+  "examples": [
+   {
+    "en": "My boss <b>sent</b> me <b>a friend request</b>.",
+    "ko": "상사가 나한테 친구 신청을 보냈다."
+   }
+  ],
+  "note": "friend가 동사로도 쓰여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "accept a friend request",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "친구 신청을 수락하다",
+  "meaning_en": "To agree to connect with someone online.",
+  "examples": [
+   {
+    "en": "Should I <b>accept</b> his <b>friend request</b>?",
+    "ko": "그 사람 친구 신청 받아 줄까?"
+   }
+  ],
+  "note": "ignore a request는 무시하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "typing indicator",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "입력 중 표시",
+  "meaning_en": "The dots showing someone is typing.",
+  "examples": [
+   {
+    "en": "The <b>typing indicator</b> appeared and vanished.",
+    "ko": "입력 중 표시가 떴다가 사라졌다."
+   }
+  ],
+  "note": "'...'로 보이는 그 표시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swipe right",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "오른쪽으로 넘기다, 좋아요",
+  "meaning_en": "To like someone on a dating app.",
+  "examples": [
+   {
+    "en": "I <b>swiped right</b> on him, and we matched.",
+    "ko": "그에게 오른쪽으로 넘겼더니 매칭됐다."
+   }
+  ],
+  "note": "swipe left는 거절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scroll through",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "스크롤해서 훑어보다",
+  "meaning_en": "To move down a screen looking at things.",
+  "examples": [
+   {
+    "en": "I <b>scrolled through</b> my feed before bed.",
+    "ko": "자기 전에 피드를 쭉 내려 봤다."
+   }
+  ],
+  "note": "scroll은 화면을 넘기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "refresh the page",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "새로고침하다",
+  "meaning_en": "To reload a web page.",
+  "examples": [
+   {
+    "en": "<b>Refresh the page</b> if it doesn't load.",
+    "ko": "안 뜨면 새로고침해 봐."
+   }
+  ],
+  "note": "reload라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "delete an app",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "앱을 삭제하다",
+  "meaning_en": "To remove an app from your phone.",
+  "examples": [
+   {
+    "en": "I <b>deleted the app</b> to stop wasting time.",
+    "ko": "시간 낭비를 그만하려고 앱을 지웠다."
+   }
+  ],
+  "note": "uninstall도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "forget your password",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "비밀번호를 잊다",
+  "meaning_en": "To not remember your password.",
+  "examples": [
+   {
+    "en": "Click here if you <b>forgot your password</b>.",
+    "ko": "비밀번호를 잊으셨다면 여기를 누르세요."
+   }
+  ],
+  "note": "reset your password로 이어져요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "enter a code",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "코드를 입력하다",
+  "meaning_en": "To type a code.",
+  "examples": [
+   {
+    "en": "<b>Enter the code</b> we sent to your phone.",
+    "ko": "휴대폰으로 보낸 코드를 입력하세요."
+   }
+  ],
+  "note": "enter는 입력하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "verify your email",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "이메일을 인증하다",
+  "meaning_en": "To confirm your email address is real.",
+  "examples": [
+   {
+    "en": "Please <b>verify your email</b> to continue.",
+    "ko": "계속하려면 이메일을 인증해 주세요."
+   }
+  ],
+  "note": "verify는 확인하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear your history",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "기록을 지우다",
+  "meaning_en": "To delete your browsing history.",
+  "examples": [
+   {
+    "en": "He <b>cleared his</b> search <b>history</b>.",
+    "ko": "그는 검색 기록을 지웠다."
+   }
+  ],
+  "note": "clear는 비우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apply a filter",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "필터를 적용하다",
+  "meaning_en": "To add an effect to a photo.",
+  "examples": [
+   {
+    "en": "She <b>applied a filter</b> to every selfie.",
+    "ko": "그녀는 셀카마다 필터를 씌웠다."
+   }
+  ],
+  "note": "no filter는 무보정이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "upload a file",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "파일을 올리다",
+  "meaning_en": "To send a file to a website or server.",
+  "examples": [
+   {
+    "en": "<b>Upload the file</b> to the shared folder.",
+    "ko": "공유 폴더에 파일을 올려 줘."
+   }
+  ],
+  "note": "download의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mute your mic",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "마이크를 끄다",
+  "meaning_en": "To turn off your microphone on a call.",
+  "examples": [
+   {
+    "en": "Please <b>mute your mic</b> when not speaking.",
+    "ko": "말하지 않을 때는 마이크를 꺼 주세요."
+   }
+  ],
+  "note": "You're on mute!는 '음소거 돼 있어요!'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "join a call",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "통화에 참여하다",
+  "meaning_en": "To enter an online meeting.",
+  "examples": [
+   {
+    "en": "I'll <b>join the call</b> in five minutes.",
+    "ko": "5분 뒤에 통화에 들어갈게요."
+   }
+  ],
+  "note": "hop on a call은 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop a call",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "전화가 끊기다",
+  "meaning_en": "To lose a phone connection by accident.",
+  "examples": [
+   {
+    "en": "My phone keeps <b>dropping calls</b>.",
+    "ko": "내 폰은 자꾸 통화가 끊긴다."
+   }
+  ],
+  "note": "dropped call은 끊긴 통화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hang up the phone",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "전화를 끊다",
+  "meaning_en": "To end a phone call.",
+  "examples": [
+   {
+    "en": "Don't <b>hang up the phone</b> yet!",
+    "ko": "아직 전화 끊지 마!"
+   }
+  ],
+  "note": "hang up on someone은 일방적으로 끊다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reply late",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "답장을 늦게 하다",
+  "meaning_en": "To answer a message after a long time.",
+  "examples": [
+   {
+    "en": "Sorry for <b>replying late</b>.",
+    "ko": "답장 늦어서 미안해."
+   }
+  ],
+  "note": "late reply는 명사형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave someone on read",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "읽씹하다",
+  "meaning_en": "To read a message and not answer.",
+  "examples": [
+   {
+    "en": "She <b>left me on read</b> all day.",
+    "ko": "그녀가 하루 종일 읽씹했다."
+   }
+  ],
+  "note": "읽음 표시만 남긴다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crack your screen",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "화면을 깨뜨리다",
+  "meaning_en": "To break your phone's glass.",
+  "examples": [
+   {
+    "en": "I <b>cracked my screen</b> again.",
+    "ko": "폰 화면을 또 깨뜨렸다."
+   }
+  ],
+  "note": "cracked screen은 깨진 화면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "declare goods",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "물품을 신고하다",
+  "meaning_en": "To tell customs what you're bringing in.",
+  "examples": [
+   {
+    "en": "Do you have any <b>goods</b> to <b>declare</b>?",
+    "ko": "신고할 물품 있으세요?"
+   }
+  ],
+  "note": "nothing to declare는 신고할 것 없음이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "land safely",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "무사히 착륙하다",
+  "meaning_en": "To arrive by plane without problems.",
+  "examples": [
+   {
+    "en": "Text me when you <b>land safely</b>.",
+    "ko": "무사히 도착하면 문자해."
+   }
+  ],
+  "note": "touch down도 착륙하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get airsick",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비행기 멀미를 하다",
+  "meaning_en": "To feel sick on a plane.",
+  "examples": [
+   {
+    "en": "I always <b>get airsick</b> on small planes.",
+    "ko": "작은 비행기를 타면 늘 멀미가 난다."
+   }
+  ],
+  "note": "airsick bag은 멀미 봉투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get carsick",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "차멀미를 하다",
+  "meaning_en": "To feel sick in a car.",
+  "examples": [
+   {
+    "en": "Kids often <b>get carsick</b> on long drives.",
+    "ko": "아이들은 장거리 운전에 차멀미를 자주 한다."
+   }
+  ],
+  "note": "motion sickness가 통칭이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get seasick",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "뱃멀미를 하다",
+  "meaning_en": "To feel sick on a boat.",
+  "examples": [
+   {
+    "en": "Take a pill if you <b>get seasick</b>.",
+    "ko": "뱃멀미를 하면 약을 먹어."
+   }
+  ],
+  "note": "sea는 바다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "upgrade a room",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "객실을 업그레이드하다",
+  "meaning_en": "To move to a better hotel room.",
+  "examples": [
+   {
+    "en": "They <b>upgraded</b> our <b>room</b> for free.",
+    "ko": "무료로 객실을 업그레이드해 줬다."
+   }
+  ],
+  "note": "get upgraded는 업그레이드받다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "see the sights",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "관광하다",
+  "meaning_en": "To visit famous places.",
+  "examples": [
+   {
+    "en": "We spent the day <b>seeing the sights</b>.",
+    "ko": "우리는 하루 종일 관광을 했다."
+   }
+  ],
+  "note": "sightseeing은 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get off at the next stop",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "다음 정거장에서 내리다",
+  "meaning_en": "To leave the bus or train at the next station.",
+  "examples": [
+   {
+    "en": "We need to <b>get off at the next stop</b>.",
+    "ko": "다음 정거장에서 내려야 해."
+   }
+  ],
+  "note": "get on은 타다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "transfer to another line",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "다른 노선으로 갈아타다",
+  "meaning_en": "To change subway lines.",
+  "examples": [
+   {
+    "en": "<b>Transfer to</b> Line 2 at City Hall.",
+    "ko": "시청에서 2호선으로 갈아타세요."
+   }
+  ],
+  "note": "transfer는 환승하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose connection",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "연결이 끊기다",
+  "meaning_en": "To stop being connected to the internet or a call.",
+  "examples": [
+   {
+    "en": "Sorry, I <b>lost connection</b> for a minute.",
+    "ko": "죄송해요, 잠깐 연결이 끊겼어요."
+   }
+  ],
+  "note": "You're breaking up은 소리가 끊긴다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill out a customs form",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "세관 신고서를 작성하다",
+  "meaning_en": "To complete the form for customs.",
+  "examples": [
+   {
+    "en": "Please <b>fill out a customs form</b> before landing.",
+    "ko": "착륙 전에 세관 신고서를 작성해 주세요."
+   }
+  ],
+  "note": "fill in이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take a screenshot",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "화면을 캡처하다",
+  "meaning_en": "To save an image of your screen.",
+  "examples": [
+   {
+    "en": "I <b>took a screenshot</b> of the message.",
+    "ko": "그 메시지를 캡처했다."
+   }
+  ],
+  "note": "screencap이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make time",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "시간을 내다",
+  "meaning_en": "To find time for something despite being busy.",
+  "examples": [
+   {
+    "en": "Always <b>make time</b> for your family.",
+    "ko": "가족을 위해서는 늘 시간을 내라."
+   }
+  ],
+  "note": "make time for로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "find time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시간을 찾다",
+  "meaning_en": "To manage to have time.",
+  "examples": [
+   {
+    "en": "I can't <b>find time</b> to exercise.",
+    "ko": "운동할 시간이 안 난다."
+   }
+  ],
+  "note": "부정문에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buy time",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "시간을 벌다",
+  "meaning_en": "To delay something to get more time.",
+  "examples": [
+   {
+    "en": "He made excuses to <b>buy time</b>.",
+    "ko": "그는 시간을 벌려고 핑계를 댔다."
+   }
+  ],
+  "note": "stall과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "avoid the crowds",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "인파를 피하다",
+  "meaning_en": "To go when places aren't busy.",
+  "examples": [
+   {
+    "en": "Go early to <b>avoid the crowds</b>.",
+    "ko": "인파를 피하려면 일찍 가."
+   }
+  ],
+  "note": "crowd는 군중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "beat the heat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "더위를 이기다",
+  "meaning_en": "To stay cool in hot weather.",
+  "examples": [
+   {
+    "en": "We went swimming to <b>beat the heat</b>.",
+    "ko": "더위를 식히려고 수영하러 갔다."
+   }
+  ],
+  "note": "beat는 이기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get some sleep",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "잠을 좀 자다",
+  "meaning_en": "To rest by sleeping.",
+  "examples": [
+   {
+    "en": "You should <b>get some sleep</b>.",
+    "ko": "너 잠 좀 자야겠다."
+   }
+  ],
+  "note": "get some rest도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a loss",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "손해를 보다",
+  "meaning_en": "To lose money in business.",
+  "examples": [
+   {
+    "en": "The shop <b>made a loss</b> last year.",
+    "ko": "그 가게는 작년에 손해를 봤다."
+   }
+  ],
+  "note": "make a profit의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make room for",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 위해 자리를 만들다",
+  "meaning_en": "To create space for something.",
+  "examples": [
+   {
+    "en": "I cleared a shelf to <b>make room for</b> books.",
+    "ko": "책을 놓으려고 선반을 비웠다."
+   }
+  ],
+  "note": "room은 공간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make way for",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~에 자리를 내주다",
+  "meaning_en": "To move aside for something new.",
+  "examples": [
+   {
+    "en": "Old houses were torn down to <b>make way for</b> a mall.",
+    "ko": "쇼핑몰을 짓느라 옛 집들이 헐렸다."
+   }
+  ],
+  "note": "길을 비키라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take part in",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 참여하다",
+  "meaning_en": "To join an activity.",
+  "examples": [
+   {
+    "en": "Over 500 people <b>took part in</b> the race.",
+    "ko": "500명 넘게 그 경주에 참가했다."
+   }
+  ],
+  "note": "participate in과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take notice",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "주목하다",
+  "meaning_en": "To pay attention.",
+  "examples": [
+   {
+    "en": "People started to <b>take notice</b> of her work.",
+    "ko": "사람들이 그녀의 작품에 주목하기 시작했다."
+   }
+  ],
+  "note": "take notice of로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take pride in",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~에 자부심을 갖다",
+  "meaning_en": "To feel proud of something.",
+  "examples": [
+   {
+    "en": "He <b>takes pride in</b> his cooking.",
+    "ko": "그는 자기 요리에 자부심이 있다."
+   }
+  ],
+  "note": "pride는 자부심이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "take the blame",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "책임을 지다",
+  "meaning_en": "To accept that something is your fault.",
+  "examples": [
+   {
+    "en": "She <b>took the blame</b> for her team.",
+    "ko": "그녀는 팀을 대신해 책임을 졌다."
+   }
+  ],
+  "note": "take the fall은 대신 뒤집어쓰다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give a hint",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "힌트를 주다",
+  "meaning_en": "To offer a small clue.",
+  "examples": [
+   {
+    "en": "Can you <b>give</b> me <b>a hint</b>?",
+    "ko": "힌트 좀 줄래?"
+   }
+  ],
+  "note": "drop a hint는 넌지시 알리다예요."
+ }
+]

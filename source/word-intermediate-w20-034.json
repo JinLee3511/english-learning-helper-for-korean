@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "hold back tears",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "눈물을 참다",
+  "meaning_en": "To stop yourself from crying.",
+  "examples": [
+   {
+    "en": "She tried hard to <b>hold back tears</b>.",
+    "ko": "그녀는 눈물을 참으려 애썼다."
+   }
+  ],
+  "note": "fight back tears도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wipe away tears",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "눈물을 닦다",
+  "meaning_en": "To dry the tears on your face.",
+  "examples": [
+   {
+    "en": "He <b>wiped away</b> his <b>tears</b> and smiled.",
+    "ko": "그는 눈물을 닦고 웃었다."
+   }
+  ],
+  "note": "wipe는 닦다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give up meat",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "고기를 끊다",
+  "meaning_en": "To stop eating meat.",
+  "examples": [
+   {
+    "en": "I <b>gave up meat</b> two years ago.",
+    "ko": "나는 2년 전에 고기를 끊었다."
+   }
+  ],
+  "note": "go vegetarian과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drink in moderation",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "적당히 마시다",
+  "meaning_en": "To drink alcohol only a little.",
+  "examples": [
+   {
+    "en": "The doctor said to <b>drink in moderation</b>.",
+    "ko": "의사가 술은 적당히 마시라고 했다."
+   }
+  ],
+  "note": "moderation은 절제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "toss and turn",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "뒤척이다",
+  "meaning_en": "To move around in bed, unable to sleep.",
+  "examples": [
+   {
+    "en": "I <b>tossed and turned</b> all night.",
+    "ko": "밤새 뒤척였다."
+   }
+  ],
+  "note": "잠 못 드는 모습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "talk in your sleep",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잠꼬대하다",
+  "meaning_en": "To speak while sleeping.",
+  "examples": [
+   {
+    "en": "You were <b>talking in your sleep</b> last night.",
+    "ko": "너 어젯밤에 잠꼬대했어."
+   }
+  ],
+  "note": "sleepwalk는 몽유병이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snore loudly",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "코를 심하게 골다",
+  "meaning_en": "To make loud noises while sleeping.",
+  "examples": [
+   {
+    "en": "My roommate <b>snores loudly</b>.",
+    "ko": "룸메이트가 코를 심하게 곤다."
+   }
+  ],
+  "note": "snore는 코를 골다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hit the snooze button",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "알람을 다시 미루다",
+  "meaning_en": "To press the button to sleep a few more minutes.",
+  "examples": [
+   {
+    "en": "I <b>hit the snooze button</b> five times.",
+    "ko": "알람을 다섯 번이나 미뤘다."
+   }
+  ],
+  "note": "snooze는 잠깐 자다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "let in some air",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "환기를 하다",
+  "meaning_en": "To open a window for fresh air.",
+  "examples": [
+   {
+    "en": "Open the window and <b>let in some air</b>.",
+    "ko": "창문 열어서 바람 좀 들여."
+   }
+  ],
+  "note": "let in은 들이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "air out the room",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "방을 환기하다",
+  "meaning_en": "To freshen a room by opening windows.",
+  "examples": [
+   {
+    "en": "We <b>aired out the room</b> after painting.",
+    "ko": "페인트칠 후 방을 환기했다."
+   }
+  ],
+  "note": "air가 동사로 쓰였어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn down the music",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "음악 소리를 줄이다",
+  "meaning_en": "To make the music quieter.",
+  "examples": [
+   {
+    "en": "Could you <b>turn down the music</b>?",
+    "ko": "음악 소리 좀 줄여 줄래?"
+   }
+  ],
+  "note": "turn up은 키우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "burst into tears",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "울음을 터뜨리다",
+  "meaning_en": "To suddenly start crying.",
+  "examples": [
+   {
+    "en": "She <b>burst into tears</b> when she heard the news.",
+    "ko": "그녀는 소식을 듣고 울음을 터뜨렸다."
+   }
+  ],
+  "note": "burst out crying도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "break into a smile",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "활짝 웃기 시작하다",
+  "meaning_en": "To suddenly start smiling.",
+  "examples": [
+   {
+    "en": "His face <b>broke into a smile</b>.",
+    "ko": "그의 얼굴에 미소가 번졌다."
+   }
+  ],
+  "note": "break into a run은 갑자기 뛰다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cut down on sugar",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "설탕을 줄이다",
+  "meaning_en": "To eat less sugar.",
+  "examples": [
+   {
+    "en": "I'm trying to <b>cut down on sugar</b>.",
+    "ko": "설탕을 줄이려고 노력 중이다."
+   }
+  ],
+  "note": "cut down on은 줄이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cut back on coffee",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "커피를 줄이다",
+  "meaning_en": "To drink less coffee.",
+  "examples": [
+   {
+    "en": "I <b>cut back on coffee</b> to sleep better.",
+    "ko": "잠을 잘 자려고 커피를 줄였다."
+   }
+  ],
+  "note": "cut back on도 줄이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mumble to yourself",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "혼잣말로 중얼거리다",
+  "meaning_en": "To speak quietly without being clear.",
+  "examples": [
+   {
+    "en": "He was <b>mumbling to himself</b> on the bus.",
+    "ko": "그는 버스에서 혼자 중얼거리고 있었다."
+   }
+  ],
+  "note": "talk to yourself는 혼잣말하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sort out the closet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "옷장을 정리하다",
+  "meaning_en": "To organize a closet.",
+  "examples": [
+   {
+    "en": "This weekend I'll <b>sort out the closet</b>.",
+    "ko": "이번 주말엔 옷장을 정리할 거야."
+   }
+  ],
+  "note": "sort out은 정리하다, 해결하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hang up the laundry",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빨래를 널다",
+  "meaning_en": "To put wet clothes up to dry.",
+  "examples": [
+   {
+    "en": "Can you <b>hang up the laundry</b>?",
+    "ko": "빨래 좀 널어 줄래?"
+   }
+  ],
+  "note": "hang out the washing은 영국식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "separate the recycling",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "분리수거하다",
+  "meaning_en": "To sort recyclable items.",
+  "examples": [
+   {
+    "en": "In Korea, you must <b>separate the recycling</b>.",
+    "ko": "한국에서는 분리수거를 해야 한다."
+   }
+  ],
+  "note": "recycling은 재활용품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "defrost the freezer",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "냉동실 성에를 제거하다",
+  "meaning_en": "To let ice melt in the freezer.",
+  "examples": [
+   {
+    "en": "We need to <b>defrost the freezer</b>.",
+    "ko": "냉동실 성에를 제거해야 한다."
+   }
+  ],
+  "note": "defrost는 해동하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clean out the fridge",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "냉장고를 비우고 청소하다",
+  "meaning_en": "To remove old food from the fridge.",
+  "examples": [
+   {
+    "en": "I <b>cleaned out the fridge</b> and found old cheese.",
+    "ko": "냉장고를 정리하다가 오래된 치즈를 발견했다."
+   }
+  ],
+  "note": "clean out은 싹 치우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soak the dishes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "설거지거리를 물에 불리다",
+  "meaning_en": "To leave dishes in water to loosen food.",
+  "examples": [
+   {
+    "en": "<b>Soak the dishes</b> before you wash them.",
+    "ko": "씻기 전에 그릇을 물에 불려 둬."
+   }
+  ],
+  "note": "soak은 담그다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "refill a glass",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "잔을 다시 채우다",
+  "meaning_en": "To fill a glass again.",
+  "examples": [
+   {
+    "en": "The waiter kept <b>refilling</b> our <b>glasses</b>.",
+    "ko": "웨이터가 계속 잔을 채워 줬다."
+   }
+  ],
+  "note": "free refill은 무료 리필이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "warm up the car",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 예열하다",
+  "meaning_en": "To run the engine before driving in cold weather.",
+  "examples": [
+   {
+    "en": "I <b>warm up the car</b> on winter mornings.",
+    "ko": "겨울 아침엔 차를 예열한다."
+   }
+  ],
+  "note": "warm up은 데우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "honk the horn",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경적을 울리다",
+  "meaning_en": "To press the car horn.",
+  "examples": [
+   {
+    "en": "The driver behind me <b>honked the horn</b>.",
+    "ko": "뒤차 운전자가 경적을 울렸다."
+   }
+  ],
+  "note": "beep도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "signal a turn",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "방향 지시등을 켜다",
+  "meaning_en": "To show you will turn.",
+  "examples": [
+   {
+    "en": "Always <b>signal</b> before you <b>turn</b>.",
+    "ko": "회전하기 전엔 항상 깜빡이를 켜."
+   }
+  ],
+  "note": "turn signal은 방향 지시등이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check the mirrors",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "거울을 확인하다",
+  "meaning_en": "To look in the car mirrors.",
+  "examples": [
+   {
+    "en": "<b>Check the mirrors</b> before changing lanes.",
+    "ko": "차선 변경 전에 거울을 확인해."
+   }
+  ],
+  "note": "side mirror는 사이드미러예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "adjust the seat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "좌석을 조절하다",
+  "meaning_en": "To move a seat to fit you.",
+  "examples": [
+   {
+    "en": "<b>Adjust the seat</b> so you can reach the pedals.",
+    "ko": "페달에 발이 닿도록 좌석을 조절해."
+   }
+  ],
+  "note": "adjust는 조정하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill up with gas",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "기름을 가득 넣다",
+  "meaning_en": "To fill the car's tank with fuel.",
+  "examples": [
+   {
+    "en": "Let's <b>fill up with gas</b> before the trip.",
+    "ko": "여행 전에 기름을 가득 넣자."
+   }
+  ],
+  "note": "영국은 petrol을 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check the oil",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엔진오일을 점검하다",
+  "meaning_en": "To see if the car has enough oil.",
+  "examples": [
+   {
+    "en": "The mechanic <b>checked the oil</b>.",
+    "ko": "정비사가 엔진오일을 점검했다."
+   }
+  ],
+  "note": "oil change는 오일 교환이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top up a card",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "카드를 충전하다",
+  "meaning_en": "To add money to a prepaid card.",
+  "examples": [
+   {
+    "en": "I need to <b>top up</b> my transit <b>card</b>.",
+    "ko": "교통카드를 충전해야 한다."
+   }
+  ],
+  "note": "recharge라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tap your card",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "카드를 찍다",
+  "meaning_en": "To touch your card on a reader.",
+  "examples": [
+   {
+    "en": "Just <b>tap your card</b> here.",
+    "ko": "여기에 카드를 찍으시면 돼요."
+   }
+  ],
+  "note": "contactless payment는 비접촉 결제예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "insert a card",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "카드를 꽂다",
+  "meaning_en": "To put a card into a machine.",
+  "examples": [
+   {
+    "en": "<b>Insert your card</b> and enter your PIN.",
+    "ko": "카드를 넣고 비밀번호를 입력하세요."
+   }
+  ],
+  "note": "insert는 넣다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "enter your PIN",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "비밀번호를 입력하다",
+  "meaning_en": "To type your card's secret number.",
+  "examples": [
+   {
+    "en": "Please <b>enter your PIN</b>.",
+    "ko": "비밀번호를 입력해 주세요."
+   }
+  ],
+  "note": "PIN은 personal identification number예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "print a receipt",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "영수증을 출력하다",
+  "meaning_en": "To get a paper receipt.",
+  "examples": [
+   {
+    "en": "Would you like me to <b>print a receipt</b>?",
+    "ko": "영수증 출력해 드릴까요?"
+   }
+  ],
+  "note": "receipt의 p는 발음하지 않아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give change",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "거스름돈을 주다",
+  "meaning_en": "To return extra money to a customer.",
+  "examples": [
+   {
+    "en": "The cashier <b>gave</b> me the wrong <b>change</b>.",
+    "ko": "계산원이 거스름돈을 잘못 줬다."
+   }
+  ],
+  "note": "change는 잔돈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "round up the total",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "금액을 반올림하다",
+  "meaning_en": "To make the total a higher round number.",
+  "examples": [
+   {
+    "en": "Would you like to <b>round up the total</b> for charity?",
+    "ko": "기부를 위해 금액을 올림하시겠어요?"
+   }
+  ],
+  "note": "round down은 내림이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "split the bill evenly",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "똑같이 나눠 내다",
+  "meaning_en": "To share the cost equally.",
+  "examples": [
+   {
+    "en": "Let's <b>split the bill evenly</b>.",
+    "ko": "계산은 똑같이 나눠 내자."
+   }
+  ],
+  "note": "go Dutch와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "add a tip",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "팁을 추가하다",
+  "meaning_en": "To include extra money for service.",
+  "examples": [
+   {
+    "en": "The screen asked me to <b>add a tip</b>.",
+    "ko": "화면에서 팁을 추가하라고 했다."
+   }
+  ],
+  "note": "tip은 봉사료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave a deposit",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "보증금을 걸다",
+  "meaning_en": "To pay money in advance to hold something.",
+  "examples": [
+   {
+    "en": "We <b>left a deposit</b> for the venue.",
+    "ko": "행사장 예약 보증금을 걸었다."
+   }
+  ],
+  "note": "deposit은 보증금, 예금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "compare reviews",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "후기를 비교하다",
+  "meaning_en": "To look at different reviews side by side.",
+  "examples": [
+   {
+    "en": "I always <b>compare reviews</b> before buying.",
+    "ko": "나는 사기 전에 항상 후기를 비교한다."
+   }
+  ],
+  "note": "review는 후기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rate a product",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "제품을 평가하다",
+  "meaning_en": "To give a product a score.",
+  "examples": [
+   {
+    "en": "Please <b>rate the product</b> from one to five.",
+    "ko": "제품을 1점에서 5점으로 평가해 주세요."
+   }
+  ],
+  "note": "rating은 평점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a delivery",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "택배를 못 받다",
+  "meaning_en": "To not be home when a package arrives.",
+  "examples": [
+   {
+    "en": "I <b>missed the delivery</b> because I was at work.",
+    "ko": "회사에 있어서 택배를 못 받았다."
+   }
+  ],
+  "note": "delivery는 배달이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "unload the dishwasher",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "식기세척기를 비우다",
+  "meaning_en": "To take clean dishes out of the dishwasher.",
+  "examples": [
+   {
+    "en": "It's your turn to <b>unload the dishwasher</b>.",
+    "ko": "식기세척기 비우는 건 네 차례야."
+   }
+  ],
+  "note": "load는 채우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay separately",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "따로 계산하다",
+  "meaning_en": "To each pay for your own part.",
+  "examples": [
+   {
+    "en": "Can we <b>pay separately</b>?",
+    "ko": "따로 계산해도 될까요?"
+   }
+  ],
+  "note": "separate checks라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wash the windshield",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "앞 유리를 닦다",
+  "meaning_en": "To clean the front window of a car.",
+  "examples": [
+   {
+    "en": "The rain helped <b>wash the windshield</b>.",
+    "ko": "비 덕분에 앞 유리가 씻겼다."
+   }
+  ],
+  "note": "영국은 windscreen이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reschedule a delivery",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "배송 일정을 바꾸다",
+  "meaning_en": "To pick a new time for a package to arrive.",
+  "examples": [
+   {
+    "en": "You can <b>reschedule the delivery</b> online.",
+    "ko": "온라인으로 배송 일정을 바꿀 수 있다."
+   }
+  ],
+  "note": "reschedule은 일정을 변경하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "throw away old clothes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "헌 옷을 버리다",
+  "meaning_en": "To get rid of clothes you don't wear.",
+  "examples": [
+   {
+    "en": "I <b>threw away</b> a bag of <b>old clothes</b>.",
+    "ko": "헌 옷 한 봉지를 버렸다."
+   }
+  ],
+  "note": "donate는 기부하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "parallel park",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "평행 주차하다",
+  "meaning_en": "To park beside the curb between two cars.",
+  "examples": [
+   {
+    "en": "I still can't <b>parallel park</b>.",
+    "ko": "나는 아직도 평행 주차를 못 한다."
+   }
+  ],
+  "note": "parallel parking은 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "back out of a driveway",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 후진으로 빼다",
+  "meaning_en": "To drive backward out of a driveway.",
+  "examples": [
+   {
+    "en": "Look both ways when you <b>back out of a driveway</b>.",
+    "ko": "차를 후진으로 뺄 때는 양쪽을 살펴라."
+   }
+  ],
+  "note": "back out은 후진해서 나가다예요."
+ }
+]

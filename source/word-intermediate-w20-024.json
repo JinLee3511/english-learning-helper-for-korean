@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "awkward situation",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "난처한 상황",
+  "meaning_en": "A situation that makes people uncomfortable.",
+  "examples": [
+   {
+    "en": "Running into my ex was an <b>awkward situation</b>.",
+    "ko": "전 애인과 마주친 건 난처한 상황이었다."
+   }
+  ],
+  "note": "awkward는 어색한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "poor choice",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잘못된 선택",
+  "meaning_en": "A bad decision.",
+  "examples": [
+   {
+    "en": "Wearing sandals on the hike was a <b>poor choice</b>.",
+    "ko": "등산에 샌들을 신은 건 잘못된 선택이었다."
+   }
+  ],
+  "note": "poor는 '형편없는'의 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strange feeling",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "이상한 기분",
+  "meaning_en": "An odd sense that something is different.",
+  "examples": [
+   {
+    "en": "I had a <b>strange feeling</b> someone was watching.",
+    "ko": "누가 보고 있는 것 같은 이상한 기분이 들었다."
+   }
+  ],
+  "note": "weird feeling도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "funny feeling",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "묘한 예감",
+  "meaning_en": "A sense that something is wrong or will happen.",
+  "examples": [
+   {
+    "en": "I have a <b>funny feeling</b> about this plan.",
+    "ko": "이 계획에 왠지 느낌이 좋지 않다."
+   }
+  ],
+  "note": "funny가 '웃긴'이 아니라 '이상한'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weird dream",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이상한 꿈",
+  "meaning_en": "A strange dream.",
+  "examples": [
+   {
+    "en": "I had a <b>weird dream</b> about flying fish.",
+    "ko": "날아다니는 물고기가 나오는 이상한 꿈을 꿨다."
+   }
+  ],
+  "note": "have a dream으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad dream",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "나쁜 꿈",
+  "meaning_en": "An unpleasant dream.",
+  "examples": [
+   {
+    "en": "The child woke up from a <b>bad dream</b>.",
+    "ko": "아이가 나쁜 꿈을 꾸고 깼다."
+   }
+  ],
+  "note": "nightmare보다 약한 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lucky guess",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "운 좋게 맞힌 추측",
+  "meaning_en": "A correct guess made by chance.",
+  "examples": [
+   {
+    "en": "I didn't know; it was a <b>lucky guess</b>.",
+    "ko": "몰랐어, 그냥 운 좋게 맞힌 거야."
+   }
+  ],
+  "note": "찍어서 맞혔을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "simple solution",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "간단한 해결책",
+  "meaning_en": "An easy way to fix a problem.",
+  "examples": [
+   {
+    "en": "There's a <b>simple solution</b>: turn it off and on.",
+    "ko": "간단한 해결책이 있어. 껐다 켜면 돼."
+   }
+  ],
+  "note": "easy fix와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "temporary solution",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "임시방편",
+  "meaning_en": "A fix that works only for now.",
+  "examples": [
+   {
+    "en": "Tape is just a <b>temporary solution</b>.",
+    "ko": "테이프는 임시방편일 뿐이다."
+   }
+  ],
+  "note": "stopgap과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "long-term plan",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "장기 계획",
+  "meaning_en": "A plan for the distant future.",
+  "examples": [
+   {
+    "en": "What's your <b>long-term plan</b> for your career?",
+    "ko": "커리어에 대한 장기 계획이 뭐야?"
+   }
+  ],
+  "note": "short-term은 단기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "backup plan",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "대비책",
+  "meaning_en": "A second plan in case the first fails.",
+  "examples": [
+   {
+    "en": "Always have a <b>backup plan</b>.",
+    "ko": "항상 대비책을 마련해 둬라."
+   }
+  ],
+  "note": "Plan B라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "master plan",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "종합 계획",
+  "meaning_en": "A detailed plan for something big.",
+  "examples": [
+   {
+    "en": "The city revealed its <b>master plan</b> for the park.",
+    "ko": "시는 공원 종합 계획을 공개했다."
+   }
+  ],
+  "note": "농담으로 '큰 계획'에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "big plans",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "원대한 계획",
+  "meaning_en": "Exciting plans for the future.",
+  "examples": [
+   {
+    "en": "She has <b>big plans</b> for next year.",
+    "ko": "그녀는 내년에 대한 큰 계획이 있다."
+   }
+  ],
+  "note": "복수형으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fair chance",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "충분한 가능성",
+  "meaning_en": "A reasonable possibility.",
+  "examples": [
+   {
+    "en": "We have a <b>fair chance</b> of winning.",
+    "ko": "우리가 이길 가능성은 꽤 있다."
+   }
+  ],
+  "note": "fair는 '상당한'의 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slim chance",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "희박한 가능성",
+  "meaning_en": "A very small possibility.",
+  "examples": [
+   {
+    "en": "There's only a <b>slim chance</b> he'll come.",
+    "ko": "그가 올 가능성은 희박하다."
+   }
+  ],
+  "note": "slim은 날씬한, 적은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good chance",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "높은 가능성",
+  "meaning_en": "A strong possibility.",
+  "examples": [
+   {
+    "en": "There's a <b>good chance</b> it will rain.",
+    "ko": "비가 올 가능성이 높다."
+   }
+  ],
+  "note": "There's a good chance that ~으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meeting point",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "만나는 장소",
+  "meaning_en": "A place where people agree to meet.",
+  "examples": [
+   {
+    "en": "The fountain is our <b>meeting point</b>.",
+    "ko": "분수대가 우리 만남의 장소야."
+   }
+  ],
+  "note": "meeting place도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "personal reason",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "개인적인 사정",
+  "meaning_en": "A private cause you may not want to explain.",
+  "examples": [
+   {
+    "en": "She left the job for <b>personal reasons</b>.",
+    "ko": "그녀는 개인 사정으로 일을 그만뒀다."
+   }
+  ],
+  "note": "보통 복수형 reasons로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family reasons",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "집안 사정",
+  "meaning_en": "Reasons related to your family.",
+  "examples": [
+   {
+    "en": "He moved back home for <b>family reasons</b>.",
+    "ko": "그는 집안 사정으로 고향에 돌아갔다."
+   }
+  ],
+  "note": "for family reasons로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "health reasons",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "건강상의 이유",
+  "meaning_en": "Reasons related to your health.",
+  "examples": [
+   {
+    "en": "She quit smoking for <b>health reasons</b>.",
+    "ko": "그녀는 건강상의 이유로 담배를 끊었다."
+   }
+  ],
+  "note": "for health reasons로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "safety reasons",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "안전상의 이유",
+  "meaning_en": "Reasons related to keeping people safe.",
+  "examples": [
+   {
+    "en": "The bridge is closed for <b>safety reasons</b>.",
+    "ko": "그 다리는 안전상의 이유로 폐쇄됐다."
+   }
+  ],
+  "note": "for safety reasons로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top priority",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "최우선 사항",
+  "meaning_en": "The most important thing.",
+  "examples": [
+   {
+    "en": "Your safety is our <b>top priority</b>.",
+    "ko": "여러분의 안전이 최우선입니다."
+   }
+  ],
+  "note": "priority는 우선순위예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low priority",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "우선순위가 낮은 일",
+  "meaning_en": "Something less important.",
+  "examples": [
+   {
+    "en": "Cleaning the garage is a <b>low priority</b>.",
+    "ko": "차고 청소는 우선순위가 낮다."
+   }
+  ],
+  "note": "high priority의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "favorite spot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가장 좋아하는 장소",
+  "meaning_en": "A place you like the most.",
+  "examples": [
+   {
+    "en": "This bench is my <b>favorite spot</b> in the park.",
+    "ko": "이 벤치가 공원에서 내가 제일 좋아하는 곳이다."
+   }
+  ],
+  "note": "spot은 장소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "big occasion",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 행사",
+  "meaning_en": "An important event.",
+  "examples": [
+   {
+    "en": "Wear something nice; it's a <b>big occasion</b>.",
+    "ko": "좋은 옷 입어, 큰 행사니까."
+   }
+  ],
+  "note": "occasion은 특별한 때예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ex-boyfriend",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "전 남자친구",
+  "meaning_en": "A man you used to date.",
+  "examples": [
+   {
+    "en": "I saw my <b>ex-boyfriend</b> at the mall.",
+    "ko": "쇼핑몰에서 전 남자친구를 봤다."
+   }
+  ],
+  "note": "줄여서 ex라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ex-girlfriend",
+  "type": "단어 · 명사",
+  "context": "관계",
+  "meaning_ko": "전 여자친구",
+  "meaning_en": "A woman you used to date.",
+  "examples": [
+   {
+    "en": "His <b>ex-girlfriend</b> still calls him.",
+    "ko": "그의 전 여자친구가 아직도 전화한다."
+   }
+  ],
+  "note": "ex-wife는 전처예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "love life",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "연애 생활",
+  "meaning_en": "Your romantic relationships.",
+  "examples": [
+   {
+    "en": "How's your <b>love life</b> these days?",
+    "ko": "요즘 연애는 어때?"
+   }
+  ],
+  "note": "친한 사이에서 묻는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "social life",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "사회생활, 교우 관계",
+  "meaning_en": "Time spent with friends and having fun.",
+  "examples": [
+   {
+    "en": "Work has ruined my <b>social life</b>.",
+    "ko": "일 때문에 친구 만날 시간이 없어졌다."
+   }
+  ],
+  "note": "직장 생활이 아니라 사교 생활이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "personal life",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "사생활",
+  "meaning_en": "Your private life outside work.",
+  "examples": [
+   {
+    "en": "He keeps his <b>personal life</b> private.",
+    "ko": "그는 사생활을 드러내지 않는다."
+   }
+  ],
+  "note": "work life의 반대 의미예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "private life",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사생활",
+  "meaning_en": "The part of life you keep to yourself.",
+  "examples": [
+   {
+    "en": "Celebrities rarely have a <b>private life</b>.",
+    "ko": "연예인은 사생활이 거의 없다."
+   }
+  ],
+  "note": "privacy는 사생활 보호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "real life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "현실",
+  "meaning_en": "The real world, not fiction or online.",
+  "examples": [
+   {
+    "en": "Things don't work like that in <b>real life</b>.",
+    "ko": "현실에서는 그렇게 안 돼."
+   }
+  ],
+  "note": "in real life는 줄여서 IRL이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "golden opportunity",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "절호의 기회",
+  "meaning_en": "An excellent chance.",
+  "examples": [
+   {
+    "en": "This is a <b>golden opportunity</b> to travel.",
+    "ko": "지금이 여행할 절호의 기회다."
+   }
+  ],
+  "note": "golden은 '아주 좋은'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rare opportunity",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "드문 기회",
+  "meaning_en": "A chance that doesn't come often.",
+  "examples": [
+   {
+    "en": "Meeting the author was a <b>rare opportunity</b>.",
+    "ko": "작가를 만난 건 드문 기회였다."
+   }
+  ],
+  "note": "once-in-a-lifetime opportunity도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "casual relationship",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "가벼운 관계",
+  "meaning_en": "A relationship that isn't serious.",
+  "examples": [
+   {
+    "en": "They're in a <b>casual relationship</b>.",
+    "ko": "그들은 가볍게 만나는 사이다."
+   }
+  ],
+  "note": "serious relationship의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go blank",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "머리가 하얘지다",
+  "meaning_en": "To suddenly be unable to think.",
+  "examples": [
+   {
+    "en": "My mind <b>went blank</b> during the test.",
+    "ko": "시험 중에 머리가 하얘졌다."
+   }
+  ],
+  "note": "my mind went blank로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go cold",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "식다",
+  "meaning_en": "To become cold.",
+  "examples": [
+   {
+    "en": "Your coffee is <b>going cold</b>.",
+    "ko": "커피 식고 있어."
+   }
+  ],
+  "note": "비유로 '관계가 식다'에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go solo",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "홀로서기하다",
+  "meaning_en": "To start working alone.",
+  "examples": [
+   {
+    "en": "The singer <b>went solo</b> after the band split.",
+    "ko": "그 가수는 밴드 해체 후 솔로로 나섰다."
+   }
+  ],
+  "note": "solo career는 솔로 활동이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "come easy",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "쉽게 되다",
+  "meaning_en": "To be easy to do or get.",
+  "examples": [
+   {
+    "en": "Success didn't <b>come easy</b> for her.",
+    "ko": "그녀에게 성공은 쉽게 오지 않았다."
+   }
+  ],
+  "note": "주로 부정문에서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "come close",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "거의 ~할 뻔하다",
+  "meaning_en": "To almost do something.",
+  "examples": [
+   {
+    "en": "I <b>came close</b> to winning the prize.",
+    "ko": "하마터면 상을 탈 뻔했다."
+   }
+  ],
+  "note": "come close to -ing로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn nasty",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "험악해지다",
+  "meaning_en": "To become unpleasant or aggressive.",
+  "examples": [
+   {
+    "en": "The argument <b>turned nasty</b>.",
+    "ko": "말다툼이 험악해졌다."
+   }
+  ],
+  "note": "nasty는 고약한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn violent",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "폭력적으로 변하다",
+  "meaning_en": "To start involving violence.",
+  "examples": [
+   {
+    "en": "The protest <b>turned violent</b>.",
+    "ko": "시위가 폭력 사태로 번졌다."
+   }
+  ],
+  "note": "뉴스에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grow up fast",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "빨리 철들다",
+  "meaning_en": "To become mature at a young age.",
+  "examples": [
+   {
+    "en": "Kids <b>grow up fast</b> these days.",
+    "ko": "요즘 애들은 빨리 큰다."
+   }
+  ],
+  "note": "자녀 얘기에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grow closer",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "더 가까워지다",
+  "meaning_en": "To become more emotionally connected.",
+  "examples": [
+   {
+    "en": "We <b>grew closer</b> during the trip.",
+    "ko": "여행하면서 우리는 더 가까워졌다."
+   }
+  ],
+  "note": "grow apart는 멀어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get pregnant",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "임신하다",
+  "meaning_en": "To begin carrying a baby.",
+  "examples": [
+   {
+    "en": "She <b>got pregnant</b> last spring.",
+    "ko": "그녀는 지난봄에 임신했다."
+   }
+  ],
+  "note": "be expecting도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get burned",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "데다, 크게 손해 보다",
+  "meaning_en": "To be hurt by heat or by a bad deal.",
+  "examples": [
+   {
+    "en": "I <b>got burned</b> on that investment.",
+    "ko": "그 투자로 크게 데였다."
+   }
+  ],
+  "note": "비유적으로도 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall in line",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "순순히 따르다",
+  "meaning_en": "To accept and obey rules.",
+  "examples": [
+   {
+    "en": "Everyone else <b>fell in line</b> with the decision.",
+    "ko": "다른 사람들은 모두 그 결정에 따랐다."
+   }
+  ],
+  "note": "원래 줄을 맞추다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "run low",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "떨어져 가다",
+  "meaning_en": "To have only a little left.",
+  "examples": [
+   {
+    "en": "We're <b>running low</b> on milk.",
+    "ko": "우유가 다 떨어져 간다."
+   }
+  ],
+  "note": "run low on + 명사로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel down",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "기분이 처지다",
+  "meaning_en": "To feel sad.",
+  "examples": [
+   {
+    "en": "I've been <b>feeling down</b> lately.",
+    "ko": "요즘 기분이 처진다."
+   }
+  ],
+  "note": "feel blue와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel guilty",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "죄책감을 느끼다",
+  "meaning_en": "To feel bad about something you did.",
+  "examples": [
+   {
+    "en": "I <b>feel guilty</b> about forgetting her birthday.",
+    "ko": "그녀 생일을 잊어서 미안하다."
+   }
+  ],
+  "note": "guilt는 죄책감이에요."
+ }
+]

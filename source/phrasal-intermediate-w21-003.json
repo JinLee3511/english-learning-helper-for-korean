@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "dress up as",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~로 분장하다",
+  "meaning_en": "To wear a costume.",
+  "examples": [
+   {
+    "en": "He <b>dressed up as</b> a pirate.",
+    "ko": "그는 해적으로 분장했다."
+   }
+  ],
+  "note": "핼러윈에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drift off to sleep",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "스르르 잠들다",
+  "meaning_en": "To slowly fall asleep.",
+  "examples": [
+   {
+    "en": "I <b>drifted off to sleep</b> during the movie.",
+    "ko": "영화 보다가 스르르 잠들었다."
+   }
+  ],
+  "note": "drift는 떠내려가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drink in the view",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "경치를 만끽하다",
+  "meaning_en": "To enjoy looking at something.",
+  "examples": [
+   {
+    "en": "We stopped to <b>drink in the view</b>.",
+    "ko": "우리는 멈춰 서서 경치를 만끽했다."
+   }
+  ],
+  "note": "눈으로 마신다는 비유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drive someone away",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~를 떠나게 만들다",
+  "meaning_en": "To make someone want to leave.",
+  "examples": [
+   {
+    "en": "Your jealousy will <b>drive him away</b>.",
+    "ko": "네 질투가 그를 떠나게 만들 거야."
+   }
+  ],
+  "note": "고객을 쫓아낼 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drive up prices",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "가격을 끌어올리다",
+  "meaning_en": "To make prices rise.",
+  "examples": [
+   {
+    "en": "Bad weather <b>drove up</b> vegetable <b>prices</b>.",
+    "ko": "궂은 날씨가 채소값을 끌어올렸다."
+   }
+  ],
+  "note": "반대는 drive down이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop by unannounced",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "연락 없이 들르다",
+  "meaning_en": "To visit without warning.",
+  "examples": [
+   {
+    "en": "My in-laws love to <b>drop by unannounced</b>.",
+    "ko": "시부모님은 연락 없이 들르는 걸 좋아하신다."
+   }
+  ],
+  "note": "unannounced는 예고 없이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dry off with a towel",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "수건으로 물기를 닦다",
+  "meaning_en": "To make yourself dry.",
+  "examples": [
+   {
+    "en": "<b>dry off with a towel</b> before you get in the car.",
+    "ko": "차 타기 전에 수건으로 물기 닦아."
+   }
+  ],
+  "note": "dry off는 몸의 물기를 말리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "duck out early",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "일찍 빠져나오다",
+  "meaning_en": "To leave quietly before the end.",
+  "examples": [
+   {
+    "en": "I <b>ducked out early</b> to catch my train.",
+    "ko": "기차를 타려고 일찍 빠져나왔다."
+   }
+  ],
+  "note": "오리처럼 몸을 숙이는 모습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dwell on the past",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "과거에 연연하다",
+  "meaning_en": "To think too much about the past.",
+  "examples": [
+   {
+    "en": "Don't <b>dwell on the past</b>.",
+    "ko": "과거에 연연하지 마."
+   }
+  ],
+  "note": "dwell on은 곱씹다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eat into profits",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "수익을 갉아먹다",
+  "meaning_en": "To reduce profit.",
+  "examples": [
+   {
+    "en": "High rent is <b>eating into our profits</b>.",
+    "ko": "높은 임대료가 우리 수익을 갉아먹고 있다."
+   }
+  ],
+  "note": "시간에도 써요: eat into my time."
+ },
+ {
+  "level": "intermediate",
+  "expression": "end up alone",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "결국 혼자가 되다",
+  "meaning_en": "To finally be by yourself.",
+  "examples": [
+   {
+    "en": "I don't want to <b>end up alone</b>.",
+    "ko": "결국 혼자가 되고 싶진 않아."
+   }
+  ],
+  "note": "end up은 '결국 ~하게 되다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "end up with",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "결국 ~을 갖게 되다",
+  "meaning_en": "To finally have or get something.",
+  "examples": [
+   {
+    "en": "I ordered one and <b>ended up with</b> three.",
+    "ko": "하나 시켰는데 결국 세 개가 됐다."
+   }
+  ],
+  "note": "드라마에선 '결국 ~와 이어지다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall apart at the seams",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "완전히 무너지다",
+  "meaning_en": "To be in very bad condition.",
+  "examples": [
+   {
+    "en": "The company is <b>falling apart at the seams</b>.",
+    "ko": "회사가 완전히 무너지고 있다."
+   }
+  ],
+  "note": "seam은 옷의 솔기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall behind on payments",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "납부가 밀리다",
+  "meaning_en": "To be late in paying.",
+  "examples": [
+   {
+    "en": "We <b>fell behind on payments</b> last year.",
+    "ko": "작년에 납부가 밀렸다."
+   }
+  ],
+  "note": "대출·월세에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall for a scam",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "사기에 속다",
+  "meaning_en": "To be tricked.",
+  "examples": [
+   {
+    "en": "My uncle <b>fell for a scam</b> online.",
+    "ko": "삼촌이 온라인 사기에 속았다."
+   }
+  ],
+  "note": "scam은 사기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall into a trap",
+  "type": "구동사",
+  "context": "영화·드라마",
+  "meaning_ko": "함정에 빠지다",
+  "meaning_en": "To be caught by a trick.",
+  "examples": [
+   {
+    "en": "Don't <b>fall into a trap</b> like that.",
+    "ko": "그런 함정에 빠지지 마."
+   }
+  ],
+  "note": "walk into a trap도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall out of love",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "사랑이 식다",
+  "meaning_en": "To stop loving someone.",
+  "examples": [
+   {
+    "en": "They just <b>fell out of love</b>.",
+    "ko": "그들은 그냥 사랑이 식었다."
+   }
+  ],
+  "note": "fall in love의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall out with",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~와 사이가 틀어지다",
+  "meaning_en": "To stop being friends after a fight.",
+  "examples": [
+   {
+    "en": "I <b>fell out with</b> my roommate.",
+    "ko": "룸메이트와 사이가 틀어졌다."
+   }
+  ],
+  "note": "영국에서 많이 써요. 명사는 falling-out이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fall short of",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "~에 못 미치다",
+  "meaning_en": "To not reach a level.",
+  "examples": [
+   {
+    "en": "Sales <b>fell short of</b> our goal.",
+    "ko": "매출이 목표에 못 미쳤다."
+   }
+  ],
+  "note": "expectations와 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fight back tears",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "눈물을 참다",
+  "meaning_en": "To try hard not to cry.",
+  "examples": [
+   {
+    "en": "He <b>fought back tears</b> at the airport.",
+    "ko": "그는 공항에서 눈물을 참았다."
+   }
+  ],
+  "note": "hold back tears와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fight off a cold",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "감기를 물리치다",
+  "meaning_en": "To resist getting sick.",
+  "examples": [
+   {
+    "en": "I'm trying to <b>fight off a cold</b>.",
+    "ko": "감기를 이겨 내려고 애쓰는 중이야."
+   }
+  ],
+  "note": "초기 감기일 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fight over",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~를 두고 싸우다",
+  "meaning_en": "To argue about who gets something.",
+  "examples": [
+   {
+    "en": "The kids <b>fought over</b> the last cookie.",
+    "ko": "아이들이 마지막 쿠키를 두고 싸웠다."
+   }
+  ],
+  "note": "over가 다툼의 대상을 나타내요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill in the blanks",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "빈칸을 채우다",
+  "meaning_en": "To complete missing parts.",
+  "examples": [
+   {
+    "en": "Read the text and <b>fill in the blanks</b>.",
+    "ko": "글을 읽고 빈칸을 채우세요."
+   }
+  ],
+  "note": "비유로 '나머지는 짐작해'도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill someone in on",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "~에게 자세히 알려 주다",
+  "meaning_en": "To tell someone what they missed.",
+  "examples": [
+   {
+    "en": "<b>Fill me in on</b> the meeting.",
+    "ko": "회의 내용 좀 알려 줘."
+   }
+  ],
+  "note": "놓친 정보를 채워 주는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill up on bread",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "빵으로 배를 채우다",
+  "meaning_en": "To get full from bread.",
+  "examples": [
+   {
+    "en": "Don't <b>fill up on bread</b> before dinner.",
+    "ko": "저녁 전에 빵으로 배 채우지 마."
+   }
+  ],
+  "note": "식당에서 부모가 하는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "filter out",
+  "type": "구동사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "걸러 내다",
+  "meaning_en": "To remove what you don't want.",
+  "examples": [
+   {
+    "en": "This app <b>filters out</b> spam calls.",
+    "ko": "이 앱은 스팸 전화를 걸러 준다."
+   }
+  ],
+  "note": "filter는 여과하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "find out the hard way",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "호되게 겪고 알게 되다",
+  "meaning_en": "To learn by a bad experience.",
+  "examples": [
+   {
+    "en": "I <b>found out the hard way</b> that it shrinks.",
+    "ko": "그게 줄어든다는 걸 겪고서야 알았다."
+   }
+  ],
+  "note": "learn the hard way와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fire off an email",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "이메일을 급히 보내다",
+  "meaning_en": "To send an email quickly, often angrily.",
+  "examples": [
+   {
+    "en": "He <b>fired off an</b> angry <b>email</b>.",
+    "ko": "그는 화난 이메일을 휙 보냈다."
+   }
+  ],
+  "note": "총을 쏘듯 빠르게 보내는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fire up the grill",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "그릴에 불을 붙이다",
+  "meaning_en": "To start a barbecue.",
+  "examples": [
+   {
+    "en": "It's sunny. <b>fire up the grill</b>!",
+    "ko": "날씨 좋다. 그릴에 불 붙여!"
+   }
+  ],
+  "note": "기계·앱을 켤 때도 fire up이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fix up an old car",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "낡은 차를 고치다",
+  "meaning_en": "To repair and improve a car.",
+  "examples": [
+   {
+    "en": "He spends weekends <b>fixing up an old car</b>.",
+    "ko": "그는 주말마다 낡은 차를 손본다."
+   }
+  ],
+  "note": "집을 손볼 때도 fix up이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flake out on",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~와의 약속을 펑크 내다",
+  "meaning_en": "To cancel on someone at the last minute.",
+  "examples": [
+   {
+    "en": "She <b>flaked out on</b> me again.",
+    "ko": "걔가 또 약속을 펑크 냈어."
+   }
+  ],
+  "note": "약속 잘 깨는 사람은 flake예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flip out over",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "~에 버럭하다, 난리 치다",
+  "meaning_en": "To lose control with anger or excitement.",
+  "examples": [
+   {
+    "en": "Dad <b>flipped out over</b> the phone bill.",
+    "ko": "아빠가 휴대폰 요금 때문에 버럭하셨다."
+   }
+  ],
+  "note": "freak out과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flip through a magazine",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "잡지를 휙휙 넘겨 보다",
+  "meaning_en": "To look at pages quickly.",
+  "examples": [
+   {
+    "en": "I <b>flipped through a magazine</b> while waiting.",
+    "ko": "기다리면서 잡지를 휙휙 넘겨 봤다."
+   }
+  ],
+  "note": "browse와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flood in",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "쏟아져 들어오다",
+  "meaning_en": "To arrive in large numbers.",
+  "examples": [
+   {
+    "en": "Orders are <b>flooding in</b>.",
+    "ko": "주문이 쏟아져 들어오고 있다."
+   }
+  ],
+  "note": "flood는 홍수예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flunk out of",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "~에서 (성적 불량으로) 퇴학당하다",
+  "meaning_en": "To leave school because of bad grades.",
+  "examples": [
+   {
+    "en": "He <b>flunked out of</b> college.",
+    "ko": "그는 성적 때문에 대학에서 쫓겨났다."
+   }
+  ],
+  "note": "flunk는 낙제하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fly off the shelves",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "불티나게 팔리다",
+  "meaning_en": "To sell very quickly.",
+  "examples": [
+   {
+    "en": "The new toy is <b>flying off the shelves</b>.",
+    "ko": "새 장난감이 불티나게 팔리고 있다."
+   }
+  ],
+  "note": "진열대에서 날아가듯 팔리는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "follow through on a promise",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "약속을 끝까지 지키다",
+  "meaning_en": "To do what you promised.",
+  "examples": [
+   {
+    "en": "He never <b>follow through on a promise</b>s.",
+    "ko": "그는 약속을 끝까지 지키는 법이 없다."
+   }
+  ],
+  "note": "follow through는 끝까지 완수하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freak out over nothing",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "별것 아닌 일에 난리 치다",
+  "meaning_en": "To panic for no reason.",
+  "examples": [
+   {
+    "en": "You're <b>freaking out over nothing</b>.",
+    "ko": "너 별것 아닌 일에 난리야."
+   }
+  ],
+  "note": "freak out은 기겁하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "free up some time",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "시간을 내다",
+  "meaning_en": "To make time available.",
+  "examples": [
+   {
+    "en": "I'll <b>free up some time</b> on Friday.",
+    "ko": "금요일에 시간을 낼게."
+   }
+  ],
+  "note": "저장 공간은 free up space예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get ahead at work",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "직장에서 앞서 나가다",
+  "meaning_en": "To succeed in your career.",
+  "examples": [
+   {
+    "en": "She works late to <b>get ahead at work</b>.",
+    "ko": "그녀는 앞서 나가려고 늦게까지 일한다."
+   }
+  ],
+  "note": "get ahead는 출세하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get ahead of yourself",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "너무 앞서 나가다",
+  "meaning_en": "To plan too early.",
+  "examples": [
+   {
+    "en": "Don't <b>get ahead of yourself</b>; it's only a first date.",
+    "ko": "너무 앞서가지 마. 겨우 첫 데이트야."
+   }
+  ],
+  "note": "김칫국 마시지 말라는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get along with your in-laws",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "시댁·처가와 잘 지내다",
+  "meaning_en": "To have a good relationship with your spouse's family.",
+  "examples": [
+   {
+    "en": "Do you <b>get along with your in-laws</b>?",
+    "ko": "시댁이랑 잘 지내?"
+   }
+  ],
+  "note": "in-laws는 배우자의 가족이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get away from it all",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "다 잊고 훌쩍 떠나다",
+  "meaning_en": "To take a relaxing trip.",
+  "examples": [
+   {
+    "en": "I need to <b>get away from it all</b> for a week.",
+    "ko": "일주일쯤 다 잊고 떠나고 싶다."
+   }
+  ],
+  "note": "it all은 일상의 모든 스트레스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get back at",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~에게 복수하다",
+  "meaning_en": "To take revenge on someone.",
+  "examples": [
+   {
+    "en": "He did it to <b>get back at</b> his brother.",
+    "ko": "그는 형에게 복수하려고 그랬다."
+   }
+  ],
+  "note": "get even with도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get back on track",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "제자리로 돌아오다",
+  "meaning_en": "To return to a good course.",
+  "examples": [
+   {
+    "en": "I missed a week, but I'm <b>getting back on track</b>.",
+    "ko": "일주일 빠졌지만 다시 궤도에 오르고 있다."
+   }
+  ],
+  "note": "다이어트·공부에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get back to work",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "다시 일하다",
+  "meaning_en": "To start working again.",
+  "examples": [
+   {
+    "en": "Break's over. <b>get back to work</b>!",
+    "ko": "쉬는 시간 끝. 다시 일해!"
+   }
+  ],
+  "note": "상사의 단골 멘트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get behind the wheel",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "운전대를 잡다",
+  "meaning_en": "To start driving.",
+  "examples": [
+   {
+    "en": "Never <b>get behind the wheel</b> after drinking.",
+    "ko": "술 마시고 절대 운전대 잡지 마."
+   }
+  ],
+  "note": "wheel은 핸들이에요. handle은 콩글리시죠."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get by on little sleep",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "적게 자고 버티다",
+  "meaning_en": "To manage with few hours of sleep.",
+  "examples": [
+   {
+    "en": "New parents <b>get by on little sleep</b>.",
+    "ko": "갓 부모가 된 사람들은 조금 자고 버틴다."
+   }
+  ],
+  "note": "get by on은 '~으로 버티다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get down on one knee",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "한쪽 무릎을 꿇다 (청혼)",
+  "meaning_en": "To kneel, usually to propose.",
+  "examples": [
+   {
+    "en": "He <b>got down on one knee</b> at the beach.",
+    "ko": "그는 해변에서 한쪽 무릎을 꿇었다."
+   }
+  ],
+  "note": "곧 청혼했다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get down to work",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "본격적으로 일에 착수하다",
+  "meaning_en": "To start working seriously.",
+  "examples": [
+   {
+    "en": "Coffee first, then we'll <b>get down to work</b>.",
+    "ko": "커피부터 마시고 본격적으로 일하자."
+   }
+  ],
+  "note": "get down to business와 비슷해요."
+ }
+]

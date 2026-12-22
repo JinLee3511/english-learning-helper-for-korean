@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "at the last minute",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "막판에",
+  "meaning_en": "At the latest possible time.",
+  "examples": [
+   {
+    "en": "He canceled <b>at the last minute</b>.",
+    "ko": "그는 막판에 취소했다."
+   }
+  ],
+  "note": "last-minute은 형용사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deeply grateful",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "깊이 감사하는",
+  "meaning_en": "Very thankful.",
+  "examples": [
+   {
+    "en": "I'm <b>deeply grateful</b> for your help.",
+    "ko": "도와주셔서 깊이 감사드립니다."
+   }
+  ],
+  "note": "grateful은 고마워하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "truly sorry",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "진심으로 미안한",
+  "meaning_en": "Really sorry.",
+  "examples": [
+   {
+    "en": "I'm <b>truly sorry</b> for what I said.",
+    "ko": "내가 한 말 진심으로 미안해."
+   }
+  ],
+  "note": "sincerely sorry도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "a bit much",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "좀 지나친",
+  "meaning_en": "Slightly too much or excessive.",
+  "examples": [
+   {
+    "en": "His jokes were <b>a bit much</b>.",
+    "ko": "그의 농담은 좀 지나쳤다."
+   }
+  ],
+  "note": "그 정도는 과하다는 뉘앙스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "a bit off",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "좀 이상한",
+  "meaning_en": "Not quite right.",
+  "examples": [
+   {
+    "en": "This milk tastes <b>a bit off</b>.",
+    "ko": "이 우유 맛이 좀 이상해."
+   }
+  ],
+  "note": "상한 음식에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crazy busy",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "미친 듯이 바쁜",
+  "meaning_en": "Extremely busy.",
+  "examples": [
+   {
+    "en": "Work has been <b>crazy busy</b> this week.",
+    "ko": "이번 주 일이 미친 듯이 바빴다."
+   }
+  ],
+  "note": "구어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bone tired",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "녹초가 된",
+  "meaning_en": "Extremely tired.",
+  "examples": [
+   {
+    "en": "After the move, I was <b>bone tired</b>.",
+    "ko": "이사 후 나는 녹초가 됐다."
+   }
+  ],
+  "note": "dog-tired도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "half open",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "반쯤 열린",
+  "meaning_en": "Open only partly.",
+  "examples": [
+   {
+    "en": "The door was <b>half open</b>.",
+    "ko": "문이 반쯤 열려 있었다."
+   }
+  ],
+  "note": "ajar도 살짝 열린이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "newly built",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새로 지은",
+  "meaning_en": "Recently constructed.",
+  "examples": [
+   {
+    "en": "We moved into a <b>newly built</b> apartment.",
+    "ko": "새로 지은 아파트로 이사했다."
+   }
+  ],
+  "note": "brand-new와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recently opened",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "최근에 문을 연",
+  "meaning_en": "Opened not long ago.",
+  "examples": [
+   {
+    "en": "Let's try the <b>recently opened</b> café.",
+    "ko": "최근에 문을 연 카페에 가 보자."
+   }
+  ],
+  "note": "newly opened도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "freshly painted",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "갓 칠한",
+  "meaning_en": "Painted a short time ago.",
+  "examples": [
+   {
+    "en": "Don't touch the <b>freshly painted</b> wall.",
+    "ko": "갓 칠한 벽은 만지지 마."
+   }
+  ],
+  "note": "Wet paint는 칠 주의 표시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well lit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조명이 밝은",
+  "meaning_en": "Having good lighting.",
+  "examples": [
+   {
+    "en": "Park in a <b>well lit</b> area at night.",
+    "ko": "밤에는 조명이 밝은 곳에 주차해."
+   }
+  ],
+  "note": "lit은 light의 과거분사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "poorly lit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조명이 어두운",
+  "meaning_en": "Not having enough light.",
+  "examples": [
+   {
+    "en": "The street was <b>poorly lit</b>.",
+    "ko": "그 거리는 조명이 어두웠다."
+   }
+  ],
+  "note": "dark보다 구체적인 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dimly lit",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "어스름하게 불이 켜진",
+  "meaning_en": "Lit with soft, weak light.",
+  "examples": [
+   {
+    "en": "We ate in a <b>dimly lit</b> restaurant.",
+    "ko": "은은한 조명의 식당에서 먹었다."
+   }
+  ],
+  "note": "dim은 흐릿한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brightly lit",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "환하게 불이 켜진",
+  "meaning_en": "Full of strong light.",
+  "examples": [
+   {
+    "en": "The store was <b>brightly lit</b>.",
+    "ko": "가게는 환하게 불이 켜져 있었다."
+   }
+  ],
+  "note": "bright는 밝은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well kept",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잘 관리된",
+  "meaning_en": "Looked after carefully.",
+  "examples": [
+   {
+    "en": "They have a <b>well kept</b> garden.",
+    "ko": "그들의 정원은 잘 가꿔져 있다."
+   }
+  ],
+  "note": "명사 앞에서는 well-kept로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "well maintained",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "관리가 잘된",
+  "meaning_en": "Kept in good condition.",
+  "examples": [
+   {
+    "en": "The car is old but <b>well maintained</b>.",
+    "ko": "그 차는 오래됐지만 관리가 잘돼 있다."
+   }
+  ],
+  "note": "maintain은 유지하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "poorly maintained",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "관리가 부실한",
+  "meaning_en": "Not kept in good condition.",
+  "examples": [
+   {
+    "en": "The roads are <b>poorly maintained</b>.",
+    "ko": "도로 관리가 부실하다."
+   }
+  ],
+  "note": "well maintained의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low-paid job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "저임금 일자리",
+  "meaning_en": "A job that pays little.",
+  "examples": [
+   {
+    "en": "He took a <b>low-paid job</b> to get experience.",
+    "ko": "그는 경험을 쌓으려고 저임금 일자리를 택했다."
+   }
+  ],
+  "note": "well-paid job은 고임금 일자리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overpaid",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "과다한 보수를 받는",
+  "meaning_en": "Paid more than deserved.",
+  "examples": [
+   {
+    "en": "Some think CEOs are <b>overpaid</b>.",
+    "ko": "CEO들이 과다한 보수를 받는다고 생각하는 사람도 있다."
+   }
+  ],
+  "note": "underpaid는 박봉의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overworked",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "과로한",
+  "meaning_en": "Made to work too much.",
+  "examples": [
+   {
+    "en": "Nurses are often <b>overworked</b>.",
+    "ko": "간호사들은 자주 과로한다."
+   }
+  ],
+  "note": "overwork는 과로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overqualified",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "자격이 넘치는",
+  "meaning_en": "Having more skills than a job needs.",
+  "examples": [
+   {
+    "en": "They said I was <b>overqualified</b> for the role.",
+    "ko": "그들은 내가 그 자리에 비해 스펙이 넘친다고 했다."
+   }
+  ],
+  "note": "채용 거절 이유로 자주 들려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underqualified",
+  "type": "단어 · 형용사",
+  "context": "직장",
+  "meaning_ko": "자격이 부족한",
+  "meaning_en": "Not having enough skills for a job.",
+  "examples": [
+   {
+    "en": "I felt <b>underqualified</b> for the position.",
+    "ko": "그 자리에 비해 내 자격이 부족하다고 느꼈다."
+   }
+  ],
+  "note": "overqualified의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underweight",
+  "type": "단어 · 형용사",
+  "context": "건강",
+  "meaning_ko": "저체중의",
+  "meaning_en": "Weighing less than is healthy.",
+  "examples": [
+   {
+    "en": "The baby was slightly <b>underweight</b>.",
+    "ko": "아기는 약간 저체중이었다."
+   }
+  ],
+  "note": "overweight는 과체중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overdressed",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "옷을 너무 차려입은",
+  "meaning_en": "Wearing clothes too formal for the event.",
+  "examples": [
+   {
+    "en": "I felt <b>overdressed</b> in my suit.",
+    "ko": "정장을 입었더니 너무 차려입은 것 같았다."
+   }
+  ],
+  "note": "underdressed는 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underdressed",
+  "type": "단어 · 형용사",
+  "context": "쇼핑",
+  "meaning_ko": "너무 편하게 입은",
+  "meaning_en": "Wearing clothes too casual for the event.",
+  "examples": [
+   {
+    "en": "I was <b>underdressed</b> for the wedding.",
+    "ko": "결혼식에 너무 편하게 입고 갔다."
+   }
+  ],
+  "note": "dress code를 못 맞춘 경우예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overspend",
+  "type": "단어 · 동사",
+  "context": "돈",
+  "meaning_ko": "과소비하다",
+  "meaning_en": "To spend more money than planned.",
+  "examples": [
+   {
+    "en": "I always <b>overspend</b> during sales.",
+    "ko": "나는 세일 때마다 과소비한다."
+   }
+  ],
+  "note": "spend는 쓰다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overshare",
+  "type": "단어 · 동사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "사생활을 지나치게 털어놓다",
+  "meaning_en": "To share too much personal information.",
+  "examples": [
+   {
+    "en": "Try not to <b>overshare</b> on social media.",
+    "ko": "SNS에서 사생활을 지나치게 공개하지 마."
+   }
+  ],
+  "note": "TMI 상황을 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "undervalue",
+  "type": "단어 · 동사",
+  "context": "직장",
+  "meaning_ko": "과소평가하다",
+  "meaning_en": "To think something is worth less than it is.",
+  "examples": [
+   {
+    "en": "Companies often <b>undervalue</b> experience.",
+    "ko": "기업들은 경험을 과소평가하곤 한다."
+   }
+  ],
+  "note": "underestimate와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "underline",
+  "type": "단어 · 동사",
+  "context": "학교",
+  "meaning_ko": "밑줄을 긋다, 강조하다",
+  "meaning_en": "To draw a line under words, or to emphasize.",
+  "examples": [
+   {
+    "en": "<b>Underline</b> the key words.",
+    "ko": "핵심 단어에 밑줄을 쳐."
+   }
+  ],
+  "note": "비유적으로 강조하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "new chapter",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새로운 장",
+  "meaning_en": "A new stage in life.",
+  "examples": [
+   {
+    "en": "Moving abroad opened a <b>new chapter</b> in my life.",
+    "ko": "해외 이주로 내 인생의 새 장이 열렸다."
+   }
+  ],
+  "note": "chapter는 책의 장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "small steps",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "작은 걸음",
+  "meaning_en": "Little actions that lead to progress.",
+  "examples": [
+   {
+    "en": "Change starts with <b>small steps</b>.",
+    "ko": "변화는 작은 걸음에서 시작된다."
+   }
+  ],
+  "note": "baby steps도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "safe space",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "안전한 공간",
+  "meaning_en": "A place where you feel free from harm or judgment.",
+  "examples": [
+   {
+    "en": "Our group is a <b>safe space</b> to share.",
+    "ko": "우리 모임은 편하게 털어놓을 수 있는 곳이다."
+   }
+  ],
+  "note": "비유적으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "personal space",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "개인 공간",
+  "meaning_en": "The space around you that you don't want others to enter.",
+  "examples": [
+   {
+    "en": "Please respect my <b>personal space</b>.",
+    "ko": "내 개인 공간을 존중해 줘."
+   }
+  ],
+  "note": "물리적·심리적 거리 둘 다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "me time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "나만의 시간",
+  "meaning_en": "Time spent alone relaxing.",
+  "examples": [
+   {
+    "en": "I need some <b>me time</b> this weekend.",
+    "ko": "이번 주말엔 나만의 시간이 필요해."
+   }
+  ],
+  "note": "구어 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "free rein",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "재량권",
+  "meaning_en": "Complete freedom to act.",
+  "examples": [
+   {
+    "en": "The boss gave us <b>free rein</b> on the design.",
+    "ko": "상사가 디자인을 우리 재량에 맡겼다."
+   }
+  ],
+  "note": "rein은 고삐예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fresh eyes",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "새로운 시각",
+  "meaning_en": "A new way of looking at something.",
+  "examples": [
+   {
+    "en": "Let's look at it again with <b>fresh eyes</b>.",
+    "ko": "새로운 눈으로 다시 보자."
+   }
+  ],
+  "note": "a fresh pair of eyes도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "different angle",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "다른 관점",
+  "meaning_en": "Another way to look at something.",
+  "examples": [
+   {
+    "en": "Try looking at it from a <b>different angle</b>.",
+    "ko": "다른 관점에서 봐 봐."
+   }
+  ],
+  "note": "angle은 각도, 관점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "long run",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "장기적으로",
+  "meaning_en": "Over a long period.",
+  "examples": [
+   {
+    "en": "It'll save money in the <b>long run</b>.",
+    "ko": "장기적으로는 돈을 아낄 것이다."
+   }
+  ],
+  "note": "in the long run으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "short run",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "단기적으로",
+  "meaning_en": "Over a short period.",
+  "examples": [
+   {
+    "en": "In the <b>short run</b>, prices may rise.",
+    "ko": "단기적으로는 가격이 오를 수 있다."
+   }
+  ],
+  "note": "in the short run으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "early days",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "아직 초기",
+  "meaning_en": "Too soon to judge.",
+  "examples": [
+   {
+    "en": "It's <b>early days</b>, but sales look good.",
+    "ko": "아직 초기지만 매출이 좋아 보인다."
+   }
+  ],
+  "note": "It's early days로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good old days",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "좋았던 옛날",
+  "meaning_en": "A past time remembered fondly.",
+  "examples": [
+   {
+    "en": "Grandpa loves talking about the <b>good old days</b>.",
+    "ko": "할아버지는 좋았던 옛 시절 얘기를 좋아하신다."
+   }
+  ],
+  "note": "향수 어린 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "golden years",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "노년기",
+  "meaning_en": "The years after retirement.",
+  "examples": [
+   {
+    "en": "They spent their <b>golden years</b> traveling.",
+    "ko": "그들은 노년을 여행하며 보냈다."
+   }
+  ],
+  "note": "황금기라는 뜻으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prime of life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "인생의 전성기",
+  "meaning_en": "The best period of someone's life.",
+  "examples": [
+   {
+    "en": "He's in the <b>prime of life</b>.",
+    "ko": "그는 인생의 전성기에 있다."
+   }
+  ],
+  "note": "in one's prime도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "growing pains",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "성장통",
+  "meaning_en": "Problems that come with growth.",
+  "examples": [
+   {
+    "en": "The startup is going through <b>growing pains</b>.",
+    "ko": "그 스타트업은 성장통을 겪고 있다."
+   }
+  ],
+  "note": "아이의 성장통에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "social pressure",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "사회적 압박",
+  "meaning_en": "Pressure from society to act a certain way.",
+  "examples": [
+   {
+    "en": "There's a lot of <b>social pressure</b> to marry.",
+    "ko": "결혼하라는 사회적 압박이 크다."
+   }
+  ],
+  "note": "peer pressure는 또래 압박이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "time pressure",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "시간 압박",
+  "meaning_en": "Stress from not having enough time.",
+  "examples": [
+   {
+    "en": "I can't think under <b>time pressure</b>.",
+    "ko": "시간에 쫓기면 생각이 안 난다."
+   }
+  ],
+  "note": "under time pressure로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "deadline pressure",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "마감 압박",
+  "meaning_en": "Stress from an approaching deadline.",
+  "examples": [
+   {
+    "en": "<b>Deadline pressure</b> keeps me up at night.",
+    "ko": "마감 압박 때문에 밤에 잠을 못 잔다."
+   }
+  ],
+  "note": "deadline은 마감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "family pressure",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "가족의 압박",
+  "meaning_en": "Pressure from family members.",
+  "examples": [
+   {
+    "en": "He became a doctor because of <b>family pressure</b>.",
+    "ko": "그는 가족의 압박 때문에 의사가 됐다."
+   }
+  ],
+  "note": "pressure는 압박이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "final straw",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "참을 수 있는 한계",
+  "meaning_en": "The last problem that makes you give up.",
+  "examples": [
+   {
+    "en": "Losing my keys was the <b>final straw</b>.",
+    "ko": "열쇠를 잃어버린 게 결정타였다."
+   }
+  ],
+  "note": "the last straw와 같아요."
+ }
+]

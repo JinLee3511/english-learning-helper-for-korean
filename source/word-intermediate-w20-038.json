@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "giant leap",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "큰 도약",
+  "meaning_en": "A huge step forward.",
+  "examples": [
+   {
+    "en": "The invention was a <b>giant leap</b> for medicine.",
+    "ko": "그 발명은 의학의 큰 도약이었다."
+   }
+  ],
+  "note": "leap은 도약이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "trial period",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "체험 기간, 수습 기간",
+  "meaning_en": "A time to test something or someone.",
+  "examples": [
+   {
+    "en": "The app has a 30-day <b>trial period</b>.",
+    "ko": "그 앱은 30일 체험 기간이 있다."
+   }
+  ],
+  "note": "free trial은 무료 체험이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grace period",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "유예 기간",
+  "meaning_en": "Extra time allowed before a penalty.",
+  "examples": [
+   {
+    "en": "There's a ten-day <b>grace period</b> for payment.",
+    "ko": "납부에는 10일의 유예 기간이 있다."
+   }
+  ],
+  "note": "grace는 관대함이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cooling-off period",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "숙려 기간",
+  "meaning_en": "Time to cancel a purchase or calm down.",
+  "examples": [
+   {
+    "en": "You have a 14-day <b>cooling-off period</b>.",
+    "ko": "14일의 청약 철회 기간이 있습니다."
+   }
+  ],
+  "note": "감정을 가라앉히는 시간이라는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shortlist",
+  "type": "단어 · 명사",
+  "context": "직장",
+  "meaning_ko": "최종 후보 명단",
+  "meaning_en": "A short list of the best candidates.",
+  "examples": [
+   {
+    "en": "She made the <b>shortlist</b> for the award.",
+    "ko": "그녀는 그 상의 최종 후보에 올랐다."
+   }
+  ],
+  "note": "동사로 최종 후보에 올리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "wish list",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "갖고 싶은 것 목록",
+  "meaning_en": "A list of things you want.",
+  "examples": [
+   {
+    "en": "A new laptop is on my <b>wish list</b>.",
+    "ko": "새 노트북이 내 위시리스트에 있다."
+   }
+  ],
+  "note": "쇼핑몰 찜 목록도 wish list예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mailing list",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "메일 수신자 목록",
+  "meaning_en": "A list of people who receive emails.",
+  "examples": [
+   {
+    "en": "Join our <b>mailing list</b> for news.",
+    "ko": "소식을 받으시려면 메일링 리스트에 가입하세요."
+   }
+  ],
+  "note": "unsubscribe는 수신 거부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reading list",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "필독 도서 목록",
+  "meaning_en": "A list of books to read.",
+  "examples": [
+   {
+    "en": "The teacher gave us a summer <b>reading list</b>.",
+    "ko": "선생님이 여름 필독 도서 목록을 주셨다."
+   }
+  ],
+  "note": "reading은 독서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "watch list",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "감시 대상 목록, 볼 목록",
+  "meaning_en": "A list of things to watch or monitor.",
+  "examples": [
+   {
+    "en": "I added the show to my <b>watch list</b>.",
+    "ko": "그 프로그램을 볼 목록에 추가했다."
+   }
+  ],
+  "note": "감시 대상 명단이란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rule book",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "규정집",
+  "meaning_en": "A book of official rules.",
+  "examples": [
+   {
+    "en": "Let's check the <b>rule book</b>.",
+    "ko": "규정집을 확인해 보자."
+   }
+  ],
+  "note": "go by the book은 원칙대로 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "scrapbook",
+  "type": "단어 · 명사",
+  "context": "일상",
+  "meaning_ko": "스크랩북",
+  "meaning_en": "A book for keeping photos and clippings.",
+  "examples": [
+   {
+    "en": "Mom keeps a <b>scrapbook</b> of our childhood.",
+    "ko": "엄마는 우리 어린 시절 스크랩북을 갖고 계신다."
+   }
+  ],
+  "note": "scrap은 조각이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "phrasebook",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "여행 회화집",
+  "meaning_en": "A small book of useful phrases in a foreign language.",
+  "examples": [
+   {
+    "en": "I bought a Spanish <b>phrasebook</b> for the trip.",
+    "ko": "여행용 스페인어 회화집을 샀다."
+   }
+  ],
+  "note": "phrase는 어구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fresh perspective",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "새로운 관점",
+  "meaning_en": "A new way of seeing something.",
+  "examples": [
+   {
+    "en": "A vacation gave me a <b>fresh perspective</b>.",
+    "ko": "휴가 덕분에 새로운 관점을 얻었다."
+   }
+  ],
+  "note": "perspective는 관점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reverse culture shock",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "역문화 충격",
+  "meaning_en": "Difficulty readjusting to your home country.",
+  "examples": [
+   {
+    "en": "I had <b>reverse culture shock</b> after returning home.",
+    "ko": "귀국 후 역문화 충격을 겪었다."
+   }
+  ],
+  "note": "culture shock의 반대 방향이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch someone off guard",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "허를 찌르다",
+  "meaning_en": "To surprise someone who isn't ready.",
+  "examples": [
+   {
+    "en": "Her question <b>caught me off guard</b>.",
+    "ko": "그녀의 질문에 허를 찔렸다."
+   }
+  ],
+  "note": "off guard는 방심한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch the moment",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "순간을 포착하다",
+  "meaning_en": "To capture a moment, often in a photo.",
+  "examples": [
+   {
+    "en": "He <b>caught the moment</b> perfectly with his camera.",
+    "ko": "그는 카메라로 그 순간을 완벽하게 포착했다."
+   }
+  ],
+  "note": "capture the moment도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cause concern",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "우려를 낳다",
+  "meaning_en": "To make people worried.",
+  "examples": [
+   {
+    "en": "The rising numbers <b>cause concern</b>.",
+    "ko": "증가하는 수치가 우려를 낳는다."
+   }
+  ],
+  "note": "cause는 일으키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cause offense",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "기분을 상하게 하다",
+  "meaning_en": "To upset or insult someone.",
+  "examples": [
+   {
+    "en": "I didn't mean to <b>cause offense</b>.",
+    "ko": "기분 상하게 할 의도는 없었어요."
+   }
+  ],
+  "note": "offense는 모욕이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cause confusion",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "혼란을 일으키다",
+  "meaning_en": "To make people confused.",
+  "examples": [
+   {
+    "en": "The new signs <b>caused confusion</b>.",
+    "ko": "새 표지판이 혼란을 일으켰다."
+   }
+  ],
+  "note": "confusion은 혼란이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cause delays",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지연을 일으키다",
+  "meaning_en": "To make things late.",
+  "examples": [
+   {
+    "en": "The snow <b>caused delays</b> on the roads.",
+    "ko": "눈 때문에 도로가 지체됐다."
+   }
+  ],
+  "note": "delay는 지연이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear your name",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "누명을 벗다",
+  "meaning_en": "To prove you didn't do something wrong.",
+  "examples": [
+   {
+    "en": "He fought for years to <b>clear his name</b>.",
+    "ko": "그는 누명을 벗으려고 수년간 싸웠다."
+   }
+  ],
+  "note": "name은 명예란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clear the way",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "길을 열다",
+  "meaning_en": "To remove obstacles for something.",
+  "examples": [
+   {
+    "en": "The vote <b>cleared the way</b> for the new park.",
+    "ko": "그 투표로 새 공원 건설의 길이 열렸다."
+   }
+  ],
+  "note": "pave the way와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "close the deal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "계약을 성사시키다",
+  "meaning_en": "To finalize an agreement.",
+  "examples": [
+   {
+    "en": "She <b>closed the deal</b> with a big client.",
+    "ko": "그녀는 큰 고객과 계약을 성사시켰다."
+   }
+  ],
+  "note": "seal the deal도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "draw inspiration from",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에서 영감을 얻다",
+  "meaning_en": "To get ideas from something.",
+  "examples": [
+   {
+    "en": "The artist <b>draws inspiration from</b> nature.",
+    "ko": "그 화가는 자연에서 영감을 얻는다."
+   }
+  ],
+  "note": "inspiration은 영감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop the subject",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "화제를 접다",
+  "meaning_en": "To stop talking about something.",
+  "examples": [
+   {
+    "en": "Let's just <b>drop the subject</b>.",
+    "ko": "그 얘기는 그만하자."
+   }
+  ],
+  "note": "change the subject는 화제를 바꾸다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fill the role",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "역할을 맡다",
+  "meaning_en": "To take a position or job.",
+  "examples": [
+   {
+    "en": "We need someone to <b>fill the role</b> of manager.",
+    "ko": "관리자 역할을 맡을 사람이 필요하다."
+   }
+  ],
+  "note": "fill a position도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "find fault with",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "~의 흠을 잡다",
+  "meaning_en": "To criticize, often unfairly.",
+  "examples": [
+   {
+    "en": "He always <b>finds fault with</b> my cooking.",
+    "ko": "그는 늘 내 요리에 트집을 잡는다."
+   }
+  ],
+  "note": "fault는 결점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "find your voice",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "자기 목소리를 찾다",
+  "meaning_en": "To discover how to express yourself.",
+  "examples": [
+   {
+    "en": "Writing helped her <b>find her voice</b>.",
+    "ko": "글쓰기는 그녀가 자기 목소리를 찾는 데 도움이 됐다."
+   }
+  ],
+  "note": "자신감 있게 표현하게 된다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "follow your dreams",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "꿈을 좇다",
+  "meaning_en": "To try to achieve what you really want.",
+  "examples": [
+   {
+    "en": "Don't be afraid to <b>follow your dreams</b>.",
+    "ko": "꿈을 좇는 걸 두려워하지 마."
+   }
+  ],
+  "note": "chase your dreams도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get the joke",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "농담을 알아듣다",
+  "meaning_en": "To understand why something is funny.",
+  "examples": [
+   {
+    "en": "Sorry, I don't <b>get the joke</b>.",
+    "ko": "미안, 무슨 농담인지 모르겠어."
+   }
+  ],
+  "note": "get은 이해하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get a feel for",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~에 감을 잡다",
+  "meaning_en": "To start understanding something.",
+  "examples": [
+   {
+    "en": "It takes time to <b>get a feel for</b> the job.",
+    "ko": "그 일에 감을 잡으려면 시간이 걸린다."
+   }
+  ],
+  "note": "feel은 감각이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give it some thought",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "좀 생각해 보다",
+  "meaning_en": "To think about something carefully.",
+  "examples": [
+   {
+    "en": "<b>Give it some thought</b> and let me know.",
+    "ko": "좀 생각해 보고 알려 줘."
+   }
+  ],
+  "note": "think it over와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give someone a break",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "좀 봐주다",
+  "meaning_en": "To stop criticizing someone or give them a chance.",
+  "examples": [
+   {
+    "en": "<b>Give me a break</b>; it's my first day.",
+    "ko": "좀 봐줘, 오늘 첫날이야."
+   }
+  ],
+  "note": "Give me a break!는 '그만 좀 해!'도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give someone space",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "혼자 있게 해 주다",
+  "meaning_en": "To leave someone alone for a while.",
+  "examples": [
+   {
+    "en": "She needs time; just <b>give her space</b>.",
+    "ko": "그녀는 시간이 필요해, 그냥 혼자 두자."
+   }
+  ],
+  "note": "space는 거리, 공간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give someone a lift",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "태워 주다",
+  "meaning_en": "To drive someone somewhere.",
+  "examples": [
+   {
+    "en": "Can you <b>give me a lift</b> to the station?",
+    "ko": "역까지 태워 줄 수 있어?"
+   }
+  ],
+  "note": "give someone a ride와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go to waste",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "낭비되다",
+  "meaning_en": "To be wasted.",
+  "examples": [
+   {
+    "en": "Don't let the food <b>go to waste</b>.",
+    "ko": "음식이 버려지게 하지 마."
+   }
+  ],
+  "note": "waste는 낭비예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go unnoticed",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "눈에 띄지 않다",
+  "meaning_en": "To not be seen or noticed.",
+  "examples": [
+   {
+    "en": "Her hard work didn't <b>go unnoticed</b>.",
+    "ko": "그녀의 노력은 사람들 눈에 띄었다."
+   }
+  ],
+  "note": "부정문으로 칭찬할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go downhill",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "악화되다",
+  "meaning_en": "To get worse.",
+  "examples": [
+   {
+    "en": "The restaurant has <b>gone downhill</b> lately.",
+    "ko": "그 식당은 요즘 맛이 떨어졌다."
+   }
+  ],
+  "note": "downhill은 내리막이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "break down in tears",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "울음을 터뜨리다",
+  "meaning_en": "To suddenly start crying hard.",
+  "examples": [
+   {
+    "en": "She <b>broke down in tears</b> at the news.",
+    "ko": "그녀는 소식을 듣고 울음을 터뜨렸다."
+   }
+  ],
+  "note": "burst into tears와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop out of school",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "학교를 중퇴하다",
+  "meaning_en": "To leave school before finishing.",
+  "examples": [
+   {
+    "en": "He <b>dropped out of school</b> at sixteen.",
+    "ko": "그는 열여섯에 학교를 그만뒀다."
+   }
+  ],
+  "note": "dropout은 중퇴자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bright future",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "밝은 미래",
+  "meaning_en": "A future that looks very good.",
+  "examples": [
+   {
+    "en": "You have a <b>bright future</b> ahead.",
+    "ko": "너에게는 밝은 미래가 있어."
+   }
+  ],
+  "note": "promising future도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "uncertain future",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "불확실한 미래",
+  "meaning_en": "A future that is unclear.",
+  "examples": [
+   {
+    "en": "Many workers face an <b>uncertain future</b>.",
+    "ko": "많은 노동자가 불확실한 미래에 직면해 있다."
+   }
+  ],
+  "note": "uncertain은 불확실한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "distant future",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "먼 미래",
+  "meaning_en": "A time far ahead.",
+  "examples": [
+   {
+    "en": "Flying cars may come in the <b>distant future</b>.",
+    "ko": "먼 미래에는 하늘을 나는 차가 나올지도 모른다."
+   }
+  ],
+  "note": "near future는 가까운 미래예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "recent past",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "최근",
+  "meaning_en": "The time just before now.",
+  "examples": [
+   {
+    "en": "Prices have risen in the <b>recent past</b>.",
+    "ko": "최근 가격이 올랐다."
+   }
+  ],
+  "note": "in the recent past로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "distant past",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "먼 과거",
+  "meaning_en": "A time long ago.",
+  "examples": [
+   {
+    "en": "That happened in the <b>distant past</b>.",
+    "ko": "그건 먼 옛날 일이다."
+   }
+  ],
+  "note": "distant는 먼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "troubled past",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "불우한 과거",
+  "meaning_en": "A past full of problems.",
+  "examples": [
+   {
+    "en": "He overcame a <b>troubled past</b>.",
+    "ko": "그는 불우한 과거를 극복했다."
+   }
+  ],
+  "note": "troubled는 문제 많은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dark past",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "어두운 과거",
+  "meaning_en": "A past with bad or secret events.",
+  "examples": [
+   {
+    "en": "The hero has a <b>dark past</b>.",
+    "ko": "주인공에게는 어두운 과거가 있다."
+   }
+  ],
+  "note": "드라마 설정에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "colorful past",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "파란만장한 과거",
+  "meaning_en": "An interesting, eventful past.",
+  "examples": [
+   {
+    "en": "My uncle has a <b>colorful past</b>.",
+    "ko": "우리 삼촌은 과거가 파란만장하다."
+   }
+  ],
+  "note": "colorful은 다채로운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "early age",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "어린 나이",
+  "meaning_en": "A young time of life.",
+  "examples": [
+   {
+    "en": "She started piano at an <b>early age</b>.",
+    "ko": "그녀는 어린 나이에 피아노를 시작했다."
+   }
+  ],
+  "note": "at an early age로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "middle age",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "중년",
+  "meaning_en": "The period of life around 40 to 60.",
+  "examples": [
+   {
+    "en": "He took up running in <b>middle age</b>.",
+    "ko": "그는 중년에 달리기를 시작했다."
+   }
+  ],
+  "note": "middle-aged는 중년의예요."
+ }
+]

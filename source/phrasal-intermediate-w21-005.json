@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "keep up with the news",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "뉴스를 챙겨 보다",
+  "meaning_en": "To stay informed.",
+  "examples": [
+   {
+    "en": "I can't <b>keep up with the news</b> these days.",
+    "ko": "요즘 뉴스를 따라가질 못하겠다."
+   }
+  ],
+  "note": "keep up with는 뒤처지지 않다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kick back and relax",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "느긋하게 쉬다",
+  "meaning_en": "To rest comfortably.",
+  "examples": [
+   {
+    "en": "It's Friday. <b>kick back and relax</b>.",
+    "ko": "금요일이잖아. 느긋하게 쉬어."
+   }
+  ],
+  "note": "다리를 뻗고 쉬는 모습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kick off a meeting",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "회의를 시작하다",
+  "meaning_en": "To start a meeting.",
+  "examples": [
+   {
+    "en": "Let's <b>kick off the meeting</b> with good news.",
+    "ko": "좋은 소식으로 회의를 시작하죠."
+   }
+  ],
+  "note": "축구의 킥오프에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "knock over a glass",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "컵을 넘어뜨리다",
+  "meaning_en": "To hit a glass so it falls.",
+  "examples": [
+   {
+    "en": "The cat <b>knocked over a glass</b>.",
+    "ko": "고양이가 컵을 넘어뜨렸다."
+   }
+  ],
+  "note": "knock over는 쳐서 쓰러뜨리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lay off the sweets",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "단것을 끊다",
+  "meaning_en": "To stop eating sweets.",
+  "examples": [
+   {
+    "en": "My dentist told me to <b>lay off the sweets</b>.",
+    "ko": "치과에서 단것을 끊으라고 했다."
+   }
+  ],
+  "note": "lay off는 해고하다란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lay out a plan",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "계획을 펼쳐 설명하다",
+  "meaning_en": "To explain a plan clearly.",
+  "examples": [
+   {
+    "en": "She <b>laid out a plan</b> for the summer.",
+    "ko": "그녀는 여름 계획을 설명했다."
+   }
+  ],
+  "note": "지도를 펼치듯 보여 주는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "leave out a detail",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "세부 사항을 빠뜨리다",
+  "meaning_en": "To not mention something.",
+  "examples": [
+   {
+    "en": "You <b>left out a</b> big <b>detail</b>.",
+    "ko": "중요한 걸 하나 빼먹었네."
+   }
+  ],
+  "note": "leave out은 빠뜨리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "let down your friends",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "친구를 실망시키다",
+  "meaning_en": "To disappoint friends.",
+  "examples": [
+   {
+    "en": "I don't want to <b>let down my friends</b>.",
+    "ko": "친구들을 실망시키고 싶지 않다."
+   }
+  ],
+  "note": "let + 사람 + down 순서도 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "let in on a secret",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "비밀을 알려 주다",
+  "meaning_en": "To share a secret with someone.",
+  "examples": [
+   {
+    "en": "I'll <b>let you in on a secret</b>.",
+    "ko": "비밀 하나 알려 줄게."
+   }
+  ],
+  "note": "'비밀 안으로 들이다'라는 이미지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "let off with a warning",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "경고만 하고 봐주다",
+  "meaning_en": "To punish only with a warning.",
+  "examples": [
+   {
+    "en": "The officer <b>let me off with a warning</b>.",
+    "ko": "경찰이 경고만 하고 봐줬다."
+   }
+  ],
+  "note": "let off는 봐주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "let out a scream",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "비명을 지르다",
+  "meaning_en": "To scream suddenly.",
+  "examples": [
+   {
+    "en": "She <b>let out a scream</b>.",
+    "ko": "그녀가 비명을 질렀다."
+   }
+  ],
+  "note": "sigh, yawn, laugh도 let out과 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "let out a sigh",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "한숨을 내쉬다",
+  "meaning_en": "To breathe out loudly.",
+  "examples": [
+   {
+    "en": "He <b>let out a</b> long <b>sigh</b>.",
+    "ko": "그는 긴 한숨을 내쉬었다."
+   }
+  ],
+  "note": "안도의 한숨은 a sigh of relief예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lie down for a bit",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "잠깐 눕다",
+  "meaning_en": "To rest lying flat for a short time.",
+  "examples": [
+   {
+    "en": "I need to <b>lie down for a bit</b>.",
+    "ko": "잠깐 누워야겠다."
+   }
+  ],
+  "note": "lie의 과거는 lay라서 헷갈리기 쉬워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "light up a room",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "주변을 환하게 하다",
+  "meaning_en": "To make everyone feel happy.",
+  "examples": [
+   {
+    "en": "Her smile <b>lights up a room</b>.",
+    "ko": "그녀의 미소는 주변을 환하게 한다."
+   }
+  ],
+  "note": "매력적인 사람 칭찬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live off your parents",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "부모에게 얹혀살다",
+  "meaning_en": "To depend on your parents' money.",
+  "examples": [
+   {
+    "en": "He's thirty and still <b>living off his parents</b>.",
+    "ko": "서른인데 아직 부모에게 얹혀산다."
+   }
+  ],
+  "note": "부정적인 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live on a small salary",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "적은 월급으로 살다",
+  "meaning_en": "To survive on little pay.",
+  "examples": [
+   {
+    "en": "It's hard to <b>live on a small salary</b> in Seoul.",
+    "ko": "서울에서 적은 월급으로 살기는 힘들다."
+   }
+  ],
+  "note": "live on은 '~으로 먹고살다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live out of a suitcase",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "떠돌이 생활을 하다",
+  "meaning_en": "To travel constantly.",
+  "examples": [
+   {
+    "en": "I've been <b>living out of a suitcase</b> for weeks.",
+    "ko": "몇 주째 짐도 못 풀고 돌아다니고 있다."
+   }
+  ],
+  "note": "출장 많은 사람이 쓰는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live through a war",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "전쟁을 겪어 내다",
+  "meaning_en": "To survive a war.",
+  "examples": [
+   {
+    "en": "My grandfather <b>lived through a war</b>.",
+    "ko": "할아버지는 전쟁을 겪으셨다."
+   }
+  ],
+  "note": "live through는 살아서 겪다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live with a decision",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "결정을 받아들이며 살다",
+  "meaning_en": "To accept the results of a choice.",
+  "examples": [
+   {
+    "en": "You have to <b>live with a decision</b> you make.",
+    "ko": "네가 내린 결정은 감수해야 해."
+   }
+  ],
+  "note": "live with는 감수하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "look out for each other",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "서로 챙겨 주다",
+  "meaning_en": "To protect and care for one another.",
+  "examples": [
+   {
+    "en": "Friends <b>look out for each other</b>.",
+    "ko": "친구는 서로 챙겨 주는 거야."
+   }
+  ],
+  "note": "look out for는 돌봐 주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "look over a contract",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "계약서를 훑어보다",
+  "meaning_en": "To check a contract.",
+  "examples": [
+   {
+    "en": "A lawyer should <b>look over a contract</b>.",
+    "ko": "변호사가 계약서를 봐야 해."
+   }
+  ],
+  "note": "look over는 검토하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "look up an old friend",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "옛 친구를 찾아 연락하다",
+  "meaning_en": "To contact a friend after a long time.",
+  "examples": [
+   {
+    "en": "I <b>looked up an old friend</b> in Busan.",
+    "ko": "부산에 사는 옛 친구에게 연락했다."
+   }
+  ],
+  "note": "여행 간 김에 만날 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make up a story",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "이야기를 지어내다",
+  "meaning_en": "To invent something untrue.",
+  "examples": [
+   {
+    "en": "He <b>made up a story</b> about the dog.",
+    "ko": "그는 개 이야기를 지어냈다."
+   }
+  ],
+  "note": "거짓말도, 창작도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mess up your hair",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "머리를 헝클어뜨리다",
+  "meaning_en": "To make hair untidy.",
+  "examples": [
+   {
+    "en": "The wind <b>messed up my hair</b>.",
+    "ko": "바람에 머리가 엉망이 됐다."
+   }
+  ],
+  "note": "mess up은 엉망으로 만들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mess with someone's head",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~를 혼란스럽게 하다",
+  "meaning_en": "To confuse someone emotionally.",
+  "examples": [
+   {
+    "en": "Stop <b>messing with my head</b>.",
+    "ko": "나 헷갈리게 하지 마."
+   }
+  ],
+  "note": "밀당하는 사람에게 할 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mix up names",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "이름을 헷갈리다",
+  "meaning_en": "To confuse names.",
+  "examples": [
+   {
+    "en": "I always <b>mix up</b> the twins' <b>names</b>.",
+    "ko": "나는 늘 쌍둥이 이름을 헷갈린다."
+   }
+  ],
+  "note": "mix up은 혼동하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mop up a spill",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "엎지른 것을 닦다",
+  "meaning_en": "To clean liquid from the floor.",
+  "examples": [
+   {
+    "en": "Quick, <b>mop up a spill</b>!",
+    "ko": "빨리 엎지른 거 닦아!"
+   }
+  ],
+  "note": "mop은 대걸레예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "narrow down your choices",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "선택지를 좁히다",
+  "meaning_en": "To reduce the number of options.",
+  "examples": [
+   {
+    "en": "<b>narrow down your choices</b> to three.",
+    "ko": "선택지를 세 개로 좁혀 봐."
+   }
+  ],
+  "note": "narrow는 좁히다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pack up your things",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "짐을 싸다",
+  "meaning_en": "To put your things in bags.",
+  "examples": [
+   {
+    "en": "<b>pack up your things</b>. We're leaving.",
+    "ko": "짐 싸. 떠날 거야."
+   }
+  ],
+  "note": "해고 장면에도 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pass away peacefully",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "편안히 돌아가시다",
+  "meaning_en": "To die calmly.",
+  "examples": [
+   {
+    "en": "She <b>passed away peacefully</b> at home.",
+    "ko": "그녀는 집에서 편안히 눈을 감으셨다."
+   }
+  ],
+  "note": "부고에 쓰는 정중한 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pass out from exhaustion",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "탈진해 쓰러지다",
+  "meaning_en": "To faint because you're too tired.",
+  "examples": [
+   {
+    "en": "He <b>passed out from exhaustion</b>.",
+    "ko": "그는 탈진해 쓰러졌다."
+   }
+  ],
+  "note": "pass out은 기절하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pass up a chance",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "기회를 날리다",
+  "meaning_en": "To not take a chance.",
+  "examples": [
+   {
+    "en": "Never <b>pass up a chance</b> to travel.",
+    "ko": "여행할 기회는 절대 놓치지 마."
+   }
+  ],
+  "note": "pass up은 일부러 거절하는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay for your mistakes",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "실수의 대가를 치르다",
+  "meaning_en": "To suffer because of errors.",
+  "examples": [
+   {
+    "en": "Everyone <b>pays for their mistakes</b>.",
+    "ko": "누구나 실수의 대가를 치른다."
+   }
+  ],
+  "note": "돈을 낸다는 뜻이 아니에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay off a debt",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "빚을 다 갚다",
+  "meaning_en": "To finish paying what you owe.",
+  "examples": [
+   {
+    "en": "I finally <b>paid off my debt</b>.",
+    "ko": "마침내 빚을 다 갚았다."
+   }
+  ],
+  "note": "off가 '완전히 끝'을 뜻해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pay off in the end",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "결국 결실을 보다",
+  "meaning_en": "To bring good results finally.",
+  "examples": [
+   {
+    "en": "Hard work <b>pays off in the end</b>.",
+    "ko": "노력은 결국 결실을 본다."
+   }
+  ],
+  "note": "pay off는 성과가 나다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick at your food",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "음식을 깨작거리다",
+  "meaning_en": "To eat very little without interest.",
+  "examples": [
+   {
+    "en": "You're just <b>picking at your food</b>.",
+    "ko": "음식을 깨작거리기만 하네."
+   }
+  ],
+  "note": "입맛이 없을 때의 모습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick on someone your own size",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "네 또래한테나 덤벼",
+  "meaning_en": "Stop bullying weaker people.",
+  "examples": [
+   {
+    "en": "Hey, <b>pick on someone your own size</b>!",
+    "ko": "야, 네 덩치에 맞는 애한테나 덤벼!"
+   }
+  ],
+  "note": "약자를 괴롭히는 사람에게 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick out an outfit",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "옷을 고르다",
+  "meaning_en": "To choose clothes to wear.",
+  "examples": [
+   {
+    "en": "Help me <b>pick out an outfit</b>.",
+    "ko": "옷 고르는 것 좀 도와줘."
+   }
+  ],
+  "note": "outfit은 한 벌의 옷차림이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick up a habit",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "습관이 들다",
+  "meaning_en": "To start a habit.",
+  "examples": [
+   {
+    "en": "I <b>picked up the habit</b> in college.",
+    "ko": "대학 때 그 습관이 들었다."
+   }
+  ],
+  "note": "보통 나쁜 습관에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick up a language",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "언어를 귀동냥으로 익히다",
+  "meaning_en": "To learn a language naturally.",
+  "examples": [
+   {
+    "en": "Kids <b>pick up a language</b> quickly.",
+    "ko": "아이들은 언어를 빨리 익힌다."
+   }
+  ],
+  "note": "수업 없이 자연스럽게 배우는 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick up speed",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "속도가 붙다",
+  "meaning_en": "To go faster.",
+  "examples": [
+   {
+    "en": "The train began to <b>pick up speed</b>.",
+    "ko": "기차에 속도가 붙기 시작했다."
+   }
+  ],
+  "note": "일의 진척에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick up the pace",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "속도를 내다",
+  "meaning_en": "To go or work faster.",
+  "examples": [
+   {
+    "en": "We're late. <b>pick up the pace</b>!",
+    "ko": "늦었어. 속도 좀 내!"
+   }
+  ],
+  "note": "pace는 걸음, 속도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pick up where we left off",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "멈춘 데서 다시 시작하다",
+  "meaning_en": "To continue from the same point.",
+  "examples": [
+   {
+    "en": "Let's <b>pick up where we left off</b> tomorrow.",
+    "ko": "내일 멈춘 데부터 이어서 하자."
+   }
+  ],
+  "note": "오랜 친구가 여전히 편할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pull up a chair",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "의자를 끌어와 앉다",
+  "meaning_en": "To bring a chair and join.",
+  "examples": [
+   {
+    "en": "<b>pull up a chair</b> and eat with us.",
+    "ko": "의자 끌어와서 같이 먹자."
+   }
+  ],
+  "note": "합석하라는 따뜻한 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "push back the date",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "날짜를 미루다",
+  "meaning_en": "To move to a later date.",
+  "examples": [
+   {
+    "en": "They <b>pushed back the date</b> of the wedding.",
+    "ko": "그들은 결혼식 날짜를 미뤘다."
+   }
+  ],
+  "note": "앞당기는 건 move up이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "push your way through",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "밀치고 나아가다",
+  "meaning_en": "To move through a crowd by force.",
+  "examples": [
+   {
+    "en": "I <b>pushed my way through</b> the crowd.",
+    "ko": "나는 인파를 밀치고 나아갔다."
+   }
+  ],
+  "note": "way 앞 소유격을 맞춰 주세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "put aside your differences",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "의견 차이를 접어 두다",
+  "meaning_en": "To stop disagreeing for now.",
+  "examples": [
+   {
+    "en": "<b>put aside your differences</b> and work together.",
+    "ko": "차이는 접어 두고 함께 일해."
+   }
+  ],
+  "note": "put aside는 제쳐 두다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "put away money",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "돈을 모아 두다",
+  "meaning_en": "To save money.",
+  "examples": [
+   {
+    "en": "She <b>puts away money</b> every month.",
+    "ko": "그녀는 매달 돈을 모아 둔다."
+   }
+  ],
+  "note": "put aside money도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "put down a deposit",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "계약금을 걸다",
+  "meaning_en": "To pay part of the price first.",
+  "examples": [
+   {
+    "en": "We <b>put down a deposit</b> on the apartment.",
+    "ko": "아파트에 계약금을 걸었다."
+   }
+  ],
+  "note": "deposit은 보증금이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "put in long hours",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "오랜 시간 일하다",
+  "meaning_en": "To work many hours.",
+  "examples": [
+   {
+    "en": "Nurses <b>put in long hours</b>.",
+    "ko": "간호사는 오랜 시간 일한다."
+   }
+  ],
+  "note": "put in은 시간·노력을 들이다예요."
+ }
+]

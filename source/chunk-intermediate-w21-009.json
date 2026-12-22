@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "It took me forever",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "엄청 오래 걸렸어",
+  "meaning_en": "It took a very long time.",
+  "examples": [
+   {
+    "en": "Look at this puzzle! <b>It took me forever</b>.",
+    "ko": "이 퍼즐 봐! 엄청 오래 걸렸어."
+   }
+  ],
+  "note": "forever는 과장된 '오래'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It used to be a bakery",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "예전엔 빵집이었어",
+  "meaning_en": "A place was different before.",
+  "examples": [
+   {
+    "en": "See that bank? <b>It used to be a bakery</b>.",
+    "ko": "저 은행 보여? 예전엔 빵집이었어."
+   }
+  ],
+  "note": "used to는 지금은 아니라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It was a close one",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "아슬아슬했어",
+  "meaning_en": "Danger or defeat was near.",
+  "examples": [
+   {
+    "en": "Did you see that truck? <b>It was a close one</b>.",
+    "ko": "그 트럭 봤어? 아슬아슬했다."
+   }
+  ],
+  "note": "That was close도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It was all for nothing",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "다 헛수고였어",
+  "meaning_en": "The effort was wasted.",
+  "examples": [
+   {
+    "en": "They canceled it. <b>It was all for nothing</b>.",
+    "ko": "취소됐대. 다 헛수고였어."
+   }
+  ],
+  "note": "for nothing은 '공짜로'도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It was an honest mistake",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "정말 실수였어요",
+  "meaning_en": "The error wasn't on purpose.",
+  "examples": [
+   {
+    "en": "I'm sorry. <b>It was an honest mistake</b>.",
+    "ko": "죄송해요. 정말 실수였어요."
+   }
+  ],
+  "note": "악의가 없었음을 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It was love at first sight",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "첫눈에 반했어",
+  "meaning_en": "Falling in love immediately.",
+  "examples": [
+   {
+    "en": "When I met your dad, <b>it was love at first sight</b>.",
+    "ko": "네 아빠를 만났을 때 첫눈에 반했어."
+   }
+  ],
+  "note": "at first sight는 첫눈에예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It was meant as a joke",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "농담으로 한 말이었어",
+  "meaning_en": "You weren't serious.",
+  "examples": [
+   {
+    "en": "Don't cry! <b>It was meant as a joke</b>.",
+    "ko": "울지 마! 농담으로 한 말이었어."
+   }
+  ],
+  "note": "be meant as는 ~로 의도되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It was worth the wait",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "기다린 보람이 있네",
+  "meaning_en": "Good after waiting.",
+  "examples": [
+   {
+    "en": "Oh, this ramen! <b>It was worth the wait</b>.",
+    "ko": "와, 이 라멘! 기다린 보람이 있다."
+   }
+  ],
+  "note": "worth + 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It wouldn't be the first time",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "처음 있는 일도 아니잖아",
+  "meaning_en": "It has happened before.",
+  "examples": [
+   {
+    "en": "He lied? <b>It wouldn't be the first time</b>.",
+    "ko": "걔가 거짓말했어? 처음도 아니잖아."
+   }
+  ],
+  "note": "비꼬는 느낌이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's a dealbreaker for me",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "나한텐 절대 안 되는 조건이야",
+  "meaning_en": "A reason you'd refuse.",
+  "examples": [
+   {
+    "en": "He smokes? <b>It's a dealbreaker for me</b>.",
+    "ko": "담배 피워? 나한텐 절대 안 돼."
+   }
+  ],
+  "note": "연애 조건 이야기에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's a no from me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "난 반대야",
+  "meaning_en": "You reject it.",
+  "examples": [
+   {
+    "en": "Pineapple ice cream? <b>It's a no from me</b>.",
+    "ko": "파인애플 아이스크림? 난 반대."
+   }
+  ],
+  "note": "오디션 심사위원 말투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That can't be right",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "그럴 리가 없는데",
+  "meaning_en": "Something seems wrong.",
+  "examples": [
+   {
+    "en": "$900 for water? <b>That can't be right</b>.",
+    "ko": "수도 요금이 900달러? 그럴 리가."
+   }
+  ],
+  "note": "숫자나 정보가 이상할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That could've been worse",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "그만하길 다행이네",
+  "meaning_en": "The result wasn't too bad.",
+  "examples": [
+   {
+    "en": "Just a scratch. <b>That could've been worse</b>.",
+    "ko": "긁힌 정도네. 그만하길 다행이다."
+   }
+  ],
+  "note": "could have been의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That didn't age well",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "지금 보니 민망하네",
+  "meaning_en": "An old statement now looks wrong.",
+  "examples": [
+   {
+    "en": "\"Phones are a fad\"? <b>That didn't age well</b>.",
+    "ko": "\"전화기는 한때 유행\"이라고? 지금 보니 민망하네."
+   }
+  ],
+  "note": "옛 게시물에 다는 댓글이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That doesn't count",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그건 무효야",
+  "meaning_en": "It isn't valid.",
+  "examples": [
+   {
+    "en": "You moved! <b>That doesn't count</b>.",
+    "ko": "너 움직였잖아! 그건 무효야."
+   }
+  ],
+  "note": "count는 인정되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That escalated quickly",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "일이 순식간에 커졌네",
+  "meaning_en": "Something got serious fast.",
+  "examples": [
+   {
+    "en": "From a joke to a fight. <b>That escalated quickly</b>.",
+    "ko": "농담이 싸움이 됐네. 순식간에 커졌다."
+   }
+  ],
+  "note": "escalate는 확대되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That hurt my feelings",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "그 말에 상처받았어",
+  "meaning_en": "Someone's words made you sad.",
+  "examples": [
+   {
+    "en": "I know you were joking, but <b>that hurt my feelings</b>.",
+    "ko": "농담인 건 알지만 상처받았어."
+   }
+  ],
+  "note": "feelings는 복수로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That settles it",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "그럼 결정됐네",
+  "meaning_en": "The decision is made.",
+  "examples": [
+   {
+    "en": "Sale ends today? <b>That settles it</b>. I'm buying.",
+    "ko": "세일이 오늘까지야? 그럼 결정. 살래."
+   }
+  ],
+  "note": "settle은 매듭짓다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That should do it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이 정도면 됐겠지",
+  "meaning_en": "The task is probably finished.",
+  "examples": [
+   {
+    "en": "One more screw... <b>That should do it</b>.",
+    "ko": "나사 하나 더... 이 정도면 됐겠지."
+   }
+  ],
+  "note": "수리·작업을 마칠 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That takes me back",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "옛날 생각 나네",
+  "meaning_en": "It reminds you of the past.",
+  "examples": [
+   {
+    "en": "This song! <b>That takes me back</b>.",
+    "ko": "이 노래! 옛날 생각 나네."
+   }
+  ],
+  "note": "to my school days처럼 붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That was a low blow",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그건 너무 비겁했어",
+  "meaning_en": "An unfair, hurtful remark.",
+  "examples": [
+   {
+    "en": "You brought up my divorce? <b>That was a low blow</b>.",
+    "ko": "내 이혼 얘기를 꺼내? 너무하잖아."
+   }
+  ],
+  "note": "권투의 반칙 타격이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That won't be necessary",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그러실 필요 없어요",
+  "meaning_en": "Politely refusing help.",
+  "examples": [
+   {
+    "en": "Shall I call a cab? — <b>That won't be necessary</b>.",
+    "ko": "택시 불러 드릴까요? — 그러실 필요 없어요."
+   }
+  ],
+  "note": "격식 있는 거절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That wasn't so hard, was it?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "별로 안 어려웠지?",
+  "meaning_en": "Said after someone finishes something.",
+  "examples": [
+   {
+    "en": "See, you said sorry. <b>That wasn't so hard, was it?</b>",
+    "ko": "봐, 사과했잖아. 별로 안 어려웠지?"
+   }
+  ],
+  "note": "말투에 따라 비꼬는 말이 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's a new one",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "그런 소린 처음 듣네",
+  "meaning_en": "You've never heard that before.",
+  "examples": [
+   {
+    "en": "The cat ate your homework? <b>That's a new one</b>.",
+    "ko": "고양이가 숙제를 먹었다고? 처음 듣는 소린데."
+   }
+  ],
+  "note": "기발한 핑계에 답할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's asking too much",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그건 무리한 요구야",
+  "meaning_en": "The request is unreasonable.",
+  "examples": [
+   {
+    "en": "Work on Christmas? <b>That's asking too much</b>.",
+    "ko": "크리스마스에 일하라고? 너무하네."
+   }
+  ],
+  "note": "too much는 지나친이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's between me and him",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그건 나랑 걔 둘만의 일이야",
+  "meaning_en": "It's private.",
+  "examples": [
+   {
+    "en": "What did he say? — <b>That's between me and him</b>.",
+    "ko": "걔가 뭐래? — 그건 우리 둘만의 일이야."
+   }
+  ],
+  "note": "참견을 막을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's exactly what I meant",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내 말이 바로 그거야",
+  "meaning_en": "Someone understood you.",
+  "examples": [
+   {
+    "en": "You need space? — Yes, <b>that's exactly what I meant</b>.",
+    "ko": "혼자 있고 싶다고? — 응, 내 말이 그거야."
+   }
+  ],
+  "note": "meant는 mean의 과거형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's fine by me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "난 괜찮아",
+  "meaning_en": "You agree.",
+  "examples": [
+   {
+    "en": "Let's meet at six. — <b>That's fine by me</b>.",
+    "ko": "6시에 만나자. — 난 괜찮아."
+   }
+  ],
+  "note": "with me도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's going too far",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그건 너무 심하잖아",
+  "meaning_en": "It's unacceptable.",
+  "examples": [
+   {
+    "en": "Read her diary? <b>That's going too far</b>.",
+    "ko": "일기를 읽어? 그건 너무 심하잖아."
+   }
+  ],
+  "note": "go too far는 도를 넘다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's hardly fair",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그건 좀 불공평하지",
+  "meaning_en": "It's not really fair.",
+  "examples": [
+   {
+    "en": "He gets two? <b>That's hardly fair</b>.",
+    "ko": "걔는 두 개 받아? 그건 좀 불공평하지."
+   }
+  ],
+  "note": "hardly는 '거의 ~ 않다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's just an excuse",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그건 핑계일 뿐이야",
+  "meaning_en": "The reason isn't real.",
+  "examples": [
+   {
+    "en": "Too busy? <b>That's just an excuse</b>.",
+    "ko": "너무 바빠? 그건 핑계지."
+   }
+  ],
+  "note": "excuse는 핑계예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's kind of the point",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "바로 그러라고 하는 건데",
+  "meaning_en": "That's the purpose.",
+  "examples": [
+   {
+    "en": "It's scary! — <b>That's kind of the point</b>.",
+    "ko": "무서워! — 그러라고 만든 건데."
+   }
+  ],
+  "note": "the point는 핵심, 목적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's my cue",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그럼 난 이만 가 볼게",
+  "meaning_en": "A sign to leave or act.",
+  "examples": [
+   {
+    "en": "The kids are yawning. <b>That's my cue</b>.",
+    "ko": "애들이 하품하네. 이만 가 볼게."
+   }
+  ],
+  "note": "cue는 배우의 등장 신호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's not like you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너답지 않다",
+  "meaning_en": "You're behaving unusually.",
+  "examples": [
+   {
+    "en": "You forgot? <b>That's not like you</b>.",
+    "ko": "깜빡했다고? 너답지 않네."
+   }
+  ],
+  "note": "like는 여기서 '~다운'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's one less thing to worry about",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "걱정거리 하나 덜었네",
+  "meaning_en": "One problem is solved.",
+  "examples": [
+   {
+    "en": "The rent's paid. <b>That's one less thing to worry about</b>.",
+    "ko": "월세는 냈어. 걱정거리 하나 덜었다."
+   }
+  ],
+  "note": "문법상 fewer지만 less가 훨씬 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's really thoughtful of you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "정말 사려 깊으시네요",
+  "meaning_en": "Thanking someone kind.",
+  "examples": [
+   {
+    "en": "You remembered! <b>That's really thoughtful of you</b>.",
+    "ko": "기억하셨네요! 정말 사려 깊으세요."
+   }
+  ],
+  "note": "thoughtful은 배려심 있는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's to be expected",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "당연히 그럴 만하지",
+  "meaning_en": "It's normal.",
+  "examples": [
+   {
+    "en": "Your legs hurt? <b>That's to be expected</b>.",
+    "ko": "다리가 아파? 당연하지."
+   }
+  ],
+  "note": "예상 가능한 결과라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "That's what you think",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그건 네 생각이고",
+  "meaning_en": "You disagree with their belief.",
+  "examples": [
+   {
+    "en": "You'll never win. — <b>That's what you think</b>.",
+    "ko": "넌 절대 못 이겨. — 그건 네 생각이고."
+   }
+  ],
+  "note": "you에 힘을 줘서 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you do me a huge favor?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "큰 부탁 하나만 들어줄래?",
+  "meaning_en": "Asking for important help.",
+  "examples": [
+   {
+    "en": "<b>Could you do me a huge favor?</b> Watch my cat this week.",
+    "ko": "큰 부탁 하나만 들어줄래? 이번 주에 고양이 좀 봐 줘."
+   }
+  ],
+  "note": "do a favor는 부탁을 들어주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you give me a hand with this?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이것 좀 도와주시겠어요?",
+  "meaning_en": "Asking for help with a task.",
+  "examples": [
+   {
+    "en": "It's heavy. <b>Could you give me a hand with this?</b>",
+    "ko": "무거워요. 이것 좀 도와주시겠어요?"
+   }
+  ],
+  "note": "give a hand는 손을 빌려주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you keep it down?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "좀 조용히 해 주시겠어요?",
+  "meaning_en": "Politely asking for less noise.",
+  "examples": [
+   {
+    "en": "I'm on a call. <b>Could you keep it down?</b>",
+    "ko": "통화 중이에요. 좀 조용히 해 주실래요?"
+   }
+  ],
+  "note": "keep down은 소리를 낮추다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you point me in the right direction?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "어느 쪽으로 가야 하는지 알려 주시겠어요?",
+  "meaning_en": "Asking for guidance.",
+  "examples": [
+   {
+    "en": "I'm lost. <b>Could you point me in the right direction?</b>",
+    "ko": "길을 잃었어요. 어느 쪽인지 알려 주실래요?"
+   }
+  ],
+  "note": "조언을 구할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you walk me through it?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "차근차근 설명해 주시겠어요?",
+  "meaning_en": "Asking for a step-by-step explanation.",
+  "examples": [
+   {
+    "en": "I've never used this. <b>Could you walk me through it?</b>",
+    "ko": "이건 처음 써 봐요. 차근차근 알려 주실래요?"
+   }
+  ],
+  "note": "업무 인수인계에 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do I have to spell it out?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "꼭 말로 다 해야 알아?",
+  "meaning_en": "Annoyed that someone doesn't understand.",
+  "examples": [
+   {
+    "en": "He likes you! <b>Do I have to spell it out?</b>",
+    "ko": "걔가 너 좋아한다고! 꼭 말로 다 해야 돼?"
+   }
+  ],
+  "note": "spell out은 자세히 설명하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you ever regret it?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "후회한 적 있어?",
+  "meaning_en": "Asking about regret.",
+  "examples": [
+   {
+    "en": "You quit law. <b>Do you ever regret it?</b>",
+    "ko": "변호사 그만뒀잖아. 후회한 적 있어?"
+   }
+  ],
+  "note": "ever는 의문문에서 '한 번이라도'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you know what I mean?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "무슨 말인지 알지?",
+  "meaning_en": "Checking understanding.",
+  "examples": [
+   {
+    "en": "It feels off. <b>Do you know what I mean?</b>",
+    "ko": "뭔가 이상해. 무슨 말인지 알지?"
+   }
+  ],
+  "note": "말할 땐 (You) know what I mean?으로 줄여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you want to come along?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너도 같이 갈래?",
+  "meaning_en": "Inviting someone to go with you.",
+  "examples": [
+   {
+    "en": "We're going hiking. <b>Do you want to come along?</b>",
+    "ko": "우리 등산 가. 너도 같이 갈래?"
+   }
+  ],
+  "note": "come along은 같이 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you want to grab a bite?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "간단히 뭐 먹을래?",
+  "meaning_en": "Suggesting a quick meal.",
+  "examples": [
+   {
+    "en": "I'm off at six. <b>Do you want to grab a bite?</b>",
+    "ko": "나 6시에 끝나. 간단히 뭐 먹을래?"
+   }
+  ],
+  "note": "a bite는 간단한 식사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Don't even get me started",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "말도 마",
+  "meaning_en": "You could complain for hours.",
+  "examples": [
+   {
+    "en": "The new boss? <b>Don't even get me started</b>.",
+    "ko": "새 상사? 말도 마."
+   }
+  ],
+  "note": "on + 불평거리를 붙여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Don't even think about it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "꿈도 꾸지 마",
+  "meaning_en": "A firm warning.",
+  "examples": [
+   {
+    "en": "That's my cake. <b>Don't even think about it</b>.",
+    "ko": "그거 내 케이크야. 꿈도 꾸지 마."
+   }
+  ],
+  "note": "손을 뻗는 사람에게 써요."
+ }
+]

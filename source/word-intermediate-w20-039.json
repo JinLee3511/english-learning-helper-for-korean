@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "legal age",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "법적 연령",
+  "meaning_en": "The age at which the law allows something.",
+  "examples": [
+   {
+    "en": "You must be of <b>legal age</b> to sign.",
+    "ko": "서명하려면 법적 연령이 돼야 한다."
+   }
+  ],
+  "note": "of legal age로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drinking age",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "음주 가능 연령",
+  "meaning_en": "The age you can legally drink alcohol.",
+  "examples": [
+   {
+    "en": "The <b>drinking age</b> in Korea is nineteen.",
+    "ko": "한국의 음주 가능 연령은 19세다."
+   }
+  ],
+  "note": "나라마다 달라요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "school age",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "학령기",
+  "meaning_en": "The age when children go to school.",
+  "examples": [
+   {
+    "en": "They have two kids of <b>school age</b>.",
+    "ko": "그들에게는 학교 다닐 나이의 아이가 둘 있다."
+   }
+  ],
+  "note": "school-age children으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "golden age",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "황금기",
+  "meaning_en": "The best period in history.",
+  "examples": [
+   {
+    "en": "The 1990s were the <b>golden age</b> of K-pop's beginning.",
+    "ko": "1990년대는 케이팝 태동의 황금기였다."
+   }
+  ],
+  "note": "prime과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "digital age",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "디지털 시대",
+  "meaning_en": "The era of computers and the internet.",
+  "examples": [
+   {
+    "en": "Privacy is hard in the <b>digital age</b>.",
+    "ko": "디지털 시대에는 사생활 보호가 어렵다."
+   }
+  ],
+  "note": "age는 시대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "record time",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기록적인 시간",
+  "meaning_en": "A very short time.",
+  "examples": [
+   {
+    "en": "We finished the job in <b>record time</b>.",
+    "ko": "우리는 그 일을 기록적으로 빨리 끝냈다."
+   }
+  ],
+  "note": "in record time으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prime time",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "황금 시간대",
+  "meaning_en": "The evening hours when most people watch TV.",
+  "examples": [
+   {
+    "en": "The show airs in <b>prime time</b>.",
+    "ko": "그 프로그램은 황금 시간대에 방송된다."
+   }
+  ],
+  "note": "prime-time show는 황금 시간대 프로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "closing date",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "마감일",
+  "meaning_en": "The last day to apply.",
+  "examples": [
+   {
+    "en": "The <b>closing date</b> for applications is May 1.",
+    "ko": "지원 마감일은 5월 1일이다."
+   }
+  ],
+  "note": "deadline과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "expiry date",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "유통기한, 만료일",
+  "meaning_en": "The date after which something is no longer valid.",
+  "examples": [
+   {
+    "en": "Check the <b>expiry date</b> on the milk.",
+    "ko": "우유 유통기한을 확인해."
+   }
+  ],
+  "note": "미국은 expiration date라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "release date",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "출시일, 개봉일",
+  "meaning_en": "The day something becomes available.",
+  "examples": [
+   {
+    "en": "The game's <b>release date</b> was pushed back.",
+    "ko": "그 게임 출시일이 연기됐다."
+   }
+  ],
+  "note": "release는 공개하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "start date",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "시작일",
+  "meaning_en": "The day something begins.",
+  "examples": [
+   {
+    "en": "My <b>start date</b> is next Monday.",
+    "ko": "내 입사일은 다음 주 월요일이다."
+   }
+  ],
+  "note": "첫 출근일을 말할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "end date",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "종료일",
+  "meaning_en": "The day something finishes.",
+  "examples": [
+   {
+    "en": "What's the <b>end date</b> of the contract?",
+    "ko": "계약 종료일이 언제예요?"
+   }
+  ],
+  "note": "start date의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "target date",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "목표일",
+  "meaning_en": "The date you aim to finish something.",
+  "examples": [
+   {
+    "en": "Our <b>target date</b> is the end of June.",
+    "ko": "우리 목표일은 6월 말이다."
+   }
+  ],
+  "note": "target은 목표예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play date",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "아이들 놀이 약속",
+  "meaning_en": "A time arranged for children to play together.",
+  "examples": [
+   {
+    "en": "My daughter has a <b>play date</b> today.",
+    "ko": "딸이 오늘 친구랑 놀기로 했다."
+   }
+  ],
+  "note": "playdate로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "middle name",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "중간 이름",
+  "meaning_en": "A name between your first and last name.",
+  "examples": [
+   {
+    "en": "What's your <b>middle name</b>?",
+    "ko": "중간 이름이 뭐야?"
+   }
+  ],
+  "note": "영어권 이름 구조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "maiden name",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "결혼 전 성",
+  "meaning_en": "A woman's family name before marriage.",
+  "examples": [
+   {
+    "en": "She went back to her <b>maiden name</b>.",
+    "ko": "그녀는 결혼 전 성으로 돌아갔다."
+   }
+  ],
+  "note": "maiden은 처녀의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stage name",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "예명",
+  "meaning_en": "A name used by a performer.",
+  "examples": [
+   {
+    "en": "The singer uses a <b>stage name</b>.",
+    "ko": "그 가수는 예명을 쓴다."
+   }
+  ],
+  "note": "pen name은 필명이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "contact details",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "연락처",
+  "meaning_en": "Information on how to reach someone.",
+  "examples": [
+   {
+    "en": "Please leave your <b>contact details</b>.",
+    "ko": "연락처를 남겨 주세요."
+   }
+  ],
+  "note": "contact info라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "work address",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직장 주소",
+  "meaning_en": "The address of your workplace.",
+  "examples": [
+   {
+    "en": "Send it to my <b>work address</b>.",
+    "ko": "회사 주소로 보내 줘."
+   }
+  ],
+  "note": "home address는 집 주소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mailing address",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "우편 주소",
+  "meaning_en": "The address where you receive mail.",
+  "examples": [
+   {
+    "en": "Is this your current <b>mailing address</b>?",
+    "ko": "이게 현재 우편 주소인가요?"
+   }
+  ],
+  "note": "shipping address는 배송지예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hotline",
+  "type": "단어 · 명사",
+  "context": "뉴스",
+  "meaning_ko": "상담 전화",
+  "meaning_en": "A phone line for urgent help or information.",
+  "examples": [
+   {
+    "en": "Call the <b>hotline</b> if you need support.",
+    "ko": "도움이 필요하면 상담 전화로 연락하세요."
+   }
+  ],
+  "note": "helpline도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reception desk",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "접수처, 안내 데스크",
+  "meaning_en": "The desk where visitors are greeted.",
+  "examples": [
+   {
+    "en": "Ask at the <b>reception desk</b>.",
+    "ko": "안내 데스크에 물어보세요."
+   }
+  ],
+  "note": "front desk와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "service center",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "서비스 센터",
+  "meaning_en": "A place that repairs products.",
+  "examples": [
+   {
+    "en": "I took my phone to the <b>service center</b>.",
+    "ko": "폰을 서비스 센터에 맡겼다."
+   }
+  ],
+  "note": "AS는 영어로 after-sales service예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "call center",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "콜센터",
+  "meaning_en": "An office that handles phone calls from customers.",
+  "examples": [
+   {
+    "en": "She works at a <b>call center</b>.",
+    "ko": "그녀는 콜센터에서 일한다."
+   }
+  ],
+  "note": "customer service center와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "finance team",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "재무팀",
+  "meaning_en": "The department that manages money.",
+  "examples": [
+   {
+    "en": "Send the invoice to the <b>finance team</b>.",
+    "ko": "청구서는 재무팀에 보내세요."
+   }
+  ],
+  "note": "accounting team은 회계팀이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "legal team",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "법무팀",
+  "meaning_en": "A group of lawyers working together.",
+  "examples": [
+   {
+    "en": "Our <b>legal team</b> is reviewing the contract.",
+    "ko": "법무팀이 계약서를 검토 중이다."
+   }
+  ],
+  "note": "legal은 법률의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "club member",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "동호회 회원",
+  "meaning_en": "A person who belongs to a club.",
+  "examples": [
+   {
+    "en": "Only <b>club members</b> can use the pool.",
+    "ko": "동호회 회원만 수영장을 쓸 수 있다."
+   }
+  ],
+  "note": "membership은 회원 자격이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "senior member",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "고참 회원",
+  "meaning_en": "A member with more experience or rank.",
+  "examples": [
+   {
+    "en": "He's a <b>senior member</b> of the team.",
+    "ko": "그는 팀의 고참이다."
+   }
+  ],
+  "note": "junior member는 신참이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "junior member",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "신참 회원",
+  "meaning_en": "A newer, lower-ranked member.",
+  "examples": [
+   {
+    "en": "As a <b>junior member</b>, I mostly listen.",
+    "ko": "신참이라 나는 주로 듣는다."
+   }
+  ],
+  "note": "junior는 하급의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "former member",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "전 회원",
+  "meaning_en": "Someone who used to be a member.",
+  "examples": [
+   {
+    "en": "He's a <b>former member</b> of the band.",
+    "ko": "그는 그 밴드의 전 멤버다."
+   }
+  ],
+  "note": "former는 이전의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "honorary member",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "명예 회원",
+  "meaning_en": "Someone given membership as an honor.",
+  "examples": [
+   {
+    "en": "She was made an <b>honorary member</b> of the club.",
+    "ko": "그녀는 그 클럽의 명예 회원이 됐다."
+   }
+  ],
+  "note": "honorary는 명예의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "phone line",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전화선, 전화 회선",
+  "meaning_en": "A connection for phone calls.",
+  "examples": [
+   {
+    "en": "All our <b>phone lines</b> are busy.",
+    "ko": "지금 모든 상담 전화가 통화 중입니다."
+   }
+  ],
+  "note": "ARS 안내에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sales department",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "영업부",
+  "meaning_en": "The part of a company that sells products.",
+  "examples": [
+   {
+    "en": "He works in the <b>sales department</b>.",
+    "ko": "그는 영업부에서 일한다."
+   }
+  ],
+  "note": "department는 부서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apply makeup",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "화장하다",
+  "meaning_en": "To put makeup on your face.",
+  "examples": [
+   {
+    "en": "She <b>applies makeup</b> in the car.",
+    "ko": "그녀는 차 안에서 화장을 한다."
+   }
+  ],
+  "note": "put on makeup과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apply for a loan",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "대출을 신청하다",
+  "meaning_en": "To ask a bank to lend you money.",
+  "examples": [
+   {
+    "en": "We <b>applied for a loan</b> to buy a house.",
+    "ko": "집을 사려고 대출을 신청했다."
+   }
+  ],
+  "note": "apply for는 신청하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "apply sunscreen",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "선크림을 바르다",
+  "meaning_en": "To put sun protection on your skin.",
+  "examples": [
+   {
+    "en": "<b>Apply sunscreen</b> every two hours.",
+    "ko": "두 시간마다 선크림을 발라라."
+   }
+  ],
+  "note": "sunblock이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set the tone",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "분위기를 정하다",
+  "meaning_en": "To establish the mood for what follows.",
+  "examples": [
+   {
+    "en": "His opening speech <b>set the tone</b> for the event.",
+    "ko": "그의 개회사가 행사의 분위기를 정했다."
+   }
+  ],
+  "note": "tone은 어조, 분위기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set the pace",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "속도를 이끌다",
+  "meaning_en": "To decide how fast things go.",
+  "examples": [
+   {
+    "en": "The leader <b>set the pace</b> for the group.",
+    "ko": "선두가 그룹의 속도를 이끌었다."
+   }
+  ],
+  "note": "pace는 속도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cross a border",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "국경을 넘다",
+  "meaning_en": "To go from one country to another.",
+  "examples": [
+   {
+    "en": "We <b>crossed the border</b> into France.",
+    "ko": "우리는 국경을 넘어 프랑스로 들어갔다."
+   }
+  ],
+  "note": "border는 국경이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reach an audience",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "청중에게 다가가다",
+  "meaning_en": "To be seen or heard by people.",
+  "examples": [
+   {
+    "en": "Social media helps artists <b>reach</b> a wider <b>audience</b>.",
+    "ko": "SNS는 예술가들이 더 많은 대중에게 다가가게 돕는다."
+   }
+  ],
+  "note": "reach는 닿다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pass on a message",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "말을 전하다",
+  "meaning_en": "To tell someone what another person said.",
+  "examples": [
+   {
+    "en": "Can you <b>pass on a message</b> to her?",
+    "ko": "그녀에게 말 좀 전해 줄래?"
+   }
+  ],
+  "note": "pass on은 전달하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "place a call",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "전화를 걸다",
+  "meaning_en": "To make a phone call.",
+  "examples": [
+   {
+    "en": "I need to <b>place a call</b> to London.",
+    "ko": "런던에 전화를 걸어야 한다."
+   }
+  ],
+  "note": "make a call보다 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "place blame",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "탓하다",
+  "meaning_en": "To say someone is responsible.",
+  "examples": [
+   {
+    "en": "It's not helpful to <b>place blame</b>.",
+    "ko": "남 탓을 해 봐야 소용없다."
+   }
+  ],
+  "note": "place the blame on으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play a role",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "역할을 하다",
+  "meaning_en": "To have an effect or part in something.",
+  "examples": [
+   {
+    "en": "Diet <b>plays a</b> big <b>role</b> in health.",
+    "ko": "식단은 건강에 큰 역할을 한다."
+   }
+  ],
+  "note": "play a part와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play a part",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "한몫하다",
+  "meaning_en": "To be one of the causes.",
+  "examples": [
+   {
+    "en": "Luck <b>played a part</b> in our success.",
+    "ko": "운도 우리 성공에 한몫했다."
+   }
+  ],
+  "note": "play a role과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play a trick",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "장난치다",
+  "meaning_en": "To fool someone for fun.",
+  "examples": [
+   {
+    "en": "My brother <b>played a trick</b> on me.",
+    "ko": "동생이 나한테 장난을 쳤다."
+   }
+  ],
+  "note": "play a trick on someone으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play by the rules",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "규칙대로 하다",
+  "meaning_en": "To act fairly and follow rules.",
+  "examples": [
+   {
+    "en": "He always <b>plays by the rules</b>.",
+    "ko": "그는 늘 원칙대로 한다."
+   }
+  ],
+  "note": "bend the rules는 규칙을 어기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "play the victim",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "피해자인 척하다",
+  "meaning_en": "To act as if you're the one hurt.",
+  "examples": [
+   {
+    "en": "Stop <b>playing the victim</b>.",
+    "ko": "피해자인 척 그만해."
+   }
+  ],
+  "note": "victim은 피해자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pull a prank",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "장난을 치다",
+  "meaning_en": "To play a joke on someone.",
+  "examples": [
+   {
+    "en": "The students <b>pulled a prank</b> on their teacher.",
+    "ko": "학생들이 선생님께 장난을 쳤다."
+   }
+  ],
+  "note": "prank는 짓궂은 장난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "push the limits",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "한계를 시험하다",
+  "meaning_en": "To try to do more than usual.",
+  "examples": [
+   {
+    "en": "Athletes <b>push the limits</b> of the human body.",
+    "ko": "운동선수들은 인체의 한계에 도전한다."
+   }
+  ],
+  "note": "push the boundaries도 써요."
+ }
+]

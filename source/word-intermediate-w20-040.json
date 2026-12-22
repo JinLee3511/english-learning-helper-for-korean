@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "push back a meeting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회의를 미루다",
+  "meaning_en": "To move a meeting to a later time.",
+  "examples": [
+   {
+    "en": "Can we <b>push back the meeting</b> an hour?",
+    "ko": "회의를 한 시간 미룰 수 있을까요?"
+   }
+  ],
+  "note": "push back은 연기하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "put on a show",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "공연을 하다, 쇼를 하다",
+  "meaning_en": "To perform, or to pretend for others.",
+  "examples": [
+   {
+    "en": "The kids <b>put on a show</b> for their parents.",
+    "ko": "아이들이 부모님께 공연을 보여 드렸다."
+   }
+  ],
+  "note": "'보여 주기식으로 행동하다'란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "put up a fight",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "맞서 싸우다",
+  "meaning_en": "To resist strongly.",
+  "examples": [
+   {
+    "en": "The team <b>put up a fight</b> but lost.",
+    "ko": "그 팀은 끝까지 맞섰지만 졌다."
+   }
+  ],
+  "note": "put up a good fight는 선전하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "put a stop to",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~을 멈추게 하다",
+  "meaning_en": "To end something.",
+  "examples": [
+   {
+    "en": "We must <b>put a stop to</b> bullying.",
+    "ko": "괴롭힘을 멈추게 해야 한다."
+   }
+  ],
+  "note": "put an end to와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serve a purpose",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "목적에 쓰이다",
+  "meaning_en": "To be useful for something.",
+  "examples": [
+   {
+    "en": "This old box still <b>serves a purpose</b>.",
+    "ko": "이 낡은 상자는 아직 쓸모가 있다."
+   }
+  ],
+  "note": "serve its purpose도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "serve time",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "복역하다",
+  "meaning_en": "To spend time in prison.",
+  "examples": [
+   {
+    "en": "He <b>served time</b> for theft.",
+    "ko": "그는 절도로 복역했다."
+   }
+  ],
+  "note": "serve a sentence와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share an apartment",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아파트를 같이 쓰다",
+  "meaning_en": "To live in an apartment with others.",
+  "examples": [
+   {
+    "en": "I <b>share an apartment</b> with two friends.",
+    "ko": "친구 두 명과 집을 같이 쓴다."
+   }
+  ],
+  "note": "flatmate는 영국식 룸메이트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share a secret",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "비밀을 털어놓다",
+  "meaning_en": "To tell someone something private.",
+  "examples": [
+   {
+    "en": "Can I <b>share a secret</b> with you?",
+    "ko": "비밀 하나 말해도 돼?"
+   }
+  ],
+  "note": "keep a secret은 비밀을 지키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share the load",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "짐을 나눠 지다",
+  "meaning_en": "To divide work or responsibility.",
+  "examples": [
+   {
+    "en": "Let's <b>share the load</b> so no one burns out.",
+    "ko": "아무도 지치지 않게 일을 나눠 하자."
+   }
+  ],
+  "note": "load는 짐, 부담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "share expenses",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "비용을 분담하다",
+  "meaning_en": "To split costs.",
+  "examples": [
+   {
+    "en": "Roommates usually <b>share expenses</b>.",
+    "ko": "룸메이트끼리는 보통 비용을 나눠 낸다."
+   }
+  ],
+  "note": "expenses는 지출이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spend the night",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "하룻밤을 보내다",
+  "meaning_en": "To stay somewhere overnight.",
+  "examples": [
+   {
+    "en": "Can I <b>spend the night</b> at your place?",
+    "ko": "너희 집에서 하룻밤 자도 돼?"
+   }
+  ],
+  "note": "stay over와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spend a fortune",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "거금을 쓰다",
+  "meaning_en": "To spend a lot of money.",
+  "examples": [
+   {
+    "en": "They <b>spent a fortune</b> on the wedding.",
+    "ko": "그들은 결혼식에 거금을 썼다."
+   }
+  ],
+  "note": "fortune은 큰돈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "spread the cost",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "비용을 분산하다",
+  "meaning_en": "To pay over time instead of all at once.",
+  "examples": [
+   {
+    "en": "You can <b>spread the cost</b> over 12 months.",
+    "ko": "비용을 12개월에 나눠 낼 수 있다."
+   }
+  ],
+  "note": "분할 납부를 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reach a compromise",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "타협점을 찾다",
+  "meaning_en": "To agree by each side giving something up.",
+  "examples": [
+   {
+    "en": "After hours of talks, they <b>reached a compromise</b>.",
+    "ko": "몇 시간의 협상 끝에 그들은 타협점을 찾았다."
+   }
+  ],
+  "note": "compromise는 타협이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "noisy classroom",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "시끄러운 교실",
+  "meaning_en": "A classroom full of noise.",
+  "examples": [
+   {
+    "en": "It's hard to teach in a <b>noisy classroom</b>.",
+    "ko": "시끄러운 교실에서는 가르치기 어렵다."
+   }
+  ],
+  "note": "noisy는 시끄러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crowded train",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "붐비는 기차",
+  "meaning_en": "A train full of people.",
+  "examples": [
+   {
+    "en": "I stood the whole way on a <b>crowded train</b>.",
+    "ko": "붐비는 기차에서 내내 서 있었다."
+   }
+  ],
+  "note": "packed train도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "reserved seat",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "지정석",
+  "meaning_en": "A seat booked for someone.",
+  "examples": [
+   {
+    "en": "Is this a <b>reserved seat</b>?",
+    "ko": "여기 지정석인가요?"
+   }
+  ],
+  "note": "reserve는 예약하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "middle seat",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "가운데 좌석",
+  "meaning_en": "The seat between two others.",
+  "examples": [
+   {
+    "en": "Nobody wants the <b>middle seat</b> on a plane.",
+    "ko": "비행기에서 가운데 좌석은 아무도 원하지 않는다."
+   }
+  ],
+  "note": "aisle seat는 통로 쪽 좌석이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fizzy drink",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "탄산음료",
+  "meaning_en": "A drink with bubbles.",
+  "examples": [
+   {
+    "en": "Too many <b>fizzy drinks</b> are bad for your teeth.",
+    "ko": "탄산음료를 너무 많이 마시면 이에 나쁘다."
+   }
+  ],
+  "note": "soda, soft drink와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "herbal tea",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "허브차",
+  "meaning_en": "Tea made from plants other than tea leaves.",
+  "examples": [
+   {
+    "en": "I drink <b>herbal tea</b> before bed.",
+    "ko": "나는 자기 전에 허브차를 마신다."
+   }
+  ],
+  "note": "chamomile은 대표적인 허브차예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bubble tea",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "버블티",
+  "meaning_en": "A sweet tea drink with chewy tapioca balls.",
+  "examples": [
+   {
+    "en": "Let's grab some <b>bubble tea</b>.",
+    "ko": "버블티 마시러 가자."
+   }
+  ],
+  "note": "boba라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong tea",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "진한 차",
+  "meaning_en": "Tea with a lot of flavor.",
+  "examples": [
+   {
+    "en": "I like my <b>tea strong</b>.",
+    "ko": "나는 차를 진하게 마신다."
+   }
+  ],
+  "note": "weak tea는 연한 차예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "instant coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "인스턴트커피",
+  "meaning_en": "Coffee made by adding water to powder.",
+  "examples": [
+   {
+    "en": "<b>Instant coffee</b> is quick but not great.",
+    "ko": "인스턴트커피는 빠르지만 맛은 별로다."
+   }
+  ],
+  "note": "coffee mix는 한국식 믹스커피예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "decaf coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "디카페인 커피",
+  "meaning_en": "Coffee with most caffeine removed.",
+  "examples": [
+   {
+    "en": "I switched to <b>decaf coffee</b> after 3 p.m.",
+    "ko": "오후 3시 이후엔 디카페인으로 바꿨다."
+   }
+  ],
+  "note": "decaf만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "still water",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "탄산 없는 물",
+  "meaning_en": "Water without bubbles.",
+  "examples": [
+   {
+    "en": "Would you like still or sparkling <b>water</b>?",
+    "ko": "일반 물로 드릴까요, 탄산수로 드릴까요?"
+   }
+  ],
+  "note": "식당에서 자주 물어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crushed ice",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "간 얼음",
+  "meaning_en": "Ice broken into small pieces.",
+  "examples": [
+   {
+    "en": "The drink comes with <b>crushed ice</b>.",
+    "ko": "그 음료에는 간 얼음이 들어간다."
+   }
+  ],
+  "note": "crush는 으깨다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "chili sauce",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "칠리소스",
+  "meaning_en": "A spicy red sauce.",
+  "examples": [
+   {
+    "en": "Dip the dumplings in <b>chili sauce</b>.",
+    "ko": "만두를 칠리소스에 찍어 먹어."
+   }
+  ],
+  "note": "chili는 고추예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "salad dressing",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "샐러드드레싱",
+  "meaning_en": "A sauce for salad.",
+  "examples": [
+   {
+    "en": "What kind of <b>salad dressing</b> do you want?",
+    "ko": "샐러드드레싱은 뭘로 드릴까요?"
+   }
+  ],
+  "note": "dressing만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cooking oil",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "식용유",
+  "meaning_en": "Oil used for cooking.",
+  "examples": [
+   {
+    "en": "We're out of <b>cooking oil</b>.",
+    "ko": "식용유가 떨어졌다."
+   }
+  ],
+  "note": "vegetable oil이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "table salt",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "식탁용 소금",
+  "meaning_en": "Ordinary salt for food.",
+  "examples": [
+   {
+    "en": "Sea salt has more minerals than <b>table salt</b>.",
+    "ko": "바다 소금은 식탁용 소금보다 미네랄이 많다."
+   }
+  ],
+  "note": "salt shaker는 소금 통이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "raw fish",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "날생선, 회",
+  "meaning_en": "Fish eaten without cooking.",
+  "examples": [
+   {
+    "en": "Do you eat <b>raw fish</b>?",
+    "ko": "회 먹어?"
+   }
+  ],
+  "note": "sashimi도 영어권에서 통해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grilled fish",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "생선구이",
+  "meaning_en": "Fish cooked over heat.",
+  "examples": [
+   {
+    "en": "I ordered <b>grilled fish</b> with rice.",
+    "ko": "생선구이 정식을 시켰다."
+   }
+  ],
+  "note": "grill은 굽다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sticky rice",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "찹쌀밥",
+  "meaning_en": "Rice that sticks together.",
+  "examples": [
+   {
+    "en": "Mango with <b>sticky rice</b> is delicious.",
+    "ko": "망고 찹쌀밥은 맛있다."
+   }
+  ],
+  "note": "glutinous rice라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pork belly",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "삼겹살",
+  "meaning_en": "Fatty meat from a pig's stomach area.",
+  "examples": [
+   {
+    "en": "Korean BBQ <b>pork belly</b> is my favorite.",
+    "ko": "한국식 삼겹살구이를 제일 좋아한다."
+   }
+  ],
+  "note": "samgyeopsal을 설명할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lamb chops",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "양갈비",
+  "meaning_en": "Pieces of lamb with the bone.",
+  "examples": [
+   {
+    "en": "The restaurant is known for its <b>lamb chops</b>.",
+    "ko": "그 식당은 양갈비로 유명하다."
+   }
+  ],
+  "note": "chop은 뼈 붙은 고기 조각이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "meat lover",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "고기 마니아",
+  "meaning_en": "Someone who loves eating meat.",
+  "examples": [
+   {
+    "en": "As a <b>meat lover</b>, he hated the salad bar.",
+    "ko": "고기 마니아인 그는 샐러드 바를 싫어했다."
+   }
+  ],
+  "note": "pizza 메뉴명으로도 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vegan option",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "비건 메뉴",
+  "meaning_en": "A choice without any animal products.",
+  "examples": [
+   {
+    "en": "Do you have a <b>vegan option</b>?",
+    "ko": "비건 메뉴 있어요?"
+   }
+  ],
+  "note": "vegan은 완전 채식주의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dairy-free milk",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "유제품 없는 우유",
+  "meaning_en": "Milk not made from animals, like oat milk.",
+  "examples": [
+   {
+    "en": "Can I get a latte with <b>dairy-free milk</b>?",
+    "ko": "라테를 식물성 우유로 해 줄 수 있나요?"
+   }
+  ],
+  "note": "dairy는 유제품이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sugar-free gum",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "무설탕 껌",
+  "meaning_en": "Gum with no sugar.",
+  "examples": [
+   {
+    "en": "Chew <b>sugar-free gum</b> after meals.",
+    "ko": "식후에 무설탕 껌을 씹어라."
+   }
+  ],
+  "note": "sugar-free는 무설탕의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "midnight craving",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "야식 욕구",
+  "meaning_en": "A strong wish to eat late at night.",
+  "examples": [
+   {
+    "en": "My <b>midnight cravings</b> are ruining my diet.",
+    "ko": "야식 욕구 때문에 다이어트가 망가지고 있다."
+   }
+  ],
+  "note": "craving은 갈망이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sugar rush",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "당 충전 후 흥분 상태",
+  "meaning_en": "Sudden energy after eating sugar.",
+  "examples": [
+   {
+    "en": "The kids had a <b>sugar rush</b> after the cake.",
+    "ko": "아이들은 케이크를 먹고 들떠서 난리였다."
+   }
+  ],
+  "note": "sugar crash는 그 뒤의 처짐이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "breakfast buffet",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "조식 뷔페",
+  "meaning_en": "A self-service breakfast meal.",
+  "examples": [
+   {
+    "en": "The hotel's <b>breakfast buffet</b> was amazing.",
+    "ko": "호텔 조식 뷔페가 훌륭했다."
+   }
+  ],
+  "note": "buffet는 '버페이'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brunch spot",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "브런치 맛집",
+  "meaning_en": "A place good for brunch.",
+  "examples": [
+   {
+    "en": "I know a great <b>brunch spot</b> downtown.",
+    "ko": "시내에 좋은 브런치 집을 알아."
+   }
+  ],
+  "note": "spot은 장소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dessert place",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "디저트 가게",
+  "meaning_en": "A shop that serves sweets.",
+  "examples": [
+   {
+    "en": "Let's go to that new <b>dessert place</b>.",
+    "ko": "새로 생긴 디저트 가게에 가자."
+   }
+  ],
+  "note": "dessert는 's'가 두 개예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tea house",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "찻집",
+  "meaning_en": "A place where tea is served.",
+  "examples": [
+   {
+    "en": "We relaxed in a traditional <b>tea house</b>.",
+    "ko": "우리는 전통 찻집에서 쉬었다."
+   }
+  ],
+  "note": "teahouse로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "juice bar",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "주스 가게",
+  "meaning_en": "A shop that sells fresh juice.",
+  "examples": [
+   {
+    "en": "There's a <b>juice bar</b> next to the gym.",
+    "ko": "헬스장 옆에 주스 가게가 있다."
+   }
+  ],
+  "note": "bar는 판매대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "salad bar",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "샐러드 바",
+  "meaning_en": "A self-service counter of salad items.",
+  "examples": [
+   {
+    "en": "The restaurant has a free <b>salad bar</b>.",
+    "ko": "그 식당에는 무료 샐러드 바가 있다."
+   }
+  ],
+  "note": "뷔페식으로 담아 먹어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sushi bar",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "초밥집",
+  "meaning_en": "A restaurant counter serving sushi.",
+  "examples": [
+   {
+    "en": "We sat at the <b>sushi bar</b>.",
+    "ko": "우리는 초밥집 카운터 자리에 앉았다."
+   }
+  ],
+  "note": "omakase는 맡김 차림이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "noodle shop",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "국숫집",
+  "meaning_en": "A restaurant that serves noodles.",
+  "examples": [
+   {
+    "en": "This <b>noodle shop</b> has been here for 30 years.",
+    "ko": "이 국숫집은 30년째 이 자리에 있다."
+   }
+  ],
+  "note": "noodle은 면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "street vendor",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "노점상",
+  "meaning_en": "A person selling things on the street.",
+  "examples": [
+   {
+    "en": "I bought a snack from a <b>street vendor</b>.",
+    "ko": "노점에서 간식을 샀다."
+   }
+  ],
+  "note": "vendor는 판매자예요."
+ }
+]

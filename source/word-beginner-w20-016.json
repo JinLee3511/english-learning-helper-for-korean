@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "bad smell",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "나쁜 냄새",
+  "meaning_en": "An unpleasant smell.",
+  "examples": [
+   {
+    "en": "There's a <b>bad smell</b> in the kitchen.",
+    "ko": "부엌에서 나쁜 냄새가 난다."
+   }
+  ],
+  "note": "smell은 냄새예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sweet smell",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "달콤한 냄새",
+  "meaning_en": "A nice, sweet smell.",
+  "examples": [
+   {
+    "en": "I love the <b>sweet smell</b> of cookies.",
+    "ko": "쿠키의 달콤한 냄새가 좋다."
+   }
+  ],
+  "note": "sweet은 달콤한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "loud noise",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 소리",
+  "meaning_en": "A very strong sound.",
+  "examples": [
+   {
+    "en": "A <b>loud noise</b> woke me up.",
+    "ko": "큰 소리에 잠이 깼다."
+   }
+  ],
+  "note": "noise는 소음이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bright light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "밝은 빛",
+  "meaning_en": "Strong light.",
+  "examples": [
+   {
+    "en": "The <b>bright light</b> hurt my eyes.",
+    "ko": "밝은 빛 때문에 눈이 아팠다."
+   }
+  ],
+  "note": "bright는 밝은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dark color",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "어두운 색",
+  "meaning_en": "A deep color like black or navy.",
+  "examples": [
+   {
+    "en": "I like wearing <b>dark colors</b>.",
+    "ko": "나는 어두운 색 옷을 즐겨 입는다."
+   }
+  ],
+  "note": "dark는 어두운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "light color",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "밝은 색",
+  "meaning_en": "A pale color.",
+  "examples": [
+   {
+    "en": "<b>Light colors</b> make a room look bigger.",
+    "ko": "밝은 색은 방을 더 넓어 보이게 한다."
+   }
+  ],
+  "note": "light는 연한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bright color",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "선명한 색",
+  "meaning_en": "A strong, vivid color.",
+  "examples": [
+   {
+    "en": "Kids love <b>bright colors</b>.",
+    "ko": "아이들은 선명한 색을 좋아한다."
+   }
+  ],
+  "note": "vivid color도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "round shape",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "둥근 모양",
+  "meaning_en": "A shape like a circle.",
+  "examples": [
+   {
+    "en": "The table has a <b>round shape</b>.",
+    "ko": "그 탁자는 둥근 모양이다."
+   }
+  ],
+  "note": "round는 둥근이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "big audience",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "많은 관객",
+  "meaning_en": "A lot of people watching.",
+  "examples": [
+   {
+    "en": "The concert had a <b>big audience</b>.",
+    "ko": "그 콘서트에는 관객이 많았다."
+   }
+  ],
+  "note": "audience는 관객이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "public library",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "공공 도서관",
+  "meaning_en": "A library anyone can use.",
+  "examples": [
+   {
+    "en": "I study at the <b>public library</b>.",
+    "ko": "나는 공공 도서관에서 공부한다."
+   }
+  ],
+  "note": "public은 공공의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "public toilet",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "공중화장실",
+  "meaning_en": "A toilet anyone can use.",
+  "examples": [
+   {
+    "en": "Where's the nearest <b>public toilet</b>?",
+    "ko": "가장 가까운 공중화장실이 어디예요?"
+   }
+  ],
+  "note": "미국은 public restroom이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "local library",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "동네 도서관",
+  "meaning_en": "A library near your home.",
+  "examples": [
+   {
+    "en": "I borrowed it from the <b>local library</b>.",
+    "ko": "동네 도서관에서 빌렸다."
+   }
+  ],
+  "note": "local은 지역의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "small crowd",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "적은 인파",
+  "meaning_en": "A small group of people.",
+  "examples": [
+   {
+    "en": "A <b>small crowd</b> watched the street show.",
+    "ko": "적은 사람들이 거리 공연을 봤다."
+   }
+  ],
+  "note": "crowd는 군중이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "foreign language",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "외국어",
+  "meaning_en": "A language from another country.",
+  "examples": [
+   {
+    "en": "Learning a <b>foreign language</b> is fun.",
+    "ko": "외국어 배우기는 재미있다."
+   }
+  ],
+  "note": "foreign은 외국의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cooking skills",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "요리 실력",
+  "meaning_en": "How well you can cook.",
+  "examples": [
+   {
+    "en": "My dad's <b>cooking skills</b> are amazing.",
+    "ko": "아빠의 요리 실력은 대단하다."
+   }
+  ],
+  "note": "skill은 기술이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "computer skills",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "컴퓨터 실력",
+  "meaning_en": "The ability to use a computer.",
+  "examples": [
+   {
+    "en": "The job needs basic <b>computer skills</b>.",
+    "ko": "그 일에는 기본 컴퓨터 실력이 필요하다."
+   }
+  ],
+  "note": "computer literacy라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "reading skills",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "읽기 능력",
+  "meaning_en": "The ability to read well.",
+  "examples": [
+   {
+    "en": "Books improve your <b>reading skills</b>.",
+    "ko": "책은 읽기 능력을 키워 준다."
+   }
+  ],
+  "note": "reading은 읽기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "writing skills",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "쓰기 능력",
+  "meaning_en": "The ability to write well.",
+  "examples": [
+   {
+    "en": "Keep a diary to improve your <b>writing skills</b>.",
+    "ko": "쓰기 실력을 늘리려면 일기를 써."
+   }
+  ],
+  "note": "writing은 쓰기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "short video",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "짧은 영상",
+  "meaning_en": "A video that is not long.",
+  "examples": [
+   {
+    "en": "I watched a <b>short video</b> about cats.",
+    "ko": "고양이에 관한 짧은 영상을 봤다."
+   }
+  ],
+  "note": "shorts는 짧은 영상 형식이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "swimming lesson",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "수영 강습",
+  "meaning_en": "A class to learn swimming.",
+  "examples": [
+   {
+    "en": "My son has a <b>swimming lesson</b> today.",
+    "ko": "아들이 오늘 수영 강습이 있다."
+   }
+  ],
+  "note": "lesson은 수업이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "short reply",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "짧은 답장",
+  "meaning_en": "A brief answer.",
+  "examples": [
+   {
+    "en": "She sent a <b>short reply</b>: \"OK.\"",
+    "ko": "그녀는 \"OK\"라고 짧게 답했다."
+   }
+  ],
+  "note": "reply는 답장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "photo spot",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "사진 찍기 좋은 곳",
+  "meaning_en": "A good place to take pictures.",
+  "examples": [
+   {
+    "en": "This hill is a great <b>photo spot</b>.",
+    "ko": "이 언덕은 사진 찍기 좋은 곳이다."
+   }
+  ],
+  "note": "spot은 장소예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose your wallet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지갑을 잃어버리다",
+  "meaning_en": "To not be able to find your wallet.",
+  "examples": [
+   {
+    "en": "I <b>lost my wallet</b> on the bus.",
+    "ko": "버스에서 지갑을 잃어버렸다."
+   }
+  ],
+  "note": "wallet은 지갑이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check the price",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격을 확인하다",
+  "meaning_en": "To look at how much something costs.",
+  "examples": [
+   {
+    "en": "<b>Check the price</b> before you buy.",
+    "ko": "사기 전에 가격을 확인해."
+   }
+  ],
+  "note": "price tag는 가격표예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check the date",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "날짜를 확인하다",
+  "meaning_en": "To look at what day it is.",
+  "examples": [
+   {
+    "en": "<b>Check the date</b> on the ticket.",
+    "ko": "티켓 날짜를 확인해."
+   }
+  ],
+  "note": "date는 날짜예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check the map",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "지도를 확인하다",
+  "meaning_en": "To look at a map.",
+  "examples": [
+   {
+    "en": "Let me <b>check the map</b>.",
+    "ko": "지도 좀 확인해 볼게."
+   }
+  ],
+  "note": "map app은 지도 앱이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "book tickets",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "표를 예매하다",
+  "meaning_en": "To buy tickets before an event.",
+  "examples": [
+   {
+    "en": "Let's <b>book tickets</b> for the concert.",
+    "ko": "콘서트 표를 예매하자."
+   }
+  ],
+  "note": "book은 예약하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "book a taxi",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "택시를 부르다",
+  "meaning_en": "To arrange a taxi.",
+  "examples": [
+   {
+    "en": "I'll <b>book a taxi</b> for 7 a.m.",
+    "ko": "아침 7시에 택시를 예약할게."
+   }
+  ],
+  "note": "call a taxi도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cancel a flight",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "항공편을 취소하다",
+  "meaning_en": "To stop a planned flight.",
+  "examples": [
+   {
+    "en": "They <b>canceled the flight</b> because of snow.",
+    "ko": "눈 때문에 항공편이 취소됐다."
+   }
+  ],
+  "note": "cancel은 취소하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cancel a trip",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여행을 취소하다",
+  "meaning_en": "To decide not to go on a trip.",
+  "examples": [
+   {
+    "en": "We had to <b>cancel the trip</b>.",
+    "ko": "우리는 여행을 취소해야 했다."
+   }
+  ],
+  "note": "call off a trip도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "miss a class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "수업을 빠지다",
+  "meaning_en": "To not go to a class.",
+  "examples": [
+   {
+    "en": "I <b>missed a class</b> because I was sick.",
+    "ko": "아파서 수업을 빠졌다."
+   }
+  ],
+  "note": "skip a class는 일부러 빠지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check your answers",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "답을 확인하다",
+  "meaning_en": "To look over your answers.",
+  "examples": [
+   {
+    "en": "<b>Check your answers</b> before you hand it in.",
+    "ko": "내기 전에 답을 확인해."
+   }
+  ],
+  "note": "answer는 답이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check your pockets",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주머니를 확인하다",
+  "meaning_en": "To look inside your pockets.",
+  "examples": [
+   {
+    "en": "<b>Check your pockets</b> before washing.",
+    "ko": "빨래하기 전에 주머니를 확인해."
+   }
+  ],
+  "note": "pocket은 주머니예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel safe",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "안전하다고 느끼다",
+  "meaning_en": "To not feel afraid.",
+  "examples": [
+   {
+    "en": "I <b>feel safe</b> in this neighborhood.",
+    "ko": "이 동네는 안전하게 느껴진다."
+   }
+  ],
+  "note": "safe는 안전한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel full",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "배부르다",
+  "meaning_en": "To have eaten enough.",
+  "examples": [
+   {
+    "en": "I <b>feel full</b> after that big lunch.",
+    "ko": "점심을 많이 먹어서 배부르다."
+   }
+  ],
+  "note": "full은 배부른이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel lost",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "막막하다, 길을 잃은 기분이다",
+  "meaning_en": "To feel confused or alone.",
+  "examples": [
+   {
+    "en": "I <b>felt lost</b> on my first day.",
+    "ko": "첫날 나는 막막했다."
+   }
+  ],
+  "note": "lost는 길 잃은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel welcome",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "환영받는 느낌이 들다",
+  "meaning_en": "To feel people are happy you're there.",
+  "examples": [
+   {
+    "en": "They made me <b>feel welcome</b>.",
+    "ko": "그들은 나를 따뜻하게 맞아 줬다."
+   }
+  ],
+  "note": "welcome은 환영받는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "red apple",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "빨간 사과",
+  "meaning_en": "An apple that is red.",
+  "examples": [
+   {
+    "en": "I ate a <b>red apple</b> for a snack.",
+    "ko": "간식으로 빨간 사과를 먹었다."
+   }
+  ],
+  "note": "red는 빨간이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "green apple",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "초록 사과",
+  "meaning_en": "An apple that is green.",
+  "examples": [
+   {
+    "en": "<b>Green apples</b> are a little sour.",
+    "ko": "초록 사과는 조금 시다."
+   }
+  ],
+  "note": "green은 초록색이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "yellow banana",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "노란 바나나",
+  "meaning_en": "A ripe banana.",
+  "examples": [
+   {
+    "en": "A <b>yellow banana</b> is ready to eat.",
+    "ko": "노란 바나나는 먹기 좋다."
+   }
+  ],
+  "note": "ripe는 잘 익은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "big dog",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 개",
+  "meaning_en": "A large dog.",
+  "examples": [
+   {
+    "en": "My neighbor has a <b>big dog</b>.",
+    "ko": "우리 이웃은 큰 개를 키운다."
+   }
+  ],
+  "note": "dog는 개예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "small cat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "작은 고양이",
+  "meaning_en": "A little cat.",
+  "examples": [
+   {
+    "en": "A <b>small cat</b> was sleeping on the wall.",
+    "ko": "작은 고양이가 담 위에서 자고 있었다."
+   }
+  ],
+  "note": "kitten은 새끼 고양이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "black cat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "검은 고양이",
+  "meaning_en": "A cat with black fur.",
+  "examples": [
+   {
+    "en": "A <b>black cat</b> crossed the road.",
+    "ko": "검은 고양이가 길을 건넜다."
+   }
+  ],
+  "note": "black은 검은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "white dog",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "흰 개",
+  "meaning_en": "A dog with white fur.",
+  "examples": [
+   {
+    "en": "The <b>white dog</b> is very friendly.",
+    "ko": "그 흰 개는 아주 순하다."
+   }
+  ],
+  "note": "white는 흰이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cute puppy",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "귀여운 강아지",
+  "meaning_en": "A sweet baby dog.",
+  "examples": [
+   {
+    "en": "Look at that <b>cute puppy</b>!",
+    "ko": "저 귀여운 강아지 좀 봐!"
+   }
+  ],
+  "note": "puppy는 강아지예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "little bird",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "작은 새",
+  "meaning_en": "A small bird.",
+  "examples": [
+   {
+    "en": "A <b>little bird</b> sang outside my window.",
+    "ko": "작은 새가 창밖에서 노래했다."
+   }
+  ],
+  "note": "A little bird told me는 '소문으로 들었어'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "baby bird",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아기 새",
+  "meaning_en": "A young bird.",
+  "examples": [
+   {
+    "en": "We found a <b>baby bird</b> in the garden.",
+    "ko": "정원에서 아기 새를 발견했다."
+   }
+  ],
+  "note": "chick은 병아리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "big fish",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "큰 물고기",
+  "meaning_en": "A large fish.",
+  "examples": [
+   {
+    "en": "Dad caught a <b>big fish</b>.",
+    "ko": "아빠가 큰 물고기를 잡으셨다."
+   }
+  ],
+  "note": "비유로 '거물'이란 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pet dog",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "반려견",
+  "meaning_en": "A dog kept at home.",
+  "examples": [
+   {
+    "en": "We have a <b>pet dog</b> named Coco.",
+    "ko": "우리 집에는 코코라는 반려견이 있다."
+   }
+  ],
+  "note": "pet은 반려동물이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pet rabbit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "반려 토끼",
+  "meaning_en": "A rabbit kept at home.",
+  "examples": [
+   {
+    "en": "My sister has a <b>pet rabbit</b>.",
+    "ko": "우리 언니는 토끼를 키운다."
+   }
+  ],
+  "note": "bunny는 토끼의 애칭이에요."
+ }
+]

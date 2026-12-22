@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "I want a puppy",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "강아지 갖고 싶어",
+  "meaning_en": "You'd like a young dog.",
+  "examples": [
+   {
+    "en": "Please, Dad! <b>I want a puppy</b>!",
+    "ko": "제발요, 아빠! 강아지 키우고 싶어요!"
+   }
+  ],
+  "note": "새끼 고양이는 kitten이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I want to learn Spanish",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "스페인어를 배우고 싶어",
+  "meaning_en": "You'd like to study Spanish.",
+  "examples": [
+   {
+    "en": "<b>I want to learn Spanish</b> before my trip.",
+    "ko": "여행 가기 전에 스페인어를 배우고 싶어."
+   }
+  ],
+  "note": "언어 이름은 대문자로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I want to sleep in",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "늦잠 자고 싶어",
+  "meaning_en": "You want to wake up late on purpose.",
+  "examples": [
+   {
+    "en": "It's Saturday. <b>I want to sleep in</b>.",
+    "ko": "토요일이잖아. 늦잠 자고 싶어."
+   }
+  ],
+  "note": "sleep in은 일부러, oversleep은 실수로예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's raining hard",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "비가 많이 와",
+  "meaning_en": "The rain is heavy.",
+  "examples": [
+   {
+    "en": "Take a taxi. <b>It's raining hard</b>.",
+    "ko": "택시 타. 비가 많이 와."
+   }
+  ],
+  "note": "heavily도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's windy today",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "오늘 바람이 많이 부네",
+  "meaning_en": "There's a lot of wind.",
+  "examples": [
+   {
+    "en": "Hold your hat! <b>It's windy today</b>.",
+    "ko": "모자 잡아! 오늘 바람이 세네."
+   }
+  ],
+  "note": "명사 + y로 날씨를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's cloudy",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "날이 흐려",
+  "meaning_en": "The sky has many clouds.",
+  "examples": [
+   {
+    "en": "<b>It's cloudy</b>, but no rain yet.",
+    "ko": "흐린데 아직 비는 안 와."
+   }
+  ],
+  "note": "맑으면 It's sunny예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's hot in here",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여기 덥다",
+  "meaning_en": "The room feels hot.",
+  "examples": [
+   {
+    "en": "<b>It's hot in here</b>. Can I open a window?",
+    "ko": "여기 덥네. 창문 열어도 돼?"
+   }
+  ],
+  "note": "in here는 실내를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's getting cold",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "추워지고 있어",
+  "meaning_en": "The weather or food is becoming cold.",
+  "examples": [
+   {
+    "en": "Eat your soup. <b>It's getting cold</b>.",
+    "ko": "국 먹어. 식어."
+   }
+  ],
+  "note": "날씨와 음식 모두에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's too loud",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너무 시끄러워",
+  "meaning_en": "The sound is too big.",
+  "examples": [
+   {
+    "en": "Turn it down. <b>It's too loud</b>.",
+    "ko": "소리 줄여. 너무 시끄러워."
+   }
+  ],
+  "note": "줄이다는 turn down이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's too early",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너무 일러",
+  "meaning_en": "It's before the right time.",
+  "examples": [
+   {
+    "en": "Six a.m.? <b>It's too early</b>!",
+    "ko": "아침 6시? 너무 일러!"
+   }
+  ],
+  "note": "late의 반대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's too heavy",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너무 무거워",
+  "meaning_en": "You can't lift it easily.",
+  "examples": [
+   {
+    "en": "Can you help? <b>It's too heavy</b>.",
+    "ko": "도와줄래? 너무 무거워."
+   }
+  ],
+  "note": "가벼운은 light예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's too far to walk",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "걸어가기엔 너무 멀어",
+  "meaning_en": "You need transport.",
+  "examples": [
+   {
+    "en": "Let's take a bus. <b>It's too far to walk</b>.",
+    "ko": "버스 타자. 걷기엔 너무 멀어."
+   }
+  ],
+  "note": "too ~ to는 너무 ~해서 못 하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's empty",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "비어 있어",
+  "meaning_en": "There's nothing inside.",
+  "examples": [
+   {
+    "en": "Who ate the cookies? <b>It's empty</b>!",
+    "ko": "쿠키 누가 먹었어? 텅 비었잖아!"
+   }
+  ],
+  "note": "반대는 full이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's mine",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 거야",
+  "meaning_en": "It belongs to me.",
+  "examples": [
+   {
+    "en": "Give it back. <b>It's mine</b>.",
+    "ko": "돌려줘. 내 거야."
+   }
+  ],
+  "note": "네 거는 yours예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's for you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "네 거야; 너 찾는 전화야",
+  "meaning_en": "A gift or call is for someone.",
+  "examples": [
+   {
+    "en": "Open the box. <b>It's for you</b>.",
+    "ko": "상자 열어 봐. 네 거야."
+   }
+  ],
+  "note": "전화를 바꿔 줄 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's a surprise",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "깜짝 선물이야, 비밀이야",
+  "meaning_en": "You won't tell yet.",
+  "examples": [
+   {
+    "en": "Where are we going? — <b>It's a surprise</b>!",
+    "ko": "우리 어디 가? — 비밀이야!"
+   }
+  ],
+  "note": "기대감을 높일 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's not fair",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "불공평해",
+  "meaning_en": "Not everyone is treated equally.",
+  "examples": [
+   {
+    "en": "He got two! <b>It's not fair</b>!",
+    "ko": "걔는 두 개나 받았어! 불공평해!"
+   }
+  ],
+  "note": "아이들 단골 불평이죠."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's not funny",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "하나도 안 웃겨",
+  "meaning_en": "You don't like the joke.",
+  "examples": [
+   {
+    "en": "Stop laughing! <b>It's not funny</b>.",
+    "ko": "웃지 마! 하나도 안 웃겨."
+   }
+  ],
+  "note": "기분이 상했다는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's not mine",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 거 아니야",
+  "meaning_en": "It belongs to someone else.",
+  "examples": [
+   {
+    "en": "That phone? <b>It's not mine</b>.",
+    "ko": "저 폰? 내 거 아닌데."
+   }
+  ],
+  "note": "누구 건지 물을 땐 Whose is it?이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's not far",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "안 멀어",
+  "meaning_en": "The place is near.",
+  "examples": [
+   {
+    "en": "<b>It's not far</b>. Just ten minutes on foot.",
+    "ko": "안 멀어요. 걸어서 10분이면 돼요."
+   }
+  ],
+  "note": "on foot은 걸어서예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's not that bad",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그렇게 나쁘진 않아",
+  "meaning_en": "It's better than expected.",
+  "examples": [
+   {
+    "en": "Try it. <b>It's not that bad</b>.",
+    "ko": "먹어 봐. 그렇게 나쁘진 않아."
+   }
+  ],
+  "note": "that은 '그렇게까지'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's my favorite",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "내가 제일 좋아하는 거야",
+  "meaning_en": "You like it most.",
+  "examples": [
+   {
+    "en": "Chocolate cake? <b>It's my favorite</b>!",
+    "ko": "초콜릿 케이크? 내가 제일 좋아하는 거야!"
+   }
+  ],
+  "note": "most favorite라고는 안 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's my first time",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "저 처음이에요",
+  "meaning_en": "You've never done it before.",
+  "examples": [
+   {
+    "en": "Go slowly. <b>It's my first time</b>.",
+    "ko": "천천히 해 주세요. 저 처음이에요."
+   }
+  ],
+  "note": "-ing를 붙여 first time skiing처럼 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's my birthday",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "오늘 내 생일이야",
+  "meaning_en": "Today is your birthday.",
+  "examples": [
+   {
+    "en": "<b>It's my birthday</b>! Let's have cake.",
+    "ko": "오늘 내 생일이야! 케이크 먹자."
+   }
+  ],
+  "note": "날짜 주어로 it을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's your fault",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너 때문이야",
+  "meaning_en": "Blaming someone.",
+  "examples": [
+   {
+    "en": "We're late, and <b>it's your fault</b>.",
+    "ko": "늦은 건 너 때문이야."
+   }
+  ],
+  "note": "fault는 잘못이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's your choice",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "네가 선택해",
+  "meaning_en": "Letting someone decide.",
+  "examples": [
+   {
+    "en": "Beach or mountains? <b>It's your choice</b>.",
+    "ko": "바다, 산? 네가 골라."
+   }
+  ],
+  "note": "It's up to you도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's time to go",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "갈 시간이야",
+  "meaning_en": "You should leave now.",
+  "examples": [
+   {
+    "en": "Get your coat. <b>It's time to go</b>.",
+    "ko": "코트 챙겨. 갈 시간이야."
+   }
+  ],
+  "note": "time to + 동사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's time for bed",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "잘 시간이야",
+  "meaning_en": "You should sleep now.",
+  "examples": [
+   {
+    "en": "TV off. <b>It's time for bed</b>.",
+    "ko": "TV 꺼. 잘 시간이야."
+   }
+  ],
+  "note": "time for + 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's almost midnight",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "자정이 다 됐어",
+  "meaning_en": "It's nearly twelve at night.",
+  "examples": [
+   {
+    "en": "Go to sleep! <b>It's almost midnight</b>.",
+    "ko": "자! 자정이 다 됐어."
+   }
+  ],
+  "note": "almost는 거의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It tastes like chicken",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "닭고기 맛이 나",
+  "meaning_en": "The taste is similar to chicken.",
+  "examples": [
+   {
+    "en": "Frog? <b>It tastes like chicken</b>.",
+    "ko": "개구리? 닭고기 맛이 나."
+   }
+  ],
+  "note": "낯선 고기를 먹을 때 하는 농담이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It smells funny",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "냄새가 이상해",
+  "meaning_en": "The smell is strange.",
+  "examples": [
+   {
+    "en": "Don't drink that milk. <b>It smells funny</b>.",
+    "ko": "그 우유 마시지 마. 냄새가 이상해."
+   }
+  ],
+  "note": "funny는 여기서 이상한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It looks great on you",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "너한테 정말 잘 어울려",
+  "meaning_en": "The clothes suit you.",
+  "examples": [
+   {
+    "en": "Buy it! <b>It looks great on you</b>.",
+    "ko": "사! 너한테 정말 잘 어울려."
+   }
+  ],
+  "note": "on you가 '입은 모습'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It looks expensive",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "비싸 보여",
+  "meaning_en": "You think it costs a lot.",
+  "examples": [
+   {
+    "en": "Nice watch. <b>It looks expensive</b>.",
+    "ko": "시계 멋지다. 비싸 보여."
+   }
+  ],
+  "note": "look + 형용사는 ~해 보이다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It itches",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "가려워",
+  "meaning_en": "Your skin wants scratching.",
+  "examples": [
+   {
+    "en": "A mosquito bit me. <b>It itches</b>!",
+    "ko": "모기 물렸어. 가려워!"
+   }
+  ],
+  "note": "긁다는 scratch예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It tickles",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "간지러워",
+  "meaning_en": "A light touch makes you laugh.",
+  "examples": [
+   {
+    "en": "Stop! <b>It tickles</b>!",
+    "ko": "그만해! 간지러워!"
+   }
+  ],
+  "note": "간지럼 태우다도 tickle이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It works now",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이제 돼",
+  "meaning_en": "The problem is fixed.",
+  "examples": [
+   {
+    "en": "I turned it off and on. <b>It works now</b>!",
+    "ko": "껐다 켰어. 이제 돼!"
+   }
+  ],
+  "note": "work는 작동하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It fell off",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "떨어졌어",
+  "meaning_en": "A part came away.",
+  "examples": [
+   {
+    "en": "My button! <b>It fell off</b>.",
+    "ko": "내 단추! 떨어졌어."
+   }
+  ],
+  "note": "fall off는 떨어져 나가다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It melted",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "녹았어",
+  "meaning_en": "It became liquid.",
+  "examples": [
+   {
+    "en": "My ice cream! <b>It melted</b>.",
+    "ko": "내 아이스크림! 녹았어."
+   }
+  ],
+  "note": "melt는 녹다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's leaking",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "물이 새",
+  "meaning_en": "Liquid is coming out.",
+  "examples": [
+   {
+    "en": "Look at the pipe. <b>It's leaking</b>.",
+    "ko": "배관 좀 봐. 물이 새."
+   }
+  ],
+  "note": "leak은 새다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's stuck",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "꽉 꼈어, 안 움직여",
+  "meaning_en": "It can't move.",
+  "examples": [
+   {
+    "en": "The drawer won't open. <b>It's stuck</b>.",
+    "ko": "서랍이 안 열려. 꽉 꼈어."
+   }
+  ],
+  "note": "stick의 과거분사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's locked",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "잠겨 있어",
+  "meaning_en": "You need a key.",
+  "examples": [
+   {
+    "en": "I can't get in. <b>It's locked</b>.",
+    "ko": "못 들어가겠어. 잠겨 있어."
+   }
+  ],
+  "note": "lock은 잠그다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's under the bed",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "침대 밑에 있어",
+  "meaning_en": "Telling where something is.",
+  "examples": [
+   {
+    "en": "Your sock? <b>It's under the bed</b>.",
+    "ko": "네 양말? 침대 밑에 있어."
+   }
+  ],
+  "note": "under는 ~ 아래에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's in the drawer",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "서랍 안에 있어",
+  "meaning_en": "Telling where something is.",
+  "examples": [
+   {
+    "en": "The scissors? <b>It's in the drawer</b>.",
+    "ko": "가위? 서랍 안에 있어."
+   }
+  ],
+  "note": "in은 안에, on은 위에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He's asleep",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "걔 자고 있어",
+  "meaning_en": "He's sleeping.",
+  "examples": [
+   {
+    "en": "Shh! <b>He's asleep</b>.",
+    "ko": "쉿! 걔 자고 있어."
+   }
+  ],
+  "note": "asleep은 명사 앞에는 못 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He's so tall",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "걔 키가 정말 커",
+  "meaning_en": "His height is great.",
+  "examples": [
+   {
+    "en": "Look up! <b>He's so tall</b>.",
+    "ko": "위를 봐! 걔 키 진짜 크다."
+   }
+  ],
+  "note": "사람 키에는 high를 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He's mad at me",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "걔 나한테 화났어",
+  "meaning_en": "He's angry with you.",
+  "examples": [
+   {
+    "en": "He won't talk. <b>He's mad at me</b>.",
+    "ko": "말을 안 해. 나한테 화났나 봐."
+   }
+  ],
+  "note": "mad at + 사람이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He's late again",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "걔 또 늦네",
+  "meaning_en": "He's not on time once more.",
+  "examples": [
+   {
+    "en": "Where's Dan? <b>He's late again</b>.",
+    "ko": "댄 어디 있어? 또 늦네."
+   }
+  ],
+  "note": "again은 또예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He's not here",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "걔 지금 여기 없어",
+  "meaning_en": "He's somewhere else.",
+  "examples": [
+   {
+    "en": "Sorry, <b>he's not here</b> right now.",
+    "ko": "죄송한데 지금 안 계세요."
+   }
+  ],
+  "note": "전화 받을 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He's on his way",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "걔 오는 중이야",
+  "meaning_en": "He's coming now.",
+  "examples": [
+   {
+    "en": "Don't start yet. <b>He's on his way</b>.",
+    "ko": "아직 시작하지 마. 걔 오는 중이야."
+   }
+  ],
+  "note": "내가 가는 중이면 I'm on my way예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He looks sad",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "걔 슬퍼 보여",
+  "meaning_en": "His face shows sadness.",
+  "examples": [
+   {
+    "en": "<b>He looks sad</b>. Let's cheer him up.",
+    "ko": "걔 슬퍼 보여. 기운 나게 해 주자."
+   }
+  ],
+  "note": "look + 형용사예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "free course",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "무료 강좌",
+  "meaning_en": "A class you don't pay for.",
+  "examples": [
+   {
+    "en": "The library offers a <b>free course</b> in computer basics.",
+    "ko": "도서관에서 컴퓨터 기초 무료 강좌를 연다."
+   }
+  ],
+  "note": "free는 무료의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "evening class",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "저녁 강좌",
+  "meaning_en": "A class held in the evening.",
+  "examples": [
+   {
+    "en": "I take an <b>evening class</b> in Spanish.",
+    "ko": "나는 저녁에 스페인어 강좌를 듣는다."
+   }
+  ],
+  "note": "직장인 수업에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "private lesson",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "개인 레슨",
+  "meaning_en": "A lesson with just you and a teacher.",
+  "examples": [
+   {
+    "en": "She takes <b>private lessons</b> in violin.",
+    "ko": "그녀는 바이올린 개인 레슨을 받는다."
+   }
+  ],
+  "note": "tutoring은 과외예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "study partner",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "공부 친구",
+  "meaning_en": "Someone you study with.",
+  "examples": [
+   {
+    "en": "My <b>study partner</b> keeps me motivated.",
+    "ko": "스터디 파트너 덕분에 의욕이 유지된다."
+   }
+  ],
+  "note": "study buddy도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gym buddy",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "헬스 친구",
+  "meaning_en": "A friend you work out with.",
+  "examples": [
+   {
+    "en": "My <b>gym buddy</b> texts me every morning.",
+    "ko": "헬스 친구가 매일 아침 문자를 보낸다."
+   }
+  ],
+  "note": "buddy는 친구의 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "travel buddy",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여행 친구",
+  "meaning_en": "A friend you travel with.",
+  "examples": [
+   {
+    "en": "She's the perfect <b>travel buddy</b>.",
+    "ko": "그녀는 완벽한 여행 메이트다."
+   }
+  ],
+  "note": "travel companion은 격식 있는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drinking buddy",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "술친구",
+  "meaning_en": "A friend you drink with.",
+  "examples": [
+   {
+    "en": "He's my old <b>drinking buddy</b>.",
+    "ko": "그는 내 오랜 술친구다."
+   }
+  ],
+  "note": "drinking은 음주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "new flame",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "새 애인",
+  "meaning_en": "A new romantic partner.",
+  "examples": [
+   {
+    "en": "He brought his <b>new flame</b> to the party.",
+    "ko": "그는 새 애인을 파티에 데려왔다."
+   }
+  ],
+  "note": "old flame은 옛 애인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "secret admirer",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "몰래 좋아하는 사람",
+  "meaning_en": "Someone who likes you without telling you.",
+  "examples": [
+   {
+    "en": "She got flowers from a <b>secret admirer</b>.",
+    "ko": "그녀는 익명의 팬에게서 꽃을 받았다."
+   }
+  ],
+  "note": "admirer는 숭배자, 팬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose your place",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "읽던 곳을 놓치다",
+  "meaning_en": "To forget where you stopped reading.",
+  "examples": [
+   {
+    "en": "I <b>lost my place</b> in the book.",
+    "ko": "책 읽던 곳을 잊어버렸다."
+   }
+  ],
+  "note": "bookmark로 막을 수 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose count",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "셀 수 없게 되다",
+  "meaning_en": "To forget the number you were counting.",
+  "examples": [
+   {
+    "en": "I've <b>lost count</b> of how many times he's been late.",
+    "ko": "그가 몇 번 지각했는지 셀 수도 없다."
+   }
+  ],
+  "note": "lose count of로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "find a place",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "집을 구하다",
+  "meaning_en": "To find somewhere to live or stay.",
+  "examples": [
+   {
+    "en": "It's hard to <b>find a place</b> in Seoul.",
+    "ko": "서울에서 집 구하기는 어렵다."
+   }
+  ],
+  "note": "place는 집이란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "find a partner",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "짝을 찾다",
+  "meaning_en": "To find someone to date or work with.",
+  "examples": [
+   {
+    "en": "He used an app to <b>find a partner</b>.",
+    "ko": "그는 앱으로 짝을 찾았다."
+   }
+  ],
+  "note": "partner는 동반자, 동업자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "find a balance",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "균형을 찾다",
+  "meaning_en": "To manage two things fairly.",
+  "examples": [
+   {
+    "en": "It's hard to <b>find a balance</b> between work and family.",
+    "ko": "일과 가정 사이에서 균형 찾기는 어렵다."
+   }
+  ],
+  "note": "strike a balance도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss home",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "집이 그립다",
+  "meaning_en": "To feel sad because you're away from home.",
+  "examples": [
+   {
+    "en": "I <b>miss home</b> when I'm abroad.",
+    "ko": "해외에 있으면 집이 그립다."
+   }
+  ],
+  "note": "homesick과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a meal",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "끼니를 거르다",
+  "meaning_en": "To not eat a meal.",
+  "examples": [
+   {
+    "en": "Don't <b>miss a meal</b> when you're busy.",
+    "ko": "바빠도 끼니 거르지 마."
+   }
+  ],
+  "note": "skip a meal과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "결근하다",
+  "meaning_en": "To not go to work.",
+  "examples": [
+   {
+    "en": "He <b>missed work</b> because of the flu.",
+    "ko": "그는 독감 때문에 결근했다."
+   }
+  ],
+  "note": "absent from work와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss a step",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "발을 헛디디다",
+  "meaning_en": "To fail to put your foot on a stair.",
+  "examples": [
+   {
+    "en": "I <b>missed a step</b> and fell.",
+    "ko": "계단에서 발을 헛디뎌 넘어졌다."
+   }
+  ],
+  "note": "without missing a step은 막힘없이예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch a mistake",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "실수를 잡아내다",
+  "meaning_en": "To notice an error.",
+  "examples": [
+   {
+    "en": "Thanks for <b>catching</b> that <b>mistake</b>.",
+    "ko": "그 실수 잡아 줘서 고마워."
+   }
+  ],
+  "note": "catch는 알아채다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch a lie",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "거짓말을 알아채다",
+  "meaning_en": "To notice that someone is lying.",
+  "examples": [
+   {
+    "en": "Mom always <b>catches</b> my <b>lies</b>.",
+    "ko": "엄마는 늘 내 거짓말을 알아채신다."
+   }
+  ],
+  "note": "catch someone in a lie로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch a wave",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "파도를 타다",
+  "meaning_en": "To ride a wave while surfing.",
+  "examples": [
+   {
+    "en": "He <b>caught a</b> big <b>wave</b> this morning.",
+    "ko": "그는 오늘 아침 큰 파도를 탔다."
+   }
+  ],
+  "note": "surf는 파도타기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch a show",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "공연을 보다",
+  "meaning_en": "To go see a performance.",
+  "examples": [
+   {
+    "en": "Let's <b>catch a show</b> this weekend.",
+    "ko": "이번 주말에 공연 보러 가자."
+   }
+  ],
+  "note": "catch는 보러 가다의 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch a movie",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "영화를 보다",
+  "meaning_en": "To go see a film.",
+  "examples": [
+   {
+    "en": "Want to <b>catch a movie</b> tonight?",
+    "ko": "오늘 밤에 영화 볼래?"
+   }
+  ],
+  "note": "see a movie의 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch a ride",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 얻어 타다",
+  "meaning_en": "To get a ride with someone.",
+  "examples": [
+   {
+    "en": "Can I <b>catch a ride</b> with you?",
+    "ko": "나 좀 태워 줄 수 있어?"
+   }
+  ],
+  "note": "get a ride와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "catch the news",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "뉴스를 보다",
+  "meaning_en": "To watch or hear the news.",
+  "examples": [
+   {
+    "en": "Did you <b>catch the news</b> last night?",
+    "ko": "어젯밤 뉴스 봤어?"
+   }
+  ],
+  "note": "catch는 놓치지 않고 보다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check your messages",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "메시지를 확인하다",
+  "meaning_en": "To look at texts or voicemails.",
+  "examples": [
+   {
+    "en": "I <b>check my messages</b> every hour.",
+    "ko": "나는 한 시간마다 메시지를 확인한다."
+   }
+  ],
+  "note": "check는 확인하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "book a trip",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여행을 예약하다",
+  "meaning_en": "To reserve travel arrangements.",
+  "examples": [
+   {
+    "en": "We <b>booked a trip</b> to Japan.",
+    "ko": "우리는 일본 여행을 예약했다."
+   }
+  ],
+  "note": "book은 예약하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cancel a booking",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "예약을 취소하다",
+  "meaning_en": "To call off a reservation.",
+  "examples": [
+   {
+    "en": "I had to <b>cancel</b> my hotel <b>booking</b>.",
+    "ko": "호텔 예약을 취소해야 했다."
+   }
+  ],
+  "note": "cancellation fee는 취소 수수료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change the oil",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "엔진오일을 교환하다",
+  "meaning_en": "To replace a car's engine oil.",
+  "examples": [
+   {
+    "en": "You should <b>change the oil</b> every 10,000 km.",
+    "ko": "1만 킬로마다 엔진오일을 갈아야 한다."
+   }
+  ],
+  "note": "oil change는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "change a reservation",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "예약을 변경하다",
+  "meaning_en": "To modify a booking.",
+  "examples": [
+   {
+    "en": "Can I <b>change my reservation</b> to Friday?",
+    "ko": "예약을 금요일로 바꿀 수 있나요?"
+   }
+  ],
+  "note": "reschedule과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "book an appointment",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "예약을 잡다",
+  "meaning_en": "To arrange a time to see someone.",
+  "examples": [
+   {
+    "en": "I <b>booked an appointment</b> with the dentist.",
+    "ko": "치과 예약을 잡았다."
+   }
+  ],
+  "note": "make an appointment와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "miss an opportunity",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기회를 놓치다",
+  "meaning_en": "To not take a chance.",
+  "examples": [
+   {
+    "en": "Don't <b>miss</b> this <b>opportunity</b>.",
+    "ko": "이 기회를 놓치지 마."
+   }
+  ],
+  "note": "miss the boat도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "regain consciousness",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "의식을 되찾다",
+  "meaning_en": "To wake up after fainting.",
+  "examples": [
+   {
+    "en": "He <b>regained consciousness</b> in the hospital.",
+    "ko": "그는 병원에서 의식을 되찾았다."
+   }
+  ],
+  "note": "come to도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose consciousness",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "의식을 잃다",
+  "meaning_en": "To faint or pass out.",
+  "examples": [
+   {
+    "en": "She <b>lost consciousness</b> for a minute.",
+    "ko": "그녀는 잠시 의식을 잃었다."
+   }
+  ],
+  "note": "pass out과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "faint from the heat",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "더위에 쓰러지다",
+  "meaning_en": "To pass out because it's too hot.",
+  "examples": [
+   {
+    "en": "A runner <b>fainted from the heat</b>.",
+    "ko": "한 주자가 더위에 쓰러졌다."
+   }
+  ],
+  "note": "faint는 기절하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel faint",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "어지러워 쓰러질 것 같다",
+  "meaning_en": "To feel like you might pass out.",
+  "examples": [
+   {
+    "en": "I <b>feel faint</b>; I need to sit down.",
+    "ko": "어지러워, 좀 앉아야겠어."
+   }
+  ],
+  "note": "lightheaded도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel sick to your stomach",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "속이 메스껍다",
+  "meaning_en": "To feel like you might throw up, often from worry.",
+  "examples": [
+   {
+    "en": "I <b>felt sick to my stomach</b> before the exam.",
+    "ko": "시험 전에 속이 울렁거렸다."
+   }
+  ],
+  "note": "불안할 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel at ease",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "마음이 편하다",
+  "meaning_en": "To feel relaxed.",
+  "examples": [
+   {
+    "en": "Her smile made me <b>feel at ease</b>.",
+    "ko": "그녀의 미소에 마음이 편해졌다."
+   }
+  ],
+  "note": "ease는 편안함이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel ashamed",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "부끄럽다",
+  "meaning_en": "To feel bad about something you did.",
+  "examples": [
+   {
+    "en": "I <b>feel ashamed</b> of what I said.",
+    "ko": "내가 한 말이 부끄럽다."
+   }
+  ],
+  "note": "embarrassed보다 도덕적 수치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel jealous",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "질투가 나다",
+  "meaning_en": "To want what someone else has.",
+  "examples": [
+   {
+    "en": "I <b>felt jealous</b> when she got the award.",
+    "ko": "그녀가 상을 받자 질투가 났다."
+   }
+  ],
+  "note": "jealousy는 질투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel grateful",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "감사함을 느끼다",
+  "meaning_en": "To feel thankful.",
+  "examples": [
+   {
+    "en": "I <b>feel grateful</b> for my friends.",
+    "ko": "친구들에게 감사함을 느낀다."
+   }
+  ],
+  "note": "grateful은 고마워하는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel motivated",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "의욕이 생기다",
+  "meaning_en": "To want to do something.",
+  "examples": [
+   {
+    "en": "I <b>feel motivated</b> after a good night's sleep.",
+    "ko": "푹 자고 나면 의욕이 생긴다."
+   }
+  ],
+  "note": "motivation은 동기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel inspired",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "영감을 받다",
+  "meaning_en": "To be filled with ideas or energy.",
+  "examples": [
+   {
+    "en": "The talk made me <b>feel inspired</b>.",
+    "ko": "그 강연을 듣고 영감을 받았다."
+   }
+  ],
+  "note": "inspire는 영감을 주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel stuck",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "막막하다",
+  "meaning_en": "To feel unable to move forward.",
+  "examples": [
+   {
+    "en": "I <b>feel stuck</b> in my job.",
+    "ko": "직장에서 정체된 느낌이다."
+   }
+  ],
+  "note": "in a rut과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel trapped",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "갇힌 느낌이 들다",
+  "meaning_en": "To feel there's no way out.",
+  "examples": [
+   {
+    "en": "He <b>felt trapped</b> in his marriage.",
+    "ko": "그는 결혼 생활에 갇힌 느낌이었다."
+   }
+  ],
+  "note": "trap은 덫이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel included",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "소속감을 느끼다",
+  "meaning_en": "To feel part of a group.",
+  "examples": [
+   {
+    "en": "The team made me <b>feel included</b>.",
+    "ko": "팀 덕분에 소속감을 느꼈다."
+   }
+  ],
+  "note": "left out은 소외된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel ignored",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "무시당하는 기분이 들다",
+  "meaning_en": "To feel no one pays attention to you.",
+  "examples": [
+   {
+    "en": "I <b>feel ignored</b> when you're on your phone.",
+    "ko": "네가 폰만 볼 때 무시당하는 기분이야."
+   }
+  ],
+  "note": "ignore는 무시하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel valued",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "인정받는 느낌이 들다",
+  "meaning_en": "To feel appreciated and important.",
+  "examples": [
+   {
+    "en": "Employees work harder when they <b>feel valued</b>.",
+    "ko": "직원들은 인정받는다고 느낄 때 더 열심히 일한다."
+   }
+  ],
+  "note": "value는 소중히 여기다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel insecure",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "불안하다, 자신이 없다",
+  "meaning_en": "To lack confidence.",
+  "examples": [
+   {
+    "en": "I <b>feel insecure</b> about my accent.",
+    "ko": "내 억양에 자신이 없다."
+   }
+  ],
+  "note": "insecurity는 불안감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "feel refreshed",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "개운하다",
+  "meaning_en": "To feel full of energy again.",
+  "examples": [
+   {
+    "en": "I <b>feel refreshed</b> after a shower.",
+    "ko": "샤워하고 나니 개운하다."
+   }
+  ],
+  "note": "refresh는 기운을 돋우다예요."
+ }
+]

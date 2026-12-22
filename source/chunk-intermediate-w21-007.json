@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "I'm more of a tea person",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "난 차를 더 좋아해",
+  "meaning_en": "You prefer tea.",
+  "examples": [
+   {
+    "en": "Coffee? Thanks, but <b>I'm more of a tea person</b>.",
+    "ko": "커피? 고맙지만 난 차가 더 좋아."
+   }
+  ],
+  "note": "a morning person처럼 취향을 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've lost my appetite",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "입맛이 뚝 떨어졌어",
+  "meaning_en": "You no longer want to eat.",
+  "examples": [
+   {
+    "en": "After that story, <b>I've lost my appetite</b>.",
+    "ko": "그 얘기 듣고 입맛이 뚝 떨어졌어."
+   }
+  ],
+  "note": "appetite는 식욕이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've been under a lot of stress",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "요즘 스트레스를 많이 받았어",
+  "meaning_en": "You've felt pressure for some time.",
+  "examples": [
+   {
+    "en": "Sorry I snapped. <b>I've been under a lot of stress</b>.",
+    "ko": "짜증 내서 미안. 요즘 스트레스가 심했어."
+   }
+  ],
+  "note": "under pressure도 같은 구조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've been swamped lately",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "요즘 정신없이 바빴어",
+  "meaning_en": "You've been very busy.",
+  "examples": [
+   {
+    "en": "Sorry for the late reply. <b>I've been swamped lately</b>.",
+    "ko": "답장 늦어 미안. 요즘 정신없었어."
+   }
+  ],
+  "note": "swamp는 늪이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've been binge-watching a new show",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "요즘 새 드라마 정주행 중이야",
+  "meaning_en": "You're watching many episodes.",
+  "examples": [
+   {
+    "en": "I'm so tired. <b>I've been binge-watching a new show</b>.",
+    "ko": "너무 피곤해. 새 드라마 정주행 중이거든."
+   }
+  ],
+  "note": "binge는 폭식, 몰아서 하기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've been dying to see it",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "그거 너무 보고 싶었어",
+  "meaning_en": "You've wanted to see it badly.",
+  "examples": [
+   {
+    "en": "You got tickets? <b>I've been dying to see it</b>!",
+    "ko": "표 구했어? 진짜 보고 싶었어!"
+   }
+  ],
+  "note": "dying to는 '~하고 싶어 죽겠는'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've been putting it off",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "계속 미루고 있었어",
+  "meaning_en": "You kept delaying something.",
+  "examples": [
+   {
+    "en": "I need to see a dentist. <b>I've been putting it off</b>.",
+    "ko": "치과 가야 하는데 계속 미뤘어."
+   }
+  ],
+  "note": "put off는 미루다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've been thinking about what you said",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "네가 한 말 계속 생각해 봤어",
+  "meaning_en": "You considered someone's words.",
+  "examples": [
+   {
+    "en": "<b>I've been thinking about what you said</b>, and you're right.",
+    "ko": "네 말을 곱씹어 봤는데 네가 맞아."
+   }
+  ],
+  "note": "진지한 대화를 다시 시작할 때 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've changed a lot since then",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그때 이후로 난 많이 변했어",
+  "meaning_en": "You're a different person now.",
+  "examples": [
+   {
+    "en": "That was years ago. <b>I've changed a lot since then</b>.",
+    "ko": "몇 년 전 일이잖아. 나 많이 변했어."
+   }
+  ],
+  "note": "since가 있으면 현재완료예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've got a favor to ask",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "부탁이 하나 있어",
+  "meaning_en": "Introducing a request.",
+  "examples": [
+   {
+    "en": "Are you free Saturday? <b>I've got a favor to ask</b>.",
+    "ko": "토요일에 시간 돼? 부탁이 하나 있어."
+   }
+  ],
+  "note": "favor는 부탁, 호의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've had a long day",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "오늘 정말 힘든 하루였어",
+  "meaning_en": "Your day was tiring.",
+  "examples": [
+   {
+    "en": "Can we talk tomorrow? <b>I've had a long day</b>.",
+    "ko": "내일 얘기하면 안 될까? 오늘 너무 힘들었어."
+   }
+  ],
+  "note": "long은 여기서 '고된'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've had better",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "더 나은 것도 먹어 봤지",
+  "meaning_en": "It's not that great.",
+  "examples": [
+   {
+    "en": "How's the pizza? — <b>I've had better</b>.",
+    "ko": "피자 어때? — 그저 그래."
+   }
+  ],
+  "note": "날(days)에도 써요: I've had better days."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've never been good at goodbyes",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "난 작별 인사에 약해",
+  "meaning_en": "You find parting hard.",
+  "examples": [
+   {
+    "en": "Just go. <b>I've never been good at goodbyes</b>.",
+    "ko": "그냥 가. 난 작별 인사에 약하단 말이야."
+   }
+  ],
+  "note": "good at 뒤에는 명사나 -ing예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've never seen anything like it",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "이런 건 처음 봐",
+  "meaning_en": "You're amazed.",
+  "examples": [
+   {
+    "en": "The sky turned green! <b>I've never seen anything like it</b>.",
+    "ko": "하늘이 초록색이 됐어! 이런 건 처음 봐."
+   }
+  ],
+  "note": "좋은 일, 나쁜 일 모두 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've run out of ideas",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "아이디어가 바닥났어",
+  "meaning_en": "You have no more ideas.",
+  "examples": [
+   {
+    "en": "Your turn. <b>I've run out of ideas</b>.",
+    "ko": "네 차례야. 난 아이디어가 바닥났어."
+   }
+  ],
+  "note": "run out of는 다 떨어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I've waited long enough",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "기다릴 만큼 기다렸어",
+  "meaning_en": "You won't wait anymore.",
+  "examples": [
+   {
+    "en": "I'm going in. <b>I've waited long enough</b>.",
+    "ko": "나 들어간다. 기다릴 만큼 기다렸어."
+   }
+  ],
+  "note": "enough는 형용사·부사 뒤에 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd do it all over again",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "다시 돌아가도 그렇게 할 거야",
+  "meaning_en": "You have no regrets.",
+  "examples": [
+   {
+    "en": "It was hard, but <b>I'd do it all over again</b>.",
+    "ko": "힘들었지만 다시 돌아가도 똑같이 할 거야."
+   }
+  ],
+  "note": "all over again은 처음부터 다시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd love to, but I can't",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그러고 싶은데 안 돼",
+  "meaning_en": "A friendly refusal.",
+  "examples": [
+   {
+    "en": "Dinner? <b>I'd love to, but I can't</b> tonight.",
+    "ko": "저녁? 그러고 싶은데 오늘은 안 돼."
+   }
+  ],
+  "note": "거절의 기본 공식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd prefer not to",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "안 했으면 해요",
+  "meaning_en": "A polite refusal.",
+  "examples": [
+   {
+    "en": "Will you give a speech? — <b>I'd prefer not to</b>.",
+    "ko": "연설하실래요? — 안 했으면 해요."
+   }
+  ],
+  "note": "이유를 말할 필요 없는 정중한 거절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd rather stay home",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "난 차라리 집에 있을래",
+  "meaning_en": "You prefer not to go out.",
+  "examples": [
+   {
+    "en": "It's freezing. <b>I'd rather stay home</b>.",
+    "ko": "너무 추워. 난 차라리 집에 있을래."
+   }
+  ],
+  "note": "rather 뒤에는 동사원형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd say it's worth it",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "그만한 가치가 있다고 봐",
+  "meaning_en": "You think it's good value.",
+  "examples": [
+   {
+    "en": "It's pricey, but <b>I'd say it's worth it</b>.",
+    "ko": "비싸지만 그만한 가치가 있어."
+   }
+  ],
+  "note": "I'd say는 의견을 부드럽게 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd be happy to help",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "기꺼이 도와드릴게요",
+  "meaning_en": "Offering help warmly.",
+  "examples": [
+   {
+    "en": "Just call me. <b>I'd be happy to help</b>.",
+    "ko": "전화만 주세요. 기꺼이 도와드릴게요."
+   }
+  ],
+  "note": "고객 응대에도 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'd forget my head if it weren't attached",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "난 머리도 안 붙어 있으면 잊고 다닐걸",
+  "meaning_en": "Joking that you're forgetful.",
+  "examples": [
+   {
+    "en": "My keys again! <b>I'd forget my head if it weren't attached</b>.",
+    "ko": "또 열쇠를! 머리도 안 붙어 있으면 잊고 다닐 거야."
+   }
+  ],
+  "note": "깜빡이들의 자학 농담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll believe you this time",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이번엔 믿어 줄게",
+  "meaning_en": "Giving someone a chance.",
+  "examples": [
+   {
+    "en": "Okay, <b>I'll believe you this time</b>. Don't lie again.",
+    "ko": "좋아, 이번엔 믿어 줄게. 다신 거짓말하지 마."
+   }
+  ],
+  "note": "this time이 경고를 담고 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll fill you in later",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "자세한 건 나중에 알려 줄게",
+  "meaning_en": "You'll give details later.",
+  "examples": [
+   {
+    "en": "Can't talk now. <b>I'll fill you in later</b>.",
+    "ko": "지금은 얘기 못 해. 나중에 알려 줄게."
+   }
+  ],
+  "note": "fill in은 빠진 내용을 채워 주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll get it over with",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "그냥 얼른 해치울래",
+  "meaning_en": "You'll finish something unpleasant.",
+  "examples": [
+   {
+    "en": "I hate shots, but <b>I'll get it over with</b>.",
+    "ko": "주사 싫지만 얼른 해치울래."
+   }
+  ],
+  "note": "get ~ over with는 해치우다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll give you a hint",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "힌트 하나 줄게",
+  "meaning_en": "Helping someone guess.",
+  "examples": [
+   {
+    "en": "<b>I'll give you a hint</b>: it has four legs.",
+    "ko": "힌트 하나 줄게. 다리가 네 개야."
+   }
+  ],
+  "note": "clue도 단서예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll give you a ride",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내가 태워다 줄게",
+  "meaning_en": "Offering to drive someone.",
+  "examples": [
+   {
+    "en": "It's raining. <b>I'll give you a ride</b>.",
+    "ko": "비 오잖아. 내가 태워다 줄게."
+   }
+  ],
+  "note": "영국은 give you a lift예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll grab the check",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "계산은 내가 할게",
+  "meaning_en": "You'll pay the bill.",
+  "examples": [
+   {
+    "en": "Put that away. <b>I'll grab the check</b>.",
+    "ko": "그거 넣어. 계산은 내가 할게."
+   }
+  ],
+  "note": "영국은 bill이라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll have to pass",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "난 이번엔 빠질게",
+  "meaning_en": "Saying no to an offer.",
+  "examples": [
+   {
+    "en": "Karaoke? <b>I'll have to pass</b> tonight.",
+    "ko": "노래방? 오늘은 빠질게."
+   }
+  ],
+  "note": "pass on + 대상도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll let it go this time",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이번 한 번만 봐줄게",
+  "meaning_en": "You won't punish someone now.",
+  "examples": [
+   {
+    "en": "You're late. <b>I'll let it go this time</b>.",
+    "ko": "늦었네. 이번 한 번만 봐줄게."
+   }
+  ],
+  "note": "let it go는 문제 삼지 않다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll make an exception",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "예외로 해 드릴게요",
+  "meaning_en": "Breaking a rule for someone.",
+  "examples": [
+   {
+    "en": "We're closed, but <b>I'll make an exception</b> for you.",
+    "ko": "문 닫았지만 예외로 해 드릴게요."
+   }
+  ],
+  "note": "exception은 예외예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll meet you halfway",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "서로 조금씩 양보하자",
+  "meaning_en": "You'll compromise.",
+  "examples": [
+   {
+    "en": "You want ten, I want six. <b>I'll meet you halfway</b>: eight.",
+    "ko": "넌 열, 난 여섯. 중간으로 여덟 하자."
+   }
+  ],
+  "note": "가격 흥정에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll save you a seat",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "네 자리 맡아 둘게",
+  "meaning_en": "Keeping a place for someone.",
+  "examples": [
+   {
+    "en": "Hurry up! <b>I'll save you a seat</b>.",
+    "ko": "서둘러! 자리 맡아 둘게."
+   }
+  ],
+  "note": "save는 여기서 맡아 두다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll see it through",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "끝까지 해낼 거야",
+  "meaning_en": "You'll continue until it's done.",
+  "examples": [
+   {
+    "en": "I started this, and <b>I'll see it through</b>.",
+    "ko": "내가 시작했으니 끝까지 해낼 거야."
+   }
+  ],
+  "note": "see through는 '꿰뚫어 보다'도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll set you up with my friend",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내 친구 소개해 줄게",
+  "meaning_en": "Arranging a date.",
+  "examples": [
+   {
+    "en": "Still single? <b>I'll set you up with my friend</b>.",
+    "ko": "아직 솔로야? 내 친구 소개해 줄게."
+   }
+  ],
+  "note": "소개팅은 blind date예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll stop by later",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이따 잠깐 들를게",
+  "meaning_en": "You'll visit briefly.",
+  "examples": [
+   {
+    "en": "Are you home? <b>I'll stop by later</b>.",
+    "ko": "집에 있어? 이따 잠깐 들를게."
+   }
+  ],
+  "note": "drop by도 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll think of something",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뭔가 방법을 생각해 낼게",
+  "meaning_en": "You'll find an idea.",
+  "examples": [
+   {
+    "en": "No money? Don't worry, <b>I'll think of something</b>.",
+    "ko": "돈 없어? 걱정 마, 방법을 찾아볼게."
+   }
+  ],
+  "note": "안심시킬 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'll walk you to your car",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "차까지 바래다줄게",
+  "meaning_en": "Going with someone to their car.",
+  "examples": [
+   {
+    "en": "It's dark. <b>I'll walk you to your car</b>.",
+    "ko": "어두워. 차까지 바래다줄게."
+   }
+  ],
+  "note": "walk + 사람은 바래다주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm a big fan of yours",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "정말 팬이에요",
+  "meaning_en": "Telling someone you admire them.",
+  "examples": [
+   {
+    "en": "Oh my gosh, <b>I'm a big fan of yours</b>!",
+    "ko": "세상에, 정말 팬이에요!"
+   }
+  ],
+  "note": "of you가 아니라 of yours예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm a sucker for chocolate",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "난 초콜릿이라면 사족을 못 써",
+  "meaning_en": "You can't resist it.",
+  "examples": [
+   {
+    "en": "Give me that. <b>I'm a sucker for chocolate</b>.",
+    "ko": "그거 줘. 난 초콜릿이라면 사족을 못 써."
+   }
+  ],
+  "note": "sucker for는 ~에 약한 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm begging you",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "이렇게 빌게",
+  "meaning_en": "Pleading strongly.",
+  "examples": [
+   {
+    "en": "Don't tell Mom. <b>I'm begging you</b>!",
+    "ko": "엄마한테 말하지 마. 이렇게 빌게!"
+   }
+  ],
+  "note": "beg는 빌다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm being serious",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "나 진지해",
+  "meaning_en": "You're not joking.",
+  "examples": [
+   {
+    "en": "Stop laughing. <b>I'm being serious</b>.",
+    "ko": "웃지 마. 나 진지하단 말이야."
+   }
+  ],
+  "note": "am being은 '지금 그런 태도'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm bored out of my mind",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "지루해 미치겠어",
+  "meaning_en": "You're extremely bored.",
+  "examples": [
+   {
+    "en": "No Wi-Fi? <b>I'm bored out of my mind</b>.",
+    "ko": "와이파이가 없어? 지루해 미치겠다."
+   }
+  ],
+  "note": "out of one's mind가 강조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm easy to please",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "난 까다롭지 않아",
+  "meaning_en": "You're satisfied with little.",
+  "examples": [
+   {
+    "en": "Anything's fine. <b>I'm easy to please</b>.",
+    "ko": "아무거나 좋아. 난 까다롭지 않거든."
+   }
+  ],
+  "note": "반대는 hard to please예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm expecting a call",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "전화 올 데가 있어서요",
+  "meaning_en": "You're waiting for a phone call.",
+  "examples": [
+   {
+    "en": "I can't turn it off. <b>I'm expecting a call</b>.",
+    "ko": "끌 수가 없어요. 전화 올 데가 있어서요."
+   }
+  ],
+  "note": "expect는 올 거라 예상하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm feeling lucky",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "오늘 운이 좋은 느낌이야",
+  "meaning_en": "You think you'll win.",
+  "examples": [
+   {
+    "en": "One more ticket! <b>I'm feeling lucky</b>.",
+    "ko": "한 장 더! 오늘 느낌이 좋아."
+   }
+  ],
+  "note": "복권·게임에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm getting too old for this",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "이제 이런 거 하기엔 늙었나 봐",
+  "meaning_en": "You feel too old for an activity.",
+  "examples": [
+   {
+    "en": "My back! <b>I'm getting too old for this</b>.",
+    "ko": "아이고 허리야! 이제 늙었나 봐."
+   }
+  ],
+  "note": "영화 속 노형사의 단골 불평이죠."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm getting used to living alone",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "혼자 사는 데 익숙해지고 있어",
+  "meaning_en": "It's becoming normal.",
+  "examples": [
+   {
+    "en": "It was hard, but <b>I'm getting used to living alone</b>.",
+    "ko": "힘들었는데 혼자 사는 데 익숙해지고 있어."
+   }
+  ],
+  "note": "to 뒤에 -ing가 오는 데 주의하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm glad we had this talk",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이렇게 얘기하길 잘했네",
+  "meaning_en": "Closing a helpful conversation.",
+  "examples": [
+   {
+    "en": "I feel better. <b>I'm glad we had this talk</b>.",
+    "ko": "마음이 풀렸어. 얘기하길 잘했네."
+   }
+  ],
+  "note": "화해 대화를 마무리할 때 좋아요."
+ }
+]

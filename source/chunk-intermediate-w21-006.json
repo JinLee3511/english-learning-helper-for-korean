@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Couldn't you have told me sooner?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "좀 더 일찍 말해 줄 순 없었어?",
+  "meaning_en": "Complaining about late news.",
+  "examples": [
+   {
+    "en": "It's canceled? <b>Couldn't you have told me sooner?</b>",
+    "ko": "취소됐다고? 좀 일찍 말해 줄 순 없었어?"
+   }
+  ],
+  "note": "could have p.p.로 원망을 담아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Shouldn't you be at work?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "너 지금 회사에 있어야 하는 거 아냐?",
+  "meaning_en": "Surprise at seeing someone.",
+  "examples": [
+   {
+    "en": "Tom? <b>Shouldn't you be at work?</b>",
+    "ko": "톰? 너 회사에 있어야 하는 거 아냐?"
+   }
+  ],
+  "note": "부정 의문문으로 놀람을 나타내요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Would it kill you to help?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "좀 도와주면 어디 덧나?",
+  "meaning_en": "Annoyed request.",
+  "examples": [
+   {
+    "en": "I'm doing everything. <b>Would it kill you to help?</b>",
+    "ko": "나 혼자 다 하잖아. 좀 도와주면 어디 덧나?"
+   }
+  ],
+  "note": "Would it kill you to ~?는 비꼬는 부탁이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Would you look at that",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "이것 좀 봐라",
+  "meaning_en": "Mild surprise at something.",
+  "examples": [
+   {
+    "en": "Well, <b>would you look at that</b>! It fits.",
+    "ko": "이야, 이것 좀 봐! 딱 맞네."
+   }
+  ],
+  "note": "물음표 없이 감탄으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Will you be able to make it?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "올 수 있겠어?",
+  "meaning_en": "Asking if someone can attend.",
+  "examples": [
+   {
+    "en": "It starts at six. <b>Will you be able to make it?</b>",
+    "ko": "6시 시작이야. 올 수 있겠어?"
+   }
+  ],
+  "note": "make it은 참석하다, 제시간에 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Won't you stay a little longer?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "조금만 더 있다 가지 않을래?",
+  "meaning_en": "Asking a guest not to leave.",
+  "examples": [
+   {
+    "en": "It's still early. <b>Won't you stay a little longer?</b>",
+    "ko": "아직 이르잖아. 조금만 더 있다 가."
+   }
+  ],
+  "note": "Won't you ~?는 정중한 권유예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Haven't we met before?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "우리 전에 만난 적 있지 않나요?",
+  "meaning_en": "Thinking you know someone.",
+  "examples": [
+   {
+    "en": "<b>Haven't we met before?</b> — At Jina's wedding!",
+    "ko": "우리 전에 만난 적 있지 않나요? — 지나 결혼식이요!"
+   }
+  ],
+  "note": "부정 의문문이라 확신이 담겨요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Haven't you done enough?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "이 정도면 됐잖아?",
+  "meaning_en": "Telling someone to stop causing trouble.",
+  "examples": [
+   {
+    "en": "Just go. <b>Haven't you done enough?</b>",
+    "ko": "그냥 가. 이 정도면 충분하잖아?"
+   }
+  ],
+  "note": "상처 준 사람에게 하는 비난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Isn't it obvious?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뻔하지 않아?",
+  "meaning_en": "Saying the answer is clear.",
+  "examples": [
+   {
+    "en": "Why's he here? — <b>Isn't it obvious?</b> He likes you.",
+    "ko": "걔 왜 왔어? — 뻔하지, 너 좋아하잖아."
+   }
+  ],
+  "note": "obvious는 명백한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Isn't that a bit harsh?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그건 좀 심하지 않아?",
+  "meaning_en": "Saying something is too severe.",
+  "examples": [
+   {
+    "en": "You blocked her? <b>Isn't that a bit harsh?</b>",
+    "ko": "걔를 차단했어? 그건 좀 심하지 않아?"
+   }
+  ],
+  "note": "harsh는 가혹한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Aren't you forgetting something?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뭐 잊은 거 없어?",
+  "meaning_en": "Hinting at a forgotten thing.",
+  "examples": [
+   {
+    "en": "Bye! — <b>Aren't you forgetting something?</b> — Oh, my bag!",
+    "ko": "갈게! — 뭐 잊은 거 없어? — 아, 내 가방!"
+   }
+  ],
+  "note": "고맙다는 말을 안 했을 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's not make this awkward",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "어색하게 만들지 말자",
+  "meaning_en": "Trying to stay relaxed.",
+  "examples": [
+   {
+    "en": "We used to date, so what? <b>Let's not make this awkward</b>.",
+    "ko": "우리 사귀었지만 뭐 어때? 어색하게 굴지 말자."
+   }
+  ],
+  "note": "awkward는 어색한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's just agree on that",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "그건 그렇게 하기로 하자",
+  "meaning_en": "Settling a point.",
+  "examples": [
+   {
+    "en": "Six o'clock. <b>Let's just agree on that</b>.",
+    "ko": "6시. 그렇게 하기로 하자."
+   }
+  ],
+  "note": "agree on은 합의하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's just leave it at that",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그냥 그쯤 해 두자",
+  "meaning_en": "Ending a discussion.",
+  "examples": [
+   {
+    "en": "You have your opinion. <b>Let's just leave it at that</b>.",
+    "ko": "네 생각이 그렇다니 그쯤 해 두자."
+   }
+  ],
+  "note": "더 다투지 말자는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's get to know each other",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "서로 알아 가 봐요",
+  "meaning_en": "Wanting to become familiar.",
+  "examples": [
+   {
+    "en": "We'll work together, so <b>let's get to know each other</b>.",
+    "ko": "같이 일할 테니 서로 알아 가 봐요."
+   }
+  ],
+  "note": "get to know는 알아 가다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's go halves",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "반반 내자",
+  "meaning_en": "Suggesting equal payment.",
+  "examples": [
+   {
+    "en": "It's $40. <b>Let's go halves</b>.",
+    "ko": "40달러네. 반반 내자."
+   }
+  ],
+  "note": "더치페이는 split the bill, go Dutch라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's hope for the best",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "잘되길 바라자",
+  "meaning_en": "Staying positive.",
+  "examples": [
+   {
+    "en": "We've done all we can. <b>Let's hope for the best</b>.",
+    "ko": "할 수 있는 건 다 했어. 잘되길 바라자."
+   }
+  ],
+  "note": "뒤에 prepare for the worst가 이어지기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's keep it between us",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "우리끼리만 알자",
+  "meaning_en": "Asking for secrecy.",
+  "examples": [
+   {
+    "en": "I'm moving. <b>Let's keep it between us</b> for now.",
+    "ko": "나 이사 가. 당분간 우리끼리만 알자."
+   }
+  ],
+  "note": "between us는 '우리 사이에서만'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's make a deal",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "거래하자",
+  "meaning_en": "Offering an exchange.",
+  "examples": [
+   {
+    "en": "<b>Let's make a deal</b>. I cook, you clean.",
+    "ko": "거래하자. 난 요리, 넌 청소."
+   }
+  ],
+  "note": "deal은 거래, 합의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's put that behind us",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그 일은 잊고 넘어가자",
+  "meaning_en": "Agreeing to forget a bad event.",
+  "examples": [
+   {
+    "en": "We both said things. <b>Let's put that behind us</b>.",
+    "ko": "둘 다 심한 말 했잖아. 잊고 넘어가자."
+   }
+  ],
+  "note": "화해할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's take it slow",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "천천히 가자",
+  "meaning_en": "Not rushing a relationship or task.",
+  "examples": [
+   {
+    "en": "I like you, but <b>let's take it slow</b>.",
+    "ko": "네가 좋지만 천천히 가자."
+   }
+  ],
+  "note": "연애 초반에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's take this outside",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "밖에서 얘기하자",
+  "meaning_en": "Moving a talk or fight outdoors.",
+  "examples": [
+   {
+    "en": "You want trouble? <b>Let's take this outside</b>.",
+    "ko": "시비 걸어? 밖으로 나와."
+   }
+  ],
+  "note": "술집 싸움 장면의 단골 대사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let's wrap this up",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "이제 마무리하죠",
+  "meaning_en": "Ending a meeting or task.",
+  "examples": [
+   {
+    "en": "It's almost six. <b>Let's wrap this up</b>.",
+    "ko": "거의 6시네요. 마무리하죠."
+   }
+  ],
+  "note": "wrap up은 끝내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let it slide this time",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이번만 봐줘",
+  "meaning_en": "Overlooking a small mistake.",
+  "examples": [
+   {
+    "en": "He's sorry. <b>Let it slide this time</b>.",
+    "ko": "걔도 미안해하잖아. 이번만 봐줘."
+   }
+  ],
+  "note": "let slide는 넘어가 주다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me make it up to you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내가 만회할게",
+  "meaning_en": "Offering to fix a wrong.",
+  "examples": [
+   {
+    "en": "I missed your birthday. <b>Let me make it up to you</b>.",
+    "ko": "네 생일을 놓쳤네. 만회하게 해 줘."
+   }
+  ],
+  "note": "make it up to는 보상하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me guess",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 맞혀 볼게",
+  "meaning_en": "About to guess, often sarcastically.",
+  "examples": [
+   {
+    "en": "<b>Let me guess</b>. You forgot again.",
+    "ko": "맞혀 볼까? 또 까먹었지."
+   }
+  ],
+  "note": "뻔한 상황에 비꼬며 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me stop you right there",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "잠깐, 거기까지",
+  "meaning_en": "Interrupting someone firmly.",
+  "examples": [
+   {
+    "en": "So I think— <b>Let me stop you right there</b>.",
+    "ko": "그래서 제 생각엔— 잠깐, 거기까지요."
+   }
+  ],
+  "note": "강하게 말을 끊는 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me know if anything changes",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "변동 있으면 알려 줘",
+  "meaning_en": "Asking for updates.",
+  "examples": [
+   {
+    "en": "See you at seven. <b>Let me know if anything changes</b>.",
+    "ko": "7시에 봐. 변동 있으면 알려 줘."
+   }
+  ],
+  "note": "업무 메일에도 딱 맞아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me be the judge of that",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그건 내가 판단할게",
+  "meaning_en": "You'll decide for yourself.",
+  "examples": [
+   {
+    "en": "It's boring. — <b>Let me be the judge of that</b>.",
+    "ko": "그거 재미없어. — 그건 내가 판단할게."
+   }
+  ],
+  "note": "judge는 판단하는 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me tell you something",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 하나 말해 줄게",
+  "meaning_en": "Introducing a strong opinion.",
+  "examples": [
+   {
+    "en": "<b>Let me tell you something</b>. Money isn't everything.",
+    "ko": "하나 말해 줄게. 돈이 전부가 아니야."
+   }
+  ],
+  "note": "강조하려고 뜸 들이는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Let me worry about that",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그건 내가 신경 쓸게",
+  "meaning_en": "Telling someone you'll handle it.",
+  "examples": [
+   {
+    "en": "What about the cost? — <b>Let me worry about that</b>.",
+    "ko": "비용은 어쩌고? — 그건 내가 신경 쓸게."
+   }
+  ],
+  "note": "상대를 안심시켜요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take it from me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 말 믿어",
+  "meaning_en": "Advice from experience.",
+  "examples": [
+   {
+    "en": "<b>Take it from me</b>, don't buy it online.",
+    "ko": "내 말 믿어, 온라인으로 사지 마."
+   }
+  ],
+  "note": "경험자가 하는 조언이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take it easy on the salt",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "소금은 적당히 넣어",
+  "meaning_en": "Asking someone not to use too much.",
+  "examples": [
+   {
+    "en": "Hey, <b>take it easy on the salt</b>!",
+    "ko": "야, 소금 적당히 넣어!"
+   }
+  ],
+  "note": "take it easy on은 '적당히 하다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take a look around",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "한번 둘러보세요",
+  "meaning_en": "Inviting someone to explore.",
+  "examples": [
+   {
+    "en": "Welcome! <b>Take a look around</b>.",
+    "ko": "어서 오세요! 한번 둘러보세요."
+   }
+  ],
+  "note": "가게나 집에서 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take a wild guess",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "한번 찍어 봐",
+  "meaning_en": "Inviting a guess with no clues.",
+  "examples": [
+   {
+    "en": "Who called? — <b>Take a wild guess</b>.",
+    "ko": "누가 전화했어? — 한번 맞혀 봐."
+   }
+  ],
+  "note": "wild guess는 근거 없는 추측이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Take my advice",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내 말대로 해",
+  "meaning_en": "Urging someone to follow your suggestion.",
+  "examples": [
+   {
+    "en": "<b>Take my advice</b> and get some sleep.",
+    "ko": "내 말대로 하고 잠 좀 자."
+   }
+  ],
+  "note": "advice는 셀 수 없는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Tell me something I don't know",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그건 나도 알아",
+  "meaning_en": "Saying it isn't news.",
+  "examples": [
+   {
+    "en": "You're late. — <b>Tell me something I don't know</b>.",
+    "ko": "너 늦었어. — 그건 나도 알아."
+   }
+  ],
+  "note": "뻔한 말에 비꼬는 답이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Tell you what",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이렇게 하자",
+  "meaning_en": "Introducing a suggestion.",
+  "examples": [
+   {
+    "en": "<b>Tell you what</b>, I'll cook and you pay.",
+    "ko": "이렇게 하자. 내가 요리하고 네가 사."
+   }
+  ],
+  "note": "I'll tell you what의 줄임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Think nothing of it",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "별것 아니에요",
+  "meaning_en": "A polite reply to thanks.",
+  "examples": [
+   {
+    "en": "You saved me! — <b>Think nothing of it</b>.",
+    "ko": "덕분에 살았어요! — 별것 아니에요."
+   }
+  ],
+  "note": "조금 옛스럽고 정중해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Think twice before you do it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "하기 전에 다시 생각해 봐",
+  "meaning_en": "Advice to be careful.",
+  "examples": [
+   {
+    "en": "It's permanent. <b>Think twice before you do it</b>.",
+    "ko": "영구적인 거야. 하기 전에 다시 생각해 봐."
+   }
+  ],
+  "note": "think twice는 재고하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Try me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "말해 봐, 혹시 알아?",
+  "meaning_en": "Inviting someone to test you.",
+  "examples": [
+   {
+    "en": "You won't believe it. — <b>Try me</b>.",
+    "ko": "못 믿을걸. — 말해 봐."
+   }
+  ],
+  "note": "위협조로 '어디 해 봐'란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Try not to think about it",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "생각 안 하려고 해 봐",
+  "meaning_en": "Comforting someone who worries.",
+  "examples": [
+   {
+    "en": "The results come Friday. <b>Try not to think about it</b>.",
+    "ko": "결과는 금요일에 나와. 생각하지 마."
+   }
+  ],
+  "note": "not to의 순서에 주의하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Turns out I was wrong",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "알고 보니 내가 틀렸더라",
+  "meaning_en": "Discovering your mistake.",
+  "examples": [
+   {
+    "en": "I blamed him, but <b>turns out I was wrong</b>.",
+    "ko": "걔 탓을 했는데 알고 보니 내가 틀렸더라."
+   }
+  ],
+  "note": "앞의 It이 생략됐어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Thanks for hearing me out",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "끝까지 들어 줘서 고마워",
+  "meaning_en": "Thanking a good listener.",
+  "examples": [
+   {
+    "en": "I feel lighter. <b>Thanks for hearing me out</b>.",
+    "ko": "마음이 가벼워졌어. 끝까지 들어 줘서 고마워."
+   }
+  ],
+  "note": "hear out은 끝까지 듣다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Thanks for putting up with me",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "나 참아 줘서 고마워",
+  "meaning_en": "Thanking someone for patience.",
+  "examples": [
+   {
+    "en": "I've been so moody. <b>Thanks for putting up with me</b>.",
+    "ko": "나 요즘 예민했지. 참아 줘서 고마워."
+   }
+  ],
+  "note": "연인·친구에게 하는 애정 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Thank goodness you're here",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "네가 와서 다행이다",
+  "meaning_en": "Relief at someone's arrival.",
+  "examples": [
+   {
+    "en": "<b>Thank goodness you're here</b>! The sink exploded.",
+    "ko": "네가 와서 다행이야! 싱크대가 터졌어."
+   }
+  ],
+  "note": "Thank God의 순한 버전이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can we take a rain check?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "다음으로 미뤄도 될까?",
+  "meaning_en": "Politely postponing a plan.",
+  "examples": [
+   {
+    "en": "I'm beat tonight. <b>Can we take a rain check?</b>",
+    "ko": "오늘 너무 지쳤어. 다음으로 미뤄도 될까?"
+   }
+  ],
+  "note": "비로 취소된 야구 경기의 교환권에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you mind if I join you?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "합석해도 될까요?",
+  "meaning_en": "Asking to sit or go with others.",
+  "examples": [
+   {
+    "en": "<b>Do you mind if I join you?</b> — Not at all, sit down.",
+    "ko": "합석해도 될까요? — 그럼요, 앉으세요."
+   }
+  ],
+  "note": "괜찮다면 Not at all로 답해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you want the good news or the bad news?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "좋은 소식 먼저 들을래, 나쁜 소식 먼저 들을래?",
+  "meaning_en": "Offering a choice of which news first.",
+  "examples": [
+   {
+    "en": "<b>Do you want the good news or the bad news?</b> — Bad news first.",
+    "ko": "좋은 소식 먼저, 나쁜 소식 먼저? — 나쁜 소식부터."
+   }
+  ],
+  "note": "긴장을 풀어 주는 도입부예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I'm not much of a talker",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "난 말이 많은 편이 아니야",
+  "meaning_en": "You don't talk a lot.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I'm not much of a talker</b>. I like listening.",
+    "ko": "미안, 난 말수가 적어. 듣는 게 좋아."
+   }
+  ],
+  "note": "not much of a + 사람 틀을 익혀 두세요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "ask for advice",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "조언을 구하다",
+  "meaning_en": "To request someone's opinion on what to do.",
+  "examples": [
+   {
+    "en": "I <b>asked</b> my teacher <b>for advice</b>.",
+    "ko": "선생님께 조언을 구했다."
+   }
+  ],
+  "note": "seek advice는 더 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "offer advice",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "조언하다",
+  "meaning_en": "To give advice without being asked.",
+  "examples": [
+   {
+    "en": "Can I <b>offer</b> some <b>advice</b>?",
+    "ko": "조언 좀 해도 될까?"
+   }
+  ],
+  "note": "offer는 제안하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "turn down a request",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "요청을 거절하다",
+  "meaning_en": "To say no to a request.",
+  "examples": [
+   {
+    "en": "The bank <b>turned down</b> my <b>request</b>.",
+    "ko": "은행은 내 요청을 거절했다."
+   }
+  ],
+  "note": "reject a request도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grant a request",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "요청을 들어주다",
+  "meaning_en": "To agree to a request officially.",
+  "examples": [
+   {
+    "en": "The manager <b>granted</b> her <b>request</b> for leave.",
+    "ko": "관리자는 그녀의 휴가 요청을 승인했다."
+   }
+  ],
+  "note": "grant는 승인하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "decline an offer",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제안을 거절하다",
+  "meaning_en": "To politely refuse an offer.",
+  "examples": [
+   {
+    "en": "She <b>declined the offer</b> to move to London.",
+    "ko": "그녀는 런던 발령 제안을 거절했다."
+   }
+  ],
+  "note": "turn down an offer도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "consider an offer",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제안을 검토하다",
+  "meaning_en": "To think about whether to accept an offer.",
+  "examples": [
+   {
+    "en": "I'll <b>consider</b> your <b>offer</b> carefully.",
+    "ko": "제안을 신중히 검토해 볼게요."
+   }
+  ],
+  "note": "consider는 고려하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "see the point",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "요점을 이해하다",
+  "meaning_en": "To understand why something matters.",
+  "examples": [
+   {
+    "en": "I don't <b>see the point</b> of this meeting.",
+    "ko": "이 회의를 왜 하는지 모르겠다."
+   }
+  ],
+  "note": "부정문에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose your nerve",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "겁을 먹다",
+  "meaning_en": "To suddenly become too scared to act.",
+  "examples": [
+   {
+    "en": "I wanted to ask her out, but I <b>lost my nerve</b>.",
+    "ko": "그녀에게 데이트 신청하려 했지만 겁이 났다."
+   }
+  ],
+  "note": "nerve는 용기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose your mind",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "미치다",
+  "meaning_en": "To go crazy.",
+  "examples": [
+   {
+    "en": "I'm going to <b>lose my mind</b> if this noise continues.",
+    "ko": "이 소음이 계속되면 미쳐 버릴 거야."
+   }
+  ],
+  "note": "go crazy와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lose your grip",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "통제력을 잃다",
+  "meaning_en": "To stop being able to control things.",
+  "examples": [
+   {
+    "en": "After the scandal, he <b>lost his grip</b> on power.",
+    "ko": "스캔들 이후 그는 권력을 잃었다."
+   }
+  ],
+  "note": "grip은 꽉 쥠이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have the last word",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "마지막 말을 하다",
+  "meaning_en": "To make the final comment in an argument.",
+  "examples": [
+   {
+    "en": "She always has to <b>have the last word</b>.",
+    "ko": "그녀는 늘 말싸움에서 마지막 말을 해야 직성이 풀린다."
+   }
+  ],
+  "note": "최종 결정권을 뜻하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have a say",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "발언권이 있다",
+  "meaning_en": "To have the right to give your opinion.",
+  "examples": [
+   {
+    "en": "Employees want to <b>have a say</b> in decisions.",
+    "ko": "직원들은 결정에 발언권을 원한다."
+   }
+  ],
+  "note": "say가 명사로 쓰였어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have an eye for",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "~을 보는 눈이 있다",
+  "meaning_en": "To be good at noticing something.",
+  "examples": [
+   {
+    "en": "She <b>has an eye for</b> fashion.",
+    "ko": "그녀는 패션 보는 눈이 있다."
+   }
+  ],
+  "note": "eye는 안목이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have a way with words",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "말솜씨가 좋다",
+  "meaning_en": "To speak or write very well.",
+  "examples": [
+   {
+    "en": "The author <b>has a way with words</b>.",
+    "ko": "그 작가는 글솜씨가 좋다."
+   }
+  ],
+  "note": "way with는 다루는 솜씨예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have a knack for",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~에 재주가 있다",
+  "meaning_en": "To have a natural talent for something.",
+  "examples": [
+   {
+    "en": "He <b>has a knack for</b> fixing things.",
+    "ko": "그는 물건 고치는 재주가 있다."
+   }
+  ],
+  "note": "knack은 요령, 재주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have a thing for",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~을 유난히 좋아하다",
+  "meaning_en": "To really like someone or something.",
+  "examples": [
+   {
+    "en": "I <b>have a thing for</b> old cameras.",
+    "ko": "나는 옛날 카메라를 유난히 좋아한다."
+   }
+  ],
+  "note": "사람에게 쓰면 호감이 있다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have a rough time",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "힘든 시간을 보내다",
+  "meaning_en": "To go through a difficult period.",
+  "examples": [
+   {
+    "en": "She's <b>having a rough time</b> at work.",
+    "ko": "그녀는 직장에서 힘든 시간을 보내고 있다."
+   }
+  ],
+  "note": "go through a rough patch도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a fool of yourself",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "웃음거리가 되다",
+  "meaning_en": "To do something embarrassing in front of others.",
+  "examples": [
+   {
+    "en": "I <b>made a fool of myself</b> at the party.",
+    "ko": "파티에서 내가 웃음거리가 됐다."
+   }
+  ],
+  "note": "make a fool of someone은 놀리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a name for yourself",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "이름을 알리다",
+  "meaning_en": "To become well known.",
+  "examples": [
+   {
+    "en": "She <b>made a name for herself</b> as a designer.",
+    "ko": "그녀는 디자이너로 이름을 알렸다."
+   }
+  ],
+  "note": "make one's name이라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a habit of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "~을 습관으로 하다",
+  "meaning_en": "To do something regularly.",
+  "examples": [
+   {
+    "en": "I <b>make a habit of</b> reading before bed.",
+    "ko": "나는 자기 전에 책 읽는 걸 습관으로 한다."
+   }
+  ],
+  "note": "뒤에 -ing가 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make sure",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "확인하다, 꼭 ~하다",
+  "meaning_en": "To check that something is done.",
+  "examples": [
+   {
+    "en": "<b>Make sure</b> you lock the door.",
+    "ko": "문 꼭 잠가."
+   }
+  ],
+  "note": "make sure that ~으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make the best of",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "최대한 잘 활용하다",
+  "meaning_en": "To do as well as possible in a bad situation.",
+  "examples": [
+   {
+    "en": "It rained, but we <b>made the best of</b> it.",
+    "ko": "비가 왔지만 우리는 최대한 즐겼다."
+   }
+  ],
+  "note": "make the most of와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make friends with",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "~와 친구가 되다",
+  "meaning_en": "To become friends with someone.",
+  "examples": [
+   {
+    "en": "He <b>made friends with</b> his new neighbor.",
+    "ko": "그는 새 이웃과 친구가 됐다."
+   }
+  ],
+  "note": "friends가 복수형인 점에 주의해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make peace with",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "~와 화해하다, 받아들이다",
+  "meaning_en": "To accept something or end a conflict.",
+  "examples": [
+   {
+    "en": "I've <b>made peace with</b> my past.",
+    "ko": "과거와 화해했다."
+   }
+  ],
+  "note": "과거나 상황을 받아들일 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make it on time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "제시간에 도착하다",
+  "meaning_en": "To arrive when you should.",
+  "examples": [
+   {
+    "en": "Did you <b>make it on time</b>?",
+    "ko": "제시간에 도착했어?"
+   }
+  ],
+  "note": "make it은 해내다, 도착하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make it through",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "이겨 내다",
+  "meaning_en": "To survive a difficult time.",
+  "examples": [
+   {
+    "en": "We'll <b>make it through</b> this winter.",
+    "ko": "우리는 이번 겨울을 이겨 낼 거야."
+   }
+  ],
+  "note": "get through와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a face",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "얼굴을 찡그리다",
+  "meaning_en": "To twist your face to show you don't like something.",
+  "examples": [
+   {
+    "en": "The kid <b>made a face</b> at the broccoli.",
+    "ko": "아이가 브로콜리를 보고 얼굴을 찡그렸다."
+   }
+  ],
+  "note": "pull a face는 영국식이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep in mind",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "명심하다",
+  "meaning_en": "To remember something important.",
+  "examples": [
+   {
+    "en": "<b>Keep in mind</b> that the shop closes early.",
+    "ko": "가게가 일찍 닫는다는 걸 기억해 둬."
+   }
+  ],
+  "note": "bear in mind도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep it short",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "짧게 하다",
+  "meaning_en": "To make something brief.",
+  "examples": [
+   {
+    "en": "Please <b>keep it short</b>; we're busy.",
+    "ko": "바쁘니까 짧게 해 줘."
+   }
+  ],
+  "note": "keep it brief도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep someone company",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "곁에 있어 주다",
+  "meaning_en": "To stay with someone so they're not alone.",
+  "examples": [
+   {
+    "en": "I'll <b>keep you company</b> until the bus comes.",
+    "ko": "버스 올 때까지 같이 있어 줄게."
+   }
+  ],
+  "note": "company는 동행이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep someone waiting",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기다리게 하다",
+  "meaning_en": "To make someone wait.",
+  "examples": [
+   {
+    "en": "Sorry to <b>keep you waiting</b>.",
+    "ko": "기다리게 해서 미안해요."
+   }
+  ],
+  "note": "사과할 때 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "keep pace with",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "~에 뒤처지지 않다",
+  "meaning_en": "To move or change at the same speed.",
+  "examples": [
+   {
+    "en": "Wages haven't <b>kept pace with</b> prices.",
+    "ko": "임금이 물가를 따라가지 못했다."
+   }
+  ],
+  "note": "keep up with와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have trouble sleeping",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "잠을 잘 못 자다",
+  "meaning_en": "To find it hard to sleep.",
+  "examples": [
+   {
+    "en": "I've been <b>having trouble sleeping</b>.",
+    "ko": "요즘 잠을 잘 못 자."
+   }
+  ],
+  "note": "have trouble -ing로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make a point of",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "반드시 ~하다",
+  "meaning_en": "To make an effort to always do something.",
+  "examples": [
+   {
+    "en": "She <b>makes a point of</b> calling her mom daily.",
+    "ko": "그녀는 매일 엄마에게 꼭 전화한다."
+   }
+  ],
+  "note": "뒤에 -ing가 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have mixed feelings",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "감정이 복잡하다",
+  "meaning_en": "To feel both good and bad about something.",
+  "examples": [
+   {
+    "en": "I <b>have mixed feelings</b> about moving.",
+    "ko": "이사에 대해 마음이 복잡하다."
+   }
+  ],
+  "note": "mixed는 섞인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "online reputation",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "온라인 평판",
+  "meaning_en": "How people see you on the internet.",
+  "examples": [
+   {
+    "en": "Companies care about their <b>online reputation</b>.",
+    "ko": "기업은 온라인 평판에 신경 쓴다."
+   }
+  ],
+  "note": "reputation은 평판이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lack of experience",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "경험 부족",
+  "meaning_en": "Not having enough experience.",
+  "examples": [
+   {
+    "en": "They rejected me for <b>lack of experience</b>.",
+    "ko": "경험 부족을 이유로 떨어졌다."
+   }
+  ],
+  "note": "lack of는 ~의 부족이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lack of confidence",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "자신감 부족",
+  "meaning_en": "Not believing enough in yourself.",
+  "examples": [
+   {
+    "en": "His <b>lack of confidence</b> holds him back.",
+    "ko": "자신감 부족이 그의 발목을 잡는다."
+   }
+  ],
+  "note": "self-doubt와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of habit",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "습관적으로",
+  "meaning_en": "Because you always do it.",
+  "examples": [
+   {
+    "en": "I check my phone <b>out of habit</b>.",
+    "ko": "나는 습관적으로 폰을 확인한다."
+   }
+  ],
+  "note": "out of는 '~때문에'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of luck",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "운이 없는",
+  "meaning_en": "Unlucky; unable to get what you want.",
+  "examples": [
+   {
+    "en": "Sorry, you're <b>out of luck</b>; we're sold out.",
+    "ko": "죄송해요, 운이 없으시네요. 매진이에요."
+   }
+  ],
+  "note": "품절 안내에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in control",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "통제하는",
+  "meaning_en": "Having power over a situation.",
+  "examples": [
+   {
+    "en": "Stay calm and stay <b>in control</b>.",
+    "ko": "침착하게 상황을 통제해."
+   }
+  ],
+  "note": "out of control은 통제 불능이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "by name",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "이름으로",
+  "meaning_en": "Using someone's name.",
+  "examples": [
+   {
+    "en": "The teacher knows every student <b>by name</b>.",
+    "ko": "선생님은 학생들 이름을 다 안다."
+   }
+  ],
+  "note": "know someone by name으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on the move",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "이동 중인",
+  "meaning_en": "Moving from place to place.",
+  "examples": [
+   {
+    "en": "I'm always <b>on the move</b> for work.",
+    "ko": "나는 일 때문에 늘 이동 중이다."
+   }
+  ],
+  "note": "on the go와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on the road",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "이동 중인, 여행 중인",
+  "meaning_en": "Traveling, often for a long time.",
+  "examples": [
+   {
+    "en": "The band has been <b>on the road</b> for months.",
+    "ko": "그 밴드는 몇 달째 투어 중이다."
+   }
+  ],
+  "note": "투어를 뜻하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on and on",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "계속해서",
+  "meaning_en": "Without stopping.",
+  "examples": [
+   {
+    "en": "He talked <b>on and on</b> about his car.",
+    "ko": "그는 자기 차 얘기를 끝없이 했다."
+   }
+  ],
+  "note": "go on and on은 계속 떠들다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "at fault",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "잘못이 있는",
+  "meaning_en": "Responsible for a mistake.",
+  "examples": [
+   {
+    "en": "Who was <b>at fault</b> in the accident?",
+    "ko": "사고에서 누구 잘못이었어?"
+   }
+  ],
+  "note": "fault는 잘못이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of shape",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "몸매가 망가진, 체력이 떨어진",
+  "meaning_en": "Not physically fit.",
+  "examples": [
+   {
+    "en": "I'm so <b>out of shape</b>.",
+    "ko": "나 체력이 너무 떨어졌어."
+   }
+  ],
+  "note": "in shape는 몸이 좋은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "out of town",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "다른 지역에 가 있는",
+  "meaning_en": "Away from the city where you live.",
+  "examples": [
+   {
+    "en": "I'll be <b>out of town</b> next week.",
+    "ko": "다음 주에 다른 지역에 가 있을 거야."
+   }
+  ],
+  "note": "부재 안내에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in the mood for",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "~하고 싶은 기분인",
+  "meaning_en": "Wanting something at the moment.",
+  "examples": [
+   {
+    "en": "I'm <b>in the mood for</b> pizza.",
+    "ko": "피자가 당기네."
+   }
+  ],
+  "note": "not in the mood는 내키지 않다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "under pressure",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "압박을 받는",
+  "meaning_en": "Feeling stress to do something.",
+  "examples": [
+   {
+    "en": "She works well <b>under pressure</b>.",
+    "ko": "그녀는 압박 속에서도 일을 잘한다."
+   }
+  ],
+  "note": "put someone under pressure로도 써요."
+ }
+]

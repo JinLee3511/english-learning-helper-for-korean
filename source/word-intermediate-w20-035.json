@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "positive feedback",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "긍정적인 피드백",
+  "meaning_en": "Good comments about your work.",
+  "examples": [
+   {
+    "en": "We got a lot of <b>positive feedback</b> from users.",
+    "ko": "사용자들에게 긍정적인 피드백을 많이 받았다."
+   }
+  ],
+  "note": "feedback은 셀 수 없는 명사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "negative feedback",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "부정적인 피드백",
+  "meaning_en": "Critical comments about your work.",
+  "examples": [
+   {
+    "en": "Don't take <b>negative feedback</b> personally.",
+    "ko": "부정적인 피드백을 개인적으로 받아들이지 마."
+   }
+  ],
+  "note": "criticism과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "honest feedback",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "솔직한 피드백",
+  "meaning_en": "Truthful comments.",
+  "examples": [
+   {
+    "en": "I want your <b>honest feedback</b>.",
+    "ko": "솔직한 피드백을 듣고 싶어요."
+   }
+  ],
+  "note": "be honest with me도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mixed reviews",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "엇갈린 평가",
+  "meaning_en": "Some good and some bad reviews.",
+  "examples": [
+   {
+    "en": "The movie got <b>mixed reviews</b>.",
+    "ko": "그 영화는 평이 엇갈렸다."
+   }
+  ],
+  "note": "mixed는 섞인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rave reviews",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "극찬",
+  "meaning_en": "Extremely positive reviews.",
+  "examples": [
+   {
+    "en": "The play received <b>rave reviews</b>.",
+    "ko": "그 연극은 극찬을 받았다."
+   }
+  ],
+  "note": "rave는 열광하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad reviews",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "악평",
+  "meaning_en": "Negative reviews.",
+  "examples": [
+   {
+    "en": "The restaurant closed after <b>bad reviews</b>.",
+    "ko": "그 식당은 악평을 받고 문을 닫았다."
+   }
+  ],
+  "note": "poor reviews도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "package deal",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "패키지 상품, 일괄 거래",
+  "meaning_en": "A set of things sold or agreed together.",
+  "examples": [
+   {
+    "en": "The flight and hotel come as a <b>package deal</b>.",
+    "ko": "항공권과 호텔이 패키지로 묶여 있다."
+   }
+  ],
+  "note": "사람이 '세트'로 따라온다는 뜻도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "done deal",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "확정된 일",
+  "meaning_en": "Something already agreed and certain.",
+  "examples": [
+   {
+    "en": "The contract is a <b>done deal</b>.",
+    "ko": "그 계약은 확정됐다."
+   }
+  ],
+  "note": "It's a done deal은 '이미 끝난 얘기야'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "weak spot",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "약점",
+  "meaning_en": "A part that is easily hurt or influenced.",
+  "examples": [
+   {
+    "en": "Chocolate is my <b>weak spot</b>.",
+    "ko": "초콜릿은 내 약점이다."
+   }
+  ],
+  "note": "weak point와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soft side",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "부드러운 면",
+  "meaning_en": "A gentle, kind part of someone's personality.",
+  "examples": [
+   {
+    "en": "He seems tough, but he has a <b>soft side</b>.",
+    "ko": "그는 강해 보이지만 여린 면이 있다."
+   }
+  ],
+  "note": "soft는 부드러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "funny side",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "우스운 면",
+  "meaning_en": "The amusing part of a situation.",
+  "examples": [
+   {
+    "en": "Later, we could see the <b>funny side</b> of it.",
+    "ko": "나중에는 그 일의 우스운 면을 볼 수 있었다."
+   }
+  ],
+  "note": "see the funny side로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "safe side",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "만약을 위해",
+  "meaning_en": "Being careful to avoid risk.",
+  "examples": [
+   {
+    "en": "Take an umbrella, just to be on the <b>safe side</b>.",
+    "ko": "만약을 위해 우산 챙겨."
+   }
+  ],
+  "note": "to be on the safe side로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blind side",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사각지대, 허를 찌르는 쪽",
+  "meaning_en": "The side you can't see well.",
+  "examples": [
+   {
+    "en": "The car hit us on our <b>blind side</b>.",
+    "ko": "차가 우리 사각지대 쪽을 들이받았다."
+   }
+  ],
+  "note": "blindside는 동사로 기습하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "inner circle",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "측근",
+  "meaning_en": "The closest people around a leader.",
+  "examples": [
+   {
+    "en": "Only his <b>inner circle</b> knew the truth.",
+    "ko": "그의 측근들만 진실을 알았다."
+   }
+  ],
+  "note": "circle은 무리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "close circle",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "가까운 무리",
+  "meaning_en": "A small group of very close people.",
+  "examples": [
+   {
+    "en": "She shared the news with a <b>close circle</b> of friends.",
+    "ko": "그녀는 가까운 친구들에게만 소식을 알렸다."
+   }
+  ],
+  "note": "circle of friends도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "small circle",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "소수 집단",
+  "meaning_en": "A small group of people.",
+  "examples": [
+   {
+    "en": "Only a <b>small circle</b> was invited.",
+    "ko": "소수만 초대받았다."
+   }
+  ],
+  "note": "close circle과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vicious cycle",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "악순환",
+  "meaning_en": "A bad situation that keeps making itself worse.",
+  "examples": [
+   {
+    "en": "Stress and poor sleep form a <b>vicious cycle</b>.",
+    "ko": "스트레스와 수면 부족은 악순환을 이룬다."
+   }
+  ],
+  "note": "vicious circle과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "everyday life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "일상생활",
+  "meaning_en": "Normal daily activities.",
+  "examples": [
+   {
+    "en": "Phones are part of <b>everyday life</b>.",
+    "ko": "휴대폰은 일상생활의 일부다."
+   }
+  ],
+  "note": "everyday는 형용사로 붙여 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "modern life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "현대 생활",
+  "meaning_en": "Life in today's world.",
+  "examples": [
+   {
+    "en": "<b>Modern life</b> moves very fast.",
+    "ko": "현대 생활은 아주 빠르게 돌아간다."
+   }
+  ],
+  "note": "modern은 현대의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "busy life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바쁜 삶",
+  "meaning_en": "A life full of activity.",
+  "examples": [
+   {
+    "en": "I lead a <b>busy life</b>.",
+    "ko": "나는 바쁜 삶을 산다."
+   }
+  ],
+  "note": "lead a life는 삶을 살다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "quiet life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조용한 삶",
+  "meaning_en": "A calm, peaceful life.",
+  "examples": [
+   {
+    "en": "They moved to the country for a <b>quiet life</b>.",
+    "ko": "그들은 조용히 살려고 시골로 이사했다."
+   }
+  ],
+  "note": "quiet는 조용한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "simple life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "소박한 삶",
+  "meaning_en": "A life without luxury or stress.",
+  "examples": [
+   {
+    "en": "He prefers a <b>simple life</b>.",
+    "ko": "그는 소박한 삶을 더 좋아한다."
+   }
+  ],
+  "note": "live simply는 소박하게 살다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "country life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시골 생활",
+  "meaning_en": "Life in the countryside.",
+  "examples": [
+   {
+    "en": "<b>Country life</b> is slower than city life.",
+    "ko": "시골 생활은 도시 생활보다 느리다."
+   }
+  ],
+  "note": "rural life도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "night life",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "밤 문화",
+  "meaning_en": "Entertainment available at night.",
+  "examples": [
+   {
+    "en": "The city has a great <b>night life</b>.",
+    "ko": "그 도시는 밤 문화가 멋지다."
+   }
+  ],
+  "note": "nightlife로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "married life",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "결혼 생활",
+  "meaning_en": "Life as a married person.",
+  "examples": [
+   {
+    "en": "How's <b>married life</b> treating you?",
+    "ko": "결혼 생활은 어때?"
+   }
+  ],
+  "note": "married는 결혼한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "single life",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "싱글 생활",
+  "meaning_en": "Life as an unmarried person.",
+  "examples": [
+   {
+    "en": "She enjoys her <b>single life</b>.",
+    "ko": "그녀는 싱글 생활을 즐긴다."
+   }
+  ],
+  "note": "single은 미혼의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "office life",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "회사 생활",
+  "meaning_en": "Life working in an office.",
+  "examples": [
+   {
+    "en": "<b>Office life</b> isn't for everyone.",
+    "ko": "회사 생활이 모두에게 맞는 건 아니다."
+   }
+  ],
+  "note": "work life도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "the good life",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "풍요로운 삶",
+  "meaning_en": "A happy, comfortable life.",
+  "examples": [
+   {
+    "en": "They retired to enjoy <b>the good life</b>.",
+    "ko": "그들은 풍요로운 삶을 즐기려고 은퇴했다."
+   }
+  ],
+  "note": "living the good life로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "matter of taste",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "취향 문제",
+  "meaning_en": "Something that depends on personal preference.",
+  "examples": [
+   {
+    "en": "Whether it's pretty is a <b>matter of taste</b>.",
+    "ko": "예쁜지 아닌지는 취향 문제다."
+   }
+  ],
+  "note": "taste는 취향이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "matter of opinion",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "견해 차이",
+  "meaning_en": "Something people can disagree about.",
+  "examples": [
+   {
+    "en": "That's a <b>matter of opinion</b>.",
+    "ko": "그건 견해 차이야."
+   }
+  ],
+  "note": "정답이 없다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "waste of energy",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "힘 낭비",
+  "meaning_en": "Using effort for nothing.",
+  "examples": [
+   {
+    "en": "Arguing with him is a <b>waste of energy</b>.",
+    "ko": "그와 싸우는 건 힘 낭비다."
+   }
+  ],
+  "note": "waste of time과 같은 구조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "waste of space",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자리만 차지하는 것",
+  "meaning_en": "Something or someone useless.",
+  "examples": [
+   {
+    "en": "That old printer is a <b>waste of space</b>.",
+    "ko": "그 낡은 프린터는 자리만 차지한다."
+   }
+  ],
+  "note": "사람에게 쓰면 심한 모욕이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "word of advice",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조언 한마디",
+  "meaning_en": "A short piece of advice.",
+  "examples": [
+   {
+    "en": "A <b>word of advice</b>: never skip breakfast.",
+    "ko": "조언 하나 하자면, 아침은 절대 거르지 마."
+   }
+  ],
+  "note": "piece of advice와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "words of wisdom",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "지혜로운 말",
+  "meaning_en": "Wise advice.",
+  "examples": [
+   {
+    "en": "Grandma always had <b>words of wisdom</b> for us.",
+    "ko": "할머니는 늘 우리에게 지혜로운 말씀을 해 주셨다."
+   }
+  ],
+  "note": "wisdom은 지혜예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tip of the day",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "오늘의 팁",
+  "meaning_en": "A useful hint shared each day.",
+  "examples": [
+   {
+    "en": "Here's your <b>tip of the day</b>.",
+    "ko": "오늘의 팁입니다."
+   }
+  ],
+  "note": "앱이나 방송에서 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stroke of genius",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "천재적인 발상",
+  "meaning_en": "A very clever idea.",
+  "examples": [
+   {
+    "en": "Adding cheese was a <b>stroke of genius</b>.",
+    "ko": "치즈를 넣은 건 신의 한 수였다."
+   }
+  ],
+  "note": "stroke of luck은 뜻밖의 행운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flash of inspiration",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "번뜩이는 영감",
+  "meaning_en": "A sudden good idea.",
+  "examples": [
+   {
+    "en": "She had a <b>flash of inspiration</b> in the shower.",
+    "ko": "그녀는 샤워하다 영감이 번뜩였다."
+   }
+  ],
+  "note": "flash는 번쩍임이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sense of style",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "패션 감각",
+  "meaning_en": "A good sense of how to dress.",
+  "examples": [
+   {
+    "en": "He has a great <b>sense of style</b>.",
+    "ko": "그는 패션 감각이 뛰어나다."
+   }
+  ],
+  "note": "stylish는 세련된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sense of fairness",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "공정성 감각",
+  "meaning_en": "A feeling for what is fair.",
+  "examples": [
+   {
+    "en": "Kids have a strong <b>sense of fairness</b>.",
+    "ko": "아이들은 공정함에 대한 감각이 강하다."
+   }
+  ],
+  "note": "fair는 공정한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sense of community",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "공동체 의식",
+  "meaning_en": "A feeling of belonging to a group.",
+  "examples": [
+   {
+    "en": "The festival builds a <b>sense of community</b>.",
+    "ko": "그 축제는 공동체 의식을 키운다."
+   }
+  ],
+  "note": "community는 공동체예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lack of evidence",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "증거 부족",
+  "meaning_en": "Not enough proof.",
+  "examples": [
+   {
+    "en": "The case was dropped for <b>lack of evidence</b>.",
+    "ko": "증거 불충분으로 사건이 기각됐다."
+   }
+  ],
+  "note": "for lack of로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loss of appetite",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "식욕 부진",
+  "meaning_en": "Not wanting to eat.",
+  "examples": [
+   {
+    "en": "<b>Loss of appetite</b> is a common side effect.",
+    "ko": "식욕 부진은 흔한 부작용이다."
+   }
+  ],
+  "note": "appetite는 식욕이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "loss of memory",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "기억 상실",
+  "meaning_en": "Being unable to remember.",
+  "examples": [
+   {
+    "en": "The fall caused <b>loss of memory</b>.",
+    "ko": "넘어져서 기억 상실이 왔다."
+   }
+  ],
+  "note": "memory loss로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "peace and quiet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "평온함",
+  "meaning_en": "Calm and silence.",
+  "examples": [
+   {
+    "en": "I just want some <b>peace and quiet</b>.",
+    "ko": "그냥 좀 조용히 쉬고 싶어."
+   }
+  ],
+  "note": "짝으로 쓰는 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rest and relaxation",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "휴식",
+  "meaning_en": "Time to relax and recover.",
+  "examples": [
+   {
+    "en": "This trip is all about <b>rest and relaxation</b>.",
+    "ko": "이번 여행은 오로지 휴식이 목적이다."
+   }
+  ],
+  "note": "줄여서 R&R이라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dos and don'ts",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "해야 할 일과 하지 말아야 할 일",
+  "meaning_en": "Rules about what to do and avoid.",
+  "examples": [
+   {
+    "en": "Here are the <b>dos and don'ts</b> of job interviews.",
+    "ko": "면접에서 해야 할 것과 하지 말아야 할 것이다."
+   }
+  ],
+  "note": "do's로 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "give and take",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "서로 양보하기",
+  "meaning_en": "Compromise between people.",
+  "examples": [
+   {
+    "en": "Marriage needs some <b>give and take</b>.",
+    "ko": "결혼 생활에는 서로 양보가 필요하다."
+   }
+  ],
+  "note": "주고받기라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bits and pieces",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자잘한 것들",
+  "meaning_en": "Small, mixed items.",
+  "examples": [
+   {
+    "en": "My bag is full of <b>bits and pieces</b>.",
+    "ko": "내 가방은 자잘한 물건들로 가득하다."
+   }
+  ],
+  "note": "odds and ends와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good reputation",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "좋은 평판",
+  "meaning_en": "A positive opinion people have of you.",
+  "examples": [
+   {
+    "en": "The school has a <b>good reputation</b>.",
+    "ko": "그 학교는 평판이 좋다."
+   }
+  ],
+  "note": "reputation은 평판이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad reputation",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "나쁜 평판",
+  "meaning_en": "A negative opinion people have of you.",
+  "examples": [
+   {
+    "en": "That area has a <b>bad reputation</b>.",
+    "ko": "그 동네는 평판이 나쁘다."
+   }
+  ],
+  "note": "notorious는 악명 높은이에요."
+ }
+]

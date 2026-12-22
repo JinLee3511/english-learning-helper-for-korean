@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "How would you feel?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "너라면 기분이 어떻겠어?",
+  "meaning_en": "Asking someone to imagine your feelings.",
+  "examples": [
+   {
+    "en": "<b>How would you feel?</b> if I read your diary?",
+    "ko": "내가 네 일기를 읽으면 기분이 어떻겠어?"
+   }
+  ],
+  "note": "역지사지로 생각하게 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How's that working out for you?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그래서 그건 잘돼 가?",
+  "meaning_en": "Asking about results, often sarcastically.",
+  "examples": [
+   {
+    "en": "No phone after ten? <b>How's that working out for you?</b>",
+    "ko": "10시 이후 폰 금지? 그래서 잘돼 가?"
+   }
+  ],
+  "note": "비꼬는 투로 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How's it coming along?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "어떻게 돼 가고 있어?",
+  "meaning_en": "Asking about progress.",
+  "examples": [
+   {
+    "en": "The report, <b>How's it coming along?</b> — Almost done.",
+    "ko": "보고서 어떻게 돼 가? — 거의 다 됐어요."
+   }
+  ],
+  "note": "진행 중인 일에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How's it going so far?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "지금까지는 어때?",
+  "meaning_en": "Asking about progress up to now.",
+  "examples": [
+   {
+    "en": "New job, right? <b>How's it going so far?</b>",
+    "ko": "새 직장이지? 지금까지는 어때?"
+   }
+  ],
+  "note": "so far는 '지금까지'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "When was the last time you slept?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "마지막으로 잔 게 언제야?",
+  "meaning_en": "Worrying that someone looks exhausted.",
+  "examples": [
+   {
+    "en": "You look awful. <b>When was the last time you slept?</b>",
+    "ko": "몰골이 말이 아니네. 마지막으로 잔 게 언제야?"
+   }
+  ],
+  "note": "동사만 바꿔 ate, went out 등도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "When you put it that way",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그렇게 말하니까 또 그러네",
+  "meaning_en": "Accepting a new way of seeing it.",
+  "examples": [
+   {
+    "en": "It's only a coffee a day. — Well, <b>When you put it that way</b>.",
+    "ko": "하루 커피 한 잔 값이야. — 그렇게 말하니 또 그러네."
+   }
+  ],
+  "note": "설득당했을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "When in doubt, throw it out",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "긴가민가하면 버려",
+  "meaning_en": "If unsure whether to keep it, discard it.",
+  "examples": [
+   {
+    "en": "Is this milk okay? — <b>When in doubt, throw it out</b>.",
+    "ko": "이 우유 괜찮아? — 긴가민가하면 버려."
+   }
+  ],
+  "note": "음식 안전 표어로 유명해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "When did this happen?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이게 언제 일이야?",
+  "meaning_en": "Surprise at news you missed.",
+  "examples": [
+   {
+    "en": "You got a dog? <b>When did this happen?</b>",
+    "ko": "강아지 키워? 언제부터?"
+   }
+  ],
+  "note": "소식을 뒤늦게 알았을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "When are you going to grow up?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "언제 철들래?",
+  "meaning_en": "Scolding immature behavior.",
+  "examples": [
+   {
+    "en": "Pranks again? <b>When are you going to grow up?</b>",
+    "ko": "또 장난이야? 언제 철들래?"
+   }
+  ],
+  "note": "grow up은 철들다란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Where did the time go?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "시간이 언제 이렇게 갔지?",
+  "meaning_en": "Surprise at how fast time passed.",
+  "examples": [
+   {
+    "en": "It's midnight? <b>Where did the time go?</b>",
+    "ko": "벌써 자정이야? 시간이 언제 이렇게 갔지?"
+   }
+  ],
+  "note": "즐거운 시간 뒤에 잘 어울려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Where have you been all my life?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "왜 이제야 나타났어?",
+  "meaning_en": "Joking that you've found something perfect.",
+  "examples": [
+   {
+    "en": "This cheesecake! <b>Where have you been all my life?</b>",
+    "ko": "이 치즈케이크! 왜 이제야 나타났니?"
+   }
+  ],
+  "note": "작업 멘트지만 음식에도 농담으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Where did I go wrong?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 어디서부터 잘못한 걸까?",
+  "meaning_en": "Wondering about your mistake.",
+  "examples": [
+   {
+    "en": "She won't call back. <b>Where did I go wrong?</b>",
+    "ko": "전화를 안 받아. 내가 뭘 잘못한 걸까?"
+   }
+  ],
+  "note": "go wrong은 잘못되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Where's this coming from?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "갑자기 왜 그래?",
+  "meaning_en": "Surprise at sudden words or feelings.",
+  "examples": [
+   {
+    "en": "You hate my cooking? <b>Where's this coming from?</b>",
+    "ko": "내 요리가 싫다고? 갑자기 왜 그래?"
+   }
+  ],
+  "note": "뜬금없는 불만에 놀랐을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is it just me, or is it hot in here?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나만 덥나?",
+  "meaning_en": "Checking if others feel the same.",
+  "examples": [
+   {
+    "en": "<b>Is it just me, or is it hot in here?</b> — No, I'm melting too.",
+    "ko": "나만 덥나? — 아니, 나도 녹는 중이야."
+   }
+  ],
+  "note": "Is it just me, or ~?는 '나만 그래?'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is it too much to ask?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "그게 그렇게 무리한 부탁이야?",
+  "meaning_en": "Complaining that your request is small.",
+  "examples": [
+   {
+    "en": "Just one quiet hour. <b>Is it too much to ask?</b>",
+    "ko": "딱 한 시간만 조용히. 그게 그렇게 무리야?"
+   }
+  ],
+  "note": "답답함을 표현해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is that so?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그래?",
+  "meaning_en": "Showing interest or doubt.",
+  "examples": [
+   {
+    "en": "I can lift 100 kilos. — <b>Is that so?</b>",
+    "ko": "나 100킬로 들 수 있어. — 그래?"
+   }
+  ],
+  "note": "말투에 따라 의심이 담겨요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is that supposed to be funny?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "그걸 농담이라고 해?",
+  "meaning_en": "Showing you're not amused.",
+  "examples": [
+   {
+    "en": "<b>Is that supposed to be funny?</b> Because nobody's laughing.",
+    "ko": "그걸 농담이라고 해? 아무도 안 웃는데."
+   }
+  ],
+  "note": "be supposed to는 '~하기로 된'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is there something you're not telling me?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "나한테 숨기는 거 있어?",
+  "meaning_en": "Suspecting a hidden fact.",
+  "examples": [
+   {
+    "en": "You keep checking your phone. <b>Is there something you're not telling me?</b>",
+    "ko": "폰을 계속 보네. 나한테 숨기는 거 있어?"
+   }
+  ],
+  "note": "드라마 속 의심의 시작이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is this some kind of joke?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "지금 장난해?",
+  "meaning_en": "Disbelief at something unfair.",
+  "examples": [
+   {
+    "en": "A $90 fine? <b>Is this some kind of joke?</b>",
+    "ko": "벌금이 90달러라고? 지금 장난해?"
+   }
+  ],
+  "note": "황당하고 화날 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Are we clear?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "알아들었어?",
+  "meaning_en": "Checking that an order is understood.",
+  "examples": [
+   {
+    "en": "Nobody leaves early. <b>Are we clear?</b>",
+    "ko": "아무도 일찍 못 가. 알아들었어?"
+   }
+  ],
+  "note": "상급자의 말투라 조심해서 쓰세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Are you coming on to me?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "지금 나한테 작업 거는 거야?",
+  "meaning_en": "Asking if someone is flirting.",
+  "examples": [
+   {
+    "en": "Nice eyes? <b>Are you coming on to me?</b>",
+    "ko": "눈이 예쁘다고? 지금 작업 거는 거야?"
+   }
+  ],
+  "note": "come on to는 작업 걸다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Are you out of your mind?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "너 제정신이야?",
+  "meaning_en": "Shock at a crazy idea.",
+  "examples": [
+   {
+    "en": "Swim in January? <b>Are you out of your mind?</b>",
+    "ko": "1월에 수영을? 너 제정신이야?"
+   }
+  ],
+  "note": "out of one's mind는 정신이 나간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Are you sure about this?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 확실한 거야?",
+  "meaning_en": "Checking before a risky decision.",
+  "examples": [
+   {
+    "en": "<b>Are you sure about this?</b> — Not really.",
+    "ko": "이거 확실한 거야? — 별로."
+   }
+  ],
+  "note": "저지르기 직전에 확인하는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Are you trying to get me fired?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "나 잘리게 하려고 그래?",
+  "meaning_en": "Complaining that someone may cost you your job.",
+  "examples": [
+   {
+    "en": "Don't say that in front of my boss! <b>Are you trying to get me fired?</b>",
+    "ko": "상사 앞에서 그런 말 마! 나 잘리는 꼴 보려고?"
+   }
+  ],
+  "note": "get fired는 해고되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Are you two seeing each other?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너희 둘 사귀어?",
+  "meaning_en": "Asking if two people are dating.",
+  "examples": [
+   {
+    "en": "<b>Are you two seeing each other?</b> — No! We're just friends.",
+    "ko": "너희 둘 사귀어? — 아니! 그냥 친구야."
+   }
+  ],
+  "note": "see는 진행형으로 '사귀다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Are you with me so far?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "여기까지 이해되세요?",
+  "meaning_en": "Checking that listeners follow.",
+  "examples": [
+   {
+    "en": "That's step one. <b>Are you with me so far?</b>",
+    "ko": "여기까지가 1단계예요. 이해되세요?"
+   }
+  ],
+  "note": "설명·발표 중간에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Am I making myself clear?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "내 말 알아들었어?",
+  "meaning_en": "A stern check for understanding.",
+  "examples": [
+   {
+    "en": "No more lies. <b>Am I making myself clear?</b>",
+    "ko": "더는 거짓말 하지 마. 내 말 알아들었어?"
+   }
+  ],
+  "note": "화난 부모나 상사의 말투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Am I in trouble?",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "저 혼나는 거예요?",
+  "meaning_en": "Asking if you'll be punished.",
+  "examples": [
+   {
+    "en": "You wanted to see me? <b>Am I in trouble?</b>",
+    "ko": "부르셨어요? 저 혼나는 거예요?"
+   }
+  ],
+  "note": "be in trouble은 혼날 상황이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Am I the only one who thinks so?",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "나만 그렇게 생각해?",
+  "meaning_en": "Checking if others agree.",
+  "examples": [
+   {
+    "en": "This show is overrated. <b>Am I the only one who thinks so?</b>",
+    "ko": "이 드라마 과대평가야. 나만 그렇게 생각해?"
+   }
+  ],
+  "note": "SNS에서도 많이 보여요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do I look like I care?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 신경이나 쓸 것 같아?",
+  "meaning_en": "Saying you don't care at all.",
+  "examples": [
+   {
+    "en": "He's mad at you. — <b>Do I look like I care?</b>",
+    "ko": "걔 너한테 화났어. — 내가 신경이나 쓸 것 같아?"
+   }
+  ],
+  "note": "꽤 차가운 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do I know you from somewhere?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "우리 어디서 본 적 있나요?",
+  "meaning_en": "Thinking someone looks familiar.",
+  "examples": [
+   {
+    "en": "You look familiar. <b>Do I know you from somewhere?</b>",
+    "ko": "낯이 익은데, 우리 어디서 본 적 있나요?"
+   }
+  ],
+  "note": "작업 멘트로 오해받을 수 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you have any idea what time it is?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "지금이 몇 신 줄 알아?",
+  "meaning_en": "Anger at a late hour.",
+  "examples": [
+   {
+    "en": "<b>Do you have any idea what time it is?</b> It's 3 a.m.!",
+    "ko": "지금이 몇 신 줄 알아? 새벽 3시야!"
+   }
+  ],
+  "note": "시간을 묻는 게 아니라 화내는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you ever think about moving?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이사할 생각 해 본 적 있어?",
+  "meaning_en": "Asking if someone considers something.",
+  "examples": [
+   {
+    "en": "<b>Do you ever think about moving?</b> — All the time.",
+    "ko": "이사할 생각 해 본 적 있어? — 늘 하지."
+   }
+  ],
+  "note": "Do you ever ~?는 '~할 때 있어?'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you hear yourself?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "지금 네가 무슨 말 하는지 알아?",
+  "meaning_en": "Telling someone they sound ridiculous.",
+  "examples": [
+   {
+    "en": "You hate her because of a hat? <b>Do you hear yourself?</b>",
+    "ko": "모자 때문에 걔가 싫다고? 네 말 좀 들어 봐."
+   }
+  ],
+  "note": "Do you hear yourself right now?로 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do you want to get out of here?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "우리 여기서 나갈래?",
+  "meaning_en": "Suggesting leaving together.",
+  "examples": [
+   {
+    "en": "This party's dead. <b>Do you want to get out of here?</b>",
+    "ko": "파티 재미없다. 우리 나갈래?"
+   }
+  ],
+  "note": "이성에게 하면 '단둘이'란 뜻이 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Do whatever you want",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "네 마음대로 해",
+  "meaning_en": "Giving permission, often annoyed.",
+  "examples": [
+   {
+    "en": "I'm done arguing. <b>Do whatever you want</b>.",
+    "ko": "그만 싸울래. 네 마음대로 해."
+   }
+  ],
+  "note": "말투에 따라 포기나 삐짐이 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Did I say something wrong?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내가 뭐 말실수했어?",
+  "meaning_en": "Worrying you upset someone.",
+  "examples": [
+   {
+    "en": "Why is she leaving? <b>Did I say something wrong?</b>",
+    "ko": "걔 왜 가? 내가 뭐 말실수했어?"
+   }
+  ],
+  "note": "분위기가 갑자기 싸해졌을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Did I wake you?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 때문에 깼어?",
+  "meaning_en": "Asking if you ended someone's sleep.",
+  "examples": [
+   {
+    "en": "Sorry, <b>Did I wake you?</b> — No, I was up.",
+    "ko": "미안, 나 때문에 깼어? — 아니, 깨어 있었어."
+   }
+  ],
+  "note": "이른 아침 전화에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Did something happen between you two?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너희 둘 무슨 일 있었어?",
+  "meaning_en": "Noticing tension between people.",
+  "examples": [
+   {
+    "en": "You're not talking. <b>Did something happen between you two?</b>",
+    "ko": "말도 안 하네. 둘이 무슨 일 있었어?"
+   }
+  ],
+  "note": "between은 '둘 사이에'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Does it bother you?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "신경 쓰여?",
+  "meaning_en": "Asking if something is annoying.",
+  "examples": [
+   {
+    "en": "I hum when I work. <b>Does it bother you?</b>",
+    "ko": "나 일할 때 흥얼거리는데 신경 쓰여?"
+   }
+  ],
+  "note": "bother는 거슬리게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can I be honest with you?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "솔직히 말해도 돼?",
+  "meaning_en": "Asking before a hard truth.",
+  "examples": [
+   {
+    "en": "<b>Can I be honest with you?</b> That jacket is terrible.",
+    "ko": "솔직히 말해도 돼? 그 재킷 별로야."
+   }
+  ],
+  "note": "나쁜 소식 전의 완충 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can I be frank?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "까놓고 말해도 될까요?",
+  "meaning_en": "Asking to speak directly.",
+  "examples": [
+   {
+    "en": "<b>Can I be frank?</b> The plan won't work.",
+    "ko": "까놓고 말해도 될까요? 그 계획은 안 돼요."
+   }
+  ],
+  "note": "frank는 솔직한이라는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can I have a word with you?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "잠깐 얘기 좀 할까요?",
+  "meaning_en": "Asking for a private talk.",
+  "examples": [
+   {
+    "en": "Mina, <b>Can I have a word with you?</b> — In private?",
+    "ko": "미나 씨, 잠깐 얘기 좀 할까요? — 둘이서요?"
+   }
+  ],
+  "note": "have words라고 하면 '말다툼하다'가 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can I take that back?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "방금 한 말 취소해도 돼?",
+  "meaning_en": "Regretting what you just said.",
+  "examples": [
+   {
+    "en": "I'll pay for all. Wait, <b>Can I take that back?</b>",
+    "ko": "내가 다 살게. 잠깐, 취소해도 돼?"
+   }
+  ],
+  "note": "take back은 철회하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can we not do this right now?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "지금은 이러지 말자",
+  "meaning_en": "Asking to postpone an argument.",
+  "examples": [
+   {
+    "en": "People are watching. <b>Can we not do this right now?</b>",
+    "ko": "사람들이 보잖아. 지금은 이러지 말자."
+   }
+  ],
+  "note": "not의 위치가 원어민스러운 포인트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you blame me?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "그럴 만하지 않아?",
+  "meaning_en": "Defending an understandable act.",
+  "examples": [
+   {
+    "en": "I left early. <b>Can you blame me?</b>",
+    "ko": "나 일찍 나왔어. 그럴 만하지 않아?"
+   }
+  ],
+  "note": "동의를 구하는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you keep a secret?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "비밀 지킬 수 있어?",
+  "meaning_en": "Before sharing something private.",
+  "examples": [
+   {
+    "en": "<b>Can you keep a secret?</b> I'm quitting.",
+    "ko": "비밀 지킬 수 있어? 나 그만둬."
+   }
+  ],
+  "note": "keep a secret은 비밀을 지키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can you believe the nerve of him?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "쟤 뻔뻔한 것 좀 봐",
+  "meaning_en": "Shock at someone's boldness.",
+  "examples": [
+   {
+    "en": "He asked for more money! <b>Can you believe the nerve of him?</b>",
+    "ko": "돈을 더 달래! 뻔뻔한 것 좀 봐!"
+   }
+  ],
+  "note": "The nerve!만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Can't you see I'm busy?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "나 바쁜 거 안 보여?",
+  "meaning_en": "Annoyed at being interrupted.",
+  "examples": [
+   {
+    "en": "Not now! <b>Can't you see I'm busy?</b>",
+    "ko": "지금은 안 돼! 나 바쁜 거 안 보여?"
+   }
+  ],
+  "note": "짜증 섞인 말이라 조심하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Could you be more specific?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "좀 더 구체적으로 말해 줄래요?",
+  "meaning_en": "Asking for details.",
+  "examples": [
+   {
+    "en": "\"Some problems\"? <b>Could you be more specific?</b>",
+    "ko": "\"몇 가지 문제\"요? 더 구체적으로요?"
+   }
+  ],
+  "note": "specific은 구체적인이에요."
+ }
+]

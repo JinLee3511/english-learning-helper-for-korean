@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "What's on your mind?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "무슨 생각해?",
+  "meaning_en": "Asking what someone is thinking or worried about.",
+  "examples": [
+   {
+    "en": "You're quiet. <b>What's on your mind?</b>",
+    "ko": "말이 없네. 무슨 생각해?"
+   }
+  ],
+  "note": "고민을 들어 주려 할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What's bugging you?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "뭐가 그렇게 신경 쓰여?",
+  "meaning_en": "Asking what bothers someone.",
+  "examples": [
+   {
+    "en": "Come on, <b>What's bugging you?</b>",
+    "ko": "말해 봐, 뭐가 신경 쓰여?"
+   }
+  ],
+  "note": "bug는 동사로 '짜증 나게 하다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What's stopping you?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뭐가 문제야? 하면 되잖아",
+  "meaning_en": "Encouraging someone to act.",
+  "examples": [
+   {
+    "en": "You want to travel? <b>What's stopping you?</b>",
+    "ko": "여행 가고 싶어? 가면 되잖아."
+   }
+  ],
+  "note": "직역하면 '무엇이 널 막고 있어?'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What's holding you back?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "뭐 때문에 망설여?",
+  "meaning_en": "Asking why someone hesitates.",
+  "examples": [
+   {
+    "en": "It's a great offer. <b>What's holding you back?</b>",
+    "ko": "정말 좋은 제안이잖아. 왜 망설여?"
+   }
+  ],
+  "note": "hold back은 억누르다, 망설이다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What makes you say that?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "왜 그렇게 생각해?",
+  "meaning_en": "Asking for the reason behind a remark.",
+  "examples": [
+   {
+    "en": "He's lying. — <b>What makes you say that?</b>",
+    "ko": "걔 거짓말이야. — 왜 그렇게 생각해?"
+   }
+  ],
+  "note": "Why?보다 덜 공격적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What makes you so sure?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어떻게 그렇게 확신해?",
+  "meaning_en": "Questioning someone's certainty.",
+  "examples": [
+   {
+    "en": "She'll come back. — <b>What makes you so sure?</b>",
+    "ko": "돌아올 거야. — 어떻게 그렇게 확신해?"
+   }
+  ],
+  "note": "make + 사람 + 형용사 구조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What are you up to later?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이따 뭐 해?",
+  "meaning_en": "Asking about someone's plans today.",
+  "examples": [
+   {
+    "en": "<b>What are you up to later?</b> — Nothing. Want to hang out?",
+    "ko": "이따 뭐 해? — 아무것도. 같이 놀래?"
+   }
+  ],
+  "note": "만나자고 하기 전에 떠보는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What are you so happy about?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "뭐가 그렇게 신났어?",
+  "meaning_en": "Asking why someone is cheerful.",
+  "examples": [
+   {
+    "en": "<b>What are you so happy about?</b> — I got tickets!",
+    "ko": "뭐가 그렇게 신났어? — 표 구했어!"
+   }
+  ],
+  "note": "happy 대신 mad, excited도 넣어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What are you smiling about?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "왜 웃고 있어?",
+  "meaning_en": "Asking the reason for a smile.",
+  "examples": [
+   {
+    "en": "<b>What are you smiling about?</b> — Oh, just a text.",
+    "ko": "왜 웃고 있어? — 아, 그냥 문자 보고."
+   }
+  ],
+  "note": "비웃음에 따질 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What would you do if you were me?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "네가 나라면 어떻게 할래?",
+  "meaning_en": "Asking for advice.",
+  "examples": [
+   {
+    "en": "I'm stuck. <b>What would you do if you were me?</b>",
+    "ko": "막막해. 네가 나라면 어떻게 할래?"
+   }
+  ],
+  "note": "가정법 과거라 were를 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What if I'm wrong?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 틀렸으면 어쩌지?",
+  "meaning_en": "Worrying about a mistake.",
+  "examples": [
+   {
+    "en": "I'm pretty sure, but <b>What if I'm wrong?</b>",
+    "ko": "거의 확실한데 틀렸으면 어쩌지?"
+   }
+  ],
+  "note": "What if ~?는 '~면 어쩌지?'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What if it doesn't work?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "안 되면 어떡해?",
+  "meaning_en": "Worrying about failure.",
+  "examples": [
+   {
+    "en": "<b>What if it doesn't work?</b> — Then we try again.",
+    "ko": "안 되면 어떡해? — 그럼 다시 하면 되지."
+   }
+  ],
+  "note": "work는 '효과가 있다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What was I supposed to do?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "나보고 어쩌라고?",
+  "meaning_en": "Defending your choice.",
+  "examples": [
+   {
+    "en": "He was crying! <b>What was I supposed to do?</b>",
+    "ko": "걔가 울고 있었다고! 나보고 어쩌라고?"
+   }
+  ],
+  "note": "억울함을 표현해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What was I thinking?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 무슨 생각이었지?",
+  "meaning_en": "Regretting a past action.",
+  "examples": [
+   {
+    "en": "I texted my ex. <b>What was I thinking?</b>",
+    "ko": "전 애인한테 문자했어. 내가 미쳤지."
+   }
+  ],
+  "note": "후회할 때 혼잣말로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What were you thinking?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "대체 무슨 생각이었어?",
+  "meaning_en": "Scolding a foolish act.",
+  "examples": [
+   {
+    "en": "You quit without a plan? <b>What were you thinking?</b>",
+    "ko": "대책도 없이 그만뒀어? 무슨 생각이었어?"
+   }
+  ],
+  "note": "진짜 질문이 아니라 꾸중이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What do you have in mind?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "생각해 둔 거 있어?",
+  "meaning_en": "Asking for someone's idea.",
+  "examples": [
+   {
+    "en": "Dinner out? <b>What do you have in mind?</b>",
+    "ko": "외식? 생각해 둔 데 있어?"
+   }
+  ],
+  "note": "have in mind는 염두에 두다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What do you say we leave early?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "우리 일찍 나가는 거 어때?",
+  "meaning_en": "Making a suggestion.",
+  "examples": [
+   {
+    "en": "It's boring. <b>What do you say we leave early?</b>",
+    "ko": "지루하다. 우리 일찍 나갈까?"
+   }
+  ],
+  "note": "What do you say + 문장으로 제안해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What do you mean by that?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그게 무슨 뜻이야?",
+  "meaning_en": "Asking for a clearer meaning.",
+  "examples": [
+   {
+    "en": "\"Interesting\"? <b>What do you mean by that?</b>",
+    "ko": "\"흥미롭다\"니? 그게 무슨 뜻이야?"
+   }
+  ],
+  "note": "말투에 따라 따지는 느낌이 나요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What did I tell you?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 뭐랬어?",
+  "meaning_en": "Saying you were right.",
+  "examples": [
+   {
+    "en": "See? It rained. <b>What did I tell you?</b>",
+    "ko": "봐, 비 오잖아. 내가 뭐랬어?"
+   }
+  ],
+  "note": "I told you so와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What did I do to deserve this?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 뭘 잘못했다고 이래?",
+  "meaning_en": "Complaining about bad luck, or joyful gratitude.",
+  "examples": [
+   {
+    "en": "Flat tire and rain? <b>What did I do to deserve this?</b>",
+    "ko": "펑크에 비까지? 내가 뭘 잘못했다고!"
+   }
+  ],
+  "note": "좋은 일에 쓰면 '내가 무슨 복이야'가 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What happened to your hand?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "손은 왜 그래?",
+  "meaning_en": "Asking about an injury.",
+  "examples": [
+   {
+    "en": "<b>What happened to your hand?</b> — I burned it cooking.",
+    "ko": "손은 왜 그래? — 요리하다 데었어."
+   }
+  ],
+  "note": "What happened to ~?로 변화를 물어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What else is new?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "새삼스럽게",
+  "meaning_en": "Saying it's no surprise.",
+  "examples": [
+   {
+    "en": "The train's late. — <b>What else is new?</b>",
+    "ko": "기차 늦는대. — 새삼스럽게."
+   }
+  ],
+  "note": "늘 있는 일이라 비꼬는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "What else could go wrong?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "여기서 뭐가 더 잘못되겠어?",
+  "meaning_en": "Frustration after many problems.",
+  "examples": [
+   {
+    "en": "No power, no water. <b>What else could go wrong?</b>",
+    "ko": "전기도 물도 없어. 뭐가 더 잘못되겠어?"
+   }
+  ],
+  "note": "드라마에선 이 말 뒤에 꼭 일이 터져요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Whatever happens, happens",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "될 대로 되라지",
+  "meaning_en": "Accepting any result.",
+  "examples": [
+   {
+    "en": "I studied enough. <b>Whatever happens, happens</b>.",
+    "ko": "공부는 충분히 했어. 될 대로 되라지."
+   }
+  ],
+  "note": "결과를 받아들이겠다는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Whatever you do, don't look down",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "무슨 일이 있어도 아래 보지 마",
+  "meaning_en": "A strong warning not to do something.",
+  "examples": [
+   {
+    "en": "Hold the rope. <b>Whatever you do, don't look down</b>.",
+    "ko": "밧줄 잡아. 절대 아래 보지 마."
+   }
+  ],
+  "note": "Whatever you do, don't ~ 틀이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Whose side are you on?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너 누구 편이야?",
+  "meaning_en": "Asking where someone's loyalty is.",
+  "examples": [
+   {
+    "en": "You agree with her? <b>Whose side are you on?</b>",
+    "ko": "걔 말에 동의한다고? 너 누구 편이야?"
+   }
+  ],
+  "note": "질문 끝의 on을 빼먹지 마세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Whose idea was this?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 누구 아이디어야?",
+  "meaning_en": "Asking who suggested it, often complaining.",
+  "examples": [
+   {
+    "en": "We're lost. <b>Whose idea was this?</b>",
+    "ko": "길 잃었네. 이거 누구 생각이었어?"
+   }
+  ],
+  "note": "일이 꼬였을 때 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who told you that?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "누가 그래?",
+  "meaning_en": "Asking for the source of information.",
+  "examples": [
+   {
+    "en": "You're leaving? — <b>Who told you that?</b>",
+    "ko": "떠난다며? — 누가 그래?"
+   }
+  ],
+  "note": "비밀이 샜을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who are you to judge?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "네가 뭔데 판단해?",
+  "meaning_en": "Saying someone has no right to criticize.",
+  "examples": [
+   {
+    "en": "You smoke too. <b>Who are you to judge?</b>",
+    "ko": "너도 담배 피우잖아. 네가 뭔데 그래?"
+   }
+  ],
+  "note": "Who are you to + 동사는 '네가 뭔데 ~해?'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who am I kidding?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 누굴 속이겠어",
+  "meaning_en": "Admitting the truth to yourself.",
+  "examples": [
+   {
+    "en": "I'll run daily. <b>Who am I kidding?</b> I hate running.",
+    "ko": "매일 뛸 거야. 누굴 속이겠어, 난 달리기 싫어해."
+   }
+  ],
+  "note": "스스로 현실을 인정할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who does he think he is?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "쟤는 자기가 뭐라도 되는 줄 아나?",
+  "meaning_en": "Anger at someone's arrogance.",
+  "examples": [
+   {
+    "en": "He cut the line! <b>Who does he think he is?</b>",
+    "ko": "새치기했어! 쟤는 자기가 뭐라도 되는 줄 아나?"
+   }
+  ],
+  "note": "거만한 사람 얘기할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who would have thought?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "누가 상상이나 했겠어?",
+  "meaning_en": "Surprise at how things turned out.",
+  "examples": [
+   {
+    "en": "You two, married! <b>Who would have thought?</b>",
+    "ko": "너희 둘이 결혼이라니! 누가 상상이나 했겠어?"
+   }
+  ],
+  "note": "Who would've thunk it?은 익살스러운 변형이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Why the long face?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "왜 그렇게 시무룩해?",
+  "meaning_en": "Asking why someone looks sad.",
+  "examples": [
+   {
+    "en": "<b>Why the long face?</b> — My team lost.",
+    "ko": "왜 그렇게 시무룩해? — 우리 팀이 졌어."
+   }
+  ],
+  "note": "얼굴이 축 처진 모습을 길다고 표현해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Why the sudden change of heart?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "왜 갑자기 마음이 바뀌었어?",
+  "meaning_en": "Asking why someone changed their mind.",
+  "examples": [
+   {
+    "en": "You're coming now? <b>Why the sudden change of heart?</b>",
+    "ko": "이제는 온다고? 왜 갑자기 마음이 바뀌었어?"
+   }
+  ],
+  "note": "change of heart는 심경 변화예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Why didn't you say so?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "진작 말하지",
+  "meaning_en": "Wishing someone had told you earlier.",
+  "examples": [
+   {
+    "en": "It's your birthday? <b>Why didn't you say so?</b>",
+    "ko": "생일이야? 진작 말하지!"
+   }
+  ],
+  "note": "서운함보다 '알았으면 해 줬을 텐데'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Why do I bother?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 왜 이 고생을 하나",
+  "meaning_en": "Feeling your effort is wasted.",
+  "examples": [
+   {
+    "en": "Nobody ate my cake. <b>Why do I bother?</b>",
+    "ko": "아무도 내 케이크를 안 먹었어. 내가 왜 이 고생이지."
+   }
+  ],
+  "note": "Why bother?도 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Why does it matter?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그게 왜 중요해?",
+  "meaning_en": "Asking why something is important.",
+  "examples": [
+   {
+    "en": "Who paid? — <b>Why does it matter?</b>",
+    "ko": "누가 냈어? — 그게 왜 중요해?"
+   }
+  ],
+  "note": "matter는 동사로 '중요하다'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Why would I lie to you?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내가 왜 너한테 거짓말을 해?",
+  "meaning_en": "Defending your honesty.",
+  "examples": [
+   {
+    "en": "It's true! <b>Why would I lie to you?</b>",
+    "ko": "진짜라니까! 내가 왜 거짓말을 해?"
+   }
+  ],
+  "note": "would로 '그럴 이유가 없다'를 나타내요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How come you didn't tell me?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "왜 나한테 말 안 했어?",
+  "meaning_en": "Asking why you weren't told.",
+  "examples": [
+   {
+    "en": "You moved? <b>How come you didn't tell me?</b>",
+    "ko": "이사했어? 왜 말 안 했어?"
+   }
+  ],
+  "note": "How come 뒤는 평서문 어순이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How did you find out?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "어떻게 알았어?",
+  "meaning_en": "Asking how someone learned a secret.",
+  "examples": [
+   {
+    "en": "You know about the party? <b>How did you find out?</b>",
+    "ko": "파티 알고 있어? 어떻게 알았어?"
+   }
+  ],
+  "note": "find out은 알아내다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How did it come to this?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "어쩌다 이 지경이 됐지?",
+  "meaning_en": "Regret at a bad situation.",
+  "examples": [
+   {
+    "en": "We don't even speak now. <b>How did it come to this?</b>",
+    "ko": "이젠 말도 안 해. 어쩌다 이렇게 됐지?"
+   }
+  ],
+  "note": "비장한 장면에서 자주 들려요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How do I put this?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이걸 어떻게 말해야 하나",
+  "meaning_en": "Looking for a gentle way to say something.",
+  "examples": [
+   {
+    "en": "Your song is... <b>How do I put this?</b>",
+    "ko": "네 노래는... 어떻게 말해야 하나."
+   }
+  ],
+  "note": "곧 안 좋은 말이 나온다는 신호예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How do you do it?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "넌 대체 어떻게 해내는 거야?",
+  "meaning_en": "Admiring someone's ability.",
+  "examples": [
+   {
+    "en": "Three kids and a job? <b>How do you do it?</b>",
+    "ko": "애 셋에 일까지? 어떻게 해내는 거야?"
+   }
+  ],
+  "note": "do를 강하게 말하면 감탄이 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How do you put up with it?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그걸 어떻게 참아?",
+  "meaning_en": "Asking how someone tolerates something.",
+  "examples": [
+   {
+    "en": "He snores that loud? <b>How do you put up with it?</b>",
+    "ko": "코를 그렇게 크게 골아? 어떻게 참아?"
+   }
+  ],
+  "note": "put up with는 참다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How do you sleep at night?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "양심에 안 찔려?",
+  "meaning_en": "Accusing someone of having no conscience.",
+  "examples": [
+   {
+    "en": "You fired them all. <b>How do you sleep at night?</b>",
+    "ko": "다 해고했네요. 양심에 안 찔려요?"
+   }
+  ],
+  "note": "잠은 잘 오냐는 비난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How hard can it be?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어려워 봤자지",
+  "meaning_en": "Thinking something will be easy.",
+  "examples": [
+   {
+    "en": "I'll cut my own hair. <b>How hard can it be?</b>",
+    "ko": "내 머리 내가 자를래. 어려워 봤자지."
+   }
+  ],
+  "note": "보통 크게 망하기 직전에 하는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How bad is it?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "얼마나 심각해?",
+  "meaning_en": "Asking how serious a problem is.",
+  "examples": [
+   {
+    "en": "Give it to me straight. <b>How bad is it?</b>",
+    "ko": "솔직히 말해 줘. 얼마나 심각해?"
+   }
+  ],
+  "note": "부상, 시험, 사고에 두루 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How long has this been going on?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "언제부터 이랬던 거야?",
+  "meaning_en": "Asking when something started.",
+  "examples": [
+   {
+    "en": "You two are dating? <b>How long has this been going on?</b>",
+    "ko": "둘이 사귀어? 언제부터?"
+   }
+  ],
+  "note": "몰래 하던 일을 알았을 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How many times do I have to tell you?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "몇 번을 말해야 알아듣니?",
+  "meaning_en": "Scolding for repeated behavior.",
+  "examples": [
+   {
+    "en": "Shoes off! <b>How many times do I have to tell you?</b>",
+    "ko": "신발 벗어! 몇 번을 말해야 알아듣니?"
+   }
+  ],
+  "note": "부모님 단골 멘트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "How was I supposed to know?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "내가 어떻게 알았겠어?",
+  "meaning_en": "Defending yourself for not knowing.",
+  "examples": [
+   {
+    "en": "It was a surprise? <b>How was I supposed to know?</b>",
+    "ko": "깜짝 파티였어? 내가 어떻게 알았겠어?"
+   }
+  ],
+  "note": "억울할 때 써요."
+ }
+]

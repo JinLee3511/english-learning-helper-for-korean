@@ -1,0 +1,602 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "I'm not who you think I am",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "난 네가 생각하는 사람이 아니야",
+  "meaning_en": "Revealing a hidden identity.",
+  "examples": [
+   {
+    "en": "I'm sorry. <b>I'm not who you think I am</b>.",
+    "ko": "미안해. 난 네가 생각하는 사람이 아니야."
+   }
+  ],
+  "note": "스파이물의 정체 고백이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I work for the government",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "난 정부에서 일해",
+  "meaning_en": "A vague spy answer.",
+  "examples": [
+   {
+    "en": "What do you do? — <b>I work for the government</b>.",
+    "ko": "무슨 일 해요? — 정부에서 일해요."
+   }
+  ],
+  "note": "work for + 고용주예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I could tell you, but I'd have to kill you",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "말해 줄 순 있는데, 그럼 널 죽여야 해",
+  "meaning_en": "A joke about keeping secrets.",
+  "examples": [
+   {
+    "en": "What's in the bag? — <b>I could tell you, but I'd have to kill you</b>.",
+    "ko": "가방에 뭐 있어? — 말해 주면 널 죽여야 해."
+   }
+  ],
+  "note": "비밀을 농담으로 넘길 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You can't trust anyone",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "아무도 믿으면 안 돼",
+  "meaning_en": "Warning that all may betray you.",
+  "examples": [
+   {
+    "en": "Even your partner. <b>You can't trust anyone</b> here.",
+    "ko": "네 파트너조차도. 여기선 아무도 믿지 마."
+   }
+  ],
+  "note": "수식 없이 강한 경고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Meet me at midnight",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "자정에 만나",
+  "meaning_en": "Setting a secret meeting.",
+  "examples": [
+   {
+    "en": "<b>Meet me at midnight</b>. By the old bridge.",
+    "ko": "자정에 만나. 낡은 다리 옆에서."
+   }
+  ],
+  "note": "접선·밀회 장면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Did anyone see you?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "누가 널 봤어?",
+  "meaning_en": "Worried about witnesses.",
+  "examples": [
+   {
+    "en": "Get in, quick. <b>Did anyone see you?</b>",
+    "ko": "빨리 들어와. 누가 널 봤어?"
+   }
+  ],
+  "note": "범행 뒤나 밀회 때 물어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Get rid of the body",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "시체 처리해",
+  "meaning_en": "Ordering to hide a dead body.",
+  "examples": [
+   {
+    "en": "<b>Get rid of the body</b> before sunrise.",
+    "ko": "해 뜨기 전에 시체 처리해."
+   }
+  ],
+  "note": "범죄물 대사예요. get rid of는 없애다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Time's running out",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "시간이 얼마 없어",
+  "meaning_en": "There's little time left.",
+  "examples": [
+   {
+    "en": "Think! <b>Time's running out</b>!",
+    "ko": "생각해 봐! 시간이 얼마 없어!"
+   }
+  ],
+  "note": "run out은 다 떨어지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Cut the red wire",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "빨간 선을 잘라",
+  "meaning_en": "Telling someone how to stop a bomb.",
+  "examples": [
+   {
+    "en": "Ten seconds! <b>Cut the red wire</b>!",
+    "ko": "10초 남았어! 빨간 선을 잘라!"
+   }
+  ],
+  "note": "폭탄 해체 장면의 상징이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We need backup",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "지원이 필요해",
+  "meaning_en": "Asking for more police.",
+  "examples": [
+   {
+    "en": "<b>We need backup</b>! Three men, all armed!",
+    "ko": "지원 바란다! 셋이고 모두 무장했다!"
+   }
+  ],
+  "note": "IT에서 backup은 백업본이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "All units, respond",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "전 대원 응답하라",
+  "meaning_en": "A police radio call.",
+  "examples": [
+   {
+    "en": "<b>All units, respond</b>. Bank robbery on Fifth.",
+    "ko": "전 대원 응답하라. 5번가 은행 강도다."
+   }
+  ],
+  "note": "unit은 순찰차 한 조예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Suspect is on foot",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "용의자가 걸어서 도주 중",
+  "meaning_en": "The suspect is running, not driving.",
+  "examples": [
+   {
+    "en": "<b>Suspect is on foot</b>, heading north.",
+    "ko": "용의자가 도보로 북쪽으로 도주 중."
+   }
+  ],
+  "note": "무전에서는 관사를 생략해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Suspect in custody",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "용의자 검거 완료",
+  "meaning_en": "The suspect has been caught.",
+  "examples": [
+   {
+    "en": "Dispatch, <b>suspect in custody</b>.",
+    "ko": "본부, 용의자 검거 완료."
+   }
+  ],
+  "note": "in custody는 구금된이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Check for a pulse",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "맥박 확인해 봐",
+  "meaning_en": "Seeing if someone is alive.",
+  "examples": [
+   {
+    "en": "He's not moving. <b>Check for a pulse</b>.",
+    "ko": "안 움직여. 맥박 확인해 봐."
+   }
+  ],
+  "note": "pulse는 맥박이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "There's no pulse",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "맥박이 없어",
+  "meaning_en": "The heart isn't beating.",
+  "examples": [
+   {
+    "en": "<b>There's no pulse</b>. Start CPR!",
+    "ko": "맥박이 없어. 심폐소생술 시작해!"
+   }
+  ],
+  "note": "CPR은 심폐소생술이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Walk me through that night",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "그날 밤 일을 차근차근 말해 보세요",
+  "meaning_en": "A detective asking for details.",
+  "examples": [
+   {
+    "en": "<b>Walk me through that night</b>, step by step.",
+    "ko": "그날 밤 일을 하나씩 말해 보세요."
+   }
+  ],
+  "note": "walk through는 단계별로 설명하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Any witnesses?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "목격자는?",
+  "meaning_en": "Asking if someone saw it.",
+  "examples": [
+   {
+    "en": "<b>Any witnesses?</b> — Just the neighbor.",
+    "ko": "목격자는? — 이웃 한 명뿐입니다."
+   }
+  ],
+  "note": "Are there를 생략한 수사 말투예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Who found the body?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "시신은 누가 발견했죠?",
+  "meaning_en": "A detective's first question.",
+  "examples": [
+   {
+    "en": "<b>Who found the body?</b> — A man walking his dog.",
+    "ko": "시신은 누가 발견했죠? — 개 산책시키던 남자요."
+   }
+  ],
+  "note": "수사물 첫 장면의 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It wasn't an accident",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "사고가 아니었어",
+  "meaning_en": "Someone did it on purpose.",
+  "examples": [
+   {
+    "en": "The brakes were cut. <b>It wasn't an accident</b>.",
+    "ko": "브레이크가 잘려 있었어. 사고가 아니야."
+   }
+  ],
+  "note": "on purpose는 고의로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "He was poisoned",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "독살당했어요",
+  "meaning_en": "Someone gave him poison.",
+  "examples": [
+   {
+    "en": "Look at his lips. <b>He was poisoned</b>.",
+    "ko": "입술을 보세요. 독살당했어요."
+   }
+  ],
+  "note": "poison은 독, 독살하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Nothing was stolen",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "도난당한 건 없어요",
+  "meaning_en": "No items are missing.",
+  "examples": [
+   {
+    "en": "The door's broken, but <b>nothing was stolen</b>.",
+    "ko": "문은 부서졌는데 도난당한 건 없어요."
+   }
+  ],
+  "note": "강도가 아니라는 단서가 되죠."
+ },
+ {
+  "level": "intermediate",
+  "expression": "We found fingerprints",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "지문이 나왔습니다",
+  "meaning_en": "Police found finger marks.",
+  "examples": [
+   {
+    "en": "<b>We found fingerprints</b> on the glass.",
+    "ko": "유리잔에서 지문이 나왔습니다."
+   }
+  ],
+  "note": "지문을 채취하다는 dust for prints예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The DNA doesn't match",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "DNA가 일치하지 않아요",
+  "meaning_en": "The test shows a different person.",
+  "examples": [
+   {
+    "en": "Let him go. <b>The DNA doesn't match</b>.",
+    "ko": "풀어 줘. DNA가 일치하지 않아."
+   }
+  ],
+  "note": "match는 일치하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "It's a match",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "일치합니다; 매칭됐어",
+  "meaning_en": "Two samples are the same; or a dating app match.",
+  "examples": [
+   {
+    "en": "The blood? <b>It's a match</b>.",
+    "ko": "혈액이요? 일치합니다."
+   }
+  ],
+  "note": "데이팅 앱에서도 뜨는 문구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Your Honor, I object",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "재판장님, 이의 있습니다",
+  "meaning_en": "A lawyer protesting in court.",
+  "examples": [
+   {
+    "en": "<b>Your Honor, I object</b>! He's leading the witness.",
+    "ko": "재판장님, 이의 있습니다! 유도 신문입니다."
+   }
+  ],
+  "note": "Your Honor는 판사 호칭이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Speak now or forever hold your peace",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "지금 말하지 않으면 영원히 침묵하세요",
+  "meaning_en": "A wedding line inviting objections.",
+  "examples": [
+   {
+    "en": "If anyone objects, <b>speak now or forever hold your peace</b>.",
+    "ko": "이의가 있으면 지금 말하고, 아니면 영원히 침묵하세요."
+   }
+  ],
+  "note": "결혼식 장면의 관용구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You look beautiful tonight",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "오늘 밤 정말 아름다워요",
+  "meaning_en": "A romantic compliment.",
+  "examples": [
+   {
+    "en": "Wow. <b>You look beautiful tonight</b>.",
+    "ko": "와. 오늘 밤 정말 아름다워요."
+   }
+  ],
+  "note": "남자에겐 handsome을 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "May I have this dance?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "저와 춤추시겠어요?",
+  "meaning_en": "A formal invitation to dance.",
+  "examples": [
+   {
+    "en": "My lady, <b>may I have this dance?</b>",
+    "ko": "아가씨, 저와 춤추시겠어요?"
+   }
+  ],
+  "note": "시대극 무도회 장면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Don't open your eyes yet",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "아직 눈 뜨지 마",
+  "meaning_en": "Before showing a surprise.",
+  "examples": [
+   {
+    "en": "Almost there. <b>Don't open your eyes yet</b>.",
+    "ko": "거의 다 왔어. 아직 눈 뜨지 마."
+   }
+  ],
+  "note": "깜짝 선물 장면에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I knew you'd come",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "네가 올 줄 알았어",
+  "meaning_en": "You were sure they'd arrive.",
+  "examples": [
+   {
+    "en": "<b>I knew you'd come</b>. You always do.",
+    "ko": "네가 올 줄 알았어. 늘 그랬잖아."
+   }
+  ],
+  "note": "you'd는 you would예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Look what the cat dragged in",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이게 누구야, 꼴이 왜 그래?",
+  "meaning_en": "A teasing greeting for a late or messy person.",
+  "examples": [
+   {
+    "en": "Well, <b>look what the cat dragged in</b>!",
+    "ko": "이야, 이게 누구야!"
+   }
+  ],
+  "note": "고양이가 물어 온 쥐처럼 꾀죄죄하다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Of all places",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "하고많은 곳 중에",
+  "meaning_en": "Surprised at the location.",
+  "examples": [
+   {
+    "en": "We met in a jail, <b>of all places</b>!",
+    "ko": "하고많은 곳 중에 감옥에서 만났지!"
+   }
+  ],
+  "note": "of all people, of all days로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "There's been an accident",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "사고가 났어요",
+  "meaning_en": "Giving bad news.",
+  "examples": [
+   {
+    "en": "Mrs. Hall? <b>There's been an accident</b>.",
+    "ko": "홀 부인이세요? 사고가 났습니다."
+   }
+  ],
+  "note": "나쁜 소식 전화의 첫마디예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You'd better sit down",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "앉는 게 좋겠어요",
+  "meaning_en": "Preparing someone for shocking news.",
+  "examples": [
+   {
+    "en": "It's about Tom. <b>You'd better sit down</b>.",
+    "ko": "톰 얘기예요. 앉으시는 게 좋겠어요."
+   }
+  ],
+  "note": "had better는 강한 충고예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Is he going to be okay?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "그 사람 괜찮을까요?",
+  "meaning_en": "Asking a doctor about someone.",
+  "examples": [
+   {
+    "en": "Doctor, <b>is he going to be okay?</b>",
+    "ko": "선생님, 그 사람 괜찮을까요?"
+   }
+  ],
+  "note": "병원 복도 장면의 질문이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The surgery went well",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "수술은 잘됐습니다",
+  "meaning_en": "The operation was a success.",
+  "examples": [
+   {
+    "en": "<b>The surgery went well</b>. He's resting now.",
+    "ko": "수술은 잘됐습니다. 지금 쉬고 있어요."
+   }
+  ],
+  "note": "go well은 잘되다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "She's in a coma",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "혼수상태예요",
+  "meaning_en": "She's unconscious for a long time.",
+  "examples": [
+   {
+    "en": "<b>She's in a coma</b>. We can only wait.",
+    "ko": "혼수상태예요. 기다리는 수밖에 없습니다."
+   }
+  ],
+  "note": "coma는 혼수상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Only time will tell",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "시간이 지나 봐야 압니다",
+  "meaning_en": "We must wait to know.",
+  "examples": [
+   {
+    "en": "Will she walk again? <b>Only time will tell</b>.",
+    "ko": "다시 걸을 수 있냐고요? 두고 봐야죠."
+   }
+  ],
+  "note": "뉴스 마무리 멘트로도 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "She lost a lot of blood",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "피를 많이 흘렸어요",
+  "meaning_en": "She's in danger from bleeding.",
+  "examples": [
+   {
+    "en": "Hurry! <b>She lost a lot of blood</b>!",
+    "ko": "서둘러요! 피를 많이 흘렸어요!"
+   }
+  ],
+  "note": "피가 나다는 bleed예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Give him some air",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "숨 쉴 공간을 주세요",
+  "meaning_en": "Asking a crowd to step back.",
+  "examples": [
+   {
+    "en": "Move back! <b>Give him some air</b>!",
+    "ko": "물러나세요! 숨 좀 쉬게 해 줘요!"
+   }
+  ],
+  "note": "쓰러진 사람 주변에서 해요."
+ }
+]

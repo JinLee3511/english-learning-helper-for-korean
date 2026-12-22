@@ -1,18 +1,18 @@
 {
   "chunkSize": 500,
-  "total": 27189,
+  "total": 27639,
   "levels": {
     "beginner": {
       "chunks": 17,
-      "count": 8334
+      "count": 8356
     },
     "intermediate": {
       "chunks": 25,
-      "count": 12204
+      "count": 12416
     },
     "advanced": {
       "chunks": 14,
-      "count": 6651
+      "count": 6867
     }
   }
 }

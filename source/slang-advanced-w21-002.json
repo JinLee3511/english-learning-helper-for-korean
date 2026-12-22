@@ -1,0 +1,107 @@
+[
+ {
+  "level": "advanced",
+  "expression": "sock puppet",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "다중이 계정",
+  "meaning_en": "A fake account used by the same person.",
+  "examples": [
+   {
+    "en": "All five reviews were <b>sock puppets</b>.",
+    "ko": "리뷰 다섯 개가 다 다중이였어."
+   }
+  ],
+  "note": "양말 인형처럼 조종한다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "subtweet",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "이름 없이 저격하는 글",
+  "meaning_en": "A post criticizing someone without naming them.",
+  "examples": [
+   {
+    "en": "Was that <b>subtweet</b> about me?",
+    "ko": "그 저격 글 내 얘기야?"
+   }
+  ],
+  "note": "동사로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ragequit",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "열받아서 확 나가다",
+  "meaning_en": "To quit in anger.",
+  "examples": [
+   {
+    "en": "He lost twice and <b>ragequit</b>.",
+    "ko": "걔 두 번 지더니 열받아서 나갔어."
+   }
+  ],
+  "note": "직장을 때려치울 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nerf",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "너프하다, 약하게 만들다",
+  "meaning_en": "To make something weaker.",
+  "examples": [
+   {
+    "en": "They <b>nerfed</b> my favorite character.",
+    "ko": "내 최애 캐릭터를 너프했어."
+   }
+  ],
+  "note": "강화는 buff예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "respawn",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "부활하다",
+  "meaning_en": "To come back to life in a game.",
+  "examples": [
+   {
+    "en": "I'll <b>respawn</b> in ten seconds.",
+    "ko": "나 10초 뒤에 부활해."
+   }
+  ],
+  "note": "주말 뒤 살아날 때 농담으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ELI5",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "다섯 살도 알게 설명해 줘",
+  "meaning_en": "Explain like I'm five.",
+  "examples": [
+   {
+    "en": "Inflation, <b>eLI5</b>?",
+    "ko": "인플레이션, 아주 쉽게 설명 좀?"
+   }
+  ],
+  "note": "레딧 게시판 이름에서 나왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "NSFW",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "후방주의",
+  "meaning_en": "Not safe for work.",
+  "examples": [
+   {
+    "en": "Careful, that link is <b>nSFW</b>.",
+    "ko": "조심해, 그 링크 후방주의야."
+   }
+  ],
+  "note": "성인물·잔인한 내용에 붙여요."
+ }
+]

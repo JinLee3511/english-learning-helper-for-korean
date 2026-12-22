@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "act on a tip",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "제보를 받고 움직이다",
+  "meaning_en": "To take action after getting information.",
+  "examples": [
+   {
+    "en": "<b>Acting on a tip</b>, police searched the warehouse.",
+    "ko": "경찰은 제보를 받고 창고를 수색했다."
+   }
+  ],
+  "note": "수사 기사에 단골로 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ask after someone",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~의 안부를 묻다",
+  "meaning_en": "To ask how someone is.",
+  "examples": [
+   {
+    "en": "My mother <b>asked after</b> you.",
+    "ko": "어머니가 네 안부를 물으셨어."
+   }
+  ],
+  "note": "ask about보다 다정하고 예스러워요."
+ },
+ {
+  "level": "advanced",
+  "expression": "beat someone down on price",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "값을 깎게 만들다",
+  "meaning_en": "To bargain until the price drops.",
+  "examples": [
+   {
+    "en": "I <b>beat him down on price</b> by ten dollars.",
+    "ko": "흥정해서 10달러를 깎았다."
+   }
+  ],
+  "note": "haggle과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blare out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "쩌렁쩌렁 울리다",
+  "meaning_en": "To make a loud, harsh sound.",
+  "examples": [
+   {
+    "en": "Music <b>blared out</b> from the car.",
+    "ko": "차에서 음악이 쩌렁쩌렁 울렸다."
+   }
+  ],
+  "note": "듣기 싫을 만큼 큰 소리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bleep out",
+  "type": "구동사",
+  "context": "영화·드라마",
+  "meaning_ko": "삐 소리로 처리하다",
+  "meaning_en": "To cover a swear word with a sound.",
+  "examples": [
+   {
+    "en": "The station <b>bleeped out</b> the curse.",
+    "ko": "방송국이 욕설을 삐 처리했다."
+   }
+  ],
+  "note": "삐 소리는 bleep이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "blot out",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "완전히 가리다, 지워 버리다",
+  "meaning_en": "To cover or erase completely.",
+  "examples": [
+   {
+    "en": "He tried to <b>blot out</b> the memory.",
+    "ko": "그는 그 기억을 지워 버리려 했다."
+   }
+  ],
+  "note": "기억이나 햇빛을 가릴 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bottle out",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "겁먹고 그만두다",
+  "meaning_en": "To lose courage at the last moment.",
+  "examples": [
+   {
+    "en": "I was going to jump but <b>bottled out</b>.",
+    "ko": "뛰려다가 겁나서 관뒀다."
+   }
+  ],
+  "note": "영국 슬랭이고 미국은 chicken out이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "branch off",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "갈라져 나오다",
+  "meaning_en": "To separate from a main path.",
+  "examples": [
+   {
+    "en": "A small trail <b>branches off</b> to the left.",
+    "ko": "왼쪽으로 작은 길이 갈라진다."
+   }
+  ],
+  "note": "branch out은 사업을 확장하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brazen it out",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "뻔뻔하게 버티다",
+  "meaning_en": "To act without shame when caught.",
+  "examples": [
+   {
+    "en": "Caught lying, he <b>brazened it out</b>.",
+    "ko": "거짓말이 들통났는데도 뻔뻔하게 버텼다."
+   }
+  ],
+  "note": "brazen은 뻔뻔한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "brim over",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "넘쳐흐르다",
+  "meaning_en": "To be so full it spills.",
+  "examples": [
+   {
+    "en": "Her eyes <b>brimmed over</b> with tears.",
+    "ko": "그녀의 눈에 눈물이 넘쳐흘렀다."
+   }
+  ],
+  "note": "brim은 컵의 가장자리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bring off a win",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "어렵게 승리를 따내다",
+  "meaning_en": "To succeed in something difficult.",
+  "examples": [
+   {
+    "en": "Somehow they <b>brought off a win</b>.",
+    "ko": "그들은 어떻게든 승리를 따냈다."
+   }
+  ],
+  "note": "bring off는 pull off와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bring up the rear",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "맨 뒤에서 따라가다",
+  "meaning_en": "To be last in a line.",
+  "examples": [
+   {
+    "en": "Dad <b>brought up the rear</b> on the hike.",
+    "ko": "등산에서 아빠가 맨 뒤를 맡으셨다."
+   }
+  ],
+  "note": "행렬의 꼴찌를 맡는다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "burst in on",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "불쑥 들이닥치다",
+  "meaning_en": "To enter suddenly and interrupt.",
+  "examples": [
+   {
+    "en": "He <b>burst in on</b> our meeting.",
+    "ko": "그가 우리 회의에 불쑥 들이닥쳤다."
+   }
+  ],
+  "note": "walk in on보다 훨씬 갑작스러워요."
+ },
+ {
+  "level": "advanced",
+  "expression": "buy out a partner",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "동업자 지분을 사들이다",
+  "meaning_en": "To buy someone's share of a business.",
+  "examples": [
+   {
+    "en": "She <b>bought out her partner</b> last year.",
+    "ko": "그녀는 작년에 동업자의 지분을 인수했다."
+   }
+  ],
+  "note": "buyout은 명사로 인수예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "buy up land",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "땅을 사재기하다",
+  "meaning_en": "To buy as much land as possible.",
+  "examples": [
+   {
+    "en": "Investors are <b>buying up land</b> near the station.",
+    "ko": "투자자들이 역 근처 땅을 사재기하고 있다."
+   }
+  ],
+  "note": "up이 '모조리'를 나타내요."
+ },
+ {
+  "level": "advanced",
+  "expression": "buzz with",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "~로 떠들썩하다",
+  "meaning_en": "To be full of excitement or activity.",
+  "examples": [
+   {
+    "en": "The town was <b>buzzing with</b> rumors.",
+    "ko": "마을이 소문으로 떠들썩했다."
+   }
+  ],
+  "note": "벌이 윙윙대는 소리에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "call forth",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "불러일으키다",
+  "meaning_en": "To cause something to appear.",
+  "examples": [
+   {
+    "en": "The song <b>called forth</b> old memories.",
+    "ko": "그 노래는 옛 기억을 불러일으켰다."
+   }
+  ],
+  "note": "문어체예요. 보통은 bring back이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "carry off the prize",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "상을 거머쥐다",
+  "meaning_en": "To win a prize.",
+  "examples": [
+   {
+    "en": "A newcomer <b>carried off the prize</b>.",
+    "ko": "신인이 상을 거머쥐었다."
+   }
+  ],
+  "note": "carry off는 해내다, 따내다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cash in your chips",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "손 털고 물러나다; 세상을 뜨다",
+  "meaning_en": "To stop and take what you have, or to die.",
+  "examples": [
+   {
+    "en": "At sixty, he <b>cashed in his chips</b> and retired.",
+    "ko": "예순에 그는 손을 털고 은퇴했다."
+   }
+  ],
+  "note": "카지노 칩을 돈으로 바꾸는 데서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cast about for",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "이리저리 찾다",
+  "meaning_en": "To try to think of or find something.",
+  "examples": [
+   {
+    "en": "She <b>cast about for</b> a way to say no.",
+    "ko": "그녀는 거절할 방법을 이리저리 궁리했다."
+   }
+  ],
+  "note": "cast around for도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chalk up to experience",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "경험으로 치다",
+  "meaning_en": "To accept a failure as a lesson.",
+  "examples": [
+   {
+    "en": "I lost money, but I <b>chalked it up to experience</b>.",
+    "ko": "돈은 잃었지만 경험으로 쳤다."
+   }
+  ],
+  "note": "chalk는 분필로 적는다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chance upon",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "우연히 발견하다",
+  "meaning_en": "To find by luck.",
+  "examples": [
+   {
+    "en": "I <b>chanced upon</b> a letter in the attic.",
+    "ko": "다락에서 우연히 편지를 발견했다."
+   }
+  ],
+  "note": "stumble upon의 문어체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chase down a lead",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "단서를 추적하다",
+  "meaning_en": "To follow up on a clue.",
+  "examples": [
+   {
+    "en": "Reporters are <b>chasing down a lead</b>.",
+    "ko": "기자들이 단서를 추적하고 있다."
+   }
+  ],
+  "note": "lead는 '리드'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chew over an idea",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "아이디어를 곱씹다",
+  "meaning_en": "To think carefully about something.",
+  "examples": [
+   {
+    "en": "Let me <b>chew over an idea</b> for a day.",
+    "ko": "하루만 그 생각을 곱씹어 볼게."
+   }
+  ],
+  "note": "음식을 씹듯 생각하는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chow down",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "게걸스럽게 먹다",
+  "meaning_en": "To eat eagerly.",
+  "examples": [
+   {
+    "en": "We <b>chowed down</b> on ribs.",
+    "ko": "우리는 갈비를 정신없이 먹었다."
+   }
+  ],
+  "note": "chow는 군대 속어로 음식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "chug along",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "꾸준히 굴러가다",
+  "meaning_en": "To continue slowly but steadily.",
+  "examples": [
+   {
+    "en": "The business is <b>chugging along</b>.",
+    "ko": "사업은 그럭저럭 굴러가고 있다."
+   }
+  ],
+  "note": "증기 기관차 소리에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "claw back",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "어렵게 되찾다",
+  "meaning_en": "To get something back with difficulty.",
+  "examples": [
+   {
+    "en": "They <b>clawed back</b> two goals.",
+    "ko": "그들은 어렵게 두 골을 따라잡았다."
+   }
+  ],
+  "note": "돈·점수를 되찾을 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "climb down from",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "(입장을) 굽히다",
+  "meaning_en": "To admit you were wrong and back off.",
+  "examples": [
+   {
+    "en": "He won't <b>climb down from</b> his position.",
+    "ko": "그는 입장을 굽히려 하지 않는다."
+   }
+  ],
+  "note": "영국 정치 기사에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "close out the season",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "시즌을 마무리하다",
+  "meaning_en": "To finish a season.",
+  "examples": [
+   {
+    "en": "They <b>closed out the season</b> with a win.",
+    "ko": "그들은 승리로 시즌을 마무리했다."
+   }
+  ],
+  "note": "스포츠 기사 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "club together",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "돈을 모으다",
+  "meaning_en": "To share the cost as a group.",
+  "examples": [
+   {
+    "en": "We <b>clubbed together</b> to buy her a gift.",
+    "ko": "우리는 돈을 모아 그녀의 선물을 샀다."
+   }
+  ],
+  "note": "영국 표현이고 미국은 chip in이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coast through",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "설렁설렁 해내다",
+  "meaning_en": "To succeed with little effort.",
+  "examples": [
+   {
+    "en": "He <b>coasted through</b> college.",
+    "ko": "그는 대학을 설렁설렁 다녔다."
+   }
+  ],
+  "note": "페달 없이 내리막을 가는 자전거를 떠올리세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coax out of",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "달래서 끄집어내다",
+  "meaning_en": "To gently persuade someone to give or leave.",
+  "examples": [
+   {
+    "en": "We <b>coaxed</b> the cat <b>out of</b> the tree.",
+    "ko": "고양이를 달래서 나무에서 내려오게 했다."
+   }
+  ],
+  "note": "coax는 살살 구슬리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come by honestly",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "정당하게 얻다; 집안 내력이다",
+  "meaning_en": "To get fairly, or to inherit a trait.",
+  "examples": [
+   {
+    "en": "His temper? He <b>came by it honestly</b>.",
+    "ko": "걔 성질? 집안 내력이지."
+   }
+  ],
+  "note": "부모를 닮았다는 재치 있는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come in for criticism",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "비판을 받다",
+  "meaning_en": "To be criticized.",
+  "examples": [
+   {
+    "en": "The plan <b>came in for</b> heavy <b>criticism</b>.",
+    "ko": "그 계획은 거센 비판을 받았다."
+   }
+  ],
+  "note": "신문 문체예요. praise도 쓸 수 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come out ahead",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "결국 이득을 보다",
+  "meaning_en": "To end with an advantage.",
+  "examples": [
+   {
+    "en": "Even after fees, we <b>came out ahead</b>.",
+    "ko": "수수료를 빼고도 이득을 봤다."
+   }
+  ],
+  "note": "돈·협상 이야기에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come out swinging",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "처음부터 강하게 나오다",
+  "meaning_en": "To start with strong attacks.",
+  "examples": [
+   {
+    "en": "The senator <b>came out swinging</b> in the debate.",
+    "ko": "상원의원은 토론에서 처음부터 강하게 나왔다."
+   }
+  ],
+  "note": "권투에서 온 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come under fire",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "맹비난을 받다",
+  "meaning_en": "To be strongly criticized.",
+  "examples": [
+   {
+    "en": "The airline <b>came under fire</b> for delays.",
+    "ko": "그 항공사는 지연으로 맹비난을 받았다."
+   }
+  ],
+  "note": "원래는 총격을 받다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come unglued",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "멘탈이 무너지다",
+  "meaning_en": "To lose emotional control.",
+  "examples": [
+   {
+    "en": "She <b>came unglued</b> when the caterer canceled.",
+    "ko": "출장 뷔페가 취소되자 그녀는 멘탈이 무너졌다."
+   }
+  ],
+  "note": "풀이 떨어진다는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come up against a wall",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "벽에 부딪히다",
+  "meaning_en": "To meet a serious obstacle.",
+  "examples": [
+   {
+    "en": "Our research <b>came up against a wall</b>.",
+    "ko": "우리 연구가 벽에 부딪혔다."
+   }
+  ],
+  "note": "hit a wall도 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "come up for air",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "한숨 돌리다",
+  "meaning_en": "To take a break from something intense.",
+  "examples": [
+   {
+    "en": "I've been coding all day; I need to <b>come up for air</b>.",
+    "ko": "종일 코딩했어. 한숨 돌려야겠다."
+   }
+  ],
+  "note": "물 위로 숨 쉬러 올라오는 모습이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "coop up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "가둬 두다",
+  "meaning_en": "To keep in a small space.",
+  "examples": [
+   {
+    "en": "We've been <b>cooped up</b> inside all week.",
+    "ko": "일주일 내내 집 안에 갇혀 있었다."
+   }
+  ],
+  "note": "coop은 닭장이에요. 주로 수동으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cough up the money",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "마지못해 돈을 내다",
+  "meaning_en": "To pay unwillingly.",
+  "examples": [
+   {
+    "en": "He finally <b>coughed up the money</b>.",
+    "ko": "그는 마침내 마지못해 돈을 냈다."
+   }
+  ],
+  "note": "기침하듯 억지로 뱉는 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "count against",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "불리하게 작용하다",
+  "meaning_en": "To be a disadvantage.",
+  "examples": [
+   {
+    "en": "His age may <b>count against</b> him.",
+    "ko": "그의 나이가 불리하게 작용할 수도 있다."
+   }
+  ],
+  "note": "반대는 count in one's favor예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "count for nothing",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "아무 소용 없다",
+  "meaning_en": "To have no value.",
+  "examples": [
+   {
+    "en": "All my work <b>counted for nothing</b>.",
+    "ko": "내 노력이 다 허사가 됐다."
+   }
+  ],
+  "note": "count for something은 가치가 있다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crawl with",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "~로 득실거리다",
+  "meaning_en": "To be full of people or insects.",
+  "examples": [
+   {
+    "en": "The airport was <b>crawling with</b> reporters.",
+    "ko": "공항이 기자들로 득실거렸다."
+   }
+  ],
+  "note": "벌레에서 나온 불쾌한 느낌이 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "creep in",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "슬며시 스며들다",
+  "meaning_en": "To slowly start to appear.",
+  "examples": [
+   {
+    "en": "Doubt began to <b>creep in</b>.",
+    "ko": "의심이 슬며시 스며들기 시작했다."
+   }
+  ],
+  "note": "의심·실수 등 달갑지 않은 것에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cruise through",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "여유롭게 통과하다",
+  "meaning_en": "To pass easily.",
+  "examples": [
+   {
+    "en": "They <b>cruised through</b> to the final.",
+    "ko": "그들은 여유롭게 결승에 올랐다."
+   }
+  ],
+  "note": "스포츠 기사에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crumble away",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "서서히 무너지다",
+  "meaning_en": "To fall apart slowly.",
+  "examples": [
+   {
+    "en": "The old wall is <b>crumbling away</b>.",
+    "ko": "오래된 벽이 서서히 무너지고 있다."
+   }
+  ],
+  "note": "신뢰나 권력에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cry out for",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "절실히 필요로 하다",
+  "meaning_en": "To need something badly.",
+  "examples": [
+   {
+    "en": "This kitchen is <b>crying out for</b> new paint.",
+    "ko": "이 부엌은 페인트칠이 절실하다."
+   }
+  ],
+  "note": "사물 주어로 재미있게 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cut through the noise",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "잡음을 뚫고 핵심을 전하다",
+  "meaning_en": "To get attention among many messages.",
+  "examples": [
+   {
+    "en": "A good headline <b>cuts through the noise</b>.",
+    "ko": "좋은 제목은 잡음을 뚫고 눈에 띈다."
+   }
+  ],
+  "note": "마케팅 용어로 많이 써요."
+ }
+]

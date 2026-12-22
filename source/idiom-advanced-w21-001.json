@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "A bee in your bonnet",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "머릿속을 떠나지 않는 생각",
+  "meaning_en": "An idea you can't stop thinking about.",
+  "examples": [
+   {
+    "en": "He's got <b>a bee in his bonnet</b> about recycling.",
+    "ko": "그는 재활용 생각에 꽂혀 있다."
+   }
+  ],
+  "note": "모자 속 벌처럼 윙윙거리는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A bitter blow",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "뼈아픈 타격",
+  "meaning_en": "A very disappointing event.",
+  "examples": [
+   {
+    "en": "Losing the grant was <b>a bitter blow</b>.",
+    "ko": "지원금을 놓친 건 뼈아픈 타격이었다."
+   }
+  ],
+  "note": "뉴스 문체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A cut above the rest",
+  "type": "관용구",
+  "context": "음식",
+  "meaning_ko": "한 수 위",
+  "meaning_en": "Better than others.",
+  "examples": [
+   {
+    "en": "This bakery is <b>a cut above the rest</b>.",
+    "ko": "이 빵집은 한 수 위야."
+   }
+  ],
+  "note": "cut은 여기서 등급이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A double life",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "이중생활",
+  "meaning_en": "Two secret, separate lives.",
+  "examples": [
+   {
+    "en": "The banker led <b>a double life</b>.",
+    "ko": "그 은행원은 이중생활을 했다."
+   }
+  ],
+  "note": "lead a double life로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A fair shake",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "공정한 기회",
+  "meaning_en": "A fair chance.",
+  "examples": [
+   {
+    "en": "All I want is <b>a fair shake</b>.",
+    "ko": "내가 원하는 건 공정한 기회뿐이야."
+   }
+  ],
+  "note": "미국 구어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A foregone conclusion",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "불 보듯 뻔한 결과",
+  "meaning_en": "A result everyone already knows.",
+  "examples": [
+   {
+    "en": "His win was <b>a foregone conclusion</b>.",
+    "ko": "그의 승리는 불 보듯 뻔했다."
+   }
+  ],
+  "note": "foregone은 이미 정해진이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A free ride",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "무임승차",
+  "meaning_en": "Getting benefits without effort.",
+  "examples": [
+   {
+    "en": "Nobody gets <b>a free ride</b> on this team.",
+    "ko": "이 팀에 무임승차는 없다."
+   }
+  ],
+  "note": "전액 장학금은 a full ride예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A free-for-all",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "난장판",
+  "meaning_en": "A situation with no rules.",
+  "examples": [
+   {
+    "en": "The sale turned into <b>a free-for-all</b>.",
+    "ko": "세일은 난장판이 됐다."
+   }
+  ],
+  "note": "누구나 끼어드는 싸움에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A glutton for punishment",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "사서 고생하는 사람",
+  "meaning_en": "Someone who seems to enjoy hard things.",
+  "examples": [
+   {
+    "en": "Another marathon? You're <b>a glutton for punishment</b>.",
+    "ko": "또 마라톤? 사서 고생하는구나."
+   }
+  ],
+  "note": "glutton은 대식가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A good egg",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "좋은 사람",
+  "meaning_en": "A kind, reliable person.",
+  "examples": [
+   {
+    "en": "Your boss is <b>a good egg</b>.",
+    "ko": "네 상사 참 좋은 사람이야."
+   }
+  ],
+  "note": "옛스럽지만 정겨운 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A hard act to follow",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "뒤를 잇기 부담스러운 사람",
+  "meaning_en": "Someone so good it's hard to come after.",
+  "examples": [
+   {
+    "en": "The old principal is <b>a hard act to follow</b>.",
+    "ko": "전임 교장 선생님이 너무 훌륭해서 부담되네."
+   }
+  ],
+  "note": "무대에서 앞 순서가 너무 잘한 상황이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A hard pill to swallow",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "받아들이기 힘든 사실",
+  "meaning_en": "An unpleasant fact.",
+  "examples": [
+   {
+    "en": "The truth was <b>a hard pill to swallow</b>.",
+    "ko": "진실은 받아들이기 힘들었다."
+   }
+  ],
+  "note": "bitter pill도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A heart of stone",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "냉혈한",
+  "meaning_en": "No feelings for others.",
+  "examples": [
+   {
+    "en": "You'd need <b>a heart of stone</b> not to cry.",
+    "ko": "안 울면 냉혈한이지."
+   }
+  ],
+  "note": "반대는 a heart of gold예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A hollow victory",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "상처뿐인 승리",
+  "meaning_en": "A win that feels meaningless.",
+  "examples": [
+   {
+    "en": "With no one left, it was <b>a hollow victory</b>.",
+    "ko": "아무도 남지 않아 상처뿐인 승리였다."
+   }
+  ],
+  "note": "hollow는 속이 빈이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A kick in the teeth",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "배신감 드는 처사",
+  "meaning_en": "A humiliating disappointment.",
+  "examples": [
+   {
+    "en": "No bonus after all that? What <b>a kick in the teeth</b>.",
+    "ko": "그렇게 했는데 보너스가 없다니, 너무하네."
+   }
+  ],
+  "note": "구어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A knight in shining armor",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "백마 탄 기사",
+  "meaning_en": "Someone who rescues you.",
+  "examples": [
+   {
+    "en": "I don't need <b>a knight in shining armor</b>.",
+    "ko": "난 백마 탄 기사가 필요 없어."
+   }
+  ],
+  "note": "요즘은 반어적으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A live wire",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "에너지 넘치는 사람",
+  "meaning_en": "A very lively person.",
+  "examples": [
+   {
+    "en": "Her grandson is <b>a live wire</b>.",
+    "ko": "그녀의 손자는 에너지가 넘친다."
+   }
+  ],
+  "note": "live는 '라이브'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A one-trick pony",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "재주가 하나뿐인 사람",
+  "meaning_en": "Someone good at only one thing.",
+  "examples": [
+   {
+    "en": "Critics called him <b>a one-trick pony</b>.",
+    "ko": "평론가들은 그를 한 가지밖에 못 하는 사람이라 했다."
+   }
+  ],
+  "note": "서커스 조랑말에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A power trip",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "갑질, 권력 놀음",
+  "meaning_en": "Enjoying power too much.",
+  "examples": [
+   {
+    "en": "The new manager is on <b>a power trip</b>.",
+    "ko": "새 매니저가 갑질을 하고 있어."
+   }
+  ],
+  "note": "be on a power trip으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A rags-to-riches story",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "자수성가 이야기",
+  "meaning_en": "A story of a poor person becoming rich.",
+  "examples": [
+   {
+    "en": "His life is <b>a rags-to-riches story</b>.",
+    "ko": "그의 삶은 자수성가 이야기다."
+   }
+  ],
+  "note": "rags는 누더기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A run for your money",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "만만치 않은 경쟁",
+  "meaning_en": "Strong competition.",
+  "examples": [
+   {
+    "en": "The rookie gave him <b>a run for your money</b>.",
+    "ko": "신인이 그를 바짝 긴장시켰다."
+   }
+  ],
+  "note": "give ~ a run for one's money로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A sharp tongue",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "독설",
+  "meaning_en": "A habit of speaking cruelly.",
+  "examples": [
+   {
+    "en": "She's smart but has <b>a sharp tongue</b>.",
+    "ko": "그녀는 똑똑하지만 독설가다."
+   }
+  ],
+  "note": "비판적으로 말하는 습관이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A silver tongue",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "유창한 말솜씨",
+  "meaning_en": "Skill at persuading people.",
+  "examples": [
+   {
+    "en": "With <b>a silver tongue</b>, he sold anything.",
+    "ko": "그는 유창한 말솜씨로 뭐든 팔았다."
+   }
+  ],
+  "note": "형용사는 silver-tongued예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A sinking ship",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "침몰하는 배, 망해 가는 조직",
+  "meaning_en": "A failing organization.",
+  "examples": [
+   {
+    "en": "Everyone's leaving. It's <b>a sinking ship</b>.",
+    "ko": "다들 떠나네. 망해 가는 배야."
+   }
+  ],
+  "note": "쥐가 배를 떠난다는 속담과 이어져요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A smooth operator",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "수완 좋은 사람",
+  "meaning_en": "Someone charming who gets what they want.",
+  "examples": [
+   {
+    "en": "Watch out, he's <b>a smooth operator</b>.",
+    "ko": "조심해, 저 사람 수완이 보통 아니야."
+   }
+  ],
+  "note": "바람둥이 느낌도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A stiff upper lip",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "감정을 드러내지 않는 꿋꿋함",
+  "meaning_en": "Staying calm and hiding emotion.",
+  "examples": [
+   {
+    "en": "He kept <b>a stiff upper lip</b> at the funeral.",
+    "ko": "그는 장례식에서 꿋꿋함을 지켰다."
+   }
+  ],
+  "note": "영국인의 상징처럼 쓰여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A tight spot",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "곤란한 처지",
+  "meaning_en": "A difficult situation.",
+  "examples": [
+   {
+    "en": "Can you lend me fifty? I'm in <b>a tight spot</b>.",
+    "ko": "50달러만 빌려줄래? 좀 곤란해서."
+   }
+  ],
+  "note": "in a tight spot으로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A ticking time bomb",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "시한폭탄",
+  "meaning_en": "Something sure to cause trouble later.",
+  "examples": [
+   {
+    "en": "That old bridge is <b>a ticking time bomb</b>.",
+    "ko": "저 낡은 다리는 시한폭탄이다."
+   }
+  ],
+  "note": "건강·사회 문제에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A turn of phrase",
+  "type": "관용구",
+  "context": "학교",
+  "meaning_ko": "말재주, 표현 방식",
+  "meaning_en": "A clever way of saying something.",
+  "examples": [
+   {
+    "en": "She has a lovely <b>a turn of phrase</b>.",
+    "ko": "그녀는 표현이 참 멋지다."
+   }
+  ],
+  "note": "have a way with words와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A bolt from the blue",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "마른하늘에 날벼락",
+  "meaning_en": "A sudden surprise.",
+  "examples": [
+   {
+    "en": "His resignation was <b>a bolt from the blue</b>.",
+    "ko": "그의 사임은 마른하늘에 날벼락이었다."
+   }
+  ],
+  "note": "blue는 파란 하늘이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A force to be reckoned with",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "무시 못 할 강자",
+  "meaning_en": "A powerful person or group.",
+  "examples": [
+   {
+    "en": "At sixteen, she's already <b>a force to be reckoned with</b>.",
+    "ko": "열여섯에 그녀는 벌써 무시 못 할 강자다."
+   }
+  ],
+  "note": "reckon with는 고려하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A leg up",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "유리한 고지, 도움",
+  "meaning_en": "An advantage.",
+  "examples": [
+   {
+    "en": "Speaking Korean gives you <b>a leg up</b>.",
+    "ko": "한국어를 하면 유리해."
+   }
+  ],
+  "note": "말에 오르도록 다리를 받쳐 주던 데서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "All dressed up with nowhere to go",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "빼입었는데 갈 곳이 없는",
+  "meaning_en": "Ready for an event that isn't happening.",
+  "examples": [
+   {
+    "en": "The date canceled, so I'm <b>all dressed up with nowhere to go</b>.",
+    "ko": "데이트가 취소돼서 빼입고 갈 데가 없어."
+   }
+  ],
+  "note": "준비는 됐는데 기회가 없을 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Any port in a storm",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "급할 땐 찬밥 더운밥 가릴 수 없다",
+  "meaning_en": "In trouble, accept any help.",
+  "examples": [
+   {
+    "en": "It's a dirty motel, but <b>any port in a storm</b>.",
+    "ko": "더러운 모텔이지만 급할 땐 가릴 수 없지."
+   }
+  ],
+  "note": "폭풍 속 배가 항구를 가리지 않는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Familiarity breeds contempt",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "친할수록 무례해지기 쉽다",
+  "meaning_en": "Knowing someone well can reduce respect.",
+  "examples": [
+   {
+    "en": "Take a break from each other. <b>Familiarity breeds contempt</b>.",
+    "ko": "서로 좀 떨어져 있어. 너무 붙어 있으면 탈 나."
+   }
+  ],
+  "note": "contempt는 경멸이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Half a loaf is better than none",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "없는 것보단 낫다",
+  "meaning_en": "Something is better than nothing.",
+  "examples": [
+   {
+    "en": "We got half the money. <b>Half a loaf is better than none</b>.",
+    "ko": "돈을 절반 받았어. 없는 것보단 낫지."
+   }
+  ],
+  "note": "loaf는 빵 한 덩이예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "One good turn deserves another",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "은혜는 갚아야 한다",
+  "meaning_en": "Kindness should be returned.",
+  "examples": [
+   {
+    "en": "You helped me move. <b>One good turn deserves another</b>.",
+    "ko": "이사 도와줬잖아. 은혜는 갚아야지."
+   }
+  ],
+  "note": "good turn은 친절한 행동이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "People who live in glass houses shouldn't throw stones",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "똥 묻은 개가 겨 묻은 개 나무란다",
+  "meaning_en": "Don't criticize others for faults you have.",
+  "examples": [
+   {
+    "en": "You're late too. <b>People who live in glass houses shouldn't throw stones</b>.",
+    "ko": "너도 늦었잖아. 남 말할 처지가 아니지."
+   }
+  ],
+  "note": "유리 집에 사는 사람의 비유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Revenge is a dish best served cold",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "복수는 식혀서 내는 요리다",
+  "meaning_en": "Revenge is better after waiting.",
+  "examples": [
+   {
+    "en": "He waited ten years. <b>Revenge is a dish best served cold</b>.",
+    "ko": "그는 10년을 기다렸다. 복수는 차갑게 하는 법이지."
+   }
+  ],
+  "note": "복수극에서 즐겨 인용돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The ends justify the means",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "목적이 수단을 정당화한다",
+  "meaning_en": "A good goal excuses bad methods.",
+  "examples": [
+   {
+    "en": "He lied to win. Do <b>the ends justify the means</b>?",
+    "ko": "그는 이기려고 거짓말했다. 목적이 수단을 정당화할까?"
+   }
+  ],
+  "note": "윤리 토론에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The truth will out",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "진실은 드러나기 마련이다",
+  "meaning_en": "Truth always becomes known.",
+  "examples": [
+   {
+    "en": "Hide it if you like, but <b>the truth will out</b>.",
+    "ko": "숨기려면 숨겨. 진실은 드러나니까."
+   }
+  ],
+  "note": "out이 동사 역할을 하는 옛 문장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dangle a carrot",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "미끼를 던지다",
+  "meaning_en": "To offer a reward to motivate.",
+  "examples": [
+   {
+    "en": "They <b>dangled a carrot</b> of early retirement.",
+    "ko": "그들은 조기 은퇴라는 당근을 내밀었다."
+   }
+  ],
+  "note": "채찍은 stick이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Flog a dead horse",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "헛수고하다",
+  "meaning_en": "To waste effort on something finished.",
+  "examples": [
+   {
+    "en": "Let it go. You're <b>flogging a dead horse</b>.",
+    "ko": "그만둬. 헛수고야."
+   }
+  ],
+  "note": "미국은 beat a dead horse예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get off scot-free",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "처벌 없이 빠져나가다",
+  "meaning_en": "To escape punishment.",
+  "examples": [
+   {
+    "en": "The driver <b>got off scot-free</b>.",
+    "ko": "그 운전자는 아무 처벌도 안 받았다."
+   }
+  ],
+  "note": "scot은 옛 세금이에요. 스코틀랜드와는 무관해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get on your high horse",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "잘난 척 훈계하다",
+  "meaning_en": "To act morally superior.",
+  "examples": [
+   {
+    "en": "Don't <b>get on your high horse</b> about recycling.",
+    "ko": "재활용 가지고 잘난 척 훈계하지 마."
+   }
+  ],
+  "note": "그만하라고 할 땐 get off예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go for the jugular",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "급소를 노리다",
+  "meaning_en": "To attack the weakest point.",
+  "examples": [
+   {
+    "en": "In the debate she <b>went for the jugular</b>.",
+    "ko": "토론에서 그녀는 급소를 찔렀다."
+   }
+  ],
+  "note": "jugular는 목의 정맥이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go over like a lead balloon",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "썰렁하게 외면받다",
+  "meaning_en": "To be received very badly.",
+  "examples": [
+   {
+    "en": "My joke <b>went over like a lead balloon</b>.",
+    "ko": "내 농담은 완전히 썰렁했다."
+   }
+  ],
+  "note": "이때 lead는 '레드', 납이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go to town on",
+  "type": "관용구",
+  "context": "음식",
+  "meaning_ko": "~에 열을 올리다",
+  "meaning_en": "To do with a lot of energy.",
+  "examples": [
+   {
+    "en": "He <b>went to town on</b> those ribs.",
+    "ko": "그는 갈비를 정신없이 해치웠다."
+   }
+  ],
+  "note": "먹는 모습에 특히 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Grease someone's palm",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "뇌물을 주다",
+  "meaning_en": "To bribe someone.",
+  "examples": [
+   {
+    "en": "They <b>greased the official's palm</b>.",
+    "ko": "그들은 공무원에게 뇌물을 줬다."
+   }
+  ],
+  "note": "손바닥에 기름칠하는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Have ants in your pants",
+  "type": "관용구",
+  "context": "학교",
+  "meaning_ko": "안절부절못하다",
+  "meaning_en": "To be unable to sit still.",
+  "examples": [
+   {
+    "en": "Sit down! Do you <b>have ants in your pants</b>?",
+    "ko": "앉아! 왜 그렇게 안절부절못해?"
+   }
+  ],
+  "note": "아이들에게 자주 써요."
+ }
+]

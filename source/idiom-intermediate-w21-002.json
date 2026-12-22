@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Patience is a virtue",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "인내는 미덕이다",
+  "meaning_en": "Being patient is a good quality.",
+  "examples": [
+   {
+    "en": "Is it ready yet? — <b>Patience is a virtue</b>.",
+    "ko": "아직 안 됐어? — 인내는 미덕이야."
+   }
+  ],
+  "note": "재촉하는 사람에게 장난스럽게 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Prevention is better than cure",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "예방이 치료보다 낫다",
+  "meaning_en": "Stopping a problem is better than fixing it.",
+  "examples": [
+   {
+    "en": "Wear a mask. <b>Prevention is better than cure</b>.",
+    "ko": "마스크 써. 예방이 치료보다 나아."
+   }
+  ],
+  "note": "미국은 An ounce of prevention is worth a pound of cure예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Rules are made to be broken",
+  "type": "관용구",
+  "context": "학교",
+  "meaning_ko": "규칙은 깨라고 있는 것",
+  "meaning_en": "Joking excuse for breaking a rule.",
+  "examples": [
+   {
+    "en": "No snacks here? <b>Rules are made to be broken</b>.",
+    "ko": "여기서 간식 금지? 규칙은 깨라고 있지."
+   }
+  ],
+  "note": "반항적인 농담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Seeing is believing",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "백문이 불여일견",
+  "meaning_en": "You believe it when you see it.",
+  "examples": [
+   {
+    "en": "He cooked? <b>Seeing is believing</b>.",
+    "ko": "걔가 요리를 했다고? 봐야 믿지."
+   }
+  ],
+  "note": "직역하면 '보는 것이 믿는 것'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Slow and steady wins the race",
+  "type": "관용구",
+  "context": "학교",
+  "meaning_ko": "꾸준한 사람이 이긴다",
+  "meaning_en": "Steady effort brings success.",
+  "examples": [
+   {
+    "en": "Ten words a day. <b>Slow and steady wins the race</b>.",
+    "ko": "하루에 열 단어. 꾸준한 사람이 이겨."
+   }
+  ],
+  "note": "토끼와 거북이의 교훈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The best things in life are free",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "인생에서 가장 좋은 것은 공짜다",
+  "meaning_en": "Love, friends and nature cost nothing.",
+  "examples": [
+   {
+    "en": "Look at that sunset. <b>The best things in life are free</b>.",
+    "ko": "저 노을 좀 봐. 가장 좋은 건 공짜라니까."
+   }
+  ],
+  "note": "소박한 행복을 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The grass is always greener",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "남의 떡이 커 보인다",
+  "meaning_en": "Other people's lives seem better.",
+  "examples": [
+   {
+    "en": "You want my job? <b>The grass is always greener</b>.",
+    "ko": "내 직업이 부러워? 남의 떡이 커 보이는 거야."
+   }
+  ],
+  "note": "on the other side가 생략됐어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The pen is mightier than the sword",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "펜은 칼보다 강하다",
+  "meaning_en": "Words are stronger than force.",
+  "examples": [
+   {
+    "en": "One article changed the law. <b>The pen is mightier than the sword</b>.",
+    "ko": "기사 하나가 법을 바꿨어. 펜은 칼보다 강해."
+   }
+  ],
+  "note": "mighty는 강력한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The show must go on",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "무슨 일이 있어도 계속해야 한다",
+  "meaning_en": "You must continue despite problems.",
+  "examples": [
+   {
+    "en": "The singer is sick, but <b>the show must go on</b>.",
+    "ko": "가수가 아프지만 공연은 계속돼야 해."
+   }
+  ],
+  "note": "공연계에서 시작된 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The squeaky wheel gets the grease",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "우는 아이 젖 준다",
+  "meaning_en": "People who complain get attention.",
+  "examples": [
+   {
+    "en": "Call them again. <b>The squeaky wheel gets the grease</b>.",
+    "ko": "다시 전화해. 우는 아이 젖 주는 법이야."
+   }
+  ],
+  "note": "squeaky는 삐걱거리는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "There's no time like the present",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "지금이 가장 좋은 때다",
+  "meaning_en": "Now is the best time to act.",
+  "examples": [
+   {
+    "en": "When should we start? — <b>There's no time like the present</b>.",
+    "ko": "언제 시작할까? — 지금이 딱이지."
+   }
+  ],
+  "note": "미루지 말자는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "There's no such thing as a free lunch",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "세상에 공짜는 없다",
+  "meaning_en": "Everything has a hidden cost.",
+  "examples": [
+   {
+    "en": "Free gift? <b>There's no such thing as a free lunch</b>.",
+    "ko": "무료 선물? 세상에 공짜는 없어."
+   }
+  ],
+  "note": "경제학에서도 인용돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Time heals all wounds",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "시간이 약이다",
+  "meaning_en": "Pain gets less with time.",
+  "examples": [
+   {
+    "en": "It still hurts. — <b>Time heals all wounds</b>.",
+    "ko": "아직도 아파. — 시간이 약이야."
+   }
+  ],
+  "note": "heal은 낫게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Truth is stranger than fiction",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "현실이 소설보다 더하다",
+  "meaning_en": "Real events can be odder than stories.",
+  "examples": [
+   {
+    "en": "They were twins? <b>Truth is stranger than fiction</b>.",
+    "ko": "쌍둥이였다고? 현실이 더 소설 같네."
+   }
+  ],
+  "note": "믿기 힘든 실화에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Two can play at that game",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "너만 할 줄 아냐",
+  "meaning_en": "You can do the same bad thing back.",
+  "examples": [
+   {
+    "en": "He's ignoring me? <b>Two can play at that game</b>.",
+    "ko": "날 무시해? 나도 할 줄 안다 이거야."
+   }
+  ],
+  "note": "맞불을 놓겠다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Two heads are better than one",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "머리를 맞대면 낫다",
+  "meaning_en": "Two people solve problems better.",
+  "examples": [
+   {
+    "en": "Let's work together. <b>Two heads are better than one</b>.",
+    "ko": "같이 하자. 둘이 머리를 맞대면 낫지."
+   }
+  ],
+  "note": "협업을 제안할 때 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Two wrongs don't make a right",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "맞받아친다고 옳은 건 아니다",
+  "meaning_en": "Revenge isn't a solution.",
+  "examples": [
+   {
+    "en": "Don't hit him back. <b>Two wrongs don't make a right</b>.",
+    "ko": "되받아 때리지 마. 똑같이 하면 안 돼."
+   }
+  ],
+  "note": "아이들 훈육에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Variety is the spice of life",
+  "type": "관용구",
+  "context": "음식",
+  "meaning_ko": "다양함이 인생의 묘미",
+  "meaning_en": "New things make life interesting.",
+  "examples": [
+   {
+    "en": "Try the blue one. <b>Variety is the spice of life</b>!",
+    "ko": "파란 것도 먹어 봐. 다양함이 인생의 묘미지!"
+   }
+  ],
+  "note": "spice는 양념이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "When life gives you lemons, make lemonade",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "시련을 기회로 만들어라",
+  "meaning_en": "Turn bad luck into something good.",
+  "examples": [
+   {
+    "en": "I lost my job and started a blog. <b>When life gives you lemons, make lemonade</b>!",
+    "ko": "실직하고 블로그를 시작했어. 시련을 기회로!"
+   }
+  ],
+  "note": "레몬은 '시고 나쁜 것'의 상징이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "When the cat's away, the mice will play",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "호랑이 없는 골에 토끼가 왕",
+  "meaning_en": "People misbehave when the boss is gone.",
+  "examples": [
+   {
+    "en": "The boss is out. <b>When the cat's away, the mice will play</b>!",
+    "ko": "상사가 없네. 이때다 싶게 놀자!"
+   }
+  ],
+  "note": "부모님이 집을 비울 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You are what you eat",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "먹는 것이 곧 나다",
+  "meaning_en": "Food affects who you are.",
+  "examples": [
+   {
+    "en": "Less junk food. <b>You are what you eat</b>.",
+    "ko": "정크푸드 줄여. 먹는 게 곧 너야."
+   }
+  ],
+  "note": "건강 기사에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You can't make an omelet without breaking eggs",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "희생 없이 얻는 것은 없다",
+  "meaning_en": "Big goals have costs.",
+  "examples": [
+   {
+    "en": "Some fans will be angry. <b>You can't make an omelet without breaking eggs</b>.",
+    "ko": "팬들이 화내겠지만 희생 없이 되는 일은 없어."
+   }
+  ],
+  "note": "결정을 정당화할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You can't teach an old dog new tricks",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "늙은 개에게 새 재주를 못 가르친다",
+  "meaning_en": "Old people don't change easily.",
+  "examples": [
+   {
+    "en": "Dad won't use apps. <b>You can't teach an old dog new tricks</b>.",
+    "ko": "아빠는 앱을 안 쓰셔. 옛 습관은 못 바꾸지."
+   }
+  ],
+  "note": "나이 얘기라 상대를 봐 가며 쓰세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You get what you pay for",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "싼 게 비지떡",
+  "meaning_en": "Cheap things are low quality.",
+  "examples": [
+   {
+    "en": "It broke in a week. <b>You get what you pay for</b>.",
+    "ko": "일주일 만에 고장 났어. 싼 게 비지떡이지."
+   }
+  ],
+  "note": "쇼핑 실패담에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You reap what you sow",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "뿌린 대로 거둔다",
+  "meaning_en": "Your actions bring their results.",
+  "examples": [
+   {
+    "en": "He lied, and nobody trusts him. <b>You reap what you sow</b>.",
+    "ko": "거짓말하더니 아무도 안 믿어. 뿌린 대로 거두는 거지."
+   }
+  ],
+  "note": "reap은 거두다, sow는 뿌리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "You scratch my back, I'll scratch yours",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "오는 정이 있어야 가는 정이 있다",
+  "meaning_en": "Help me and I'll help you.",
+  "examples": [
+   {
+    "en": "I'll cook, you drive. <b>You scratch my back, I'll scratch yours</b>.",
+    "ko": "난 요리, 넌 운전. 서로 돕고 사는 거지."
+   }
+  ],
+  "note": "거래 느낌이 살짝 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A watched pot never boils",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "기다리면 더 안 온다",
+  "meaning_en": "Things seem slower when you wait anxiously.",
+  "examples": [
+   {
+    "en": "Stop checking your phone. <b>A watched pot never boils</b>.",
+    "ko": "폰 좀 그만 봐. 기다리면 더 안 와."
+   }
+  ],
+  "note": "끓기를 지켜보면 더 오래 걸리는 느낌이죠."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Everything but the kitchen sink",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "별의별 것까지 다",
+  "meaning_en": "Almost everything possible.",
+  "examples": [
+   {
+    "en": "She packed <b>everything but the kitchen sink</b>.",
+    "ko": "그녀는 별의별 걸 다 챙겼다."
+   }
+  ],
+  "note": "싱크대 빼고 다 가져갔다는 과장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A broken record",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "했던 말만 반복하는 사람",
+  "meaning_en": "Someone who repeats the same thing.",
+  "examples": [
+   {
+    "en": "I sound like <b>a broken record</b>, but wear a coat.",
+    "ko": "같은 말만 하는 것 같지만 코트 입어."
+   }
+  ],
+  "note": "튀는 레코드판에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A bumpy ride",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "순탄치 않은 과정",
+  "meaning_en": "A situation with many problems.",
+  "examples": [
+   {
+    "en": "The first year was <b>a bumpy ride</b>.",
+    "ko": "첫해는 순탄치 않았다."
+   }
+  ],
+  "note": "bumpy는 울퉁불퉁한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A bundle of joy",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "갓난아기",
+  "meaning_en": "A new baby.",
+  "examples": [
+   {
+    "en": "Congratulations on your little <b>a bundle of joy</b>!",
+    "ko": "귀여운 아기 탄생 축하해요!"
+   }
+  ],
+  "note": "출산 축하 카드 문구예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A chain reaction",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "연쇄 반응",
+  "meaning_en": "Events that each cause the next.",
+  "examples": [
+   {
+    "en": "One late train caused <b>a chain reaction</b>.",
+    "ko": "기차 한 대가 늦자 연쇄 반응이 일어났다."
+   }
+  ],
+  "note": "chain은 사슬이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A close shave",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아슬아슬한 순간",
+  "meaning_en": "A narrow escape from danger.",
+  "examples": [
+   {
+    "en": "That truck nearly hit us. What <b>a close shave</b>!",
+    "ko": "트럭에 치일 뻔했어. 정말 아슬아슬했다!"
+   }
+  ],
+  "note": "a close call과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A fighting chance",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "싸워 볼 만한 가능성",
+  "meaning_en": "A real but small chance.",
+  "examples": [
+   {
+    "en": "With rest, he has <b>a fighting chance</b>.",
+    "ko": "쉬면 회복 가능성은 있어요."
+   }
+  ],
+  "note": "노력하면 될 수도 있다는 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A fine line between",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "종이 한 장 차이",
+  "meaning_en": "Two things are almost the same.",
+  "examples": [
+   {
+    "en": "There's <b>a fine line between</b> brave and stupid.",
+    "ko": "용감한 것과 멍청한 건 종이 한 장 차이야."
+   }
+  ],
+  "note": "between A and B로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A fresh pair of eyes",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "새로운 시각",
+  "meaning_en": "Someone new who can notice things.",
+  "examples": [
+   {
+    "en": "I need <b>a fresh pair of eyes</b> on this essay.",
+    "ko": "이 글을 새로 봐 줄 사람이 필요해."
+   }
+  ],
+  "note": "검토를 부탁할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A lame excuse",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "궁색한 변명",
+  "meaning_en": "A weak, unbelievable reason.",
+  "examples": [
+   {
+    "en": "Traffic? That's <b>a lame excuse</b>.",
+    "ko": "차가 막혔다고? 궁색한 변명이네."
+   }
+  ],
+  "note": "lame은 '시시한'이라는 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A lightbulb moment",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "번뜩이는 깨달음의 순간",
+  "meaning_en": "A sudden understanding.",
+  "examples": [
+   {
+    "en": "I had <b>a lightbulb moment</b> in the shower.",
+    "ko": "샤워하다가 번뜩 깨달았다."
+   }
+  ],
+  "note": "만화 속 머리 위 전구를 떠올리세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A losing battle",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "승산 없는 싸움",
+  "meaning_en": "Something you can't win.",
+  "examples": [
+   {
+    "en": "Keeping this house clean is <b>a losing battle</b>.",
+    "ko": "이 집을 깨끗이 유지하는 건 승산 없는 싸움이야."
+   }
+  ],
+  "note": "fight a losing battle로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A love-hate relationship",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "애증 관계",
+  "meaning_en": "Loving and hating the same thing.",
+  "examples": [
+   {
+    "en": "I have <b>a love-hate relationship</b> with running.",
+    "ko": "나는 달리기와 애증 관계야."
+   }
+  ],
+  "note": "사람·물건·음식에 다 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A mixed bag",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "좋고 나쁜 게 섞인 것",
+  "meaning_en": "A mix of good and bad.",
+  "examples": [
+   {
+    "en": "The reviews were <b>a mixed bag</b>.",
+    "ko": "평은 좋고 나쁜 게 섞여 있었다."
+   }
+  ],
+  "note": "영화·성적 평가에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A one-track mind",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "한 가지 생각만 하는 사람",
+  "meaning_en": "Always thinking about one thing.",
+  "examples": [
+   {
+    "en": "Food again? You have <b>a one-track mind</b>.",
+    "ko": "또 음식 얘기야? 머릿속에 그것뿐이구나."
+   }
+  ],
+  "note": "선로가 하나뿐인 기차 같은 거예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A race against time",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "시간과의 싸움",
+  "meaning_en": "Trying to finish before it's too late.",
+  "examples": [
+   {
+    "en": "The rescue was <b>a race against time</b>.",
+    "ko": "구조는 시간과의 싸움이었다."
+   }
+  ],
+  "note": "구조·마감 상황에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A safe bet",
+  "type": "관용구",
+  "context": "음식",
+  "meaning_ko": "확실한 선택",
+  "meaning_en": "A choice that will probably be right.",
+  "examples": [
+   {
+    "en": "Pizza is always <b>a safe bet</b>.",
+    "ko": "피자는 언제나 안전한 선택이지."
+   }
+  ],
+  "note": "bet은 내기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A second wind",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "되살아난 기운",
+  "meaning_en": "New energy after being tired.",
+  "examples": [
+   {
+    "en": "I got <b>a second wind</b> at mile eight.",
+    "ko": "8마일쯤에서 다시 힘이 났다."
+   }
+  ],
+  "note": "get a second wind로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A shoulder to cry on",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "기대어 울 수 있는 사람",
+  "meaning_en": "Someone who listens when you're sad.",
+  "examples": [
+   {
+    "en": "If you need <b>a shoulder to cry on</b>, call me.",
+    "ko": "기댈 사람이 필요하면 전화해."
+   }
+  ],
+  "note": "위로할 때 하는 다정한 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A step in the right direction",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "올바른 방향으로 가는 한 걸음",
+  "meaning_en": "A small improvement.",
+  "examples": [
+   {
+    "en": "It's not perfect, but it's <b>a step in the right direction</b>.",
+    "ko": "완벽하진 않지만 옳은 방향이야."
+   }
+  ],
+  "note": "작은 진전을 칭찬할 때 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A tough break",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "불운",
+  "meaning_en": "Bad luck.",
+  "examples": [
+   {
+    "en": "You got sick on vacation? That's <b>a tough break</b>.",
+    "ko": "휴가 때 아팠어? 운이 없었네."
+   }
+  ],
+  "note": "Tough break!라고만 위로하기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A trip down memory lane",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "추억 여행",
+  "meaning_en": "Remembering happy past times.",
+  "examples": [
+   {
+    "en": "These photos are <b>a trip down memory lane</b>.",
+    "ko": "이 사진들을 보니 추억이 새록새록하네."
+   }
+  ],
+  "note": "take a trip down memory lane으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "A two-way street",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "서로 노력해야 하는 것",
+  "meaning_en": "Something needing effort from both sides.",
+  "examples": [
+   {
+    "en": "Respect is <b>a two-way street</b>.",
+    "ko": "존중은 서로 하는 거야."
+   }
+  ],
+  "note": "양방향 도로라는 비유예요."
+ }
+]

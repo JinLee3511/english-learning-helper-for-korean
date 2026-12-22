@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "official language",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공용어",
+  "meaning_en": "A language used by a government.",
+  "examples": [
+   {
+    "en": "Canada has two <b>official languages</b>.",
+    "ko": "캐나다에는 공용어가 두 개 있다."
+   }
+  ],
+  "note": "official은 공식적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "native language",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "모국어",
+  "meaning_en": "The first language you learned.",
+  "examples": [
+   {
+    "en": "Korean is my <b>native language</b>.",
+    "ko": "한국어가 내 모국어다."
+   }
+  ],
+  "note": "mother tongue와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "polite language",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "공손한 말",
+  "meaning_en": "Respectful words and phrases.",
+  "examples": [
+   {
+    "en": "Use <b>polite language</b> with customers.",
+    "ko": "고객에게는 공손한 말을 써라."
+   }
+  ],
+  "note": "honorifics는 존댓말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "casual speech",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "반말, 편한 말투",
+  "meaning_en": "Informal way of talking.",
+  "examples": [
+   {
+    "en": "We use <b>casual speech</b> with close friends.",
+    "ko": "친한 친구끼리는 반말을 쓴다."
+   }
+  ],
+  "note": "informal speech도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "formal speech",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "격식체, 존댓말",
+  "meaning_en": "A polite, official way of talking.",
+  "examples": [
+   {
+    "en": "Use <b>formal speech</b> in a job interview.",
+    "ko": "면접에서는 격식체를 써라."
+   }
+  ],
+  "note": "formal은 격식을 갖춘이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "public speaking",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "대중 연설",
+  "meaning_en": "Speaking in front of a group.",
+  "examples": [
+   {
+    "en": "<b>Public speaking</b> makes me nervous.",
+    "ko": "사람들 앞에서 말하는 건 긴장된다."
+   }
+  ],
+  "note": "stage fright는 무대 공포증이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "speaking skills",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "말하기 능력",
+  "meaning_en": "The ability to speak well.",
+  "examples": [
+   {
+    "en": "I want to improve my English <b>speaking skills</b>.",
+    "ko": "영어 말하기 실력을 늘리고 싶다."
+   }
+  ],
+  "note": "speaking은 말하기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "listening skills",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "듣기 능력",
+  "meaning_en": "The ability to listen and understand.",
+  "examples": [
+   {
+    "en": "Good <b>listening skills</b> help in relationships.",
+    "ko": "잘 듣는 능력은 관계에 도움이 된다."
+   }
+  ],
+  "note": "active listening은 적극적 경청이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "social skills",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "사회성",
+  "meaning_en": "The ability to get along with people.",
+  "examples": [
+   {
+    "en": "Team sports build <b>social skills</b>.",
+    "ko": "단체 운동은 사회성을 길러 준다."
+   }
+  ],
+  "note": "socialize는 어울리다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "people skills",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "대인 관계 능력",
+  "meaning_en": "The ability to deal well with others.",
+  "examples": [
+   {
+    "en": "Managers need strong <b>people skills</b>.",
+    "ko": "관리자는 대인 관계 능력이 좋아야 한다."
+   }
+  ],
+  "note": "interpersonal skills와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "language skills",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "언어 능력",
+  "meaning_en": "The ability to use a language.",
+  "examples": [
+   {
+    "en": "Her <b>language skills</b> got her the job.",
+    "ko": "그녀는 언어 능력 덕에 그 일을 얻었다."
+   }
+  ],
+  "note": "fluency는 유창함이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "basic skills",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "기초 능력",
+  "meaning_en": "Fundamental abilities.",
+  "examples": [
+   {
+    "en": "The course teaches <b>basic skills</b> in coding.",
+    "ko": "그 과정은 코딩의 기초를 가르친다."
+   }
+  ],
+  "note": "basics만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "life skills",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "생활 기술",
+  "meaning_en": "Practical skills for daily life.",
+  "examples": [
+   {
+    "en": "Cooking is one of the most useful <b>life skills</b>.",
+    "ko": "요리는 가장 유용한 생활 기술 중 하나다."
+   }
+  ],
+  "note": "살림 능력을 말해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "driving skills",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "운전 실력",
+  "meaning_en": "The ability to drive well.",
+  "examples": [
+   {
+    "en": "He needs to work on his <b>driving skills</b>.",
+    "ko": "그는 운전 실력을 길러야 한다."
+   }
+  ],
+  "note": "driver는 운전자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "survival skills",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "생존 기술",
+  "meaning_en": "Skills needed to stay alive in danger.",
+  "examples": [
+   {
+    "en": "We learned <b>survival skills</b> at camp.",
+    "ko": "캠프에서 생존 기술을 배웠다."
+   }
+  ],
+  "note": "survive는 살아남다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "skill level",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "실력 수준",
+  "meaning_en": "How good someone is at something.",
+  "examples": [
+   {
+    "en": "Choose a class that fits your <b>skill level</b>.",
+    "ko": "실력에 맞는 반을 골라."
+   }
+  ],
+  "note": "level은 수준이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "entry level",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "초급 수준, 신입",
+  "meaning_en": "The lowest level in a job or course.",
+  "examples": [
+   {
+    "en": "It's an <b>entry level</b> position.",
+    "ko": "그건 신입직이다."
+   }
+  ],
+  "note": "entry-level job은 신입 일자리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sea level",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "해수면",
+  "meaning_en": "The height of the sea's surface.",
+  "examples": [
+   {
+    "en": "The town is 500 meters above <b>sea level</b>.",
+    "ko": "그 마을은 해발 500미터에 있다."
+   }
+  ],
+  "note": "above sea level은 해발이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "noise level",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "소음 수준",
+  "meaning_en": "How loud it is.",
+  "examples": [
+   {
+    "en": "The <b>noise level</b> in the café is too high.",
+    "ko": "카페 소음이 너무 크다."
+   }
+  ],
+  "note": "decibel은 소음 단위예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "energy level",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "에너지 수준",
+  "meaning_en": "How much energy you have.",
+  "examples": [
+   {
+    "en": "My <b>energy level</b> drops after lunch.",
+    "ko": "점심 후에는 기운이 떨어진다."
+   }
+  ],
+  "note": "energy levels로 복수도 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "water level",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "수위",
+  "meaning_en": "The height of water.",
+  "examples": [
+   {
+    "en": "The river's <b>water level</b> is rising.",
+    "ko": "강 수위가 올라가고 있다."
+   }
+  ],
+  "note": "홍수 뉴스에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fitness level",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "체력 수준",
+  "meaning_en": "How physically fit you are.",
+  "examples": [
+   {
+    "en": "Start slowly and build your <b>fitness level</b>.",
+    "ko": "천천히 시작해서 체력을 길러라."
+   }
+  ],
+  "note": "fitness는 체력이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "comfort level",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "편안한 정도",
+  "meaning_en": "How comfortable you feel.",
+  "examples": [
+   {
+    "en": "Go at your own <b>comfort level</b>.",
+    "ko": "편한 만큼만 해."
+   }
+  ],
+  "note": "comfort zone은 안전지대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "next level",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "한 단계 위",
+  "meaning_en": "A higher stage of quality.",
+  "examples": [
+   {
+    "en": "This app takes photo editing to the <b>next level</b>.",
+    "ko": "이 앱은 사진 편집을 한 단계 끌어올린다."
+   }
+  ],
+  "note": "take it to the next level로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ground level",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "지상층",
+  "meaning_en": "The level of the ground.",
+  "examples": [
+   {
+    "en": "The café is on the <b>ground level</b>.",
+    "ko": "카페는 지상층에 있다."
+   }
+  ],
+  "note": "ground floor와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "eye level",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "눈높이",
+  "meaning_en": "The height of your eyes.",
+  "examples": [
+   {
+    "en": "Place the screen at <b>eye level</b>.",
+    "ko": "화면을 눈높이에 맞춰라."
+   }
+  ],
+  "note": "자세 교정 얘기에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "level head",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "침착함",
+  "meaning_en": "The ability to stay calm and sensible.",
+  "examples": [
+   {
+    "en": "Keep a <b>level head</b> in a crisis.",
+    "ko": "위기 때는 침착함을 유지해."
+   }
+  ],
+  "note": "level-headed는 침착한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lasting effect",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "오래 가는 효과",
+  "meaning_en": "An effect that continues for a long time.",
+  "examples": [
+   {
+    "en": "The trip had a <b>lasting effect</b> on him.",
+    "ko": "그 여행은 그에게 오래도록 영향을 미쳤다."
+   }
+  ],
+  "note": "lasting은 지속적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "visual effects",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "시각 효과",
+  "meaning_en": "Images created for films with computers.",
+  "examples": [
+   {
+    "en": "The movie's <b>visual effects</b> were stunning.",
+    "ko": "그 영화의 시각 효과는 놀라웠다."
+   }
+  ],
+  "note": "줄여서 VFX라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "opposite effect",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "역효과",
+  "meaning_en": "A result that is the reverse of what was wanted.",
+  "examples": [
+   {
+    "en": "Yelling had the <b>opposite effect</b>.",
+    "ko": "소리를 질렀더니 역효과가 났다."
+   }
+  ],
+  "note": "backfire는 역효과를 낳다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "desired effect",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "원하던 효과",
+  "meaning_en": "The result you hoped for.",
+  "examples": [
+   {
+    "en": "The medicine had the <b>desired effect</b>.",
+    "ko": "약이 원하던 효과를 냈다."
+   }
+  ],
+  "note": "desired는 바라던이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "immediate effect",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "즉각적인 효과",
+  "meaning_en": "An effect that happens right away.",
+  "examples": [
+   {
+    "en": "The new rule takes <b>immediate effect</b>.",
+    "ko": "새 규정은 즉시 효력을 갖는다."
+   }
+  ],
+  "note": "with immediate effect는 즉시예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "short-term effect",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "단기적 효과",
+  "meaning_en": "An effect that lasts only a short time.",
+  "examples": [
+   {
+    "en": "Coffee has a <b>short-term effect</b> on energy.",
+    "ko": "커피는 단기적으로 기운을 북돋운다."
+   }
+  ],
+  "note": "long-term effect는 장기 효과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "difficulty level",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "난이도",
+  "meaning_en": "How hard something is.",
+  "examples": [
+   {
+    "en": "You can change the game's <b>difficulty level</b>.",
+    "ko": "게임 난이도를 바꿀 수 있다."
+   }
+  ],
+  "note": "easy/normal/hard 같은 단계예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good impression",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "좋은 인상",
+  "meaning_en": "A positive feeling others have about you.",
+  "examples": [
+   {
+    "en": "I want to make a <b>good impression</b> on her parents.",
+    "ko": "그녀의 부모님께 좋은 인상을 주고 싶다."
+   }
+  ],
+  "note": "make a good impression으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bad impression",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "나쁜 인상",
+  "meaning_en": "A negative feeling others have about you.",
+  "examples": [
+   {
+    "en": "Being late makes a <b>bad impression</b>.",
+    "ko": "지각하면 나쁜 인상을 준다."
+   }
+  ],
+  "note": "poor impression도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "false impression",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "잘못된 인상",
+  "meaning_en": "An incorrect idea about something.",
+  "examples": [
+   {
+    "en": "The photo gives a <b>false impression</b> of the hotel.",
+    "ko": "그 사진은 호텔을 실제와 다르게 보이게 한다."
+   }
+  ],
+  "note": "false는 거짓의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong impression",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "강한 인상",
+  "meaning_en": "A clear, lasting impression.",
+  "examples": [
+   {
+    "en": "His speech left a <b>strong impression</b> on me.",
+    "ko": "그의 연설은 나에게 강한 인상을 남겼다."
+   }
+  ],
+  "note": "leave an impression으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "overall impression",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "전반적인 인상",
+  "meaning_en": "The general feeling about something.",
+  "examples": [
+   {
+    "en": "My <b>overall impression</b> of the city was positive.",
+    "ko": "그 도시에 대한 전반적인 인상은 좋았다."
+   }
+  ],
+  "note": "overall은 전반적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "stress levels",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "스트레스 수치",
+  "meaning_en": "How much stress you feel.",
+  "examples": [
+   {
+    "en": "Exercise lowers <b>stress levels</b>.",
+    "ko": "운동은 스트레스 수치를 낮춘다."
+   }
+  ],
+  "note": "복수형으로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "polite reply",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "정중한 답장",
+  "meaning_en": "A courteous answer.",
+  "examples": [
+   {
+    "en": "She sent a <b>polite reply</b> declining the offer.",
+    "ko": "그녀는 제안을 거절하는 정중한 답장을 보냈다."
+   }
+  ],
+  "note": "reply는 답장이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "prompt reply",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "빠른 답장",
+  "meaning_en": "A quick answer.",
+  "examples": [
+   {
+    "en": "Thank you for your <b>prompt reply</b>.",
+    "ko": "빠른 답장 감사합니다."
+   }
+  ],
+  "note": "업무 이메일 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "selfie spot",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "셀카 명소",
+  "meaning_en": "A place good for taking selfies.",
+  "examples": [
+   {
+    "en": "This bridge is a popular <b>selfie spot</b>.",
+    "ko": "이 다리는 인기 있는 셀카 명소다."
+   }
+  ],
+  "note": "photo zone은 콩글리시에 가까워요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "camera angle",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "카메라 각도",
+  "meaning_en": "The direction from which a photo is taken.",
+  "examples": [
+   {
+    "en": "Try a different <b>camera angle</b>.",
+    "ko": "다른 각도로 찍어 봐."
+   }
+  ],
+  "note": "angle은 각도예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "video clip",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "짧은 영상",
+  "meaning_en": "A short piece of video.",
+  "examples": [
+   {
+    "en": "He shared a funny <b>video clip</b>.",
+    "ko": "그는 웃긴 짧은 영상을 공유했다."
+   }
+  ],
+  "note": "clip은 짧은 영상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live stream",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "생방송, 라이브 스트리밍",
+  "meaning_en": "A video broadcast online as it happens.",
+  "examples": [
+   {
+    "en": "Join our <b>live stream</b> tonight.",
+    "ko": "오늘 밤 라이브 방송에 함께해 주세요."
+   }
+  ],
+  "note": "livestream으로 붙여 쓰기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "online event",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "온라인 행사",
+  "meaning_en": "An event held on the internet.",
+  "examples": [
+   {
+    "en": "The concert became an <b>online event</b>.",
+    "ko": "그 콘서트는 온라인 행사로 바뀌었다."
+   }
+  ],
+  "note": "virtual event도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "virtual tour",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "가상 투어",
+  "meaning_en": "An online tour of a place.",
+  "examples": [
+   {
+    "en": "You can take a <b>virtual tour</b> of the museum.",
+    "ko": "박물관을 가상으로 둘러볼 수 있다."
+   }
+  ],
+  "note": "virtual은 가상의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "online course",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "온라인 강좌",
+  "meaning_en": "A class taken on the internet.",
+  "examples": [
+   {
+    "en": "I signed up for an <b>online course</b> in design.",
+    "ko": "디자인 온라인 강좌에 등록했다."
+   }
+  ],
+  "note": "MOOC는 대규모 공개 온라인 강좌예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "refresher course",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "보수 교육",
+  "meaning_en": "A short course to update your skills.",
+  "examples": [
+   {
+    "en": "Nurses take a <b>refresher course</b> every year.",
+    "ko": "간호사들은 매년 보수 교육을 받는다."
+   }
+  ],
+  "note": "refresh는 새롭게 하다예요."
+ }
+]

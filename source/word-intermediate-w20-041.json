@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "night market",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "야시장",
+  "meaning_en": "A market open in the evening.",
+  "examples": [
+   {
+    "en": "We tried street food at the <b>night market</b>.",
+    "ko": "야시장에서 길거리 음식을 먹어 봤다."
+   }
+  ],
+  "note": "대만 여행 얘기에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "outlet mall",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "아웃렛",
+  "meaning_en": "A mall selling brand goods at lower prices.",
+  "examples": [
+   {
+    "en": "I bought sneakers at the <b>outlet mall</b>.",
+    "ko": "아웃렛에서 운동화를 샀다."
+   }
+  ],
+  "note": "outlet만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hardware store",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "철물점",
+  "meaning_en": "A shop that sells tools and building supplies.",
+  "examples": [
+   {
+    "en": "Get some nails from the <b>hardware store</b>.",
+    "ko": "철물점에서 못 좀 사 와."
+   }
+  ],
+  "note": "hardware는 컴퓨터 하드웨어란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bakery cafe",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "베이커리 카페",
+  "meaning_en": "A café that sells fresh bread.",
+  "examples": [
+   {
+    "en": "We met at a <b>bakery cafe</b> by the river.",
+    "ko": "우리는 강가 베이커리 카페에서 만났다."
+   }
+  ],
+  "note": "한국에서 흔한 형태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "vegetarian dish",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "채식 요리",
+  "meaning_en": "A meal without meat.",
+  "examples": [
+   {
+    "en": "Is there a <b>vegetarian dish</b> on the menu?",
+    "ko": "메뉴에 채식 요리가 있나요?"
+   }
+  ],
+  "note": "vegetarian은 채식주의자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gluten-free bread",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "글루텐 프리 빵",
+  "meaning_en": "Bread made without wheat gluten.",
+  "examples": [
+   {
+    "en": "The bakery sells <b>gluten-free bread</b>.",
+    "ko": "그 빵집은 글루텐 프리 빵을 판다."
+   }
+  ],
+  "note": "-free는 '~이 없는'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "low-calorie snack",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "저칼로리 간식",
+  "meaning_en": "A snack with few calories.",
+  "examples": [
+   {
+    "en": "Popcorn can be a <b>low-calorie snack</b>.",
+    "ko": "팝콘은 저칼로리 간식이 될 수 있다."
+   }
+  ],
+  "note": "calorie는 열량이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strong smell",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강한 냄새",
+  "meaning_en": "A smell that is very noticeable.",
+  "examples": [
+   {
+    "en": "There's a <b>strong smell</b> of paint.",
+    "ko": "페인트 냄새가 강하게 난다."
+   }
+  ],
+  "note": "strong은 냄새에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "burning smell",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "타는 냄새",
+  "meaning_en": "The smell of something on fire.",
+  "examples": [
+   {
+    "en": "Do you notice a <b>burning smell</b>?",
+    "ko": "타는 냄새 안 나?"
+   }
+  ],
+  "note": "burnt smell도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fishy smell",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "비린내",
+  "meaning_en": "A smell like fish.",
+  "examples": [
+   {
+    "en": "The fridge has a <b>fishy smell</b>.",
+    "ko": "냉장고에서 비린내가 난다."
+   }
+  ],
+  "note": "fishy는 '수상한'이란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "musty smell",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "퀴퀴한 냄새",
+  "meaning_en": "A damp, old smell.",
+  "examples": [
+   {
+    "en": "The basement has a <b>musty smell</b>.",
+    "ko": "지하실에서 퀴퀴한 냄새가 난다."
+   }
+  ],
+  "note": "musty는 곰팡내 나는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fresh smell",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "상쾌한 냄새",
+  "meaning_en": "A clean, pleasant smell.",
+  "examples": [
+   {
+    "en": "I love the <b>fresh smell</b> after rain.",
+    "ko": "비 온 뒤 상쾌한 냄새가 좋다."
+   }
+  ],
+  "note": "fresh는 신선한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "strange noise",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이상한 소리",
+  "meaning_en": "A sound that seems wrong.",
+  "examples": [
+   {
+    "en": "My car is making a <b>strange noise</b>.",
+    "ko": "내 차에서 이상한 소리가 난다."
+   }
+  ],
+  "note": "weird noise도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "white noise",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "백색 소음",
+  "meaning_en": "A steady sound that blocks other noises.",
+  "examples": [
+   {
+    "en": "I sleep better with <b>white noise</b>.",
+    "ko": "백색 소음을 틀면 잠이 더 잘 온다."
+   }
+  ],
+  "note": "수면용 앱에 자주 나와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hoarse voice",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "쉰 목소리",
+  "meaning_en": "A rough voice, often from shouting or illness.",
+  "examples": [
+   {
+    "en": "After the concert, I had a <b>hoarse voice</b>.",
+    "ko": "콘서트 후 목이 쉬었다."
+   }
+  ],
+  "note": "hoarse는 쉰 목소리의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shaky voice",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "떨리는 목소리",
+  "meaning_en": "A voice that trembles from emotion.",
+  "examples": [
+   {
+    "en": "She spoke in a <b>shaky voice</b>.",
+    "ko": "그녀는 떨리는 목소리로 말했다."
+   }
+  ],
+  "note": "shaky는 흔들리는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dim light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "희미한 빛",
+  "meaning_en": "Weak light.",
+  "examples": [
+   {
+    "en": "Don't read in <b>dim light</b>.",
+    "ko": "어두운 데서 책 읽지 마."
+   }
+  ],
+  "note": "dim은 흐릿한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soft light",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "은은한 빛",
+  "meaning_en": "Gentle light that isn't harsh.",
+  "examples": [
+   {
+    "en": "<b>Soft light</b> makes photos look better.",
+    "ko": "은은한 조명이 사진을 더 예쁘게 만든다."
+   }
+  ],
+  "note": "soft는 부드러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "natural light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "자연광",
+  "meaning_en": "Light from the sun.",
+  "examples": [
+   {
+    "en": "The room gets a lot of <b>natural light</b>.",
+    "ko": "그 방은 자연광이 많이 든다."
+   }
+  ],
+  "note": "집 구할 때 자주 따지는 조건이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "warm light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "따뜻한 빛",
+  "meaning_en": "Yellowish, cozy light.",
+  "examples": [
+   {
+    "en": "<b>Warm light</b> makes the café feel cozy.",
+    "ko": "따뜻한 조명이 카페를 아늑하게 만든다."
+   }
+  ],
+  "note": "warm white는 전구색이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "harsh light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "강한 빛",
+  "meaning_en": "Strong, unpleasant light.",
+  "examples": [
+   {
+    "en": "The <b>harsh light</b> hurt my eyes.",
+    "ko": "강한 빛 때문에 눈이 아팠다."
+   }
+  ],
+  "note": "harsh는 가혹한, 거친이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blinding light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "눈부신 빛",
+  "meaning_en": "Light so bright you can't see.",
+  "examples": [
+   {
+    "en": "A <b>blinding light</b> came from the car.",
+    "ko": "차에서 눈부신 빛이 쏟아졌다."
+   }
+  ],
+  "note": "blind는 눈멀게 하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "pastel color",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "파스텔 색",
+  "meaning_en": "A soft, pale color.",
+  "examples": [
+   {
+    "en": "She painted her room in <b>pastel colors</b>.",
+    "ko": "그녀는 방을 파스텔 색으로 칠했다."
+   }
+  ],
+  "note": "pastel은 연한 색이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "neutral color",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "무채색 계열",
+  "meaning_en": "A plain color like beige or gray.",
+  "examples": [
+   {
+    "en": "I prefer <b>neutral colors</b> for clothes.",
+    "ko": "나는 옷은 무난한 색을 선호한다."
+   }
+  ],
+  "note": "neutral은 중립적인이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bold color",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "강렬한 색",
+  "meaning_en": "A strong, bright color.",
+  "examples": [
+   {
+    "en": "She likes wearing <b>bold colors</b>.",
+    "ko": "그녀는 강렬한 색 옷을 즐겨 입는다."
+   }
+  ],
+  "note": "bold는 대담한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "soft texture",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "부드러운 질감",
+  "meaning_en": "A smooth, gentle feel.",
+  "examples": [
+   {
+    "en": "This bread has a <b>soft texture</b>.",
+    "ko": "이 빵은 식감이 부드럽다."
+   }
+  ],
+  "note": "texture는 질감, 식감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rough texture",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "거친 질감",
+  "meaning_en": "An uneven, scratchy feel.",
+  "examples": [
+   {
+    "en": "The wall has a <b>rough texture</b>.",
+    "ko": "벽 표면이 거칠다."
+   }
+  ],
+  "note": "rough는 거친이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smooth surface",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "매끄러운 표면",
+  "meaning_en": "A flat, even surface.",
+  "examples": [
+   {
+    "en": "Clean the <b>smooth surface</b> with a soft cloth.",
+    "ko": "매끄러운 표면은 부드러운 천으로 닦아라."
+   }
+  ],
+  "note": "surface는 표면이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sharp edge",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "날카로운 모서리",
+  "meaning_en": "An edge that can cut.",
+  "examples": [
+   {
+    "en": "Be careful of the <b>sharp edge</b>.",
+    "ko": "날카로운 모서리 조심해."
+   }
+  ],
+  "note": "edge는 가장자리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "odd shape",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이상한 모양",
+  "meaning_en": "An unusual form.",
+  "examples": [
+   {
+    "en": "The cake came out in an <b>odd shape</b>.",
+    "ko": "케이크가 이상한 모양으로 나왔다."
+   }
+  ],
+  "note": "odd는 이상한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "perfect shape",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "완벽한 상태",
+  "meaning_en": "Excellent condition.",
+  "examples": [
+   {
+    "en": "The old car is still in <b>perfect shape</b>.",
+    "ko": "그 오래된 차는 아직도 상태가 완벽하다."
+   }
+  ],
+  "note": "in good shape는 상태가 좋은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "huge crowd",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "엄청난 인파",
+  "meaning_en": "A very large group of people.",
+  "examples": [
+   {
+    "en": "A <b>huge crowd</b> gathered for the parade.",
+    "ko": "퍼레이드에 엄청난 인파가 몰렸다."
+   }
+  ],
+  "note": "huge는 거대한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "thin crowd",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "적은 관중",
+  "meaning_en": "Only a few people.",
+  "examples": [
+   {
+    "en": "Only a <b>thin crowd</b> came to the game.",
+    "ko": "경기에 관중이 얼마 안 왔다."
+   }
+  ],
+  "note": "thin은 드문드문한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "live audience",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "현장 관객",
+  "meaning_en": "People watching a show in person.",
+  "examples": [
+   {
+    "en": "The show is filmed before a <b>live audience</b>.",
+    "ko": "그 쇼는 현장 관객 앞에서 녹화된다."
+   }
+  ],
+  "note": "live는 '라이브'로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "young audience",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "젊은 관객층",
+  "meaning_en": "Viewers who are young.",
+  "examples": [
+   {
+    "en": "The film targets a <b>young audience</b>.",
+    "ko": "그 영화는 젊은 관객층을 겨냥한다."
+   }
+  ],
+  "note": "audience는 관객이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "general public",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "일반 대중",
+  "meaning_en": "Ordinary people.",
+  "examples": [
+   {
+    "en": "The museum is open to the <b>general public</b>.",
+    "ko": "그 박물관은 일반인에게 공개된다."
+   }
+  ],
+  "note": "the public만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "local people",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "현지인",
+  "meaning_en": "People who live in an area.",
+  "examples": [
+   {
+    "en": "Ask <b>local people</b> for the best restaurants.",
+    "ko": "맛집은 현지인에게 물어봐."
+   }
+  ],
+  "note": "locals만으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "local residents",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지역 주민",
+  "meaning_en": "People who live in a neighborhood.",
+  "examples": [
+   {
+    "en": "<b>Local residents</b> oppose the new road.",
+    "ko": "지역 주민들이 새 도로에 반대한다."
+   }
+  ],
+  "note": "resident는 거주자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "local business",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "지역 상점",
+  "meaning_en": "A small shop or company in your area.",
+  "examples": [
+   {
+    "en": "Support your <b>local business</b>.",
+    "ko": "동네 가게를 이용해 주세요."
+   }
+  ],
+  "note": "shop local은 지역 소비 운동이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "local news",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지역 뉴스",
+  "meaning_en": "News about your area.",
+  "examples": [
+   {
+    "en": "I saw it on the <b>local news</b>.",
+    "ko": "지역 뉴스에서 봤다."
+   }
+  ],
+  "note": "national news는 전국 뉴스예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "local hospital",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "동네 병원",
+  "meaning_en": "A hospital near where you live.",
+  "examples": [
+   {
+    "en": "He was taken to the <b>local hospital</b>.",
+    "ko": "그는 근처 병원으로 옮겨졌다."
+   }
+  ],
+  "note": "local은 지역의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "three-day weekend",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "사흘 연휴",
+  "meaning_en": "A weekend with an extra day off.",
+  "examples": [
+   {
+    "en": "We're going camping over the <b>three-day weekend</b>.",
+    "ko": "사흘 연휴에 캠핑을 간다."
+   }
+  ],
+  "note": "long weekend와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "festive season",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "연말연시",
+  "meaning_en": "The holiday period around Christmas and New Year.",
+  "examples": [
+   {
+    "en": "Shops are busy during the <b>festive season</b>.",
+    "ko": "연말연시에는 상점들이 붐빈다."
+   }
+  ],
+  "note": "festive는 축제의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "off-season",
+  "type": "단어 · 명사",
+  "context": "여행",
+  "meaning_ko": "비수기",
+  "meaning_en": "A time when fewer people travel.",
+  "examples": [
+   {
+    "en": "Hotels are cheaper in the <b>off-season</b>.",
+    "ko": "비수기에는 호텔이 더 싸다."
+   }
+  ],
+  "note": "peak season은 성수기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rush hour traffic",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "출퇴근길 교통 체증",
+  "meaning_en": "Heavy traffic at busy commuting times.",
+  "examples": [
+   {
+    "en": "I got stuck in <b>rush hour traffic</b>.",
+    "ko": "출퇴근길 정체에 갇혔다."
+   }
+  ],
+  "note": "rush hour는 러시아워예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "light traffic",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "한산한 교통",
+  "meaning_en": "Not many cars on the road.",
+  "examples": [
+   {
+    "en": "There was <b>light traffic</b> this morning.",
+    "ko": "오늘 아침엔 길이 한산했다."
+   }
+  ],
+  "note": "heavy traffic의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "road works",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "도로 공사",
+  "meaning_en": "Repairs being done on a road.",
+  "examples": [
+   {
+    "en": "<b>Road works</b> slowed us down.",
+    "ko": "도로 공사 때문에 늦어졌다."
+   }
+  ],
+  "note": "미국은 road construction이라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "detour sign",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "우회 표지판",
+  "meaning_en": "A sign telling drivers to take another route.",
+  "examples": [
+   {
+    "en": "Follow the <b>detour sign</b>.",
+    "ko": "우회 표지판을 따라가."
+   }
+  ],
+  "note": "detour는 우회로예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "background noise",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "배경 소음",
+  "meaning_en": "Sounds in the background.",
+  "examples": [
+   {
+    "en": "There's too much <b>background noise</b> on this call.",
+    "ko": "통화에 배경 소음이 너무 많다."
+   }
+  ],
+  "note": "ambient noise도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "local government",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "지방 정부",
+  "meaning_en": "The government of a city or region.",
+  "examples": [
+   {
+    "en": "<b>Local government</b> runs the parks.",
+    "ko": "지방 정부가 공원을 관리한다."
+   }
+  ],
+  "note": "central government는 중앙 정부예요."
+ }
+]

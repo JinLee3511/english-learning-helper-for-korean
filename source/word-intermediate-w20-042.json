@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "dead-end street",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "막다른 길",
+  "meaning_en": "A street closed at one end.",
+  "examples": [
+   {
+    "en": "We live on a quiet <b>dead-end street</b>.",
+    "ko": "우리는 조용한 막다른 길에 산다."
+   }
+  ],
+  "note": "dead end는 비유로 '진전 없는 상황'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "back road",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "뒷길",
+  "meaning_en": "A small road away from main roads.",
+  "examples": [
+   {
+    "en": "Let's take the <b>back road</b> to avoid traffic.",
+    "ko": "차 막히니까 뒷길로 가자."
+   }
+  ],
+  "note": "side road도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ring road",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "순환 도로",
+  "meaning_en": "A road that goes around a city.",
+  "examples": [
+   {
+    "en": "Take the <b>ring road</b> to get around downtown.",
+    "ko": "시내를 피하려면 순환 도로를 타."
+   }
+  ],
+  "note": "미국은 beltway라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hard shoulder",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "갓길",
+  "meaning_en": "The emergency lane beside a highway.",
+  "examples": [
+   {
+    "en": "He stopped on the <b>hard shoulder</b> with a flat tire.",
+    "ko": "그는 타이어가 터져 갓길에 섰다."
+   }
+  ],
+  "note": "미국은 shoulder라고 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sudden change",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "갑작스러운 변화",
+  "meaning_en": "A change that happens quickly.",
+  "examples": [
+   {
+    "en": "There was a <b>sudden change</b> in the weather.",
+    "ko": "날씨가 갑자기 바뀌었다."
+   }
+  ],
+  "note": "sudden은 갑작스러운이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "big change",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 변화",
+  "meaning_en": "An important change.",
+  "examples": [
+   {
+    "en": "Moving abroad was a <b>big change</b> for me.",
+    "ko": "해외로 이사한 건 나에게 큰 변화였다."
+   }
+  ],
+  "note": "major change도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slight change",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "약간의 변화",
+  "meaning_en": "A small change.",
+  "examples": [
+   {
+    "en": "There's a <b>slight change</b> in the schedule.",
+    "ko": "일정에 약간의 변동이 있다."
+   }
+  ],
+  "note": "slight는 약간의예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "financial crisis",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "금융 위기",
+  "meaning_en": "A serious problem with money in an economy.",
+  "examples": [
+   {
+    "en": "Many lost jobs in the <b>financial crisis</b>.",
+    "ko": "금융 위기 때 많은 사람이 일자리를 잃었다."
+   }
+  ],
+  "note": "crisis의 복수는 crises예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "career growth",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "경력 성장",
+  "meaning_en": "Moving up in your job over time.",
+  "examples": [
+   {
+    "en": "This job offers good <b>career growth</b>.",
+    "ko": "이 일은 경력 성장 가능성이 좋다."
+   }
+  ],
+  "note": "career development도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rapid growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "급성장",
+  "meaning_en": "Very fast growth.",
+  "examples": [
+   {
+    "en": "The city saw <b>rapid growth</b> in the 1990s.",
+    "ko": "그 도시는 1990년대에 급성장했다."
+   }
+  ],
+  "note": "rapid는 빠른이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "slow growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "저성장",
+  "meaning_en": "Growth that is not fast.",
+  "examples": [
+   {
+    "en": "Economists expect <b>slow growth</b> this year.",
+    "ko": "경제학자들은 올해 저성장을 예상한다."
+   }
+  ],
+  "note": "sluggish growth도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "steady growth",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "꾸준한 성장",
+  "meaning_en": "Growth that continues at a regular pace.",
+  "examples": [
+   {
+    "en": "The company has shown <b>steady growth</b>.",
+    "ko": "그 회사는 꾸준한 성장을 보여 왔다."
+   }
+  ],
+  "note": "steady는 꾸준한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "일자리 증가",
+  "meaning_en": "An increase in the number of jobs.",
+  "examples": [
+   {
+    "en": "<b>Job growth</b> slowed last month.",
+    "ko": "지난달 일자리 증가세가 둔화됐다."
+   }
+  ],
+  "note": "employment growth도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sales growth",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "매출 성장",
+  "meaning_en": "An increase in sales.",
+  "examples": [
+   {
+    "en": "We're aiming for 10% <b>sales growth</b>.",
+    "ko": "우리는 매출 10% 성장을 목표로 한다."
+   }
+  ],
+  "note": "sales는 매출이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "growth rate",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "성장률",
+  "meaning_en": "How fast something grows.",
+  "examples": [
+   {
+    "en": "The economic <b>growth rate</b> was 2%.",
+    "ko": "경제 성장률은 2%였다."
+   }
+  ],
+  "note": "rate는 비율이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "success rate",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "성공률",
+  "meaning_en": "How often something succeeds.",
+  "examples": [
+   {
+    "en": "The surgery has a high <b>success rate</b>.",
+    "ko": "그 수술은 성공률이 높다."
+   }
+  ],
+  "note": "failure rate는 실패율이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "death rate",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "사망률",
+  "meaning_en": "How many people die in a group.",
+  "examples": [
+   {
+    "en": "The <b>death rate</b> from the disease has fallen.",
+    "ko": "그 병의 사망률이 떨어졌다."
+   }
+  ],
+  "note": "mortality rate는 더 격식 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "tax rate",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "세율",
+  "meaning_en": "The percentage paid as tax.",
+  "examples": [
+   {
+    "en": "The government cut the <b>tax rate</b>.",
+    "ko": "정부가 세율을 인하했다."
+   }
+  ],
+  "note": "tax bracket은 과세 구간이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flat rate",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "정액 요금",
+  "meaning_en": "A fixed price that doesn't change.",
+  "examples": [
+   {
+    "en": "The taxi charges a <b>flat rate</b> to the airport.",
+    "ko": "공항까지 택시는 정액 요금이다."
+   }
+  ],
+  "note": "flat은 일정한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hourly rate",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "시급",
+  "meaning_en": "The amount paid per hour.",
+  "examples": [
+   {
+    "en": "What's your <b>hourly rate</b>?",
+    "ko": "시급이 얼마예요?"
+   }
+  ],
+  "note": "hourly wage도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "going rate",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "시세",
+  "meaning_en": "The usual price at the moment.",
+  "examples": [
+   {
+    "en": "What's the <b>going rate</b> for a used bike?",
+    "ko": "중고 자전거 시세가 어떻게 돼?"
+   }
+  ],
+  "note": "market rate와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "first-rate",
+  "type": "단어 · 형용사",
+  "context": "여행",
+  "meaning_ko": "일류의",
+  "meaning_en": "Of the best quality.",
+  "examples": [
+   {
+    "en": "The hotel offers <b>first-rate</b> service.",
+    "ko": "그 호텔은 일류 서비스를 제공한다."
+   }
+  ],
+  "note": "top-notch와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "second-rate",
+  "type": "단어 · 형용사",
+  "context": "영화·드라마",
+  "meaning_ko": "이류의",
+  "meaning_en": "Of poor quality.",
+  "examples": [
+   {
+    "en": "It was a <b>second-rate</b> movie.",
+    "ko": "그건 이류 영화였다."
+   }
+  ],
+  "note": "first-rate의 반대예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "top-rated",
+  "type": "단어 · 형용사",
+  "context": "음식",
+  "meaning_ko": "최고 평점의",
+  "meaning_en": "Given the highest ratings.",
+  "examples": [
+   {
+    "en": "It's the <b>top-rated</b> restaurant in town.",
+    "ko": "그곳은 동네 최고 평점 식당이다."
+   }
+  ],
+  "note": "rating은 평점이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "highly rated",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "평이 좋은",
+  "meaning_en": "Given good ratings.",
+  "examples": [
+   {
+    "en": "This app is <b>highly rated</b>.",
+    "ko": "이 앱은 평이 좋다."
+   }
+  ],
+  "note": "명사 앞에선 highly-rated로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "age range",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "연령대",
+  "meaning_en": "The span of ages in a group.",
+  "examples": [
+   {
+    "en": "The <b>age range</b> of the class is 20 to 60.",
+    "ko": "그 수업의 연령대는 20세에서 60세까지다."
+   }
+  ],
+  "note": "age group도 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "narrow range",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "좁은 범위",
+  "meaning_en": "A small span of options.",
+  "examples": [
+   {
+    "en": "Prices vary within a <b>narrow range</b>.",
+    "ko": "가격은 좁은 범위 안에서 변한다."
+   }
+  ],
+  "note": "wide range는 넓은 범위예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set of rules",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "규칙들",
+  "meaning_en": "A group of rules.",
+  "examples": [
+   {
+    "en": "Every game has a <b>set of rules</b>.",
+    "ko": "모든 게임에는 규칙이 있다."
+   }
+  ],
+  "note": "set은 한 벌, 세트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "set of skills",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "여러 기술",
+  "meaning_en": "A group of abilities.",
+  "examples": [
+   {
+    "en": "The job needs a special <b>set of skills</b>.",
+    "ko": "그 일에는 특별한 기술들이 필요하다."
+   }
+  ],
+  "note": "skill set으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "career advice",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "진로 조언",
+  "meaning_en": "Advice about your job or future work.",
+  "examples": [
+   {
+    "en": "I asked my mentor for <b>career advice</b>.",
+    "ko": "멘토에게 진로 조언을 구했다."
+   }
+  ],
+  "note": "career counseling은 진로 상담이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "career break",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "경력 단절, 휴직",
+  "meaning_en": "Time away from work.",
+  "examples": [
+   {
+    "en": "She took a <b>career break</b> to raise her kids.",
+    "ko": "그녀는 아이를 키우려고 일을 쉬었다."
+   }
+  ],
+  "note": "sabbatical은 안식 휴가예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "career move",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "경력상의 선택",
+  "meaning_en": "A decision that affects your career.",
+  "examples": [
+   {
+    "en": "Joining the startup was a smart <b>career move</b>.",
+    "ko": "스타트업에 들어간 건 현명한 경력상의 선택이었다."
+   }
+  ],
+  "note": "good career move로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job change",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "이직",
+  "meaning_en": "Moving to a different job.",
+  "examples": [
+   {
+    "en": "A <b>job change</b> can be stressful.",
+    "ko": "이직은 스트레스가 될 수 있다."
+   }
+  ],
+  "note": "switch jobs는 이직하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job loss",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "실직",
+  "meaning_en": "Losing your job.",
+  "examples": [
+   {
+    "en": "The factory closure led to <b>job losses</b>.",
+    "ko": "공장 폐쇄로 실직자가 생겼다."
+   }
+  ],
+  "note": "복수형 job losses로 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job cuts",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "감원",
+  "meaning_en": "A reduction in the number of jobs.",
+  "examples": [
+   {
+    "en": "The company announced <b>job cuts</b>.",
+    "ko": "회사가 감원을 발표했다."
+   }
+  ],
+  "note": "layoffs와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job fair",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "채용 박람회",
+  "meaning_en": "An event where companies meet job seekers.",
+  "examples": [
+   {
+    "en": "I met recruiters at a <b>job fair</b>.",
+    "ko": "채용 박람회에서 채용 담당자를 만났다."
+   }
+  ],
+  "note": "career fair라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job ad",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "구인 광고",
+  "meaning_en": "An advertisement for a job.",
+  "examples": [
+   {
+    "en": "I saw a <b>job ad</b> for a designer.",
+    "ko": "디자이너 구인 광고를 봤다."
+   }
+  ],
+  "note": "ad는 advertisement의 줄임말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job posting",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "채용 공고",
+  "meaning_en": "An online notice about a job.",
+  "examples": [
+   {
+    "en": "The <b>job posting</b> closes Friday.",
+    "ko": "채용 공고는 금요일에 마감된다."
+   }
+  ],
+  "note": "job listing도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "second career",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "제2의 직업",
+  "meaning_en": "A new career later in life.",
+  "examples": [
+   {
+    "en": "He started a <b>second career</b> as a chef at 50.",
+    "ko": "그는 50세에 요리사로 제2의 인생을 시작했다."
+   }
+  ],
+  "note": "second act라고도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "successful career",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "성공적인 경력",
+  "meaning_en": "A career that went very well.",
+  "examples": [
+   {
+    "en": "She had a <b>successful career</b> in law.",
+    "ko": "그녀는 법조계에서 성공적인 경력을 쌓았다."
+   }
+  ],
+  "note": "successful은 성공한이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "promising career",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "유망한 경력",
+  "meaning_en": "A career likely to succeed.",
+  "examples": [
+   {
+    "en": "An injury ended his <b>promising career</b>.",
+    "ko": "부상이 그의 유망한 경력을 끝냈다."
+   }
+  ],
+  "note": "promising은 장래가 촉망되는이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "acting career",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "배우 경력",
+  "meaning_en": "Work as an actor.",
+  "examples": [
+   {
+    "en": "Her <b>acting career</b> began on TV.",
+    "ko": "그녀의 배우 경력은 TV에서 시작됐다."
+   }
+  ],
+  "note": "acting은 연기예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "political career",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "정치 경력",
+  "meaning_en": "Work as a politician.",
+  "examples": [
+   {
+    "en": "The scandal ended his <b>political career</b>.",
+    "ko": "스캔들로 그의 정치 인생이 끝났다."
+   }
+  ],
+  "note": "politics는 정치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "teaching career",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "교직 생활",
+  "meaning_en": "Work as a teacher.",
+  "examples": [
+   {
+    "en": "She retired after a 30-year <b>teaching career</b>.",
+    "ko": "그녀는 30년 교직 생활 끝에 은퇴했다."
+   }
+  ],
+  "note": "teacher는 교사예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "mental health crisis",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "정신 건강 위기",
+  "meaning_en": "A serious mental health problem, personal or social.",
+  "examples": [
+   {
+    "en": "Experts warn of a youth <b>mental health crisis</b>.",
+    "ko": "전문가들은 청소년 정신 건강 위기를 경고한다."
+   }
+  ],
+  "note": "mental health는 정신 건강이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "population growth",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "인구 증가",
+  "meaning_en": "An increase in the number of people.",
+  "examples": [
+   {
+    "en": "<b>Population growth</b> has slowed in Korea.",
+    "ko": "한국의 인구 증가가 둔화됐다."
+   }
+  ],
+  "note": "population decline은 인구 감소예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "price range",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격대",
+  "meaning_en": "The span of prices you can pay.",
+  "examples": [
+   {
+    "en": "What's your <b>price range</b>?",
+    "ko": "가격대가 어떻게 되세요?"
+   }
+  ],
+  "note": "budget과 비슷한 의미로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "job application",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "입사 지원서",
+  "meaning_en": "A form you fill out to apply for a job.",
+  "examples": [
+   {
+    "en": "I sent ten <b>job applications</b> this week.",
+    "ko": "이번 주에 입사 지원서를 열 개 냈다."
+   }
+  ],
+  "note": "apply for a job은 지원하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sense of touch",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "촉각",
+  "meaning_en": "The ability to feel things.",
+  "examples": [
+   {
+    "en": "Babies explore with their <b>sense of touch</b>.",
+    "ko": "아기들은 촉각으로 세상을 탐색한다."
+   }
+  ],
+  "note": "touch는 만지다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sense of sight",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "시각",
+  "meaning_en": "The ability to see.",
+  "examples": [
+   {
+    "en": "Eagles have a sharp <b>sense of sight</b>.",
+    "ko": "독수리는 시각이 예리하다."
+   }
+  ],
+  "note": "eyesight도 시력이에요."
+ }
+]

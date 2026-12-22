@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "Have money to burn",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "돈이 남아돌다",
+  "meaning_en": "To have more money than needed.",
+  "examples": [
+   {
+    "en": "They bought a boat. They <b>have money to burn</b>.",
+    "ko": "배를 샀대. 돈이 남아도나 봐."
+   }
+  ],
+  "note": "태울 만큼 많다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hit your stride",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "제 페이스를 찾다",
+  "meaning_en": "To start doing well after a slow start.",
+  "examples": [
+   {
+    "en": "She <b>hit her stride</b> in the second half.",
+    "ko": "그녀는 후반에 제 페이스를 찾았다."
+   }
+  ],
+  "note": "stride는 큰 보폭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Keep your nose clean",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "말썽 안 피우고 지내다",
+  "meaning_en": "To stay out of trouble.",
+  "examples": [
+   {
+    "en": "<b>Keep your nose clean</b> and you'll be out in a year.",
+    "ko": "얌전히 지내면 1년 안에 나갈 거야."
+   }
+  ],
+  "note": "교도소·전과자 이야기에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Know which way the wind blows",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "대세를 읽다",
+  "meaning_en": "To understand the likely trend.",
+  "examples": [
+   {
+    "en": "Politicians <b>know which way the wind blows</b>.",
+    "ko": "정치인들은 대세를 읽을 줄 안다."
+   }
+  ],
+  "note": "see which way ~로 눈치 보는 뜻도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Leave someone high and dry",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "곤경에 빠뜨리고 떠나다",
+  "meaning_en": "To abandon someone without help.",
+  "examples": [
+   {
+    "en": "The builder <b>left us high and dry</b>.",
+    "ko": "업자가 우리를 두고 잠적했다."
+   }
+  ],
+  "note": "썰물에 땅 위로 남겨진 배예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Light a fire under",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "~를 분발하게 하다",
+  "meaning_en": "To make someone act faster.",
+  "examples": [
+   {
+    "en": "The deadline <b>lit a fire under</b> us.",
+    "ko": "마감이 우리를 분발하게 했다."
+   }
+  ],
+  "note": "엉덩이 밑에 불을 붙이는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Like a ton of bricks",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "갑자기 엄청난 충격으로",
+  "meaning_en": "With sudden, strong force.",
+  "examples": [
+   {
+    "en": "The news hit me <b>like a ton of bricks</b>.",
+    "ko": "그 소식은 엄청난 충격으로 다가왔다."
+   }
+  ],
+  "note": "hit, come down on과 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Lock horns",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "격돌하다",
+  "meaning_en": "To argue strongly.",
+  "examples": [
+   {
+    "en": "The two leaders <b>locked horns</b> over trade.",
+    "ko": "두 정상이 무역 문제로 격돌했다."
+   }
+  ],
+  "note": "뿔을 맞댄 황소예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Lose your edge",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "날카로움을 잃다",
+  "meaning_en": "To become less skilled or competitive.",
+  "examples": [
+   {
+    "en": "After the break, he <b>lost his edge</b>.",
+    "ko": "쉬고 나서 그는 예리함을 잃었다."
+   }
+  ],
+  "note": "edge는 칼날, 우위예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "An axe to grind",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "숨은 불만이나 속셈",
+  "meaning_en": "A personal reason for complaining.",
+  "examples": [
+   {
+    "en": "Ignore him. He has <b>an axe to grind</b>.",
+    "ko": "무시해. 개인적인 감정이 있어서 그래."
+   }
+  ],
+  "note": "have an axe to grind로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Bat an eyelid",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "눈 하나 깜짝하다",
+  "meaning_en": "To show no reaction (in negatives).",
+  "examples": [
+   {
+    "en": "He lied and didn't <b>bat an eyelid</b>.",
+    "ko": "그는 눈 하나 깜짝 않고 거짓말했다."
+   }
+  ],
+  "note": "부정문에서만 써요. 미국은 bat an eye예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Bleed someone dry",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "~의 돈을 다 빨아먹다",
+  "meaning_en": "To take all someone's money.",
+  "examples": [
+   {
+    "en": "The lawyers <b>bled him dry</b>.",
+    "ko": "변호사들이 그의 돈을 다 빨아먹었다."
+   }
+  ],
+  "note": "피를 다 뽑는다는 섬뜩한 비유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Blow smoke",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "허풍을 떨다",
+  "meaning_en": "To say things that aren't true to impress.",
+  "examples": [
+   {
+    "en": "He's just <b>blowing smoke</b>.",
+    "ko": "그냥 허풍 떠는 거야."
+   }
+  ],
+  "note": "연기로 가리는 이미지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "By the seat of your pants",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "감으로, 임기응변으로",
+  "meaning_en": "By instinct, without a plan.",
+  "examples": [
+   {
+    "en": "I ran that shop <b>by the seat of your pants</b>.",
+    "ko": "나는 감으로 그 가게를 운영했다."
+   }
+  ],
+  "note": "fly by the seat of your pants로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Carry the weight of the world",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "온 세상 짐을 짊어지다",
+  "meaning_en": "To feel responsible for everything.",
+  "examples": [
+   {
+    "en": "You look like you're <b>carrying the weight of the world</b>.",
+    "ko": "온 세상 짐을 다 진 표정이네."
+   }
+  ],
+  "note": "on your shoulders를 붙여요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cast a wide net",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "폭넓게 찾다",
+  "meaning_en": "To consider many options.",
+  "examples": [
+   {
+    "en": "When job hunting, <b>cast a wide net</b>.",
+    "ko": "구직할 땐 폭넓게 알아봐."
+   }
+  ],
+  "note": "그물을 넓게 던지는 비유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Come up smelling of roses",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "위기에서 멀쩡히 빠져나오다",
+  "meaning_en": "To end up looking good after trouble.",
+  "examples": [
+   {
+    "en": "Somehow he always <b>comes up smelling of roses</b>.",
+    "ko": "그는 어떻게든 늘 멀쩡히 빠져나온다."
+   }
+  ],
+  "note": "smelling like roses도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cross swords",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "설전을 벌이다",
+  "meaning_en": "To argue with someone.",
+  "examples": [
+   {
+    "en": "They <b>crossed swords</b> over the budget.",
+    "ko": "그들은 예산을 두고 설전을 벌였다."
+   }
+  ],
+  "note": "칼을 맞대던 데서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Make a mockery of",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "~을 웃음거리로 만들다",
+  "meaning_en": "To make something look foolish.",
+  "examples": [
+   {
+    "en": "This verdict <b>makes a mockery of</b> justice.",
+    "ko": "이 판결은 정의를 웃음거리로 만든다."
+   }
+  ],
+  "note": "비판적인 뉴스 문체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Meet your maker",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "저승에 가다",
+  "meaning_en": "To die (often humorous).",
+  "examples": [
+   {
+    "en": "Prepare to <b>meet your maker</b>!",
+    "ko": "저승 갈 준비나 해라!"
+   }
+  ],
+  "note": "maker는 창조주예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A nail in the coffin",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "결정타, 치명타",
+  "meaning_en": "Something that helps cause the end.",
+  "examples": [
+   {
+    "en": "The scandal was the final <b>nail in the coffin</b>.",
+    "ko": "그 스캔들이 마지막 결정타였다."
+   }
+  ],
+  "note": "관에 박는 못이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Need like a hole in the head",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "전혀 필요 없다",
+  "meaning_en": "To not want at all.",
+  "examples": [
+   {
+    "en": "I <b>need</b> another meeting <b>like a hole in the head</b>.",
+    "ko": "회의가 또 있다니 정말 필요 없거든."
+   }
+  ],
+  "note": "머리에 구멍만큼 필요하다는 반어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Not hold water",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "논리가 허술하다",
+  "meaning_en": "To not seem true when examined.",
+  "examples": [
+   {
+    "en": "His story does<b>n't hold water</b>.",
+    "ko": "그의 이야기는 앞뒤가 안 맞는다."
+   }
+  ],
+  "note": "물이 새는 그릇의 비유예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the cards",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "일어날 가능성이 큰",
+  "meaning_en": "Likely to happen.",
+  "examples": [
+   {
+    "en": "A promotion is <b>on the cards</b>.",
+    "ko": "승진할 가능성이 크다."
+   }
+  ],
+  "note": "타로 카드에서 왔고 미국은 in the cards예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Open the floodgates",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "봇물이 터지게 하다",
+  "meaning_en": "To let many things start happening.",
+  "examples": [
+   {
+    "en": "One lawsuit <b>opened the floodgates</b>.",
+    "ko": "소송 하나가 봇물을 터뜨렸다."
+   }
+  ],
+  "note": "floodgate는 수문이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Play the fool",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "바보처럼 굴다",
+  "meaning_en": "To act silly on purpose.",
+  "examples": [
+   {
+    "en": "Stop <b>playing the fool</b>.",
+    "ko": "바보처럼 굴지 마."
+   }
+  ],
+  "note": "act the fool도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Put the pedal to the metal",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "전속력으로 달리다",
+  "meaning_en": "To go as fast as possible.",
+  "examples": [
+   {
+    "en": "<b>Put the pedal to the metal</b>! We're late.",
+    "ko": "밟아! 우리 늦었어."
+   }
+  ],
+  "note": "가속 페달을 바닥까지 밟는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Shoot from the hip",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "생각 없이 바로 말하다",
+  "meaning_en": "To speak or act without thinking.",
+  "examples": [
+   {
+    "en": "He tends to <b>shoot from the hip</b> in interviews.",
+    "ko": "그는 인터뷰에서 즉흥적으로 말하는 편이다."
+   }
+  ],
+  "note": "총을 허리춤에서 바로 쏘는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The short end of the stick",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "불리한 몫, 손해",
+  "meaning_en": "The worse part of a deal.",
+  "examples": [
+   {
+    "en": "I always get <b>the short end of the stick</b>.",
+    "ko": "난 항상 손해만 봐."
+   }
+  ],
+  "note": "get과 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Sleep with one eye open",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "늘 경계하다",
+  "meaning_en": "To stay alert for danger.",
+  "examples": [
+   {
+    "en": "In that town, you <b>sleep with one eye open</b>.",
+    "ko": "그 동네에선 늘 경계해야 해."
+   }
+  ],
+  "note": "농담 섞인 협박으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Strike a chord",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "공감을 불러일으키다",
+  "meaning_en": "To make people feel emotion.",
+  "examples": [
+   {
+    "en": "Her speech <b>struck a chord</b> with young voters.",
+    "ko": "그녀의 연설은 젊은 유권자들의 공감을 샀다."
+   }
+  ],
+  "note": "chord는 화음, 심금이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Take someone for a ride",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "~를 속여 먹다",
+  "meaning_en": "To cheat someone.",
+  "examples": [
+   {
+    "en": "That salesman <b>took us for a ride</b>.",
+    "ko": "그 판매원이 우리를 속였어."
+   }
+  ],
+  "note": "문자 그대로 '드라이브시켜 주다'도 돼요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Take the reins",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "지휘권을 잡다",
+  "meaning_en": "To take control.",
+  "examples": [
+   {
+    "en": "His daughter <b>took the reins</b> in 2020.",
+    "ko": "2020년에 그의 딸이 경영권을 잡았다."
+   }
+  ],
+  "note": "rein은 고삐예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Talk the hind leg off a donkey",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "쉴 새 없이 떠들다",
+  "meaning_en": "To talk a lot without stopping.",
+  "examples": [
+   {
+    "en": "My aunt could <b>talk the hind leg off a donkey</b>.",
+    "ko": "우리 이모는 쉴 새 없이 떠드셔."
+   }
+  ],
+  "note": "영국·아일랜드식 유머예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Tempt fate",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "화를 자초하다",
+  "meaning_en": "To take a silly risk.",
+  "examples": [
+   {
+    "en": "Don't say it's easy. You're <b>tempting fate</b>.",
+    "ko": "쉽다고 하지 마. 부정 타."
+   }
+  ],
+  "note": "말이 씨가 된다는 느낌이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The last laugh",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "최후의 승리",
+  "meaning_en": "Success after others doubted you.",
+  "examples": [
+   {
+    "en": "They mocked her, but she had <b>the last laugh</b>.",
+    "ko": "비웃음을 샀지만 결국 그녀가 승리했다."
+   }
+  ],
+  "note": "have/get the last laugh로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The lesser of two evils",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "차악",
+  "meaning_en": "The less bad of two bad choices.",
+  "examples": [
+   {
+    "en": "I voted for <b>the lesser of two evils</b>.",
+    "ko": "나는 차악에 투표했다."
+   }
+  ],
+  "note": "선거철에 자주 들려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Throw a wrench in the works",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "일을 꼬이게 만들다",
+  "meaning_en": "To cause a problem in a plan.",
+  "examples": [
+   {
+    "en": "The strike <b>threw a wrench in the works</b>.",
+    "ko": "파업 때문에 일이 꼬였다."
+   }
+  ],
+  "note": "영국은 spanner를 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Throw someone a bone",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "~에게 작은 선심을 쓰다",
+  "meaning_en": "To give a small thing to please.",
+  "examples": [
+   {
+    "en": "<b>Throw me a bone</b> here! Any hint?",
+    "ko": "좀 봐주라! 힌트라도?"
+   }
+  ],
+  "note": "개에게 뼈를 던져 주는 모습이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Throw your hat in the ring",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "출사표를 던지다",
+  "meaning_en": "To announce you will compete.",
+  "examples": [
+   {
+    "en": "She <b>threw her hat in the ring</b> for mayor.",
+    "ko": "그녀는 시장 선거에 출사표를 던졌다."
+   }
+  ],
+  "note": "권투 링에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Tongue in cheek",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "농담조로, 반어적으로",
+  "meaning_en": "Meant as a joke though it sounds serious.",
+  "examples": [
+   {
+    "en": "His review was <b>tongue in cheek</b>.",
+    "ko": "그의 후기는 농담조였다."
+   }
+  ],
+  "note": "혀를 볼 안에 넣고 웃음을 참는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Trial by fire",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "혹독한 시험",
+  "meaning_en": "A hard test of ability.",
+  "examples": [
+   {
+    "en": "My first shift was a <b>trial by fire</b>.",
+    "ko": "첫 근무는 혹독한 신고식이었다."
+   }
+  ],
+  "note": "중세의 불 재판에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Trim the fat",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "군살을 빼다, 불필요한 것을 줄이다",
+  "meaning_en": "To cut unnecessary costs.",
+  "examples": [
+   {
+    "en": "The company needs to <b>trim the fat</b>.",
+    "ko": "그 회사는 군살을 빼야 한다."
+   }
+  ],
+  "note": "구조조정 얘기에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Up a creek",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "곤경에 빠진",
+  "meaning_en": "In serious trouble.",
+  "examples": [
+   {
+    "en": "Without a passport, we're <b>up a creek</b>.",
+    "ko": "여권이 없으면 우린 큰일이야."
+   }
+  ],
+  "note": "뒤에 without a paddle이 이어져요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Walk a tightrope",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "아슬아슬한 줄타기를 하다",
+  "meaning_en": "To balance between two risky sides.",
+  "examples": [
+   {
+    "en": "The mayor is <b>walking a tightrope</b>.",
+    "ko": "시장은 아슬아슬한 줄타기를 하고 있다."
+   }
+  ],
+  "note": "tightrope는 외줄이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Yank someone's chain",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "~를 놀리다",
+  "meaning_en": "To tease or annoy someone.",
+  "examples": [
+   {
+    "en": "Relax, I'm just <b>yanking your chain</b>.",
+    "ko": "진정해, 그냥 놀리는 거야."
+   }
+  ],
+  "note": "영국은 pull your leg가 더 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Turn over in your grave",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "무덤에서 벌떡 일어나다",
+  "meaning_en": "A dead person would be shocked.",
+  "examples": [
+   {
+    "en": "Mozart would <b>turn over in his grave</b>.",
+    "ko": "모차르트가 무덤에서 벌떡 일어나겠다."
+   }
+  ],
+  "note": "roll over in one's grave도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The shoe is on the other foot",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "입장이 뒤바뀌었다",
+  "meaning_en": "The situation is reversed.",
+  "examples": [
+   {
+    "en": "Now you're the boss. <b>The shoe is on the other foot</b>.",
+    "ko": "이제 네가 사장이네. 입장이 바뀌었어."
+   }
+  ],
+  "note": "영국은 boot를 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The pick of the bunch",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "그중에서 최고",
+  "meaning_en": "The best of a group.",
+  "examples": [
+   {
+    "en": "All good, but this one's <b>the pick of the bunch</b>.",
+    "ko": "다 좋지만 이게 그중 최고야."
+   }
+  ],
+  "note": "bunch는 묶음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The wrong side of the tracks",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "못사는 동네",
+  "meaning_en": "The poor part of a town.",
+  "examples": [
+   {
+    "en": "He grew up on <b>the wrong side of the tracks</b>.",
+    "ko": "그는 가난한 동네에서 자랐다."
+   }
+  ],
+  "note": "철길로 빈부가 나뉘던 데서 왔어요."
+ }
+]

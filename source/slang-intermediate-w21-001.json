@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "ace it",
+  "type": "슬랭",
+  "context": "학교",
+  "meaning_ko": "완벽하게 해내다",
+  "meaning_en": "To do extremely well.",
+  "examples": [
+   {
+    "en": "How was the quiz? — I <b>aced it</b>!",
+    "ko": "쪽지 시험 어땠어? — 완벽했어!"
+   }
+  ],
+  "note": "ace a test처럼 시험에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "airhead",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "멍한 사람",
+  "meaning_en": "Someone silly who doesn't think.",
+  "examples": [
+   {
+    "en": "I left my keys again. I'm such an <b>airhead</b>.",
+    "ko": "열쇠를 또 두고 왔어. 나 진짜 덤벙이야."
+   }
+  ],
+  "note": "가벼운 놀림이지만 상대에겐 조심하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "amped",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "잔뜩 들뜬",
+  "meaning_en": "Very excited.",
+  "examples": [
+   {
+    "en": "I'm so <b>amped</b> for the concert!",
+    "ko": "콘서트 생각에 완전 들떴어!"
+   }
+  ],
+  "note": "앰프로 소리를 키우듯 신난 상태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "banger",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "끝내주는 곡",
+  "meaning_en": "A really great song.",
+  "examples": [
+   {
+    "en": "This new track is a <b>banger</b>.",
+    "ko": "이 신곡 진짜 끝내준다."
+   }
+  ],
+  "note": "영국에선 소시지란 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "big brain",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "천재적인 발상의",
+  "meaning_en": "Very clever, often jokingly.",
+  "examples": [
+   {
+    "en": "Putting ice in soup? <b>Big brain</b> move.",
+    "ko": "국에 얼음을? 천재적인데."
+   }
+  ],
+  "note": "비꼬는 밈으로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bling",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "번쩍거리는 장신구",
+  "meaning_en": "Shiny, expensive jewelry.",
+  "examples": [
+   {
+    "en": "Look at all that <b>bling</b>!",
+    "ko": "저 번쩍이는 것들 좀 봐!"
+   }
+  ],
+  "note": "힙합 문화에서 퍼진 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bro code",
+  "type": "슬랭",
+  "context": "관계",
+  "meaning_ko": "남자들 사이의 불문율",
+  "meaning_en": "Unwritten rules among male friends.",
+  "examples": [
+   {
+    "en": "Dating my ex? That's against the <b>bro code</b>.",
+    "ko": "내 전 여친이랑 사귄다고? 그건 의리가 아니지."
+   }
+  ],
+  "note": "친구의 전 애인은 금지라는 식의 규칙이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brutal",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "가혹한, 너무한",
+  "meaning_en": "Very harsh or difficult.",
+  "examples": [
+   {
+    "en": "That exam was <b>brutal</b>.",
+    "ko": "그 시험 진짜 살벌했어."
+   }
+  ],
+  "note": "솔직한 말이 너무 셀 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "call dibs",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "찜하다",
+  "meaning_en": "To claim something first.",
+  "examples": [
+   {
+    "en": "I <b>call dibs</b> on the window seat!",
+    "ko": "창가 자리 내가 찜!"
+   }
+  ],
+  "note": "Dibs!라고만 외쳐도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "clapped",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "못생긴, 낡아빠진",
+  "meaning_en": "Ugly or worn out (British).",
+  "examples": [
+   {
+    "en": "That car is absolutely <b>clapped</b>.",
+    "ko": "저 차 완전히 똥차네."
+   }
+  ],
+  "note": "사람 외모에 쓰면 모욕이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "come in clutch",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "결정적일 때 도움이 되다",
+  "meaning_en": "To help at an important moment.",
+  "examples": [
+   {
+    "en": "Your charger <b>came in clutch</b>.",
+    "ko": "네 충전기 덕분에 살았어."
+   }
+  ],
+  "note": "스포츠의 clutch(승부처)에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "crush it",
+  "type": "슬랭",
+  "context": "직장",
+  "meaning_ko": "끝내주게 해내다",
+  "meaning_en": "To do something very well.",
+  "examples": [
+   {
+    "en": "You <b>crushed it</b> in there!",
+    "ko": "너 진짜 잘했어!"
+   }
+  ],
+  "note": "kill it과 같은 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cushy",
+  "type": "슬랭",
+  "context": "직장",
+  "meaning_ko": "편하고 꿀 같은",
+  "meaning_en": "Easy and comfortable.",
+  "examples": [
+   {
+    "en": "He has a <b>cushy</b> office job.",
+    "ko": "걔는 꿀 같은 사무직이야."
+   }
+  ],
+  "note": "job과 짝을 이뤄요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "do a 180",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "태도를 180도 바꾸다",
+  "meaning_en": "To change completely.",
+  "examples": [
+   {
+    "en": "He <b>did a 180</b> and said yes.",
+    "ko": "그는 180도 바뀌어 좋다고 했다."
+   }
+  ],
+  "note": "읽을 땐 one-eighty예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "don't @ me",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "반박은 안 받음",
+  "meaning_en": "Don't argue with my opinion.",
+  "examples": [
+   {
+    "en": "Pineapple belongs on pizza. <b>Don't <b>don't @ me</b> me</b>.",
+    "ko": "파인애플은 피자에 어울려. 반박 안 받음."
+   }
+  ],
+  "note": "@는 at으로 읽어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "don't be salty",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "삐지지 마",
+  "meaning_en": "Don't be bitter about losing.",
+  "examples": [
+   {
+    "en": "You lost. <b>Don't be salty</b>.",
+    "ko": "네가 졌잖아. 삐지지 마."
+   }
+  ],
+  "note": "salty는 속 좁게 짜증 난이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "downer",
+  "type": "슬랭",
+  "context": "감정",
+  "meaning_ko": "김새게 하는 것",
+  "meaning_en": "Something or someone depressing.",
+  "examples": [
+   {
+    "en": "Don't be such a <b>downer</b>.",
+    "ko": "그렇게 김새는 소리 하지 마."
+   }
+  ],
+  "note": "buzzkill과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fangirl",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "열렬히 덕질하다",
+  "meaning_en": "To act like an excited fan.",
+  "examples": [
+   {
+    "en": "She was <b>fangirling</b> over the actor.",
+    "ko": "걔 그 배우 보고 난리였어."
+   }
+  ],
+  "note": "남자는 fanboy예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "geek out",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "신나서 빠져들다",
+  "meaning_en": "To be very excited about a topic.",
+  "examples": [
+   {
+    "en": "We <b>geeked out</b> over old cameras.",
+    "ko": "우리는 옛날 카메라 얘기에 푹 빠졌다."
+   }
+  ],
+  "note": "취미 이야기에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get roasted",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "탈탈 털리다",
+  "meaning_en": "To be made fun of strongly.",
+  "examples": [
+   {
+    "en": "He <b>got roasted</b> in the comments.",
+    "ko": "걔 댓글에서 탈탈 털렸어."
+   }
+  ],
+  "note": "roast는 웃기게 까다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "gold digger",
+  "type": "슬랭",
+  "context": "관계",
+  "meaning_ko": "돈 보고 사귀는 사람",
+  "meaning_en": "Someone who dates for money.",
+  "examples": [
+   {
+    "en": "His mom thinks I'm a <b>gold digger</b>.",
+    "ko": "걔네 엄마는 내가 돈 보고 만난대."
+   }
+  ],
+  "note": "모욕적인 말이니 조심하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "good vibes only",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "좋은 기운만",
+  "meaning_en": "No negativity allowed.",
+  "examples": [
+   {
+    "en": "No drama tonight. <b>Good vibes only</b>.",
+    "ko": "오늘은 싸움 금지. 좋은 기운만."
+   }
+  ],
+  "note": "카페 네온사인 문구로 흔해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "haters gonna hate",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "싫어할 사람은 싫어한다",
+  "meaning_en": "Ignore people who criticize.",
+  "examples": [
+   {
+    "en": "Bad comments? <b>Haters gonna hate</b>.",
+    "ko": "악플? 까는 애들은 뭘 해도 까."
+   }
+  ],
+  "note": "gonna 앞의 are가 빠진 형태예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "have beef with",
+  "type": "슬랭",
+  "context": "관계",
+  "meaning_ko": "~와 앙금이 있다",
+  "meaning_en": "To have a conflict with someone.",
+  "examples": [
+   {
+    "en": "Do you <b>have beef with</b> him?",
+    "ko": "너 걔랑 뭐 있어?"
+   }
+  ],
+  "note": "이때 beef는 다툼이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "I feel seen",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "내 얘기 같아서 공감돼",
+  "meaning_en": "You feel understood.",
+  "examples": [
+   {
+    "en": "A shirt for short people? <b>I feel seen</b>.",
+    "ko": "키 작은 사람용 셔츠? 내 얘기네."
+   }
+  ],
+  "note": "공감 가는 글에 다는 댓글이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "in your feels",
+  "type": "슬랭",
+  "context": "감정",
+  "meaning_ko": "감성에 젖은",
+  "meaning_en": "Feeling emotional.",
+  "examples": [
+   {
+    "en": "This song got me <b>in my feels</b>.",
+    "ko": "이 노래 듣고 감성 터졌어."
+   }
+  ],
+  "note": "소유격을 바꿔 in my feels로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "it slaps",
+  "type": "슬랭",
+  "context": "음식",
+  "meaning_ko": "진짜 끝내준다",
+  "meaning_en": "It's excellent.",
+  "examples": [
+   {
+    "en": "Try this sauce. <b>It slaps</b>.",
+    "ko": "이 소스 먹어 봐. 진짜 끝내줘."
+   }
+  ],
+  "note": "음악과 음식에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "killing it",
+  "type": "슬랭",
+  "context": "직장",
+  "meaning_ko": "완전 잘나가는",
+  "meaning_en": "Doing extremely well.",
+  "examples": [
+   {
+    "en": "You're <b>killing it</b> lately!",
+    "ko": "너 요즘 완전 잘나간다!"
+   }
+  ],
+  "note": "진행형으로 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "make bank",
+  "type": "슬랭",
+  "context": "돈",
+  "meaning_ko": "돈을 쓸어 담다",
+  "meaning_en": "To earn a lot of money.",
+  "examples": [
+   {
+    "en": "Plumbers <b>make bank</b> here.",
+    "ko": "여기선 배관공이 돈을 쓸어 담아."
+   }
+  ],
+  "note": "make a lot of money의 속어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "man up",
+  "type": "슬랭",
+  "context": "감정",
+  "meaning_ko": "남자답게 굴어",
+  "meaning_en": "Be brave (a dated phrase).",
+  "examples": [
+   {
+    "en": "He told me to <b>man up</b> and apologize.",
+    "ko": "걔가 남자답게 사과하래."
+   }
+  ],
+  "note": "성차별적이라 요즘은 꺼리는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "my jam",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "내 최애 곡, 내 취향",
+  "meaning_en": "A favorite song or thing.",
+  "examples": [
+   {
+    "en": "Turn it up! This is <b>my jam</b>!",
+    "ko": "소리 키워! 나 이 노래 완전 좋아해!"
+   }
+  ],
+  "note": "not my jam은 '내 취향 아냐'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "nailed it",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "완벽해, 성공",
+  "meaning_en": "Done perfectly.",
+  "examples": [
+   {
+    "en": "First try! <b>Nailed it</b>.",
+    "ko": "한 번에 됐다! 완벽해."
+   }
+  ],
+  "note": "망한 결과물에 반어로도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Netflix and chill",
+  "type": "슬랭",
+  "context": "관계",
+  "meaning_ko": "(은근히) 집에 와서 놀래?",
+  "meaning_en": "An invitation with a romantic hint.",
+  "examples": [
+   {
+    "en": "He texted, \"<b>Netflix and chill</b>?\"",
+    "ko": "걔가 \"넷플릭스 보면서 놀래?\"라고 문자했어."
+   }
+  ],
+  "note": "야한 뜻이 숨어 있으니 순수하게 쓰면 오해받아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "no can do",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "그건 안 돼",
+  "meaning_en": "I can't do that.",
+  "examples": [
+   {
+    "en": "A discount? Sorry, <b>no can do</b>.",
+    "ko": "할인이요? 죄송하지만 안 돼요."
+   }
+  ],
+  "note": "친근하고 가벼운 거절이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "on the DL",
+  "type": "슬랭",
+  "context": "관계",
+  "meaning_ko": "비밀로",
+  "meaning_en": "Secretly (on the down low).",
+  "examples": [
+   {
+    "en": "They're dating <b>on the DL</b>.",
+    "ko": "걔네 몰래 사귀고 있어."
+   }
+  ],
+  "note": "down low의 약자예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "party foul",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "파티 민폐 행동",
+  "meaning_en": "Bad behavior at a party.",
+  "examples": [
+   {
+    "en": "You spilled the punch? <b>Party foul</b>!",
+    "ko": "펀치를 쏟았어? 민폐다!"
+   }
+  ],
+  "note": "음료를 쏟았을 때 놀리는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "rock the look",
+  "type": "슬랭",
+  "context": "쇼핑",
+  "meaning_ko": "스타일을 멋지게 소화하다",
+  "meaning_en": "To wear a style well.",
+  "examples": [
+   {
+    "en": "Not everyone can <b>rock that look</b>.",
+    "ko": "아무나 그 스타일을 소화하는 게 아니야."
+   }
+  ],
+  "note": "rock은 멋지게 입다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "roll with it",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "그냥 받아들이고 가다",
+  "meaning_en": "To accept and adapt.",
+  "examples": [
+   {
+    "en": "Plans changed. Just <b>roll with it</b>.",
+    "ko": "계획이 바뀌었어. 그냥 가 보자."
+   }
+  ],
+  "note": "유연하게 대처하라는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "shut up and take my money",
+  "type": "슬랭",
+  "context": "쇼핑",
+  "meaning_ko": "닥치고 내 돈 가져가",
+  "meaning_en": "You really want to buy it.",
+  "examples": [
+   {
+    "en": "A cat-shaped sofa? <b>Shut up and take my money</b>!",
+    "ko": "고양이 모양 소파? 당장 살래!"
+   }
+  ],
+  "note": "갖고 싶은 물건에 다는 밈이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "sick burn",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "제대로 한 방 먹였네",
+  "meaning_en": "A great insult.",
+  "examples": [
+   {
+    "en": "\"Nice shirt, was it free?\" — <b>Sick burn</b>!",
+    "ko": "\"셔츠 멋지네, 공짜였어?\" — 제대로 한 방이네!"
+   }
+  ],
+  "note": "burn은 뼈 때리는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "side eye",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "곁눈질, 못마땅한 눈빛",
+  "meaning_en": "A disapproving look.",
+  "examples": [
+   {
+    "en": "She gave me serious <b>side eye</b>.",
+    "ko": "걔가 나를 엄청 째려봤어."
+   }
+  ],
+  "note": "give someone side eye로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smack talk",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "상대를 깎아내리는 말",
+  "meaning_en": "Insulting talk before a game.",
+  "examples": [
+   {
+    "en": "Less <b>smack talk</b>, more playing.",
+    "ko": "입은 그만 털고 경기나 해."
+   }
+  ],
+  "note": "trash talk와 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "smitten",
+  "type": "슬랭",
+  "context": "관계",
+  "meaning_ko": "홀딱 반한",
+  "meaning_en": "Deeply in love.",
+  "examples": [
+   {
+    "en": "He's totally <b>smitten</b> with her.",
+    "ko": "걔는 그녀에게 홀딱 반했어."
+   }
+  ],
+  "note": "with나 by와 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "snitch",
+  "type": "슬랭",
+  "context": "학교",
+  "meaning_ko": "고자질쟁이, 고자질하다",
+  "meaning_en": "Someone who tells on others.",
+  "examples": [
+   {
+    "en": "Who told the teacher? You <b>snitch</b>!",
+    "ko": "누가 선생님께 말했어? 이 고자질쟁이!"
+   }
+  ],
+  "note": "범죄물에선 '밀고자'예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "so done",
+  "type": "슬랭",
+  "context": "감정",
+  "meaning_ko": "완전 질린",
+  "meaning_en": "Tired of something.",
+  "examples": [
+   {
+    "en": "I'm <b>so done</b> with this job.",
+    "ko": "이 일 진짜 지긋지긋해."
+   }
+  ],
+  "note": "with + 질린 대상이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "so extra",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "너무 오버하는",
+  "meaning_en": "Too dramatic or excessive.",
+  "examples": [
+   {
+    "en": "A cake for your cat? You're <b>so extra</b>.",
+    "ko": "고양이 케이크? 너 진짜 오버다."
+   }
+  ],
+  "note": "애정 섞인 놀림이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "straight fire",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "진짜 죽여주는",
+  "meaning_en": "Absolutely amazing.",
+  "examples": [
+   {
+    "en": "His new album is <b>straight fire</b>.",
+    "ko": "걔 새 앨범 진짜 죽여준다."
+   }
+  ],
+  "note": "straight가 '완전히'로 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "street smart",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "세상 물정에 밝은",
+  "meaning_en": "Knowing how to survive in real life.",
+  "examples": [
+   {
+    "en": "He never finished school, but he's <b>street smart</b>.",
+    "ko": "학교는 못 마쳤지만 세상 물정에 밝아."
+   }
+  ],
+  "note": "반대는 book smart예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "swag",
+  "type": "슬랭",
+  "context": "일상 · 슬랭",
+  "meaning_ko": "멋, 스웨그; 공짜 기념품",
+  "meaning_en": "Cool style; or free promo items.",
+  "examples": [
+   {
+    "en": "I got so much <b>swag</b> at the event.",
+    "ko": "행사에서 기념품을 잔뜩 받았어."
+   }
+  ],
+  "note": "요즘은 '기념품'으로 더 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "that's fire",
+  "type": "슬랭",
+  "context": "SNS·인터넷",
+  "meaning_ko": "대박이다",
+  "meaning_en": "That's really good.",
+  "examples": [
+   {
+    "en": "You made this beat? <b>That's fire</b>!",
+    "ko": "이 비트 네가 만들었어? 대박이다!"
+   }
+  ],
+  "note": "불꽃 이모지와 같은 뜻이에요."
+ }
+]

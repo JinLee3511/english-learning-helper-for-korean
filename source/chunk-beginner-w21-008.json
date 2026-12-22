@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "I blinked",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 눈 감았어",
+  "meaning_en": "Your eyes closed in the photo.",
+  "examples": [
+   {
+    "en": "Take another one. <b>I blinked</b>.",
+    "ko": "한 장 더 찍어 줘. 나 눈 감았어."
+   }
+  ],
+  "note": "blink는 눈을 깜빡이다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Send me the photo",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "사진 보내 줘",
+  "meaning_en": "Asking for a copy of a picture.",
+  "examples": [
+   {
+    "en": "I look great! <b>Send me the photo</b>.",
+    "ko": "나 잘 나왔다! 사진 보내 줘."
+   }
+  ],
+  "note": "send me + 물건 순서예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Delete that one",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "그건 지워",
+  "meaning_en": "Asking to erase a photo.",
+  "examples": [
+   {
+    "en": "I look awful. <b>Delete that one</b>!",
+    "ko": "나 이상하게 나왔어. 그건 지워!"
+   }
+  ],
+  "note": "delete는 지우다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't post that",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "그거 올리지 마",
+  "meaning_en": "Asking someone not to share online.",
+  "examples": [
+   {
+    "en": "My hair is a mess. <b>Don't post that</b>!",
+    "ko": "내 머리 엉망이야. 그거 올리지 마!"
+   }
+  ],
+  "note": "SNS에 올리다는 post예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What's your username?",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "아이디가 뭐야?",
+  "meaning_en": "Asking for an account name.",
+  "examples": [
+   {
+    "en": "I'll add you. <b>What's your username?</b>",
+    "ko": "추가할게. 아이디가 뭐야?"
+   }
+  ],
+  "note": "아이디(ID)는 영어로 username이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Follow me on Instagram",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "인스타 팔로우해 줘",
+  "meaning_en": "Asking someone to follow your account.",
+  "examples": [
+   {
+    "en": "<b>Follow me on Instagram</b>! I post dog videos.",
+    "ko": "인스타 팔로우해 줘! 강아지 영상 올려."
+   }
+  ],
+  "note": "앱 이름 앞에는 on을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I followed you",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "나 너 팔로우했어",
+  "meaning_en": "You followed their account.",
+  "examples": [
+   {
+    "en": "<b>I followed you</b>. Follow me back!",
+    "ko": "나 너 팔로우했어. 너도 해 줘!"
+   }
+  ],
+  "note": "맞팔하다는 follow back이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "My phone froze",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "폰이 멈췄어",
+  "meaning_en": "The screen stopped responding.",
+  "examples": [
+   {
+    "en": "One second. <b>My phone froze</b>.",
+    "ko": "잠깐만. 폰이 멈췄어."
+   }
+  ],
+  "note": "freeze의 과거형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It won't turn on",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "안 켜져",
+  "meaning_en": "A device refuses to start.",
+  "examples": [
+   {
+    "en": "I charged it all night, but <b>it won't turn on</b>.",
+    "ko": "밤새 충전했는데 안 켜져."
+   }
+  ],
+  "note": "won't는 '도무지 ~하지 않다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you try restarting it?",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "껐다 켜 봤어?",
+  "meaning_en": "Suggesting a simple fix.",
+  "examples": [
+   {
+    "en": "It's so slow. — <b>Did you try restarting it?</b>",
+    "ko": "너무 느려. — 껐다 켜 봤어?"
+   }
+  ],
+  "note": "고객센터의 첫 질문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "The internet is down",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "인터넷이 끊겼어",
+  "meaning_en": "There's no internet connection.",
+  "examples": [
+   {
+    "en": "I can't work. <b>The internet is down</b>.",
+    "ko": "일을 못 하겠어. 인터넷이 끊겼어."
+   }
+  ],
+  "note": "서비스가 안 될 때 be down을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "The Wi-Fi is slow",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "와이파이가 느려",
+  "meaning_en": "The connection is weak.",
+  "examples": [
+   {
+    "en": "<b>The Wi-Fi is slow</b> today. Use my data.",
+    "ko": "오늘 와이파이가 느려. 내 데이터 써."
+   }
+  ],
+  "note": "slow의 반대는 fast예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I forgot my password",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "비밀번호를 잊어버렸어",
+  "meaning_en": "You can't remember it.",
+  "examples": [
+   {
+    "en": "<b>I forgot my password</b> again. How do I reset it?",
+    "ko": "비밀번호 또 잊어버렸어. 어떻게 재설정해?"
+   }
+  ],
+  "note": "reset은 재설정하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I need a new charger",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "충전기 새로 사야겠어",
+  "meaning_en": "Your charger is broken.",
+  "examples": [
+   {
+    "en": "This one's dead. <b>I need a new charger</b>.",
+    "ko": "이건 고장 났어. 새로 사야겠어."
+   }
+  ],
+  "note": "충전하다는 charge예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you fix it?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "고칠 수 있어요?",
+  "meaning_en": "Asking for a repair.",
+  "examples": [
+   {
+    "en": "My laptop won't start. <b>Can you fix it?</b>",
+    "ko": "노트북이 안 켜져요. 고칠 수 있어요?"
+   }
+  ],
+  "note": "repair보다 fix가 일상적이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Who broke this?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 누가 깼어?",
+  "meaning_en": "Asking who damaged something.",
+  "examples": [
+   {
+    "en": "<b>Who broke this?</b> — The cat did!",
+    "ko": "이거 누가 깼어? — 고양이가요!"
+   }
+  ],
+  "note": "break의 과거형은 broke예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It wasn't me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 아니야",
+  "meaning_en": "Saying you didn't do it.",
+  "examples": [
+   {
+    "en": "Who ate my cake? — <b>It wasn't me</b>!",
+    "ko": "내 케이크 누가 먹었어? — 나 아니야!"
+   }
+  ],
+  "note": "문법책과 달리 I 대신 me를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'll clean it up",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 치울게",
+  "meaning_en": "Offering to clean a mess.",
+  "examples": [
+   {
+    "en": "I spilled some milk. <b>I'll clean it up</b>.",
+    "ko": "우유를 쏟았어. 내가 치울게."
+   }
+  ],
+  "note": "clean up은 치우다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'll buy you a new one",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "새 거 사 줄게",
+  "meaning_en": "Offering to replace something.",
+  "examples": [
+   {
+    "en": "I'm so sorry. <b>I'll buy you a new one</b>.",
+    "ko": "정말 미안해. 새 거 사 줄게."
+   }
+  ],
+  "note": "buy + 사람 + 물건 순서예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'll do it later",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나중에 할게",
+  "meaning_en": "Putting something off.",
+  "examples": [
+   {
+    "en": "Clean your room! — <b>I'll do it later</b>.",
+    "ko": "방 치워! — 나중에 할게."
+   }
+  ],
+  "note": "미루는 버릇은 procrastination이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do it now",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "지금 해",
+  "meaning_en": "Telling someone not to wait.",
+  "examples": [
+   {
+    "en": "No excuses. <b>Do it now</b>.",
+    "ko": "변명하지 말고 지금 해."
+   }
+  ],
+  "note": "강한 명령이니 윗사람에게는 쓰지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "In a minute",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "조금 이따가",
+  "meaning_en": "Soon, but not right now.",
+  "examples": [
+   {
+    "en": "Dinner! — <b>In a minute</b>!",
+    "ko": "밥 먹어! — 조금 이따가!"
+   }
+  ],
+  "note": "영국 사람들은 In a sec도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Stop playing games",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "게임 그만해",
+  "meaning_en": "Telling a child to stop gaming.",
+  "examples": [
+   {
+    "en": "<b>Stop playing games</b> and do your homework.",
+    "ko": "게임 그만하고 숙제해."
+   }
+  ],
+  "note": "비유로 '장난 그만 쳐'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Ask your father",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "아빠한테 물어봐",
+  "meaning_en": "A parent passing the question on.",
+  "examples": [
+   {
+    "en": "Can I go? — <b>Ask your father</b>.",
+    "ko": "가도 돼요? — 아빠한테 물어봐."
+   }
+  ],
+  "note": "부모님들이 결정을 미룰 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Finish your vegetables",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "채소 다 먹어",
+  "meaning_en": "Telling a child to eat everything.",
+  "examples": [
+   {
+    "en": "No dessert yet. <b>Finish your vegetables</b>.",
+    "ko": "디저트는 아직이야. 채소 다 먹어."
+   }
+  ],
+  "note": "finish는 '다 먹다'도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "No phones at the table",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "식탁에서 폰은 안 돼",
+  "meaning_en": "A family rule at meals.",
+  "examples": [
+   {
+    "en": "Put it away. <b>No phones at the table</b>.",
+    "ko": "치워. 식탁에서 폰은 안 돼."
+   }
+  ],
+  "note": "No + 명사로 규칙을 짧게 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Eat over your plate",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "접시 위에서 먹어",
+  "meaning_en": "Telling a child not to drop crumbs.",
+  "examples": [
+   {
+    "en": "You're making a mess. <b>Eat over your plate</b>.",
+    "ko": "다 흘리잖아. 접시 위에서 먹어."
+   }
+  ],
+  "note": "over는 '~ 위쪽에서'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Blow on it",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "호호 불어",
+  "meaning_en": "Cooling hot food with your breath.",
+  "examples": [
+   {
+    "en": "It's hot. <b>Blow on it</b> first.",
+    "ko": "뜨거워. 먼저 호호 불어."
+   }
+  ],
+  "note": "blow는 불다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Wipe your mouth",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "입 닦아",
+  "meaning_en": "Telling a child to clean their mouth.",
+  "examples": [
+   {
+    "en": "You have sauce on your face. <b>Wipe your mouth</b>.",
+    "ko": "얼굴에 소스 묻었어. 입 닦아."
+   }
+  ],
+  "note": "wipe는 닦아 내다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Go wash your hands",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "가서 손 씻어",
+  "meaning_en": "Telling a child to clean their hands.",
+  "examples": [
+   {
+    "en": "You were outside. <b>Go wash your hands</b>.",
+    "ko": "밖에 있었잖아. 가서 손 씻어."
+   }
+  ],
+  "note": "go + 동사원형은 '가서 ~해'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you flush?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "물 내렸어?",
+  "meaning_en": "Asking about the toilet.",
+  "examples": [
+   {
+    "en": "Hey, <b>did you flush?</b> — Oops!",
+    "ko": "야, 물 내렸어? — 앗!"
+   }
+  ],
+  "note": "flush는 변기 물을 내리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Bless you",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "(재채기했을 때) 몸조심하세요",
+  "meaning_en": "What you say when someone sneezes.",
+  "examples": [
+   {
+    "en": "Achoo! — <b>Bless you</b>!",
+    "ko": "에취! — 블레스 유!"
+   }
+  ],
+  "note": "답은 Thank you예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Are you feeling okay?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "몸은 괜찮아?",
+  "meaning_en": "Asking about someone's health.",
+  "examples": [
+   {
+    "en": "You look pale. <b>Are you feeling okay?</b>",
+    "ko": "얼굴이 창백해. 괜찮아?"
+   }
+  ],
+  "note": "몸 상태를 물을 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Open wide",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "아~ 크게 벌리세요",
+  "meaning_en": "A dentist asking you to open your mouth.",
+  "examples": [
+   {
+    "en": "Okay, <b>open wide</b>. Good.",
+    "ko": "자, 아~ 크게 벌리세요. 좋아요."
+   }
+  ],
+  "note": "치과 단골 표현이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "This won't hurt",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "안 아플 거예요",
+  "meaning_en": "A nurse calming a patient.",
+  "examples": [
+   {
+    "en": "Relax. <b>This won't hurt</b> at all.",
+    "ko": "긴장 푸세요. 하나도 안 아플 거예요."
+   }
+  ],
+  "note": "hurt는 아프다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Where does it hurt?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "어디가 아프세요?",
+  "meaning_en": "A doctor asking about pain.",
+  "examples": [
+   {
+    "en": "<b>Where does it hurt?</b> — My lower back.",
+    "ko": "어디가 아프세요? — 허리요."
+   }
+  ],
+  "note": "답할 땐 My ~ hurts라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I twisted my ankle",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "발목을 삐었어",
+  "meaning_en": "You hurt your ankle.",
+  "examples": [
+   {
+    "en": "I can't run. <b>I twisted my ankle</b>.",
+    "ko": "못 뛰어. 발목을 삐었어."
+   }
+  ],
+  "note": "sprain도 '삐다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's bleeding",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "피가 나",
+  "meaning_en": "Blood is coming out.",
+  "examples": [
+   {
+    "en": "I cut my finger. <b>It's bleeding</b>!",
+    "ko": "손가락 베었어. 피가 나!"
+   }
+  ],
+  "note": "코피가 나다는 My nose is bleeding이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I feel like throwing up",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "토할 것 같아",
+  "meaning_en": "You feel sick to your stomach.",
+  "examples": [
+   {
+    "en": "Stop the car. <b>I feel like throwing up</b>.",
+    "ko": "차 세워. 토할 것 같아."
+   }
+  ],
+  "note": "overeat는 콩글리시 '오바이트'와 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I think I caught a cold",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "감기 걸린 것 같아",
+  "meaning_en": "You're getting sick.",
+  "examples": [
+   {
+    "en": "My nose is running. <b>I think I caught a cold</b>.",
+    "ko": "콧물이 나. 감기 걸린 것 같아."
+   }
+  ],
+  "note": "걸리는 순간은 catch, 상태는 have예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Drink lots of water",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "물 많이 마셔",
+  "meaning_en": "Advice for staying healthy.",
+  "examples": [
+   {
+    "en": "Rest and <b>drink lots of water</b>.",
+    "ko": "쉬고 물 많이 마셔."
+   }
+  ],
+  "note": "아픈 사람에게 흔히 하는 조언이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Get well soon",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "얼른 나아",
+  "meaning_en": "Wishing a sick person well.",
+  "examples": [
+   {
+    "en": "<b>Get well soon</b>! We miss you.",
+    "ko": "얼른 나아! 보고 싶어."
+   }
+  ],
+  "note": "병문안 카드에 적는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm allergic to peanuts",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "땅콩 알레르기가 있어요",
+  "meaning_en": "Peanuts make you sick.",
+  "examples": [
+   {
+    "en": "Does this have nuts? <b>I'm allergic to peanuts</b>.",
+    "ko": "견과류 들었어요? 땅콩 알레르기가 있어요."
+   }
+  ],
+  "note": "allergic은 '얼러직'으로 발음해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I don't eat meat",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "고기를 안 먹어요",
+  "meaning_en": "You avoid meat.",
+  "examples": [
+   {
+    "en": "<b>I don't eat meat</b>. Do you have a salad?",
+    "ko": "고기를 안 먹어요. 샐러드 있어요?"
+   }
+  ],
+  "note": "채식주의자는 vegetarian이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I quit smoking",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "담배 끊었어",
+  "meaning_en": "You stopped smoking.",
+  "examples": [
+   {
+    "en": "Want one? — No, <b>I quit smoking</b>.",
+    "ko": "한 대 줄까? — 아니, 담배 끊었어."
+   }
+  ],
+  "note": "quit의 과거형도 quit이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I don't drink",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "저는 술을 안 마셔요",
+  "meaning_en": "You don't have alcohol.",
+  "examples": [
+   {
+    "en": "Beer? — No thanks, <b>I don't drink</b>.",
+    "ko": "맥주? — 괜찮아요, 술을 안 마셔요."
+   }
+  ],
+  "note": "drink만 써도 '술을 마시다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I work out three times a week",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "일주일에 세 번 운동해",
+  "meaning_en": "Saying how often you exercise.",
+  "examples": [
+   {
+    "en": "You look fit! — <b>I work out three times a week</b>.",
+    "ko": "몸 좋다! — 일주일에 세 번 운동해."
+   }
+  ],
+  "note": "work out은 헬스 등 운동하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you braid my hair?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "머리 좀 땋아 줄래?",
+  "meaning_en": "Asking for a braid.",
+  "examples": [
+   {
+    "en": "Mom, <b>can you braid my hair?</b> — Sit down, then.",
+    "ko": "엄마, 머리 좀 땋아 줄래요? — 그럼 앉아 봐."
+   }
+  ],
+  "note": "braid는 땋다, 땋은 머리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I need to do laundry",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "빨래해야 해",
+  "meaning_en": "You must wash clothes.",
+  "examples": [
+   {
+    "en": "I have no socks. <b>I need to do laundry</b>.",
+    "ko": "양말이 없어. 빨래해야 해."
+   }
+  ],
+  "note": "do the laundry는 빨래하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is the laundry done?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "빨래 다 됐어?",
+  "meaning_en": "Asking if the washing is finished.",
+  "examples": [
+   {
+    "en": "<b>Is the laundry done?</b> — It's still in the dryer.",
+    "ko": "빨래 다 됐어? — 아직 건조기에 있어."
+   }
+  ],
+  "note": "done은 '다 된'이에요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "Your shirt is inside out",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "셔츠 뒤집어 입었어",
+  "meaning_en": "The inside is showing.",
+  "examples": [
+   {
+    "en": "Um, <b>your shirt is inside out</b>.",
+    "ko": "저기, 셔츠 뒤집어 입었어."
+   }
+  ],
+  "note": "앞뒤가 바뀐 건 backwards예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You have something on your face",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "얼굴에 뭐 묻었어",
+  "meaning_en": "Telling someone their face is dirty.",
+  "examples": [
+   {
+    "en": "Wait, <b>you have something on your face</b>. Right there.",
+    "ko": "잠깐, 얼굴에 뭐 묻었어. 거기."
+   }
+  ],
+  "note": "손으로 위치를 가리키며 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You have something in your teeth",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이에 뭐 꼈어",
+  "meaning_en": "Telling someone about food in their teeth.",
+  "examples": [
+   {
+    "en": "Psst, <b>you have something in your teeth</b>.",
+    "ko": "저기, 이에 뭐 꼈어."
+   }
+  ],
+  "note": "조용히 알려 주는 게 예의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Zip up your jacket",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "재킷 지퍼 올려",
+  "meaning_en": "Telling someone to close a jacket.",
+  "examples": [
+   {
+    "en": "It's windy. <b>Zip up your jacket</b>.",
+    "ko": "바람 불어. 지퍼 올려."
+   }
+  ],
+  "note": "내리다는 unzip이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Take off your hat",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "모자 벗어",
+  "meaning_en": "Asking someone to remove a hat.",
+  "examples": [
+   {
+    "en": "<b>Take off your hat</b> in class, please.",
+    "ko": "수업 중엔 모자를 벗으세요."
+   }
+  ],
+  "note": "take off는 벗다, 이륙하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I had a strange dream",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이상한 꿈 꿨어",
+  "meaning_en": "You dreamed something odd.",
+  "examples": [
+   {
+    "en": "<b>I had a strange dream</b> about a talking fish.",
+    "ko": "말하는 물고기가 나오는 이상한 꿈을 꿨어."
+   }
+  ],
+  "note": "꿈을 꾸다는 have a dream이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I had a nightmare",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "악몽을 꿨어",
+  "meaning_en": "You had a scary dream.",
+  "examples": [
+   {
+    "en": "Can I sleep here? <b>I had a nightmare</b>.",
+    "ko": "여기서 자도 돼요? 악몽을 꿨어요."
+   }
+  ],
+  "note": "nightmare는 악몽이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I couldn't fall asleep",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "잠이 안 왔어",
+  "meaning_en": "You stayed awake.",
+  "examples": [
+   {
+    "en": "Too much coffee. <b>I couldn't fall asleep</b>.",
+    "ko": "커피를 너무 마셨어. 잠이 안 오더라."
+   }
+  ],
+  "note": "fall asleep은 잠들다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you sleep well?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "잘 잤어?",
+  "meaning_en": "A morning question.",
+  "examples": [
+   {
+    "en": "Good morning! <b>Did you sleep well?</b>",
+    "ko": "좋은 아침! 잘 잤어?"
+   }
+  ],
+  "note": "손님에게도 자주 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I need a nap",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "낮잠 좀 자야겠다",
+  "meaning_en": "You want a short sleep.",
+  "examples": [
+   {
+    "en": "I'm so tired. <b>I need a nap</b>.",
+    "ko": "너무 피곤해. 낮잠 좀 자야겠다."
+   }
+  ],
+  "note": "낮잠 자다는 take a nap이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm going to bed",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 자러 갈게",
+  "meaning_en": "Saying you'll sleep now.",
+  "examples": [
+   {
+    "en": "Good night. <b>I'm going to bed</b>.",
+    "ko": "잘 자. 나 자러 갈게."
+   }
+  ],
+  "note": "bed 앞에 관사를 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Set the alarm for seven",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "알람 7시로 맞춰",
+  "meaning_en": "Setting a wake-up time.",
+  "examples": [
+   {
+    "en": "<b>Set the alarm for seven</b>. We leave at eight.",
+    "ko": "알람 7시로 맞춰. 8시에 나가야 해."
+   }
+  ],
+  "note": "set은 맞추다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What's the date?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "며칠이야?",
+  "meaning_en": "Asking the calendar date.",
+  "examples": [
+   {
+    "en": "<b>What's the date?</b> — It's the fifth.",
+    "ko": "며칠이야? — 5일이야."
+   }
+  ],
+  "note": "요일은 What day is it?이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's already Friday",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "벌써 금요일이네",
+  "meaning_en": "Time passed quickly.",
+  "examples": [
+   {
+    "en": "I can't believe <b>it's already Friday</b>!",
+    "ko": "벌써 금요일이라니!"
+   }
+  ],
+  "note": "already는 벌써예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "When's your birthday?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "생일이 언제야?",
+  "meaning_en": "Asking someone's birthday.",
+  "examples": [
+   {
+    "en": "<b>When's your birthday?</b> — March ninth.",
+    "ko": "생일이 언제야? — 3월 9일."
+   }
+  ],
+  "note": "날짜는 서수로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Happy belated birthday",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "늦었지만 생일 축하해",
+  "meaning_en": "A late birthday wish.",
+  "examples": [
+   {
+    "en": "<b>Happy belated birthday</b>! I'm so sorry I forgot.",
+    "ko": "늦었지만 생일 축하해! 깜빡해서 미안해."
+   }
+  ],
+  "note": "belated는 뒤늦은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you like it?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "마음에 들어?",
+  "meaning_en": "Asking about a gift or thing.",
+  "examples": [
+   {
+    "en": "I made it for you. <b>Do you like it?</b>",
+    "ko": "널 위해 만들었어. 마음에 들어?"
+   }
+  ],
+  "note": "선물을 주고 나서 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's perfect",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "완벽해",
+  "meaning_en": "It's exactly right.",
+  "examples": [
+   {
+    "en": "Thank you! <b>It's perfect</b>!",
+    "ko": "고마워! 완벽해!"
+   }
+  ],
+  "note": "선물이나 옷, 장소에 다 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Merry Christmas",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "메리 크리스마스",
+  "meaning_en": "A Christmas greeting.",
+  "examples": [
+   {
+    "en": "<b>Merry Christmas</b>! Here's your present.",
+    "ko": "메리 크리스마스! 여기 선물이야."
+   }
+  ],
+  "note": "종교를 가리지 않으려면 Happy holidays라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Happy New Year",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "새해 복 많이 받아",
+  "meaning_en": "A New Year greeting.",
+  "examples": [
+   {
+    "en": "<b>Happy New Year</b>! I hope it's a good one.",
+    "ko": "새해 복 많이 받아! 좋은 한 해 되길."
+   }
+  ],
+  "note": "답도 Happy New Year!로 하면 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Congratulations on your wedding",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "결혼 축하해요",
+  "meaning_en": "Congratulating a couple.",
+  "examples": [
+   {
+    "en": "<b>Congratulations on your wedding</b>! You look beautiful.",
+    "ko": "결혼 축하해요! 정말 아름다워요."
+   }
+  ],
+  "note": "항상 복수형 congratulations예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Congratulations on graduating",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "졸업 축하해",
+  "meaning_en": "Congratulating a graduate.",
+  "examples": [
+   {
+    "en": "<b>Congratulations on graduating</b>! What's next?",
+    "ko": "졸업 축하해! 다음 계획은 뭐야?"
+   }
+  ],
+  "note": "on 뒤에 명사나 -ing가 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm so nervous",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "너무 떨려",
+  "meaning_en": "You feel very anxious.",
+  "examples": [
+   {
+    "en": "<b>I'm so nervous</b>! My hands are shaking.",
+    "ko": "너무 떨려! 손이 덜덜 떨려."
+   }
+  ],
+  "note": "면접·발표 전에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm scared of spiders",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "난 거미가 무서워",
+  "meaning_en": "You fear spiders.",
+  "examples": [
+   {
+    "en": "Get it out! <b>I'm scared of spiders</b>.",
+    "ko": "내보내 줘! 난 거미가 무서워."
+   }
+  ],
+  "note": "scared of 뒤에 무서운 대상이 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm afraid of heights",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "난 고소공포증이 있어",
+  "meaning_en": "You fear high places.",
+  "examples": [
+   {
+    "en": "I'll wait here. <b>I'm afraid of heights</b>.",
+    "ko": "난 여기서 기다릴게. 높은 데가 무서워."
+   }
+  ],
+  "note": "height는 높이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't be scared",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "겁먹지 마",
+  "meaning_en": "Comforting a frightened person.",
+  "examples": [
+   {
+    "en": "<b>Don't be scared</b>. I'm right here.",
+    "ko": "겁먹지 마. 내가 여기 있잖아."
+   }
+  ],
+  "note": "scared는 겁먹은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm a little worried",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "조금 걱정돼",
+  "meaning_en": "You feel some worry.",
+  "examples": [
+   {
+    "en": "He's not answering. <b>I'm a little worried</b>.",
+    "ko": "전화를 안 받네. 조금 걱정돼."
+   }
+  ],
+  "note": "worried about + 대상이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm sorry about yesterday",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "어제 일은 미안해",
+  "meaning_en": "Apologizing for a past act.",
+  "examples": [
+   {
+    "en": "<b>I'm sorry about yesterday</b>. I was tired.",
+    "ko": "어제 일은 미안해. 피곤해서 그랬어."
+   }
+  ],
+  "note": "about 뒤에 미안한 일이 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Thanks for waiting",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "기다려 줘서 고마워",
+  "meaning_en": "Thanking someone for their patience.",
+  "examples": [
+   {
+    "en": "<b>Thanks for waiting</b>! I'm ready now.",
+    "ko": "기다려 줘서 고마워! 이제 준비됐어."
+   }
+  ],
+  "note": "Sorry for being late 대신 쓰면 긍정적이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Thank you for coming",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "와 줘서 고마워요",
+  "meaning_en": "Thanking a guest.",
+  "examples": [
+   {
+    "en": "<b>Thank you for coming</b>! Did you have fun?",
+    "ko": "와 줘서 고마워요! 재미있었어요?"
+   }
+  ],
+  "note": "주인이 손님에게 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It was good to see you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "만나서 반가웠어",
+  "meaning_en": "Said when leaving a friend.",
+  "examples": [
+   {
+    "en": "<b>It was good to see you</b>. Let's meet again soon.",
+    "ko": "만나서 반가웠어. 곧 또 보자."
+   }
+  ],
+  "note": "처음 만난 사람은 It was nice meeting you예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "See you later",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "나중에 봐",
+  "meaning_en": "A casual goodbye.",
+  "examples": [
+   {
+    "en": "I have to run. <b>See you later</b>!",
+    "ko": "나 가야 해. 나중에 봐!"
+   }
+  ],
+  "note": "꼭 다시 볼 약속이 없어도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "See you next week",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "다음 주에 봐",
+  "meaning_en": "Goodbye until next week.",
+  "examples": [
+   {
+    "en": "Good class today. <b>See you next week</b>!",
+    "ko": "오늘 수업 좋았어요. 다음 주에 봐요!"
+   }
+  ],
+  "note": "See you + 때로 인사해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Have a safe trip",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "조심히 다녀와",
+  "meaning_en": "Wishing a traveler well.",
+  "examples": [
+   {
+    "en": "<b>Have a safe trip</b>! Call me when you land.",
+    "ko": "조심히 다녀와! 도착하면 전화해."
+   }
+  ],
+  "note": "Have a + 형용사 + 명사 틀이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Have a nice day",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "좋은 하루 보내세요",
+  "meaning_en": "A polite goodbye.",
+  "examples": [
+   {
+    "en": "Here's your change. <b>Have a nice day</b>!",
+    "ko": "거스름돈이요. 좋은 하루 보내세요!"
+   }
+  ],
+  "note": "답은 You too예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'll miss you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "보고 싶을 거야",
+  "meaning_en": "Said before parting.",
+  "examples": [
+   {
+    "en": "Don't go! <b>I'll miss you</b>.",
+    "ko": "가지 마! 보고 싶을 거야."
+   }
+  ],
+  "note": "공항 작별 인사로 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're late",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "늦었네",
+  "meaning_en": "Telling someone they didn't come on time.",
+  "examples": [
+   {
+    "en": "<b>You're late</b>. The movie already started.",
+    "ko": "늦었네. 영화 벌써 시작했어."
+   }
+  ],
+  "note": "10분 늦으면 ten minutes late예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're early",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "일찍 왔네",
+  "meaning_en": "Someone came before the set time.",
+  "examples": [
+   {
+    "en": "Oh, <b>you're early</b>! I'm not ready.",
+    "ko": "어, 일찍 왔네! 나 준비 안 됐는데."
+   }
+  ],
+  "note": "on time은 정각에예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're so sweet",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너 정말 다정하다",
+  "meaning_en": "Thanking someone kind.",
+  "examples": [
+   {
+    "en": "Flowers for me? <b>You're so sweet</b>!",
+    "ko": "나 주는 꽃이야? 정말 다정하다!"
+   }
+  ],
+  "note": "sweet은 '다정한'이란 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're so funny",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너 진짜 웃긴다",
+  "meaning_en": "Someone makes you laugh.",
+  "examples": [
+   {
+    "en": "Stop it! <b>You're so funny</b>.",
+    "ko": "그만해! 너 진짜 웃겨."
+   }
+  ],
+  "note": "funny는 '이상한'이란 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're a good cook",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "요리 잘하시네요",
+  "meaning_en": "Praising someone's cooking.",
+  "examples": [
+   {
+    "en": "This is amazing. <b>You're a good cook</b>!",
+    "ko": "정말 맛있어요. 요리 잘하시네요!"
+   }
+  ],
+  "note": "cook은 요리하는 사람, cooker는 조리 기구예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're not listening",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내 말 안 듣고 있잖아",
+  "meaning_en": "Complaining that someone isn't paying attention.",
+  "examples": [
+   {
+    "en": "Hello? <b>You're not listening</b>!",
+    "ko": "여보세요? 내 말 안 듣고 있잖아!"
+   }
+  ],
+  "note": "상대가 폰만 볼 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're standing on my foot",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "제 발 밟고 계세요",
+  "meaning_en": "Telling someone to move their foot.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>you're standing on my foot</b>.",
+    "ko": "저기요, 제 발 밟고 계세요."
+   }
+  ],
+  "note": "step on은 밟다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You dropped something",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뭐 떨어뜨리셨어요",
+  "meaning_en": "Telling someone they lost a thing.",
+  "examples": [
+   {
+    "en": "Excuse me! <b>You dropped something</b>.",
+    "ko": "저기요! 뭐 떨어뜨리셨어요."
+   }
+  ],
+  "note": "길에서 친절하게 알려 줄 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You forgot your bag",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "가방 두고 가셨어요",
+  "meaning_en": "Telling someone they left a bag.",
+  "examples": [
+   {
+    "en": "Wait! <b>You forgot your bag</b>!",
+    "ko": "잠깐만요! 가방 두고 가셨어요!"
+   }
+  ],
+  "note": "left를 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You go first",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너 먼저 해",
+  "meaning_en": "Letting someone go before you.",
+  "examples": [
+   {
+    "en": "I'm scared. <b>You go first</b>.",
+    "ko": "무서워. 너 먼저 해."
+   }
+  ],
+  "note": "양보할 땐 After you도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You have a lovely home",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "집이 참 예뻐요",
+  "meaning_en": "Complimenting a host.",
+  "examples": [
+   {
+    "en": "Thanks for inviting us. <b>You have a lovely home</b>.",
+    "ko": "초대해 주셔서 감사해요. 집이 참 예뻐요."
+   }
+  ],
+  "note": "초대받았을 때 꼭 해 보세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You have beautiful eyes",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "눈이 정말 예뻐요",
+  "meaning_en": "Complimenting someone's eyes.",
+  "examples": [
+   {
+    "en": "I have to say, <b>you have beautiful eyes</b>.",
+    "ko": "이 말은 해야겠어요. 눈이 정말 예뻐요."
+   }
+  ],
+  "note": "친하지 않으면 부담스러울 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I don't remember your name",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "성함이 기억이 안 나네요",
+  "meaning_en": "Admitting you forgot a name.",
+  "examples": [
+   {
+    "en": "I'm so sorry, but <b>I don't remember your name</b>.",
+    "ko": "정말 죄송한데 성함이 기억이 안 나네요."
+   }
+  ],
+  "note": "솔직하게 묻는 게 낫죠."
+ },
+ {
+  "level": "beginner",
+  "expression": "This is my friend Mina",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이쪽은 내 친구 미나야",
+  "meaning_en": "Introducing a friend.",
+  "examples": [
+   {
+    "en": "Mom, <b>this is my friend Mina</b>.",
+    "ko": "엄마, 이쪽은 내 친구 미나예요."
+   }
+  ],
+  "note": "사람을 소개할 땐 This is예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "Do you have a table by the window?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "창가 자리 있어요?",
+  "meaning_en": "Asking for a seat near the window.",
+  "examples": [
+   {
+    "en": "Hi, two of us. <b>Do you have a table by the window?</b>",
+    "ko": "두 명이요. 창가 자리 있어요?"
+   }
+  ],
+  "note": "by는 '~ 옆에'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can we sit over there?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "저쪽에 앉아도 돼요?",
+  "meaning_en": "Asking to choose a different seat.",
+  "examples": [
+   {
+    "en": "It's cold by the door. <b>Can we sit over there?</b>",
+    "ko": "문 옆이 추워서요. 저쪽에 앉아도 돼요?"
+   }
+  ],
+  "note": "over there로 손짓하며 자리를 가리켜요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is there a wait?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "기다려야 하나요?",
+  "meaning_en": "Asking if you must wait for a table.",
+  "examples": [
+   {
+    "en": "Wow, it's packed. <b>Is there a wait?</b>",
+    "ko": "와, 꽉 찼네요. 기다려야 하나요?"
+   }
+  ],
+  "note": "이어서 How long is the wait?로 시간을 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "We haven't decided yet",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "아직 못 정했어요",
+  "meaning_en": "Telling the waiter you need more time.",
+  "examples": [
+   {
+    "en": "Sorry, <b>We haven't decided yet</b>. Can you come back in a minute?",
+    "ko": "죄송해요, 아직 못 정했어요. 조금 있다 와 주실래요?"
+   }
+  ],
+  "note": "주문받으러 왔을 때 쓰는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What's in this dish?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "이 요리엔 뭐가 들어가요?",
+  "meaning_en": "Asking about ingredients.",
+  "examples": [
+   {
+    "en": "<b>What's in this dish?</b> I'm allergic to nuts.",
+    "ko": "이 요리엔 뭐가 들어가요? 견과류 알레르기가 있어서요."
+   }
+  ],
+  "note": "dish는 접시 말고 '요리'라는 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is it very spicy?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "많이 매워요?",
+  "meaning_en": "Asking how hot the food is.",
+  "examples": [
+   {
+    "en": "The red one looks good. <b>Is it very spicy?</b>",
+    "ko": "빨간 거 맛있어 보여요. 많이 매워요?"
+   }
+  ],
+  "note": "덜 맵게는 Can you make it less spicy?예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I get this without onions?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "양파 빼고 주실 수 있어요?",
+  "meaning_en": "Asking to remove an ingredient.",
+  "examples": [
+   {
+    "en": "I'll have the burger. <b>Can I get this without onions?</b>",
+    "ko": "버거 주세요. 양파 빼고 될까요?"
+   }
+  ],
+  "note": "without 대신 no onions, please도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Could we get some extra napkins?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "냅킨 좀 더 주시겠어요?",
+  "meaning_en": "Asking for more napkins.",
+  "examples": [
+   {
+    "en": "My son spilled his drink. <b>Could we get some extra napkins?</b>",
+    "ko": "아들이 음료를 쏟았어요. 냅킨 좀 더 주시겠어요?"
+   }
+  ],
+  "note": "extra는 '추가의'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Are you still serving breakfast?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "아침 메뉴 아직 돼요?",
+  "meaning_en": "Asking if breakfast is available.",
+  "examples": [
+   {
+    "en": "Hi, <b>Are you still serving breakfast?</b>",
+    "ko": "안녕하세요, 아침 메뉴 아직 돼요?"
+   }
+  ],
+  "note": "serve는 음식을 제공하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How would you like your eggs?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "계란은 어떻게 해 드릴까요?",
+  "meaning_en": "Asking how to cook eggs.",
+  "examples": [
+   {
+    "en": "<b>How would you like your eggs?</b> — Scrambled, please.",
+    "ko": "계란은 어떻게 해 드릴까요? — 스크램블로요."
+   }
+  ],
+  "note": "fried, boiled, sunny-side up 등으로 답해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is this seat free?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여기 자리 비었어요?",
+  "meaning_en": "Asking if you can sit there.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>Is this seat free?</b> — Sure, go ahead.",
+    "ko": "실례지만 자리 비었어요? — 네, 앉으세요."
+   }
+  ],
+  "note": "free는 '비어 있는'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I borrow this chair?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이 의자 가져가도 돼요?",
+  "meaning_en": "Asking to take a chair from a table.",
+  "examples": [
+   {
+    "en": "Sorry, <b>Can I borrow this chair?</b> — It's all yours.",
+    "ko": "저기, 이 의자 가져가도 돼요? — 그러세요."
+   }
+  ],
+  "note": "카페에서 옆 테이블 의자를 쓸 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is there an outlet nearby?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "근처에 콘센트 있어요?",
+  "meaning_en": "Asking where to plug something in.",
+  "examples": [
+   {
+    "en": "My laptop's dying. <b>Is there an outlet nearby?</b>",
+    "ko": "노트북 배터리가 다 됐어요. 근처에 콘센트 있어요?"
+   }
+  ],
+  "note": "consent는 콩글리시, outlet이나 socket이 맞아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Which bus goes downtown?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "시내 가는 버스가 뭐예요?",
+  "meaning_en": "Asking for the right bus.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>Which bus goes downtown?</b>",
+    "ko": "실례지만 시내 가는 버스가 뭐예요?"
+   }
+  ],
+  "note": "downtown 앞에는 to를 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Does this bus go to the airport?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "이 버스 공항 가요?",
+  "meaning_en": "Checking the bus route.",
+  "examples": [
+   {
+    "en": "<b>Does this bus go to the airport?</b> — No, you need the 12.",
+    "ko": "이 버스 공항 가요? — 아뇨, 12번 타셔야 해요."
+   }
+  ],
+  "note": "타기 전 기사에게 묻는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Where do I get off?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "어디서 내려요?",
+  "meaning_en": "Asking for your stop.",
+  "examples": [
+   {
+    "en": "I'm going to City Hall. <b>Where do I get off?</b>",
+    "ko": "시청 가는데, 어디서 내려요?"
+   }
+  ],
+  "note": "get off는 버스·지하철에서 내리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "When's the last train?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "막차가 언제예요?",
+  "meaning_en": "Asking the time of the final train.",
+  "examples": [
+   {
+    "en": "It's almost midnight. <b>When's the last train?</b>",
+    "ko": "거의 자정이네. 막차가 언제예요?"
+   }
+  ],
+  "note": "첫차는 the first train이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I think we missed our stop",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "우리 내릴 데 지나친 것 같아",
+  "meaning_en": "Saying you went too far.",
+  "examples": [
+   {
+    "en": "Wait, <b>I think we missed our stop</b>. Let's get off here.",
+    "ko": "잠깐, 우리 지나친 것 같아. 여기서 내리자."
+   }
+  ],
+  "note": "stop은 정류장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Could you take us to this address?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "이 주소로 가 주시겠어요?",
+  "meaning_en": "Telling a taxi driver where to go.",
+  "examples": [
+   {
+    "en": "<b>Could you take us to this address?</b> It's near the river.",
+    "ko": "이 주소로 가 주시겠어요? 강 근처예요."
+   }
+  ],
+  "note": "주소를 보여 주며 말하면 쉬워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How long does it take to walk?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "걸어서 얼마나 걸려요?",
+  "meaning_en": "Asking about walking time.",
+  "examples": [
+   {
+    "en": "Is the museum far? <b>How long does it take to walk?</b>",
+    "ko": "박물관 멀어요? 걸어서 얼마나 걸려요?"
+   }
+  ],
+  "note": "It takes ten minutes처럼 답해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's right around the corner",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "바로 모퉁이 돌면 있어요",
+  "meaning_en": "Saying a place is very near.",
+  "examples": [
+   {
+    "en": "The bank? <b>It's right around the corner</b>.",
+    "ko": "은행이요? 바로 모퉁이 돌면 있어요."
+   }
+  ],
+  "note": "시간상 '코앞'이라는 뜻으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Could I get a wake-up call?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "모닝콜 부탁드려도 될까요?",
+  "meaning_en": "Asking the hotel to wake you.",
+  "examples": [
+   {
+    "en": "<b>Could I get a wake-up call?</b> Six thirty, please.",
+    "ko": "모닝콜 될까요? 6시 반이요."
+   }
+  ],
+  "note": "morning call은 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Would you take a picture of us?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "저희 사진 좀 찍어 주실래요?",
+  "meaning_en": "Asking a stranger for a photo.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>Would you take a picture of us?</b>",
+    "ko": "실례지만 저희 사진 좀 찍어 주실래요?"
+   }
+  ],
+  "note": "찍어 준 뒤 Want me to take one of you?라고 답례해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "One more, please",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "한 장만 더요",
+  "meaning_en": "Asking for another photo or item.",
+  "examples": [
+   {
+    "en": "That's great! <b>One more, please</b>.",
+    "ko": "잘 나왔어요! 한 장만 더요."
+   }
+  ],
+  "note": "사진, 음료 등 무엇이든 하나 더 부탁할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do I need a ticket for this?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "이거 표 있어야 해요?",
+  "meaning_en": "Asking if entry needs a ticket.",
+  "examples": [
+   {
+    "en": "The garden looks lovely. <b>Do I need a ticket for this?</b>",
+    "ko": "정원 예쁘네요. 표 있어야 해요?"
+   }
+  ],
+  "note": "무료면 No, it's free라고 답해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What time do you close?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "몇 시에 닫아요?",
+  "meaning_en": "Asking about closing time.",
+  "examples": [
+   {
+    "en": "<b>What time do you close?</b> — We're open till nine.",
+    "ko": "몇 시에 닫아요? — 9시까지 해요."
+   }
+  ],
+  "note": "여는 시간은 What time do you open?이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's too tight",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "너무 껴요",
+  "meaning_en": "Clothes are too small.",
+  "examples": [
+   {
+    "en": "I like the color, but <b>It's too tight</b>.",
+    "ko": "색은 좋은데 너무 껴요."
+   }
+  ],
+  "note": "반대로 헐렁하면 too loose예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you need the receipt?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "영수증 필요하세요?",
+  "meaning_en": "Asking about proof of purchase.",
+  "examples": [
+   {
+    "en": "I'd like to return this. <b>Do you need the receipt?</b>",
+    "ko": "이거 반품할게요. 영수증 필요하세요?"
+   }
+  ],
+  "note": "receipt의 p는 소리 내지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I don't need a bag",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "봉투는 필요 없어요",
+  "meaning_en": "Refusing a shopping bag.",
+  "examples": [
+   {
+    "en": "Thanks, <b>I don't need a bag</b>.",
+    "ko": "감사해요, 봉투는 필요 없어요."
+   }
+  ],
+  "note": "계산대에서 바로 쓸 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I've been sick since Monday",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "월요일부터 아팠어요",
+  "meaning_en": "Saying how long you've been ill.",
+  "examples": [
+   {
+    "en": "<b>I've been sick since Monday</b>, and I still have a fever.",
+    "ko": "월요일부터 아팠고 아직 열이 있어요."
+   }
+  ],
+  "note": "since는 시작 시점과 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It hurts when I swallow",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "삼킬 때 아파요",
+  "meaning_en": "Describing throat pain.",
+  "examples": [
+   {
+    "en": "My throat is red, and <b>It hurts when I swallow</b>.",
+    "ko": "목이 빨갛고 삼킬 때 아파요."
+   }
+  ],
+  "note": "It hurts when I ~ 틀로 증상을 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How often should I take this?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "이거 얼마나 자주 먹어요?",
+  "meaning_en": "Asking about medicine.",
+  "examples": [
+   {
+    "en": "<b>How often should I take this?</b> — Twice a day, after meals.",
+    "ko": "얼마나 자주 먹어요? — 하루 두 번 식후에요."
+   }
+  ],
+  "note": "약은 eat이 아니라 take예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do I need a prescription?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "처방전 있어야 해요?",
+  "meaning_en": "Asking if a doctor's note is needed.",
+  "examples": [
+   {
+    "en": "I want these eye drops. <b>Do I need a prescription?</b>",
+    "ko": "이 안약 주세요. 처방전 있어야 해요?"
+   }
+  ],
+  "note": "prescription은 처방전이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'd like to see a doctor",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "진료받고 싶어요",
+  "meaning_en": "Asking for a medical visit.",
+  "examples": [
+   {
+    "en": "Hi, <b>I'd like to see a doctor</b>. Do you have anything today?",
+    "ko": "안녕하세요, 진료받고 싶은데 오늘 자리 있어요?"
+   }
+  ],
+  "note": "see a doctor가 '병원 가다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Does your stomach still hurt?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "아직도 배 아파?",
+  "meaning_en": "Checking on someone's pain.",
+  "examples": [
+   {
+    "en": "You look pale. <b>Does your stomach still hurt?</b>",
+    "ko": "얼굴이 창백하네. 아직도 배 아파?"
+   }
+  ],
+  "note": "still은 '아직도'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You should get some rest",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "좀 쉬어야겠다",
+  "meaning_en": "Telling someone to relax.",
+  "examples": [
+   {
+    "en": "You've been coughing all day. <b>You should get some rest</b>.",
+    "ko": "하루 종일 기침하네. 좀 쉬어야겠다."
+   }
+  ],
+  "note": "get some rest는 '쉬다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I feel much better now",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "이제 훨씬 나아졌어",
+  "meaning_en": "Saying you've recovered.",
+  "examples": [
+   {
+    "en": "Thanks for the soup. <b>I feel much better now</b>.",
+    "ko": "수프 고마워. 이제 훨씬 나아졌어."
+   }
+  ],
+  "note": "much는 비교급을 강조해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I didn't sleep well last night",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "어젯밤에 잘 못 잤어",
+  "meaning_en": "Saying you had bad sleep.",
+  "examples": [
+   {
+    "en": "Coffee, please. <b>I didn't sleep well last night</b>.",
+    "ko": "커피 좀. 어젯밤에 잘 못 잤어."
+   }
+  ],
+  "note": "well 대신 good은 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you take your medicine?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "약 먹었어?",
+  "meaning_en": "Reminding about medicine.",
+  "examples": [
+   {
+    "en": "It's nine already. <b>Did you take your medicine?</b>",
+    "ko": "벌써 9시네. 약 먹었어?"
+   }
+  ],
+  "note": "medicine은 셀 수 없는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I speak to Mr. Han?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "한 선생님 좀 바꿔 주시겠어요?",
+  "meaning_en": "Asking for someone by phone.",
+  "examples": [
+   {
+    "en": "Hello, <b>Can I speak to Mr. Han?</b> — May I ask who's calling?",
+    "ko": "여보세요, 한 선생님 좀 바꿔 주세요. — 누구시죠?"
+   }
+  ],
+  "note": "전화에서는 change를 쓰지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you get my message?",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "내 메시지 받았어?",
+  "meaning_en": "Checking if a text arrived.",
+  "examples": [
+   {
+    "en": "<b>Did you get my message?</b> — Oh, I just saw it.",
+    "ko": "내 메시지 받았어? — 아, 방금 봤어."
+   }
+  ],
+  "note": "답장 없는 친구에게 부드럽게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Who's picking up the kids?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "애들 누가 데려와?",
+  "meaning_en": "Asking who will collect the children.",
+  "examples": [
+   {
+    "en": "I have a meeting at four. <b>Who's picking up the kids?</b>",
+    "ko": "나 4시에 회의야. 애들 누가 데려와?"
+   }
+  ],
+  "note": "pick up은 차로 데리러 가다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Dinner's almost ready",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "저녁 거의 다 됐어",
+  "meaning_en": "The meal will be ready soon.",
+  "examples": [
+   {
+    "en": "Wash your hands. <b>Dinner's almost ready</b>.",
+    "ko": "손 씻어. 저녁 거의 다 됐어."
+   }
+  ],
+  "note": "완성되면 Dinner's ready!예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you take out the trash?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "쓰레기 좀 버려 줄래?",
+  "meaning_en": "Asking someone to empty the garbage.",
+  "examples": [
+   {
+    "en": "It smells in here. <b>Can you take out the trash?</b>",
+    "ko": "냄새난다. 쓰레기 좀 버려 줄래?"
+   }
+  ],
+  "note": "영국에선 take the rubbish out이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you need anything from the store?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "가게에서 뭐 사다 줄까?",
+  "meaning_en": "Offering to buy things.",
+  "examples": [
+   {
+    "en": "I'm heading out. <b>Do you need anything from the store?</b>",
+    "ko": "나 나가는데 가게에서 뭐 사다 줄까?"
+   }
+  ],
+  "note": "가족·룸메이트에게 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Turn the light off when you leave",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나갈 때 불 꺼",
+  "meaning_en": "Asking to switch off the light.",
+  "examples": [
+   {
+    "en": "<b>Turn the light off when you leave</b>, okay?",
+    "ko": "나갈 때 불 꺼, 알았지?"
+   }
+  ],
+  "note": "켜다는 turn on이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Who left the window open?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "누가 창문 열어 놨어?",
+  "meaning_en": "Asking who didn't close it.",
+  "examples": [
+   {
+    "en": "It's freezing! <b>Who left the window open?</b>",
+    "ko": "추워! 누가 창문 열어 놨어?"
+   }
+  ],
+  "note": "leave + 물건 + open은 '열어 두다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's your turn to cook",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "네가 요리할 차례야",
+  "meaning_en": "Reminding someone of their duty.",
+  "examples": [
+   {
+    "en": "Don't look at me. <b>It's your turn to cook</b>.",
+    "ko": "나 보지 마. 네가 요리할 차례야."
+   }
+  ],
+  "note": "It's your turn to ~ 틀을 외워 두세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Should I take my shoes off?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "신발 벗을까요?",
+  "meaning_en": "Asking about house rules.",
+  "examples": [
+   {
+    "en": "What a nice place! <b>Should I take my shoes off?</b>",
+    "ko": "집 좋네요! 신발 벗을까요?"
+   }
+  ],
+  "note": "서양 집을 방문할 때 유용해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I brought you something",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "뭐 좀 가져왔어요",
+  "meaning_en": "Giving a small gift.",
+  "examples": [
+   {
+    "en": "<b>I brought you something</b>. It's just some fruit.",
+    "ko": "뭐 좀 가져왔어요. 그냥 과일이에요."
+   }
+  ],
+  "note": "집들이 선물 줄 때 딱이에요."
+ }
+]

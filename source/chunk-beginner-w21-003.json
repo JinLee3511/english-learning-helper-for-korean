@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "Can you call my phone?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 폰에 전화 좀 걸어 줄래?",
+  "meaning_en": "Asking for a ring to locate it.",
+  "examples": [
+   {
+    "en": "It's somewhere here. <b>Can you call my phone?</b>",
+    "ko": "여기 어디 있을 텐데. 전화 좀 걸어 줄래?"
+   }
+  ],
+  "note": "벨 소리로 찾을 때 쓰는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It was right here",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "바로 여기 있었는데",
+  "meaning_en": "Something has disappeared.",
+  "examples": [
+   {
+    "en": "That's strange. <b>It was right here</b> a minute ago.",
+    "ko": "이상하네. 방금 전까지 바로 여기 있었는데."
+   }
+  ],
+  "note": "right는 '바로'라는 강조예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you check your bag?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "가방 확인해 봤어?",
+  "meaning_en": "Suggesting where to look.",
+  "examples": [
+   {
+    "en": "No keys? <b>Did you check your bag?</b>",
+    "ko": "열쇠 없어? 가방 확인해 봤어?"
+   }
+  ],
+  "note": "check는 확인하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Found it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "찾았다",
+  "meaning_en": "You located the thing.",
+  "examples": [
+   {
+    "en": "Is it under the sofa? — <b>Found it</b>!",
+    "ko": "소파 밑에 있어? — 찾았다!"
+   }
+  ],
+  "note": "앞의 I가 생략된 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're getting warmer",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "거의 다 왔어",
+  "meaning_en": "You're getting close to the answer.",
+  "examples": [
+   {
+    "en": "Not there... Yes, <b>You're getting warmer</b>!",
+    "ko": "거기 말고... 그래, 거의 다 왔어!"
+   }
+  ],
+  "note": "보물찾기에서 가까우면 warmer, 멀면 colder예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What did you do this weekend?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "주말에 뭐 했어?",
+  "meaning_en": "Small talk about the weekend.",
+  "examples": [
+   {
+    "en": "<b>What did you do this weekend?</b> — I went hiking.",
+    "ko": "주말에 뭐 했어? — 등산 갔어."
+   }
+  ],
+  "note": "월요일 단골 인사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Nothing much",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "별거 없어",
+  "meaning_en": "Not a lot is happening.",
+  "examples": [
+   {
+    "en": "What are you doing? — <b>Nothing much</b>.",
+    "ko": "뭐 해? — 별거 없어."
+   }
+  ],
+  "note": "What's up?에 답으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I stayed home and watched movies",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "집에서 영화 봤어",
+  "meaning_en": "Describing a quiet weekend.",
+  "examples": [
+   {
+    "en": "How was Sunday? — <b>I stayed home and watched movies</b>.",
+    "ko": "일요일 어땠어? — 집에서 영화 봤어."
+   }
+  ],
+  "note": "stay home은 to 없이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How was your trip?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "여행 어땠어?",
+  "meaning_en": "Asking about someone's travels.",
+  "examples": [
+   {
+    "en": "You're back! <b>How was your trip?</b>",
+    "ko": "돌아왔구나! 여행 어땠어?"
+   }
+  ],
+  "note": "How was ~?로 뭐든 소감을 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It was a lot of fun",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "정말 재미있었어",
+  "meaning_en": "You enjoyed it a lot.",
+  "examples": [
+   {
+    "en": "How was the party? — <b>It was a lot of fun</b>.",
+    "ko": "파티 어땠어? — 정말 재미있었어."
+   }
+  ],
+  "note": "fun은 명사라 a lot of가 붙어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I had a great time",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "정말 즐거웠어",
+  "meaning_en": "You really enjoyed yourself.",
+  "examples": [
+   {
+    "en": "Thanks for today. <b>I had a great time</b>.",
+    "ko": "오늘 고마워. 정말 즐거웠어."
+   }
+  ],
+  "note": "헤어질 때 인사로 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I wish I could go",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "나도 가고 싶은데 아쉽다",
+  "meaning_en": "You want to go but can't.",
+  "examples": [
+   {
+    "en": "A concert? <b>I wish I could go</b>, but I have work.",
+    "ko": "콘서트? 가고 싶은데 일해야 해."
+   }
+  ],
+  "note": "wish + could는 이룰 수 없는 바람이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You should come next time",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "다음엔 같이 가자",
+  "meaning_en": "Inviting someone for next time.",
+  "examples": [
+   {
+    "en": "It was great. <b>You should come next time</b>.",
+    "ko": "정말 좋았어. 다음엔 너도 와."
+   }
+  ],
+  "note": "should로 가볍게 권해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you have any plans tonight?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "오늘 밤에 약속 있어?",
+  "meaning_en": "Asking if someone is free.",
+  "examples": [
+   {
+    "en": "<b>Do you have any plans tonight?</b> — No, why?",
+    "ko": "오늘 밤에 약속 있어? — 아니, 왜?"
+   }
+  ],
+  "note": "친구 약속은 promise가 아니라 plans예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I have plans already",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "이미 약속이 있어",
+  "meaning_en": "Saying you're not free.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I have plans already</b>. How about Friday?",
+    "ko": "미안, 이미 약속이 있어. 금요일은 어때?"
+   }
+  ],
+  "note": "거절 후 대안을 주면 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Maybe another time",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "다음에 하자",
+  "meaning_en": "A soft way to say no.",
+  "examples": [
+   {
+    "en": "I'm tired tonight. <b>Maybe another time</b>?",
+    "ko": "오늘은 피곤해. 다음에 할까?"
+   }
+  ],
+  "note": "완곡한 거절로도 쓰여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Are you free on Saturday?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "토요일에 시간 돼?",
+  "meaning_en": "Asking about availability.",
+  "examples": [
+   {
+    "en": "<b>Are you free on Saturday?</b> I have an extra ticket.",
+    "ko": "토요일에 시간 돼? 표가 한 장 남아."
+   }
+  ],
+  "note": "요일 앞에는 on을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Saturday works for me",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "난 토요일 좋아",
+  "meaning_en": "That day suits you.",
+  "examples": [
+   {
+    "en": "Friday or Saturday? — <b>Saturday works for me</b>.",
+    "ko": "금요일, 토요일? — 난 토요일 좋아."
+   }
+  ],
+  "note": "work는 '일정이 맞다'라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What time should we meet?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "몇 시에 만날까?",
+  "meaning_en": "Setting a meeting time.",
+  "examples": [
+   {
+    "en": "Great! <b>What time should we meet?</b> — How about six?",
+    "ko": "좋아! 몇 시에 만날까? — 6시 어때?"
+   }
+  ],
+  "note": "장소는 Where should we meet?예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't make it tonight",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "오늘 밤엔 못 가",
+  "meaning_en": "You're unable to come.",
+  "examples": [
+   {
+    "en": "I'm so sorry, but <b>I can't make it tonight</b>.",
+    "ko": "정말 미안한데 오늘 밤엔 못 가."
+   }
+  ],
+  "note": "make it은 '참석하다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Something came up at work",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "회사에 일이 생겼어",
+  "meaning_en": "An unexpected work problem.",
+  "examples": [
+   {
+    "en": "I have to cancel. <b>Something came up at work</b>.",
+    "ko": "취소해야겠어. 회사에 일이 생겼어."
+   }
+  ],
+  "note": "이유를 자세히 안 말할 때 편해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can we do it another day?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "다른 날 해도 될까?",
+  "meaning_en": "Asking to change the day.",
+  "examples": [
+   {
+    "en": "I feel sick. <b>Can we do it another day?</b>",
+    "ko": "몸이 안 좋아. 다른 날 해도 될까?"
+   }
+  ],
+  "note": "reschedule보다 쉬운 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Thanks for inviting me",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "초대해 줘서 고마워",
+  "meaning_en": "Thanking for an invitation.",
+  "examples": [
+   {
+    "en": "<b>Thanks for inviting me</b>! What time does it start?",
+    "ko": "초대해 줘서 고마워! 몇 시에 시작해?"
+   }
+  ],
+  "note": "for 뒤에는 -ing가 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Just bring yourself",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "몸만 와",
+  "meaning_en": "You don't need to bring a gift.",
+  "examples": [
+   {
+    "en": "What should I bring? — <b>Just bring yourself</b>!",
+    "ko": "뭐 가져갈까? — 몸만 와!"
+   }
+  ],
+  "note": "선물 필요 없다는 따뜻한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Make yourself comfortable",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "편하게 있어",
+  "meaning_en": "Welcoming a guest.",
+  "examples": [
+   {
+    "en": "Come in! <b>Make yourself comfortable</b>.",
+    "ko": "들어와! 편하게 있어."
+   }
+  ],
+  "note": "Make yourself at home과 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I get you something to drink?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "마실 것 좀 드릴까요?",
+  "meaning_en": "Offering a drink.",
+  "examples": [
+   {
+    "en": "Have a seat. <b>Can I get you something to drink?</b>",
+    "ko": "앉으세요. 마실 것 좀 드릴까요?"
+   }
+  ],
+  "note": "집주인도 종업원도 쓰는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Just water is fine",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "그냥 물이면 돼요",
+  "meaning_en": "A simple drink answer.",
+  "examples": [
+   {
+    "en": "Coffee? Tea? — <b>Just water is fine</b>, thanks.",
+    "ko": "커피? 차? — 그냥 물이면 돼요."
+   }
+  ],
+  "note": "부담 없이 답할 때 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What do you think of this color?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "이 색 어때?",
+  "meaning_en": "Asking for an opinion.",
+  "examples": [
+   {
+    "en": "<b>What do you think of this color?</b> — It's a bit bright.",
+    "ko": "이 색 어때? — 좀 튀는데."
+   }
+  ],
+  "note": "How가 아니라 What do you think예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Does this look okay?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "이거 괜찮아 보여?",
+  "meaning_en": "Asking about your appearance.",
+  "examples": [
+   {
+    "en": "I have an interview. <b>Does this look okay?</b>",
+    "ko": "나 면접 있어. 이거 괜찮아 보여?"
+   }
+  ],
+  "note": "옷차림을 확인받을 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "That looks good on you",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "너한테 잘 어울린다",
+  "meaning_en": "A compliment on clothes.",
+  "examples": [
+   {
+    "en": "Buy it! <b>That looks good on you</b>.",
+    "ko": "사! 너한테 잘 어울려."
+   }
+  ],
+  "note": "옷이 주어고 사람 앞에 on을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's not really my style",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "내 스타일은 아니야",
+  "meaning_en": "You don't like the look.",
+  "examples": [
+   {
+    "en": "It's pretty, but <b>It's not really my style</b>.",
+    "ko": "예쁜데 내 스타일은 아니야."
+   }
+  ],
+  "note": "부드럽게 싫다고 말하는 법이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You look nice today",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "오늘 멋지다",
+  "meaning_en": "Complimenting someone's look.",
+  "examples": [
+   {
+    "en": "<b>You look nice today</b>! Special plans?",
+    "ko": "오늘 멋지다! 무슨 일 있어?"
+   }
+  ],
+  "note": "today를 강하게 말하면 어색하니 주의하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I got a haircut",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "머리 잘랐어",
+  "meaning_en": "Someone cut your hair.",
+  "examples": [
+   {
+    "en": "Notice anything? <b>I got a haircut</b>!",
+    "ko": "뭐 달라진 거 없어? 머리 잘랐어!"
+   }
+  ],
+  "note": "I cut my hair는 직접 잘랐다는 뜻이 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you lose weight?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "살 빠졌어?",
+  "meaning_en": "Asking if someone is thinner.",
+  "examples": [
+   {
+    "en": "You look different. <b>Did you lose weight?</b>",
+    "ko": "좀 달라 보인다. 살 빠졌어?"
+   }
+  ],
+  "note": "서양에선 실례가 될 수 있으니 친한 사이에만 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is everything all right?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "별일 없지?",
+  "meaning_en": "Checking on someone.",
+  "examples": [
+   {
+    "en": "I heard shouting. <b>Is everything all right?</b>",
+    "ko": "소리 지르는 게 들렸어. 별일 없지?"
+   }
+  ],
+  "note": "걱정될 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You seem quiet today",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "오늘 말이 없네",
+  "meaning_en": "Noticing someone's mood.",
+  "examples": [
+   {
+    "en": "<b>You seem quiet today</b>. Is something wrong?",
+    "ko": "오늘 말이 없네. 무슨 일 있어?"
+   }
+  ],
+  "note": "seem은 '~인 것 같다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I had a bad day",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "오늘 힘든 하루였어",
+  "meaning_en": "Your day went badly.",
+  "examples": [
+   {
+    "en": "Can I just sit here? <b>I had a bad day</b>.",
+    "ko": "그냥 여기 앉아 있어도 돼? 힘든 하루였어."
+   }
+  ],
+  "note": "rough day도 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm just a little stressed",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "그냥 스트레스를 좀 받아서",
+  "meaning_en": "You feel some pressure.",
+  "examples": [
+   {
+    "en": "I'm fine. <b>I'm just a little stressed</b> about work.",
+    "ko": "괜찮아. 일 때문에 스트레스를 좀 받아서."
+   }
+  ],
+  "note": "사람은 stressed, 상황은 stressful이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't give up now",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "지금 포기하지 마",
+  "meaning_en": "Encouraging someone to continue.",
+  "examples": [
+   {
+    "en": "You're almost there. <b>Don't give up now</b>!",
+    "ko": "거의 다 왔어. 지금 포기하지 마!"
+   }
+  ],
+  "note": "give up은 포기하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You'll do better next time",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "다음엔 더 잘할 거야",
+  "meaning_en": "Comforting after a failure.",
+  "examples": [
+   {
+    "en": "It's only one test. <b>You'll do better next time</b>.",
+    "ko": "시험 하나일 뿐이야. 다음엔 더 잘할 거야."
+   }
+  ],
+  "note": "better는 well의 비교급이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I knew you could do it",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "네가 해낼 줄 알았어",
+  "meaning_en": "Praising someone's success.",
+  "examples": [
+   {
+    "en": "You passed? <b>I knew you could do it</b>!",
+    "ko": "붙었어? 네가 해낼 줄 알았어!"
+   }
+  ],
+  "note": "끝난 뒤에 하는 축하예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Good luck on your test",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "시험 잘 봐",
+  "meaning_en": "Wishing someone well.",
+  "examples": [
+   {
+    "en": "<b>Good luck on your test</b>! You're ready.",
+    "ko": "시험 잘 봐! 준비 많이 했잖아."
+   }
+  ],
+  "note": "영국에서는 good luck with도 많이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How did your test go?",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "시험 어떻게 봤어?",
+  "meaning_en": "Asking about a test result.",
+  "examples": [
+   {
+    "en": "<b>How did your test go?</b> — Better than I expected.",
+    "ko": "시험 어떻게 봤어? — 생각보다 잘 봤어."
+   }
+  ],
+  "note": "go는 '진행되다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I think I did okay",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "그럭저럭 잘 본 것 같아",
+  "meaning_en": "It went fairly well.",
+  "examples": [
+   {
+    "en": "The interview? <b>I think I did okay</b>.",
+    "ko": "면접? 그럭저럭 잘 본 것 같아."
+   }
+  ],
+  "note": "겸손하게 답할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you help me with my homework?",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "숙제 좀 도와줄래?",
+  "meaning_en": "Asking for study help.",
+  "examples": [
+   {
+    "en": "Dad, <b>Can you help me with my homework?</b> — After dinner.",
+    "ko": "아빠, 숙제 좀 도와줄래요? — 저녁 먹고."
+   }
+  ],
+  "note": "help + 사람 + with + 일이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I don't get this part",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "이 부분을 모르겠어",
+  "meaning_en": "You don't understand something.",
+  "examples": [
+   {
+    "en": "Wait, <b>I don't get this part</b>. Why is it seven?",
+    "ko": "잠깐, 이 부분을 모르겠어. 왜 7이야?"
+   }
+  ],
+  "note": "get은 '이해하다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you explain it again?",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "다시 설명해 줄래?",
+  "meaning_en": "Asking to hear it once more.",
+  "examples": [
+   {
+    "en": "Sorry, I'm lost. <b>Can you explain it again?</b>",
+    "ko": "미안, 모르겠어. 다시 설명해 줄래?"
+   }
+  ],
+  "note": "explain me라고 하면 틀려요: explain it to me."
+ },
+ {
+  "level": "beginner",
+  "expression": "Could you say that more slowly?",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "좀 더 천천히 말해 주실래요?",
+  "meaning_en": "Asking someone to slow down.",
+  "examples": [
+   {
+    "en": "My English is basic. <b>Could you say that more slowly?</b>",
+    "ko": "영어가 서툴러요. 좀 더 천천히 말해 주실래요?"
+   }
+  ],
+  "note": "회화 초보의 필수 문장이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "My English isn't very good",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "제가 영어를 잘 못해요",
+  "meaning_en": "Being humble about your English.",
+  "examples": [
+   {
+    "en": "Sorry, <b>My English isn't very good</b>. One more time?",
+    "ko": "죄송해요, 영어를 잘 못해요. 한 번만 더요?"
+   }
+  ],
+  "note": "poor보다 not very good이 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm still learning",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "아직 배우는 중이에요",
+  "meaning_en": "You haven't mastered it.",
+  "examples": [
+   {
+    "en": "You speak well! — Thanks, <b>I'm still learning</b>.",
+    "ko": "말 잘하시네요! — 감사해요, 아직 배우는 중이에요."
+   }
+  ],
+  "note": "칭찬받았을 때 겸손한 답이에요."
+ }
+]

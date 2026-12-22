@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "What time does the movie start?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "영화 몇 시에 시작해?",
+  "meaning_en": "Asking the showtime.",
+  "examples": [
+   {
+    "en": "<b>What time does the movie start?</b> — Seven twenty.",
+    "ko": "영화 몇 시에 시작해? — 7시 20분."
+   }
+  ],
+  "note": "정해진 시간표는 현재형으로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't tell me the ending",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "결말 말하지 마",
+  "meaning_en": "Asking for no spoilers.",
+  "examples": [
+   {
+    "en": "I haven't seen it! <b>Don't tell me the ending</b>!",
+    "ko": "나 아직 안 봤어! 결말 말하지 마!"
+   }
+  ],
+  "note": "No spoilers!도 같은 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "The ending made me cry",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "결말 보고 울었어",
+  "meaning_en": "The end was very sad.",
+  "examples": [
+   {
+    "en": "It was beautiful. <b>The ending made me cry</b>.",
+    "ko": "아름다웠어. 결말 보고 울었어."
+   }
+  ],
+  "note": "make me + 동사원형이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It was kind of boring",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "좀 지루했어",
+  "meaning_en": "It wasn't very interesting.",
+  "examples": [
+   {
+    "en": "Did you like it? — <b>It was kind of boring</b>.",
+    "ko": "재밌었어? — 좀 지루했어."
+   }
+  ],
+  "note": "kind of는 '좀'으로 평가를 부드럽게 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I fell asleep in the middle",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "중간에 잠들었어",
+  "meaning_en": "You slept during something.",
+  "examples": [
+   {
+    "en": "How did it end? <b>I fell asleep in the middle</b>.",
+    "ko": "어떻게 끝났어? 나 중간에 잠들었어."
+   }
+  ],
+  "note": "fall asleep은 잠들다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What kind of movies do you like?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "어떤 영화 좋아해?",
+  "meaning_en": "Asking about movie taste.",
+  "examples": [
+   {
+    "en": "<b>What kind of movies do you like?</b> — Mostly horror.",
+    "ko": "어떤 영화 좋아해? — 거의 공포."
+   }
+  ],
+  "note": "movies 자리에 music, food를 넣어 보세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Who's your favorite actor?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "제일 좋아하는 배우가 누구야?",
+  "meaning_en": "Asking about a favorite star.",
+  "examples": [
+   {
+    "en": "<b>Who's your favorite actor?</b> — It changes every month!",
+    "ko": "제일 좋아하는 배우가 누구야? — 매달 바뀌어!"
+   }
+  ],
+  "note": "favorite 자체에 '가장'이 들어 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Have you seen this before?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "이거 본 적 있어?",
+  "meaning_en": "Asking about past viewing.",
+  "examples": [
+   {
+    "en": "<b>Have you seen this before?</b> — No, is it scary?",
+    "ko": "이거 본 적 있어? — 아니, 무서워?"
+   }
+  ],
+  "note": "경험은 현재완료로 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I've seen it three times",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "나 그거 세 번 봤어",
+  "meaning_en": "You watched it repeatedly.",
+  "examples": [
+   {
+    "en": "You love this one! — <b>I've seen it three times</b>.",
+    "ko": "너 이거 좋아하지! — 세 번 봤어."
+   }
+  ],
+  "note": "횟수는 times로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What are you watching?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "뭐 보고 있어?",
+  "meaning_en": "Asking about what's on the screen.",
+  "examples": [
+   {
+    "en": "<b>What are you watching?</b> — A cooking show.",
+    "ko": "뭐 보고 있어? — 요리 프로."
+   }
+  ],
+  "note": "TV는 see가 아니라 watch예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Anything good on?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "뭐 재밌는 거 해?",
+  "meaning_en": "Asking what's on TV.",
+  "examples": [
+   {
+    "en": "<b>Anything good on?</b> — Just the news.",
+    "ko": "뭐 재밌는 거 해? — 뉴스밖에 안 해."
+   }
+  ],
+  "note": "on은 '방송 중인'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I change the channel?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "채널 돌려도 돼?",
+  "meaning_en": "Asking to switch TV programs.",
+  "examples": [
+   {
+    "en": "You're not even watching. <b>Can I change the channel?</b>",
+    "ko": "너 보지도 않잖아. 채널 돌려도 돼?"
+   }
+  ],
+  "note": "channel은 채널이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Where's the remote?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "리모컨 어디 있어?",
+  "meaning_en": "Asking for the TV controller.",
+  "examples": [
+   {
+    "en": "<b>Where's the remote?</b> — You're sitting on it.",
+    "ko": "리모컨 어디 있어? — 네가 깔고 앉았어."
+   }
+  ],
+  "note": "리모컨은 콩글리시, remote (control)이 맞아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "One more episode",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "한 편만 더",
+  "meaning_en": "Wanting to keep watching.",
+  "examples": [
+   {
+    "en": "It's 2 a.m.! — Just <b>One more episode</b>.",
+    "ko": "새벽 2시야! — 한 편만 더."
+   }
+  ],
+  "note": "정주행은 binge-watch예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm listening to music",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "음악 듣고 있어",
+  "meaning_en": "You're enjoying songs.",
+  "examples": [
+   {
+    "en": "What did you say? <b>I'm listening to music</b>.",
+    "ko": "뭐라고? 나 음악 듣고 있어."
+   }
+  ],
+  "note": "listen 뒤에는 to가 필요해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I love this song",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "나 이 노래 진짜 좋아",
+  "meaning_en": "You really like the song playing.",
+  "examples": [
+   {
+    "en": "Turn it up! <b>I love this song</b>!",
+    "ko": "소리 키워! 나 이 노래 진짜 좋아!"
+   }
+  ],
+  "note": "노래가 나올 때 바로 써 보세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Who sings this?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 누구 노래야?",
+  "meaning_en": "Asking the singer's name.",
+  "examples": [
+   {
+    "en": "It's so catchy. <b>Who sings this?</b>",
+    "ko": "귀에 쏙 들어온다. 이거 누구 노래야?"
+   }
+  ],
+  "note": "제목은 What's this song called?예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you play an instrument?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "악기 다룰 줄 알아?",
+  "meaning_en": "Asking about musical skills.",
+  "examples": [
+   {
+    "en": "<b>Can you play an instrument?</b> — I play the drums.",
+    "ko": "악기 다룰 줄 알아? — 드럼 쳐."
+   }
+  ],
+  "note": "악기 이름 앞에는 the를 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I play the piano a little",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "피아노를 조금 쳐요",
+  "meaning_en": "You have basic piano skills.",
+  "examples": [
+   {
+    "en": "Any hobbies? — <b>I play the piano a little</b>.",
+    "ko": "취미 있어요? — 피아노를 조금 쳐요."
+   }
+  ],
+  "note": "a little은 겸손하게 '조금'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you want to dance?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "춤출래?",
+  "meaning_en": "Inviting someone to dance.",
+  "examples": [
+   {
+    "en": "This is our song. <b>Do you want to dance?</b>",
+    "ko": "우리 노래다. 춤출래?"
+   }
+  ],
+  "note": "격식 있게는 Shall we dance?예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't dance",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 춤 못 춰",
+  "meaning_en": "You're bad at dancing.",
+  "examples": [
+   {
+    "en": "Come on! — No, <b>I can't dance</b>.",
+    "ko": "나와! — 싫어, 나 춤 못 춰."
+   }
+  ],
+  "note": "강조하려면 at all을 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What are you reading?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뭐 읽고 있어?",
+  "meaning_en": "Asking about someone's book.",
+  "examples": [
+   {
+    "en": "<b>What are you reading?</b> — A mystery novel.",
+    "ko": "뭐 읽고 있어? — 추리 소설."
+   }
+  ],
+  "note": "대화 시작용으로 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is it any good?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "그거 괜찮아?",
+  "meaning_en": "Asking if something is worth it.",
+  "examples": [
+   {
+    "en": "You finished the book? <b>Is it any good?</b>",
+    "ko": "책 다 읽었어? 괜찮아?"
+   }
+  ],
+  "note": "any가 들어가면 '좀 괜찮긴 해?' 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You can borrow it",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "빌려 가도 돼",
+  "meaning_en": "Letting someone use your thing.",
+  "examples": [
+   {
+    "en": "I've finished it. <b>You can borrow it</b>.",
+    "ko": "난 다 읽었어. 빌려 가도 돼."
+   }
+  ],
+  "note": "borrow는 빌리다, lend는 빌려주다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Give it back when you're done",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "다 쓰면 돌려줘",
+  "meaning_en": "Asking for your thing back later.",
+  "examples": [
+   {
+    "en": "Sure, take my pen. <b>Give it back when you're done</b>.",
+    "ko": "그래, 내 펜 써. 다 쓰면 돌려줘."
+   }
+  ],
+  "note": "대명사 it은 give와 back 사이에 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you play any sports?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "운동하는 거 있어?",
+  "meaning_en": "Asking about sports.",
+  "examples": [
+   {
+    "en": "<b>Do you play any sports?</b> — I play soccer on weekends.",
+    "ko": "운동하는 거 있어? — 주말에 축구 해."
+   }
+  ],
+  "note": "구기 종목은 play, 요가는 do를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm not good at sports",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "난 운동을 잘 못해",
+  "meaning_en": "You lack athletic skill.",
+  "examples": [
+   {
+    "en": "Join us! — <b>I'm not good at sports</b>.",
+    "ko": "같이 하자! — 난 운동을 잘 못해."
+   }
+  ],
+  "note": "be good at은 '~을 잘하다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Who's winning?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "누가 이기고 있어?",
+  "meaning_en": "Asking about a game in progress.",
+  "examples": [
+   {
+    "en": "<b>Who's winning?</b> — We are!",
+    "ko": "누가 이기고 있어? — 우리!"
+   }
+  ],
+  "note": "경기 중간에 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What's the score?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "몇 대 몇이야?",
+  "meaning_en": "Asking the current score.",
+  "examples": [
+   {
+    "en": "<b>What's the score?</b> — Two to one.",
+    "ko": "몇 대 몇이야? — 2 대 1."
+   }
+  ],
+  "note": "점수는 two to one처럼 to로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "We won!",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "우리가 이겼어!",
+  "meaning_en": "Your team was the winner.",
+  "examples": [
+   {
+    "en": "I can't believe it. <b>We won!</b>",
+    "ko": "믿을 수가 없어. 우리가 이겼어!"
+   }
+  ],
+  "note": "win의 과거형 won은 one과 발음이 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "We lost by one point",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "한 점 차로 졌어",
+  "meaning_en": "You nearly won.",
+  "examples": [
+   {
+    "en": "So close! <b>We lost by one point</b>.",
+    "ko": "아깝다! 한 점 차로 졌어."
+   }
+  ],
+  "note": "by는 차이를 나타내요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's a tie",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "동점이야",
+  "meaning_en": "Both sides have the same score.",
+  "examples": [
+   {
+    "en": "Three to three. <b>It's a tie</b>!",
+    "ko": "3 대 3. 동점이야!"
+   }
+  ],
+  "note": "영국은 draw라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Nice shot",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나이스 샷",
+  "meaning_en": "Praising a good hit or throw.",
+  "examples": [
+   {
+    "en": "<b>Nice shot</b>! Do that again.",
+    "ko": "나이스 샷! 한 번 더 해 봐."
+   }
+  ],
+  "note": "농구, 골프, 당구에 다 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Want to play again?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "한 판 더 할래?",
+  "meaning_en": "Suggesting another game.",
+  "examples": [
+   {
+    "en": "You got lucky. <b>Want to play again?</b>",
+    "ko": "너 운 좋았어. 한 판 더 할래?"
+   }
+  ],
+  "note": "앞의 Do you가 생략됐어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You cheated",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너 속임수 썼지",
+  "meaning_en": "Saying someone broke the rules.",
+  "examples": [
+   {
+    "en": "<b>You cheated</b>! I saw your cards.",
+    "ko": "너 속임수 썼지! 내 카드 봤잖아."
+   }
+  ],
+  "note": "cunning은 콩글리시, 커닝도 cheating이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "That's not fair",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "그건 불공평해",
+  "meaning_en": "Complaining about unfairness.",
+  "examples": [
+   {
+    "en": "He got two! <b>That's not fair</b>!",
+    "ko": "쟤는 두 개 받았잖아! 불공평해!"
+   }
+  ],
+  "note": "아이들이 가장 많이 하는 말 중 하나예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's my turn",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 차례야",
+  "meaning_en": "Saying you go next.",
+  "examples": [
+   {
+    "en": "Give me the ball. <b>It's my turn</b>.",
+    "ko": "공 줘. 내 차례야."
+   }
+  ],
+  "note": "turn은 차례예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I win",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 이겼다",
+  "meaning_en": "Announcing your victory.",
+  "examples": [
+   {
+    "en": "That's ten points. <b>I win</b>!",
+    "ko": "10점이다. 내가 이겼다!"
+   }
+  ],
+  "note": "방금 이긴 순간엔 현재형으로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Let's go for a walk",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "산책하러 가자",
+  "meaning_en": "Suggesting a walk.",
+  "examples": [
+   {
+    "en": "The weather is perfect. <b>Let's go for a walk</b>.",
+    "ko": "날씨 완벽하다. 산책하러 가자."
+   }
+  ],
+  "note": "go for a walk는 산책 가다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Let's go swimming",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "수영하러 가자",
+  "meaning_en": "Suggesting a swim.",
+  "examples": [
+   {
+    "en": "It's so hot. <b>Let's go swimming</b>!",
+    "ko": "너무 덥다. 수영하러 가자!"
+   }
+  ],
+  "note": "go to swimming은 틀린 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "The water is cold",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "물이 차가워",
+  "meaning_en": "Warning about cold water.",
+  "examples": [
+   {
+    "en": "Come in! — No, <b>The water is cold</b>!",
+    "ko": "들어와! — 싫어, 물이 차가워!"
+   }
+  ],
+  "note": "수영장·바다에서 쓰는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you swim?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "수영할 줄 알아?",
+  "meaning_en": "Asking about swimming ability.",
+  "examples": [
+   {
+    "en": "It's deep here. <b>Can you swim?</b>",
+    "ko": "여기 깊어. 수영할 줄 알아?"
+   }
+  ],
+  "note": "능력은 can으로 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't swim very well",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "수영을 잘 못해",
+  "meaning_en": "You're a weak swimmer.",
+  "examples": [
+   {
+    "en": "Stay near me. <b>I can't swim very well</b>.",
+    "ko": "내 옆에 있어 줘. 나 수영 잘 못해."
+   }
+  ],
+  "note": "전혀 못하면 I can't swim at all이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't go too far",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "너무 멀리 가지 마",
+  "meaning_en": "Telling a child to stay near.",
+  "examples": [
+   {
+    "en": "You can play, but <b>Don't go too far</b>.",
+    "ko": "놀아도 되는데 너무 멀리 가지 마."
+   }
+  ],
+  "note": "far는 멀리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Put on some sunscreen",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "선크림 발라",
+  "meaning_en": "Telling someone to protect their skin.",
+  "examples": [
+   {
+    "en": "The sun is strong. <b>Put on some sunscreen</b>.",
+    "ko": "햇볕이 강해. 선크림 발라."
+   }
+  ],
+  "note": "선크림은 sunscreen이나 sunblock이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I got a sunburn",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "햇볕에 탔어 (화상)",
+  "meaning_en": "Your skin burned in the sun.",
+  "examples": [
+   {
+    "en": "My back hurts. <b>I got a sunburn</b>.",
+    "ko": "등이 아파. 햇볕에 화상 입었어."
+   }
+  ],
+  "note": "예쁘게 태운 건 tan이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Let's build a sandcastle",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "모래성 만들자",
+  "meaning_en": "Suggesting beach play.",
+  "examples": [
+   {
+    "en": "Bring the bucket! <b>Let's build a sandcastle</b>.",
+    "ko": "양동이 가져와! 모래성 만들자."
+   }
+  ],
+  "note": "castle의 t는 소리 나지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Watch me",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 봐",
+  "meaning_en": "Asking someone to look at what you do.",
+  "examples": [
+   {
+    "en": "Mom, <b>Watch me</b>! I can jump.",
+    "ko": "엄마, 나 봐! 나 점프할 수 있어."
+   }
+  ],
+  "note": "아이가 재주를 보일 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Say cheese",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "김치~ 하세요",
+  "meaning_en": "What a photographer says for smiles.",
+  "examples": [
+   {
+    "en": "Everyone together? <b>Say cheese</b>!",
+    "ko": "다 모였어요? 자, 김치!"
+   }
+  ],
+  "note": "한국의 '김치~'에 해당해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Let me see",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어디 보자",
+  "meaning_en": "Asking to look, or thinking a moment.",
+  "examples": [
+   {
+    "en": "You cut your finger? <b>Let me see</b>.",
+    "ko": "손가락 베었어? 어디 보자."
+   }
+  ],
+  "note": "생각할 시간을 벌 때도 써요."
+ }
+]

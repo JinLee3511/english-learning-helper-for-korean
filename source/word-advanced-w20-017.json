@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "adverse weather",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "악천후",
+  "meaning_en": "Bad weather that causes problems.",
+  "examples": [
+   {
+    "en": "Flights were canceled due to <b>adverse weather</b>.",
+    "ko": "악천후로 항공편이 취소됐다."
+   }
+  ],
+  "note": "adverse는 불리한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "alarming rate",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "놀라운 속도",
+  "meaning_en": "A speed that causes worry.",
+  "examples": [
+   {
+    "en": "Forests are disappearing at an <b>alarming rate</b>.",
+    "ko": "숲이 우려스러운 속도로 사라지고 있다."
+   }
+  ],
+  "note": "at an alarming rate로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "ambitious target",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "야심 찬 목표",
+  "meaning_en": "A goal that is hard to reach.",
+  "examples": [
+   {
+    "en": "The company set an <b>ambitious target</b> for sales.",
+    "ko": "회사는 매출에 야심 찬 목표를 세웠다."
+   }
+  ],
+  "note": "ambitious는 야심 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "apparent reason",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "뚜렷한 이유",
+  "meaning_en": "A reason that seems clear.",
+  "examples": [
+   {
+    "en": "He left for no <b>apparent reason</b>.",
+    "ko": "그는 뚜렷한 이유 없이 떠났다."
+   }
+  ],
+  "note": "for no apparent reason으로 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "arbitrary decision",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "자의적 결정",
+  "meaning_en": "A choice made without good reason.",
+  "examples": [
+   {
+    "en": "The firing seemed like an <b>arbitrary decision</b>.",
+    "ko": "그 해고는 자의적인 결정 같았다."
+   }
+  ],
+  "note": "arbitrary는 임의의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bleak outlook",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "암울한 전망",
+  "meaning_en": "A future that looks bad.",
+  "examples": [
+   {
+    "en": "The economy faces a <b>bleak outlook</b>.",
+    "ko": "경제 전망이 암울하다."
+   }
+  ],
+  "note": "bleak는 황량한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "bustling city",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "북적이는 도시",
+  "meaning_en": "A busy, lively city.",
+  "examples": [
+   {
+    "en": "Seoul is a <b>bustling city</b>.",
+    "ko": "서울은 북적이는 도시다."
+   }
+  ],
+  "note": "bustle은 부산함이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "callous disregard",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "냉담한 무시",
+  "meaning_en": "Cruel lack of concern for others.",
+  "examples": [
+   {
+    "en": "He showed <b>callous disregard</b> for the victims.",
+    "ko": "그는 피해자들을 냉담하게 무시했다."
+   }
+  ],
+  "note": "callous는 냉담한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "catastrophic failure",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "대참사급 실패",
+  "meaning_en": "A failure that causes huge damage.",
+  "examples": [
+   {
+    "en": "The bridge suffered a <b>catastrophic failure</b>.",
+    "ko": "그 다리는 치명적인 붕괴를 겪었다."
+   }
+  ],
+  "note": "catastrophe는 대재앙이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cogent argument",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "설득력 있는 논거",
+  "meaning_en": "A clear, convincing argument.",
+  "examples": [
+   {
+    "en": "She made a <b>cogent argument</b> for change.",
+    "ko": "그녀는 변화를 위한 설득력 있는 논거를 제시했다."
+   }
+  ],
+  "note": "cogent는 설득력 있는이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "collective effort",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "공동의 노력",
+  "meaning_en": "Work done by a group together.",
+  "examples": [
+   {
+    "en": "Cleaning the beach was a <b>collective effort</b>.",
+    "ko": "해변 청소는 모두의 노력이었다."
+   }
+  ],
+  "note": "collective는 집단의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "conclusive proof",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "결정적 증거",
+  "meaning_en": "Evidence that settles a question.",
+  "examples": [
+   {
+    "en": "There's no <b>conclusive proof</b> yet.",
+    "ko": "아직 결정적인 증거는 없다."
+   }
+  ],
+  "note": "conclusive는 결정적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "cordial relations",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "우호적인 관계",
+  "meaning_en": "Friendly, polite relations.",
+  "examples": [
+   {
+    "en": "The two countries maintain <b>cordial relations</b>.",
+    "ko": "두 나라는 우호적인 관계를 유지한다."
+   }
+  ],
+  "note": "cordial은 다정한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "credible threat",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "실질적 위협",
+  "meaning_en": "A threat that is believable.",
+  "examples": [
+   {
+    "en": "Police treated the call as a <b>credible threat</b>.",
+    "ko": "경찰은 그 전화를 실질적 위협으로 간주했다."
+   }
+  ],
+  "note": "credible은 믿을 만한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "crucial role",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "결정적 역할",
+  "meaning_en": "A very important part.",
+  "examples": [
+   {
+    "en": "Teachers play a <b>crucial role</b> in society.",
+    "ko": "교사는 사회에서 결정적 역할을 한다."
+   }
+  ],
+  "note": "crucial은 중대한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "decisive victory",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "결정적 승리",
+  "meaning_en": "A clear win.",
+  "examples": [
+   {
+    "en": "The team won a <b>decisive victory</b>.",
+    "ko": "그 팀은 확실한 승리를 거뒀다."
+   }
+  ],
+  "note": "decisive는 결정적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "derogatory remark",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "경멸적 발언",
+  "meaning_en": "An insulting comment.",
+  "examples": [
+   {
+    "en": "He apologized for his <b>derogatory remarks</b>.",
+    "ko": "그는 비하 발언에 대해 사과했다."
+   }
+  ],
+  "note": "derogatory는 경멸적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "diverse range",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "다양한 범위",
+  "meaning_en": "A wide variety.",
+  "examples": [
+   {
+    "en": "The shop sells a <b>diverse range</b> of products.",
+    "ko": "그 가게는 다양한 제품을 판다."
+   }
+  ],
+  "note": "diverse는 다양한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "dubious honor",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "달갑지 않은 영예",
+  "meaning_en": "A so-called honor that is actually bad.",
+  "examples": [
+   {
+    "en": "The city has the <b>dubious honor</b> of worst traffic.",
+    "ko": "그 도시는 최악의 교통이라는 불명예를 안았다."
+   }
+  ],
+  "note": "dubious는 미심쩍은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "elaborate plan",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "정교한 계획",
+  "meaning_en": "A detailed, complex plan.",
+  "examples": [
+   {
+    "en": "They came up with an <b>elaborate plan</b>.",
+    "ko": "그들은 정교한 계획을 세웠다."
+   }
+  ],
+  "note": "elaborate는 공들인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "elusive goal",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "잡힐 듯 잡히지 않는 목표",
+  "meaning_en": "A goal that is hard to reach.",
+  "examples": [
+   {
+    "en": "Peace remains an <b>elusive goal</b>.",
+    "ko": "평화는 여전히 이루기 힘든 목표다."
+   }
+  ],
+  "note": "elusive는 찾기 어려운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "erratic behavior",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "변덕스러운 행동",
+  "meaning_en": "Unpredictable actions.",
+  "examples": [
+   {
+    "en": "His <b>erratic behavior</b> worried his friends.",
+    "ko": "그의 종잡을 수 없는 행동이 친구들을 걱정시켰다."
+   }
+  ],
+  "note": "erratic은 불규칙한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "excessive force",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "과잉 진압",
+  "meaning_en": "More force than is needed.",
+  "examples": [
+   {
+    "en": "Police were accused of using <b>excessive force</b>.",
+    "ko": "경찰은 과잉 진압으로 비난받았다."
+   }
+  ],
+  "note": "excessive는 과도한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "explicit content",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "선정적 내용",
+  "meaning_en": "Material with sex or violence shown openly.",
+  "examples": [
+   {
+    "en": "The show contains <b>explicit content</b>.",
+    "ko": "그 프로그램에는 선정적인 내용이 있다."
+   }
+  ],
+  "note": "explicit은 노골적인이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "extensive research",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "광범위한 연구",
+  "meaning_en": "A lot of detailed study.",
+  "examples": [
+   {
+    "en": "The book is based on <b>extensive research</b>.",
+    "ko": "그 책은 광범위한 연구를 바탕으로 한다."
+   }
+  ],
+  "note": "extensive는 폭넓은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "feasible option",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "실현 가능한 선택지",
+  "meaning_en": "A choice that can actually be done.",
+  "examples": [
+   {
+    "en": "Is moving abroad a <b>feasible option</b>?",
+    "ko": "해외 이주가 실현 가능한 선택지일까?"
+   }
+  ],
+  "note": "feasible은 실현 가능한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fierce debate",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "치열한 논쟁",
+  "meaning_en": "A very heated discussion.",
+  "examples": [
+   {
+    "en": "The bill sparked <b>fierce debate</b>.",
+    "ko": "그 법안은 치열한 논쟁을 불러일으켰다."
+   }
+  ],
+  "note": "fierce는 격렬한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "fragile peace",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "불안한 평화",
+  "meaning_en": "Peace that could easily break.",
+  "examples": [
+   {
+    "en": "The region enjoys a <b>fragile peace</b>.",
+    "ko": "그 지역은 불안한 평화를 누리고 있다."
+   }
+  ],
+  "note": "fragile은 깨지기 쉬운이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "frantic search",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "필사적인 수색",
+  "meaning_en": "A desperate, hurried search.",
+  "examples": [
+   {
+    "en": "After a <b>frantic search</b>, they found the boy.",
+    "ko": "필사적으로 찾은 끝에 그들은 소년을 발견했다."
+   }
+  ],
+  "note": "frantic은 미친 듯한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "genuine interest",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "진정한 관심",
+  "meaning_en": "Real curiosity or care.",
+  "examples": [
+   {
+    "en": "She showed <b>genuine interest</b> in my work.",
+    "ko": "그녀는 내 일에 진심으로 관심을 보였다."
+   }
+  ],
+  "note": "genuine은 진짜의예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "grueling training",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "혹독한 훈련",
+  "meaning_en": "Very hard and tiring practice.",
+  "examples": [
+   {
+    "en": "Athletes go through <b>grueling training</b>.",
+    "ko": "선수들은 혹독한 훈련을 거친다."
+   }
+  ],
+  "note": "gruelling은 영국식 철자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "harsh criticism",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "혹독한 비판",
+  "meaning_en": "Very severe criticism.",
+  "examples": [
+   {
+    "en": "The film received <b>harsh criticism</b>.",
+    "ko": "그 영화는 혹평을 받았다."
+   }
+  ],
+  "note": "harsh는 가혹한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "hypothetical situation",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "가상 상황",
+  "meaning_en": "An imagined situation.",
+  "examples": [
+   {
+    "en": "Let's consider a <b>hypothetical situation</b>.",
+    "ko": "가상의 상황을 생각해 보자."
+   }
+  ],
+  "note": "hypothesis는 가설이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "immense pressure",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "엄청난 압박",
+  "meaning_en": "Very great pressure.",
+  "examples": [
+   {
+    "en": "Doctors work under <b>immense pressure</b>.",
+    "ko": "의사들은 엄청난 압박 속에서 일한다."
+   }
+  ],
+  "note": "immense는 막대한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "imminent danger",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "임박한 위험",
+  "meaning_en": "Danger that will happen very soon.",
+  "examples": [
+   {
+    "en": "Residents were in <b>imminent danger</b>.",
+    "ko": "주민들은 임박한 위험에 처해 있었다."
+   }
+  ],
+  "note": "imminent는 곧 닥칠이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "impartial judge",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "공정한 심판",
+  "meaning_en": "A judge who doesn't take sides.",
+  "examples": [
+   {
+    "en": "We need an <b>impartial judge</b>.",
+    "ko": "공정한 심판이 필요하다."
+   }
+  ],
+  "note": "impartial은 공평한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "incremental change",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "점진적 변화",
+  "meaning_en": "Change made in small steps.",
+  "examples": [
+   {
+    "en": "The company prefers <b>incremental change</b>.",
+    "ko": "그 회사는 점진적 변화를 선호한다."
+   }
+  ],
+  "note": "increment는 증가분이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "inflated prices",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "부풀려진 가격",
+  "meaning_en": "Prices higher than they should be.",
+  "examples": [
+   {
+    "en": "Tourists often pay <b>inflated prices</b>.",
+    "ko": "관광객은 종종 바가지 가격을 낸다."
+   }
+  ],
+  "note": "inflate는 부풀리다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "insurmountable obstacle",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "넘을 수 없는 장애",
+  "meaning_en": "A problem too big to overcome.",
+  "examples": [
+   {
+    "en": "Distance isn't an <b>insurmountable obstacle</b>.",
+    "ko": "거리는 넘을 수 없는 장애물이 아니다."
+   }
+  ],
+  "note": "surmount는 극복하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "integral part",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "필수적인 부분",
+  "meaning_en": "A necessary part of a whole.",
+  "examples": [
+   {
+    "en": "Music is an <b>integral part</b> of the culture.",
+    "ko": "음악은 그 문화의 필수적인 부분이다."
+   }
+  ],
+  "note": "integral은 없어서는 안 될이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intense scrutiny",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "철저한 감시",
+  "meaning_en": "Very close examination.",
+  "examples": [
+   {
+    "en": "The minister is under <b>intense scrutiny</b>.",
+    "ko": "그 장관은 철저한 감시를 받고 있다."
+   }
+  ],
+  "note": "scrutiny는 정밀 조사예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "intricate design",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "정교한 디자인",
+  "meaning_en": "A design with many small details.",
+  "examples": [
+   {
+    "en": "The vase has an <b>intricate design</b>.",
+    "ko": "그 꽃병은 정교한 문양이 있다."
+   }
+  ],
+  "note": "intricate는 복잡한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lengthy process",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "긴 과정",
+  "meaning_en": "A process that takes a long time.",
+  "examples": [
+   {
+    "en": "Getting a visa is a <b>lengthy process</b>.",
+    "ko": "비자 받는 건 긴 과정이다."
+   }
+  ],
+  "note": "lengthy는 오랜이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "lukewarm response",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "미지근한 반응",
+  "meaning_en": "A reaction without much enthusiasm.",
+  "examples": [
+   {
+    "en": "The idea got a <b>lukewarm response</b>.",
+    "ko": "그 아이디어는 미지근한 반응을 얻었다."
+   }
+  ],
+  "note": "lukewarm은 미지근한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "marginal improvement",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "미미한 개선",
+  "meaning_en": "A very small improvement.",
+  "examples": [
+   {
+    "en": "Sales showed only <b>marginal improvement</b>.",
+    "ko": "매출은 미미한 개선만 보였다."
+   }
+  ],
+  "note": "marginal은 미미한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "menial task",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "허드렛일",
+  "meaning_en": "Boring, low-skill work.",
+  "examples": [
+   {
+    "en": "Interns often do <b>menial tasks</b>.",
+    "ko": "인턴들은 흔히 허드렛일을 한다."
+   }
+  ],
+  "note": "menial은 하찮은이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "minute detail",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "세세한 부분",
+  "meaning_en": "A very small detail.",
+  "examples": [
+   {
+    "en": "She remembers every <b>minute detail</b>.",
+    "ko": "그녀는 세세한 부분까지 다 기억한다."
+   }
+  ],
+  "note": "minute는 '마이뉴트'로 발음하면 '아주 작은'이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "modest income",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "넉넉지 않은 수입",
+  "meaning_en": "A small but adequate income.",
+  "examples": [
+   {
+    "en": "They live on a <b>modest income</b>.",
+    "ko": "그들은 넉넉지 않은 수입으로 산다."
+   }
+  ],
+  "note": "modest는 겸손한, 적당한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "mundane task",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일상적인 잡무",
+  "meaning_en": "A boring, ordinary job.",
+  "examples": [
+   {
+    "en": "Robots can handle <b>mundane tasks</b>.",
+    "ko": "로봇은 따분한 일을 처리할 수 있다."
+   }
+  ],
+  "note": "mundane은 평범한이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "nominal role",
+  "type": "단어 · 연어",
+  "context": "뉴스",
+  "meaning_ko": "명목상의 역할",
+  "meaning_en": "A role in name only.",
+  "examples": [
+   {
+    "en": "The king has a <b>nominal role</b> in government.",
+    "ko": "왕은 정부에서 명목상의 역할만 한다."
+   }
+  ],
+  "note": "nominal은 이름뿐인이에요."
+ }
+]

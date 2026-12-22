@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "sleep more",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "더 많이 자다",
+  "meaning_en": "To get more sleep.",
+  "examples": [
+   {
+    "en": "You look tired; you should <b>sleep more</b>.",
+    "ko": "피곤해 보여, 잠을 더 자야겠다."
+   }
+  ],
+  "note": "get more sleep도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "move more",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "더 많이 움직이다",
+  "meaning_en": "To be more active.",
+  "examples": [
+   {
+    "en": "Doctors tell us to <b>move more</b>.",
+    "ko": "의사들은 더 많이 움직이라고 한다."
+   }
+  ],
+  "note": "move는 움직이다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go for a run",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "달리기하러 가다",
+  "meaning_en": "To go out and run.",
+  "examples": [
+   {
+    "en": "I <b>go for a run</b> every morning.",
+    "ko": "나는 매일 아침 달리러 나간다."
+   }
+  ],
+  "note": "go for a walk는 산책하러 가다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go for a coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피 마시러 가다",
+  "meaning_en": "To go out to drink coffee.",
+  "examples": [
+   {
+    "en": "Do you want to <b>go for a coffee</b>?",
+    "ko": "커피 마시러 갈래?"
+   }
+  ],
+  "note": "grab a coffee도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go for dinner",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "저녁 먹으러 가다",
+  "meaning_en": "To go out to eat dinner.",
+  "examples": [
+   {
+    "en": "Let's <b>go for dinner</b> tonight.",
+    "ko": "오늘 저녁 먹으러 가자."
+   }
+  ],
+  "note": "go out for dinner도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go for lunch",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "점심 먹으러 가다",
+  "meaning_en": "To go out to eat lunch.",
+  "examples": [
+   {
+    "en": "We <b>go for lunch</b> at noon.",
+    "ko": "우리는 정오에 점심 먹으러 간다."
+   }
+  ],
+  "note": "lunch는 점심이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go for ice cream",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "아이스크림 먹으러 가다",
+  "meaning_en": "To go out to get ice cream.",
+  "examples": [
+   {
+    "en": "Let's <b>go for ice cream</b> after school.",
+    "ko": "방과 후에 아이스크림 먹으러 가자."
+   }
+  ],
+  "note": "go for + 음식으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a picnic",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "소풍을 가다",
+  "meaning_en": "To eat a meal outside, often in a park.",
+  "examples": [
+   {
+    "en": "We <b>had a picnic</b> by the river.",
+    "ko": "우리는 강가에서 소풍을 즐겼다."
+   }
+  ],
+  "note": "picnic은 야외 식사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a barbecue",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "바비큐를 하다",
+  "meaning_en": "To cook meat outside on a grill.",
+  "examples": [
+   {
+    "en": "Let's <b>have a barbecue</b> this weekend.",
+    "ko": "이번 주말에 바비큐 하자."
+   }
+  ],
+  "note": "줄여서 BBQ라고 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a cough",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "기침이 나다",
+  "meaning_en": "To be coughing because you are sick.",
+  "examples": [
+   {
+    "en": "I <b>have a cough</b> and a sore throat.",
+    "ko": "기침이 나고 목이 아프다."
+   }
+  ],
+  "note": "cough는 기침이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a toothache",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "이가 아프다",
+  "meaning_en": "To have pain in a tooth.",
+  "examples": [
+   {
+    "en": "I <b>have a toothache</b>; I need a dentist.",
+    "ko": "이가 아파서 치과에 가야겠다."
+   }
+  ],
+  "note": "tooth는 이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a bath",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "목욕하다",
+  "meaning_en": "To wash your body in a bathtub.",
+  "examples": [
+   {
+    "en": "I <b>have a bath</b> before bed.",
+    "ko": "나는 자기 전에 목욕한다."
+   }
+  ],
+  "note": "take a bath와 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a shower",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "샤워하다",
+  "meaning_en": "To wash under running water.",
+  "examples": [
+   {
+    "en": "I'll <b>have a shower</b> first.",
+    "ko": "먼저 샤워할게."
+   }
+  ],
+  "note": "take a shower와 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a plan",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "계획이 있다",
+  "meaning_en": "To know what you will do.",
+  "examples": [
+   {
+    "en": "Don't worry; I <b>have a plan</b>.",
+    "ko": "걱정 마, 나한테 계획이 있어."
+   }
+  ],
+  "note": "plan은 계획이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a pet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "반려동물을 키우다",
+  "meaning_en": "To keep an animal at home.",
+  "examples": [
+   {
+    "en": "Do you <b>have a pet</b>?",
+    "ko": "반려동물 키워?"
+   }
+  ],
+  "note": "pet은 반려동물이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직업이 있다",
+  "meaning_en": "To be employed.",
+  "examples": [
+   {
+    "en": "My brother <b>has a job</b> at a bank.",
+    "ko": "형은 은행에서 일한다."
+   }
+  ],
+  "note": "job은 직업이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have no time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시간이 없다",
+  "meaning_en": "To be too busy.",
+  "examples": [
+   {
+    "en": "Sorry, I <b>have no time</b> today.",
+    "ko": "미안, 오늘은 시간이 없어."
+   }
+  ],
+  "note": "I don't have time과 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a stomachache",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "배가 아프다",
+  "meaning_en": "To have pain in your belly.",
+  "examples": [
+   {
+    "en": "I <b>have a stomachache</b> after lunch.",
+    "ko": "점심 먹고 배가 아프다."
+   }
+  ],
+  "note": "stomach는 배, 위예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kitchen table",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "식탁",
+  "meaning_en": "A table in the kitchen.",
+  "examples": [
+   {
+    "en": "We eat breakfast at the <b>kitchen table</b>.",
+    "ko": "우리는 식탁에서 아침을 먹는다."
+   }
+  ],
+  "note": "kitchen은 부엌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bedroom door",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "침실 문",
+  "meaning_en": "The door of a bedroom.",
+  "examples": [
+   {
+    "en": "Please close your <b>bedroom door</b>.",
+    "ko": "침실 문 좀 닫아."
+   }
+  ],
+  "note": "bedroom은 침실이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bathroom mirror",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "욕실 거울",
+  "meaning_en": "The mirror in a bathroom.",
+  "examples": [
+   {
+    "en": "I looked in the <b>bathroom mirror</b>.",
+    "ko": "욕실 거울을 봤다."
+   }
+  ],
+  "note": "mirror는 거울이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "front gate",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "정문",
+  "meaning_en": "The main gate at the front.",
+  "examples": [
+   {
+    "en": "Meet me at the <b>front gate</b>.",
+    "ko": "정문에서 만나."
+   }
+  ],
+  "note": "back gate는 후문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "small garden",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "작은 정원",
+  "meaning_en": "A little garden.",
+  "examples": [
+   {
+    "en": "We grow tomatoes in our <b>small garden</b>.",
+    "ko": "우리는 작은 정원에서 토마토를 키운다."
+   }
+  ],
+  "note": "garden은 정원이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "big window",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "큰 창문",
+  "meaning_en": "A large window.",
+  "examples": [
+   {
+    "en": "My room has a <b>big window</b>.",
+    "ko": "내 방에는 큰 창문이 있다."
+   }
+  ],
+  "note": "window는 창문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "glass door",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "유리문",
+  "meaning_en": "A door made of glass.",
+  "examples": [
+   {
+    "en": "Be careful of the <b>glass door</b>.",
+    "ko": "유리문 조심해."
+   }
+  ],
+  "note": "glass는 유리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wooden chair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "나무 의자",
+  "meaning_en": "A chair made of wood.",
+  "examples": [
+   {
+    "en": "Grandpa made this <b>wooden chair</b>.",
+    "ko": "할아버지가 이 나무 의자를 만드셨다."
+   }
+  ],
+  "note": "wooden은 나무로 된이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "soft pillow",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "푹신한 베개",
+  "meaning_en": "A pillow that is soft.",
+  "examples": [
+   {
+    "en": "I can't sleep without my <b>soft pillow</b>.",
+    "ko": "나는 푹신한 베개 없이는 못 잔다."
+   }
+  ],
+  "note": "pillow는 베개예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "warm bed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "따뜻한 침대",
+  "meaning_en": "A bed that is warm.",
+  "examples": [
+   {
+    "en": "It's hard to leave a <b>warm bed</b> in winter.",
+    "ko": "겨울엔 따뜻한 침대에서 나오기 힘들다."
+   }
+  ],
+  "note": "bed는 침대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "clean towel",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깨끗한 수건",
+  "meaning_en": "A towel that is not dirty.",
+  "examples": [
+   {
+    "en": "Here's a <b>clean towel</b> for you.",
+    "ko": "여기 깨끗한 수건이야."
+   }
+  ],
+  "note": "towel은 수건이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dirty clothes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "더러운 옷",
+  "meaning_en": "Clothes that need washing.",
+  "examples": [
+   {
+    "en": "Put your <b>dirty clothes</b> in the basket.",
+    "ko": "더러운 옷은 바구니에 넣어."
+   }
+  ],
+  "note": "dirty는 더러운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "clean clothes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깨끗한 옷",
+  "meaning_en": "Clothes that are washed.",
+  "examples": [
+   {
+    "en": "I have no <b>clean clothes</b> left.",
+    "ko": "깨끗한 옷이 하나도 안 남았다."
+   }
+  ],
+  "note": "clean은 깨끗한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "new shoes",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "새 신발",
+  "meaning_en": "Shoes that are new.",
+  "examples": [
+   {
+    "en": "I love my <b>new shoes</b>.",
+    "ko": "새 신발이 정말 마음에 든다."
+   }
+  ],
+  "note": "shoes는 신발이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "winter boots",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "겨울 부츠",
+  "meaning_en": "Warm boots for cold weather.",
+  "examples": [
+   {
+    "en": "Wear your <b>winter boots</b>; it's snowing.",
+    "ko": "눈 오니까 겨울 부츠 신어."
+   }
+  ],
+  "note": "boots는 장화, 부츠예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "summer dress",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "여름 원피스",
+  "meaning_en": "A light dress for warm weather.",
+  "examples": [
+   {
+    "en": "She bought a pretty <b>summer dress</b>.",
+    "ko": "그녀는 예쁜 여름 원피스를 샀다."
+   }
+  ],
+  "note": "dress는 원피스예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "long hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "긴 머리",
+  "meaning_en": "Hair that is long.",
+  "examples": [
+   {
+    "en": "My sister has <b>long hair</b>.",
+    "ko": "우리 언니는 머리가 길다."
+   }
+  ],
+  "note": "hair는 셀 수 없는 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "short hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "짧은 머리",
+  "meaning_en": "Hair that is short.",
+  "examples": [
+   {
+    "en": "I want <b>short hair</b> for summer.",
+    "ko": "여름엔 머리를 짧게 하고 싶다."
+   }
+  ],
+  "note": "haircut은 이발이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "curly hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "곱슬머리",
+  "meaning_en": "Hair with curls.",
+  "examples": [
+   {
+    "en": "He has <b>curly hair</b>.",
+    "ko": "그는 곱슬머리다."
+   }
+  ],
+  "note": "straight hair는 생머리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "blue eyes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "파란 눈",
+  "meaning_en": "Eyes that are blue.",
+  "examples": [
+   {
+    "en": "The baby has big <b>blue eyes</b>.",
+    "ko": "아기는 크고 파란 눈을 가졌다."
+   }
+  ],
+  "note": "eye color는 눈 색깔이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "big smile",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "환한 미소",
+  "meaning_en": "A wide, happy smile.",
+  "examples": [
+   {
+    "en": "She greeted me with a <b>big smile</b>.",
+    "ko": "그녀는 환한 미소로 나를 맞았다."
+   }
+  ],
+  "note": "smile은 미소예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "round face",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "동그란 얼굴",
+  "meaning_en": "A face shaped like a circle.",
+  "examples": [
+   {
+    "en": "He has a <b>round face</b> and kind eyes.",
+    "ko": "그는 동그란 얼굴에 눈매가 선하다."
+   }
+  ],
+  "note": "face는 얼굴이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "little girl",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어린 소녀",
+  "meaning_en": "A young girl.",
+  "examples": [
+   {
+    "en": "A <b>little girl</b> was singing in the park.",
+    "ko": "어린 소녀가 공원에서 노래하고 있었다."
+   }
+  ],
+  "note": "little은 어린, 작은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "old man",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "노인",
+  "meaning_en": "An elderly man.",
+  "examples": [
+   {
+    "en": "An <b>old man</b> helped me find the way.",
+    "ko": "한 노인이 길 찾는 걸 도와주셨다."
+   }
+  ],
+  "note": "elderly man은 더 공손해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "older brother",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "형, 오빠",
+  "meaning_en": "A brother who is older than you.",
+  "examples": [
+   {
+    "en": "My <b>older brother</b> is in college.",
+    "ko": "우리 형은 대학생이다."
+   }
+  ],
+  "note": "big brother도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "younger sister",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "여동생",
+  "meaning_en": "A sister who is younger than you.",
+  "examples": [
+   {
+    "en": "My <b>younger sister</b> is ten.",
+    "ko": "내 여동생은 열 살이다."
+   }
+  ],
+  "note": "little sister도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "good neighbor",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "좋은 이웃",
+  "meaning_en": "A kind person living near you.",
+  "examples": [
+   {
+    "en": "Mrs. Kim is a <b>good neighbor</b>.",
+    "ko": "김 씨 아주머니는 좋은 이웃이다."
+   }
+  ],
+  "note": "neighbor는 이웃이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "new home",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새집",
+  "meaning_en": "A house you just moved into.",
+  "examples": [
+   {
+    "en": "Welcome to our <b>new home</b>!",
+    "ko": "우리 새집에 온 걸 환영해!"
+   }
+  ],
+  "note": "housewarming은 집들이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "special day",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "특별한 날",
+  "meaning_en": "A day that is important.",
+  "examples": [
+   {
+    "en": "Today is a <b>special day</b> for us.",
+    "ko": "오늘은 우리에게 특별한 날이다."
+   }
+  ],
+  "note": "special은 특별한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "school day",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "등교일",
+  "meaning_en": "A day when you go to school.",
+  "examples": [
+   {
+    "en": "Tomorrow is a <b>school day</b>, so go to bed.",
+    "ko": "내일 학교 가야 하니까 자."
+   }
+  ],
+  "note": "weekday는 평일이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "quiet evening",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조용한 저녁",
+  "meaning_en": "A calm evening.",
+  "examples": [
+   {
+    "en": "We spent a <b>quiet evening</b> at home.",
+    "ko": "우리는 집에서 조용한 저녁을 보냈다."
+   }
+  ],
+  "note": "quiet는 조용한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "busy morning",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "바쁜 아침",
+  "meaning_en": "A morning with a lot to do.",
+  "examples": [
+   {
+    "en": "It was a <b>busy morning</b> at the café.",
+    "ko": "카페는 바쁜 아침을 보냈다."
+   }
+  ],
+  "note": "busy는 바쁜이에요."
+ }
+]

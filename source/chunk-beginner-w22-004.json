@@ -1,0 +1,47 @@
+[
+ {
+  "level": "beginner",
+  "expression": "How do you turn this on?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 어떻게 켜?",
+  "meaning_en": "Asking how to start a machine.",
+  "examples": [
+   {
+    "en": "<b>How do you turn this on?</b> — Press the red button.",
+    "ko": "이거 어떻게 켜? — 빨간 버튼을 눌러."
+   }
+  ],
+  "note": "끄다는 turn off예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How does this work?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 어떻게 쓰는 거예요?",
+  "meaning_en": "Asking how to use something.",
+  "examples": [
+   {
+    "en": "I've never used one. <b>How does this work?</b>",
+    "ko": "한 번도 안 써 봤어요. 어떻게 쓰는 거예요?"
+   }
+  ],
+  "note": "work는 작동하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't slam the door",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "문 쾅 닫지 마",
+  "meaning_en": "Telling someone to close a door gently.",
+  "examples": [
+   {
+    "en": "<b>Don't slam the door</b>! The baby is sleeping.",
+    "ko": "문 쾅 닫지 마! 아기가 자고 있어."
+   }
+  ],
+  "note": "slam은 쾅 닫다예요."
+ }
+]

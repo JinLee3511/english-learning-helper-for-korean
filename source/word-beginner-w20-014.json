@@ -16,21 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "eat rice",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "밥을 먹다",
-  "meaning_en": "To have rice as food.",
-  "examples": [
-   {
-    "en": "Koreans <b>eat rice</b> almost every day.",
-    "ko": "한국 사람은 거의 매일 밥을 먹는다."
-   }
-  ],
-  "note": "have rice도 써요."
- },
- {
-  "level": "beginner",
   "expression": "bake cookies",
   "type": "단어 · 연어",
   "context": "음식",
@@ -91,21 +76,6 @@
  },
  {
   "level": "beginner",
-  "expression": "read a story",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "이야기를 읽다",
-  "meaning_en": "To read a short tale.",
-  "examples": [
-   {
-    "en": "Dad <b>reads a story</b> to me every night.",
-    "ko": "아빠는 매일 밤 나에게 이야기를 읽어 주신다."
-   }
-  ],
-  "note": "bedtime story는 잠자리 동화예요."
- },
- {
-  "level": "beginner",
   "expression": "listen to a story",
   "type": "단어 · 연어",
   "context": "학교",
@@ -118,21 +88,6 @@
    }
   ],
   "note": "listen 뒤에는 to가 와요."
- },
- {
-  "level": "beginner",
-  "expression": "learn a song",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "노래를 배우다",
-  "meaning_en": "To study a song so you can sing it.",
-  "examples": [
-   {
-    "en": "We <b>learned a</b> new <b>song</b> in music class.",
-    "ko": "음악 시간에 새 노래를 배웠다."
-   }
-  ],
-  "note": "learn은 배우다예요."
  },
  {
   "level": "beginner",
@@ -481,81 +436,6 @@
  },
  {
   "level": "beginner",
-  "expression": "very cold",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "매우 추운",
-  "meaning_en": "Extremely cold.",
-  "examples": [
-   {
-    "en": "It's <b>very cold</b> outside today.",
-    "ko": "오늘 밖이 매우 춥다."
-   }
-  ],
-  "note": "freezing은 꽁꽁 얼 정도로 추운이에요."
- },
- {
-  "level": "beginner",
-  "expression": "very hot",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "매우 더운",
-  "meaning_en": "Extremely hot.",
-  "examples": [
-   {
-    "en": "The soup is <b>very hot</b>; be careful.",
-    "ko": "국이 아주 뜨거우니 조심해."
-   }
-  ],
-  "note": "hot은 뜨거운, 더운이에요."
- },
- {
-  "level": "beginner",
-  "expression": "too big",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "너무 큰",
-  "meaning_en": "Bigger than you need.",
-  "examples": [
-   {
-    "en": "These pants are <b>too big</b> for me.",
-    "ko": "이 바지는 나한테 너무 크다."
-   }
-  ],
-  "note": "too는 '지나치게'예요."
- },
- {
-  "level": "beginner",
-  "expression": "too small",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "너무 작은",
-  "meaning_en": "Smaller than you need.",
-  "examples": [
-   {
-    "en": "My old shoes are <b>too small</b> now.",
-    "ko": "예전 신발이 이제 너무 작다."
-   }
-  ],
-  "note": "too small for me로 써요."
- },
- {
-  "level": "beginner",
-  "expression": "too far",
-  "type": "단어 · 연어",
-  "context": "여행",
-  "meaning_ko": "너무 먼",
-  "meaning_en": "More distance than you want.",
-  "examples": [
-   {
-    "en": "The station is <b>too far</b> to walk.",
-    "ko": "역은 걸어가기엔 너무 멀다."
-   }
-  ],
-  "note": "go too far는 도를 넘다예요."
- },
- {
-  "level": "beginner",
   "expression": "a few days",
   "type": "단어 · 연어",
   "context": "일상",
@@ -568,21 +448,6 @@
    }
   ],
   "note": "a few는 몇몇의예요."
- },
- {
-  "level": "beginner",
-  "expression": "many people",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "많은 사람들",
-  "meaning_en": "A large number of people.",
-  "examples": [
-   {
-    "en": "<b>Many people</b> came to the concert.",
-    "ko": "많은 사람들이 콘서트에 왔다."
-   }
-  ],
-  "note": "a lot of people도 같아요."
  },
  {
   "level": "beginner",

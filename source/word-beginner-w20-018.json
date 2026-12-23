@@ -46,36 +46,6 @@
  },
  {
   "level": "beginner",
-  "expression": "school concert",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "학교 음악회",
-  "meaning_en": "A music show at school.",
-  "examples": [
-   {
-    "en": "Parents came to the <b>school concert</b>.",
-    "ko": "부모님들이 학교 음악회에 오셨다."
-   }
-  ],
-  "note": "concert는 공연이에요."
- },
- {
-  "level": "beginner",
-  "expression": "school library",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "학교 도서관",
-  "meaning_en": "The library in a school.",
-  "examples": [
-   {
-    "en": "I borrowed this from the <b>school library</b>.",
-    "ko": "학교 도서관에서 빌렸다."
-   }
-  ],
-  "note": "library는 도서관이에요."
- },
- {
-  "level": "beginner",
   "expression": "school nurse",
   "type": "단어 · 연어",
   "context": "학교",
@@ -88,21 +58,6 @@
    }
   ],
   "note": "nurse's office는 보건실이에요."
- },
- {
-  "level": "beginner",
-  "expression": "class picture",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "반 단체 사진",
-  "meaning_en": "A photo of the whole class.",
-  "examples": [
-   {
-    "en": "We took a <b>class picture</b> today.",
-    "ko": "오늘 반 단체 사진을 찍었다."
-   }
-  ],
-  "note": "class photo도 같아요."
  },
  {
   "level": "beginner",
@@ -121,36 +76,6 @@
  },
  {
   "level": "beginner",
-  "expression": "new pencil",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "새 연필",
-  "meaning_en": "A pencil that is new.",
-  "examples": [
-   {
-    "en": "I need a <b>new pencil</b>.",
-    "ko": "새 연필이 필요해."
-   }
-  ],
-  "note": "pencil은 연필이에요."
- },
- {
-  "level": "beginner",
-  "expression": "sharp pencil",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "뾰족한 연필",
-  "meaning_en": "A pencil with a pointed tip.",
-  "examples": [
-   {
-    "en": "Use a <b>sharp pencil</b> for drawing.",
-    "ko": "그림 그릴 땐 뾰족한 연필을 써."
-   }
-  ],
-  "note": "sharpen은 깎다예요."
- },
- {
-  "level": "beginner",
   "expression": "blank page",
   "type": "단어 · 연어",
   "context": "학교",
@@ -166,21 +91,6 @@
  },
  {
   "level": "beginner",
-  "expression": "next page",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "다음 페이지",
-  "meaning_en": "The page after this one.",
-  "examples": [
-   {
-    "en": "Turn to the <b>next page</b>.",
-    "ko": "다음 페이지로 넘기세요."
-   }
-  ],
-  "note": "turn the page는 페이지를 넘기다예요."
- },
- {
-  "level": "beginner",
   "expression": "page number",
   "type": "단어 · 연어",
   "context": "학교",
@@ -193,66 +103,6 @@
    }
   ],
   "note": "page는 쪽이에요."
- },
- {
-  "level": "beginner",
-  "expression": "new word",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "새 단어",
-  "meaning_en": "A word you just learned.",
-  "examples": [
-   {
-    "en": "I learned a <b>new word</b> today.",
-    "ko": "오늘 새 단어를 배웠다."
-   }
-  ],
-  "note": "vocabulary는 어휘예요."
- },
- {
-  "level": "beginner",
-  "expression": "hard word",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "어려운 단어",
-  "meaning_en": "A word that is difficult.",
-  "examples": [
-   {
-    "en": "Look up the <b>hard words</b> in a dictionary.",
-    "ko": "어려운 단어는 사전에서 찾아봐."
-   }
-  ],
-  "note": "look up은 찾아보다예요."
- },
- {
-  "level": "beginner",
-  "expression": "short sentence",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "짧은 문장",
-  "meaning_en": "A sentence with few words.",
-  "examples": [
-   {
-    "en": "Write a <b>short sentence</b> about your day.",
-    "ko": "하루에 대해 짧은 문장을 써 봐."
-   }
-  ],
-  "note": "sentence는 문장이에요."
- },
- {
-  "level": "beginner",
-  "expression": "long sentence",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "긴 문장",
-  "meaning_en": "A sentence with many words.",
-  "examples": [
-   {
-    "en": "This <b>long sentence</b> is hard to read.",
-    "ko": "이 긴 문장은 읽기 어렵다."
-   }
-  ],
-  "note": "long은 긴이에요."
  },
  {
   "level": "beginner",
@@ -283,36 +133,6 @@
    }
   ],
   "note": "correct는 정확한이에요."
- },
- {
-  "level": "beginner",
-  "expression": "easy question",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "쉬운 질문",
-  "meaning_en": "A question that isn't hard.",
-  "examples": [
-   {
-    "en": "Let's start with an <b>easy question</b>.",
-    "ko": "쉬운 질문부터 시작하자."
-   }
-  ],
-  "note": "question은 질문이에요."
- },
- {
-  "level": "beginner",
-  "expression": "hard question",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "어려운 질문",
-  "meaning_en": "A difficult question.",
-  "examples": [
-   {
-    "en": "That's a <b>hard question</b> to answer.",
-    "ko": "그건 대답하기 어려운 질문이다."
-   }
-  ],
-  "note": "tough question도 써요."
  },
  {
   "level": "beginner",

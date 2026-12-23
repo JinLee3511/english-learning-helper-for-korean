@@ -271,36 +271,6 @@
  },
  {
   "level": "beginner",
-  "expression": "drink milk",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "우유를 마시다",
-  "meaning_en": "To have milk.",
-  "examples": [
-   {
-    "en": "Kids should <b>drink milk</b>.",
-    "ko": "아이들은 우유를 마셔야 해."
-   }
-  ],
-  "note": "milk는 셀 수 없어요."
- },
- {
-  "level": "beginner",
-  "expression": "drink juice",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "주스를 마시다",
-  "meaning_en": "To have juice.",
-  "examples": [
-   {
-    "en": "I <b>drink</b> orange <b>juice</b> every morning.",
-    "ko": "매일 아침 오렌지 주스를 마셔."
-   }
-  ],
-  "note": "juice는 주스예요."
- },
- {
-  "level": "beginner",
   "expression": "make breakfast",
   "type": "단어 · 연어",
   "context": "음식",
@@ -598,36 +568,6 @@
    }
   ],
   "note": "영국은 go to the cinema예요."
- },
- {
-  "level": "beginner",
-  "expression": "buy clothes",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "옷을 사다",
-  "meaning_en": "To purchase clothing.",
-  "examples": [
-   {
-    "en": "I need to <b>buy</b> some new <b>clothes</b>.",
-    "ko": "새 옷을 좀 사야 해."
-   }
-  ],
-  "note": "clothes는 항상 복수예요."
- },
- {
-  "level": "beginner",
-  "expression": "buy food",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "음식을 사다",
-  "meaning_en": "To purchase things to eat.",
-  "examples": [
-   {
-    "en": "Let's <b>buy food</b> for the party.",
-    "ko": "파티에 쓸 음식 사자."
-   }
-  ],
-  "note": "food는 음식이에요."
  },
  {
   "level": "beginner",

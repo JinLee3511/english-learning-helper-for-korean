@@ -616,66 +616,6 @@
  },
  {
   "level": "beginner",
-  "expression": "have a dog",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "개를 키우다",
-  "meaning_en": "To own a dog.",
-  "examples": [
-   {
-    "en": "Do you <b>have a dog</b>?",
-    "ko": "개 키워?"
-   }
-  ],
-  "note": "have는 가지다, 키우다예요."
- },
- {
-  "level": "beginner",
-  "expression": "have a cat",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "고양이를 키우다",
-  "meaning_en": "To own a cat.",
-  "examples": [
-   {
-    "en": "We <b>have</b> two <b>cats</b>.",
-    "ko": "우리는 고양이 두 마리를 키워."
-   }
-  ],
-  "note": "cat은 고양이예요."
- },
- {
-  "level": "beginner",
-  "expression": "have a brother",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "형제가 있다",
-  "meaning_en": "To have a male sibling.",
-  "examples": [
-   {
-    "en": "I <b>have a</b> younger <b>brother</b>.",
-    "ko": "나는 남동생이 있어."
-   }
-  ],
-  "note": "brother는 형, 오빠, 남동생이에요."
- },
- {
-  "level": "beginner",
-  "expression": "have a sister",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "자매가 있다",
-  "meaning_en": "To have a female sibling.",
-  "examples": [
-   {
-    "en": "She <b>has</b> two <b>sisters</b>.",
-    "ko": "그녀는 자매가 둘이야."
-   }
-  ],
-  "note": "sister는 언니, 누나, 여동생이에요."
- },
- {
-  "level": "beginner",
   "expression": "have time",
   "type": "단어 · 연어",
   "context": "일상",
@@ -703,21 +643,6 @@
    }
   ],
   "note": "money는 셀 수 없어요."
- },
- {
-  "level": "beginner",
-  "expression": "have a car",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "차가 있다",
-  "meaning_en": "To own a car.",
-  "examples": [
-   {
-    "en": "Do you <b>have a car</b>?",
-    "ko": "차 있어?"
-   }
-  ],
-  "note": "car는 자동차예요."
  },
  {
   "level": "beginner",

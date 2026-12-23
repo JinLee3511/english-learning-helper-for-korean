@@ -16,81 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "city life",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "도시 생활",
-  "meaning_en": "Life in a city.",
-  "examples": [
-   {
-    "en": "I love the energy of <b>city life</b>.",
-    "ko": "나는 도시 생활의 활기가 좋다."
-   }
-  ],
-  "note": "country life는 시골 생활이에요."
- },
- {
-  "level": "beginner",
-  "expression": "school life",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "학교생활",
-  "meaning_en": "Life as a student at school.",
-  "examples": [
-   {
-    "en": "How's your <b>school life</b>?",
-    "ko": "학교생활은 어때?"
-   }
-  ],
-  "note": "school days는 학창 시절이에요."
- },
- {
-  "level": "beginner",
-  "expression": "good example",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "좋은 예, 본보기",
-  "meaning_en": "Something that shows what is right.",
-  "examples": [
-   {
-    "en": "You should set a <b>good example</b> for your sister.",
-    "ko": "동생에게 좋은 본보기가 돼야 해."
-   }
-  ],
-  "note": "set an example은 모범을 보이다예요."
- },
- {
-  "level": "beginner",
-  "expression": "bad example",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "나쁜 예",
-  "meaning_en": "Something that shows what is wrong.",
-  "examples": [
-   {
-    "en": "Don't be a <b>bad example</b> to the kids.",
-    "ko": "아이들에게 나쁜 본보기가 되지 마."
-   }
-  ],
-  "note": "good example의 반대예요."
- },
- {
-  "level": "beginner",
-  "expression": "family life",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "가정생활",
-  "meaning_en": "Life at home with your family.",
-  "examples": [
-   {
-    "en": "He enjoys a quiet <b>family life</b>.",
-    "ko": "그는 조용한 가정생활을 즐긴다."
-   }
-  ],
-  "note": "family는 가족이에요."
- },
- {
-  "level": "beginner",
   "expression": "waste of time",
   "type": "단어 · 연어",
   "context": "일상",
@@ -331,36 +256,6 @@
  },
  {
   "level": "beginner",
-  "expression": "storybook",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "동화책",
-  "meaning_en": "A book of stories for children.",
-  "examples": [
-   {
-    "en": "Grandma read me a <b>storybook</b>.",
-    "ko": "할머니가 동화책을 읽어 주셨다."
-   }
-  ],
-  "note": "fairy tale은 동화예요."
- },
- {
-  "level": "beginner",
-  "expression": "picture book",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "그림책",
-  "meaning_en": "A book with many pictures for kids.",
-  "examples": [
-   {
-    "en": "The baby loves this <b>picture book</b>.",
-    "ko": "아기는 이 그림책을 좋아한다."
-   }
-  ],
-  "note": "picture는 그림이에요."
- },
- {
-  "level": "beginner",
   "expression": "bookstore",
   "type": "단어 · 명사",
   "context": "쇼핑",
@@ -571,21 +466,6 @@
  },
  {
   "level": "beginner",
-  "expression": "hot drink",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "뜨거운 음료",
-  "meaning_en": "A drink like tea or coffee served hot.",
-  "examples": [
-   {
-    "en": "I want a <b>hot drink</b> on this cold day.",
-    "ko": "추운 날이라 따뜻한 음료가 마시고 싶다."
-   }
-  ],
-  "note": "cold drink는 찬 음료예요."
- },
- {
-  "level": "beginner",
   "expression": "ice cubes",
   "type": "단어 · 연어",
   "context": "음식",
@@ -598,21 +478,6 @@
    }
   ],
   "note": "cube는 정육면체예요."
- },
- {
-  "level": "beginner",
-  "expression": "tomato sauce",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "토마토소스",
-  "meaning_en": "A red sauce made from tomatoes.",
-  "examples": [
-   {
-    "en": "I like pasta with <b>tomato sauce</b>.",
-    "ko": "나는 토마토소스 파스타를 좋아한다."
-   }
-  ],
-  "note": "ketchup과는 달라요."
  },
  {
   "level": "beginner",
@@ -673,51 +538,6 @@
    }
   ],
   "note": "empty는 빈이에요."
- },
- {
-  "level": "beginner",
-  "expression": "long table",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "긴 탁자",
-  "meaning_en": "A table that is long.",
-  "examples": [
-   {
-    "en": "We sat at a <b>long table</b> for dinner.",
-    "ko": "우리는 긴 식탁에 앉아 저녁을 먹었다."
-   }
-  ],
-  "note": "table은 탁자예요."
- },
- {
-  "level": "beginner",
-  "expression": "fresh juice",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "생과일주스",
-  "meaning_en": "Juice made from fresh fruit.",
-  "examples": [
-   {
-    "en": "I'll have a <b>fresh juice</b>, please.",
-    "ko": "생과일주스 주세요."
-   }
-  ],
-  "note": "fresh는 신선한이에요."
- },
- {
-  "level": "beginner",
-  "expression": "white sugar",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "백설탕",
-  "meaning_en": "Plain white sugar.",
-  "examples": [
-   {
-    "en": "Use less <b>white sugar</b> in the cake.",
-    "ko": "케이크에 백설탕을 덜 넣어."
-   }
-  ],
-  "note": "brown sugar는 흑설탕이에요."
  },
  {
   "level": "beginner",

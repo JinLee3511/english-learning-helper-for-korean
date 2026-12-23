@@ -646,51 +646,6 @@
  },
  {
   "level": "beginner",
-  "expression": "buy vegetables",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "채소를 사다",
-  "meaning_en": "To purchase vegetables.",
-  "examples": [
-   {
-    "en": "Let's <b>buy</b> some <b>vegetables</b>.",
-    "ko": "채소 좀 사자."
-   }
-  ],
-  "note": "vegetable은 채소예요."
- },
- {
-  "level": "beginner",
-  "expression": "buy bread",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "빵을 사다",
-  "meaning_en": "To purchase bread.",
-  "examples": [
-   {
-    "en": "Can you <b>buy bread</b> on your way home?",
-    "ko": "집에 오는 길에 빵 좀 사 올래?"
-   }
-  ],
-  "note": "bread는 셀 수 없어요."
- },
- {
-  "level": "beginner",
-  "expression": "buy milk",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "우유를 사다",
-  "meaning_en": "To purchase milk.",
-  "examples": [
-   {
-    "en": "We need to <b>buy milk</b>.",
-    "ko": "우유 사야 해."
-   }
-  ],
-  "note": "milk는 우유예요."
- },
- {
-  "level": "beginner",
   "expression": "go to church",
   "type": "단어 · 연어",
   "context": "일상",

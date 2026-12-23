@@ -1,0 +1,92 @@
+[
+ {
+  "level": "beginner",
+  "expression": "set up a tent",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "텐트를 치다",
+  "meaning_en": "To build a tent.",
+  "examples": [
+   {
+    "en": "It took an hour to <b>set up a tent</b>.",
+    "ko": "텐트 치는 데 한 시간 걸렸어."
+   }
+  ],
+  "note": "put up a tent도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stay out late",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "늦게까지 밖에 있다",
+  "meaning_en": "To come home late at night.",
+  "examples": [
+   {
+    "en": "My parents don't let me <b>stay out late</b>.",
+    "ko": "부모님은 내가 늦게까지 노는 걸 허락 안 하셔."
+   }
+  ],
+  "note": "안 자고 있는 건 stay up이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "switch seats with",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "~와 자리를 바꾸다",
+  "meaning_en": "To exchange seats.",
+  "examples": [
+   {
+    "en": "Can I <b>switch seats with</b> you?",
+    "ko": "저랑 자리 좀 바꿔 주실래요?"
+   }
+  ],
+  "note": "비행기나 극장에서 유용해요. seats는 복수예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wipe up the spill",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "쏟은 걸 닦다",
+  "meaning_en": "To clean spilled liquid.",
+  "examples": [
+   {
+    "en": "Grab a towel and <b>wipe up the spill</b>.",
+    "ko": "수건 가져와서 쏟은 거 닦아."
+   }
+  ],
+  "note": "spill은 쏟은 액체예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "work out at the gym",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "헬스장에서 운동하다",
+  "meaning_en": "To exercise at a gym.",
+  "examples": [
+   {
+    "en": "I <b>work out at the gym</b> twice a week.",
+    "ko": "난 일주일에 두 번 헬스장에서 운동해."
+   }
+  ],
+  "note": "health라고 하면 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wrap up a gift",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "선물을 포장하다",
+  "meaning_en": "To cover a gift with paper.",
+  "examples": [
+   {
+    "en": "Can you help me <b>wrap up this gift</b>?",
+    "ko": "이 선물 포장하는 것 좀 도와줄래?"
+   }
+  ],
+  "note": "wrap의 w는 소리 내지 않아요."
+ }
+]

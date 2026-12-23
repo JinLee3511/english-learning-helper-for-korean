@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "baggy pants",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "통 큰 바지",
+  "meaning_en": "Loose, wide pants.",
+  "examples": [
+   {
+    "en": "<b>Baggy pants</b> are back in style.",
+    "ko": "통 큰 바지가 다시 유행이야."
+   }
+  ],
+  "note": "반대는 skinny jeans예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ankle socks",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "발목 양말",
+  "meaning_en": "Short socks.",
+  "examples": [
+   {
+    "en": "I only buy <b>ankle socks</b>.",
+    "ko": "난 발목 양말만 사."
+   }
+  ],
+  "note": "안 보이는 건 no-show socks예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mismatched socks",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "짝짝이 양말",
+  "meaning_en": "Socks that don't match.",
+  "examples": [
+   {
+    "en": "He's wearing <b>mismatched socks</b> again.",
+    "ko": "걔 또 짝짝이 양말 신었어."
+   }
+  ],
+  "note": "match는 짝이 맞다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "long sleeves",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "긴소매",
+  "meaning_en": "Sleeves that cover the arms.",
+  "examples": [
+   {
+    "en": "Wear <b>long sleeves</b>. It's cold.",
+    "ko": "긴소매 입어. 추워."
+   }
+  ],
+  "note": "긴소매 셔츠는 a long-sleeved shirt예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "short sleeves",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "반소매",
+  "meaning_en": "Sleeves above the elbow.",
+  "examples": [
+   {
+    "en": "It's too cold for <b>short sleeves</b>.",
+    "ko": "반소매 입기엔 너무 추워."
+   }
+  ],
+  "note": "half sleeve는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a plaid shirt",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "체크무늬 셔츠",
+  "meaning_en": "A shirt with crossed lines.",
+  "examples": [
+   {
+    "en": "He wore <b>a plaid shirt</b> and jeans.",
+    "ko": "그는 체크 셔츠에 청바지를 입었어."
+   }
+  ],
+  "note": "'플래드'로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a tracksuit",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "운동복, 추리닝",
+  "meaning_en": "Matching sports jacket and pants.",
+  "examples": [
+   {
+    "en": "He lives in his <b>tracksuit</b>.",
+    "ko": "걔는 추리닝만 입고 살아."
+   }
+  ],
+  "note": "training은 옷이 아니에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "clip-on earrings",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "귀찌",
+  "meaning_en": "Earrings for ears with no holes.",
+  "examples": [
+   {
+    "en": "I wear <b>clip-on earrings</b>.",
+    "ko": "난 귀찌를 해."
+   }
+  ],
+  "note": "clip on은 집어서 달다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pierced ears",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "귀 뚫은 귀",
+  "meaning_en": "Ears with holes for earrings.",
+  "examples": [
+   {
+    "en": "Do you have <b>pierced ears</b>?",
+    "ko": "귀 뚫었어요?"
+   }
+  ],
+  "note": "pierce는 '피어스'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a shoulder bag",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "숄더백",
+  "meaning_en": "A bag you hang on your shoulder.",
+  "examples": [
+   {
+    "en": "I need <b>a shoulder bag</b> for work.",
+    "ko": "출근용 숄더백이 필요해."
+   }
+  ],
+  "note": "엇메는 가방은 crossbody bag이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pigtails",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "양 갈래 머리",
+  "meaning_en": "Hair tied on both sides.",
+  "examples": [
+   {
+    "en": "She wore <b>pigtails</b> as a kid.",
+    "ko": "걔는 어릴 때 양 갈래 머리였어."
+   }
+  ],
+  "note": "한 갈래는 ponytail이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "gray hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "흰머리",
+  "meaning_en": "Hair that lost its color.",
+  "examples": [
+   {
+    "en": "I found <b>gray hair</b> today!",
+    "ko": "오늘 흰머리를 발견했어!"
+   }
+  ],
+  "note": "흰머리는 white보다 gray예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "blond hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "금발",
+  "meaning_en": "Light yellow hair.",
+  "examples": [
+   {
+    "en": "He has long <b>blond hair</b>.",
+    "ko": "그는 긴 금발이야."
+   }
+  ],
+  "note": "여성에게는 blonde로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a baby face",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "동안",
+  "meaning_en": "A young-looking face.",
+  "examples": [
+   {
+    "en": "You have such <b>a baby face</b>!",
+    "ko": "너 정말 동안이다!"
+   }
+  ],
+  "note": "You look young for your age도 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a tan line",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "탄 자국",
+  "meaning_en": "A line between tanned and pale skin.",
+  "examples": [
+   {
+    "en": "My watch left <b>a tan line</b>.",
+    "ko": "시계 자국대로 탔어."
+   }
+  ],
+  "note": "tan은 햇볕에 탄 색이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "six-pack abs",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "식스팩 복근",
+  "meaning_en": "Clear stomach muscles.",
+  "examples": [
+   {
+    "en": "I want <b>six-pack abs</b> by summer.",
+    "ko": "여름까지 식스팩 만들고 싶어."
+   }
+  ],
+  "note": "abs는 '앱스'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your date of birth",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "생년월일",
+  "meaning_en": "The day you were born.",
+  "examples": [
+   {
+    "en": "What's <b>your date of birth</b>?",
+    "ko": "생년월일이 어떻게 되세요?"
+   }
+  ],
+  "note": "미국은 월/일/년 순서예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "marital status",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "결혼 여부",
+  "meaning_en": "Whether you are married.",
+  "examples": [
+   {
+    "en": "You don't have to write your <b>marital status</b>.",
+    "ko": "결혼 여부는 안 적어도 돼요."
+   }
+  ],
+  "note": "martial(무술)과 헷갈리지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an emergency contact",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "비상 연락처",
+  "meaning_en": "Someone to call in an emergency.",
+  "examples": [
+   {
+    "en": "Who is your <b>emergency contact</b>?",
+    "ko": "비상 연락처는 누구로 할까요?"
+   }
+  ],
+  "note": "서류에 꼭 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a capital letter",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "대문자",
+  "meaning_en": "A big letter like A.",
+  "examples": [
+   {
+    "en": "Start with <b>a capital letter</b>.",
+    "ko": "대문자로 시작하세요."
+   }
+  ],
+  "note": "big letter는 아이들 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a lowercase letter",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "소문자",
+  "meaning_en": "A small letter like a.",
+  "examples": [
+   {
+    "en": "Your password needs <b>a lowercase letter</b>.",
+    "ko": "비밀번호에 소문자가 필요해."
+   }
+  ],
+  "note": "대문자는 uppercase예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a question mark",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "물음표",
+  "meaning_en": "The sign ?.",
+  "examples": [
+   {
+    "en": "You forgot <b>a question mark</b>.",
+    "ko": "물음표를 빠뜨렸어."
+   }
+  ],
+  "note": "쉼표 comma, 마침표 period예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an exclamation point",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "느낌표",
+  "meaning_en": "The sign !.",
+  "examples": [
+   {
+    "en": "She uses too many <b>exclamation points</b>.",
+    "ko": "걔는 느낌표를 너무 많이 써."
+   }
+  ],
+  "note": "영국은 exclamation mark예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a smiley face",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "웃는 얼굴 표시",
+  "meaning_en": "A happy face picture.",
+  "examples": [
+   {
+    "en": "He ended the text with <b>a smiley face</b>.",
+    "ko": "그는 문자를 웃는 얼굴로 끝냈어."
+   }
+  ],
+  "note": "이모지에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a spam call",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "스팸 전화",
+  "meaning_en": "An unwanted sales or scam call.",
+  "examples": [
+   {
+    "en": "It's just another <b>spam call</b>.",
+    "ko": "또 스팸 전화야."
+   }
+  ],
+  "note": "메일은 spam만 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a prank call",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "장난 전화",
+  "meaning_en": "A phone call as a joke.",
+  "examples": [
+   {
+    "en": "Is this <b>a prank call</b>?",
+    "ko": "이거 장난 전화예요?"
+   }
+  ],
+  "note": "prank는 짓궂은 장난이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "full screen",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "전체 화면",
+  "meaning_en": "A picture that fills the screen.",
+  "examples": [
+   {
+    "en": "Watch it in <b>full screen</b>.",
+    "ko": "전체 화면으로 봐."
+   }
+  ],
+  "note": "in과 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a weak signal",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "약한 신호",
+  "meaning_en": "Poor phone reception.",
+  "examples": [
+   {
+    "en": "I have <b>a weak signal</b> here.",
+    "ko": "여긴 신호가 약해."
+   }
+  ],
+  "note": "the signal is weak도 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "next-day delivery",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "익일 배송",
+  "meaning_en": "Delivery on the following day.",
+  "examples": [
+   {
+    "en": "Is <b>next-day delivery</b> free?",
+    "ko": "익일 배송 무료예요?"
+   }
+  ],
+  "note": "당일은 same-day delivery예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the front camera",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "셀카용 카메라",
+  "meaning_en": "The camera on the screen side.",
+  "examples": [
+   {
+    "en": "Switch to <b>the front camera</b>.",
+    "ko": "전면 카메라로 바꿔."
+   }
+  ],
+  "note": "뒤쪽은 the back camera예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a blurry photo",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "흔들린 사진",
+  "meaning_en": "A photo that isn't clear.",
+  "examples": [
+   {
+    "en": "You only took <b>blurry photos</b>!",
+    "ko": "흔들린 사진만 찍었잖아!"
+   }
+  ],
+  "note": "blurry는 흐릿한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hot and humid",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "덥고 습한",
+  "meaning_en": "Hot with wet air.",
+  "examples": [
+   {
+    "en": "Korean summers are <b>hot and humid</b>.",
+    "ko": "한국 여름은 덥고 습해."
+   }
+  ],
+  "note": "건조한 더위는 dry heat예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the first snow",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "첫눈",
+  "meaning_en": "The first snow of the winter.",
+  "examples": [
+   {
+    "en": "I texted him about <b>the first snow</b>.",
+    "ko": "걔한테 첫눈 왔다고 문자했어."
+   }
+  ],
+  "note": "첫눈에 반하다는 at first sight예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a dog leash",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "개 목줄",
+  "meaning_en": "A rope for walking a dog.",
+  "examples": [
+   {
+    "en": "Keep your dog on <b>a dog leash</b>.",
+    "ko": "개 목줄 해 주세요."
+   }
+  ],
+  "note": "목걸이는 collar예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a poop bag",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "배변 봉투",
+  "meaning_en": "A bag for dog poop.",
+  "examples": [
+   {
+    "en": "Did you bring <b>a poop bag</b>?",
+    "ko": "배변 봉투 챙겼어?"
+   }
+  ],
+  "note": "개 산책 필수품이죠."
+ },
+ {
+  "level": "beginner",
+  "expression": "do your nails",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손톱을 손질하다",
+  "meaning_en": "To paint and care for your nails.",
+  "examples": [
+   {
+    "en": "I <b>do my nails</b> on Sundays.",
+    "ko": "난 일요일마다 손톱 손질해."
+   }
+  ],
+  "note": "가게에서 받으면 get my nails done이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "do a face mask",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "마스크팩을 하다",
+  "meaning_en": "To put a skin mask on your face.",
+  "examples": [
+   {
+    "en": "Let's <b>do a face mask</b> tonight!",
+    "ko": "오늘 밤 마스크팩 하자!"
+   }
+  ],
+  "note": "pack은 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "make a reservation",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "예약하다",
+  "meaning_en": "To book a table or room.",
+  "examples": [
+   {
+    "en": "I'd like to <b>make a reservation</b> for four.",
+    "ko": "네 명 예약하고 싶어요."
+   }
+  ],
+  "note": "진료 예약은 make an appointment예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "make an appointment",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "진료·상담 약속을 잡다",
+  "meaning_en": "To set a time to see a doctor.",
+  "examples": [
+   {
+    "en": "I need to <b>make an appointment</b> with Dr. Kim.",
+    "ko": "김 선생님 진료 예약하려고요."
+   }
+  ],
+  "note": "친구 약속은 plans예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "make plans",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "약속을 잡다",
+  "meaning_en": "To arrange to do something.",
+  "examples": [
+   {
+    "en": "I already <b>made plans</b> with Amy.",
+    "ko": "이미 에이미랑 약속 잡았어."
+   }
+  ],
+  "note": "친구 약속에 promise를 쓰지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "make time for",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "~할 시간을 내다",
+  "meaning_en": "To find time for.",
+  "examples": [
+   {
+    "en": "You should <b>make time for</b> yourself.",
+    "ko": "너 자신을 위한 시간을 내."
+   }
+  ],
+  "note": "take time은 시간이 걸리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "make a difference",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "변화를 만들다",
+  "meaning_en": "To have a good effect.",
+  "examples": [
+   {
+    "en": "Your help <b>made a difference</b>.",
+    "ko": "네 도움이 큰 힘이 됐어."
+   }
+  ],
+  "note": "make a big difference로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "make a snowman",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "눈사람을 만들다",
+  "meaning_en": "To build a person from snow.",
+  "examples": [
+   {
+    "en": "Let's <b>make a snowman</b> outside!",
+    "ko": "밖에서 눈사람 만들자!"
+   }
+  ],
+  "note": "build a snowman도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take a break",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "잠깐 쉬다",
+  "meaning_en": "To rest for a short time.",
+  "examples": [
+   {
+    "en": "Let's <b>take a break</b> for ten minutes.",
+    "ko": "10분만 쉬자."
+   }
+  ],
+  "note": "have a rest는 영국식이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take a message",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "메모를 남겨 주다",
+  "meaning_en": "To write down a caller's words.",
+  "examples": [
+   {
+    "en": "She's out. Can I <b>take a message</b>?",
+    "ko": "지금 안 계세요. 메모 남겨 드릴까요?"
+   }
+  ],
+  "note": "남기는 쪽은 leave a message예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take sugar in your coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피에 설탕을 넣어 마시다",
+  "meaning_en": "To drink coffee with sugar.",
+  "examples": [
+   {
+    "en": "Do you <b>take sugar in your coffee</b>?",
+    "ko": "커피에 설탕 넣어 드세요?"
+   }
+  ],
+  "note": "취향을 묻는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "take a left",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "좌회전하다",
+  "meaning_en": "To turn left.",
+  "examples": [
+   {
+    "en": "<b>Take a left</b> at the bank.",
+    "ko": "은행에서 좌회전해."
+   }
+  ],
+  "note": "hang a left도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a sleepover",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "친구 집에서 자고 놀다",
+  "meaning_en": "To stay the night at a friend's.",
+  "examples": [
+   {
+    "en": "Can we <b>have a sleepover</b> on Friday?",
+    "ko": "금요일에 자고 놀아도 돼?"
+   }
+  ],
+  "note": "아이들이 주로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a snowball fight",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "눈싸움하다",
+  "meaning_en": "To throw snowballs for fun.",
+  "examples": [
+   {
+    "en": "The kids are <b>having a snowball fight</b>.",
+    "ko": "아이들이 눈싸움하고 있어."
+   }
+  ],
+  "note": "눈덩이는 snowball이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "have a sunburn",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "햇볕에 화상을 입다",
+  "meaning_en": "To have red skin from the sun.",
+  "examples": [
+   {
+    "en": "I <b>have a sunburn</b> on my back.",
+    "ko": "등이 햇볕에 탔어."
+   }
+  ],
+  "note": "따갑고 빨간 상태예요."
+ }
+]

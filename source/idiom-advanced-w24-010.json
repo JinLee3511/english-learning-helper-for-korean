@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "Esprit de corps",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "단결심",
+  "meaning_en": "Pride and loyalty in a group.",
+  "examples": [
+   {
+    "en": "The team has great <b>esprit de corps</b>.",
+    "ko": "그 팀은 단결심이 대단해."
+   }
+  ],
+  "note": "'에스프리 드 코어'로 읽어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Extenuating circumstances",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "참작할 사정",
+  "meaning_en": "Reasons that excuse bad behavior.",
+  "examples": [
+   {
+    "en": "There were <b>extenuating circumstances</b>, Your Honor.",
+    "ko": "참작할 사정이 있었습니다, 재판장님."
+   }
+  ],
+  "note": "학교 결석 사유에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Eye-watering",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "눈물 날 만큼 비싼",
+  "meaning_en": "Extremely high (price).",
+  "examples": [
+   {
+    "en": "The rent is <b>eye-watering</b>.",
+    "ko": "월세가 눈물 날 만큼 비싸."
+   }
+  ],
+  "note": "주로 영국 뉴스에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Faint heart never won fair lady",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "용기 있는 자가 미인을 얻는다",
+  "meaning_en": "You must be brave in love.",
+  "examples": [
+   {
+    "en": "Call her! <b>Faint heart never won fair lady</b>.",
+    "ko": "전화해! 용기 있는 자가 미인을 얻지."
+   }
+  ],
+  "note": "한국 속담과 똑같은 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A fait accompli",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "기정사실",
+  "meaning_en": "Something done that can't be changed.",
+  "examples": [
+   {
+    "en": "By then the sale was <b>a fait accompli</b>.",
+    "ko": "그때는 이미 매각이 기정사실이었어."
+   }
+  ],
+  "note": "프랑스어, '페이트 어콤플리'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fall afoul of",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "~에 저촉되다, 눈 밖에 나다",
+  "meaning_en": "To get in trouble with.",
+  "examples": [
+   {
+    "en": "He <b>fell afoul of</b> the tax office.",
+    "ko": "그는 세무서와 문제가 생겼어."
+   }
+  ],
+  "note": "영국은 fall foul of예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fall from favor",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "총애를 잃다",
+  "meaning_en": "To stop being popular.",
+  "examples": [
+   {
+    "en": "The chef <b>fell from favor</b>.",
+    "ko": "그 셰프는 인기를 잃었어."
+   }
+  ],
+  "note": "fall out of favor도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fall into disrepair",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "황폐해지다",
+  "meaning_en": "To become broken from neglect.",
+  "examples": [
+   {
+    "en": "The house <b>fell into disrepair</b>.",
+    "ko": "그 집은 방치돼 황폐해졌어."
+   }
+  ],
+  "note": "건물에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A false flag",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "자작극",
+  "meaning_en": "An attack made to look like someone else's.",
+  "examples": [
+   {
+    "en": "They claimed it was <b>a false flag</b>.",
+    "ko": "그들은 그게 자작극이라고 주장했어."
+   }
+  ],
+  "note": "옛 해적선의 가짜 깃발이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fan service",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "팬 서비스 장면",
+  "meaning_en": "Scenes added just to please fans.",
+  "examples": [
+   {
+    "en": "The cameo was pure <b>fan service</b>.",
+    "ko": "그 카메오는 순전히 팬 서비스였어."
+   }
+  ],
+  "note": "영어에서는 야한 장면을 뜻하기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "First among equals",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "동등한 이들 중 으뜸",
+  "meaning_en": "Officially equal but the leader.",
+  "examples": [
+   {
+    "en": "The chair is just <b>first among equals</b>.",
+    "ko": "의장은 동등한 이들 중 첫째일 뿐이야."
+   }
+  ],
+  "note": "라틴어 primus inter pares예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The fix is in",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "짜고 치는 판이다",
+  "meaning_en": "The result is already decided.",
+  "examples": [
+   {
+    "en": "He always wins. <b>The fix is in</b>!",
+    "ko": "걔가 항상 이겨. 짜고 치는 거야!"
+   }
+  ],
+  "note": "fix는 승부 조작이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Flag-waving",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "요란한 애국심 과시",
+  "meaning_en": "Too much show of patriotism.",
+  "examples": [
+   {
+    "en": "The ad is full of <b>flag-waving</b>.",
+    "ko": "그 광고는 애국심을 과하게 내세워."
+   }
+  ],
+  "note": "비판하는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Only a flesh wound",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "찰과상",
+  "meaning_en": "An injury that isn't serious.",
+  "examples": [
+   {
+    "en": "Don't worry, it's <b>only a flesh wound</b>.",
+    "ko": "걱정 마, 살짝 다친 거야."
+   }
+  ],
+  "note": "영화 패러디로 농담처럼 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Flotsam and jetsam",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "잡동사니, 떠도는 것들",
+  "meaning_en": "Useless items or people with no home.",
+  "examples": [
+   {
+    "en": "The beach was covered in <b>flotsam and jetsam</b>.",
+    "ko": "해변은 떠내려온 잡동사니로 덮였어."
+   }
+  ],
+  "note": "난파선 잔해와 버린 짐이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fly the flag",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "나라·단체를 대표하다",
+  "meaning_en": "To show support for your country.",
+  "examples": [
+   {
+    "en": "She <b>flew the flag</b> for Korea.",
+    "ko": "그녀는 한국을 대표해 빛났어."
+   }
+  ],
+  "note": "for + 대상이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Form follows function",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "형태는 기능을 따른다",
+  "meaning_en": "Design should fit its use.",
+  "examples": [
+   {
+    "en": "It's ugly, but <b>form follows function</b>.",
+    "ko": "못생겼지만 쓰임새가 먼저지."
+   }
+  ],
+  "note": "건축계의 유명한 원칙이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A Freudian slip",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "속마음이 드러난 말실수",
+  "meaning_en": "A mistake that shows a hidden thought.",
+  "examples": [
+   {
+    "en": "I called my boss 'Mom.' <b>A Freudian slip</b>?",
+    "ko": "상사를 '엄마'라고 불렀어. 속마음인가?"
+   }
+  ],
+  "note": "프로이트에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "From soup to nuts",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "처음부터 끝까지",
+  "meaning_en": "From start to finish.",
+  "examples": [
+   {
+    "en": "They plan weddings, <b>from soup to nuts</b>.",
+    "ko": "거긴 결혼식을 처음부터 끝까지 해 줘."
+   }
+  ],
+  "note": "코스 요리가 수프에서 견과로 끝났대요."
+ },
+ {
+  "level": "advanced",
+  "expression": "From the cradle to the grave",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "요람에서 무덤까지",
+  "meaning_en": "For your whole life.",
+  "examples": [
+   {
+    "en": "The state helps you <b>from the cradle to the grave</b>.",
+    "ko": "국가가 평생 도와줘."
+   }
+  ],
+  "note": "복지 정책 얘기에 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "From the sublime to the ridiculous",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "숭고함에서 우스꽝스러움으로",
+  "meaning_en": "From great to silly.",
+  "examples": [
+   {
+    "en": "The show went <b>from the sublime to the ridiculous</b>.",
+    "ko": "공연은 멋지다가 갑자기 우스워졌어."
+   }
+  ],
+  "note": "나폴레옹이 한 말이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A full-court press",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "총력전",
+  "meaning_en": "An all-out effort.",
+  "examples": [
+   {
+    "en": "They launched <b>a full-court press</b> to win votes.",
+    "ko": "표를 얻으려고 총력전을 폈어."
+   }
+  ],
+  "note": "농구의 전면 압박 수비예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Gallows humor",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "섬뜩한 농담",
+  "meaning_en": "Jokes about death or disaster.",
+  "examples": [
+   {
+    "en": "Nurses often use <b>gallows humor</b>.",
+    "ko": "간호사들은 섬뜩한 농담을 자주 해."
+   }
+  ],
+  "note": "gallows는 교수대예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get the measure of",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "~의 실체를 파악하다",
+  "meaning_en": "To understand someone's character.",
+  "examples": [
+   {
+    "en": "I soon <b>got the measure of</b> him.",
+    "ko": "난 곧 그가 어떤 사람인지 파악했어."
+   }
+  ],
+  "note": "have the measure of도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get your ears lowered",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "머리를 짧게 자르다",
+  "meaning_en": "To get a haircut (humorous).",
+  "examples": [
+   {
+    "en": "I see you <b>got your ears lowered</b>!",
+    "ko": "머리 잘랐네!"
+   }
+  ],
+  "note": "아저씨 농담이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Gird your loins",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "마음을 단단히 먹다",
+  "meaning_en": "To prepare for something hard.",
+  "examples": [
+   {
+    "en": "<b>Gird your loins</b>! The in-laws are here.",
+    "ko": "마음 단단히 먹어! 시댁 식구들 왔어."
+   }
+  ],
+  "note": "성경 말투라 유머로 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Give pause for thought",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "생각하게 만들다",
+  "meaning_en": "To make someone think carefully.",
+  "examples": [
+   {
+    "en": "The numbers <b>give pause for thought</b>.",
+    "ko": "그 수치는 생각해 보게 만들어."
+   }
+  ],
+  "note": "give someone pause도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Give the lie to",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "~이 거짓임을 보여 주다",
+  "meaning_en": "To prove something false.",
+  "examples": [
+   {
+    "en": "Her success <b>gives the lie to</b> that idea.",
+    "ko": "그녀의 성공이 그 생각이 틀렸음을 보여 줘."
+   }
+  ],
+  "note": "글에서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Give vent to",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "(감정을) 터뜨리다",
+  "meaning_en": "To express a strong feeling.",
+  "examples": [
+   {
+    "en": "He finally <b>gave vent to</b> his anger.",
+    "ko": "그는 마침내 분노를 터뜨렸어."
+   }
+  ],
+  "note": "vent는 배출구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go for the throat",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "급소를 노리다",
+  "meaning_en": "To attack the weakest point.",
+  "examples": [
+   {
+    "en": "Her lawyer <b>goes for the throat</b>.",
+    "ko": "그녀 변호사는 급소를 찔러."
+   }
+  ],
+  "note": "go for the jugular와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go into overdrive",
+  "type": "관용구",
+  "context": "SNS·인터넷",
+  "meaning_ko": "풀가동하다",
+  "meaning_en": "To start working very hard.",
+  "examples": [
+   {
+    "en": "Rumors <b>went into overdrive</b>.",
+    "ko": "소문이 무섭게 퍼졌어."
+   }
+  ],
+  "note": "자동차 고속 기어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go nuclear",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "극단적으로 나가다",
+  "meaning_en": "To react in an extreme way.",
+  "examples": [
+   {
+    "en": "She <b>went nuclear</b> over one text.",
+    "ko": "그녀는 문자 하나에 폭발했어."
+   }
+  ],
+  "note": "핵무기에 비유했어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go off script",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "각본에서 벗어나다",
+  "meaning_en": "To say or do something unplanned.",
+  "examples": [
+   {
+    "en": "The mayor <b>went off script</b>.",
+    "ko": "시장이 즉흥적으로 말했어."
+   }
+  ],
+  "note": "연설 얘기에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go rogue",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "독자 행동에 나서다",
+  "meaning_en": "To stop following orders.",
+  "examples": [
+   {
+    "en": "One agent <b>went rogue</b>.",
+    "ko": "한 요원이 독자 행동에 나섰어."
+   }
+  ],
+  "note": "rogue는 악당이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go to ground",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "잠적하다",
+  "meaning_en": "To hide.",
+  "examples": [
+   {
+    "en": "The suspect <b>went to ground</b>.",
+    "ko": "용의자가 잠적했어."
+   }
+  ],
+  "note": "여우가 굴로 숨는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go to the well once too often",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "같은 수를 너무 우려먹다",
+  "meaning_en": "To use the same trick too many times.",
+  "examples": [
+   {
+    "en": "His sequels <b>went to the well once too often</b>.",
+    "ko": "그의 속편은 너무 우려먹었어."
+   }
+  ],
+  "note": "우물에 너무 자주 간 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Kill the golden goose",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "황금알 낳는 거위를 죽이다",
+  "meaning_en": "To destroy your source of profit.",
+  "examples": [
+   {
+    "en": "Raising prices will <b>kill the golden goose</b>.",
+    "ko": "가격을 올리면 황금 거위를 죽이는 셈이야."
+   }
+  ],
+  "note": "이솝 우화예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Green shoots",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "회복의 조짐",
+  "meaning_en": "First signs of recovery.",
+  "examples": [
+   {
+    "en": "We see <b>green shoots</b> in the economy.",
+    "ko": "경제 회복 조짐이 보여."
+   }
+  ],
+  "note": "새싹이에요. 경제 뉴스에 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Guilt by association",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "연좌 비난",
+  "meaning_en": "Being blamed for who you know.",
+  "examples": [
+   {
+    "en": "He did nothing. It's <b>guilt by association</b>.",
+    "ko": "걔는 아무 짓 안 했어. 어울렸다고 욕먹는 거야."
+   }
+  ],
+  "note": "association은 어울림이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A guilt trip",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "죄책감 유발",
+  "meaning_en": "Making someone feel guilty.",
+  "examples": [
+   {
+    "en": "Don't give me <b>a guilt trip</b>.",
+    "ko": "죄책감 들게 하지 마."
+   }
+  ],
+  "note": "동사로 guilt-trip도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Gunboat diplomacy",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "포함 외교",
+  "meaning_en": "Using threats in foreign policy.",
+  "examples": [
+   {
+    "en": "Critics called it <b>gunboat diplomacy</b>.",
+    "ko": "비평가들은 그걸 무력 외교라 불렀어."
+   }
+  ],
+  "note": "국제 뉴스와 역사에 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hail from",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "~ 출신이다",
+  "meaning_en": "To come from a place.",
+  "examples": [
+   {
+    "en": "She <b>hails from</b> Busan.",
+    "ko": "그녀는 부산 출신이야."
+   }
+  ],
+  "note": "인물 소개에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Halcyon days",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "평온하고 좋았던 시절",
+  "meaning_en": "A happy, peaceful time in the past.",
+  "examples": [
+   {
+    "en": "I miss the <b>halcyon days</b> of summer camp.",
+    "ko": "여름 캠프의 좋았던 시절이 그리워."
+   }
+  ],
+  "note": "그리스 신화의 새에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Ham-fisted",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "서툴고 투박한",
+  "meaning_en": "Clumsy.",
+  "examples": [
+   {
+    "en": "It was a <b>ham-fisted</b> apology.",
+    "ko": "서툰 사과였어."
+   }
+  ],
+  "note": "손이 햄처럼 뭉툭하단 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hand-wringing",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "발만 동동 구르기",
+  "meaning_en": "Worrying without acting.",
+  "examples": [
+   {
+    "en": "Enough <b>hand-wringing</b>. Let's act.",
+    "ko": "발만 구르지 말고 행동하자."
+   }
+  ],
+  "note": "손을 비비 꼬는 동작이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hang by a hair",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "풍전등화이다",
+  "meaning_en": "To be in great danger of failing.",
+  "examples": [
+   {
+    "en": "Our lead <b>hung by a hair</b>.",
+    "ko": "우리의 리드는 아슬아슬했어."
+   }
+  ],
+  "note": "hang by a thread가 더 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A hard and fast rule",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "엄격한 규칙",
+  "meaning_en": "A rule that can't change.",
+  "examples": [
+   {
+    "en": "There's no <b>hard and fast rule</b> about it.",
+    "ko": "딱 정해진 규칙은 없어."
+   }
+  ],
+  "note": "거의 no와 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Have the courage of your convictions",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "소신대로 행동하다",
+  "meaning_en": "To act on your beliefs.",
+  "examples": [
+   {
+    "en": "She <b>has the courage of her convictions</b>.",
+    "ko": "그녀는 소신이 있어."
+   }
+  ],
+  "note": "conviction은 신념이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Head for the hills",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "줄행랑치다",
+  "meaning_en": "To run away.",
+  "examples": [
+   {
+    "en": "When his mom arrived, I <b>headed for the hills</b>.",
+    "ko": "걔 엄마가 오자 난 줄행랑쳤어."
+   }
+  ],
+  "note": "농담으로 많이 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Heads I win, tails you lose",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "이러나저러나 내가 이긴다",
+  "meaning_en": "I win in either case.",
+  "examples": [
+   {
+    "en": "His deal is '<b>heads I win, tails you lose</b>.'",
+    "ko": "그의 제안은 자기만 무조건 이기는 거야."
+   }
+  ],
+  "note": "동전 던지기 속임수예요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "lie on your back",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "등을 대고 눕다",
+  "meaning_en": "To lie with your face up.",
+  "examples": [
+   {
+    "en": "Please <b>lie on your back</b>.",
+    "ko": "바로 누워 주세요."
+   }
+  ],
+  "note": "병원에서 자주 들어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lie on your stomach",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "엎드려 눕다",
+  "meaning_en": "To lie with your face down.",
+  "examples": [
+   {
+    "en": "I read while <b>lying on my stomach</b>.",
+    "ko": "난 엎드려서 책을 읽어."
+   }
+  ],
+  "note": "마사지 받을 때 듣는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel sore",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "몸이 쑤시다",
+  "meaning_en": "To have pain in muscles.",
+  "examples": [
+   {
+    "en": "I <b>feel sore</b> after the gym.",
+    "ko": "헬스하고 나니 몸이 쑤셔."
+   }
+  ],
+  "note": "근육통엔 sick이 아니라 sore예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel weak",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "기운이 없다",
+  "meaning_en": "To have no energy.",
+  "examples": [
+   {
+    "en": "I <b>feel weak</b> today.",
+    "ko": "오늘 기운이 없어."
+   }
+  ],
+  "note": "week과 발음이 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feel shy",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "수줍어하다",
+  "meaning_en": "To be nervous with people.",
+  "examples": [
+   {
+    "en": "She <b>feels shy</b> around boys.",
+    "ko": "걔는 남자애들 앞에서 수줍어해."
+   }
+  ],
+  "note": "부끄러운 짓은 ashamed예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "afraid of spiders",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "거미를 무서워하는",
+  "meaning_en": "Scared of spiders.",
+  "examples": [
+   {
+    "en": "He's big but <b>afraid of spiders</b>.",
+    "ko": "걔는 덩치는 큰데 거미를 무서워해."
+   }
+  ],
+  "note": "afraid 뒤엔 of예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "good at math",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "수학을 잘하는",
+  "meaning_en": "Able to do math well.",
+  "examples": [
+   {
+    "en": "I was never <b>good at math</b>.",
+    "ko": "난 수학을 잘한 적이 없어."
+   }
+  ],
+  "note": "good in보다 at이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bad at directions",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "길치인",
+  "meaning_en": "Poor at finding the way.",
+  "examples": [
+   {
+    "en": "Sorry, I'm really <b>bad at directions</b>.",
+    "ko": "미안, 나 진짜 길치야."
+   }
+  ],
+  "note": "길치를 말하는 쉬운 방법이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "full of people",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "사람으로 가득한",
+  "meaning_en": "Having many people inside.",
+  "examples": [
+   {
+    "en": "The train was <b>full of people</b>.",
+    "ko": "기차가 사람으로 가득했어."
+   }
+  ],
+  "note": "full with는 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "close to work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직장에서 가까운",
+  "meaning_en": "Near your office.",
+  "examples": [
+   {
+    "en": "I want to live <b>close to work</b>.",
+    "ko": "직장 가까이 살고 싶어."
+   }
+  ],
+  "note": "near to보다 close to예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "late for school",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "학교에 늦은",
+  "meaning_en": "Not at school on time.",
+  "examples": [
+   {
+    "en": "Hurry! You're <b>late for school</b>!",
+    "ko": "서둘러! 학교 늦었어!"
+   }
+  ],
+  "note": "late to도 쓰지만 for가 기본이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ready for bed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잘 준비가 된",
+  "meaning_en": "Prepared to sleep.",
+  "examples": [
+   {
+    "en": "Are you <b>ready for bed</b>?",
+    "ko": "잘 준비 됐어?"
+   }
+  ],
+  "note": "for + 명사, to + 동사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "kind to animals",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "동물에게 친절한",
+  "meaning_en": "Nice to animals.",
+  "examples": [
+   {
+    "en": "Be <b>kind to animals</b>.",
+    "ko": "동물에게 친절히 대해."
+   }
+  ],
+  "note": "친절한 대상은 to예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mean to me",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "나에게 못되게 구는",
+  "meaning_en": "Not kind to me.",
+  "examples": [
+   {
+    "en": "Why are you so <b>mean to me</b>?",
+    "ko": "나한테 왜 그렇게 못되게 굴어?"
+   }
+  ],
+  "note": "mean은 형용사로 못된이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rude to waiters",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "종업원에게 무례한",
+  "meaning_en": "Not polite to restaurant staff.",
+  "examples": [
+   {
+    "en": "I can't date a man who's <b>rude to waiters</b>.",
+    "ko": "종업원에게 무례한 남자랑은 못 사귀어."
+   }
+  ],
+  "note": "요즘은 servers라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "jealous of my sister",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "언니를 질투하는",
+  "meaning_en": "Wanting what my sister has.",
+  "examples": [
+   {
+    "en": "I was always <b>jealous of my sister</b>.",
+    "ko": "난 늘 언니를 질투했어."
+   }
+  ],
+  "note": "jealous 뒤엔 of예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "famous for its food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "음식으로 유명한",
+  "meaning_en": "Known for good food.",
+  "examples": [
+   {
+    "en": "Jeonju is <b>famous for its food</b>.",
+    "ko": "전주는 음식으로 유명해."
+   }
+  ],
+  "note": "신분은 famous as예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "popular with teenagers",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "십 대에게 인기 있는",
+  "meaning_en": "Liked by teenagers.",
+  "examples": [
+   {
+    "en": "This app is <b>popular with teenagers</b>.",
+    "ko": "이 앱은 십 대에게 인기야."
+   }
+  ],
+  "note": "to가 아니라 with예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crowded with tourists",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "관광객으로 붐비는",
+  "meaning_en": "Full of tourists.",
+  "examples": [
+   {
+    "en": "The street was <b>crowded with tourists</b>.",
+    "ko": "거리가 관광객으로 붐볐어."
+   }
+  ],
+  "note": "crowded는 with, full은 of예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "covered in snow",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "눈으로 덮인",
+  "meaning_en": "With snow all over.",
+  "examples": [
+   {
+    "en": "The car is <b>covered in snow</b>.",
+    "ko": "차가 눈으로 덮였어."
+   }
+  ],
+  "note": "with도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "made of wood",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "나무로 만든",
+  "meaning_en": "Built from wood.",
+  "examples": [
+   {
+    "en": "This spoon is <b>made of wood</b>.",
+    "ko": "이 숟가락은 나무로 만들었어."
+   }
+  ],
+  "note": "재료가 보이면 of예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "made from grapes",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "포도로 만든",
+  "meaning_en": "Produced using grapes.",
+  "examples": [
+   {
+    "en": "Wine is <b>made from grapes</b>.",
+    "ko": "와인은 포도로 만들어."
+   }
+  ],
+  "note": "재료가 변하면 from이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "made in Korea",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "한국산인",
+  "meaning_en": "Produced in Korea.",
+  "examples": [
+   {
+    "en": "This bag is <b>made in Korea</b>.",
+    "ko": "이 가방은 한국산이야."
+   }
+  ],
+  "note": "장소는 in이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "married to a doctor",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "의사와 결혼한",
+  "meaning_en": "With a doctor as your partner.",
+  "examples": [
+   {
+    "en": "She's <b>married to a doctor</b>.",
+    "ko": "그녀는 의사와 결혼했어."
+   }
+  ],
+  "note": "with가 아니라 to예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "married with kids",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "결혼해서 애가 있는",
+  "meaning_en": "Having a partner and children.",
+  "examples": [
+   {
+    "en": "He's <b>married with kids</b> now.",
+    "ko": "걔 이제 결혼해서 애도 있어."
+   }
+  ],
+  "note": "여기 with는 '~가 있는'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "different from mine",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "내 것과 다른",
+  "meaning_en": "Not the same as mine.",
+  "examples": [
+   {
+    "en": "Your phone is <b>different from mine</b>.",
+    "ko": "네 폰은 내 거랑 달라."
+   }
+  ],
+  "note": "미국 구어는 than도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the same as yours",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "네 것과 같은",
+  "meaning_en": "Not different from yours.",
+  "examples": [
+   {
+    "en": "My answer is <b>the same as yours</b>.",
+    "ko": "내 답은 네 거랑 같아."
+   }
+  ],
+  "note": "same 앞엔 the, 뒤엔 as예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "interested in art",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "미술에 관심 있는",
+  "meaning_en": "Wanting to know about art.",
+  "examples": [
+   {
+    "en": "Are you <b>interested in art</b>?",
+    "ko": "미술에 관심 있어요?"
+   }
+  ],
+  "note": "interesting은 재미있는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bored with my job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일이 지루한",
+  "meaning_en": "Tired of my job.",
+  "examples": [
+   {
+    "en": "I'm so <b>bored with my job</b>.",
+    "ko": "일이 너무 지루해."
+   }
+  ],
+  "note": "I'm boring은 난 지루한 사람이야가 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "surprised by the price",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가격에 놀란",
+  "meaning_en": "Shocked at the cost.",
+  "examples": [
+   {
+    "en": "I was <b>surprised by the price</b>.",
+    "ko": "가격에 놀랐어."
+   }
+  ],
+  "note": "at도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "happy with the result",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "결과에 만족하는",
+  "meaning_en": "Pleased with what happened.",
+  "examples": [
+   {
+    "en": "Are you <b>happy with the result</b>?",
+    "ko": "결과에 만족해?"
+   }
+  ],
+  "note": "with + 만족 대상이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "busy with work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일로 바쁜",
+  "meaning_en": "Having a lot of work.",
+  "examples": [
+   {
+    "en": "I've been <b>busy with work</b>.",
+    "ko": "일 때문에 바빴어."
+   }
+  ],
+  "note": "with + 명사, 동사는 바로 -ing예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "busy studying",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "공부하느라 바쁜",
+  "meaning_en": "Using your time to study.",
+  "examples": [
+   {
+    "en": "Shh, she's <b>busy studying</b>.",
+    "ko": "쉿, 걔 공부하느라 바빠."
+   }
+  ],
+  "note": "busy to study는 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "good for your skin",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "피부에 좋은",
+  "meaning_en": "Healthy for skin.",
+  "examples": [
+   {
+    "en": "Sleep is <b>good for your skin</b>.",
+    "ko": "잠은 피부에 좋아."
+   }
+  ],
+  "note": "good at과 구별하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bad for your teeth",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "이에 나쁜",
+  "meaning_en": "Harmful to teeth.",
+  "examples": [
+   {
+    "en": "Soda is <b>bad for your teeth</b>.",
+    "ko": "탄산은 이에 안 좋아."
+   }
+  ],
+  "note": "몸에 나쁜 건 for예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "easy to remember",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "외우기 쉬운",
+  "meaning_en": "Not hard to keep in mind.",
+  "examples": [
+   {
+    "en": "Pick a password that's <b>easy to remember</b>.",
+    "ko": "외우기 쉬운 비밀번호를 골라."
+   }
+  ],
+  "note": "easy + to 동사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "safe to drink",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "마셔도 안전한",
+  "meaning_en": "OK to drink.",
+  "examples": [
+   {
+    "en": "Is this water <b>safe to drink</b>?",
+    "ko": "이 물 마셔도 돼요?"
+   }
+  ],
+  "note": "여행 때 꼭 필요한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "old enough to drive",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "운전할 나이가 된",
+  "meaning_en": "At the right age for driving.",
+  "examples": [
+   {
+    "en": "My son is <b>old enough to drive</b> now.",
+    "ko": "아들이 이제 운전할 나이야."
+   }
+  ],
+  "note": "enough는 형용사 뒤에 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tall enough to ride",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "탈 만큼 키가 되는",
+  "meaning_en": "Having the height for a ride.",
+  "examples": [
+   {
+    "en": "You're not <b>tall enough to ride</b> yet.",
+    "ko": "아직 키가 안 돼서 못 타."
+   }
+  ],
+  "note": "놀이공원에서 들어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "not enough time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "부족한 시간",
+  "meaning_en": "Less time than you need.",
+  "examples": [
+   {
+    "en": "There's <b>not enough time</b> to eat.",
+    "ko": "먹을 시간이 부족해."
+   }
+  ],
+  "note": "명사 앞에 enough가 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "too many people",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "너무 많은 사람",
+  "meaning_en": "More people than you want.",
+  "examples": [
+   {
+    "en": "There are <b>too many people</b> here.",
+    "ko": "여기 사람이 너무 많아."
+   }
+  ],
+  "note": "셀 수 있으면 many예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "too much sugar",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "너무 많은 설탕",
+  "meaning_en": "More sugar than is good.",
+  "examples": [
+   {
+    "en": "This has <b>too much sugar</b> in it.",
+    "ko": "여기 설탕이 너무 많이 들었어."
+   }
+  ],
+  "note": "셀 수 없으면 much예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plenty of time",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "넉넉한 시간",
+  "meaning_en": "More than enough time.",
+  "examples": [
+   {
+    "en": "Relax, we have <b>plenty of time</b>.",
+    "ko": "진정해, 시간 넉넉해."
+   }
+  ],
+  "note": "many times는 여러 번이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a couple of days",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "이틀 정도",
+  "meaning_en": "About two days.",
+  "examples": [
+   {
+    "en": "I'll be back in <b>a couple of days</b>.",
+    "ko": "이틀 정도면 돌아와."
+   }
+  ],
+  "note": "couple은 둘쯤이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a little tired",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "조금 피곤한",
+  "meaning_en": "Not very tired, but some.",
+  "examples": [
+   {
+    "en": "I'm just <b>a little tired</b>.",
+    "ko": "그냥 조금 피곤해."
+   }
+  ],
+  "note": "a little 뒤에 형용사가 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "half an hour",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "30분",
+  "meaning_en": "Thirty minutes.",
+  "examples": [
+   {
+    "en": "It takes <b>half an hour</b> by bus.",
+    "ko": "버스로 30분 걸려."
+   }
+  ],
+  "note": "half hour보다 half an hour예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an hour and a half",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "한 시간 반",
+  "meaning_en": "Ninety minutes.",
+  "examples": [
+   {
+    "en": "The movie is <b>an hour and a half</b> long.",
+    "ko": "영화는 한 시간 반이야."
+   }
+  ],
+  "note": "one and a half hours도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "twice a week",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "일주일에 두 번",
+  "meaning_en": "Two times every week.",
+  "examples": [
+   {
+    "en": "I swim <b>twice a week</b>.",
+    "ko": "난 일주일에 두 번 수영해."
+   }
+  ],
+  "note": "two times보다 twice예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "once a month",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "한 달에 한 번",
+  "meaning_en": "One time every month.",
+  "examples": [
+   {
+    "en": "We meet <b>once a month</b>.",
+    "ko": "우린 한 달에 한 번 만나."
+   }
+  ],
+  "note": "once는 한 번이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the day before yesterday",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "그저께",
+  "meaning_en": "Two days ago.",
+  "examples": [
+   {
+    "en": "I saw him <b>the day before yesterday</b>.",
+    "ko": "그저께 걔를 봤어."
+   }
+  ],
+  "note": "two days ago가 더 간단해요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "bash into",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~에 세게 부딪히다",
+  "meaning_en": "To hit something hard by accident.",
+  "examples": [
+   {
+    "en": "He <b>bashed into</b> the door in the dark.",
+    "ko": "걔는 어두워서 문에 쾅 부딪혔어."
+   }
+  ],
+  "note": "bump into보다 세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "blank out",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "갑자기 머리가 하얘지다",
+  "meaning_en": "To suddenly forget everything.",
+  "examples": [
+   {
+    "en": "I <b>blanked out</b> during the exam.",
+    "ko": "시험 중에 머리가 하얘졌어."
+   }
+  ],
+  "note": "go blank도 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "brood over",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "~을 곱씹으며 우울해하다",
+  "meaning_en": "To think sadly about something for long.",
+  "examples": [
+   {
+    "en": "Stop <b>brooding over</b> the breakup.",
+    "ko": "이별 좀 그만 곱씹어."
+   }
+  ],
+  "note": "brood는 알을 품다는 뜻도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buddy up to",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "~에게 친한 척하다",
+  "meaning_en": "To act friendly to get something.",
+  "examples": [
+   {
+    "en": "He's <b>buddying up to</b> the boss again.",
+    "ko": "걔 또 상사한테 친한 척하네."
+   }
+  ],
+  "note": "cozy up to와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "build up to",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "서서히 ~로 나아가다",
+  "meaning_en": "To prepare slowly for something big.",
+  "examples": [
+   {
+    "en": "She's <b>building up to</b> telling him.",
+    "ko": "그녀는 걔한테 말하려고 서서히 준비 중이야."
+   }
+  ],
+  "note": "to 뒤에 명사나 -ing가 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "bump up",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "올리다, 앞당기다",
+  "meaning_en": "To increase or move to a better place.",
+  "examples": [
+   {
+    "en": "The airline <b>bumped us up</b> to first class.",
+    "ko": "항공사가 우리를 일등석으로 올려 줬어."
+   }
+  ],
+  "note": "좌석·가격·일정에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "button up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "단추를 채우다",
+  "meaning_en": "To close with buttons.",
+  "examples": [
+   {
+    "en": "<b>Button up</b> your coat. It's freezing.",
+    "ko": "코트 단추 채워. 엄청 추워."
+   }
+  ],
+  "note": "푸는 건 unbutton이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "buy out",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "지분을 사들이다",
+  "meaning_en": "To buy someone's share of a business.",
+  "examples": [
+   {
+    "en": "She <b>bought out</b> her partner.",
+    "ko": "그녀는 동업자의 지분을 사들였어."
+   }
+  ],
+  "note": "명사는 buyout이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "camp out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "야영하다; 죽치고 기다리다",
+  "meaning_en": "To sleep outside or wait for a long time.",
+  "examples": [
+   {
+    "en": "Fans <b>camped out</b> for tickets.",
+    "ko": "팬들이 표를 사려고 밤샘 대기했어."
+   }
+  ],
+  "note": "콘서트 줄에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cap off",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "멋지게 마무리하다",
+  "meaning_en": "To finish something in a good way.",
+  "examples": [
+   {
+    "en": "We <b>capped off</b> the night with ice cream.",
+    "ko": "아이스크림으로 밤을 마무리했어."
+   }
+  ],
+  "note": "뚜껑을 덮는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cater to",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "~의 입맛에 맞추다",
+  "meaning_en": "To give people what they want.",
+  "examples": [
+   {
+    "en": "This hotel <b>caters to</b> families.",
+    "ko": "이 호텔은 가족 손님에게 맞춰져 있어."
+   }
+  ],
+  "note": "cater는 음식을 공급하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "check over",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "꼼꼼히 확인하다",
+  "meaning_en": "To look at carefully for problems.",
+  "examples": [
+   {
+    "en": "Can you <b>check over</b> my essay?",
+    "ko": "내 에세이 좀 봐 줄래?"
+   }
+  ],
+  "note": "의사가 몸을 살필 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "come into",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "물려받다",
+  "meaning_en": "To receive money from someone who died.",
+  "examples": [
+   {
+    "en": "He <b>came into</b> some money last year.",
+    "ko": "그는 작년에 돈을 좀 물려받았어."
+   }
+  ],
+  "note": "inherit보다 구어적이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "come out with",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "불쑥 말하다; 출시하다",
+  "meaning_en": "To say suddenly, or release.",
+  "examples": [
+   {
+    "en": "They <b>came out with</b> a new phone.",
+    "ko": "걔네 새 폰을 내놨어."
+   }
+  ],
+  "note": "뜬금없는 말에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cook up",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "뚝딱 만들다; 지어내다",
+  "meaning_en": "To make food fast or invent a story.",
+  "examples": [
+   {
+    "en": "He <b>cooked up</b> an excuse.",
+    "ko": "걔는 핑계를 지어냈어."
+   }
+  ],
+  "note": "음식과 거짓말 둘 다 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cuddle up",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "꼭 붙어 안기다",
+  "meaning_en": "To sit or lie close for warmth.",
+  "examples": [
+   {
+    "en": "We <b>cuddled up</b> on the couch.",
+    "ko": "우리는 소파에서 꼭 붙어 있었어."
+   }
+  ],
+  "note": "to/with + 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "curl up",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "몸을 웅크리다",
+  "meaning_en": "To sit or lie with your body bent.",
+  "examples": [
+   {
+    "en": "I want to <b>curl up</b> with a book.",
+    "ko": "웅크리고 앉아 책 읽고 싶어."
+   }
+  ],
+  "note": "아늑한 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "cut out for",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "~에 체질인",
+  "meaning_en": "Naturally suited for.",
+  "examples": [
+   {
+    "en": "I'm not <b>cut out for</b> office work.",
+    "ko": "난 사무직 체질이 아니야."
+   }
+  ],
+  "note": "be와 함께 부정문에 많이 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "divvy up",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "나눠 갖다",
+  "meaning_en": "To share between people.",
+  "examples": [
+   {
+    "en": "Let's <b>divvy up</b> the snacks.",
+    "ko": "과자 나누자."
+   }
+  ],
+  "note": "divide의 구어예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "dote on",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "애지중지하다",
+  "meaning_en": "To love someone too much.",
+  "examples": [
+   {
+    "en": "Grandma <b>dotes on</b> the baby.",
+    "ko": "할머니는 아기를 애지중지하셔."
+   }
+  ],
+  "note": "손주 얘기에 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "double over",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "배를 잡고 몸을 숙이다",
+  "meaning_en": "To bend from pain or laughter.",
+  "examples": [
+   {
+    "en": "I <b>doubled over</b> laughing.",
+    "ko": "난 배를 잡고 웃었어."
+   }
+  ],
+  "note": "아플 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "draw out",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "오래 끌다; 말을 끌어내다",
+  "meaning_en": "To make longer, or help someone talk.",
+  "examples": [
+   {
+    "en": "The meeting was <b>drawn out</b>.",
+    "ko": "회의가 너무 길어졌어."
+   }
+  ],
+  "note": "형용사는 long-drawn-out이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drink to",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "~을 위해 건배하다",
+  "meaning_en": "To raise a glass for something.",
+  "examples": [
+   {
+    "en": "Let's <b>drink to</b> your new job!",
+    "ko": "네 새 직장을 위해 건배!"
+   }
+  ],
+  "note": "I'll drink to that은 '완전 동감'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drone on",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "지루하게 계속 말하다",
+  "meaning_en": "To talk for long in a boring way.",
+  "examples": [
+   {
+    "en": "He <b>droned on</b> about taxes.",
+    "ko": "걔는 세금 얘기를 지루하게 늘어놨어."
+   }
+  ],
+  "note": "벌이 웅웅대는 소리예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "drop in on",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~에게 불쑥 들르다",
+  "meaning_en": "To visit without a plan.",
+  "examples": [
+   {
+    "en": "We <b>dropped in on</b> my aunt.",
+    "ko": "우리는 이모 댁에 불쑥 들렀어."
+   }
+  ],
+  "note": "on 뒤에 사람이 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "ease up on",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "~을 좀 줄이다, 살살 하다",
+  "meaning_en": "To do less or be less strict.",
+  "examples": [
+   {
+    "en": "<b>Ease up on</b> the salt, please.",
+    "ko": "소금 좀 줄여 줘."
+   }
+  ],
+  "note": "사람에게 덜 엄하게 굴 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fade out",
+  "type": "구동사",
+  "context": "영화·드라마",
+  "meaning_ko": "서서히 사라지다",
+  "meaning_en": "To slowly disappear.",
+  "examples": [
+   {
+    "en": "The music <b>faded out</b>.",
+    "ko": "음악이 서서히 사라졌어."
+   }
+  ],
+  "note": "영상 편집 용어이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fiddle with",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "만지작거리다",
+  "meaning_en": "To keep touching something.",
+  "examples": [
+   {
+    "en": "Stop <b>fiddling with</b> your phone.",
+    "ko": "폰 좀 그만 만지작거려."
+   }
+  ],
+  "note": "긴장했을 때의 버릇이죠."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fight off",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "물리치다",
+  "meaning_en": "To defeat an attack or illness.",
+  "examples": [
+   {
+    "en": "I'm <b>fighting off</b> a cold.",
+    "ko": "감기랑 싸우는 중이야."
+   }
+  ],
+  "note": "감기·졸음에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "fire back",
+  "type": "구동사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "맞받아치다",
+  "meaning_en": "To answer angrily and fast.",
+  "examples": [
+   {
+    "en": "She <b>fired back</b> with a joke.",
+    "ko": "그녀는 농담으로 맞받아쳤어."
+   }
+  ],
+  "note": "댓글 싸움에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flip off",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "가운뎃손가락을 들다",
+  "meaning_en": "To show the middle finger.",
+  "examples": [
+   {
+    "en": "That driver just <b>flipped me off</b>!",
+    "ko": "저 운전자가 나한테 손가락 욕했어!"
+   }
+  ],
+  "note": "아주 무례한 행동이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "flunk out",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "낙제해서 퇴학당하다",
+  "meaning_en": "To leave school because of bad grades.",
+  "examples": [
+   {
+    "en": "He <b>flunked out</b> of college.",
+    "ko": "걔는 대학에서 성적 불량으로 쫓겨났어."
+   }
+  ],
+  "note": "flunk는 낙제하다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "free up",
+  "type": "구동사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "여유를 만들다",
+  "meaning_en": "To make available.",
+  "examples": [
+   {
+    "en": "I deleted photos to <b>free up</b> space.",
+    "ko": "용량 확보하려고 사진을 지웠어."
+   }
+  ],
+  "note": "시간·돈·공간에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "get past",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "극복하다, 넘어서다",
+  "meaning_en": "To stop being upset about.",
+  "examples": [
+   {
+    "en": "I can't <b>get past</b> what he said.",
+    "ko": "걔가 한 말을 못 넘기겠어."
+   }
+  ],
+  "note": "get over와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go back on",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "약속을 어기다",
+  "meaning_en": "To break a promise.",
+  "examples": [
+   {
+    "en": "You can't <b>go back on</b> your word.",
+    "ko": "네 말을 뒤집으면 안 돼."
+   }
+  ],
+  "note": "word, promise가 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "go on about",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~에 대해 계속 떠들다",
+  "meaning_en": "To talk too long about.",
+  "examples": [
+   {
+    "en": "She <b>goes on about</b> her cat.",
+    "ko": "걔는 자기 고양이 얘기를 끝없이 해."
+   }
+  ],
+  "note": "짜증 난 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "grow into",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "커서 맞게 되다",
+  "meaning_en": "To become big enough for.",
+  "examples": [
+   {
+    "en": "The coat's big, but he'll <b>grow into</b> it.",
+    "ko": "코트가 크지만 자라면 맞을 거야."
+   }
+  ],
+  "note": "반대는 grow out of예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "head for",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "~로 향하다",
+  "meaning_en": "To go toward.",
+  "examples": [
+   {
+    "en": "We're <b>heading for</b> the coast.",
+    "ko": "우리는 해안으로 가고 있어."
+   }
+  ],
+  "note": "for 뒤에 목적지가 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hook up with",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "~와 엮이다",
+  "meaning_en": "To meet or have casual sex with.",
+  "examples": [
+   {
+    "en": "She <b>hooked up with</b> someone at the party.",
+    "ko": "걔 파티에서 누구랑 눈 맞았어."
+   }
+  ],
+  "note": "성적인 뜻이 강해 주의하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hunt down",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "끝까지 추적해 찾다",
+  "meaning_en": "To search until found.",
+  "examples": [
+   {
+    "en": "I <b>hunted down</b> the last ticket.",
+    "ko": "마지막 표를 끝까지 찾아냈어."
+   }
+  ],
+  "note": "범인·물건에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "hurry along",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "서두르게 하다",
+  "meaning_en": "To make someone go faster.",
+  "examples": [
+   {
+    "en": "Mom <b>hurried us along</b> to the car.",
+    "ko": "엄마가 우릴 차로 재촉했어."
+   }
+  ],
+  "note": "move along과 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "identify with",
+  "type": "구동사",
+  "context": "영화·드라마",
+  "meaning_ko": "~에 공감하다",
+  "meaning_en": "To feel you're similar to.",
+  "examples": [
+   {
+    "en": "I really <b>identified with</b> the main character.",
+    "ko": "난 주인공에게 정말 공감했어."
+   }
+  ],
+  "note": "영화·책 감상에 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "improve on",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "~보다 더 낫게 하다",
+  "meaning_en": "To make something better than before.",
+  "examples": [
+   {
+    "en": "Can you <b>improve on</b> your best time?",
+    "ko": "네 최고 기록을 넘을 수 있어?"
+   }
+  ],
+  "note": "on + 이전 결과예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "indulge in",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "~에 마음껏 빠지다",
+  "meaning_en": "To allow yourself something nice.",
+  "examples": [
+   {
+    "en": "I <b>indulged in</b> a whole cake.",
+    "ko": "케이크 한 판을 마음껏 먹었어."
+   }
+  ],
+  "note": "살짝 죄책감 있는 즐거움이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "kick up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "일으키다; 심해지다",
+  "meaning_en": "To start trouble, or get stronger.",
+  "examples": [
+   {
+    "en": "The wind is <b>kicking up</b>.",
+    "ko": "바람이 거세지고 있어."
+   }
+  ],
+  "note": "kick up dust는 먼지를 일으키다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "knock up",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "임신시키다",
+  "meaning_en": "To make pregnant (rude).",
+  "examples": [
+   {
+    "en": "He <b>knocked up</b> his girlfriend.",
+    "ko": "걔가 여자 친구를 임신시켰대."
+   }
+  ],
+  "note": "거친 말이라 듣고 이해만 하세요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "land in",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "(곤경에) 빠지게 되다",
+  "meaning_en": "To end up in a bad place.",
+  "examples": [
+   {
+    "en": "He <b>landed in</b> jail.",
+    "ko": "걔는 감옥에 가게 됐어."
+   }
+  ],
+  "note": "hospital, trouble도 자주 와요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "latch on to",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "찰싹 달라붙다",
+  "meaning_en": "To hold on or not let go.",
+  "examples": [
+   {
+    "en": "The kid <b>latched on to</b> my leg.",
+    "ko": "아이가 내 다리에 찰싹 달라붙었어."
+   }
+  ],
+  "note": "생각에 매달릴 때도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "laugh off",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "웃어넘기다",
+  "meaning_en": "To pretend something isn't serious.",
+  "examples": [
+   {
+    "en": "He <b>laughed off</b> the insult.",
+    "ko": "걔는 모욕을 웃어넘겼어."
+   }
+  ],
+  "note": "shrug off와 비슷해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "lay out",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "펼쳐 놓다; 설명하다",
+  "meaning_en": "To spread out or explain clearly.",
+  "examples": [
+   {
+    "en": "She <b>laid out</b> the plan.",
+    "ko": "그녀는 계획을 설명했어."
+   }
+  ],
+  "note": "명사 layout은 배치예요."
+ }
+]

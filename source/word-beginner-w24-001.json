@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "a paper cut",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "종이에 베인 상처",
+  "meaning_en": "A small cut from paper.",
+  "examples": [
+   {
+    "en": "Ouch! I got <b>a paper cut</b>.",
+    "ko": "아야! 종이에 베였어."
+   }
+  ],
+  "note": "get과 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dry mouth",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "입 마름",
+  "meaning_en": "When your mouth has little water.",
+  "examples": [
+   {
+    "en": "This medicine gives me <b>dry mouth</b>.",
+    "ko": "이 약 먹으면 입이 말라."
+   }
+  ],
+  "note": "병원에서 증상으로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "chapped lips",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "튼 입술",
+  "meaning_en": "Dry, cracked lips.",
+  "examples": [
+   {
+    "en": "I get <b>chapped lips</b> every winter.",
+    "ko": "난 겨울마다 입술이 터."
+   }
+  ],
+  "note": "chapped는 살이 튼이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a swollen ankle",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "부은 발목",
+  "meaning_en": "An ankle that got bigger from injury.",
+  "examples": [
+   {
+    "en": "I have <b>a swollen ankle</b> from soccer.",
+    "ko": "축구하다가 발목이 부었어."
+   }
+  ],
+  "note": "swollen은 swell에서 나왔어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a black eye",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "눈에 든 멍",
+  "meaning_en": "A dark bruise around the eye.",
+  "examples": [
+   {
+    "en": "How did you get <b>a black eye</b>?",
+    "ko": "눈은 왜 멍들었어?"
+   }
+  ],
+  "note": "검은 눈동자는 dark brown eyes예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "morning breath",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "자고 일어난 입 냄새",
+  "meaning_en": "Bad breath when you wake up.",
+  "examples": [
+   {
+    "en": "Don't kiss me, I have <b>morning breath</b>.",
+    "ko": "뽀뽀하지 마, 입 냄새 나."
+   }
+  ],
+  "note": "입 냄새 전체는 bad breath예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a nut allergy",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "견과류 알레르기",
+  "meaning_en": "When nuts make you sick.",
+  "examples": [
+   {
+    "en": "My son has <b>a nut allergy</b>.",
+    "ko": "우리 아들은 견과류 알레르기가 있어요."
+   }
+  ],
+  "note": "allergy는 '앨러지'로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "seasonal allergies",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "환절기 알레르기",
+  "meaning_en": "Allergies at certain times of year.",
+  "examples": [
+   {
+    "en": "My <b>seasonal allergies</b> are bad today.",
+    "ko": "오늘 환절기 알레르기가 심해."
+   }
+  ],
+  "note": "보통 복수로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lactose intolerant",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "우유를 소화 못 하는",
+  "meaning_en": "Unable to digest milk well.",
+  "examples": [
+   {
+    "en": "No latte for me. I'm <b>lactose intolerant</b>.",
+    "ko": "라떼는 안 돼. 우유 소화를 못 해."
+   }
+  ],
+  "note": "I have가 아니라 I'm이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "prescription glasses",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "도수 있는 안경",
+  "meaning_en": "Glasses that fix your eyesight.",
+  "examples": [
+   {
+    "en": "Are those <b>prescription glasses</b>?",
+    "ko": "그거 도수 있는 안경이야?"
+   }
+  ],
+  "note": "멋내기용은 fake glasses예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "contact lens solution",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "렌즈 세척액",
+  "meaning_en": "Liquid to clean contact lenses.",
+  "examples": [
+   {
+    "en": "I'm out of <b>contact lens solution</b>.",
+    "ko": "렌즈액이 다 떨어졌어."
+   }
+  ],
+  "note": "solution엔 용액이란 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an electric toothbrush",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "전동 칫솔",
+  "meaning_en": "A toothbrush with a motor.",
+  "examples": [
+   {
+    "en": "My dentist told me to get <b>an electric toothbrush</b>.",
+    "ko": "치과에서 전동 칫솔을 쓰래."
+   }
+  ],
+  "note": "일반 칫솔은 a regular toothbrush예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "razor burn",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "면도 후 따가움",
+  "meaning_en": "Red, sore skin after shaving.",
+  "examples": [
+   {
+    "en": "This cream helps with <b>razor burn</b>.",
+    "ko": "이 크림은 면도 후 따가움에 좋아."
+   }
+  ],
+  "note": "razor는 면도기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cotton pads",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "화장솜",
+  "meaning_en": "Flat, soft pieces for the face.",
+  "examples": [
+   {
+    "en": "I use <b>cotton pads</b> to take off makeup.",
+    "ko": "난 화장솜으로 화장을 지워."
+   }
+  ],
+  "note": "면봉은 cotton swabs, Q-tips예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a nail file",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손톱 줄",
+  "meaning_en": "A tool to smooth nails.",
+  "examples": [
+   {
+    "en": "Do you have <b>a nail file</b>? I broke a nail.",
+    "ko": "손톱 줄 있어? 손톱이 깨졌어."
+   }
+  ],
+  "note": "손톱깎이는 nail clippers예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a hair clip",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "머리핀",
+  "meaning_en": "A small thing to hold hair.",
+  "examples": [
+   {
+    "en": "She wore <b>a hair clip</b> with a bow.",
+    "ko": "그녀는 리본 달린 머리핀을 했어."
+   }
+  ],
+  "note": "실핀은 bobby pin이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "body wash",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "바디 워시",
+  "meaning_en": "Liquid soap for the body.",
+  "examples": [
+   {
+    "en": "This <b>body wash</b> smells like oranges.",
+    "ko": "이 바디 워시는 오렌지 향이 나."
+   }
+  ],
+  "note": "body shampoo는 거의 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a bath towel",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "목욕 수건",
+  "meaning_en": "A large towel for after a bath.",
+  "examples": [
+   {
+    "en": "Can we get another <b>bath towel</b>?",
+    "ko": "목욕 수건 하나 더 주시겠어요?"
+   }
+  ],
+  "note": "손 닦는 건 hand towel이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the toilet seat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "변기 시트",
+  "meaning_en": "The part you sit on.",
+  "examples": [
+   {
+    "en": "Put <b>the toilet seat</b> down, please.",
+    "ko": "변기 시트 좀 내려 줘."
+   }
+  ],
+  "note": "뚜껑은 the lid예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a clothes hanger",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "옷걸이",
+  "meaning_en": "A thing to hang clothes on.",
+  "examples": [
+   {
+    "en": "I need ten more <b>clothes hangers</b>.",
+    "ko": "옷걸이 열 개 더 필요해."
+   }
+  ],
+  "note": "clothes는 '클로즈'처럼 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a wireless charger",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "무선 충전기",
+  "meaning_en": "A charger with no cable.",
+  "examples": [
+   {
+    "en": "Does your car have <b>a wireless charger</b>?",
+    "ko": "네 차에 무선 충전기 있어?"
+   }
+  ],
+  "note": "cable은 '케이블'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "double-A batteries",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "AA 건전지",
+  "meaning_en": "A common battery size.",
+  "examples": [
+   {
+    "en": "This toy needs two <b>double-A batteries</b>.",
+    "ko": "이 장난감엔 AA 건전지 두 개가 필요해."
+   }
+  ],
+  "note": "'에이에이'가 아니라 '더블 에이'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a window screen",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "방충망",
+  "meaning_en": "A net that keeps bugs out.",
+  "examples": [
+   {
+    "en": "There's a hole in <b>a window screen</b>.",
+    "ko": "방충망에 구멍이 났어."
+   }
+  ],
+  "note": "그냥 the screen이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the front porch",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "현관 앞 베란다",
+  "meaning_en": "A covered area at the front door.",
+  "examples": [
+   {
+    "en": "We sat on <b>the front porch</b> and talked.",
+    "ko": "우리는 현관 앞에 앉아 얘기했어."
+   }
+  ],
+  "note": "미국 드라마에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a key chain",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "열쇠고리",
+  "meaning_en": "A ring that holds keys.",
+  "examples": [
+   {
+    "en": "I bought <b>a key chain</b> in Paris.",
+    "ko": "파리에서 열쇠고리를 샀어."
+   }
+  ],
+  "note": "key ring과 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the door handle",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "문손잡이",
+  "meaning_en": "The part you hold to open a door.",
+  "examples": [
+   {
+    "en": "<b>The door handle</b> is broken.",
+    "ko": "문손잡이가 고장 났어."
+   }
+  ],
+  "note": "둥근 건 doorknob이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a sofa bed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "소파 침대",
+  "meaning_en": "A sofa that opens into a bed.",
+  "examples": [
+   {
+    "en": "You can sleep on <b>a sofa bed</b>.",
+    "ko": "소파 침대에서 자면 돼."
+   }
+  ],
+  "note": "pull-out couch라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a night light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "수면등",
+  "meaning_en": "A small light for sleeping.",
+  "examples": [
+   {
+    "en": "My daughter needs <b>a night light</b>.",
+    "ko": "우리 딸은 수면등이 있어야 해."
+   }
+  ],
+  "note": "mood lamp는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a rocking chair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "흔들의자",
+  "meaning_en": "A chair that moves back and forth.",
+  "examples": [
+   {
+    "en": "Grandma loves her <b>rocking chair</b>.",
+    "ko": "할머니는 흔들의자를 좋아하셔."
+   }
+  ],
+  "note": "rock은 흔들다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a full-length mirror",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "전신 거울",
+  "meaning_en": "A mirror that shows your whole body.",
+  "examples": [
+   {
+    "en": "I need <b>a full-length mirror</b> for my room.",
+    "ko": "방에 전신 거울이 필요해."
+   }
+  ],
+  "note": "body mirror는 어색해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a fitted sheet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "고무줄 달린 침대 시트",
+  "meaning_en": "A sheet with elastic corners.",
+  "examples": [
+   {
+    "en": "I can't fold <b>a fitted sheet</b>.",
+    "ko": "고무줄 시트는 못 개겠어."
+   }
+  ],
+  "note": "덮는 쪽은 flat sheet예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a one-bedroom apartment",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "방 하나 거실 하나인 집",
+  "meaning_en": "A home with one bedroom and a living room.",
+  "examples": [
+   {
+    "en": "We live in <b>a one-bedroom apartment</b>.",
+    "ko": "우린 투룸 같은 집에 살아요."
+   }
+  ],
+  "note": "원룸은 a studio예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "moving boxes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이삿짐 상자",
+  "meaning_en": "Boxes for moving house.",
+  "examples": [
+   {
+    "en": "We need more <b>moving boxes</b>.",
+    "ko": "이삿짐 상자가 더 필요해."
+   }
+  ],
+  "note": "이삿짐 센터는 movers예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the passenger seat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "조수석",
+  "meaning_en": "The seat next to the driver.",
+  "examples": [
+   {
+    "en": "Your phone is on <b>the passenger seat</b>.",
+    "ko": "네 폰 조수석에 있어."
+   }
+  ],
+  "note": "shotgun이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a stop sign",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "정지 표지판",
+  "meaning_en": "A red sign that means stop.",
+  "examples": [
+   {
+    "en": "He didn't stop at <b>a stop sign</b>.",
+    "ko": "걔는 정지 표지판에서 안 섰어."
+   }
+  ],
+  "note": "미국에선 꼭 완전히 서야 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bus fare",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "버스 요금",
+  "meaning_en": "The price of a bus ride.",
+  "examples": [
+   {
+    "en": "How much is <b>bus fare</b>?",
+    "ko": "버스 요금이 얼마예요?"
+   }
+  ],
+  "note": "교통 요금은 fare, 이용료는 fee예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a ticket machine",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "승차권 발매기",
+  "meaning_en": "A machine that sells tickets.",
+  "examples": [
+   {
+    "en": "Where's <b>a ticket machine</b>?",
+    "ko": "발매기가 어디 있어요?"
+   }
+  ],
+  "note": "자판기는 vending machine이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a round-trip ticket",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "왕복표",
+  "meaning_en": "A ticket to go and come back.",
+  "examples": [
+   {
+    "en": "I'd like <b>a round-trip ticket</b> to Busan.",
+    "ko": "부산 왕복표 주세요."
+   }
+  ],
+  "note": "영국은 a return ticket이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the boarding gate",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "탑승구",
+  "meaning_en": "The place where you board a plane.",
+  "examples": [
+   {
+    "en": "<b>The boarding gate</b> has changed.",
+    "ko": "탑승구가 바뀌었어요."
+   }
+  ],
+  "note": "보통 gate만 말해도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a neck pillow",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "목 베개",
+  "meaning_en": "A pillow for sleeping on trips.",
+  "examples": [
+   {
+    "en": "I forgot my <b>neck pillow</b>.",
+    "ko": "목 베개를 깜빡했어."
+   }
+  ],
+  "note": "travel pillow라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a tourist attraction",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "관광 명소",
+  "meaning_en": "A place many tourists visit.",
+  "examples": [
+   {
+    "en": "It's the most famous <b>tourist attraction</b> here.",
+    "ko": "여기서 제일 유명한 관광 명소야."
+   }
+  ],
+  "note": "tourist spot보다 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a weekend getaway",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "주말 여행",
+  "meaning_en": "A short trip on the weekend.",
+  "examples": [
+   {
+    "en": "Let's plan <b>a weekend getaway</b>.",
+    "ko": "주말 여행 계획하자."
+   }
+  ],
+  "note": "getaway는 짧은 휴가예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your room key",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "객실 열쇠",
+  "meaning_en": "The key to a hotel room.",
+  "examples": [
+   {
+    "en": "I left <b>my room key</b> inside.",
+    "ko": "열쇠를 방에 두고 나왔어요."
+   }
+  ],
+  "note": "호텔에서 갇혔을 때 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "twin beds",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "싱글 침대 두 개",
+  "meaning_en": "Two single beds in one room.",
+  "examples": [
+   {
+    "en": "We'd like a room with <b>twin beds</b>.",
+    "ko": "싱글 침대 두 개 있는 방으로 주세요."
+   }
+  ],
+  "note": "한 침대는 one bed로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a continental breakfast",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "간단한 호텔 조식",
+  "meaning_en": "A light hotel breakfast.",
+  "examples": [
+   {
+    "en": "<b>A continental breakfast</b> is included.",
+    "ko": "간단한 조식이 포함돼요."
+   }
+  ],
+  "note": "빵, 커피, 과일 정도예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "swim trunks",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "남자 수영복",
+  "meaning_en": "Swimming shorts for men.",
+  "examples": [
+   {
+    "en": "I need new <b>swim trunks</b>.",
+    "ko": "새 수영복이 필요해."
+   }
+  ],
+  "note": "여자 수영복은 a swimsuit이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a beach towel",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비치 타월",
+  "meaning_en": "A large towel for the beach.",
+  "examples": [
+   {
+    "en": "Bring <b>a beach towel</b> and water.",
+    "ko": "비치 타월이랑 물 챙겨."
+   }
+  ],
+  "note": "깔고 눕는 용도예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a life jacket",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "구명조끼",
+  "meaning_en": "A jacket that helps you float.",
+  "examples": [
+   {
+    "en": "Kids must wear <b>a life jacket</b>.",
+    "ko": "아이들은 구명조끼를 입어야 해요."
+   }
+  ],
+  "note": "life vest도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bug spray",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "벌레 퇴치제",
+  "meaning_en": "A spray that keeps bugs away.",
+  "examples": [
+   {
+    "en": "Don't forget the <b>bug spray</b>.",
+    "ko": "벌레 퇴치제 잊지 마."
+   }
+  ],
+  "note": "집에 뿌리는 살충제도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an amusement park",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "놀이공원",
+  "meaning_en": "A park with rides.",
+  "examples": [
+   {
+    "en": "We went to <b>an amusement park</b> on Saturday.",
+    "ko": "토요일에 놀이공원에 갔어."
+   }
+  ],
+  "note": "놀이기구는 rides예요."
+ }
+]

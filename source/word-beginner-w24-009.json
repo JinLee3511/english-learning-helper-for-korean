@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "a narrow street",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "좁은 길",
+  "meaning_en": "A street that isn't wide.",
+  "examples": [
+   {
+    "en": "Our car got stuck on <b>a narrow street</b>.",
+    "ko": "좁은 길에 차가 꼈어."
+   }
+  ],
+  "note": "길은 small보다 narrow예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a safe neighborhood",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "안전한 동네",
+  "meaning_en": "An area with little crime.",
+  "examples": [
+   {
+    "en": "Is this <b>a safe neighborhood</b>?",
+    "ko": "여기 안전한 동네예요?"
+   }
+  ],
+  "note": "집 구할 때 물어보세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shallow water",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "얕은 물",
+  "meaning_en": "Water that isn't deep.",
+  "examples": [
+   {
+    "en": "Stay in <b>shallow water</b>.",
+    "ko": "얕은 물에 있어."
+   }
+  ],
+  "note": "shallow는 사람에게 쓰면 '얄팍한'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "muddy shoes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "진흙 묻은 신발",
+  "meaning_en": "Shoes with mud on them.",
+  "examples": [
+   {
+    "en": "Take off your <b>muddy shoes</b>!",
+    "ko": "진흙 묻은 신발 벗어!"
+   }
+  ],
+  "note": "진흙은 mud예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a wrinkled shirt",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "구겨진 셔츠",
+  "meaning_en": "A shirt with lines in it.",
+  "examples": [
+   {
+    "en": "You can't wear <b>a wrinkled shirt</b> to work.",
+    "ko": "구겨진 셔츠를 입고 출근할 순 없어."
+   }
+  ],
+  "note": "주름살도 wrinkle이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tight jeans",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "꽉 끼는 청바지",
+  "meaning_en": "Jeans that fit too closely.",
+  "examples": [
+   {
+    "en": "I can't sit in these <b>tight jeans</b>.",
+    "ko": "이 청바지는 너무 껴서 못 앉겠어."
+   }
+  ],
+  "note": "헐렁한은 loose예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a loose shirt",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "헐렁한 셔츠",
+  "meaning_en": "A shirt that isn't tight.",
+  "examples": [
+   {
+    "en": "I want <b>a loose shirt</b> for summer.",
+    "ko": "여름용 헐렁한 셔츠를 사고 싶어."
+   }
+  ],
+  "note": "'루스'로 읽고 lose와 구별하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a loose tooth",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "흔들리는 이",
+  "meaning_en": "A tooth that moves.",
+  "examples": [
+   {
+    "en": "My son has <b>a loose tooth</b>.",
+    "ko": "우리 아들 이가 흔들려."
+   }
+  ],
+  "note": "빠지기 직전 상태예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a wobbly table",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "흔들거리는 탁자",
+  "meaning_en": "A table that isn't steady.",
+  "examples": [
+   {
+    "en": "Can we move? This is <b>a wobbly table</b>.",
+    "ko": "자리 옮겨도 돼요? 탁자가 흔들려요."
+   }
+  ],
+  "note": "식당에서 쓰기 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a comfy chair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "편한 의자",
+  "meaning_en": "A chair that feels nice.",
+  "examples": [
+   {
+    "en": "Can I sit in <b>a comfy chair</b>?",
+    "ko": "편한 의자에 앉아도 돼?"
+   }
+  ],
+  "note": "comfy는 comfortable의 줄임말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a firm mattress",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "단단한 매트리스",
+  "meaning_en": "A mattress that isn't soft.",
+  "examples": [
+   {
+    "en": "I sleep better on <b>a firm mattress</b>.",
+    "ko": "난 단단한 매트리스에서 더 잘 자."
+   }
+  ],
+  "note": "침대는 hard보다 firm이 좋은 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fake eyelashes",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "인조 속눈썹",
+  "meaning_en": "Eyelashes you glue on.",
+  "examples": [
+   {
+    "en": "Are those <b>fake eyelashes</b>?",
+    "ko": "그거 인조 속눈썹이야?"
+   }
+  ],
+  "note": "eyelash는 속눈썹, eyebrow는 눈썹이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "real leather",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "진짜 가죽",
+  "meaning_en": "Leather from an animal.",
+  "examples": [
+   {
+    "en": "Is this <b>real leather</b>?",
+    "ko": "이거 진짜 가죽이에요?"
+   }
+  ],
+  "note": "가짜는 fake leather예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a free sample",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "무료 샘플",
+  "meaning_en": "A small gift to try.",
+  "examples": [
+   {
+    "en": "I ate ten <b>free samples</b>.",
+    "ko": "무료 시식을 열 개나 먹었어."
+   }
+  ],
+  "note": "시식도 샘플이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an extra blanket",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여분의 담요",
+  "meaning_en": "One more blanket.",
+  "examples": [
+   {
+    "en": "Could I get <b>an extra blanket</b>?",
+    "ko": "담요 하나 더 주시겠어요?"
+   }
+  ],
+  "note": "호텔, 비행기에서 유용해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "extra cheese",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "치즈 추가",
+  "meaning_en": "More cheese than usual.",
+  "examples": [
+   {
+    "en": "I'll have it with <b>extra cheese</b>.",
+    "ko": "치즈 추가해서 주세요."
+   }
+  ],
+  "note": "곱빼기 느낌으로 extra를 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an empty stomach",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "빈속",
+  "meaning_en": "A stomach with no food.",
+  "examples": [
+   {
+    "en": "Don't drink on <b>an empty stomach</b>.",
+    "ko": "빈속에 술 마시지 마."
+   }
+  ],
+  "note": "on과 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the whole family",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "온 가족",
+  "meaning_en": "Everyone in a family.",
+  "examples": [
+   {
+    "en": "<b>The whole family</b> got sick.",
+    "ko": "온 가족이 아팠어."
+   }
+  ],
+  "note": "all family는 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your favorite subject",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "가장 좋아하는 과목",
+  "meaning_en": "The class you like best.",
+  "examples": [
+   {
+    "en": "What's <b>your favorite subject</b>?",
+    "ko": "좋아하는 과목이 뭐야?"
+   }
+  ],
+  "note": "most favorite은 중복이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your least favorite",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가장 싫어하는 것",
+  "meaning_en": "The one you like the least.",
+  "examples": [
+   {
+    "en": "Monday is <b>my least favorite</b> day.",
+    "ko": "월요일이 제일 싫은 날이야."
+   }
+  ],
+  "note": "hate보다 부드러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a bad guy",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "악당",
+  "meaning_en": "An evil person in a story.",
+  "examples": [
+   {
+    "en": "He always plays <b>a bad guy</b>.",
+    "ko": "그 배우는 늘 악당만 해."
+   }
+  ],
+  "note": "villain의 쉬운 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a good guy",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "착한 사람, 주인공 편",
+  "meaning_en": "A kind man, or the hero.",
+  "examples": [
+   {
+    "en": "He seems like <b>a good guy</b>.",
+    "ko": "걔 좋은 사람 같아."
+   }
+  ],
+  "note": "a nice guy도 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your lucky day",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "운수 좋은 날",
+  "meaning_en": "A day when good things happen.",
+  "examples": [
+   {
+    "en": "It's <b>your lucky day</b>! It's free.",
+    "ko": "운 좋으시네요! 공짜예요."
+   }
+  ],
+  "note": "농담으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shoulder-length hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "어깨까지 오는 머리",
+  "meaning_en": "Hair that reaches the shoulders.",
+  "examples": [
+   {
+    "en": "I want <b>shoulder-length hair</b>.",
+    "ko": "어깨까지 오는 머리로 해 주세요."
+   }
+  ],
+  "note": "미용실에서 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a long flight",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "장시간 비행",
+  "meaning_en": "Many hours on a plane.",
+  "examples": [
+   {
+    "en": "I'm tired from <b>a long flight</b>.",
+    "ko": "긴 비행 때문에 피곤해."
+   }
+  ],
+  "note": "long time flight은 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a quick nap",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "짧은 낮잠",
+  "meaning_en": "A short sleep.",
+  "examples": [
+   {
+    "en": "I'll take <b>a quick nap</b>.",
+    "ko": "잠깐 눈 좀 붙일게."
+   }
+  ],
+  "note": "take와 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your big toe",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "엄지발가락",
+  "meaning_en": "The largest toe.",
+  "examples": [
+   {
+    "en": "I hurt <b>my big toe</b>.",
+    "ko": "엄지발가락을 다쳤어."
+   }
+  ],
+  "note": "발가락은 toe, 손가락은 finger예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your pinky finger",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새끼손가락",
+  "meaning_en": "The smallest finger.",
+  "examples": [
+   {
+    "en": "She held up <b>her pinky finger</b>.",
+    "ko": "그녀는 새끼손가락을 들었어."
+   }
+  ],
+  "note": "약속은 pinky promise예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your index finger",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "검지",
+  "meaning_en": "The finger next to the thumb.",
+  "examples": [
+   {
+    "en": "Use <b>your index finger</b>.",
+    "ko": "검지를 쓰세요."
+   }
+  ],
+  "note": "pointer finger라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your middle finger",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "가운뎃손가락",
+  "meaning_en": "The longest finger.",
+  "examples": [
+   {
+    "en": "I cut <b>my middle finger</b>.",
+    "ko": "가운뎃손가락을 베였어."
+   }
+  ],
+  "note": "세우면 심한 욕이니 조심하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your ring finger",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "약지",
+  "meaning_en": "The finger next to the pinky.",
+  "examples": [
+   {
+    "en": "She has a ring on <b>her ring finger</b>.",
+    "ko": "그녀 약지에 반지가 있어."
+   }
+  ],
+  "note": "결혼반지 끼는 손가락이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "left-handed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "왼손잡이인",
+  "meaning_en": "Using the left hand to write.",
+  "examples": [
+   {
+    "en": "Are you <b>left-handed</b>?",
+    "ko": "왼손잡이세요?"
+   }
+  ],
+  "note": "명사는 a lefty예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "right-handed",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "오른손잡이인",
+  "meaning_en": "Using the right hand to write.",
+  "examples": [
+   {
+    "en": "Most people are <b>right-handed</b>.",
+    "ko": "대부분은 오른손잡이야."
+   }
+  ],
+  "note": "양손잡이는 ambidextrous예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your front teeth",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "앞니",
+  "meaning_en": "The teeth at the front.",
+  "examples": [
+   {
+    "en": "I broke <b>my front teeth</b>.",
+    "ko": "앞니가 부러졌어."
+   }
+  ],
+  "note": "하나면 front tooth예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your belly button",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "배꼽",
+  "meaning_en": "The small hole on your stomach.",
+  "examples": [
+   {
+    "en": "Babies love to touch <b>their belly buttons</b>.",
+    "ko": "아기들은 배꼽 만지는 걸 좋아해."
+   }
+  ],
+  "note": "navel보다 쉬운 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your lower back",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "허리",
+  "meaning_en": "The bottom part of your back.",
+  "examples": [
+   {
+    "en": "<b>My lower back</b> hurts.",
+    "ko": "허리가 아파."
+   }
+  ],
+  "note": "waist는 허리둘레라 통증엔 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bare feet",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "맨발",
+  "meaning_en": "Feet with no shoes or socks.",
+  "examples": [
+   {
+    "en": "He ran out in his <b>bare feet</b>.",
+    "ko": "걔는 맨발로 뛰어나갔어."
+   }
+  ],
+  "note": "in + bare feet예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a hot bath",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "뜨거운 목욕",
+  "meaning_en": "A bath in hot water.",
+  "examples": [
+   {
+    "en": "I need <b>a hot bath</b>.",
+    "ko": "뜨거운 물에 몸 좀 담가야겠어."
+   }
+  ],
+  "note": "take와 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a cool breeze",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시원한 바람",
+  "meaning_en": "A light, nice wind.",
+  "examples": [
+   {
+    "en": "There's <b>a cool breeze</b> tonight.",
+    "ko": "오늘 밤 시원한 바람이 부네."
+   }
+  ],
+  "note": "센 바람은 strong wind예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a public bathroom",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "공중화장실",
+  "meaning_en": "A bathroom anyone can use.",
+  "examples": [
+   {
+    "en": "Is there <b>a public bathroom</b> near here?",
+    "ko": "근처에 공중화장실 있어요?"
+   }
+  ],
+  "note": "restroom이라고도 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a personal question",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "사적인 질문",
+  "meaning_en": "A question about private life.",
+  "examples": [
+   {
+    "en": "Can I ask <b>a personal question</b>?",
+    "ko": "사적인 질문 하나 해도 돼요?"
+   }
+  ],
+  "note": "미리 양해를 구할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "personal information",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "개인 정보",
+  "meaning_en": "Facts about who you are.",
+  "examples": [
+   {
+    "en": "Don't share your <b>personal information</b>.",
+    "ko": "개인 정보를 알려 주지 마."
+   }
+  ],
+  "note": "information엔 s가 안 붙어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the wrong size",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "안 맞는 사이즈",
+  "meaning_en": "A size that doesn't fit.",
+  "examples": [
+   {
+    "en": "I bought <b>the wrong size</b>.",
+    "ko": "사이즈를 잘못 샀어."
+   }
+  ],
+  "note": "different size는 다른 사이즈예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a different size",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "다른 사이즈",
+  "meaning_en": "Another size.",
+  "examples": [
+   {
+    "en": "Do you have this in <b>a different size</b>?",
+    "ko": "이거 다른 사이즈 있어요?"
+   }
+  ],
+  "note": "in + 사이즈·색이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the same age",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "같은 나이",
+  "meaning_en": "Not older or younger.",
+  "examples": [
+   {
+    "en": "We're <b>the same age</b>.",
+    "ko": "우린 동갑이야."
+   }
+  ],
+  "note": "동갑을 말하는 방법이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the last bus",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "막차",
+  "meaning_en": "The final bus of the day.",
+  "examples": [
+   {
+    "en": "I missed <b>the last bus</b>.",
+    "ko": "막차를 놓쳤어."
+   }
+  ],
+  "note": "첫차는 the first bus예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your first kiss",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "첫 키스",
+  "meaning_en": "The first time you kiss.",
+  "examples": [
+   {
+    "en": "How old were you at <b>your first kiss</b>?",
+    "ko": "첫 키스가 몇 살이었어?"
+   }
+  ],
+  "note": "소유격과 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a used book",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "중고 책",
+  "meaning_en": "A book someone owned before.",
+  "examples": [
+   {
+    "en": "I got <b>a used book</b> for a dollar.",
+    "ko": "중고 책을 1달러에 샀어."
+   }
+  ],
+  "note": "중고는 used예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "used clothes",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "헌 옷, 구제",
+  "meaning_en": "Clothes someone wore before.",
+  "examples": [
+   {
+    "en": "I love shopping for <b>used clothes</b>.",
+    "ko": "난 구제 옷 쇼핑을 좋아해."
+   }
+  ],
+  "note": "멋지게는 vintage라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wet paint",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "덜 마른 페인트",
+  "meaning_en": "Paint that isn't dry.",
+  "examples": [
+   {
+    "en": "Don't touch! <b>Wet paint</b>!",
+    "ko": "만지지 마! 칠 주의!"
+   }
+  ],
+  "note": "벤치 안내문에 있어요."
+ }
+]

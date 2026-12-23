@@ -1,0 +1,572 @@
+[
+ {
+  "level": "beginner",
+  "expression": "a side of rice",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "밥 한 그릇 추가",
+  "meaning_en": "Rice as an extra dish.",
+  "examples": [
+   {
+    "en": "Can I get <b>a side of rice</b>?",
+    "ko": "공깃밥 추가되나요?"
+   }
+  ],
+  "note": "a side of는 곁들임이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a pair of pants",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "바지 한 벌",
+  "meaning_en": "One item of pants.",
+  "examples": [
+   {
+    "en": "I bought <b>a pair of pants</b> online.",
+    "ko": "온라인으로 바지 한 벌 샀어."
+   }
+  ],
+  "note": "하나여도 pants예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a pair of socks",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "양말 한 켤레",
+  "meaning_en": "Two matching socks.",
+  "examples": [
+   {
+    "en": "I only packed one <b>pair of socks</b>.",
+    "ko": "양말을 한 켤레만 챙겼어."
+   }
+  ],
+  "note": "한 짝은 a sock이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a piece of paper",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "종이 한 장",
+  "meaning_en": "One sheet of paper.",
+  "examples": [
+   {
+    "en": "Do you have <b>a piece of paper</b>?",
+    "ko": "종이 한 장 있어?"
+   }
+  ],
+  "note": "a paper는 신문이나 논문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a bunch of bananas",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "바나나 한 송이",
+  "meaning_en": "Bananas joined together.",
+  "examples": [
+   {
+    "en": "Get <b>a bunch of bananas</b> on your way home.",
+    "ko": "오는 길에 바나나 한 송이 사 와."
+   }
+  ],
+  "note": "a bunch of는 '많은'으로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a dozen eggs",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "달걀 12개",
+  "meaning_en": "Twelve eggs.",
+  "examples": [
+   {
+    "en": "We need <b>a dozen eggs</b>.",
+    "ko": "달걀 한 판(12개) 필요해."
+   }
+  ],
+  "note": "dozen 뒤에 of가 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a tube of toothpaste",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "치약 한 개",
+  "meaning_en": "Toothpaste in its container.",
+  "examples": [
+   {
+    "en": "I need <b>a tube of toothpaste</b>.",
+    "ko": "치약 하나 사야 해."
+   }
+  ],
+  "note": "짜서 쓰는 용기가 tube예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a stick of gum",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "껌 한 개",
+  "meaning_en": "One flat piece of gum.",
+  "examples": [
+   {
+    "en": "Want <b>a stick of gum</b>?",
+    "ko": "껌 하나 줄까?"
+   }
+  ],
+  "note": "gum은 셀 수 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a stack of books",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "책 한 더미",
+  "meaning_en": "Books on top of each other.",
+  "examples": [
+   {
+    "en": "There's <b>a stack of books</b> by my bed.",
+    "ko": "침대 옆에 책이 쌓여 있어."
+   }
+  ],
+  "note": "차곡차곡 쌓인 건 stack이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a bite of cake",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "케이크 한 입",
+  "meaning_en": "A small amount of cake.",
+  "examples": [
+   {
+    "en": "Can I have just <b>a bite of cake</b>?",
+    "ko": "케이크 딱 한 입만 먹어도 돼?"
+   }
+  ],
+  "note": "한 입은 bite, 한 모금은 sip이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a sip of water",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "물 한 모금",
+  "meaning_en": "A small drink of water.",
+  "examples": [
+   {
+    "en": "Take <b>a sip of water</b>.",
+    "ko": "물 한 모금 마셔."
+   }
+  ],
+  "note": "벌컥은 gulp예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a head of lettuce",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "양상추 한 통",
+  "meaning_en": "One whole lettuce.",
+  "examples": [
+   {
+    "en": "I bought <b>a head of lettuce</b> for the salad.",
+    "ko": "샐러드용으로 양상추 한 통 샀어."
+   }
+  ],
+  "note": "양배추도 a head of cabbage예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a clove of garlic",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "마늘 한 쪽",
+  "meaning_en": "One small piece of garlic.",
+  "examples": [
+   {
+    "en": "Add <b>a clove of garlic</b>.",
+    "ko": "마늘 한 쪽 넣어."
+   }
+  ],
+  "note": "한 통은 a head of garlic이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a pile of clothes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "옷 무더기",
+  "meaning_en": "Clothes in a messy heap.",
+  "examples": [
+   {
+    "en": "What's this <b>pile of clothes</b> on the floor?",
+    "ko": "바닥에 이 옷 무더기는 뭐야?"
+   }
+  ],
+  "note": "대충 쌓인 건 pile이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a six-pack of beer",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "맥주 여섯 캔 묶음",
+  "meaning_en": "Six beers sold together.",
+  "examples": [
+   {
+    "en": "I'll bring <b>a six-pack of beer</b>.",
+    "ko": "맥주 여섯 캔 가져갈게."
+   }
+  ],
+  "note": "복근도 six-pack이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a pot of coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피 한 주전자",
+  "meaning_en": "Coffee for several cups.",
+  "examples": [
+   {
+    "en": "I made <b>a pot of coffee</b>. Want some?",
+    "ko": "커피 한 주전자 내렸어. 마실래?"
+   }
+  ],
+  "note": "한 잔은 a cup of예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a roll of tape",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "테이프 한 개",
+  "meaning_en": "Tape wound in a circle.",
+  "examples": [
+   {
+    "en": "I need <b>a roll of tape</b> for the boxes.",
+    "ko": "상자에 쓸 테이프가 필요해."
+   }
+  ],
+  "note": "둥글게 말린 건 roll이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a drop of water",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "물 한 방울",
+  "meaning_en": "A tiny amount of water.",
+  "examples": [
+   {
+    "en": "There's not <b>a drop of water</b> left.",
+    "ko": "물이 한 방울도 안 남았어."
+   }
+  ],
+  "note": "비 한 방울은 a raindrop이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a flight of stairs",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "계단 한 층",
+  "meaning_en": "Stairs between two floors.",
+  "examples": [
+   {
+    "en": "I fell down <b>a flight of stairs</b>.",
+    "ko": "계단 한 층을 굴러떨어졌어."
+   }
+  ],
+  "note": "비행과 상관없는 flight예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a ride home",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "집까지 태워 주기",
+  "meaning_en": "A trip home in someone's car.",
+  "examples": [
+   {
+    "en": "Do you need <b>a ride home</b>?",
+    "ko": "집까지 태워 줄까?"
+   }
+  ],
+  "note": "give someone a ride home으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a kiss on the cheek",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "볼 뽀뽀",
+  "meaning_en": "A light kiss on the face.",
+  "examples": [
+   {
+    "en": "She gave me <b>a kiss on the cheek</b>.",
+    "ko": "그녀가 내 볼에 뽀뽀해 줬어."
+   }
+  ],
+  "note": "볼은 on을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a tourist visa",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "관광 비자",
+  "meaning_en": "A visa for travelers.",
+  "examples": [
+   {
+    "en": "Do I need <b>a tourist visa</b>?",
+    "ko": "관광 비자가 필요해요?"
+   }
+  ],
+  "note": "visa는 '비자'보다 '비이자'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a set of towels",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "수건 세트",
+  "meaning_en": "Towels sold or used together.",
+  "examples": [
+   {
+    "en": "Could we have another <b>set of towels</b>?",
+    "ko": "수건 한 세트 더 주시겠어요?"
+   }
+  ],
+  "note": "호텔에서 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a slice of lemon",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "레몬 한 조각",
+  "meaning_en": "One thin piece of lemon.",
+  "examples": [
+   {
+    "en": "Water with <b>a slice of lemon</b>, please.",
+    "ko": "물에 레몬 한 조각 넣어 주세요."
+   }
+  ],
+  "note": "얇게 썬 건 slice예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a bag of ice",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "얼음 한 봉지",
+  "meaning_en": "Ice sold in a bag.",
+  "examples": [
+   {
+    "en": "Can you pick up <b>a bag of ice</b>?",
+    "ko": "얼음 한 봉지 사 올래?"
+   }
+  ],
+  "note": "파티 준비 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a cone or a cup",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "콘이나 컵",
+  "meaning_en": "Two ways to have ice cream.",
+  "examples": [
+   {
+    "en": "Would you like <b>a cone or a cup</b>?",
+    "ko": "콘으로 드릴까요, 컵으로 드릴까요?"
+   }
+  ],
+  "note": "아이스크림 가게에서 들어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a table by the window",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "창가 자리",
+  "meaning_en": "A restaurant table near a window.",
+  "examples": [
+   {
+    "en": "Can we get <b>a table by the window</b>?",
+    "ko": "창가 자리로 앉을 수 있을까요?"
+   }
+  ],
+  "note": "비행기는 a window seat이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a room with a bathtub",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "욕조 있는 방",
+  "meaning_en": "A hotel room that has a tub.",
+  "examples": [
+   {
+    "en": "I'd like <b>a room with a bathtub</b>.",
+    "ko": "욕조 있는 방으로 주세요."
+   }
+  ],
+  "note": "샤워기만 있으면 shower only예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a phone with a cracked screen",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "액정 깨진 폰",
+  "meaning_en": "A phone whose screen is broken.",
+  "examples": [
+   {
+    "en": "I'm still using <b>a phone with a cracked screen</b>.",
+    "ko": "아직도 액정 깨진 폰을 써."
+   }
+  ],
+  "note": "액정은 screen이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a movie with subtitles",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "자막 있는 영화",
+  "meaning_en": "A movie with words on the screen.",
+  "examples": [
+   {
+    "en": "I'd rather watch <b>a movie with subtitles</b>.",
+    "ko": "난 자막 있는 영화로 볼래."
+   }
+  ],
+  "note": "한글 자막은 Korean subtitles예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a shirt with a collar",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "깃 있는 셔츠",
+  "meaning_en": "A shirt with a folded neck part.",
+  "examples": [
+   {
+    "en": "You need <b>a shirt with a collar</b> to get in.",
+    "ko": "들어가려면 깃 있는 셔츠를 입어야 해."
+   }
+  ],
+  "note": "골프장, 식당 규정에 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a drink with no ice",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "얼음 뺀 음료",
+  "meaning_en": "A drink served without ice.",
+  "examples": [
+   {
+    "en": "I ordered <b>a drink with no ice</b>.",
+    "ko": "난 얼음 뺀 음료를 시켰어."
+   }
+  ],
+  "note": "주문할 땐 No ice, please예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a pizza with everything on it",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "토핑 다 올린 피자",
+  "meaning_en": "A pizza with all toppings.",
+  "examples": [
+   {
+    "en": "Let's get <b>a pizza with everything on it</b>.",
+    "ko": "토핑 다 올린 피자로 시키자."
+   }
+  ],
+  "note": "버거도 with everything으로 시켜요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a friend from work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직장 친구",
+  "meaning_en": "A friend you met at your job.",
+  "examples": [
+   {
+    "en": "I'm having dinner with <b>a friend from work</b>.",
+    "ko": "직장 친구랑 저녁 먹어."
+   }
+  ],
+  "note": "company friend는 어색해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a friend of mine",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "내 친구 한 명",
+  "meaning_en": "One of my friends.",
+  "examples": [
+   {
+    "en": "<b>A friend of mine</b> lives in Toronto.",
+    "ko": "내 친구 한 명이 토론토에 살아."
+   }
+  ],
+  "note": "a my friend는 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a day at the beach",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "해변에서의 하루",
+  "meaning_en": "A day spent at the sea.",
+  "examples": [
+   {
+    "en": "We had <b>a day at the beach</b> on Sunday.",
+    "ko": "일요일에 바닷가에서 하루를 보냈어."
+   }
+  ],
+  "note": "no day at the beach는 '쉽지 않은 일'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a cold drink",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "시원한 음료",
+  "meaning_en": "A drink that's cold.",
+  "examples": [
+   {
+    "en": "Can I get you <b>a cold drink</b>?",
+    "ko": "시원한 거 한 잔 드릴까요?"
+   }
+  ],
+  "note": "손님에게 권할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an extra pair of socks",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여분의 양말",
+  "meaning_en": "One more set of socks.",
+  "examples": [
+   {
+    "en": "Pack <b>an extra pair of socks</b>.",
+    "ko": "여분의 양말도 챙겨."
+   }
+  ],
+  "note": "extra는 여분의예요."
+ }
+]

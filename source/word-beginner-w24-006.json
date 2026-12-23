@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "unpack your bag",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "짐을 풀다",
+  "meaning_en": "To take things out of your bag.",
+  "examples": [
+   {
+    "en": "I still haven't <b>unpacked my bag</b>.",
+    "ko": "아직도 짐을 안 풀었어."
+   }
+  ],
+  "note": "싸는 건 pack이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "silence your phone",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "휴대폰을 무음으로 하다",
+  "meaning_en": "To turn off phone sounds.",
+  "examples": [
+   {
+    "en": "Please <b>silence your phones</b>.",
+    "ko": "휴대폰을 무음으로 해 주세요."
+   }
+  ],
+  "note": "극장 안내에 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drop your phone",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "휴대폰을 떨어뜨리다",
+  "meaning_en": "To let your phone fall.",
+  "examples": [
+   {
+    "en": "I <b>dropped my phone</b> in the toilet.",
+    "ko": "휴대폰을 변기에 빠뜨렸어."
+   }
+  ],
+  "note": "fall은 스스로 떨어지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "send a package",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "택배를 보내다",
+  "meaning_en": "To mail a box.",
+  "examples": [
+   {
+    "en": "I'd like to <b>send a package</b> to Canada.",
+    "ko": "캐나다로 소포를 보내고 싶어요."
+   }
+  ],
+  "note": "우체국에서 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "send a postcard",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "엽서를 보내다",
+  "meaning_en": "To mail a card from a trip.",
+  "examples": [
+   {
+    "en": "<b>Send me a postcard</b> from Rome!",
+    "ko": "로마에서 엽서 보내 줘!"
+   }
+  ],
+  "note": "post card가 아니라 한 단어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "send flowers",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "꽃을 보내다",
+  "meaning_en": "To have flowers delivered.",
+  "examples": [
+   {
+    "en": "He <b>sent flowers</b> to my office.",
+    "ko": "그가 사무실로 꽃을 보냈어."
+   }
+  ],
+  "note": "to + 사람·장소예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "delete a photo",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "사진을 지우다",
+  "meaning_en": "To remove a picture.",
+  "examples": [
+   {
+    "en": "Please <b>delete that photo</b>!",
+    "ko": "그 사진 제발 지워!"
+   }
+  ],
+  "note": "erase보다 delete예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "upload a video",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "영상을 올리다",
+  "meaning_en": "To put a video online.",
+  "examples": [
+   {
+    "en": "She <b>uploads a video</b> every week.",
+    "ko": "그녀는 매주 영상을 올려."
+   }
+  ],
+  "note": "post a video도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "watch your weight",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "체중을 관리하다",
+  "meaning_en": "To be careful not to get fat.",
+  "examples": [
+   {
+    "en": "No cake. I'm <b>watching my weight</b>.",
+    "ko": "케이크 안 돼. 체중 관리 중이야."
+   }
+  ],
+  "note": "weight의 gh는 묵음이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "listen to a podcast",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "팟캐스트를 듣다",
+  "meaning_en": "To hear an online show.",
+  "examples": [
+   {
+    "en": "I <b>listen to a podcast</b> on the subway.",
+    "ko": "난 지하철에서 팟캐스트를 들어."
+   }
+  ],
+  "note": "listen 뒤 to를 잊지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "read the instructions",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "설명서를 읽다",
+  "meaning_en": "To read how to do something.",
+  "examples": [
+   {
+    "en": "Did you <b>read the instructions</b>?",
+    "ko": "설명서 읽었어?"
+   }
+  ],
+  "note": "보통 복수로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "read the label",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "라벨을 확인하다",
+  "meaning_en": "To check the words on a product.",
+  "examples": [
+   {
+    "en": "<b>Read the label</b> before you eat it.",
+    "ko": "먹기 전에 라벨을 확인해."
+   }
+  ],
+  "note": "label은 '레이블'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "play catch",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "캐치볼을 하다",
+  "meaning_en": "To throw a ball back and forth.",
+  "examples": [
+   {
+    "en": "Dad and I used to <b>play catch</b>.",
+    "ko": "아빠랑 캐치볼 하곤 했어."
+   }
+  ],
+  "note": "catch ball은 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "play hide-and-seek",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "숨바꼭질하다",
+  "meaning_en": "To hide and find each other.",
+  "examples": [
+   {
+    "en": "Let's <b>play hide-and-seek</b>!",
+    "ko": "숨바꼭질하자!"
+   }
+  ],
+  "note": "술래는 it이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "play the drums",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "드럼을 치다",
+  "meaning_en": "To make music on drums.",
+  "examples": [
+   {
+    "en": "He <b>plays the drums</b> in a band.",
+    "ko": "걔는 밴드에서 드럼을 쳐."
+   }
+  ],
+  "note": "악기 앞엔 the예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "play house",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "소꿉놀이하다",
+  "meaning_en": "To pretend to be a family.",
+  "examples": [
+   {
+    "en": "The kids are <b>playing house</b>.",
+    "ko": "아이들이 소꿉놀이하고 있어."
+   }
+  ],
+  "note": "house 앞에 a를 안 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "play rock-paper-scissors",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "가위바위보하다",
+  "meaning_en": "To decide with a hand game.",
+  "examples": [
+   {
+    "en": "Let's <b>play rock-paper-scissors</b> for it.",
+    "ko": "가위바위보로 정하자."
+   }
+  ],
+  "note": "영어는 바위, 보, 가위 순이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "play in the sand",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "모래 놀이를 하다",
+  "meaning_en": "To have fun with sand.",
+  "examples": [
+   {
+    "en": "She loves to <b>play in the sand</b>.",
+    "ko": "걔는 모래 놀이를 좋아해."
+   }
+  ],
+  "note": "모래성은 a sandcastle이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ride a motorcycle",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "오토바이를 타다",
+  "meaning_en": "To travel on a motorcycle.",
+  "examples": [
+   {
+    "en": "I'm scared to <b>ride a motorcycle</b>.",
+    "ko": "오토바이 타는 거 무서워."
+   }
+  ],
+  "note": "autobike는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drive to work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "차로 출근하다",
+  "meaning_en": "To go to work by car.",
+  "examples": [
+   {
+    "en": "I <b>drive to work</b>, but he walks.",
+    "ko": "난 차로 출근하고 걔는 걸어가."
+   }
+  ],
+  "note": "go to work by car보다 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drive home",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "운전해서 집에 가다",
+  "meaning_en": "To go home by car.",
+  "examples": [
+   {
+    "en": "Don't <b>drive home</b>. You're drunk.",
+    "ko": "운전하지 마. 취했잖아."
+   }
+  ],
+  "note": "home 앞에 to가 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "miss your stop",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "내릴 역을 지나치다",
+  "meaning_en": "To not get off in time.",
+  "examples": [
+   {
+    "en": "I fell asleep and <b>missed my stop</b>.",
+    "ko": "잠들어서 내릴 역을 지나쳤어."
+   }
+  ],
+  "note": "버스, 지하철 모두 stop이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "miss a chance",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "기회를 놓치다",
+  "meaning_en": "To not use an opportunity.",
+  "examples": [
+   {
+    "en": "Don't <b>miss a chance</b> like this.",
+    "ko": "이런 기회 놓치지 마."
+   }
+  ],
+  "note": "lose a chance보다 miss예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "miss your family",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "가족이 그립다",
+  "meaning_en": "To feel sad without your family.",
+  "examples": [
+   {
+    "en": "Do you <b>miss your family</b>?",
+    "ko": "가족 보고 싶어?"
+   }
+  ],
+  "note": "I miss you와 같은 miss예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cross the street",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "길을 건너다",
+  "meaning_en": "To walk to the other side.",
+  "examples": [
+   {
+    "en": "Look both ways before you <b>cross the street</b>.",
+    "ko": "건너기 전에 양쪽을 살펴."
+   }
+  ],
+  "note": "across는 전치사, cross는 동사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cross your fingers",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "행운을 빌다",
+  "meaning_en": "To hope for good luck.",
+  "examples": [
+   {
+    "en": "I'm <b>crossing my fingers</b> for you.",
+    "ko": "너의 행운을 빌게."
+   }
+  ],
+  "note": "검지와 중지를 꼬는 동작이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stop at a red light",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "빨간불에 서다",
+  "meaning_en": "To wait when the light is red.",
+  "examples": [
+   {
+    "en": "He didn't <b>stop at a red light</b>.",
+    "ko": "걔는 빨간불에 안 섰어."
+   }
+  ],
+  "note": "신호 위반은 run a red light예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pick up your luggage",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "짐을 찾다",
+  "meaning_en": "To get your bags at the airport.",
+  "examples": [
+   {
+    "en": "Where do we <b>pick up our luggage</b>?",
+    "ko": "짐은 어디서 찾아요?"
+   }
+  ],
+  "note": "luggage는 셀 수 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "order food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "음식을 시키다",
+  "meaning_en": "To ask for food.",
+  "examples": [
+   {
+    "en": "Let's <b>order food</b>. I'm lazy today.",
+    "ko": "음식 시키자. 오늘 귀찮아."
+   }
+  ],
+  "note": "배달 앱이면 order in도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "order online",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "온라인으로 주문하다",
+  "meaning_en": "To buy on the Internet.",
+  "examples": [
+   {
+    "en": "It's cheaper to <b>order online</b>.",
+    "ko": "온라인 주문이 더 싸."
+   }
+  ],
+  "note": "in online이라고 하지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "order coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피를 주문하다",
+  "meaning_en": "To ask for coffee at a shop.",
+  "examples": [
+   {
+    "en": "I'll <b>order coffee</b>. You find a table.",
+    "ko": "내가 커피 시킬게. 넌 자리 잡아."
+   }
+  ],
+  "note": "order to가 아니라 바로 목적어예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "share a dessert",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "디저트를 나눠 먹다",
+  "meaning_en": "To eat one dessert together.",
+  "examples": [
+   {
+    "en": "Want to <b>share a dessert</b>?",
+    "ko": "디저트 하나 나눠 먹을래?"
+   }
+  ],
+  "note": "사막 desert와 철자가 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "share an umbrella",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "우산을 같이 쓰다",
+  "meaning_en": "To use one umbrella together.",
+  "examples": [
+   {
+    "en": "Let's <b>share an umbrella</b>.",
+    "ko": "우산 같이 쓰자."
+   }
+  ],
+  "note": "together 없이도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "share a taxi",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "택시를 같이 타다",
+  "meaning_en": "To ride one taxi together.",
+  "examples": [
+   {
+    "en": "Want to <b>share a taxi</b> to the airport?",
+    "ko": "공항까지 택시 같이 탈래요?"
+   }
+  ],
+  "note": "요금 나누기는 split the fare예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "share food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "음식을 나눠 먹다",
+  "meaning_en": "To give others some of your food.",
+  "examples": [
+   {
+    "en": "Koreans love to <b>share food</b>.",
+    "ko": "한국인은 음식 나눠 먹는 걸 좋아해."
+   }
+  ],
+  "note": "with + 사람을 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spread jam",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "잼을 바르다",
+  "meaning_en": "To put jam on bread.",
+  "examples": [
+   {
+    "en": "He <b>spread jam</b> on my toast.",
+    "ko": "그가 내 토스트에 잼을 발라 줬어."
+   }
+  ],
+  "note": "과거형도 spread예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cut the grass",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잔디를 깎다",
+  "meaning_en": "To make grass short.",
+  "examples": [
+   {
+    "en": "It's your turn to <b>cut the grass</b>.",
+    "ko": "네가 잔디 깎을 차례야."
+   }
+  ],
+  "note": "mow the lawn과 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "season the meat",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "고기에 간하다",
+  "meaning_en": "To add salt and spices to meat.",
+  "examples": [
+   {
+    "en": "<b>Season the meat</b> before you cook it.",
+    "ko": "굽기 전에 고기에 간해."
+   }
+  ],
+  "note": "season은 계절 말고 간하다도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "defrost meat",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "고기를 해동하다",
+  "meaning_en": "To make frozen meat soft.",
+  "examples": [
+   {
+    "en": "I forgot to <b>defrost the meat</b>.",
+    "ko": "고기 해동하는 걸 깜빡했어."
+   }
+  ],
+  "note": "thaw도 같은 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wrap leftovers",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "남은 음식을 싸 두다",
+  "meaning_en": "To cover food you didn't finish.",
+  "examples": [
+   {
+    "en": "<b>Wrap leftovers</b> and put them in the fridge.",
+    "ko": "남은 음식 싸서 냉장고에 넣어."
+   }
+  ],
+  "note": "leftovers는 늘 복수예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "microwave popcorn",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "전자레인지용 팝콘",
+  "meaning_en": "Popcorn cooked in a microwave.",
+  "examples": [
+   {
+    "en": "I burned the <b>microwave popcorn</b>.",
+    "ko": "전자레인지 팝콘을 태웠어."
+   }
+  ],
+  "note": "microwave는 동사로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "eat with chopsticks",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "젓가락으로 먹다",
+  "meaning_en": "To use two sticks to eat.",
+  "examples": [
+   {
+    "en": "Can you <b>eat with chopsticks</b>?",
+    "ko": "젓가락질할 줄 알아요?"
+   }
+  ],
+  "note": "도구는 with예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drink through a straw",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "빨대로 마시다",
+  "meaning_en": "To use a straw to drink.",
+  "examples": [
+   {
+    "en": "I <b>drink through a straw</b> to protect my teeth.",
+    "ko": "이 보호하려고 빨대로 마셔."
+   }
+  ],
+  "note": "with보다 through예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wave hello",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "손 흔들어 인사하다",
+  "meaning_en": "To move your hand to greet.",
+  "examples": [
+   {
+    "en": "She <b>waved hello</b> from the car.",
+    "ko": "그녀가 차에서 손을 흔들었어."
+   }
+  ],
+  "note": "헤어질 땐 wave goodbye예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bow your head",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "고개를 숙이다",
+  "meaning_en": "To lower your head.",
+  "examples": [
+   {
+    "en": "Koreans <b>bow their heads</b> to greet people.",
+    "ko": "한국인은 고개 숙여 인사해."
+   }
+  ],
+  "note": "이 bow는 '바우'로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rub your eyes",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "눈을 비비다",
+  "meaning_en": "To press and move your hands on your eyes.",
+  "examples": [
+   {
+    "en": "Don't <b>rub your eyes</b>!",
+    "ko": "눈 비비지 마!"
+   }
+  ],
+  "note": "손으로 문지르는 게 rub이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bend your knees",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "무릎을 굽히다",
+  "meaning_en": "To make your legs not straight.",
+  "examples": [
+   {
+    "en": "<b>Bend your knees</b> when you lift it.",
+    "ko": "들 때 무릎을 굽혀."
+   }
+  ],
+  "note": "knee의 k는 묵음이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stretch your arms",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "팔을 쭉 펴다",
+  "meaning_en": "To make your arms long.",
+  "examples": [
+   {
+    "en": "Stand up and <b>stretch your arms</b>.",
+    "ko": "일어나서 팔 쭉 펴 봐."
+   }
+  ],
+  "note": "strech가 아니라 stretch예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "touch your toes",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "손끝을 발가락에 대다",
+  "meaning_en": "To bend down to your feet.",
+  "examples": [
+   {
+    "en": "I can't <b>touch my toes</b>.",
+    "ko": "난 손이 발끝에 안 닿아."
+   }
+  ],
+  "note": "유연성을 말할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stand on tiptoe",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "까치발로 서다",
+  "meaning_en": "To stand on the ends of your toes.",
+  "examples": [
+   {
+    "en": "She <b>stood on tiptoe</b> to see.",
+    "ko": "그녀는 보려고 까치발을 섰어."
+   }
+  ],
+  "note": "on my tiptoes도 써요."
+ }
+]

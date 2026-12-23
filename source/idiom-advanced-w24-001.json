@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "A black mark",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "오점",
+  "meaning_en": "Something bad on your record.",
+  "examples": [
+   {
+    "en": "The scandal left <b>a black mark</b> on his career.",
+    "ko": "그 스캔들은 그의 경력에 오점을 남겼어."
+   }
+  ],
+  "note": "against + 사람으로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A cuckoo in the nest",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "불청객, 굴러온 돌",
+  "meaning_en": "An unwelcome outsider in a group.",
+  "examples": [
+   {
+    "en": "He felt like <b>a cuckoo in the nest</b> in her family.",
+    "ko": "그는 그녀 가족 속에서 불청객 같았어."
+   }
+  ],
+  "note": "뻐꾸기는 남의 둥지에 알을 낳죠."
+ },
+ {
+  "level": "advanced",
+  "expression": "A dog's breakfast",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "엉망진창",
+  "meaning_en": "A complete mess.",
+  "examples": [
+   {
+    "en": "The report was <b>a dog's breakfast</b>.",
+    "ko": "보고서가 엉망진창이었어."
+   }
+  ],
+  "note": "영국·캐나다에서 많이 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A dog's life",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "고달픈 삶",
+  "meaning_en": "A hard, unhappy life.",
+  "examples": [
+   {
+    "en": "Night shifts and no pay? It's <b>a dog's life</b>.",
+    "ko": "야간 근무에 무급이라니. 개고생이네."
+   }
+  ],
+  "note": "요즘 개들 팔자와는 정반대죠."
+ },
+ {
+  "level": "advanced",
+  "expression": "A mug's game",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "바보나 하는 헛짓",
+  "meaning_en": "A pointless activity.",
+  "examples": [
+   {
+    "en": "Gambling is <b>a mug's game</b>.",
+    "ko": "도박은 바보나 하는 짓이야."
+   }
+  ],
+  "note": "mug는 영국 속어로 호구예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A new broom sweeps clean",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "새 책임자는 의욕적으로 갈아엎는다",
+  "meaning_en": "A new boss makes big changes.",
+  "examples": [
+   {
+    "en": "Three people were fired this week. <b>A new broom sweeps clean</b>.",
+    "ko": "이번 주에 셋이 잘렸어. 새로 온 사람이 다 갈아엎네."
+   }
+  ],
+  "note": "a new broom만 써도 통해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A plum job",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "꿀 직장",
+  "meaning_en": "A very desirable job.",
+  "examples": [
+   {
+    "en": "She landed <b>a plum job</b> in Paris.",
+    "ko": "그녀는 파리에서 꿀 직장을 잡았어."
+   }
+  ],
+  "note": "plum은 자두예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On a wing and a prayer",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "운에 기대어 간신히",
+  "meaning_en": "With little chance of success.",
+  "examples": [
+   {
+    "en": "We launched <b>on a wing and a prayer</b>.",
+    "ko": "우리는 거의 운에 맡기고 출시했어."
+   }
+  ],
+  "note": "망가진 비행기로 귀환한 조종사 이야기에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Age before beauty",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "연장자 먼저",
+  "meaning_en": "Said when letting someone older go first.",
+  "examples": [
+   {
+    "en": "After you. <b>Age before beauty</b>!",
+    "ko": "먼저 가세요. 어르신 먼저!"
+   }
+  ],
+  "note": "놀리는 농담이라 친한 사이에만 쓰세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Another day, another dollar",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "오늘도 똑같은 밥벌이",
+  "meaning_en": "Said about routine work.",
+  "examples": [
+   {
+    "en": "How's work? — <b>another day, another dollar</b>.",
+    "ko": "일은 어때? — 그날이 그날이지."
+   }
+  ],
+  "note": "지루함을 담은 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Cold hands, warm heart",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "손이 차면 마음이 따뜻하다",
+  "meaning_en": "Cold hands mean a kind person.",
+  "examples": [
+   {
+    "en": "Your fingers are freezing! <b>Cold hands, warm heart</b>.",
+    "ko": "손이 얼음장이네! 마음이 따뜻한가 봐."
+   }
+  ],
+  "note": "한국에도 비슷한 말이 있죠."
+ },
+ {
+  "level": "advanced",
+  "expression": "A tough row to hoe",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "감당하기 힘든 일",
+  "meaning_en": "A difficult task.",
+  "examples": [
+   {
+    "en": "Raising four kids alone is <b>a tough row to hoe</b>.",
+    "ko": "혼자 아이 넷을 키우는 건 힘든 일이야."
+   }
+  ],
+  "note": "hoe는 괭이질하다예요. road로 잘못 쓰기 쉬워요."
+ },
+ {
+  "level": "advanced",
+  "expression": "At full tilt",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "전속력으로",
+  "meaning_en": "At maximum speed.",
+  "examples": [
+   {
+    "en": "The factory is running <b>at full tilt</b>.",
+    "ko": "공장이 풀가동 중이야."
+   }
+  ],
+  "note": "창 시합에서 온 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The old ball and chain",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "마누라, 남편 (구식 농담)",
+  "meaning_en": "A spouse, seen as a burden.",
+  "examples": [
+   {
+    "en": "I have to ask <b>the old ball and chain</b>.",
+    "ko": "집사람한테 물어봐야 해."
+   }
+  ],
+  "note": "낡고 무례한 농담이라 듣고 이해만 하세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Beat a hasty retreat",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "부리나케 물러나다",
+  "meaning_en": "To leave quickly.",
+  "examples": [
+   {
+    "en": "I saw my ex and <b>beat a hasty retreat</b>.",
+    "ko": "전 애인을 보고 부리나케 도망쳤어."
+   }
+  ],
+  "note": "퇴각 북소리에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Before you can say Jack Robinson",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "눈 깜짝할 새에",
+  "meaning_en": "Very quickly.",
+  "examples": [
+   {
+    "en": "I'll be back <b>before you can say Jack Robinson</b>.",
+    "ko": "눈 깜짝할 새에 돌아올게."
+   }
+  ],
+  "note": "잭 로빈슨이 누군지는 아무도 몰라요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Behind the eight ball",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "곤경에 처한",
+  "meaning_en": "In a difficult position.",
+  "examples": [
+   {
+    "en": "One late payment put us <b>behind the eight ball</b>.",
+    "ko": "납부 한 번 늦어서 곤란해졌어."
+   }
+  ],
+  "note": "포켓볼에서 온 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Between the devil and the deep blue sea",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "진퇴양난인",
+  "meaning_en": "With two bad choices.",
+  "examples": [
+   {
+    "en": "Quit or stay? I'm <b>between the devil and the deep blue sea</b>.",
+    "ko": "그만두냐 남느냐, 진퇴양난이야."
+   }
+  ],
+  "note": "between a rock and a hard place와 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Blow your top",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "폭발하다",
+  "meaning_en": "To suddenly get very angry.",
+  "examples": [
+   {
+    "en": "Dad <b>blew his top</b> over the phone bill.",
+    "ko": "아빠가 전화 요금 보고 폭발하셨어."
+   }
+  ],
+  "note": "화산이나 뚜껑을 떠올리세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A blue-eyed boy",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "윗사람의 총애를 받는 남자",
+  "meaning_en": "A favorite of someone powerful.",
+  "examples": [
+   {
+    "en": "He's the boss's <b>blue-eyed boy</b>.",
+    "ko": "걔는 상사의 총애를 받아."
+   }
+  ],
+  "note": "영국식, 미국은 fair-haired boy예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "The bottom of the ninth",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "9회 말, 마지막 기회",
+  "meaning_en": "The very last chance.",
+  "examples": [
+   {
+    "en": "It's <b>the bottom of the ninth</b> for this deal.",
+    "ko": "이 거래는 이제 9회 말이야."
+   }
+  ],
+  "note": "야구에서 온 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Bow and scrape",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "굽신거리다",
+  "meaning_en": "To be too polite to someone powerful.",
+  "examples": [
+   {
+    "en": "I won't <b>bow and scrape</b> to get a raise.",
+    "ko": "월급 좀 올리자고 굽신거리진 않을래."
+   }
+  ],
+  "note": "scrape는 발을 뒤로 끌며 절하는 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "By the sweat of your brow",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "땀 흘려 일해서",
+  "meaning_en": "Through hard physical work.",
+  "examples": [
+   {
+    "en": "He built this farm <b>by the sweat of his brow</b>.",
+    "ko": "그는 땀 흘려 이 농장을 일궜어."
+   }
+  ],
+  "note": "brow는 이마예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Called on the carpet",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "불려가 혼난",
+  "meaning_en": "Scolded by someone in charge.",
+  "examples": [
+   {
+    "en": "She was <b>called on the carpet</b> for being late.",
+    "ko": "그녀는 지각해서 불려가 혼났어."
+   }
+  ],
+  "note": "상사 방의 카펫이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fall between two stools",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "이도 저도 아니게 되다",
+  "meaning_en": "To fail by trying to be two things.",
+  "examples": [
+   {
+    "en": "The film <b>falls between two stools</b>.",
+    "ko": "그 영화는 이도 저도 아니야."
+   }
+  ],
+  "note": "stool은 등받이 없는 의자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Caught with your pants down",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "무방비로 허를 찔린",
+  "meaning_en": "Surprised when unprepared.",
+  "examples": [
+   {
+    "en": "The company was <b>caught with its pants down</b>.",
+    "ko": "회사가 무방비로 당했어."
+   }
+  ],
+  "note": "격식 없는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Close to the bone",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "아픈 데를 찌르는",
+  "meaning_en": "Too true to be comfortable.",
+  "examples": [
+   {
+    "en": "That joke was a bit <b>close to the bone</b>.",
+    "ko": "그 농담은 좀 뼈아팠어."
+   }
+  ],
+  "note": "한국어 '뼈 때리다'와 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Come to grief",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "큰 실패나 사고를 당하다",
+  "meaning_en": "To end badly.",
+  "examples": [
+   {
+    "en": "Many climbers <b>came to grief</b> here.",
+    "ko": "많은 등반가가 여기서 사고를 당했어."
+   }
+  ],
+  "note": "grief는 큰 슬픔이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Come to pass",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "일어나다",
+  "meaning_en": "To happen (literary).",
+  "examples": [
+   {
+    "en": "Everything she warned about <b>came to pass</b>.",
+    "ko": "그녀가 경고한 일이 모두 일어났어."
+   }
+  ],
+  "note": "소설이나 연설 말투예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Now we're cooking with gas",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "이제야 제대로 돌아간다",
+  "meaning_en": "Now things are going well.",
+  "examples": [
+   {
+    "en": "The site is fast again. <b>Now we're cooking with gas</b>!",
+    "ko": "사이트가 다시 빨라졌어. 이제 제대로네!"
+   }
+  ],
+  "note": "옛 가스레인지 광고에서 퍼졌어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Davy Jones's locker",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "바다 밑바닥",
+  "meaning_en": "The bottom of the sea.",
+  "examples": [
+   {
+    "en": "My sunglasses are in <b>Davy Jones's locker</b> now.",
+    "ko": "내 선글라스는 이제 바다 밑에 있어."
+   }
+  ],
+  "note": "해적 이야기에 나오는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A dead duck",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "가망 없는 것",
+  "meaning_en": "Something sure to fail.",
+  "examples": [
+   {
+    "en": "Without funding, the project is <b>a dead duck</b>.",
+    "ko": "자금 없이는 그 프로젝트는 끝이야."
+   }
+  ],
+  "note": "사람에게는 '넌 죽었다'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Dead to rights",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "꼼짝없이 걸린",
+  "meaning_en": "Caught with clear proof.",
+  "examples": [
+   {
+    "en": "The camera got him <b>dead to rights</b>.",
+    "ko": "카메라에 찍혀 걔는 꼼짝없이 걸렸어."
+   }
+  ],
+  "note": "have/catch someone과 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Death by a thousand cuts",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "야금야금 망하는 것",
+  "meaning_en": "Slow failure from many small problems.",
+  "examples": [
+   {
+    "en": "All these fees are <b>death by a thousand cuts</b>.",
+    "ko": "이 수수료들이 야금야금 날 죽여."
+   }
+  ],
+  "note": "옛 형벌 '능지처참'에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Like death warmed over",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "몰골이 다 죽어 가는",
+  "meaning_en": "Looking very ill.",
+  "examples": [
+   {
+    "en": "You look <b>like death warmed over</b>. Go home.",
+    "ko": "너 다 죽어 가는 얼굴이야. 집에 가."
+   }
+  ],
+  "note": "영국은 warmed up이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Devil-may-care",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "될 대로 되라는 식의",
+  "meaning_en": "Not worried about consequences.",
+  "examples": [
+   {
+    "en": "He has a <b>devil-may-care</b> attitude to money.",
+    "ko": "걔는 돈에 대해 될 대로 되란 식이야."
+   }
+  ],
+  "note": "명사 앞에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Do an about-face",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "입장을 180도 바꾸다",
+  "meaning_en": "To completely change your opinion.",
+  "examples": [
+   {
+    "en": "The mayor <b>did an about-face</b> on parking.",
+    "ko": "시장이 주차 문제에서 입장을 싹 바꿨어."
+   }
+  ],
+  "note": "군대의 '뒤로 돌아'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A dog in the manger",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "자기는 안 쓰면서 남도 못 쓰게 하는 사람",
+  "meaning_en": "Someone who keeps others from what they don't need.",
+  "examples": [
+   {
+    "en": "Don't be <b>a dog in the manger</b>. Let her use it.",
+    "ko": "놀부 심보 부리지 말고 쓰게 해 줘."
+   }
+  ],
+  "note": "이솝 우화에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "An even keel",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "안정된 상태",
+  "meaning_en": "A calm, steady state.",
+  "examples": [
+   {
+    "en": "Things are finally back on <b>an even keel</b>.",
+    "ko": "이제야 상황이 안정됐어."
+   }
+  ],
+  "note": "keel은 배의 용골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fall on your sword",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "총대를 메고 물러나다",
+  "meaning_en": "To accept blame and resign.",
+  "examples": [
+   {
+    "en": "The minister <b>fell on his sword</b>.",
+    "ko": "장관이 책임을 지고 물러났어."
+   }
+  ],
+  "note": "옛 로마 장군의 자결에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fancy footwork",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "교묘한 처신",
+  "meaning_en": "Clever moves to avoid a problem.",
+  "examples": [
+   {
+    "en": "It took some <b>fancy footwork</b> to keep both clients.",
+    "ko": "두 고객을 다 잡느라 교묘한 수를 썼어."
+   }
+  ],
+  "note": "복싱·춤의 발놀림이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fish or cut bait",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "할 건지 말 건지 정해라",
+  "meaning_en": "Make a decision now.",
+  "examples": [
+   {
+    "en": "It's been a year. <b>Fish or cut bait</b>!",
+    "ko": "1년이나 됐어. 이제 결정해!"
+   }
+  ],
+  "note": "미끼만 다듬지 말란 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Fix someone's wagon",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "본때를 보여 주다",
+  "meaning_en": "To punish someone for hurting you.",
+  "examples": [
+   {
+    "en": "I'll <b>fix his wagon</b>.",
+    "ko": "내가 걔 본때를 보여 줄 거야."
+   }
+  ],
+  "note": "옛스러운 미국 말투예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A fool's paradise",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "헛된 행복",
+  "meaning_en": "Happiness based on false beliefs.",
+  "examples": [
+   {
+    "en": "If you trust him, you're living in <b>a fool's paradise</b>.",
+    "ko": "걔를 믿는다면 헛꿈 꾸는 거야."
+   }
+  ],
+  "note": "live in과 함께 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Take French leave",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "말없이 빠져나가다",
+  "meaning_en": "To leave without permission.",
+  "examples": [
+   {
+    "en": "He <b>took French leave</b> before dessert.",
+    "ko": "걔는 디저트 전에 말없이 사라졌어."
+   }
+  ],
+  "note": "프랑스에서는 '영국식으로 떠나다'라고 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "From time immemorial",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "태곳적부터",
+  "meaning_en": "Since long before anyone can remember.",
+  "examples": [
+   {
+    "en": "People have fished here <b>from time immemorial</b>.",
+    "ko": "사람들은 태곳적부터 여기서 고기를 잡았어."
+   }
+  ],
+  "note": "글이나 연설에 어울려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Game, set, and match",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "완전한 승리",
+  "meaning_en": "A complete victory.",
+  "examples": [
+   {
+    "en": "She found the receipt. <b>Game, set, and match</b>.",
+    "ko": "그녀가 영수증을 찾았어. 게임 끝."
+   }
+  ],
+  "note": "테니스 심판의 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get blood from a stone",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "벼룩의 간을 빼먹다, 불가능한 걸 얻다",
+  "meaning_en": "To get something impossible.",
+  "examples": [
+   {
+    "en": "Getting an answer from him is like <b>getting blood from a stone</b>.",
+    "ko": "걔한테 답을 듣는 건 돌에서 피 짜기야."
+   }
+  ],
+  "note": "squeeze blood from a turnip도 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get out of Dodge",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "서둘러 뜨다",
+  "meaning_en": "To leave a place fast.",
+  "examples": [
+   {
+    "en": "The cops are coming. Let's <b>get out of Dodge</b>.",
+    "ko": "경찰 온다. 빨리 뜨자."
+   }
+  ],
+  "note": "서부극 배경 도시 Dodge City예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Get your teeth into",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "본격적으로 몰두하다",
+  "meaning_en": "To start something with energy.",
+  "examples": [
+   {
+    "en": "I need a project I can <b>get my teeth into</b>.",
+    "ko": "제대로 몰두할 프로젝트가 필요해."
+   }
+  ],
+  "note": "미국은 sink your teeth into예요."
+ }
+]

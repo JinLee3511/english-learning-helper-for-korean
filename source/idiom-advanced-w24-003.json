@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "Everything and the kitchen sink",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "별의별 것 다",
+  "meaning_en": "Far too many things.",
+  "examples": [
+   {
+    "en": "She packed <b>everything and the kitchen sink</b>.",
+    "ko": "그녀는 별의별 걸 다 챙겼어."
+   }
+  ],
+  "note": "everything but the kitchen sink가 원래 꼴이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Knee-high to a grasshopper",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "아주 꼬맹이인",
+  "meaning_en": "Very small, as a child.",
+  "examples": [
+   {
+    "en": "I knew you when you were <b>knee-high to a grasshopper</b>.",
+    "ko": "네가 꼬맹이일 때부터 알았지."
+   }
+  ],
+  "note": "어르신들의 말투예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Knock your block off",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "머리를 날려 버리다",
+  "meaning_en": "A threat to hit someone.",
+  "examples": [
+   {
+    "en": "Touch my car and I'll <b>knock your block off</b>!",
+    "ko": "내 차 건드리면 가만 안 둬!"
+   }
+  ],
+  "note": "만화 같은 협박이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Know your onions",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "자기 분야에 빠삭하다",
+  "meaning_en": "To know a subject well.",
+  "examples": [
+   {
+    "en": "When it comes to wine, he <b>knows his onions</b>.",
+    "ko": "와인에 대해선 그가 빠삭해."
+   }
+  ],
+  "note": "know your stuff가 더 흔해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Labor under the delusion",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "착각 속에 살다",
+  "meaning_en": "To believe something false.",
+  "examples": [
+   {
+    "en": "He <b>labors under the delusion</b> that he can sing.",
+    "ko": "걔는 자기가 노래 잘한다고 착각해."
+   }
+  ],
+  "note": "격식 있고 살짝 비꼬는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Lay bare",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "적나라하게 드러내다",
+  "meaning_en": "To show what was hidden.",
+  "examples": [
+   {
+    "en": "The report <b>laid bare</b> the problems.",
+    "ko": "그 보고서는 문제를 적나라하게 드러냈어."
+   }
+  ],
+  "note": "기사 문체예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Left to your own devices",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "제멋대로 하게 놔둔",
+  "meaning_en": "Allowed to do as you like.",
+  "examples": [
+   {
+    "en": "<b>Left to his own devices</b>, he'd eat only chips.",
+    "ko": "내버려두면 걔는 과자만 먹을 거야."
+   }
+  ],
+  "note": "devices는 기계가 아니라 방식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Lick into shape",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "제대로 만들어 놓다",
+  "meaning_en": "To make good through effort.",
+  "examples": [
+   {
+    "en": "The coach <b>licked the team into shape</b>.",
+    "ko": "코치가 팀을 제대로 만들어 놨어."
+   }
+  ],
+  "note": "곰이 새끼를 핥아 모양을 만든다는 옛 믿음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Life is a bowl of cherries",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "인생은 즐거운 것",
+  "meaning_en": "Life is easy and pleasant.",
+  "examples": [
+   {
+    "en": "Marriage isn't always <b>life is a bowl of cherries</b>.",
+    "ko": "결혼이 늘 꽃길은 아니야."
+   }
+  ],
+  "note": "주로 부정하거나 비꼴 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Like a bull at a gate",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "무턱대고 달려드는",
+  "meaning_en": "With too much force and no thought.",
+  "examples": [
+   {
+    "en": "Slow down. Don't go at it <b>like a bull at a gate</b>.",
+    "ko": "천천히 해. 무턱대고 달려들지 마."
+   }
+  ],
+  "note": "go at it과 짝이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Live by your wits",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "잔꾀로 먹고살다",
+  "meaning_en": "To survive by being clever.",
+  "examples": [
+   {
+    "en": "He left home and <b>lived by his wits</b>.",
+    "ko": "그는 집을 나와 눈치껏 먹고살았어."
+   }
+  ],
+  "note": "wits는 기지예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Look daggers at",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "잡아먹을 듯이 노려보다",
+  "meaning_en": "To look at with hate.",
+  "examples": [
+   {
+    "en": "She <b>looked daggers at</b> me.",
+    "ko": "그녀가 날 잡아먹을 듯이 노려봤어."
+   }
+  ],
+  "note": "shoot daggers도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Lose the battle but win the war",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "작은 걸 잃고 큰 걸 얻다",
+  "meaning_en": "To lose something small but win overall.",
+  "examples": [
+   {
+    "en": "Let him have that one. We'll <b>lose the battle but win the war</b>.",
+    "ko": "그건 양보해. 결국 우리가 이겨."
+   }
+  ],
+  "note": "뒤집어 win the battle, lose the war로도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Lose the thread",
+  "type": "관용구",
+  "context": "학교",
+  "meaning_ko": "이야기의 흐름을 놓치다",
+  "meaning_en": "To stop following a story.",
+  "examples": [
+   {
+    "en": "I <b>lost the thread</b> halfway through.",
+    "ko": "중간에 얘기 흐름을 놓쳤어."
+   }
+  ],
+  "note": "thread는 실이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Lower the boom",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "호되게 다스리다",
+  "meaning_en": "To punish or stop suddenly.",
+  "examples": [
+   {
+    "en": "The bank <b>lowered the boom</b> on late payers.",
+    "ko": "은행이 연체자를 강하게 조였어."
+   }
+  ],
+  "note": "배의 돛대 부품이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Mad as a hatter",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "완전히 정신 나간",
+  "meaning_en": "Completely crazy.",
+  "examples": [
+   {
+    "en": "My neighbor is <b>mad as a hatter</b>, but sweet.",
+    "ko": "이웃이 좀 별나지만 착해."
+   }
+  ],
+  "note": "모자 제조에 쓰던 수은 중독설이 있어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Made of sterner stuff",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "의지가 더 굳은",
+  "meaning_en": "Stronger in character.",
+  "examples": [
+   {
+    "en": "I'd cry, but she's <b>made of sterner stuff</b>.",
+    "ko": "나라면 울 텐데 그녀는 더 강해."
+   }
+  ],
+  "note": "셰익스피어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Make a clean breast of",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "죄다 털어놓다",
+  "meaning_en": "To confess everything.",
+  "examples": [
+   {
+    "en": "He <b>made a clean breast of</b> it.",
+    "ko": "그는 모든 걸 털어놨어."
+   }
+  ],
+  "note": "breast는 여기서 마음이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Make a hash of",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "망쳐 놓다",
+  "meaning_en": "To do something very badly.",
+  "examples": [
+   {
+    "en": "I <b>made a hash of</b> the interview.",
+    "ko": "면접을 완전히 망쳤어."
+   }
+  ],
+  "note": "hash는 잘게 썬 요리예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Make mincemeat of",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "박살 내다",
+  "meaning_en": "To defeat completely.",
+  "examples": [
+   {
+    "en": "The lawyer <b>made mincemeat of</b> him.",
+    "ko": "변호사가 그를 박살 냈어."
+   }
+  ],
+  "note": "mincemeat은 다진 고기예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Murder will out",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "나쁜 짓은 결국 드러난다",
+  "meaning_en": "Crimes are always discovered.",
+  "examples": [
+   {
+    "en": "They found the files. <b>Murder will out</b>.",
+    "ko": "파일이 나왔대. 나쁜 짓은 다 들통나지."
+   }
+  ],
+  "note": "초서 때부터 쓰인 옛 속담이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Name and shame",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "이름을 공개해 망신 주다",
+  "meaning_en": "To publicly identify wrongdoers.",
+  "examples": [
+   {
+    "en": "The city will <b>name and shame</b> companies that pollute.",
+    "ko": "시는 오염 기업의 이름을 공개할 거야."
+   }
+  ],
+  "note": "운율이 맞아 기사에 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Neither fish nor fowl",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "이도 저도 아닌 것",
+  "meaning_en": "Not clearly one thing or another.",
+  "examples": [
+   {
+    "en": "The phone-tablet is <b>neither fish nor fowl</b>.",
+    "ko": "그 폰 겸 태블릿은 이도 저도 아니야."
+   }
+  ],
+  "note": "fowl은 새, 닭이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Nip and tuck",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "막상막하; 성형 수술",
+  "meaning_en": "Very close, or minor plastic surgery.",
+  "examples": [
+   {
+    "en": "The race was <b>nip and tuck</b>.",
+    "ko": "경주는 막상막하였어."
+   }
+  ],
+  "note": "a nip and tuck은 가벼운 성형이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A no man's land",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "중간 지대, 무인 지대",
+  "meaning_en": "An area belonging to no one.",
+  "examples": [
+   {
+    "en": "My inbox is <b>a no man's land</b> after a week off.",
+    "ko": "일주일 쉬었더니 메일함이 황무지야."
+   }
+  ],
+  "note": "1차 대전 참호 사이 땅이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "No room to swing a cat",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "코딱지만 한",
+  "meaning_en": "Very small (of a room).",
+  "examples": [
+   {
+    "en": "There's <b>no room to swing a cat</b> in my kitchen.",
+    "ko": "우리 집 부엌은 코딱지만 해."
+   }
+  ],
+  "note": "고양이 학대 얘기는 아니고 굳은 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Your nose out of joint",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "기분이 상한",
+  "meaning_en": "Offended.",
+  "examples": [
+   {
+    "en": "He got <b>his nose out of joint</b> over the seating.",
+    "ko": "걔는 자리 배치 때문에 삐졌어."
+   }
+  ],
+  "note": "put someone's nose out of joint도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Not for all the tea in China",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "천만금을 줘도 안 해",
+  "meaning_en": "Not for any reward.",
+  "examples": [
+   {
+    "en": "Go back to that job? <b>Not for all the tea in China</b>!",
+    "ko": "그 직장에 돌아가라고? 천만금을 줘도 안 해!"
+   }
+  ],
+  "note": "옛 차 무역에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Not one iota",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "눈곱만큼도 안",
+  "meaning_en": "Not even a little.",
+  "examples": [
+   {
+    "en": "He hasn't changed <b>not one iota</b>.",
+    "ko": "걔는 눈곱만큼도 안 변했어."
+   }
+  ],
+  "note": "iota는 가장 작은 그리스 글자예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Not playing with a full deck",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "나사가 하나 빠진",
+  "meaning_en": "Not completely sane.",
+  "examples": [
+   {
+    "en": "Sometimes I think he's <b>not playing with a full deck</b>.",
+    "ko": "가끔 걔는 나사가 하나 빠진 것 같아."
+   }
+  ],
+  "note": "카드 한 벌이 다 안 찬 거예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Not to be sneezed at",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "결코 우습게 볼 수 없는",
+  "meaning_en": "Worth having.",
+  "examples": [
+   {
+    "en": "A free lunch is <b>not to be sneezed at</b>.",
+    "ko": "공짜 점심은 무시 못 하지."
+   }
+  ],
+  "note": "nothing to sneeze at과 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Not worth the paper it's printed on",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "휴지 조각이나 다름없는",
+  "meaning_en": "Having no value (documents).",
+  "examples": [
+   {
+    "en": "This warranty is <b>not worth the paper it's printed on</b>.",
+    "ko": "이 보증서는 휴지 조각이야."
+   }
+  ],
+  "note": "계약서·수표에 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Null and void",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "무효인",
+  "meaning_en": "Not legally valid.",
+  "examples": [
+   {
+    "en": "The contract is now <b>null and void</b>.",
+    "ko": "그 계약은 이제 무효야."
+   }
+  ],
+  "note": "법률 문서에 나오는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Of sound mind",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "정신이 온전한",
+  "meaning_en": "Sane and able to decide.",
+  "examples": [
+   {
+    "en": "She was <b>of sound mind</b> when she signed.",
+    "ko": "그녀는 온전한 정신으로 서명했어."
+   }
+  ],
+  "note": "유언장에 of sound mind and body로 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Of the first water",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "최고 수준의, 지독한",
+  "meaning_en": "Of the highest degree.",
+  "examples": [
+   {
+    "en": "He's a liar <b>of the first water</b>.",
+    "ko": "걔는 희대의 거짓말쟁이야."
+   }
+  ],
+  "note": "다이아몬드 등급에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Off kilter",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "뭔가 어긋난",
+  "meaning_en": "Not balanced or normal.",
+  "examples": [
+   {
+    "en": "Something felt <b>off kilter</b> all day.",
+    "ko": "종일 뭔가 어긋난 느낌이었어."
+   }
+  ],
+  "note": "out of kilter도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Off the rack",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "기성복인",
+  "meaning_en": "Not made for one person.",
+  "examples": [
+   {
+    "en": "His suit is <b>off the rack</b>, but it fits well.",
+    "ko": "그의 정장은 기성복인데 잘 맞아."
+   }
+  ],
+  "note": "맞춤은 tailor-made예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On a lark",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "장난삼아",
+  "meaning_en": "For fun, without planning.",
+  "examples": [
+   {
+    "en": "We got tattoos <b>on a lark</b>.",
+    "ko": "우리는 장난삼아 문신을 했어."
+   }
+  ],
+  "note": "lark는 여기서 장난이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On death's door",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "사경을 헤매는",
+  "meaning_en": "Almost dying.",
+  "examples": [
+   {
+    "en": "Last week he was <b>on death's door</b>. Now he's golfing.",
+    "ko": "지난주엔 다 죽어 가더니 지금은 골프 쳐."
+   }
+  ],
+  "note": "감기로도 과장해서 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Getting on in years",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "나이가 지긋한",
+  "meaning_en": "Becoming old.",
+  "examples": [
+   {
+    "en": "Our dog is <b>getting on in years</b>.",
+    "ko": "우리 개도 나이가 꽤 들었어."
+   }
+  ],
+  "note": "old를 돌려 말한 표현이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On a razor's edge",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "칼날 위에 선 듯 위태로운",
+  "meaning_en": "In a dangerous balance.",
+  "examples": [
+   {
+    "en": "The election is <b>on a razor's edge</b>.",
+    "ko": "선거는 한 치 앞을 모르게 팽팽해."
+   }
+  ],
+  "note": "razor는 면도칼이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the auction block",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "경매·매각 대상인",
+  "meaning_en": "For sale.",
+  "examples": [
+   {
+    "en": "The team is <b>on the auction block</b>.",
+    "ko": "그 구단이 매물로 나왔어."
+   }
+  ],
+  "note": "줄여서 on the block이라고도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the bubble",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "탈락과 통과의 갈림길에 선",
+  "meaning_en": "Close to being cut or chosen.",
+  "examples": [
+   {
+    "en": "Two teams are still <b>on the bubble</b>.",
+    "ko": "두 팀이 아직 갈림길에 있어."
+   }
+  ],
+  "note": "미국 대학 농구에서 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the button",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "정확히",
+  "meaning_en": "Exactly.",
+  "examples": [
+   {
+    "en": "It's six o'clock <b>on the button</b>.",
+    "ko": "정확히 6시야."
+   }
+  ],
+  "note": "on the dot과 비슷해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the fritz",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "고장 난",
+  "meaning_en": "Broken.",
+  "examples": [
+   {
+    "en": "Our heater is <b>on the fritz</b>.",
+    "ko": "우리 히터가 고장 났어."
+   }
+  ],
+  "note": "미국식 구어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the lam",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "도주 중인",
+  "meaning_en": "Running from the police.",
+  "examples": [
+   {
+    "en": "He was <b>on the lam</b> for two years.",
+    "ko": "그는 2년간 도주 중이었어."
+   }
+  ],
+  "note": "양(lamb)이 아니에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the level",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "정직한, 진짜인",
+  "meaning_en": "Honest.",
+  "examples": [
+   {
+    "en": "Is this offer <b>on the level</b>?",
+    "ko": "이 제안 진짜 맞아?"
+   }
+  ],
+  "note": "장난 아니지? 하고 물을 때 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the make",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "출세나 이익에 혈안인",
+  "meaning_en": "Trying hard to get rich or a partner.",
+  "examples": [
+   {
+    "en": "He's a young lawyer <b>on the make</b>.",
+    "ko": "걔는 출세에 혈안인 젊은 변호사야."
+   }
+  ],
+  "note": "부정적인 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the outs with",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "~와 사이가 틀어진",
+  "meaning_en": "Not friendly with someone.",
+  "examples": [
+   {
+    "en": "She's <b>on the outs with</b> her sister again.",
+    "ko": "그녀는 언니랑 또 틀어졌어."
+   }
+  ],
+  "note": "with + 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "On the shelf",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "방치된; 결혼 못 한",
+  "meaning_en": "Not used or not married.",
+  "examples": [
+   {
+    "en": "That plan has been <b>on the shelf</b> for years.",
+    "ko": "그 계획은 몇 년째 방치됐어."
+   }
+  ],
+  "note": "미혼 여성에게 쓰는 건 낡고 무례한 말이에요."
+ }
+]

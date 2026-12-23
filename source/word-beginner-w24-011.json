@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "a baby carrier",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "아기 띠",
+  "meaning_en": "A thing to carry a baby on you.",
+  "examples": [
+   {
+    "en": "He loves the <b>baby carrier</b>.",
+    "ko": "걔는 아기 띠를 좋아해."
+   }
+  ],
+  "note": "baby sling도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "join us for dinner",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "우리랑 저녁 먹다",
+  "meaning_en": "To eat dinner with us.",
+  "examples": [
+   {
+    "en": "Would you like to <b>join us for dinner</b>?",
+    "ko": "우리랑 저녁 드실래요?"
+   }
+  ],
+  "note": "with를 넣지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "win a game",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "경기에서 이기다",
+  "meaning_en": "To beat others in a game.",
+  "examples": [
+   {
+    "en": "We finally <b>won a game</b>!",
+    "ko": "드디어 한 경기 이겼어!"
+   }
+  ],
+  "note": "win은 경기, beat은 상대예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "beat the other team",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "상대 팀을 이기다",
+  "meaning_en": "To win against a team.",
+  "examples": [
+   {
+    "en": "We <b>beat the other team</b> by two.",
+    "ko": "우린 상대 팀을 2점 차로 이겼어."
+   }
+  ],
+  "note": "win the team은 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "steal a wallet",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "지갑을 훔치다",
+  "meaning_en": "To take someone's wallet.",
+  "examples": [
+   {
+    "en": "Someone <b>stole my wallet</b>!",
+    "ko": "누가 내 지갑을 훔쳐 갔어요!"
+   }
+  ],
+  "note": "물건은 steal, 사람·은행은 rob이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rob a bank",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "은행을 털다",
+  "meaning_en": "To take money from a bank by force.",
+  "examples": [
+   {
+    "en": "They planned to <b>rob a bank</b>.",
+    "ko": "그들은 은행을 털 계획이었어."
+   }
+  ],
+  "note": "털리는 대상이 rob 뒤에 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hurt your knee",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "무릎을 다치다",
+  "meaning_en": "To damage your knee.",
+  "examples": [
+   {
+    "en": "I <b>hurt my knee</b> skiing.",
+    "ko": "스키 타다 무릎을 다쳤어."
+   }
+  ],
+  "note": "get hurt는 다치다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sprain your wrist",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "손목을 삐다",
+  "meaning_en": "To twist and hurt your wrist.",
+  "examples": [
+   {
+    "en": "I <b>sprained my wrist</b>.",
+    "ko": "손목을 삐었어."
+   }
+  ],
+  "note": "발목은 ankle이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "burn your tongue",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "혀를 데다",
+  "meaning_en": "To hurt your tongue with heat.",
+  "examples": [
+   {
+    "en": "Careful, don't <b>burn your tongue</b>.",
+    "ko": "조심해, 혀 데겠다."
+   }
+  ],
+  "note": "tongue은 '텅'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bump your head",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "머리를 부딪치다",
+  "meaning_en": "To hit your head by accident.",
+  "examples": [
+   {
+    "en": "I <b>bumped my head</b> on the door.",
+    "ko": "문에 머리를 부딪쳤어."
+   }
+  ],
+  "note": "부딪치는 대상은 on이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "run a bath",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "목욕물을 받다",
+  "meaning_en": "To fill a bathtub with water.",
+  "examples": [
+   {
+    "en": "I'll <b>run a bath</b> for you.",
+    "ko": "목욕물 받아 줄게."
+   }
+  ],
+  "note": "물을 틀다의 run이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rip your pants",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "바지가 찢어지다",
+  "meaning_en": "To tear your pants.",
+  "examples": [
+   {
+    "en": "I <b>ripped my pants</b> at work!",
+    "ko": "회사에서 바지가 찢어졌어!"
+   }
+  ],
+  "note": "실수로 찢어도 이렇게 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose the receipt",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "영수증을 잃어버리다",
+  "meaning_en": "To not have the receipt.",
+  "examples": [
+   {
+    "en": "I <b>lost the receipt</b>. Can I still return it?",
+    "ko": "영수증이 없는데 반품되나요?"
+   }
+  ],
+  "note": "receipt의 p는 묵음이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "look for your keys",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "열쇠를 찾아보다",
+  "meaning_en": "To try to find your keys.",
+  "examples": [
+   {
+    "en": "I'm <b>looking for my keys</b>.",
+    "ko": "열쇠 찾고 있어."
+   }
+  ],
+  "note": "find는 찾아낸 결과예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "look at the menu",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "메뉴를 보다",
+  "meaning_en": "To read the menu.",
+  "examples": [
+   {
+    "en": "Can I <b>look at the menu</b>?",
+    "ko": "메뉴 좀 볼 수 있을까요?"
+   }
+  ],
+  "note": "look 뒤 at을 잊지 마세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sound tired",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "피곤한 목소리다",
+  "meaning_en": "To have a tired voice.",
+  "examples": [
+   {
+    "en": "You <b>sound tired</b>. Are you OK?",
+    "ko": "목소리가 피곤하네. 괜찮아?"
+   }
+  ],
+  "note": "전화할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "smell like smoke",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "연기 냄새가 나다",
+  "meaning_en": "To have a smoky smell.",
+  "examples": [
+   {
+    "en": "Your coat <b>smells like smoke</b>.",
+    "ko": "네 코트에서 담배 냄새 나."
+   }
+  ],
+  "note": "like + 명사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "taste sweet",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "단맛이 나다",
+  "meaning_en": "To have a sugar taste.",
+  "examples": [
+   {
+    "en": "This soup <b>tastes sweet</b>.",
+    "ko": "이 국은 단맛이 나."
+   }
+  ],
+  "note": "taste 뒤엔 형용사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "try to sleep",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "잠을 청하다",
+  "meaning_en": "To make an effort to sleep.",
+  "examples": [
+   {
+    "en": "Turn it off. I'm <b>trying to sleep</b>.",
+    "ko": "꺼 줘. 자려고 하잖아."
+   }
+  ],
+  "note": "try -ing는 시험 삼아 해 보다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "try the soup",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "수프를 먹어 보다",
+  "meaning_en": "To taste the soup.",
+  "examples": [
+   {
+    "en": "You have to <b>try the soup</b>!",
+    "ko": "이 수프 꼭 먹어 봐!"
+   }
+  ],
+  "note": "try to eat는 애써 먹다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stop smoking",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "담배를 끊다",
+  "meaning_en": "To not smoke anymore.",
+  "examples": [
+   {
+    "en": "He <b>stopped smoking</b> last year.",
+    "ko": "걔 작년에 담배 끊었어."
+   }
+  ],
+  "note": "stop to smoke는 피우려고 멈추다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "start a new job",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "새 일을 시작하다",
+  "meaning_en": "To begin working somewhere new.",
+  "examples": [
+   {
+    "en": "I <b>start a new job</b> on Monday.",
+    "ko": "월요일에 새 직장 나가."
+   }
+  ],
+  "note": "취업은 get a job이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "start crying",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "울기 시작하다",
+  "meaning_en": "To begin to cry.",
+  "examples": [
+   {
+    "en": "The baby <b>started crying</b> again.",
+    "ko": "아기가 또 울기 시작했어."
+   }
+  ],
+  "note": "burst into tears는 와락 울다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "finish your homework",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "숙제를 끝내다",
+  "meaning_en": "To complete your homework.",
+  "examples": [
+   {
+    "en": "Did you <b>finish your homework</b>?",
+    "ko": "숙제 다 했어?"
+   }
+  ],
+  "note": "homework엔 s가 안 붙어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "finish your food",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "음식을 다 먹다",
+  "meaning_en": "To eat everything.",
+  "examples": [
+   {
+    "en": "<b>Finish your food</b> first.",
+    "ko": "음식부터 다 먹어."
+   }
+  ],
+  "note": "eat all보다 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "join the army",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "군대에 가다",
+  "meaning_en": "To become a soldier.",
+  "examples": [
+   {
+    "en": "He <b>joined the army</b> at twenty.",
+    "ko": "걔는 스무 살에 군대 갔어."
+   }
+  ],
+  "note": "go to army는 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "visit your parents",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "부모님을 뵈러 가다",
+  "meaning_en": "To go see your parents.",
+  "examples": [
+   {
+    "en": "I <b>visit my parents</b> every month.",
+    "ko": "매달 부모님을 뵈러 가."
+   }
+  ],
+  "note": "visit 뒤에 to가 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stay at a hotel",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "호텔에 묵다",
+  "meaning_en": "To sleep at a hotel.",
+  "examples": [
+   {
+    "en": "We <b>stayed at a hotel</b> by the sea.",
+    "ko": "우린 바닷가 호텔에 묵었어."
+   }
+  ],
+  "note": "live는 사는 거예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stay for dinner",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "저녁까지 먹고 가다",
+  "meaning_en": "To not leave until after dinner.",
+  "examples": [
+   {
+    "en": "Can you <b>stay for dinner</b>?",
+    "ko": "저녁 먹고 갈래?"
+   }
+  ],
+  "note": "초대할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stay with friends",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "친구 집에 묵다",
+  "meaning_en": "To sleep at a friend's home.",
+  "examples": [
+   {
+    "en": "I'm <b>staying with friends</b>.",
+    "ko": "친구 집에 묵고 있어요."
+   }
+  ],
+  "note": "입국 심사 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "live downtown",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시내에 살다",
+  "meaning_en": "To live in the city center.",
+  "examples": [
+   {
+    "en": "I used to <b>live downtown</b>.",
+    "ko": "예전에 시내에 살았어."
+   }
+  ],
+  "note": "in 없이 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "live next door",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "옆집에 살다",
+  "meaning_en": "To live in the next house.",
+  "examples": [
+   {
+    "en": "He <b>lives next door</b> to me.",
+    "ko": "걔는 우리 옆집에 살아."
+   }
+  ],
+  "note": "아파트에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "move to a new city",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "새 도시로 이사하다",
+  "meaning_en": "To go live in another city.",
+  "examples": [
+   {
+    "en": "We <b>moved to a new city</b>.",
+    "ko": "우린 새 도시로 이사했어."
+   }
+  ],
+  "note": "이사는 그냥 move예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "move your car",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차를 빼다",
+  "meaning_en": "To drive a car to another place.",
+  "examples": [
+   {
+    "en": "Could you <b>move your car</b>?",
+    "ko": "차 좀 빼 주시겠어요?"
+   }
+  ],
+  "note": "주차 문제에 꼭 필요해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "raise kids",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "아이를 키우다",
+  "meaning_en": "To take care of kids until they grow up.",
+  "examples": [
+   {
+    "en": "It's hard to <b>raise kids</b> in the city.",
+    "ko": "도시에서 아이 키우기 힘들어."
+   }
+  ],
+  "note": "grow kids는 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bring a gift",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "선물을 가져가다",
+  "meaning_en": "To take a present with you.",
+  "examples": [
+   {
+    "en": "Should I <b>bring a gift</b>?",
+    "ko": "선물 가져가야 해?"
+   }
+  ],
+  "note": "듣는 사람 쪽으로 갈 땐 bring이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bring snacks",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "간식을 챙겨 오다",
+  "meaning_en": "To take small food with you.",
+  "examples": [
+   {
+    "en": "I'll <b>bring snacks</b> for everyone.",
+    "ko": "내가 모두 먹을 간식 가져올게."
+   }
+  ],
+  "note": "과자, 과일 다 snack이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wrap a present",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "선물을 포장하다",
+  "meaning_en": "To cover a gift with paper.",
+  "examples": [
+   {
+    "en": "Can you <b>wrap this present</b>?",
+    "ko": "이 선물 포장해 주세요."
+   }
+  ],
+  "note": "음식 포장은 to go예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "exchange a shirt",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "셔츠를 교환하다",
+  "meaning_en": "To change a shirt for another.",
+  "examples": [
+   {
+    "en": "I'd like to <b>exchange this shirt</b>.",
+    "ko": "이 셔츠를 교환하고 싶어요."
+   }
+  ],
+  "note": "for a bigger one을 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check out a book",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "책을 대출하다",
+  "meaning_en": "To borrow a library book.",
+  "examples": [
+   {
+    "en": "You can <b>check out ten books</b>.",
+    "ko": "책을 열 권 빌릴 수 있어요."
+   }
+  ],
+  "note": "도서관에선 borrow보다 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "try on a jacket",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "재킷을 입어 보다",
+  "meaning_en": "To wear a jacket to test it.",
+  "examples": [
+   {
+    "en": "Can I <b>try on this jacket</b>?",
+    "ko": "이 재킷 입어 봐도 돼요?"
+   }
+  ],
+  "note": "on을 빼면 안 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "buy a round",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "술을 한 잔씩 돌리다",
+  "meaning_en": "To buy drinks for everyone.",
+  "examples": [
+   {
+    "en": "I'll <b>buy a round</b>!",
+    "ko": "내가 한 잔씩 살게!"
+   }
+  ],
+  "note": "영국 펍 문화예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "introduce yourself",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "자기소개를 하다",
+  "meaning_en": "To say who you are.",
+  "examples": [
+   {
+    "en": "Please <b>introduce yourself</b>.",
+    "ko": "자기소개 해 주세요."
+   }
+  ],
+  "note": "self introduction보다 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "apologize to",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "~에게 사과하다",
+  "meaning_en": "To say sorry to someone.",
+  "examples": [
+   {
+    "en": "You should <b>apologize to</b> her.",
+    "ko": "너 그녀에게 사과해야 해."
+   }
+  ],
+  "note": "to + 사람, for + 이유예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "date a coworker",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "직장 동료와 사귀다",
+  "meaning_en": "To go out with someone at work.",
+  "examples": [
+   {
+    "en": "Is it OK to <b>date a coworker</b>?",
+    "ko": "동료랑 사귀어도 돼?"
+   }
+  ],
+  "note": "date with는 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "disagree with",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "~와 의견이 다르다",
+  "meaning_en": "To have a different opinion.",
+  "examples": [
+   {
+    "en": "I <b>disagree with</b> you on this.",
+    "ko": "이건 네 생각과 달라."
+   }
+  ],
+  "note": "with + 사람이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "laugh out loud",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "소리 내어 웃다",
+  "meaning_en": "To laugh with sound.",
+  "examples": [
+   {
+    "en": "I <b>laughed out loud</b> on the bus.",
+    "ko": "버스에서 빵 터졌어."
+   }
+  ],
+  "note": "줄임말이 LOL이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cry at movies",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "영화 보고 울다",
+  "meaning_en": "To cry when you watch movies.",
+  "examples": [
+   {
+    "en": "Dad always <b>cries at movies</b>.",
+    "ko": "아빠는 영화만 보면 우셔."
+   }
+  ],
+  "note": "이유는 at으로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "talk about work",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "일 얘기를 하다",
+  "meaning_en": "To speak about your job.",
+  "examples": [
+   {
+    "en": "Let's not <b>talk about work</b> tonight.",
+    "ko": "오늘 밤엔 일 얘기 하지 말자."
+   }
+  ],
+  "note": "discuss 뒤엔 about이 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "speak two languages",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "두 언어를 하다",
+  "meaning_en": "To be able to use two languages.",
+  "examples": [
+   {
+    "en": "My kids <b>speak two languages</b>.",
+    "ko": "우리 애들은 2개 국어를 해."
+   }
+  ],
+  "note": "bilingual이라고도 해요."
+ }
+]

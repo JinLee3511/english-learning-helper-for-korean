@@ -1,0 +1,107 @@
+[
+ {
+  "level": "beginner",
+  "expression": "twist off",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "돌려서 열다",
+  "meaning_en": "To open by turning.",
+  "examples": [
+   {
+    "en": "Just <b>twist off</b> the cap.",
+    "ko": "뚜껑을 그냥 돌려서 따."
+   }
+  ],
+  "note": "병따개 없이 여는 맥주예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rinse out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "헹궈 내다",
+  "meaning_en": "To wash with water only.",
+  "examples": [
+   {
+    "en": "<b>Rinse out</b> the cup, please.",
+    "ko": "컵 좀 헹궈 줘."
+   }
+  ],
+  "note": "비누 없이 물로만요."
+ },
+ {
+  "level": "beginner",
+  "expression": "strap in",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "벨트로 고정하다",
+  "meaning_en": "To fasten with a belt.",
+  "examples": [
+   {
+    "en": "<b>Strap the baby in</b> first.",
+    "ko": "아기 먼저 벨트로 채워 줘."
+   }
+  ],
+  "note": "카시트에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "screw on",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "돌려서 끼우다",
+  "meaning_en": "To close by turning.",
+  "examples": [
+   {
+    "en": "<b>Screw the lid on</b> tight.",
+    "ko": "뚜껑을 꽉 돌려 닫아."
+   }
+  ],
+  "note": "반대는 unscrew예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drive around",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "차로 돌아다니다",
+  "meaning_en": "To drive with no fixed place.",
+  "examples": [
+   {
+    "en": "We <b>drove around</b> for an hour.",
+    "ko": "한 시간 동안 차로 돌아다녔어."
+   }
+  ],
+  "note": "주차 자리 찾을 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "climb up",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "기어오르다",
+  "meaning_en": "To go up using hands and feet.",
+  "examples": [
+   {
+    "en": "The cat <b>climbed up</b> the tree.",
+    "ko": "고양이가 나무 위로 올라갔어."
+   }
+  ],
+  "note": "climb의 b는 묵음이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rush out",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "급히 뛰쳐나가다",
+  "meaning_en": "To leave very fast.",
+  "examples": [
+   {
+    "en": "She <b>rushed out</b> without her bag.",
+    "ko": "그녀는 가방도 없이 뛰쳐나갔어."
+   }
+  ],
+  "note": "of + 장소를 붙여요."
+ }
+]

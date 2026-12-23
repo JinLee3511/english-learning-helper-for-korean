@@ -1,0 +1,752 @@
+[
+ {
+  "level": "advanced",
+  "expression": "Get your walking papers",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "해고당하다",
+  "meaning_en": "To be fired.",
+  "examples": [
+   {
+    "en": "He <b>got his walking papers</b> on Friday.",
+    "ko": "걔는 금요일에 잘렸어."
+   }
+  ],
+  "note": "연인에게 차일 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Give a dog a bad name",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "한번 찍히면 끝이다",
+  "meaning_en": "A bad reputation is hard to lose.",
+  "examples": [
+   {
+    "en": "He's always blamed. <b>Give a dog a bad name</b>...",
+    "ko": "걔는 늘 욕먹어. 한번 찍히면 끝이지."
+   }
+  ],
+  "note": "뒤에 and hang him이 이어져요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go by the board",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "버려지다, 무시되다",
+  "meaning_en": "To be abandoned.",
+  "examples": [
+   {
+    "en": "My diet <b>went by the board</b> at Christmas.",
+    "ko": "크리스마스에 내 다이어트는 물 건너갔어."
+   }
+  ],
+  "note": "배 옆으로 떨어진다는 뜻이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go from strength to strength",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "날로 발전하다",
+  "meaning_en": "To keep getting better.",
+  "examples": [
+   {
+    "en": "Her business is <b>going from strength to strength</b>.",
+    "ko": "그녀의 사업은 날로 번창하고 있어."
+   }
+  ],
+  "note": "영국식이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go off half-cocked",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "준비 없이 덤비다",
+  "meaning_en": "To act without preparation.",
+  "examples": [
+   {
+    "en": "Get the facts. Don't <b>go off half-cocked</b>.",
+    "ko": "사실부터 확인해. 섣불리 덤비지 말고."
+   }
+  ],
+  "note": "덜 장전된 총에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go on a fishing expedition",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "꼬투리를 찾아 캐묻다",
+  "meaning_en": "To search for information with no clear reason.",
+  "examples": [
+   {
+    "en": "The lawyer is <b>going on a fishing expedition</b>.",
+    "ko": "변호사가 뭐든 걸리라고 캐고 있어."
+   }
+  ],
+  "note": "법정에서 많이 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go the way of the dinosaur",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "시대에 밀려 사라지다",
+  "meaning_en": "To disappear or become useless.",
+  "examples": [
+   {
+    "en": "Phone booths <b>went the way of the dinosaur</b>.",
+    "ko": "공중전화 부스는 이제 사라졌어."
+   }
+  ],
+  "note": "dodo를 쓰기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go to hell in a handbasket",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "급속히 나빠지다",
+  "meaning_en": "To get worse very fast.",
+  "examples": [
+   {
+    "en": "My week <b>went to hell in a handbasket</b>.",
+    "ko": "이번 주는 급속도로 망했어."
+   }
+  ],
+  "note": "h 소리가 겹쳐 재미있는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go to seed",
+  "type": "관용구",
+  "context": "여행",
+  "meaning_ko": "추레해지다, 한물가다",
+  "meaning_en": "To become ugly from lack of care.",
+  "examples": [
+   {
+    "en": "The hotel has <b>gone to seed</b>.",
+    "ko": "그 호텔은 완전히 낡아 빠졌어."
+   }
+  ],
+  "note": "꽃이 지고 씨가 맺힌 상태예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Go to the mat for",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "~을 위해 끝까지 싸우다",
+  "meaning_en": "To fight hard for someone.",
+  "examples": [
+   {
+    "en": "My boss <b>went to the mat for</b> me.",
+    "ko": "상사가 나를 위해 끝까지 싸워 줬어."
+   }
+  ],
+  "note": "레슬링 매트예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Gum up the works",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "일을 망치다, 막히게 하다",
+  "meaning_en": "To stop a process from working.",
+  "examples": [
+   {
+    "en": "One wrong form <b>gummed up the works</b>.",
+    "ko": "서류 하나 틀려서 일이 다 막혔어."
+   }
+  ],
+  "note": "gum은 끈적하게 하다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hard on the heels of",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "~에 바로 이어서",
+  "meaning_en": "Very soon after something.",
+  "examples": [
+   {
+    "en": "<b>Hard on the heels of</b> the flood came a heat wave.",
+    "ko": "홍수에 바로 이어 폭염이 왔어."
+   }
+  ],
+  "note": "동사와 주어 순서가 바뀐 문장이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hat in hand",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "굽신거리며",
+  "meaning_en": "Asking humbly for help.",
+  "examples": [
+   {
+    "en": "I had to go <b>hat in hand</b> to my parents.",
+    "ko": "부모님께 굽신거리며 가야 했어."
+   }
+  ],
+  "note": "영국은 cap in hand예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A hatchet job",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "악의적인 혹평",
+  "meaning_en": "A cruel written attack.",
+  "examples": [
+   {
+    "en": "The review was <b>a hatchet job</b>.",
+    "ko": "그 리뷰는 악의적이었어."
+   }
+  ],
+  "note": "hatchet은 손도끼예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hell on wheels",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "못 말리는 사람, 끝내주는 것",
+  "meaning_en": "Someone very difficult or wild.",
+  "examples": [
+   {
+    "en": "My aunt is <b>hell on wheels</b> before coffee.",
+    "ko": "이모는 커피 마시기 전엔 못 말려."
+   }
+  ],
+  "note": "미국 철도 시대에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hold someone to ransom",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "몸값을 노리고 붙잡다; 협박하다",
+  "meaning_en": "To force someone by threats.",
+  "examples": [
+   {
+    "en": "The strike is <b>holding the city to ransom</b>.",
+    "ko": "파업이 도시를 볼모로 잡고 있어."
+   }
+  ],
+  "note": "ransom은 몸값이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Horse trading",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "물밑 흥정",
+  "meaning_en": "Clever, secret bargaining.",
+  "examples": [
+   {
+    "en": "The bill passed after weeks of <b>horse trading</b>.",
+    "ko": "몇 주간의 물밑 흥정 끝에 법안이 통과됐어."
+   }
+  ],
+  "note": "정치 뉴스에 단골이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hot to trot",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "하고 싶어 안달 난",
+  "meaning_en": "Eager, often sexually.",
+  "examples": [
+   {
+    "en": "They're <b>hot to trot</b> to sell the house.",
+    "ko": "걔네는 집을 팔고 싶어 안달이야."
+   }
+  ],
+  "note": "성적인 뉘앙스가 있으니 주의하세요."
+ },
+ {
+  "level": "advanced",
+  "expression": "A hue and cry",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "거센 항의",
+  "meaning_en": "Loud public protest.",
+  "examples": [
+   {
+    "en": "There was <b>a hue and cry</b> over the new tax.",
+    "ko": "새 세금에 거센 항의가 일었어."
+   }
+  ],
+  "note": "옛날 도둑을 쫓던 외침이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hunky-dory",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "만사 좋은",
+  "meaning_en": "Fine, with no problems.",
+  "examples": [
+   {
+    "en": "Everything is not <b>hunky-dory</b>.",
+    "ko": "다 괜찮은 게 아니야."
+   }
+  ],
+  "note": "비꼬거나 가볍게 쓰는 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Ill-gotten gains",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "부정하게 번 돈",
+  "meaning_en": "Money made dishonestly.",
+  "examples": [
+   {
+    "en": "He hid his <b>ill-gotten gains</b> overseas.",
+    "ko": "그는 부정한 돈을 해외에 숨겼어."
+   }
+  ],
+  "note": "농담으로 '포커에서 딴 돈'에도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In a vacuum",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "외부와 단절되어",
+  "meaning_en": "Separate from everything else.",
+  "examples": [
+   {
+    "en": "Decisions aren't made <b>in a vacuum</b>.",
+    "ko": "결정은 진공 상태에서 이뤄지지 않아."
+   }
+  ],
+  "note": "vacuum은 진공이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In and of itself",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "그 자체로는",
+  "meaning_en": "Considered alone.",
+  "examples": [
+   {
+    "en": "Money, <b>in and of itself</b>, isn't bad.",
+    "ko": "돈은 그 자체로는 나쁘지 않아."
+   }
+  ],
+  "note": "논리적인 글에 자주 나와요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In apple-pie order",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "아주 가지런한",
+  "meaning_en": "Perfectly neat.",
+  "examples": [
+   {
+    "en": "Her desk is always <b>in apple-pie order</b>.",
+    "ko": "그녀 책상은 늘 가지런해."
+   }
+  ],
+  "note": "살짝 예스러운 말이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In cahoots with",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "~와 한통속인",
+  "meaning_en": "Working secretly together.",
+  "examples": [
+   {
+    "en": "The guard was <b>in cahoots with</b> the thieves.",
+    "ko": "경비원이 도둑들과 한통속이었어."
+   }
+  ],
+  "note": "나쁜 짓에만 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In dribs and drabs",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "찔끔찔끔",
+  "meaning_en": "In small amounts.",
+  "examples": [
+   {
+    "en": "The guests arrived <b>in dribs and drabs</b>.",
+    "ko": "손님들이 띄엄띄엄 왔어."
+   }
+  ],
+  "note": "돈이 들어올 때도 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In high gear",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "한창 고조된",
+  "meaning_en": "At full speed.",
+  "examples": [
+   {
+    "en": "The campaign is <b>in high gear</b>.",
+    "ko": "선거 운동이 한창이야."
+   }
+  ],
+  "note": "자동차 고단 기어예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In hot pursuit",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "바짝 뒤쫓는",
+  "meaning_en": "Chasing closely.",
+  "examples": [
+   {
+    "en": "He ran, with the dog <b>in hot pursuit</b>.",
+    "ko": "그는 달아났고 개가 바짝 쫓았어."
+   }
+  ],
+  "note": "of + 대상도 붙어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In layman's terms",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "쉬운 말로 하면",
+  "meaning_en": "In simple language.",
+  "examples": [
+   {
+    "en": "Can you explain it <b>in layman's terms</b>?",
+    "ko": "쉬운 말로 설명해 줄래요?"
+   }
+  ],
+  "note": "layman은 비전문가예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the prime of life",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "인생의 전성기인",
+  "meaning_en": "At your strongest age.",
+  "examples": [
+   {
+    "en": "He died <b>in the prime of life</b>.",
+    "ko": "그는 한창때 세상을 떠났어."
+   }
+  ],
+  "note": "in one's prime도 같아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In spades",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아주 많이",
+  "meaning_en": "In large amounts.",
+  "examples": [
+   {
+    "en": "She has talent <b>in spades</b>.",
+    "ko": "그녀는 재능이 넘쳐."
+   }
+  ],
+  "note": "카드에서 스페이드가 가장 높아요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the buff",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "알몸으로",
+  "meaning_en": "Naked.",
+  "examples": [
+   {
+    "en": "He answered the door <b>in the buff</b>!",
+    "ko": "걔가 알몸으로 문을 열었어!"
+   }
+  ],
+  "note": "buff는 원래 가죽색이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the can",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "촬영 완료된, 확보된",
+  "meaning_en": "Finished and ready.",
+  "examples": [
+   {
+    "en": "The last scene is <b>in the can</b>.",
+    "ko": "마지막 장면 촬영 끝났어."
+   }
+  ],
+  "note": "필름 통에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the final analysis",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "결국 따져 보면",
+  "meaning_en": "When everything is considered.",
+  "examples": [
+   {
+    "en": "<b>In the final analysis</b>, it's your choice.",
+    "ko": "결국은 네 선택이야."
+   }
+  ],
+  "note": "토론이나 글에 어울려요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the gutter",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "밑바닥인; 음란한 생각을 하는",
+  "meaning_en": "In a low or dirty state.",
+  "examples": [
+   {
+    "en": "Get your mind out of the gutter! — It's always <b>in the gutter</b>.",
+    "ko": "음란한 생각 좀 그만해! — 늘 그런걸."
+   }
+  ],
+  "note": "mind와 자주 써요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the hole",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "빚진",
+  "meaning_en": "In debt.",
+  "examples": [
+   {
+    "en": "I'm $500 <b>in the hole</b>.",
+    "ko": "난 500달러 적자야."
+   }
+  ],
+  "note": "반대는 in the black이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the pink",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "아주 건강한",
+  "meaning_en": "In very good health.",
+  "examples": [
+   {
+    "en": "After a month's rest, she's <b>in the pink</b>.",
+    "ko": "한 달 쉬더니 그녀는 아주 건강해졌어."
+   }
+  ],
+  "note": "살짝 예스러워요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the weeds",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "일에 치인; 세부에 빠진",
+  "meaning_en": "Overwhelmed, or lost in details.",
+  "examples": [
+   {
+    "en": "The kitchen is <b>in the weeds</b> tonight.",
+    "ko": "오늘 밤 주방은 일에 치였어."
+   }
+  ],
+  "note": "식당 직원 은어에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In the wings",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "대기 중인",
+  "meaning_en": "Ready to act or replace.",
+  "examples": [
+   {
+    "en": "A younger player is waiting <b>in the wings</b>.",
+    "ko": "더 젊은 선수가 대기하고 있어."
+   }
+  ],
+  "note": "무대 옆에서 기다리는 배우예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In uncharted waters",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "전례 없는 상황에 있는",
+  "meaning_en": "In an unknown situation.",
+  "examples": [
+   {
+    "en": "With AI, schools are <b>in uncharted waters</b>.",
+    "ko": "AI 때문에 학교는 전례 없는 상황이야."
+   }
+  ],
+  "note": "지도에 없는 바다예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "In vogue",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "유행하는",
+  "meaning_en": "Fashionable.",
+  "examples": [
+   {
+    "en": "Wide pants are back <b>in vogue</b>.",
+    "ko": "통바지가 다시 유행이야."
+   }
+  ],
+  "note": "잡지 이름이기도 하죠."
+ },
+ {
+  "level": "advanced",
+  "expression": "In your birthday suit",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "태어난 모습 그대로",
+  "meaning_en": "Naked (humorous).",
+  "examples": [
+   {
+    "en": "The baby ran around <b>in his birthday suit</b>.",
+    "ko": "아기가 홀딱 벗고 뛰어다녔어."
+   }
+  ],
+  "note": "아이들에게 쓰기 좋은 농담이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "It's not over till the fat lady sings",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "끝날 때까지 끝난 게 아니다",
+  "meaning_en": "Don't assume the result yet.",
+  "examples": [
+   {
+    "en": "We're losing, but <b>it's not over till the fat lady sings</b>.",
+    "ko": "지고 있지만 끝날 때까지 끝난 게 아니야."
+   }
+  ],
+  "note": "오페라의 마지막 아리아에서 왔어요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Jekyll and Hyde",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "두 얼굴의 사람",
+  "meaning_en": "Someone with two personalities.",
+  "examples": [
+   {
+    "en": "He's a real <b>Jekyll and Hyde</b> when he drinks.",
+    "ko": "걔는 술만 마시면 딴사람이 돼."
+   }
+  ],
+  "note": "소설 '지킬 박사와 하이드'예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Your John Hancock",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "자필 서명",
+  "meaning_en": "Your signature.",
+  "examples": [
+   {
+    "en": "Put <b>your John Hancock</b> right here.",
+    "ko": "여기 서명해 주세요."
+   }
+  ],
+  "note": "미국 독립선언서에 크게 서명한 사람이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Keep a tight rein on",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "엄격히 통제하다",
+  "meaning_en": "To control strictly.",
+  "examples": [
+   {
+    "en": "She <b>keeps a tight rein on</b> spending.",
+    "ko": "그녀는 지출을 엄격히 관리해."
+   }
+  ],
+  "note": "reign이 아니라 rein(고삐)이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Keep body and soul together",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "겨우 입에 풀칠하다",
+  "meaning_en": "To have just enough to live.",
+  "examples": [
+   {
+    "en": "He does odd jobs to <b>keep body and soul together</b>.",
+    "ko": "그는 입에 풀칠하려고 막일을 해."
+   }
+  ],
+  "note": "문학적인 말투예요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Hold someone's feet to the fire",
+  "type": "관용구",
+  "context": "뉴스",
+  "meaning_ko": "책임지라고 압박하다",
+  "meaning_en": "To pressure someone to act.",
+  "examples": [
+   {
+    "en": "Reporters <b>held his feet to the fire</b>.",
+    "ko": "기자들이 그를 강하게 압박했어."
+   }
+  ],
+  "note": "keep을 쓰기도 해요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Keep your hair on",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "진정해",
+  "meaning_en": "Calm down (British).",
+  "examples": [
+   {
+    "en": "<b>Keep your hair on</b>! I'm coming.",
+    "ko": "진정해! 가고 있잖아."
+   }
+  ],
+  "note": "미국은 keep your shirt on이에요."
+ },
+ {
+  "level": "advanced",
+  "expression": "Kill or be killed",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "죽느냐 죽이느냐",
+  "meaning_en": "A cruel fight to survive.",
+  "examples": [
+   {
+    "en": "In that industry, it's <b>kill or be killed</b>.",
+    "ko": "그 업계는 죽느냐 죽이느냐야."
+   }
+  ],
+  "note": "경쟁에 비유해요."
+ }
+]

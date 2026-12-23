@@ -1,0 +1,752 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "No picnic",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "쉬운 일이 아닌",
+  "meaning_en": "Not easy or fun.",
+  "examples": [
+   {
+    "en": "Moving in July was <b>no picnic</b>.",
+    "ko": "7월에 이사하는 건 고역이었어."
+   }
+  ],
+  "note": "be no picnic으로 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "No rest for the wicked",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "쉴 틈이 없네",
+  "meaning_en": "Said when you must keep working.",
+  "examples": [
+   {
+    "en": "Back to work. <b>No rest for the wicked</b>!",
+    "ko": "다시 일하자. 쉴 틈이 없네!"
+   }
+  ],
+  "note": "농담조로 자기 얘기에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "No spring chicken",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "적은 나이가 아닌",
+  "meaning_en": "Not young anymore.",
+  "examples": [
+   {
+    "en": "I'm <b>no spring chicken</b>, but I can still run.",
+    "ko": "나도 젊진 않지만 아직 뛸 수 있어."
+   }
+  ],
+  "note": "남에게 쓰면 실례예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "No such luck",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "그런 행운은 없었다",
+  "meaning_en": "What you hoped for didn't happen.",
+  "examples": [
+   {
+    "en": "Did you win? — <b>no such luck</b>.",
+    "ko": "이겼어? — 그럴 리가."
+   }
+  ],
+  "note": "아쉬움을 담은 대답이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not bat an eye",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "눈 하나 깜짝 안 하다",
+  "meaning_en": "To show no surprise.",
+  "examples": [
+   {
+    "en": "She <b>didn't bat an eye</b> at the price.",
+    "ko": "그녀는 가격에 눈 하나 깜짝 안 했어."
+   }
+  ],
+  "note": "한국어와 비유가 똑같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not for love or money",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "무슨 일이 있어도",
+  "meaning_en": "Not for any reason.",
+  "examples": [
+   {
+    "en": "I wouldn't go back there <b>not for love or money</b>.",
+    "ko": "무슨 일이 있어도 거긴 다시 안 가."
+   }
+  ],
+  "note": "거절을 강조해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not give a hoot",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "전혀 신경 안 쓰다",
+  "meaning_en": "To not care at all.",
+  "examples": [
+   {
+    "en": "I <b>don't give a hoot</b> what he thinks.",
+    "ko": "걔가 뭐라 생각하든 난 관심 없어."
+   }
+  ],
+  "note": "욕 없이 센 표현이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not have the foggiest idea",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "전혀 감이 안 잡히다",
+  "meaning_en": "To not know at all.",
+  "examples": [
+   {
+    "en": "I <b>don't have the foggiest idea</b>.",
+    "ko": "전혀 감이 안 잡혀."
+   }
+  ],
+  "note": "haven't the foggiest로 줄이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not have the heart to",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "차마 ~하지 못하다",
+  "meaning_en": "To be too kind to do something.",
+  "examples": [
+   {
+    "en": "I <b>didn't have the heart to</b> tell her.",
+    "ko": "차마 그녀에게 말할 수 없었어."
+   }
+  ],
+  "note": "한국어 '차마'에 딱 맞아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Wouldn't hurt a fly",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "파리 한 마리 못 죽인다",
+  "meaning_en": "Very gentle.",
+  "examples": [
+   {
+    "en": "Bruno looks scary, but he <b>wouldn't hurt a fly</b>.",
+    "ko": "브루노는 무서워 보여도 순해."
+   }
+  ],
+  "note": "개나 덩치 큰 사람에게 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not know someone from Adam",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "생판 모르는 사람이다",
+  "meaning_en": "To not know someone at all.",
+  "examples": [
+   {
+    "en": "I <b>didn't know him from Adam</b>.",
+    "ko": "난 그 사람 생판 몰랐어."
+   }
+  ],
+  "note": "Adam은 성경 속 첫 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not know the first thing about",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "~에 대해 하나도 모르다",
+  "meaning_en": "To know nothing about.",
+  "examples": [
+   {
+    "en": "I <b>don't know the first thing about</b> cars.",
+    "ko": "난 차에 대해 하나도 몰라."
+   }
+  ],
+  "note": "겸손하게 인정하는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not miss a beat",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "조금도 머뭇거리지 않다",
+  "meaning_en": "To continue without a pause.",
+  "examples": [
+   {
+    "en": "The light went out, but she <b>didn't miss a beat</b>.",
+    "ko": "불이 꺼졌는데 그녀는 끄떡없이 계속했어."
+   }
+  ],
+  "note": "음악 박자에서 왔어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not my first rodeo",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "한두 번 해 본 게 아니다",
+  "meaning_en": "I have experience with this.",
+  "examples": [
+   {
+    "en": "Relax. This is <b>not my first rodeo</b>.",
+    "ko": "걱정 마. 한두 번 해 본 거 아니야."
+   }
+  ],
+  "note": "로데오 경기에서 온 미국식 유머예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not on speaking terms",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "말도 안 섞는 사이인",
+  "meaning_en": "Not talking because of a fight.",
+  "examples": [
+   {
+    "en": "They're <b>not on speaking terms</b> right now.",
+    "ko": "걔네 지금 말도 안 섞어."
+   }
+  ],
+  "note": "on good terms는 사이좋은이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not out of the woods yet",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "아직 고비를 넘기지 못한",
+  "meaning_en": "Still in danger.",
+  "examples": [
+   {
+    "en": "He's better, but he's <b>not out of the woods yet</b>.",
+    "ko": "나아졌지만 아직 안심하긴 일러."
+   }
+  ],
+  "note": "병세나 위기에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Won't take no for an answer",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "거절은 안 받는다",
+  "meaning_en": "To insist strongly.",
+  "examples": [
+   {
+    "en": "Come to dinner. I <b>won't take no for an answer</b>!",
+    "ko": "저녁 먹으러 와. 거절은 안 받아!"
+   }
+  ],
+  "note": "친근한 강요에 좋아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not the brightest bulb",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "좀 둔한",
+  "meaning_en": "Not very smart.",
+  "examples": [
+   {
+    "en": "He's nice, but <b>not the brightest bulb</b>.",
+    "ko": "착한데 좀 둔해."
+   }
+  ],
+  "note": "뒤에 in the box를 붙이기도 해요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not the only fish in the sea",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "세상에 사람은 많다",
+  "meaning_en": "There are other people to date.",
+  "examples": [
+   {
+    "en": "Forget him. He's <b>not the only fish in the sea</b>.",
+    "ko": "걔 잊어. 세상에 남자는 많아."
+   }
+  ],
+  "note": "이별 위로의 단골이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Not worth a dime",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "한 푼 가치도 없는",
+  "meaning_en": "Having no value.",
+  "examples": [
+   {
+    "en": "This old coin is <b>not worth a dime</b>.",
+    "ko": "이 옛날 동전은 한 푼어치도 안 돼."
+   }
+  ],
+  "note": "dime은 10센트예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Nothing but skin and bones",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "뼈만 남은",
+  "meaning_en": "Extremely thin.",
+  "examples": [
+   {
+    "en": "The stray cat was <b>nothing but skin and bones</b>.",
+    "ko": "그 길고양이는 뼈만 남아 있었어."
+   }
+  ],
+  "note": "한국어 '피골이 상접한'이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Nothing to sneeze at",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "무시 못 할",
+  "meaning_en": "Good enough to respect.",
+  "examples": [
+   {
+    "en": "A 5% raise is <b>nothing to sneeze at</b>.",
+    "ko": "5% 인상이면 무시 못 하지."
+   }
+  ],
+  "note": "재채기로 날려 버릴 게 아니란 뜻이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Now and again",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "가끔",
+  "meaning_en": "Sometimes.",
+  "examples": [
+   {
+    "en": "I still see her <b>now and again</b>.",
+    "ko": "가끔 아직도 그녀를 봐."
+   }
+  ],
+  "note": "now and then과 같아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "The odd man out",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "혼자 겉도는 사람",
+  "meaning_en": "The one who is different from the group.",
+  "examples": [
+   {
+    "en": "Everyone golfs, so I'm <b>the odd man out</b>.",
+    "ko": "다들 골프를 쳐서 나만 겉돌아."
+   }
+  ],
+  "note": "성별 중립으로 the odd one out도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Of all things",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "하필이면",
+  "meaning_en": "Used to show surprise at a choice.",
+  "examples": [
+   {
+    "en": "He gave me a rock, <b>of all things</b>.",
+    "ko": "걔가 하필이면 돌멩이를 줬어."
+   }
+  ],
+  "note": "사람이면 of all people이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off color",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "살짝 야한, 부적절한",
+  "meaning_en": "Slightly rude or sexual.",
+  "examples": [
+   {
+    "en": "His jokes are a little <b>off color</b>.",
+    "ko": "걔 농담은 좀 야해."
+   }
+  ],
+  "note": "영국에선 '몸이 안 좋은'도 돼요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off limits",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "출입 금지인, 건드리면 안 되는",
+  "meaning_en": "Not allowed.",
+  "examples": [
+   {
+    "en": "My diary is <b>off limits</b>.",
+    "ko": "내 일기장은 절대 보면 안 돼."
+   }
+  ],
+  "note": "장소·주제·사람에 다 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the bat",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "곧바로",
+  "meaning_en": "Immediately.",
+  "examples": [
+   {
+    "en": "I liked him right <b>off the bat</b>.",
+    "ko": "난 처음 보자마자 걔가 좋았어."
+   }
+  ],
+  "note": "right와 붙여 쓰는 게 보통이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the books",
+  "type": "관용구",
+  "context": "돈",
+  "meaning_ko": "장부에 안 남기는",
+  "meaning_en": "Not officially recorded.",
+  "examples": [
+   {
+    "en": "He gets paid <b>off the books</b>.",
+    "ko": "걔는 몰래 현금으로 받아."
+   }
+  ],
+  "note": "세금을 피하는 느낌이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the clock",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "근무 외 시간인",
+  "meaning_en": "Not working now.",
+  "examples": [
+   {
+    "en": "Don't ask me. I'm <b>off the clock</b>.",
+    "ko": "나한테 묻지 마. 나 퇴근했어."
+   }
+  ],
+  "note": "반대는 on the clock이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the grid",
+  "type": "관용구",
+  "context": "SNS·인터넷",
+  "meaning_ko": "연락이 닿지 않는, 문명과 떨어진",
+  "meaning_en": "Not connected to phones or power.",
+  "examples": [
+   {
+    "en": "She went <b>off the grid</b> for a month.",
+    "ko": "그녀는 한 달 동안 잠적했어."
+   }
+  ],
+  "note": "grid는 전력망이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the mark",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "빗나간",
+  "meaning_en": "Not correct.",
+  "examples": [
+   {
+    "en": "Your guess was way <b>off the mark</b>.",
+    "ko": "네 추측은 완전 빗나갔어."
+   }
+  ],
+  "note": "way, not far와 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the shelf",
+  "type": "관용구",
+  "context": "쇼핑",
+  "meaning_ko": "기성품으로",
+  "meaning_en": "Ready-made, not custom.",
+  "examples": [
+   {
+    "en": "You can buy this part <b>off the shelf</b>.",
+    "ko": "이 부품은 그냥 매장에서 살 수 있어."
+   }
+  ],
+  "note": "명사 앞에선 off-the-shelf예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the table",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "논외인",
+  "meaning_en": "No longer possible.",
+  "examples": [
+   {
+    "en": "A raise is <b>off the table</b> this year.",
+    "ko": "올해 임금 인상은 물 건너갔어."
+   }
+  ],
+  "note": "반대는 on the table이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off the wall",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "엉뚱한",
+  "meaning_en": "Strange or unusual.",
+  "examples": [
+   {
+    "en": "She has some <b>off the wall</b> ideas.",
+    "ko": "걔는 엉뚱한 생각을 좀 해."
+   }
+  ],
+  "note": "칭찬일 때도 많아요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off to a flying start",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "출발이 순조로운",
+  "meaning_en": "Starting very well.",
+  "examples": [
+   {
+    "en": "Sales are <b>off to a flying start</b>.",
+    "ko": "판매가 순조롭게 시작됐어."
+   }
+  ],
+  "note": "get, be와 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off-putting",
+  "type": "관용구",
+  "context": "감정",
+  "meaning_ko": "거부감이 드는",
+  "meaning_en": "Unpleasant, making you not like it.",
+  "examples": [
+   {
+    "en": "His loud voice is <b>off-putting</b>.",
+    "ko": "걔 큰 목소리가 거부감 들어."
+   }
+  ],
+  "note": "사람·냄새·태도에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Off your game",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "평소 실력이 안 나오는",
+  "meaning_en": "Not performing as well as usual.",
+  "examples": [
+   {
+    "en": "I'm <b>off my game</b> today.",
+    "ko": "오늘은 영 실력이 안 나오네."
+   }
+  ],
+  "note": "반대는 on your game이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "An old hand",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "베테랑",
+  "meaning_en": "A person with a lot of experience.",
+  "examples": [
+   {
+    "en": "She's <b>an old hand</b> at this.",
+    "ko": "그녀는 이 일의 베테랑이야."
+   }
+  ],
+  "note": "at + 분야예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Old hat",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "진부한",
+  "meaning_en": "Not new or exciting anymore.",
+  "examples": [
+   {
+    "en": "Video calls are <b>old hat</b> now.",
+    "ko": "화상 통화는 이제 한물갔어."
+   }
+  ],
+  "note": "모자와는 상관없어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Old school",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "옛날 방식인",
+  "meaning_en": "Traditional in style.",
+  "examples": [
+   {
+    "en": "I still use paper. I'm <b>old school</b>.",
+    "ko": "난 아직 종이를 써. 옛날 사람이거든."
+   }
+  ],
+  "note": "멋있다는 뉘앙스도 있어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "An old wives' tale",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "근거 없는 속설",
+  "meaning_en": "A traditional belief that isn't true.",
+  "examples": [
+   {
+    "en": "Wet hair gives you a cold? That's <b>an old wives' tale</b>.",
+    "ko": "머리 젖으면 감기 걸려? 그건 속설이야."
+   }
+  ],
+  "note": "민간요법 얘기에 자주 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On a first-name basis",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "편하게 이름 부르는 사이인",
+  "meaning_en": "Friendly enough to use first names.",
+  "examples": [
+   {
+    "en": "I'm <b>on a first-name basis</b> with my boss.",
+    "ko": "난 상사와 이름 부르는 사이야."
+   }
+  ],
+  "note": "with + 사람이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On a hunch",
+  "type": "관용구",
+  "context": "영화·드라마",
+  "meaning_ko": "직감으로",
+  "meaning_en": "Because of a feeling.",
+  "examples": [
+   {
+    "en": "I checked his bag <b>on a hunch</b>.",
+    "ko": "감이 와서 걔 가방을 확인했어."
+   }
+  ],
+  "note": "hunch는 예감이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On a scale of one to ten",
+  "type": "관용구",
+  "context": "건강",
+  "meaning_ko": "1에서 10까지로 치면",
+  "meaning_en": "Used when rating something.",
+  "examples": [
+   {
+    "en": "<b>On a scale of one to ten</b>, how bad is the pain?",
+    "ko": "1에서 10까지로 치면 얼마나 아파요?"
+   }
+  ],
+  "note": "병원에서 꼭 들어요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On a tight leash",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "꽉 잡혀 사는",
+  "meaning_en": "Strictly controlled.",
+  "examples": [
+   {
+    "en": "She keeps him <b>on a tight leash</b>.",
+    "ko": "그녀가 걔를 꽉 잡고 살아."
+   }
+  ],
+  "note": "leash는 개 목줄이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On again, off again",
+  "type": "관용구",
+  "context": "관계",
+  "meaning_ko": "만났다 헤어졌다 하는",
+  "meaning_en": "Stopping and starting repeatedly.",
+  "examples": [
+   {
+    "en": "Their relationship is <b>on again, off again</b>.",
+    "ko": "걔네는 만났다 헤어졌다 해."
+   }
+  ],
+  "note": "명사 앞에도 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On all fours",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "네발로",
+  "meaning_en": "On hands and knees.",
+  "examples": [
+   {
+    "en": "I was <b>on all fours</b> looking for my earring.",
+    "ko": "귀걸이를 찾느라 바닥을 기었어."
+   }
+  ],
+  "note": "아기가 기는 자세예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On autopilot",
+  "type": "관용구",
+  "context": "일상",
+  "meaning_ko": "아무 생각 없이",
+  "meaning_en": "Without thinking.",
+  "examples": [
+   {
+    "en": "I drove home <b>on autopilot</b>.",
+    "ko": "아무 생각 없이 집까지 운전했어."
+   }
+  ],
+  "note": "자동 조종 장치예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "On call",
+  "type": "관용구",
+  "context": "직장",
+  "meaning_ko": "호출 대기 중인",
+  "meaning_en": "Ready to work if called.",
+  "examples": [
+   {
+    "en": "She's a doctor, so she's <b>on call</b> tonight.",
+    "ko": "그녀는 의사라 오늘 밤 대기 중이야."
+   }
+  ],
+  "note": "on a call은 통화 중이에요."
+ }
+]

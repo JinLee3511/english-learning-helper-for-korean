@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "at midnight",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "자정에",
+  "meaning_en": "At 12 at night.",
+  "examples": [
+   {
+    "en": "The store closes <b>at midnight</b>.",
+    "ko": "가게는 자정에 닫아."
+   }
+  ],
+  "note": "정오는 at noon이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "over the weekend",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "주말 동안",
+  "meaning_en": "During the weekend.",
+  "examples": [
+   {
+    "en": "What did you do <b>over the weekend</b>?",
+    "ko": "주말 동안 뭐 했어?"
+   }
+  ],
+  "note": "월요일 인사로 딱이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "on my birthday",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "내 생일에",
+  "meaning_en": "On the day I was born.",
+  "examples": [
+   {
+    "en": "He called me <b>on my birthday</b>.",
+    "ko": "걔가 내 생일에 전화했어."
+   }
+  ],
+  "note": "날짜·요일 앞은 on이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "by Friday",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "금요일까지(마감)",
+  "meaning_en": "Not later than Friday.",
+  "examples": [
+   {
+    "en": "Finish it <b>by Friday</b>.",
+    "ko": "금요일까지 끝내."
+   }
+  ],
+  "note": "마감은 by, 계속은 until이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "until Friday",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "금요일까지(계속)",
+  "meaning_en": "Up to Friday.",
+  "examples": [
+   {
+    "en": "I'm on vacation <b>until Friday</b>.",
+    "ko": "금요일까지 휴가야."
+   }
+  ],
+  "note": "계속되는 일에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "for ten years",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "10년 동안",
+  "meaning_en": "During ten years.",
+  "examples": [
+   {
+    "en": "I've lived here <b>for ten years</b>.",
+    "ko": "여기 10년 살았어."
+   }
+  ],
+  "note": "숫자 기간엔 during이 아니라 for예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "from nine to five",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "9시부터 5시까지",
+  "meaning_en": "Between 9 a.m. and 5 p.m.",
+  "examples": [
+   {
+    "en": "I work <b>from nine to five</b>.",
+    "ko": "난 9시부터 5시까지 일해."
+   }
+  ],
+  "note": "a nine-to-five는 일반 회사 일이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "in front of the store",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "가게 앞에",
+  "meaning_en": "Before the store's entrance.",
+  "examples": [
+   {
+    "en": "Wait for me <b>in front of the store</b>.",
+    "ko": "가게 앞에서 기다려."
+   }
+  ],
+  "note": "시간의 앞은 before예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "behind the couch",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "소파 뒤에",
+  "meaning_en": "At the back of the couch.",
+  "examples": [
+   {
+    "en": "The cat is <b>behind the couch</b>.",
+    "ko": "고양이는 소파 뒤에 있어."
+   }
+  ],
+  "note": "back of보다 behind예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "in a taxi",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "택시 안에서",
+  "meaning_en": "Inside a taxi.",
+  "examples": [
+   {
+    "en": "I left my phone <b>in a taxi</b>.",
+    "ko": "택시에 폰을 두고 내렸어."
+   }
+  ],
+  "note": "서서 못 타는 차는 in이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "on the plane",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "비행기 안에서",
+  "meaning_en": "While flying.",
+  "examples": [
+   {
+    "en": "I slept <b>on the plane</b>.",
+    "ko": "비행기에서 잤어."
+   }
+  ],
+  "note": "걸어 다닐 수 있으면 on이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "at the airport",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "공항에서",
+  "meaning_en": "In the airport.",
+  "examples": [
+   {
+    "en": "I'm already <b>at the airport</b>.",
+    "ko": "나 벌써 공항이야."
+   }
+  ],
+  "note": "지점이면 at이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "at the top of the page",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "페이지 맨 위에",
+  "meaning_en": "On the highest part of a page.",
+  "examples": [
+   {
+    "en": "Write your name <b>at the top of the page</b>.",
+    "ko": "페이지 맨 위에 이름을 써."
+   }
+  ],
+  "note": "아래는 at the bottom이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "on the ceiling",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "천장에",
+  "meaning_en": "On the top of a room, inside.",
+  "examples": [
+   {
+    "en": "There's a spider <b>on the ceiling</b>!",
+    "ko": "천장에 거미가 있어!"
+   }
+  ],
+  "note": "붙어 있으면 다 on이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "in the mirror",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "거울 속에",
+  "meaning_en": "In a mirror's image.",
+  "examples": [
+   {
+    "en": "Look at yourself <b>in the mirror</b>.",
+    "ko": "거울로 네 모습 좀 봐."
+   }
+  ],
+  "note": "on이 아니라 in이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "in the rain",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "비를 맞으며",
+  "meaning_en": "While it rains on you.",
+  "examples": [
+   {
+    "en": "We walked <b>in the rain</b>.",
+    "ko": "우린 비 맞으며 걸었어."
+   }
+  ],
+  "note": "under the rain은 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "in the shade",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "그늘에서",
+  "meaning_en": "Out of direct sun.",
+  "examples": [
+   {
+    "en": "Let's sit <b>in the shade</b>.",
+    "ko": "그늘에 앉자."
+   }
+  ],
+  "note": "그림자 하나는 shadow예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "weak coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "연한 커피",
+  "meaning_en": "Coffee with little flavor.",
+  "examples": [
+   {
+    "en": "I like <b>weak coffee</b>.",
+    "ko": "난 연한 커피가 좋아."
+   }
+  ],
+  "note": "진한 커피는 strong coffee예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a fast eater",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "빨리 먹는 사람",
+  "meaning_en": "Someone who eats quickly.",
+  "examples": [
+   {
+    "en": "My husband is <b>a fast eater</b>.",
+    "ko": "우리 남편은 밥을 빨리 먹어."
+   }
+  ],
+  "note": "eat fast를 사람으로 말한 거예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a bad driver",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "운전 못하는 사람",
+  "meaning_en": "Someone who drives badly.",
+  "examples": [
+   {
+    "en": "I'm <b>a bad driver</b>, so I take the bus.",
+    "ko": "난 운전을 못해서 버스 타."
+   }
+  ],
+  "note": "I drive badly보다 자연스러워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a big eater",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "대식가",
+  "meaning_en": "Someone who eats a lot.",
+  "examples": [
+   {
+    "en": "He's small, but he's <b>a big eater</b>.",
+    "ko": "걔는 작지만 대식가야."
+   }
+  ],
+  "note": "food fighter는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a tough question",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "어려운 질문",
+  "meaning_en": "A question that's hard to answer.",
+  "examples": [
+   {
+    "en": "Hmm, that's <b>a tough question</b>.",
+    "ko": "음, 어려운 질문이네."
+   }
+  ],
+  "note": "대답할 시간을 벌 때 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a high salary",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "높은 월급",
+  "meaning_en": "A lot of pay.",
+  "examples": [
+   {
+    "en": "The job has <b>a high salary</b>.",
+    "ko": "그 일은 월급이 높아."
+   }
+  ],
+  "note": "expensive salary는 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a sharp knife",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "잘 드는 칼",
+  "meaning_en": "A knife that cuts well.",
+  "examples": [
+   {
+    "en": "Be careful. That's <b>a sharp knife</b>.",
+    "ko": "조심해. 잘 드는 칼이야."
+   }
+  ],
+  "note": "knife의 k는 묵음이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a dull knife",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "무딘 칼",
+  "meaning_en": "A knife that doesn't cut well.",
+  "examples": [
+   {
+    "en": "I can't cut it with <b>a dull knife</b>.",
+    "ko": "무딘 칼로는 못 자르겠어."
+   }
+  ],
+  "note": "dull은 지루한이란 뜻도 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stale bread",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "딱딱해진 빵",
+  "meaning_en": "Old, dry bread.",
+  "examples": [
+   {
+    "en": "Use <b>stale bread</b> for French toast.",
+    "ko": "프렌치토스트엔 딱딱해진 빵을 써."
+   }
+  ],
+  "note": "과자가 눅눅해도 stale이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "moldy bread",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "곰팡이 핀 빵",
+  "meaning_en": "Bread with green spots.",
+  "examples": [
+   {
+    "en": "Don't eat <b>moldy bread</b>!",
+    "ko": "곰팡이 핀 빵 먹지 마!"
+   }
+  ],
+  "note": "곰팡이는 mold예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a rotten egg",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "썩은 달걀",
+  "meaning_en": "An egg that went bad.",
+  "examples": [
+   {
+    "en": "It smells like <b>a rotten egg</b>.",
+    "ko": "썩은 달걀 냄새가 나."
+   }
+  ],
+  "note": "rotten은 썩은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sour milk",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "상한 우유",
+  "meaning_en": "Milk that went bad.",
+  "examples": [
+   {
+    "en": "Yuck, this is <b>sour milk</b>.",
+    "ko": "윽, 이거 상한 우유야."
+   }
+  ],
+  "note": "The milk went bad도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a ripe banana",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "잘 익은 바나나",
+  "meaning_en": "A banana ready to eat.",
+  "examples": [
+   {
+    "en": "Pick <b>a ripe banana</b>.",
+    "ko": "잘 익은 바나나로 골라."
+   }
+  ],
+  "note": "안 익었으면 not ripe yet이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a runny egg",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "노른자가 흐르는 달걀",
+  "meaning_en": "An egg with a liquid yolk.",
+  "examples": [
+   {
+    "en": "I like <b>a runny egg</b> on rice.",
+    "ko": "밥에 노른자 흐르는 달걀 얹는 거 좋아해."
+   }
+  ],
+  "note": "콧물도 runny nose예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "burnt toast",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "탄 토스트",
+  "meaning_en": "Toast cooked too much.",
+  "examples": [
+   {
+    "en": "Sorry about the <b>burnt toast</b>.",
+    "ko": "토스트 태워서 미안."
+   }
+  ],
+  "note": "burned toast도 맞아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "soggy cereal",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "눅눅해진 시리얼",
+  "meaning_en": "Cereal that got too wet.",
+  "examples": [
+   {
+    "en": "I hate <b>soggy cereal</b>.",
+    "ko": "눅눅한 시리얼은 싫어."
+   }
+  ],
+  "note": "우유에 불은 상태예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crispy bacon",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "바삭한 베이컨",
+  "meaning_en": "Bacon that's hard and crunchy.",
+  "examples": [
+   {
+    "en": "I want <b>crispy bacon</b>, please.",
+    "ko": "베이컨은 바삭하게 해 주세요."
+   }
+  ],
+  "note": "바삭한 건 crispy예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tough meat",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "질긴 고기",
+  "meaning_en": "Meat that's hard to chew.",
+  "examples": [
+   {
+    "en": "Sorry, this is <b>tough meat</b>.",
+    "ko": "미안, 고기가 질기네."
+   }
+  ],
+  "note": "반대는 tender meat예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tender meat",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "연한 고기",
+  "meaning_en": "Soft meat that's easy to eat.",
+  "examples": [
+   {
+    "en": "Slow cooking makes <b>tender meat</b>.",
+    "ko": "천천히 익히면 고기가 연해져."
+   }
+  ],
+  "note": "soft meat보다 tender예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a rare steak",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "살짝 익힌 스테이크",
+  "meaning_en": "A steak that's red inside.",
+  "examples": [
+   {
+    "en": "He always orders <b>a rare steak</b>.",
+    "ko": "걔는 늘 레어로 시켜."
+   }
+  ],
+  "note": "순서는 rare, medium, well-done이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "flat soda",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "김빠진 탄산음료",
+  "meaning_en": "Soda with no bubbles.",
+  "examples": [
+   {
+    "en": "Who wants <b>flat soda</b>?",
+    "ko": "김빠진 탄산을 누가 마셔?"
+   }
+  ],
+  "note": "The Coke went flat으로도 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cold pizza",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "식은 피자",
+  "meaning_en": "Pizza that's no longer hot.",
+  "examples": [
+   {
+    "en": "I love <b>cold pizza</b> for breakfast.",
+    "ko": "난 아침에 식은 피자 먹는 게 좋아."
+   }
+  ],
+  "note": "미국인들이 은근히 좋아해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bland soup",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "싱거운 국",
+  "meaning_en": "Soup with little taste.",
+  "examples": [
+   {
+    "en": "Add salt. It's <b>bland soup</b>.",
+    "ko": "소금 좀 넣어. 국이 싱거워."
+   }
+  ],
+  "note": "싱거운은 bland예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bitter coffee",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "쓴 커피",
+  "meaning_en": "Coffee with a strong, sharp taste.",
+  "examples": [
+   {
+    "en": "This is really <b>bitter coffee</b>.",
+    "ko": "이 커피 진짜 쓰다."
+   }
+  ],
+  "note": "단맛 sweet, 신맛 sour예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "seedless grapes",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "씨 없는 포도",
+  "meaning_en": "Grapes with no seeds.",
+  "examples": [
+   {
+    "en": "Buy <b>seedless grapes</b>, please.",
+    "ko": "씨 없는 포도로 사 와."
+   }
+  ],
+  "note": "-less는 '없는'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "white rice",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "흰쌀밥",
+  "meaning_en": "Plain rice.",
+  "examples": [
+   {
+    "en": "Do you want <b>white rice</b> or brown rice?",
+    "ko": "흰쌀밥이요, 현미밥이요?"
+   }
+  ],
+  "note": "현미는 brown rice예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dirty dishes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "설거지거리",
+  "meaning_en": "Dishes that need washing.",
+  "examples": [
+   {
+    "en": "The sink is full of <b>dirty dishes</b>.",
+    "ko": "싱크대에 설거지거리가 가득해."
+   }
+  ],
+  "note": "dishes는 그릇 전체를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wet hair",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "젖은 머리",
+  "meaning_en": "Hair that isn't dry.",
+  "examples": [
+   {
+    "en": "Don't sleep with <b>wet hair</b>.",
+    "ko": "머리 젖은 채로 자지 마."
+   }
+  ],
+  "note": "with를 써서 상태를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a wet floor",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "젖은 바닥",
+  "meaning_en": "A floor with water on it.",
+  "examples": [
+   {
+    "en": "Be careful, there's <b>a wet floor</b>.",
+    "ko": "조심해, 바닥이 젖었어."
+   }
+  ],
+  "note": "안내판 문구는 Caution: Wet Floor예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sensitive skin",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "민감성 피부",
+  "meaning_en": "Skin that gets red easily.",
+  "examples": [
+   {
+    "en": "Is this OK for <b>sensitive skin</b>?",
+    "ko": "민감성 피부에 써도 돼요?"
+   }
+  ],
+  "note": "화장품 살 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a broken window",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깨진 창문",
+  "meaning_en": "A window with a crack or hole.",
+  "examples": [
+   {
+    "en": "Who paid for <b>a broken window</b>?",
+    "ko": "깨진 창문 값은 누가 냈어?"
+   }
+  ],
+  "note": "고장도 깨짐도 broken이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a squeaky door",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "끽끽대는 문",
+  "meaning_en": "A door that makes a high noise.",
+  "examples": [
+   {
+    "en": "Oil that <b>squeaky door</b>.",
+    "ko": "저 끽끽대는 문에 기름 좀 쳐."
+   }
+  ],
+  "note": "squeak은 끽 소리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a steep hill",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "가파른 언덕",
+  "meaning_en": "A hill that goes up sharply.",
+  "examples": [
+   {
+    "en": "My school is on <b>a steep hill</b>.",
+    "ko": "우리 학교는 가파른 언덕에 있어."
+   }
+  ],
+  "note": "hell과 발음을 구별하세요."
+ }
+]

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "go trick-or-treating",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "핼러윈에 사탕 얻으러 다니다",
+  "meaning_en": "To ask for candy on Halloween.",
+  "examples": [
+   {
+    "en": "We <b>go trick-or-treating</b> every year.",
+    "ko": "우린 매년 핼러윈 사탕을 얻으러 다녀."
+   }
+  ],
+  "note": "Trick or treat!은 그때 외치는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go barefoot",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "맨발로 다니다",
+  "meaning_en": "To walk with no shoes.",
+  "examples": [
+   {
+    "en": "I love to <b>go barefoot</b> on the beach.",
+    "ko": "해변을 맨발로 걷는 게 좋아."
+   }
+  ],
+  "note": "bare는 벌거벗은이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go clubbing",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "클럽에 가다",
+  "meaning_en": "To go to nightclubs.",
+  "examples": [
+   {
+    "en": "I'm too old to <b>go clubbing</b>.",
+    "ko": "클럽 가기엔 너무 늙었어."
+   }
+  ],
+  "note": "nightclub은 줄여서 club이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go apple picking",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "사과 따러 가다",
+  "meaning_en": "To pick apples at a farm.",
+  "examples": [
+   {
+    "en": "We <b>go apple picking</b> every fall.",
+    "ko": "우린 가을마다 사과 따러 가."
+   }
+  ],
+  "note": "미국의 인기 가을 나들이예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "go to the vet",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "동물 병원에 가다",
+  "meaning_en": "To see an animal doctor.",
+  "examples": [
+   {
+    "en": "My cat hates to <b>go to the vet</b>.",
+    "ko": "우리 고양이는 병원 가는 걸 싫어해."
+   }
+  ],
+  "note": "animal hospital보다 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "catch a cab",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "택시를 잡다",
+  "meaning_en": "To get a taxi.",
+  "examples": [
+   {
+    "en": "It's hard to <b>catch a cab</b> here.",
+    "ko": "여긴 택시 잡기 힘들어."
+   }
+  ],
+  "note": "cab은 taxi예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "break your arm",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "팔이 부러지다",
+  "meaning_en": "To crack a bone in your arm.",
+  "examples": [
+   {
+    "en": "I <b>broke my arm</b> at ten.",
+    "ko": "열 살 때 팔이 부러졌어."
+   }
+  ],
+  "note": "일부러가 아니어도 이렇게 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "keep score",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "점수를 기록하다",
+  "meaning_en": "To count points in a game.",
+  "examples": [
+   {
+    "en": "Who's <b>keeping score</b>?",
+    "ko": "누가 점수 세고 있어?"
+   }
+  ],
+  "note": "관계에서 '따지다'로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pay extra",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "추가로 내다",
+  "meaning_en": "To pay more money.",
+  "examples": [
+   {
+    "en": "Do I have to <b>pay extra</b> for bags?",
+    "ko": "짐은 돈을 더 내야 해요?"
+   }
+  ],
+  "note": "for + 이유예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "save electricity",
+  "type": "단어 · 연어",
+  "context": "돈",
+  "meaning_ko": "전기를 아끼다",
+  "meaning_en": "To use less power.",
+  "examples": [
+   {
+    "en": "Turn it off to <b>save electricity</b>.",
+    "ko": "전기 아끼게 꺼."
+   }
+  ],
+  "note": "save는 아끼다도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "save your place",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "자리를 맡아 주다",
+  "meaning_en": "To keep someone's spot in line.",
+  "examples": [
+   {
+    "en": "I'll <b>save your place</b>.",
+    "ko": "네 자리 맡아 둘게."
+   }
+  ],
+  "note": "save a seat도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose your hair",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "머리가 빠지다",
+  "meaning_en": "To become bald.",
+  "examples": [
+   {
+    "en": "I'm <b>losing my hair</b>!",
+    "ko": "나 머리 빠져!"
+   }
+  ],
+  "note": "탈모는 hair loss예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose a tooth",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "이가 빠지다",
+  "meaning_en": "To have a tooth fall out.",
+  "examples": [
+   {
+    "en": "My son <b>lost a tooth</b>.",
+    "ko": "아들 이가 빠졌어."
+   }
+  ],
+  "note": "미국에선 이빨 요정(tooth fairy)이 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lose your passport",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "여권을 잃어버리다",
+  "meaning_en": "To not be able to find your passport.",
+  "examples": [
+   {
+    "en": "I <b>lost my passport</b>!",
+    "ko": "여권을 잃어버렸어요!"
+   }
+  ],
+  "note": "lose는 '루즈'로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "spend the weekend",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "주말을 보내다",
+  "meaning_en": "To use your weekend somewhere.",
+  "examples": [
+   {
+    "en": "We <b>spent the weekend</b> at home.",
+    "ko": "주말을 집에서 보냈어."
+   }
+  ],
+  "note": "pass the weekend는 어색해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tell the difference",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "구별하다",
+  "meaning_en": "To see how two things differ.",
+  "examples": [
+   {
+    "en": "I can't <b>tell the difference</b>.",
+    "ko": "난 구별 못 하겠어."
+   }
+  ],
+  "note": "between A and B를 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tell a secret",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "비밀을 말하다",
+  "meaning_en": "To share something private.",
+  "examples": [
+   {
+    "en": "Can I <b>tell you a secret</b>?",
+    "ko": "비밀 하나 말해도 돼?"
+   }
+  ],
+  "note": "say a secret은 틀려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tell someone's fortune",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "점을 봐 주다",
+  "meaning_en": "To say what will happen to someone.",
+  "examples": [
+   {
+    "en": "She <b>told my fortune</b> with cards.",
+    "ko": "그녀가 카드로 점을 봐 줬어."
+   }
+  ],
+  "note": "점쟁이는 fortune-teller예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "say a prayer",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기도하다",
+  "meaning_en": "To talk to God.",
+  "examples": [
+   {
+    "en": "We <b>said a prayer</b> before dinner.",
+    "ko": "저녁 전에 기도했어."
+   }
+  ],
+  "note": "prayer는 '프레어'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "say something nice",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "좋은 말을 하다",
+  "meaning_en": "To give kind words.",
+  "examples": [
+   {
+    "en": "<b>Say something nice</b> for once!",
+    "ko": "한 번쯤은 좋은 말 좀 해!"
+   }
+  ],
+  "note": "형용사가 something 뒤에 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ask for permission",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "허락을 구하다",
+  "meaning_en": "To ask if you may do something.",
+  "examples": [
+   {
+    "en": "You didn't <b>ask for permission</b>!",
+    "ko": "너 허락 안 받았잖아!"
+   }
+  ],
+  "note": "받는 건 get permission이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "ask the way",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "길을 묻다",
+  "meaning_en": "To ask how to get somewhere.",
+  "examples": [
+   {
+    "en": "I stopped to <b>ask the way</b>.",
+    "ko": "길을 물으려고 멈췄어."
+   }
+  ],
+  "note": "미국은 ask for directions를 더 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "set a password",
+  "type": "단어 · 연어",
+  "context": "SNS·인터넷",
+  "meaning_ko": "비밀번호를 설정하다",
+  "meaning_en": "To choose a secret code.",
+  "examples": [
+   {
+    "en": "You need to <b>set a password</b> first.",
+    "ko": "먼저 비밀번호를 설정하세요."
+   }
+  ],
+  "note": "바꾸는 건 change예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "blow-dry your hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "드라이기로 머리를 말리다",
+  "meaning_en": "To dry hair with a hair dryer.",
+  "examples": [
+   {
+    "en": "I need ten minutes to <b>blow-dry my hair</b>.",
+    "ko": "머리 말리는 데 10분 필요해."
+   }
+  ],
+  "note": "do dry는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cut your nails",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "손톱을 깎다",
+  "meaning_en": "To make nails shorter.",
+  "examples": [
+   {
+    "en": "When did you last <b>cut your nails</b>?",
+    "ko": "마지막으로 손톱 깎은 게 언제야?"
+   }
+  ],
+  "note": "발톱은 toenails예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "paint your nails",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "매니큐어를 바르다",
+  "meaning_en": "To put color on your nails.",
+  "examples": [
+   {
+    "en": "She <b>painted my nails</b> red.",
+    "ko": "그녀가 내 손톱을 빨갛게 칠해 줬어."
+   }
+  ],
+  "note": "병에 든 건 nail polish예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shave your legs",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "다리 제모를 하다",
+  "meaning_en": "To cut leg hair with a razor.",
+  "examples": [
+   {
+    "en": "I forgot to <b>shave my legs</b>.",
+    "ko": "다리 제모를 깜빡했어."
+   }
+  ],
+  "note": "왁싱은 wax예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shave your head",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "삭발하다",
+  "meaning_en": "To cut off all your hair.",
+  "examples": [
+   {
+    "en": "He <b>shaved his head</b> before the army.",
+    "ko": "그는 입대 전에 머리를 밀었어."
+   }
+  ],
+  "note": "머리털이지만 head를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "trim your bangs",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "앞머리를 다듬다",
+  "meaning_en": "To cut your front hair a little.",
+  "examples": [
+   {
+    "en": "Can you <b>trim my bangs</b>?",
+    "ko": "앞머리 좀 다듬어 주세요."
+   }
+  ],
+  "note": "미용실에서 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "pluck your eyebrows",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "눈썹을 뽑아 다듬다",
+  "meaning_en": "To pull out eyebrow hairs.",
+  "examples": [
+   {
+    "en": "It hurts to <b>pluck your eyebrows</b>.",
+    "ko": "눈썹 뽑는 건 아파."
+   }
+  ],
+  "note": "족집게는 tweezers예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "put on lotion",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "로션을 바르다",
+  "meaning_en": "To rub lotion on your skin.",
+  "examples": [
+   {
+    "en": "<b>Put on lotion</b> after your shower.",
+    "ko": "샤워 후에 로션 발라."
+   }
+  ],
+  "note": "apply보다 편한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "put on deodorant",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "데오도란트를 바르다",
+  "meaning_en": "To use something against sweat smell.",
+  "examples": [
+   {
+    "en": "Did you <b>put on deodorant</b>?",
+    "ko": "데오도란트 발랐어?"
+   }
+  ],
+  "note": "'디오더런트'로 읽어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "put on a bandage",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "붕대를 감다, 밴드를 붙이다",
+  "meaning_en": "To cover a cut.",
+  "examples": [
+   {
+    "en": "Let me <b>put on a bandage</b>.",
+    "ko": "내가 밴드 붙여 줄게."
+   }
+  ],
+  "note": "작은 건 Band-Aid예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "put in contacts",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "렌즈를 끼다",
+  "meaning_en": "To place lenses in your eyes.",
+  "examples": [
+   {
+    "en": "I need a mirror to <b>put in my contacts</b>.",
+    "ko": "렌즈 끼려면 거울이 필요해."
+   }
+  ],
+  "note": "빼는 건 take out이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear a helmet",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "헬멧을 쓰다",
+  "meaning_en": "To have a helmet on.",
+  "examples": [
+   {
+    "en": "Always <b>wear a helmet</b> on a bike.",
+    "ko": "자전거 탈 땐 늘 헬멧을 써."
+   }
+  ],
+  "note": "쓰는 동작은 put on이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear a suit",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "정장을 입다",
+  "meaning_en": "To have formal clothes on.",
+  "examples": [
+   {
+    "en": "Do I have to <b>wear a suit</b>?",
+    "ko": "정장 입어야 해?"
+   }
+  ],
+  "note": "suit은 '수트'예요. suite과 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear contacts",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "렌즈를 끼고 다니다",
+  "meaning_en": "To use contact lenses.",
+  "examples": [
+   {
+    "en": "I didn't know you <b>wear contacts</b>.",
+    "ko": "너 렌즈 끼는 줄 몰랐어."
+   }
+  ],
+  "note": "lens만 말하면 카메라 렌즈 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear slippers",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "슬리퍼를 신다",
+  "meaning_en": "To have indoor shoes on.",
+  "examples": [
+   {
+    "en": "Please <b>wear slippers</b> inside.",
+    "ko": "안에서는 슬리퍼를 신으세요."
+   }
+  ],
+  "note": "삼선 슬리퍼는 slides예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear a ring",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "반지를 끼다",
+  "meaning_en": "To have a ring on.",
+  "examples": [
+   {
+    "en": "He doesn't <b>wear a ring</b>.",
+    "ko": "그는 반지를 안 껴."
+   }
+  ],
+  "note": "신발, 안경, 향수도 다 wear예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear earrings",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "귀걸이를 하다",
+  "meaning_en": "To have earrings on.",
+  "examples": [
+   {
+    "en": "She never <b>wears earrings</b>.",
+    "ko": "그녀는 귀걸이를 절대 안 해."
+   }
+  ],
+  "note": "한 짝은 an earring이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wear layers",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "옷을 여러 겹 껴입다",
+  "meaning_en": "To wear several thin clothes.",
+  "examples": [
+   {
+    "en": "It's cold, so <b>wear layers</b>.",
+    "ko": "추우니까 껴입어."
+   }
+  ],
+  "note": "dress in layers도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tie a tie",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "넥타이를 매다",
+  "meaning_en": "To put a knot in a necktie.",
+  "examples": [
+   {
+    "en": "I can't <b>tie a tie</b>.",
+    "ko": "나 넥타이 못 매."
+   }
+  ],
+  "note": "necktie보다 tie예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "untie your shoes",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "신발 끈을 풀다",
+  "meaning_en": "To open your shoelaces.",
+  "examples": [
+   {
+    "en": "He never <b>unties his shoes</b>.",
+    "ko": "걔는 신발 끈을 절대 안 풀어."
+   }
+  ],
+  "note": "풀렸다는 Your shoe is untied예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "button your shirt",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "셔츠 단추를 잠그다",
+  "meaning_en": "To close shirt buttons.",
+  "examples": [
+   {
+    "en": "You <b>buttoned your shirt</b> wrong.",
+    "ko": "너 단추 잘못 끼웠어."
+   }
+  ],
+  "note": "푸는 건 unbutton이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fix a flat",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "펑크를 때우다",
+  "meaning_en": "To repair a flat tire.",
+  "examples": [
+   {
+    "en": "Do you know how to <b>fix a flat</b>?",
+    "ko": "펑크 때울 줄 알아?"
+   }
+  ],
+  "note": "flat은 flat tire의 줄임말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fix the sink",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "싱크대를 고치다",
+  "meaning_en": "To repair the sink.",
+  "examples": [
+   {
+    "en": "Someone's coming to <b>fix the sink</b>.",
+    "ko": "싱크대 고치러 사람이 와."
+   }
+  ],
+  "note": "욕실 세면대도 sink예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fix your hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "머리를 매만지다",
+  "meaning_en": "To make your hair neat.",
+  "examples": [
+   {
+    "en": "Wait, let me <b>fix my hair</b>.",
+    "ko": "잠깐, 머리 좀 만질게."
+   }
+  ],
+  "note": "고치는 게 아니라 정돈하는 거예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "feed the ducks",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "오리에게 먹이를 주다",
+  "meaning_en": "To give ducks food.",
+  "examples": [
+   {
+    "en": "We <b>fed the ducks</b> at the park.",
+    "ko": "공원에서 오리에게 먹이를 줬어."
+   }
+  ],
+  "note": "feed의 과거는 fed예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hold the baby",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "아기를 안다",
+  "meaning_en": "To have a baby in your arms.",
+  "examples": [
+   {
+    "en": "Can I <b>hold the baby</b>?",
+    "ko": "아기 안아 봐도 돼요?"
+   }
+  ],
+  "note": "hug는 껴안는 거예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "push a stroller",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "유모차를 밀다",
+  "meaning_en": "To move a baby in a stroller.",
+  "examples": [
+   {
+    "en": "He was <b>pushing a stroller</b>.",
+    "ko": "그는 유모차를 밀고 있었어."
+   }
+  ],
+  "note": "영국은 pushchair예요."
+ }
+]

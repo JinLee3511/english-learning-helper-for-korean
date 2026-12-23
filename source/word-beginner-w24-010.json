@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "canned tuna",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "참치 캔",
+  "meaning_en": "Tuna in a can.",
+  "examples": [
+   {
+    "en": "Kimchi stew with <b>canned tuna</b> is great.",
+    "ko": "참치 김치찌개는 최고야."
+   }
+  ],
+  "note": "tuna can은 빈 깡통처럼 들려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "homemade cookies",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "직접 만든 쿠키",
+  "meaning_en": "Cookies made at home.",
+  "examples": [
+   {
+    "en": "She brought <b>homemade cookies</b>.",
+    "ko": "그녀가 직접 만든 쿠키를 가져왔어."
+   }
+  ],
+  "note": "handmade는 공예품에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "store-bought cake",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "가게에서 산 케이크",
+  "meaning_en": "Cake bought at a store.",
+  "examples": [
+   {
+    "en": "It's just <b>store-bought cake</b>.",
+    "ko": "그냥 가게에서 산 케이크야."
+   }
+  ],
+  "note": "반대는 homemade예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "plain yogurt",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "플레인 요구르트",
+  "meaning_en": "Yogurt with no flavor added.",
+  "examples": [
+   {
+    "en": "I eat <b>plain yogurt</b> with honey.",
+    "ko": "난 플레인 요구르트에 꿀 넣어 먹어."
+   }
+  ],
+  "note": "yogurt는 '요거트'에 가까워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a plain T-shirt",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "무지 티셔츠",
+  "meaning_en": "A T-shirt with no picture.",
+  "examples": [
+   {
+    "en": "I just want <b>a plain T-shirt</b>.",
+    "ko": "그냥 무지 티면 돼."
+   }
+  ],
+  "note": "무늬 없는은 plain이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a solid color",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "단색",
+  "meaning_en": "One color with no pattern.",
+  "examples": [
+   {
+    "en": "I'd like it in <b>a solid color</b>.",
+    "ko": "무늬 없는 단색으로 주세요."
+   }
+  ],
+  "note": "solid blue처럼도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bright colors",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "밝은 색",
+  "meaning_en": "Strong, light colors.",
+  "examples": [
+   {
+    "en": "You look good in <b>bright colors</b>.",
+    "ko": "넌 밝은 색이 잘 어울려."
+   }
+  ],
+  "note": "어울린다는 look good in이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "light blue",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "하늘색",
+  "meaning_en": "Pale blue.",
+  "examples": [
+   {
+    "en": "I painted my room <b>light blue</b>.",
+    "ko": "방을 하늘색으로 칠했어."
+   }
+  ],
+  "note": "연한은 light, 진한은 dark예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "loud snoring",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "시끄러운 코골이",
+  "meaning_en": "Noisy breathing while asleep.",
+  "examples": [
+   {
+    "en": "His <b>loud snoring</b> keeps me up.",
+    "ko": "걔 코골이 때문에 잠을 못 자."
+   }
+  ],
+  "note": "코를 골다는 snore예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "smelly feet",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "발 냄새",
+  "meaning_en": "Feet that smell bad.",
+  "examples": [
+   {
+    "en": "I have <b>smelly feet</b>. Sorry!",
+    "ko": "나 발 냄새 나. 미안!"
+   }
+  ],
+  "note": "'냄새나는 발'로 표현해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sweaty palms",
+  "type": "단어 · 연어",
+  "context": "감정",
+  "meaning_ko": "땀 난 손바닥",
+  "meaning_en": "Wet hands from nerves.",
+  "examples": [
+   {
+    "en": "I get <b>sweaty palms</b> on first dates.",
+    "ko": "첫 데이트 때 손에 땀이 나."
+   }
+  ],
+  "note": "palm은 손바닥이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crooked teeth",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "삐뚤빼뚤한 이",
+  "meaning_en": "Teeth that aren't straight.",
+  "examples": [
+   {
+    "en": "I had <b>crooked teeth</b> as a kid.",
+    "ko": "어릴 때 이가 삐뚤빼뚤했어."
+   }
+  ],
+  "note": "'크루키드'로 두 음절이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "straight hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "생머리",
+  "meaning_en": "Hair with no curls.",
+  "examples": [
+   {
+    "en": "I wish I had <b>straight hair</b>.",
+    "ko": "나도 생머리였으면."
+   }
+  ],
+  "note": "곱슬은 curly hair예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "wavy hair",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "웨이브 머리",
+  "meaning_en": "Hair with soft curves.",
+  "examples": [
+   {
+    "en": "Her <b>wavy hair</b> is natural.",
+    "ko": "그녀의 웨이브는 자연산이야."
+   }
+  ],
+  "note": "wave hair는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a fake ID",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "가짜 신분증",
+  "meaning_en": "An ID that isn't real.",
+  "examples": [
+   {
+    "en": "He bought beer with <b>a fake ID</b>.",
+    "ko": "걔는 가짜 신분증으로 맥주를 샀어."
+   }
+  ],
+  "note": "미국 청소년 영화에 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a photo ID",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "사진 있는 신분증",
+  "meaning_en": "An ID card with your picture.",
+  "examples": [
+   {
+    "en": "Do you have <b>a photo ID</b>?",
+    "ko": "사진 있는 신분증 있으세요?"
+   }
+  ],
+  "note": "여권도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "your car keys",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "차 키",
+  "meaning_en": "The keys for a car.",
+  "examples": [
+   {
+    "en": "Have you seen <b>my car keys</b>?",
+    "ko": "내 차 키 봤어?"
+   }
+  ],
+  "note": "하나라도 보통 복수로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a boat ride",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "배 타기",
+  "meaning_en": "A short trip on a boat.",
+  "examples": [
+   {
+    "en": "We took <b>a boat ride</b> on the river.",
+    "ko": "우린 강에서 배를 탔어."
+   }
+  ],
+  "note": "take와 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a delivery guy",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "배달원",
+  "meaning_en": "A man who brings orders.",
+  "examples": [
+   {
+    "en": "<b>A delivery guy</b> is here!",
+    "ko": "배달 왔다!"
+   }
+  ],
+  "note": "중립적으로는 delivery driver예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a security guard",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "경비원",
+  "meaning_en": "Someone who protects a building.",
+  "examples": [
+   {
+    "en": "<b>A security guard</b> stopped me.",
+    "ko": "경비원이 날 막았어."
+   }
+  ],
+  "note": "guard만 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "day care",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "어린이집",
+  "meaning_en": "A place that cares for kids by day.",
+  "examples": [
+   {
+    "en": "I pick her up from <b>day care</b> at five.",
+    "ko": "5시에 어린이집에서 애를 데려와."
+   }
+  ],
+  "note": "유치원은 kindergarten이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the doctor's office",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "병원, 의원",
+  "meaning_en": "The place where a doctor works.",
+  "examples": [
+   {
+    "en": "I'm at <b>the doctor's office</b>.",
+    "ko": "나 병원이야."
+   }
+  ],
+  "note": "동네 병원은 hospital이 아니에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an eye doctor",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "안과 의사",
+  "meaning_en": "A doctor for eyes.",
+  "examples": [
+   {
+    "en": "When did you last see <b>an eye doctor</b>?",
+    "ko": "마지막으로 안과 간 게 언제야?"
+   }
+  ],
+  "note": "안과에 가다는 see an eye doctor예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a broken leg",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "부러진 다리",
+  "meaning_en": "A leg with a cracked bone.",
+  "examples": [
+   {
+    "en": "He has <b>a broken leg</b>.",
+    "ko": "걔 다리 부러졌어."
+   }
+  ],
+  "note": "깁스는 cast예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "broken glass",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "깨진 유리",
+  "meaning_en": "Pieces of glass.",
+  "examples": [
+   {
+    "en": "Watch out for <b>broken glass</b>.",
+    "ko": "깨진 유리 조심해."
+   }
+  ],
+  "note": "셀 수 없어서 a가 없어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a coffee person",
+  "type": "단어 · 연어",
+  "context": "음식",
+  "meaning_ko": "커피파",
+  "meaning_en": "Someone who likes coffee.",
+  "examples": [
+   {
+    "en": "I'm more of <b>a coffee person</b>.",
+    "ko": "난 커피파에 가까워."
+   }
+  ],
+  "note": "person 앞에 취향을 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the morning shift",
+  "type": "단어 · 연어",
+  "context": "직장",
+  "meaning_ko": "오전 근무",
+  "meaning_en": "Work in the morning.",
+  "examples": [
+   {
+    "en": "I'm on <b>the morning shift</b> this week.",
+    "ko": "이번 주는 오전 근무야."
+   }
+  ],
+  "note": "교대 근무는 shift work예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an evening walk",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "저녁 산책",
+  "meaning_en": "A walk after dinner.",
+  "examples": [
+   {
+    "en": "Let's take <b>an evening walk</b>.",
+    "ko": "저녁 산책 가자."
+   }
+  ],
+  "note": "walk 앞에 때를 붙여요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an afternoon nap",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "낮잠",
+  "meaning_en": "A short sleep in the afternoon.",
+  "examples": [
+   {
+    "en": "Grandpa takes <b>an afternoon nap</b> every day.",
+    "ko": "할아버지는 매일 낮잠을 주무셔."
+   }
+  ],
+  "note": "take와 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dinner plans",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "저녁 약속",
+  "meaning_en": "A plan to have dinner with someone.",
+  "examples": [
+   {
+    "en": "Do you have <b>dinner plans</b>?",
+    "ko": "저녁 약속 있어?"
+   }
+  ],
+  "note": "promise가 아니라 plans예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a fridge magnet",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "냉장고 자석",
+  "meaning_en": "A small magnet for the fridge.",
+  "examples": [
+   {
+    "en": "I collect <b>fridge magnets</b>.",
+    "ko": "난 냉장고 자석을 모아."
+   }
+  ],
+  "note": "기념품으로 인기죠."
+ },
+ {
+  "level": "beginner",
+  "expression": "a tissue",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "휴지 한 장",
+  "meaning_en": "A soft paper for your nose.",
+  "examples": [
+   {
+    "en": "Can I have <b>a tissue</b>?",
+    "ko": "휴지 한 장 줄래?"
+   }
+  ],
+  "note": "두루마리는 toilet paper예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "workout clothes",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "운동복",
+  "meaning_en": "Clothes for exercise.",
+  "examples": [
+   {
+    "en": "I forgot my <b>workout clothes</b>.",
+    "ko": "운동복을 깜빡했어."
+   }
+  ],
+  "note": "health wear는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an undershirt",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "러닝셔츠",
+  "meaning_en": "A shirt worn under clothes.",
+  "examples": [
+   {
+    "en": "He sleeps in his <b>undershirt</b>.",
+    "ko": "걔는 러닝셔츠 입고 자."
+   }
+  ],
+  "note": "running shirt는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a padded jacket",
+  "type": "단어 · 연어",
+  "context": "쇼핑",
+  "meaning_ko": "패딩",
+  "meaning_en": "A thick, warm jacket.",
+  "examples": [
+   {
+    "en": "Everyone wears <b>a padded jacket</b> in winter.",
+    "ko": "겨울엔 다들 패딩을 입어."
+   }
+  ],
+  "note": "padding은 콩글리시, puffer jacket도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sunblock",
+  "type": "단어 · 연어",
+  "context": "여행",
+  "meaning_ko": "선크림",
+  "meaning_en": "Cream that stops sunburn.",
+  "examples": [
+   {
+    "en": "Did you put on <b>sunblock</b>?",
+    "ko": "선크림 발랐어?"
+   }
+  ],
+  "note": "sun cream은 영국, sunscreen도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stomach medicine",
+  "type": "단어 · 연어",
+  "context": "건강",
+  "meaning_ko": "소화제",
+  "meaning_en": "Medicine for stomach problems.",
+  "examples": [
+   {
+    "en": "Do you have any <b>stomach medicine</b>?",
+    "ko": "소화제 있어요?"
+   }
+  ],
+  "note": "digestive medicine보다 쉬워요."
+ },
+ {
+  "level": "beginner",
+  "expression": "the home team",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "홈팀",
+  "meaning_en": "The team playing at its own field.",
+  "examples": [
+   {
+    "en": "<b>The home team</b> won!",
+    "ko": "홈팀이 이겼어!"
+   }
+  ],
+  "note": "상대는 the away team이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an MC",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "진행자",
+  "meaning_en": "The person who leads a show.",
+  "examples": [
+   {
+    "en": "He was <b>an MC</b> at our wedding.",
+    "ko": "그가 우리 결혼식 사회를 봤어."
+   }
+  ],
+  "note": "TV 진행자는 host예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a commercial break",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "광고 시간",
+  "meaning_en": "Ads in the middle of a show.",
+  "examples": [
+   {
+    "en": "We'll be back after <b>a commercial break</b>.",
+    "ko": "광고 후에 돌아오겠습니다."
+   }
+  ],
+  "note": "TV 광고는 CF가 아니라 commercial이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a soap opera",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "막장 드라마, 연속극",
+  "meaning_en": "A long, dramatic TV show.",
+  "examples": [
+   {
+    "en": "Mom never misses her <b>soap opera</b>.",
+    "ko": "엄마는 연속극을 절대 안 놓쳐."
+   }
+  ],
+  "note": "비누 회사가 광고해서 붙은 이름이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a dubbed movie",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "더빙 영화",
+  "meaning_en": "A movie with voices changed.",
+  "examples": [
+   {
+    "en": "Kids prefer <b>dubbed movies</b>.",
+    "ko": "아이들은 더빙 영화를 더 좋아해."
+   }
+  ],
+  "note": "자막은 subtitles예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a cartoon character",
+  "type": "단어 · 연어",
+  "context": "영화·드라마",
+  "meaning_ko": "만화 캐릭터",
+  "meaning_en": "A person or animal in a cartoon.",
+  "examples": [
+   {
+    "en": "Who's your favorite <b>a cartoon character</b>?",
+    "ko": "제일 좋아하는 만화 캐릭터가 뭐야?"
+   }
+  ],
+  "note": "character는 등장인물이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a claw machine",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "인형 뽑기 기계",
+  "meaning_en": "A game machine that grabs toys.",
+  "examples": [
+   {
+    "en": "I spent ten dollars on <b>a claw machine</b>.",
+    "ko": "인형 뽑기에 10달러 썼어."
+   }
+  ],
+  "note": "claw는 갈고리 발톱이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "an arcade",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "오락실",
+  "meaning_en": "A place with game machines.",
+  "examples": [
+   {
+    "en": "Let's go to <b>an arcade</b>.",
+    "ko": "오락실 가자."
+   }
+  ],
+  "note": "game center는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "monkey bars",
+  "type": "단어 · 연어",
+  "context": "학교",
+  "meaning_ko": "구름사다리",
+  "meaning_en": "Bars kids swing on.",
+  "examples": [
+   {
+    "en": "He fell off the <b>monkey bars</b>.",
+    "ko": "걔는 구름사다리에서 떨어졌어."
+   }
+  ],
+  "note": "늘 복수예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a piggyback ride",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "업어 주기",
+  "meaning_en": "Carrying someone on your back.",
+  "examples": [
+   {
+    "en": "Give me <b>a piggyback ride</b>!",
+    "ko": "업어 줘!"
+   }
+  ],
+  "note": "give와 함께 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a time-out",
+  "type": "단어 · 연어",
+  "context": "관계",
+  "meaning_ko": "생각하는 의자 벌; 타임아웃",
+  "meaning_en": "A short punishment or pause.",
+  "examples": [
+   {
+    "en": "She's in <b>a time-out</b> for hitting.",
+    "ko": "걔는 때려서 벌 받는 중이야."
+   }
+  ],
+  "note": "미국식 훈육법이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a diaper bag",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "기저귀 가방",
+  "meaning_en": "A bag for baby things.",
+  "examples": [
+   {
+    "en": "I left <b>a diaper bag</b> in the car.",
+    "ko": "기저귀 가방을 차에 두고 왔어."
+   }
+  ],
+  "note": "diaper는 '다이퍼'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "a baby bottle",
+  "type": "단어 · 연어",
+  "context": "일상",
+  "meaning_ko": "젖병",
+  "meaning_en": "A bottle for a baby's milk.",
+  "examples": [
+   {
+    "en": "Can you warm up <b>a baby bottle</b>?",
+    "ko": "젖병 좀 데워 줄래?"
+   }
+  ],
+  "note": "bottle만 써도 통해요."
+ }
+]

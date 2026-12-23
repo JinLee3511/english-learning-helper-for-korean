@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "Can you zip me up?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "지퍼 좀 올려 줄래?",
+  "meaning_en": "Asking for help with a back zipper.",
+  "examples": [
+   {
+    "en": "I can't reach. <b>Can you zip me up?</b>",
+    "ko": "손이 안 닿아. 지퍼 좀 올려 줄래?"
+   }
+  ],
+  "note": "원피스 뒤 지퍼를 부탁할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I have a bite?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "한 입만 먹어도 돼?",
+  "meaning_en": "Asking to taste someone's food.",
+  "examples": [
+   {
+    "en": "That looks good. <b>Can I have a bite?</b>",
+    "ko": "맛있어 보인다. 한 입만 먹어도 돼?"
+   }
+  ],
+  "note": "마실 것은 a sip이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I have the last one?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "마지막 거 내가 먹어도 돼?",
+  "meaning_en": "Asking for the final piece.",
+  "examples": [
+   {
+    "en": "<b>Can I have the last one?</b> — Sure, I'm full.",
+    "ko": "마지막 거 내가 먹어도 돼? — 응, 난 배불러."
+   }
+  ],
+  "note": "the last one은 마지막 남은 것이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I bring my dog?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "개 데려가도 돼요?",
+  "meaning_en": "Asking if a dog is allowed.",
+  "examples": [
+   {
+    "en": "<b>Can I bring my dog?</b> — Yes, we love dogs!",
+    "ko": "개 데려가도 돼요? — 네, 저희 개 좋아해요!"
+   }
+  ],
+  "note": "상대에게 데려가는 건 bring이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I have your number?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "전화번호 좀 알려 줄래요?",
+  "meaning_en": "Asking for a phone number.",
+  "examples": [
+   {
+    "en": "I had fun tonight. <b>Can I have your number?</b>",
+    "ko": "오늘 즐거웠어요. 번호 좀 알려 줄래요?"
+   }
+  ],
+  "note": "관심 있는 사람에게 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I ask you something?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "뭐 좀 물어봐도 돼?",
+  "meaning_en": "Asking permission to ask a question.",
+  "examples": [
+   {
+    "en": "<b>Can I ask you something?</b> — Sure, what is it?",
+    "ko": "뭐 좀 물어봐도 돼? — 그럼, 뭔데?"
+   }
+  ],
+  "note": "개인적인 질문 전에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you cut it in half?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "반으로 잘라 줄래요?",
+  "meaning_en": "Asking for two equal parts.",
+  "examples": [
+   {
+    "en": "We're sharing. <b>Can you cut it in half?</b>",
+    "ko": "나눠 먹을 거예요. 반으로 잘라 줄래요?"
+   }
+  ],
+  "note": "in half는 반으로예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you stop here?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "여기 세워 주실래요?",
+  "meaning_en": "Asking a driver to stop.",
+  "examples": [
+   {
+    "en": "This is it. <b>Can you stop here?</b>",
+    "ko": "여기예요. 세워 주실래요?"
+   }
+  ],
+  "note": "택시에서 쓰기 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you show me how?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어떻게 하는지 보여 줄래?",
+  "meaning_en": "Asking for a demonstration.",
+  "examples": [
+   {
+    "en": "I've never done this. <b>Can you show me how?</b>",
+    "ko": "이거 처음이야. 어떻게 하는지 보여 줄래?"
+   }
+  ],
+  "note": "how to do it의 줄임이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you call me a taxi?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "택시 좀 불러 주실래요?",
+  "meaning_en": "Asking for a cab.",
+  "examples": [
+   {
+    "en": "It's late. <b>Can you call me a taxi?</b>",
+    "ko": "늦었네요. 택시 좀 불러 주실래요?"
+   }
+  ],
+  "note": "call A B는 A에게 B를 불러 주다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you babysit tonight?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "오늘 밤 애 좀 봐 줄래?",
+  "meaning_en": "Asking someone to watch a child.",
+  "examples": [
+   {
+    "en": "<b>Can you babysit tonight?</b> We have a wedding.",
+    "ko": "오늘 밤 애 좀 봐 줄래? 결혼식이 있어."
+   }
+  ],
+  "note": "아기 봐 주는 사람은 babysitter예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you turn on the AC?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "에어컨 좀 켜 줄래?",
+  "meaning_en": "Asking for air conditioning.",
+  "examples": [
+   {
+    "en": "It's so hot. <b>Can you turn on the AC?</b>",
+    "ko": "너무 덥다. 에어컨 좀 켜 줄래?"
+   }
+  ],
+  "note": "aircon은 미국에서 잘 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you smell that?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "저 냄새 나?",
+  "meaning_en": "Asking if someone notices a smell.",
+  "examples": [
+   {
+    "en": "<b>Can you smell that?</b> Is something burning?",
+    "ko": "저 냄새 나? 뭐 타는 거야?"
+   }
+  ],
+  "note": "감각 동사에는 can을 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you have fun?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "재미있었어?",
+  "meaning_en": "Asking if someone enjoyed it.",
+  "examples": [
+   {
+    "en": "You're back! <b>Did you have fun?</b>",
+    "ko": "왔구나! 재미있었어?"
+   }
+  ],
+  "note": "have fun의 과거 질문이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you hear me?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내 말 들었어?",
+  "meaning_en": "Checking if someone heard.",
+  "examples": [
+   {
+    "en": "<b>Did you hear me?</b> I said dinner's ready.",
+    "ko": "내 말 들었어? 저녁 다 됐다고."
+   }
+  ],
+  "note": "말투에 따라 화난 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you like the movie?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "영화 재미있었어?",
+  "meaning_en": "Asking for an opinion.",
+  "examples": [
+   {
+    "en": "<b>Did you like the movie?</b> — It was too long.",
+    "ko": "영화 재미있었어? — 너무 길었어."
+   }
+  ],
+  "note": "enjoy를 써도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you pay already?",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "벌써 계산했어?",
+  "meaning_en": "Asking if the bill is paid.",
+  "examples": [
+   {
+    "en": "<b>Did you pay already?</b> — Yes, let's go.",
+    "ko": "벌써 계산했어? — 응, 가자."
+   }
+  ],
+  "note": "already는 놀람을 담아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did you pack your bag?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "짐 쌌어?",
+  "meaning_en": "Asking if a bag is ready.",
+  "examples": [
+   {
+    "en": "We leave at six. <b>Did you pack your bag?</b>",
+    "ko": "6시에 출발이야. 짐 쌌어?"
+   }
+  ],
+  "note": "푸는 건 unpack이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do I look okay?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "나 괜찮아 보여?",
+  "meaning_en": "Asking about your appearance.",
+  "examples": [
+   {
+    "en": "<b>Do I look okay?</b> — You look great.",
+    "ko": "나 괜찮아 보여? — 멋져."
+   }
+  ],
+  "note": "나가기 전에 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you want a hug?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "안아 줄까?",
+  "meaning_en": "Offering comfort.",
+  "examples": [
+   {
+    "en": "Bad day? <b>Do you want a hug?</b>",
+    "ko": "힘든 하루였어? 안아 줄까?"
+   }
+  ],
+  "note": "hug는 포옹이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you want the last piece?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "마지막 조각 먹을래?",
+  "meaning_en": "Offering the final piece.",
+  "examples": [
+   {
+    "en": "I'm full. <b>Do you want the last piece?</b>",
+    "ko": "난 배불러. 마지막 조각 먹을래?"
+   }
+  ],
+  "note": "piece는 조각이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you have siblings?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "형제자매 있어요?",
+  "meaning_en": "Asking about brothers and sisters.",
+  "examples": [
+   {
+    "en": "<b>Do you have siblings?</b> — I have an older sister.",
+    "ko": "형제자매 있어요? — 누나가 하나 있어요."
+   }
+  ],
+  "note": "sibling은 형제자매를 함께 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you have room for dessert?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "디저트 드실 수 있겠어요?",
+  "meaning_en": "Asking if someone can eat more.",
+  "examples": [
+   {
+    "en": "<b>Do you have room for dessert?</b> — Always!",
+    "ko": "디저트 드실 수 있겠어요? — 언제나요!"
+   }
+  ],
+  "note": "room은 배 속의 공간이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you snore?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "코 골아?",
+  "meaning_en": "Asking about snoring.",
+  "examples": [
+   {
+    "en": "We're sharing a room. <b>Do you snore?</b>",
+    "ko": "우리 같은 방 쓰잖아. 너 코 골아?"
+   }
+  ],
+  "note": "snore는 코를 골다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you remember me?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "저 기억나세요?",
+  "meaning_en": "Asking if someone knows you.",
+  "examples": [
+   {
+    "en": "<b>Do you remember me?</b> We met at Tom's wedding.",
+    "ko": "저 기억나세요? 톰 결혼식에서 만났잖아요."
+   }
+  ],
+  "note": "오랜만에 만난 사람에게 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you want to share?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "나눠 먹을래?",
+  "meaning_en": "Suggesting eating the same food.",
+  "examples": [
+   {
+    "en": "This is huge. <b>Do you want to share?</b>",
+    "ko": "이거 엄청 크다. 나눠 먹을래?"
+   }
+  ],
+  "note": "share는 나누다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you work out?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "운동하세요?",
+  "meaning_en": "Asking about exercise habits.",
+  "examples": [
+   {
+    "en": "You look strong. <b>Do you work out?</b>",
+    "ko": "튼튼해 보여요. 운동하세요?"
+   }
+  ],
+  "note": "work out은 운동하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you feel better?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "좀 나아졌어?",
+  "meaning_en": "Asking about health or mood.",
+  "examples": [
+   {
+    "en": "<b>Do you feel better?</b> — A little, thanks.",
+    "ko": "좀 나아졌어? — 조금, 고마워."
+   }
+  ],
+  "note": "better는 good/well의 비교급이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do these match?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "이거 서로 어울려?",
+  "meaning_en": "Asking if clothes go together.",
+  "examples": [
+   {
+    "en": "Blue shirt, brown shoes. <b>Do these match?</b>",
+    "ko": "파란 셔츠에 갈색 신발. 어울려?"
+   }
+  ],
+  "note": "match는 어울리다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Does it come with fries?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "감자튀김도 같이 나와요?",
+  "meaning_en": "Asking what is included.",
+  "examples": [
+   {
+    "en": "The burger, please. <b>Does it come with fries?</b>",
+    "ko": "버거 주세요. 감자튀김도 같이 나와요?"
+   }
+  ],
+  "note": "come with는 딸려 나오다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Does this look good on me?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "이거 나한테 어울려?",
+  "meaning_en": "Asking about clothes.",
+  "examples": [
+   {
+    "en": "<b>Does this look good on me?</b> — Yes, buy it!",
+    "ko": "이거 나한테 어울려? — 응, 사!"
+   }
+  ],
+  "note": "옷이 주어, 입은 사람이 on 뒤예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Does this taste funny?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "이거 맛이 좀 이상하지 않아?",
+  "meaning_en": "Asking if food is bad.",
+  "examples": [
+   {
+    "en": "<b>Does this taste funny?</b> I think it's old.",
+    "ko": "이거 맛이 이상하지 않아? 오래된 것 같아."
+   }
+  ],
+  "note": "funny는 여기서 이상한이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Does he bite?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "얘 물어요?",
+  "meaning_en": "Asking if a dog is dangerous.",
+  "examples": [
+   {
+    "en": "Cute dog! <b>Does he bite?</b>",
+    "ko": "개 귀엽다! 물어요?"
+   }
+  ],
+  "note": "개는 he나 she로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't spill it",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "쏟지 마",
+  "meaning_en": "Telling someone to carry it carefully.",
+  "examples": [
+   {
+    "en": "It's full. <b>Don't spill it</b>!",
+    "ko": "가득 찼어. 쏟지 마!"
+   }
+  ],
+  "note": "spill은 쏟다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't wake the baby",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "아기 깨우지 마",
+  "meaning_en": "Asking for quiet.",
+  "examples": [
+   {
+    "en": "Shh! <b>Don't wake the baby</b>.",
+    "ko": "쉿! 아기 깨우지 마."
+   }
+  ],
+  "note": "wake는 깨우다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't forget your keys",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "열쇠 챙겨",
+  "meaning_en": "Reminding someone.",
+  "examples": [
+   {
+    "en": "<b>Don't forget your keys</b>! I'll be out tonight.",
+    "ko": "열쇠 챙겨! 나 오늘 밤 집에 없어."
+   }
+  ],
+  "note": "나가는 사람에게 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't eat too fast",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "너무 빨리 먹지 마",
+  "meaning_en": "Telling someone to slow down.",
+  "examples": [
+   {
+    "en": "<b>Don't eat too fast</b>. You'll get a stomachache.",
+    "ko": "너무 빨리 먹지 마. 배탈 나."
+   }
+  ],
+  "note": "fast는 부사로도 fast예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't talk with your mouth full",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "입에 음식 넣고 말하지 마",
+  "meaning_en": "A table manners rule.",
+  "examples": [
+   {
+    "en": "<b>Don't talk with your mouth full</b>. It's rude.",
+    "ko": "입에 음식 넣고 말하지 마. 예의 없어."
+   }
+  ],
+  "note": "부모가 자주 하는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't pick your nose",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "코 파지 마",
+  "meaning_en": "Telling a child to stop.",
+  "examples": [
+   {
+    "en": "<b>Don't pick your nose</b>! Use a tissue.",
+    "ko": "코 파지 마! 휴지 써."
+   }
+  ],
+  "note": "pick은 후비다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't laugh at me",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "나 비웃지 마",
+  "meaning_en": "You feel hurt by laughing.",
+  "examples": [
+   {
+    "en": "<b>Don't laugh at me</b>! I'm trying my best.",
+    "ko": "비웃지 마! 최선을 다하고 있단 말이야."
+   }
+  ],
+  "note": "laugh at은 비웃다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't hang up",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "전화 끊지 마",
+  "meaning_en": "Asking someone to stay on the phone.",
+  "examples": [
+   {
+    "en": "Wait, <b>don't hang up</b>! Mom wants to talk.",
+    "ko": "잠깐, 끊지 마! 엄마가 바꿔 달래."
+   }
+  ],
+  "note": "hang up은 전화를 끊다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Cover your mouth",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "입 가려",
+  "meaning_en": "Asking someone to cover a cough.",
+  "examples": [
+   {
+    "en": "<b>Cover your mouth</b> when you cough.",
+    "ko": "기침할 땐 입 가려."
+   }
+  ],
+  "note": "cover는 가리다, 덮다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Say hi to your mom",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "어머니께 안부 전해 줘",
+  "meaning_en": "Sending greetings.",
+  "examples": [
+   {
+    "en": "See you! <b>Say hi to your mom</b> for me.",
+    "ko": "잘 가! 어머니께 안부 전해 줘."
+   }
+  ],
+  "note": "for me를 붙이면 '내 대신'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Hold your breath",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "숨 참아",
+  "meaning_en": "Not breathing for a moment.",
+  "examples": [
+   {
+    "en": "<b>Hold your breath</b> and jump in!",
+    "ko": "숨 참고 뛰어들어!"
+   }
+  ],
+  "note": "breath는 명사, breathe는 동사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Hold on a second",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "잠깐만",
+  "meaning_en": "Asking someone to wait.",
+  "examples": [
+   {
+    "en": "<b>Hold on a second</b>. I need to find my card.",
+    "ko": "잠깐만. 카드 좀 찾고."
+   }
+  ],
+  "note": "전화에서도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How do I look?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "나 어때?",
+  "meaning_en": "Asking about your appearance.",
+  "examples": [
+   {
+    "en": "<b>How do I look?</b> — Wow, amazing!",
+    "ko": "나 어때? — 와, 멋지다!"
+   }
+  ],
+  "note": "옷을 차려입고 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How do I get there?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "거기 어떻게 가요?",
+  "meaning_en": "Asking for directions.",
+  "examples": [
+   {
+    "en": "It's my first time. <b>How do I get there?</b>",
+    "ko": "처음 가 봐요. 거기 어떻게 가요?"
+   }
+  ],
+  "note": "get there는 도착하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How late are you open?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "몇 시까지 하세요?",
+  "meaning_en": "Asking closing time.",
+  "examples": [
+   {
+    "en": "Hi, <b>how late are you open?</b> — Until ten.",
+    "ko": "안녕하세요, 몇 시까지 하세요? — 10시까지요."
+   }
+  ],
+  "note": "가게에 전화해서 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How many people?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "몇 분이세요?",
+  "meaning_en": "A restaurant asking group size.",
+  "examples": [
+   {
+    "en": "Welcome! <b>How many people?</b> — Three, please.",
+    "ko": "어서 오세요! 몇 분이세요? — 세 명이요."
+   }
+  ],
+  "note": "How many in your party?도 들려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How much do I owe you?",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "얼마 드리면 돼요?",
+  "meaning_en": "Asking what you must pay.",
+  "examples": [
+   {
+    "en": "Thanks for the ride. <b>How much do I owe you?</b>",
+    "ko": "태워 줘서 고마워요. 얼마 드리면 돼요?"
+   }
+  ],
+  "note": "owe는 빚지다예요."
+ }
+]

@@ -76,201 +76,6 @@
  },
  {
   "level": "beginner",
-  "expression": "father",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "아버지",
-  "meaning_en": "A male parent.",
-  "examples": [
-   {
-    "en": "My <b>father</b> is a teacher.",
-    "ko": "우리 아버지는 선생님이다."
-   }
-  ],
-  "note": "dad는 '아빠'처럼 편한 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "mom",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "엄마",
-  "meaning_en": "A friendly word for mother.",
-  "examples": [
-   {
-    "en": "<b>Mom</b>, I'm home!",
-    "ko": "엄마, 나 왔어!"
-   }
-  ],
-  "note": "영국은 mum이에요."
- },
- {
-  "level": "beginner",
-  "expression": "dad",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "아빠",
-  "meaning_en": "A friendly word for father.",
-  "examples": [
-   {
-    "en": "My <b>dad</b> makes the best pancakes.",
-    "ko": "우리 아빠가 팬케이크를 제일 잘 만든다."
-   }
-  ],
-  "note": "daddy는 어린아이 말투예요."
- },
- {
-  "level": "beginner",
-  "expression": "parents",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "부모님",
-  "meaning_en": "Your mother and father.",
-  "examples": [
-   {
-    "en": "My <b>parents</b> live in Busan.",
-    "ko": "부모님은 부산에 사신다."
-   }
-  ],
-  "note": "parent는 부모 중 한 명이에요."
- },
- {
-  "level": "beginner",
-  "expression": "brother",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "형, 오빠, 남동생",
-  "meaning_en": "A boy or man with the same parents as you.",
-  "examples": [
-   {
-    "en": "I have one older <b>brother</b>.",
-    "ko": "나는 형이 한 명 있다."
-   }
-  ],
-  "note": "older/younger로 위아래를 구분해요."
- },
- {
-  "level": "beginner",
-  "expression": "sister",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "누나, 언니, 여동생",
-  "meaning_en": "A girl or woman with the same parents as you.",
-  "examples": [
-   {
-    "en": "My little <b>sister</b> is ten.",
-    "ko": "내 여동생은 열 살이다."
-   }
-  ],
-  "note": "little sister는 여동생이에요."
- },
- {
-  "level": "beginner",
-  "expression": "son",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "아들",
-  "meaning_en": "A male child.",
-  "examples": [
-   {
-    "en": "Their <b>son</b> just started school.",
-    "ko": "그들의 아들이 막 학교에 들어갔다."
-   }
-  ],
-  "note": "sun(해)과 발음이 같아요."
- },
- {
-  "level": "beginner",
-  "expression": "daughter",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "딸",
-  "meaning_en": "A female child.",
-  "examples": [
-   {
-    "en": "She has two <b>daughters</b>.",
-    "ko": "그녀는 딸이 둘이다."
-   }
-  ],
-  "note": "gh는 소리 나지 않아요."
- },
- {
-  "level": "beginner",
-  "expression": "baby",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "아기",
-  "meaning_en": "A very young child.",
-  "examples": [
-   {
-    "en": "The <b>baby</b> is sleeping.",
-    "ko": "아기가 자고 있어."
-   }
-  ],
-  "note": "연인을 부르는 말로도 써요."
- },
- {
-  "level": "beginner",
-  "expression": "grandmother",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "할머니",
-  "meaning_en": "The mother of your parent.",
-  "examples": [
-   {
-    "en": "My <b>grandmother</b> is ninety.",
-    "ko": "우리 할머니는 아흔이시다."
-   }
-  ],
-  "note": "grandma라고 편하게 불러요."
- },
- {
-  "level": "beginner",
-  "expression": "grandfather",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "할아버지",
-  "meaning_en": "The father of your parent.",
-  "examples": [
-   {
-    "en": "My <b>grandfather</b> was a fisherman.",
-    "ko": "우리 할아버지는 어부셨다."
-   }
-  ],
-  "note": "grandpa라고 편하게 불러요."
- },
- {
-  "level": "beginner",
-  "expression": "uncle",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "삼촌, 외삼촌, 이모부, 고모부",
-  "meaning_en": "The brother of your parent, or your aunt's husband.",
-  "examples": [
-   {
-    "en": "My <b>uncle</b> lives in Canada.",
-    "ko": "삼촌은 캐나다에 사신다."
-   }
-  ],
-  "note": "한국어보다 범위가 넓어요."
- },
- {
-  "level": "beginner",
-  "expression": "aunt",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "이모, 고모, 숙모",
-  "meaning_en": "The sister of your parent, or your uncle's wife.",
-  "examples": [
-   {
-    "en": "My <b>aunt</b> sent me a gift.",
-    "ko": "이모가 선물을 보내 주셨다."
-   }
-  ],
-  "note": "미국에선 '앤트', 일부는 '안트'로 읽어요."
- },
- {
-  "level": "beginner",
   "expression": "cousin",
   "type": "단어 · 명사",
   "context": "관계",
@@ -316,36 +121,6 @@
  },
  {
   "level": "beginner",
-  "expression": "family",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "가족",
-  "meaning_en": "Parents, children and relatives.",
-  "examples": [
-   {
-    "en": "I spend weekends with my <b>family</b>.",
-    "ko": "주말엔 가족과 보낸다."
-   }
-  ],
-  "note": "family는 단체로 단수 취급이 기본이에요."
- },
- {
-  "level": "beginner",
-  "expression": "friend",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "친구",
-  "meaning_en": "A person you like and trust.",
-  "examples": [
-   {
-    "en": "She's my best <b>friend</b>.",
-    "ko": "그녀는 내 가장 친한 친구다."
-   }
-  ],
-  "note": "make friends는 친구를 사귀다예요."
- },
- {
-  "level": "beginner",
   "expression": "neighbor",
   "type": "단어 · 명사",
   "context": "관계",
@@ -358,51 +133,6 @@
    }
   ],
   "note": "영국은 neighbour예요."
- },
- {
-  "level": "beginner",
-  "expression": "teacher",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "선생님",
-  "meaning_en": "A person who teaches.",
-  "examples": [
-   {
-    "en": "Our English <b>teacher</b> is very kind.",
-    "ko": "우리 영어 선생님은 정말 친절하시다."
-   }
-  ],
-  "note": "선생님을 부를 땐 Mr./Ms. + 성을 써요."
- },
- {
-  "level": "beginner",
-  "expression": "student",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "학생",
-  "meaning_en": "A person who studies at a school.",
-  "examples": [
-   {
-    "en": "She's a college <b>student</b>.",
-    "ko": "그녀는 대학생이다."
-   }
-  ],
-  "note": "pupil은 영국식 초등학생이에요."
- },
- {
-  "level": "beginner",
-  "expression": "doctor",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "의사",
-  "meaning_en": "A person who treats sick people.",
-  "examples": [
-   {
-    "en": "You should see a <b>doctor</b>.",
-    "ko": "병원에 가 봐."
-   }
-  ],
-  "note": "see a doctor가 '진료받다'예요."
  },
  {
   "level": "beginner",
@@ -466,21 +196,6 @@
  },
  {
   "level": "beginner",
-  "expression": "singer",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "가수",
-  "meaning_en": "A person who sings.",
-  "examples": [
-   {
-    "en": "She wants to be a <b>singer</b>.",
-    "ko": "그녀는 가수가 되고 싶어 한다."
-   }
-  ],
-  "note": "sing은 노래하다예요."
- },
- {
-  "level": "beginner",
   "expression": "artist",
   "type": "단어 · 명사",
   "context": "일상",
@@ -511,21 +226,6 @@
  },
  {
   "level": "beginner",
-  "expression": "house",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "집",
-  "meaning_en": "A building where people live.",
-  "examples": [
-   {
-    "en": "They bought a <b>house</b> in the country.",
-    "ko": "그들은 시골에 집을 샀다."
-   }
-  ],
-  "note": "home은 '내 집, 가정'의 느낌이에요."
- },
- {
-  "level": "beginner",
   "expression": "apartment",
   "type": "단어 · 명사",
   "context": "일상",
@@ -538,51 +238,6 @@
    }
   ],
   "note": "영국은 flat이에요."
- },
- {
-  "level": "beginner",
-  "expression": "school",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "학교",
-  "meaning_en": "A place where children learn.",
-  "examples": [
-   {
-    "en": "What time does <b>school</b> start?",
-    "ko": "학교는 몇 시에 시작해?"
-   }
-  ],
-  "note": "go to school엔 the를 안 붙여요."
- },
- {
-  "level": "beginner",
-  "expression": "hospital",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "병원",
-  "meaning_en": "A place where sick people are treated.",
-  "examples": [
-   {
-    "en": "He's in the <b>hospital</b>.",
-    "ko": "그는 입원 중이다."
-   }
-  ],
-  "note": "동네 병원은 clinic이 자연스러워요."
- },
- {
-  "level": "beginner",
-  "expression": "bank",
-  "type": "단어 · 명사",
-  "context": "돈",
-  "meaning_ko": "은행",
-  "meaning_en": "A place that keeps and lends money.",
-  "examples": [
-   {
-    "en": "I need to go to the <b>bank</b>.",
-    "ko": "은행에 가야 해."
-   }
-  ],
-  "note": "river bank는 강둑이에요."
  },
  {
   "level": "beginner",
@@ -628,51 +283,6 @@
    }
   ],
   "note": "강세는 '지'에 있어요."
- },
- {
-  "level": "beginner",
-  "expression": "park",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "공원",
-  "meaning_en": "A public green area for relaxing.",
-  "examples": [
-   {
-    "en": "Let's take a walk in the <b>park</b>.",
-    "ko": "공원에서 산책하자."
-   }
-  ],
-  "note": "동사 park은 주차하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "zoo",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "동물원",
-  "meaning_en": "A place where wild animals are kept for people to see.",
-  "examples": [
-   {
-    "en": "We saw pandas at the <b>zoo</b>.",
-    "ko": "동물원에서 판다를 봤다."
-   }
-  ],
-  "note": "비유로 난장판을 뜻하기도 해요."
- },
- {
-  "level": "beginner",
-  "expression": "airport",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "공항",
-  "meaning_en": "A place where planes land and take off.",
-  "examples": [
-   {
-    "en": "I'll pick you up at the <b>airport</b>.",
-    "ko": "공항으로 데리러 갈게."
-   }
-  ],
-  "note": "pick up은 데리러 가다예요."
  },
  {
   "level": "beginner",

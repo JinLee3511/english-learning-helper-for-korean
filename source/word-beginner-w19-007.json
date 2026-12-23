@@ -151,66 +151,6 @@
  },
  {
   "level": "beginner",
-  "expression": "thing",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "것, 물건",
-  "meaning_en": "An object or idea.",
-  "examples": [
-   {
-    "en": "What's that <b>thing</b>?",
-    "ko": "저거 뭐야?"
-   }
-  ],
-  "note": "things는 상황, 물건들이에요."
- },
- {
-  "level": "beginner",
-  "expression": "way",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "길, 방법",
-  "meaning_en": "A road; how to do something.",
-  "examples": [
-   {
-    "en": "This is the best <b>way</b>.",
-    "ko": "이게 제일 좋은 방법이야."
-   }
-  ],
-  "note": "by the way는 그런데예요."
- },
- {
-  "level": "beginner",
-  "expression": "time",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "시간, 번",
-  "meaning_en": "Minutes, hours, days; an occasion.",
-  "examples": [
-   {
-    "en": "What <b>time</b> is it?",
-    "ko": "몇 시야?"
-   }
-  ],
-  "note": "three times는 세 번이에요."
- },
- {
-  "level": "beginner",
-  "expression": "day",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "날, 하루",
-  "meaning_en": "A period of 24 hours.",
-  "examples": [
-   {
-    "en": "Have a good <b>day</b>!",
-    "ko": "좋은 하루 보내!"
-   }
-  ],
-  "note": "day off는 쉬는 날이에요."
- },
- {
-  "level": "beginner",
   "expression": "lot",
   "type": "단어 · 명사",
   "context": "일상",
@@ -271,36 +211,6 @@
  },
  {
   "level": "beginner",
-  "expression": "hour",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "시간",
-  "meaning_en": "60 minutes.",
-  "examples": [
-   {
-    "en": "The movie is two <b>hours</b> long.",
-    "ko": "영화는 두 시간짜리야."
-   }
-  ],
-  "note": "h는 묵음이라 an hour예요."
- },
- {
-  "level": "beginner",
-  "expression": "second",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "초, 잠깐",
-  "meaning_en": "One sixtieth of a minute.",
-  "examples": [
-   {
-    "en": "Wait a <b>second</b>.",
-    "ko": "잠깐만."
-   }
-  ],
-  "note": "형용사로 두 번째예요."
- },
- {
-  "level": "beginner",
   "expression": "moment",
   "type": "단어 · 명사",
   "context": "일상",
@@ -331,66 +241,6 @@
  },
  {
   "level": "beginner",
-  "expression": "art",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "미술, 예술",
-  "meaning_en": "Painting, drawing and other creative work.",
-  "examples": [
-   {
-    "en": "I love modern <b>art</b>.",
-    "ko": "나는 현대 미술을 좋아해."
-   }
-  ],
-  "note": "art class는 미술 수업이에요."
- },
- {
-  "level": "beginner",
-  "expression": "math",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "수학",
-  "meaning_en": "The study of numbers.",
-  "examples": [
-   {
-    "en": "I'm bad at <b>math</b>.",
-    "ko": "나는 수학을 못해."
-   }
-  ],
-  "note": "영국은 maths라고 해요."
- },
- {
-  "level": "beginner",
-  "expression": "English",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "영어",
-  "meaning_en": "The English language.",
-  "examples": [
-   {
-    "en": "I'm studying <b>English</b>.",
-    "ko": "영어 공부하는 중이야."
-   }
-  ],
-  "note": "항상 대문자로 시작해요."
- },
- {
-  "level": "beginner",
-  "expression": "body",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "몸",
-  "meaning_en": "The whole physical form of a person.",
-  "examples": [
-   {
-    "en": "Listen to your <b>body</b>.",
-    "ko": "네 몸의 소리를 들어."
-   }
-  ],
-  "note": "body language는 몸짓 언어예요."
- },
- {
-  "level": "beginner",
   "expression": "item",
   "type": "단어 · 명사",
   "context": "쇼핑",
@@ -403,21 +253,6 @@
    }
   ],
   "note": "목록의 한 항목이에요."
- },
- {
-  "level": "beginner",
-  "expression": "list",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "목록",
-  "meaning_en": "A series of things written one below another.",
-  "examples": [
-   {
-    "en": "I made a shopping <b>list</b>.",
-    "ko": "장보기 목록을 만들었어."
-   }
-  ],
-  "note": "to-do list는 할 일 목록이에요."
  },
  {
   "level": "beginner",
@@ -478,21 +313,6 @@
    }
   ],
   "note": "동사로 득점하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "player",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "선수, 플레이어",
-  "meaning_en": "Someone who plays a game or sport.",
-  "examples": [
-   {
-    "en": "He's a soccer <b>player</b>.",
-    "ko": "그는 축구 선수야."
-   }
-  ],
-  "note": "music player는 음악 재생기예요."
  },
  {
   "level": "beginner",
@@ -586,36 +406,6 @@
  },
  {
   "level": "beginner",
-  "expression": "wedding",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "결혼식",
-  "meaning_en": "A ceremony where two people marry.",
-  "examples": [
-   {
-    "en": "I'm going to a <b>wedding</b> this weekend.",
-    "ko": "이번 주말에 결혼식 가."
-   }
-  ],
-  "note": "wedding ring은 결혼반지예요."
- },
- {
-  "level": "beginner",
-  "expression": "meeting",
-  "type": "단어 · 명사",
-  "context": "직장",
-  "meaning_ko": "회의, 만남",
-  "meaning_en": "A time when people come together to talk.",
-  "examples": [
-   {
-    "en": "I have a <b>meeting</b> at three.",
-    "ko": "3시에 회의가 있어."
-   }
-  ],
-  "note": "직장에서 자주 써요."
- },
- {
-  "level": "beginner",
   "expression": "calendar",
   "type": "단어 · 명사",
   "context": "일상",
@@ -646,21 +436,6 @@
  },
  {
   "level": "beginner",
-  "expression": "meter",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "미터",
-  "meaning_en": "A unit of length, 100 cm.",
-  "examples": [
-   {
-    "en": "The pool is 25 <b>meters</b> long.",
-    "ko": "수영장은 길이가 25미터야."
-   }
-  ],
-  "note": "영국 철자는 metre예요."
- },
- {
-  "level": "beginner",
   "expression": "kilogram",
   "type": "단어 · 명사",
   "context": "일상",
@@ -676,21 +451,6 @@
  },
  {
   "level": "beginner",
-  "expression": "dollar",
-  "type": "단어 · 명사",
-  "context": "돈",
-  "meaning_ko": "달러",
-  "meaning_en": "Money used in the US and other countries.",
-  "examples": [
-   {
-    "en": "It costs ten <b>dollars</b>.",
-    "ko": "10달러예요."
-   }
-  ],
-  "note": "기호는 $예요."
- },
- {
-  "level": "beginner",
   "expression": "cent",
   "type": "단어 · 명사",
   "context": "돈",
@@ -703,50 +463,5 @@
    }
   ],
   "note": "percent의 cent도 100이에요."
- },
- {
-  "level": "beginner",
-  "expression": "half",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "반, 절반",
-  "meaning_en": "One of two equal parts.",
-  "examples": [
-   {
-    "en": "Cut it in <b>half</b>.",
-    "ko": "반으로 잘라."
-   }
-  ],
-  "note": "half an hour는 30분이에요."
- },
- {
-  "level": "beginner",
-  "expression": "hundred",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "백",
-  "meaning_en": "The number 100.",
-  "examples": [
-   {
-    "en": "There were a <b>hundred</b> people.",
-    "ko": "백 명이 있었어."
-   }
-  ],
-  "note": "hundreds of는 수백의예요."
- },
- {
-  "level": "beginner",
-  "expression": "thousand",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "천",
-  "meaning_en": "The number 1,000.",
-  "examples": [
-   {
-    "en": "It costs ten <b>thousand</b> won.",
-    "ko": "만 원이에요."
-   }
-  ],
-  "note": "만은 ten thousand예요."
  }
 ]

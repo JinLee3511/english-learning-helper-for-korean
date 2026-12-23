@@ -1,0 +1,407 @@
+[
+ {
+  "level": "beginner",
+  "expression": "There's a hair in my food",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "음식에서 머리카락이 나왔어요",
+  "meaning_en": "Complaining at a restaurant.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>there's a hair in my food</b>.",
+    "ko": "저기요, 음식에서 머리카락이 나왔어요."
+   }
+  ],
+  "note": "한 올이라 a hair라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "There's no room",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "자리가 없어",
+  "meaning_en": "There isn't enough space.",
+  "examples": [
+   {
+    "en": "One more bag? <b>There's no room</b>.",
+    "ko": "가방 하나 더? 자리가 없어."
+   }
+  ],
+  "note": "이때 room은 '공간'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "There's one left",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "하나 남았어",
+  "meaning_en": "Only one remains.",
+  "examples": [
+   {
+    "en": "Cookie? <b>There's one left</b>.",
+    "ko": "쿠키 먹을래? 하나 남았어."
+   }
+  ],
+  "note": "물건이 주어고 left가 뒤에 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "There's something in my shoe",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "신발에 뭐가 들어갔어",
+  "meaning_en": "You feel a small thing in your shoe.",
+  "examples": [
+   {
+    "en": "Wait, <b>there's something in my shoe</b>.",
+    "ko": "잠깐, 신발에 뭐가 들어갔어."
+   }
+  ],
+  "note": "작은 돌은 pebble이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "These are too tight",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "이거 너무 꽉 껴",
+  "meaning_en": "Clothes or shoes are too small.",
+  "examples": [
+   {
+    "en": "My feet hurt. <b>These are too tight</b>.",
+    "ko": "발이 아파. 이거 너무 꽉 껴."
+   }
+  ],
+  "note": "헐렁한은 loose예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "This is my floor",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "저 여기서 내려요",
+  "meaning_en": "Leaving an elevator.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>this is my floor</b>.",
+    "ko": "실례합니다, 저 여기서 내려요."
+   }
+  ],
+  "note": "엘리베이터 안에서 비켜 달라는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Today is trash day",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "오늘 쓰레기 버리는 날이야",
+  "meaning_en": "Trash is collected today.",
+  "examples": [
+   {
+    "en": "<b>Today is trash day</b>. Take the bags out.",
+    "ko": "오늘 쓰레기 버리는 날이야. 봉투 내놔."
+   }
+  ],
+  "note": "재활용 날은 recycling day예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Try not to laugh",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "웃지 말고 들어 봐",
+  "meaning_en": "Asking someone to stay serious.",
+  "examples": [
+   {
+    "en": "<b>Try not to laugh</b>, but I fell in the lake.",
+    "ko": "웃지 말고 들어 봐, 나 호수에 빠졌어."
+   }
+  ],
+  "note": "not to의 순서에 주의하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Watch this",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 봐",
+  "meaning_en": "Asking someone to watch you do something.",
+  "examples": [
+   {
+    "en": "<b>Watch this</b>! I can stand on my hands.",
+    "ko": "이거 봐! 나 물구나무설 수 있어."
+   }
+  ],
+  "note": "재주를 보여 주기 직전에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "We made up",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "우리 화해했어",
+  "meaning_en": "You're friends again.",
+  "examples": [
+   {
+    "en": "Are you still fighting? — No, <b>we made up</b>.",
+    "ko": "아직도 싸워? — 아니, 화해했어."
+   }
+  ],
+  "note": "make up은 화해하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What are you looking at?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "뭘 봐?, 뭐 보고 있어?",
+  "meaning_en": "Asking what someone sees.",
+  "examples": [
+   {
+    "en": "<b>What are you looking at?</b> — That bird.",
+    "ko": "뭐 보고 있어? — 저 새."
+   }
+  ],
+  "note": "시비조로 말하면 '뭘 봐?'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What do you want for lunch?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "점심 뭐 먹고 싶어?",
+  "meaning_en": "Asking about lunch.",
+  "examples": [
+   {
+    "en": "<b>What do you want for lunch?</b> — Anything but noodles.",
+    "ko": "점심 뭐 먹고 싶어? — 면만 빼고 아무거나."
+   }
+  ],
+  "note": "for + 식사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What's that noise?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "저 소리 뭐야?",
+  "meaning_en": "Asking about a sound.",
+  "examples": [
+   {
+    "en": "Listen. <b>What's that noise?</b>",
+    "ko": "들어 봐. 저 소리 뭐야?"
+   }
+  ],
+  "note": "듣기 싫은 소리는 noise예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "When are you coming back?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "언제 돌아와?",
+  "meaning_en": "Asking about return.",
+  "examples": [
+   {
+    "en": "I'll miss you. <b>When are you coming back?</b>",
+    "ko": "보고 싶을 거야. 언제 돌아와?"
+   }
+  ],
+  "note": "현재진행형으로 미래를 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Where did you park?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "어디에 주차했어?",
+  "meaning_en": "Asking where the car is.",
+  "examples": [
+   {
+    "en": "<b>Where did you park?</b> — I don't remember!",
+    "ko": "어디에 주차했어? — 기억이 안 나!"
+   }
+  ],
+  "note": "park는 동사로 주차하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Where should I put this?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이거 어디에 둘까?",
+  "meaning_en": "Asking where to place something.",
+  "examples": [
+   {
+    "en": "It's heavy. <b>Where should I put this?</b>",
+    "ko": "무거워. 이거 어디에 둘까?"
+   }
+  ],
+  "note": "이사 도와줄 때 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Who's hungry?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "배고픈 사람?",
+  "meaning_en": "Asking a group about food.",
+  "examples": [
+   {
+    "en": "<b>Who's hungry?</b> I made pancakes!",
+    "ko": "배고픈 사람? 팬케이크 했어!"
+   }
+  ],
+  "note": "밥 다 됐다고 알릴 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Why are you up?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "왜 안 자고 있어?",
+  "meaning_en": "Asking why someone is awake.",
+  "examples": [
+   {
+    "en": "It's 3 a.m. <b>Why are you up?</b>",
+    "ko": "새벽 3시야. 왜 안 자고 있어?"
+   }
+  ],
+  "note": "up은 깨어 있는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Will you help me?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "나 좀 도와줄래?",
+  "meaning_en": "Asking for help.",
+  "examples": [
+   {
+    "en": "I can't do this alone. <b>Will you help me?</b>",
+    "ko": "혼자 못 하겠어. 나 좀 도와줄래?"
+   }
+  ],
+  "note": "Can you ~?도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You scared me",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "깜짝 놀랐잖아",
+  "meaning_en": "Someone surprised you.",
+  "examples": [
+   {
+    "en": "Oh! <b>You scared me</b>! Don't do that.",
+    "ko": "어! 깜짝 놀랐잖아! 그러지 마."
+   }
+  ],
+  "note": "scare는 놀라게 하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You smell nice",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "좋은 냄새 난다",
+  "meaning_en": "Complimenting a smell.",
+  "examples": [
+   {
+    "en": "<b>You smell nice</b>. Is that new perfume?",
+    "ko": "좋은 냄새 난다. 새 향수야?"
+   }
+  ],
+  "note": "smell + 형용사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're bleeding",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "너 피 나",
+  "meaning_en": "Telling someone they're hurt.",
+  "examples": [
+   {
+    "en": "Stop! <b>You're bleeding</b>. Sit down.",
+    "ko": "멈춰! 너 피 나. 앉아 봐."
+   }
+  ],
+  "note": "본인이 모를 때 알려 줘요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're not alone",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "넌 혼자가 아니야",
+  "meaning_en": "Comforting someone.",
+  "examples": [
+   {
+    "en": "I'm here. <b>You're not alone</b>.",
+    "ko": "내가 있잖아. 넌 혼자가 아니야."
+   }
+  ],
+  "note": "위로의 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're so lucky",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "너 진짜 운 좋다",
+  "meaning_en": "Someone has good fortune.",
+  "examples": [
+   {
+    "en": "Free tickets? <b>You're so lucky</b>!",
+    "ko": "공짜 표? 너 진짜 운 좋다!"
+   }
+  ],
+  "note": "부러울 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You're up early",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "일찍 일어났네",
+  "meaning_en": "Surprised someone is awake early.",
+  "examples": [
+   {
+    "en": "<b>You're up early</b>! Did you sleep well?",
+    "ko": "일찍 일어났네! 잘 잤어?"
+   }
+  ],
+  "note": "be up은 일어나 있다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You've got mail",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "편지 왔어",
+  "meaning_en": "Mail came for someone.",
+  "examples": [
+   {
+    "en": "<b>You've got mail</b>! It's from your grandma.",
+    "ko": "편지 왔어! 할머니한테서 온 거야."
+   }
+  ],
+  "note": "이메일 알림으로도 유명해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You've grown so much",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "정말 많이 컸구나",
+  "meaning_en": "Said to a child after a long time.",
+  "examples": [
+   {
+    "en": "Look at you! <b>You've grown so much</b>!",
+    "ko": "어디 보자! 정말 많이 컸구나!"
+   }
+  ],
+  "note": "친척 어른의 단골 멘트예요."
+ }
+]

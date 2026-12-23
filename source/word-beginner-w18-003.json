@@ -16,36 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "bedroom",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "침실, 방",
-  "meaning_en": "A room for sleeping.",
-  "examples": [
-   {
-    "en": "My <b>bedroom</b> is upstairs.",
-    "ko": "내 방은 위층에 있다."
-   }
-  ],
-  "note": "two-bedroom apartment는 방 두 개짜리예요."
- },
- {
-  "level": "beginner",
-  "expression": "bathroom",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "욕실, 화장실",
-  "meaning_en": "A room with a toilet, sink and bath.",
-  "examples": [
-   {
-    "en": "Where's the <b>bathroom</b>?",
-    "ko": "화장실 어디예요?"
-   }
-  ],
-  "note": "미국에선 화장실을 물을 때 bathroom이 무난해요."
- },
- {
-  "level": "beginner",
   "expression": "dining room",
   "type": "단어 · 명사",
   "context": "일상",
@@ -136,51 +106,6 @@
  },
  {
   "level": "beginner",
-  "expression": "floor",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "바닥, 층",
-  "meaning_en": "The surface you walk on; a level of a building.",
-  "examples": [
-   {
-    "en": "My office is on the fifth <b>floor</b>.",
-    "ko": "내 사무실은 5층이다."
-   }
-  ],
-  "note": "미국은 1층이 first floor예요."
- },
- {
-  "level": "beginner",
-  "expression": "wall",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "벽",
-  "meaning_en": "The side of a room or building.",
-  "examples": [
-   {
-    "en": "Hang the picture on that <b>wall</b>.",
-    "ko": "그림을 저 벽에 걸어."
-   }
-  ],
-  "note": "hit a wall은 벽에 부딪히다예요."
- },
- {
-  "level": "beginner",
-  "expression": "window",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "창문",
-  "meaning_en": "An opening in a wall with glass.",
-  "examples": [
-   {
-    "en": "Can you open the <b>window</b>?",
-    "ko": "창문 좀 열어 줄래?"
-   }
-  ],
-  "note": "window seat는 창가 자리예요."
- },
- {
-  "level": "beginner",
   "expression": "carpet",
   "type": "단어 · 명사",
   "context": "일상",
@@ -193,21 +118,6 @@
    }
   ],
   "note": "rug는 작은 깔개예요."
- },
- {
-  "level": "beginner",
-  "expression": "sofa",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "소파",
-  "meaning_en": "A long, soft seat for several people.",
-  "examples": [
-   {
-    "en": "He fell asleep on the <b>sofa</b>.",
-    "ko": "그는 소파에서 잠들었다."
-   }
-  ],
-  "note": "couch라고도 해요."
  },
  {
   "level": "beginner",
@@ -238,21 +148,6 @@
    }
   ],
   "note": "커피 전용 탁자가 아니에요."
- },
- {
-  "level": "beginner",
-  "expression": "bed",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "침대",
-  "meaning_en": "Furniture for sleeping on.",
-  "examples": [
-   {
-    "en": "Time for <b>bed</b>!",
-    "ko": "잘 시간이야!"
-   }
-  ],
-  "note": "go to bed는 자러 가다예요."
  },
  {
   "level": "beginner",
@@ -376,36 +271,6 @@
  },
  {
   "level": "beginner",
-  "expression": "box",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "상자",
-  "meaning_en": "A container with flat sides.",
-  "examples": [
-   {
-    "en": "Put the books in this <b>box</b>.",
-    "ko": "책을 이 상자에 넣어."
-   }
-  ],
-  "note": "think outside the box는 틀을 깨다예요."
- },
- {
-  "level": "beginner",
-  "expression": "bag",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "가방, 봉지",
-  "meaning_en": "A container for carrying things.",
-  "examples": [
-   {
-    "en": "Don't forget your <b>bag</b>.",
-    "ko": "가방 잊지 마."
-   }
-  ],
-  "note": "봉지와 가방 모두 bag이에요."
- },
- {
-  "level": "beginner",
   "expression": "closet door",
   "type": "단어 · 명사",
   "context": "일상",
@@ -463,81 +328,6 @@
    }
   ],
   "note": "fillet은 '필레'로 읽어요."
- },
- {
-  "level": "beginner",
-  "expression": "hair",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "머리카락, 털",
-  "meaning_en": "The threads that grow on your head.",
-  "examples": [
-   {
-    "en": "She has long black <b>hair</b>.",
-    "ko": "그녀는 긴 검은 머리다."
-   }
-  ],
-  "note": "머리카락 전체는 셀 수 없어요."
- },
- {
-  "level": "beginner",
-  "expression": "eye",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "눈",
-  "meaning_en": "The part of the body you see with.",
-  "examples": [
-   {
-    "en": "Close your <b>eyes</b>.",
-    "ko": "눈 감아."
-   }
-  ],
-  "note": "keep an eye on은 지켜보다예요."
- },
- {
-  "level": "beginner",
-  "expression": "ear",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "귀",
-  "meaning_en": "The part of the body you hear with.",
-  "examples": [
-   {
-    "en": "My <b>ears</b> are cold.",
-    "ko": "귀가 시리다."
-   }
-  ],
-  "note": "play it by ear는 상황 봐서 하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "nose",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "코",
-  "meaning_en": "The part of the face you smell with.",
-  "examples": [
-   {
-    "en": "My <b>nose</b> is runny.",
-    "ko": "콧물이 난다."
-   }
-  ],
-  "note": "runny nose는 콧물 나는 코예요."
- },
- {
-  "level": "beginner",
-  "expression": "mouth",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "입",
-  "meaning_en": "The opening in the face for eating and speaking.",
-  "examples": [
-   {
-    "en": "Don't talk with your <b>mouth</b> full.",
-    "ko": "입에 음식 넣고 말하지 마."
-   }
-  ],
-  "note": "full은 가득 찬이에요."
  },
  {
   "level": "beginner",
@@ -616,51 +406,6 @@
  },
  {
   "level": "beginner",
-  "expression": "arm",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "팔",
-  "meaning_en": "The part of the body from shoulder to hand.",
-  "examples": [
-   {
-    "en": "She broke her <b>arm</b> skiing.",
-    "ko": "그녀는 스키 타다 팔이 부러졌다."
-   }
-  ],
-  "note": "arms는 무기 뜻도 있어요."
- },
- {
-  "level": "beginner",
-  "expression": "hand",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "손",
-  "meaning_en": "The part at the end of the arm.",
-  "examples": [
-   {
-    "en": "Wash your <b>hands</b>.",
-    "ko": "손 씻어."
-   }
-  ],
-  "note": "give me a hand는 좀 도와줘예요."
- },
- {
-  "level": "beginner",
-  "expression": "finger",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "손가락",
-  "meaning_en": "One of the five long parts of the hand.",
-  "examples": [
-   {
-    "en": "I cut my <b>finger</b> while cooking.",
-    "ko": "요리하다 손가락을 베었다."
-   }
-  ],
-  "note": "엄지는 thumb이에요."
- },
- {
-  "level": "beginner",
   "expression": "stomach",
   "type": "단어 · 명사",
   "context": "건강",
@@ -673,21 +418,6 @@
    }
   ],
   "note": "발음은 '스터먹'이에요."
- },
- {
-  "level": "beginner",
-  "expression": "leg",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "다리",
-  "meaning_en": "The part of the body you stand and walk on.",
-  "examples": [
-   {
-    "en": "My <b>legs</b> are tired from walking.",
-    "ko": "걸었더니 다리가 피곤하다."
-   }
-  ],
-  "note": "break a leg는 행운을 빌어예요."
  },
  {
   "level": "beginner",
@@ -706,21 +436,6 @@
  },
  {
   "level": "beginner",
-  "expression": "foot",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "발",
-  "meaning_en": "The part at the end of the leg.",
-  "examples": [
-   {
-    "en": "My left <b>foot</b> is swollen.",
-    "ko": "왼발이 부었다."
-   }
-  ],
-  "note": "복수는 feet이고 길이 단위도 돼요."
- },
- {
-  "level": "beginner",
   "expression": "toe",
   "type": "단어 · 명사",
   "context": "건강",
@@ -733,20 +448,5 @@
    }
   ],
   "note": "stub은 부딪치다예요."
- },
- {
-  "level": "beginner",
-  "expression": "heart",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "심장, 마음",
-  "meaning_en": "The organ that pumps blood; your feelings.",
-  "examples": [
-   {
-    "en": "My <b>heart</b> is beating fast.",
-    "ko": "심장이 빨리 뛴다."
-   }
-  ],
-  "note": "by heart는 외워서예요."
  }
 ]

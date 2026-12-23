@@ -1,21 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "banana",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "바나나",
-  "meaning_en": "A long yellow fruit.",
-  "examples": [
-   {
-    "en": "I eat a <b>banana</b> every morning.",
-    "ko": "나는 매일 아침 바나나를 먹는다."
-   }
-  ],
-  "note": "강세는 둘째 음절 '내'에 있어요."
- },
- {
-  "level": "beginner",
   "expression": "apple juice",
   "type": "단어 · 명사",
   "context": "음식",
@@ -286,21 +271,6 @@
  },
  {
   "level": "beginner",
-  "expression": "hamburger",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "햄버거",
-  "meaning_en": "Ground beef in a round bun.",
-  "examples": [
-   {
-    "en": "I'll have a <b>hamburger</b> and a soda.",
-    "ko": "햄버거랑 탄산음료 주세요."
-   }
-  ],
-  "note": "burger라고 줄여요."
- },
- {
-  "level": "beginner",
   "expression": "cheeseburger",
   "type": "단어 · 명사",
   "context": "음식",
@@ -313,81 +283,6 @@
    }
   ],
   "note": "no onions는 양파 빼고예요."
- },
- {
-  "level": "beginner",
-  "expression": "sandwich",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "샌드위치",
-  "meaning_en": "Food between two slices of bread.",
-  "examples": [
-   {
-    "en": "I made a ham <b>sandwich</b> for lunch.",
-    "ko": "점심으로 햄 샌드위치를 만들었다."
-   }
-  ],
-  "note": "발음은 '샌드위치'보다 '샌위치'에 가까워요."
- },
- {
-  "level": "beginner",
-  "expression": "salad",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "샐러드",
-  "meaning_en": "A dish of mixed raw vegetables.",
-  "examples": [
-   {
-    "en": "I'll just have a <b>salad</b>.",
-    "ko": "저는 샐러드만 먹을게요."
-   }
-  ],
-  "note": "dressing은 소스예요."
- },
- {
-  "level": "beginner",
-  "expression": "soup",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "수프, 국",
-  "meaning_en": "A hot liquid food.",
-  "examples": [
-   {
-    "en": "This <b>soup</b> is too salty.",
-    "ko": "이 국 너무 짜다."
-   }
-  ],
-  "note": "eat soup라고 해요. drink도 써요."
- },
- {
-  "level": "beginner",
-  "expression": "steak",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "스테이크",
-  "meaning_en": "A thick slice of beef.",
-  "examples": [
-   {
-    "en": "How would you like your <b>steak</b>?",
-    "ko": "스테이크 굽기는 어떻게 해 드릴까요?"
-   }
-  ],
-  "note": "rare, medium, well-done으로 답해요."
- },
- {
-  "level": "beginner",
-  "expression": "pasta",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "파스타",
-  "meaning_en": "Italian noodles.",
-  "examples": [
-   {
-    "en": "Let's make <b>pasta</b> for dinner.",
-    "ko": "저녁으로 파스타 만들자."
-   }
-  ],
-  "note": "spaghetti는 파스타의 한 종류예요."
  },
  {
   "level": "beginner",
@@ -691,21 +586,6 @@
  },
  {
   "level": "beginner",
-  "expression": "butter",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "버터",
-  "meaning_en": "A yellow fat made from milk.",
-  "examples": [
-   {
-    "en": "Spread <b>butter</b> on the toast.",
-    "ko": "토스트에 버터를 발라."
-   }
-  ],
-  "note": "spread는 바르다예요."
- },
- {
-  "level": "beginner",
   "expression": "ice cream",
   "type": "단어 · 명사",
   "context": "음식",
@@ -718,21 +598,6 @@
    }
   ],
   "note": "flavor는 맛이에요."
- },
- {
-  "level": "beginner",
-  "expression": "chocolate",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "초콜릿",
-  "meaning_en": "A sweet brown food made from cocoa.",
-  "examples": [
-   {
-    "en": "She gave me a box of <b>chocolate</b>.",
-    "ko": "그녀가 초콜릿 한 상자를 줬다."
-   }
-  ],
-  "note": "발음은 '초콜릿'보다 '챠클릿'에 가까워요."
  },
  {
   "level": "beginner",

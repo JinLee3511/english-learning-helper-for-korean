@@ -16,36 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "hotel",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "호텔",
-  "meaning_en": "A building where travelers pay to stay.",
-  "examples": [
-   {
-    "en": "We stayed at a <b>hotel</b> by the beach.",
-    "ko": "해변 근처 호텔에 묵었다."
-   }
-  ],
-  "note": "강세는 '텔'에 있어요."
- },
- {
-  "level": "beginner",
-  "expression": "church",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "교회, 성당",
-  "meaning_en": "A building for Christian worship.",
-  "examples": [
-   {
-    "en": "They got married in a <b>church</b>.",
-    "ko": "그들은 교회에서 결혼했다."
-   }
-  ],
-  "note": "cathedral은 대성당이에요."
- },
- {
-  "level": "beginner",
   "expression": "gym",
   "type": "단어 · 명사",
   "context": "건강",
@@ -76,51 +46,6 @@
  },
  {
   "level": "beginner",
-  "expression": "beach",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "해변",
-  "meaning_en": "The sandy land by the sea.",
-  "examples": [
-   {
-    "en": "Let's go to the <b>beach</b> this weekend.",
-    "ko": "이번 주말에 해변 가자."
-   }
-  ],
-  "note": "발음 주의: '비-치'로 길게 읽어요."
- },
- {
-  "level": "beginner",
-  "expression": "mountain",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "산",
-  "meaning_en": "A very high hill.",
-  "examples": [
-   {
-    "en": "We climbed the <b>mountain</b> in the morning.",
-    "ko": "아침에 산에 올랐다."
-   }
-  ],
-  "note": "hike는 등산하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "river",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "강",
-  "meaning_en": "A long flow of water.",
-  "examples": [
-   {
-    "en": "The <b>river</b> runs through the city.",
-    "ko": "강이 도시를 가로질러 흐른다."
-   }
-  ],
-  "note": "run은 (강이) 흐르다예요."
- },
- {
-  "level": "beginner",
   "expression": "lake",
   "type": "단어 · 명사",
   "context": "일상",
@@ -133,21 +58,6 @@
    }
   ],
   "note": "pond는 연못이에요."
- },
- {
-  "level": "beginner",
-  "expression": "sea",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "바다",
-  "meaning_en": "The salt water that covers much of the Earth.",
-  "examples": [
-   {
-    "en": "I want to live by the <b>sea</b>.",
-    "ko": "바닷가에 살고 싶다."
-   }
-  ],
-  "note": "ocean은 대양이에요."
  },
  {
   "level": "beginner",
@@ -181,21 +91,6 @@
  },
  {
   "level": "beginner",
-  "expression": "city",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "도시",
-  "meaning_en": "A large town.",
-  "examples": [
-   {
-    "en": "Seoul is a busy <b>city</b>.",
-    "ko": "서울은 분주한 도시다."
-   }
-  ],
-  "note": "city hall은 시청이에요."
- },
- {
-  "level": "beginner",
   "expression": "town",
   "type": "단어 · 명사",
   "context": "일상",
@@ -226,51 +121,6 @@
  },
  {
   "level": "beginner",
-  "expression": "country",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "나라, 시골",
-  "meaning_en": "A nation; land outside cities.",
-  "examples": [
-   {
-    "en": "What <b>country</b> are you from?",
-    "ko": "어느 나라에서 왔어요?"
-   }
-  ],
-  "note": "the country는 시골이에요."
- },
- {
-  "level": "beginner",
-  "expression": "street",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "거리, 길",
-  "meaning_en": "A road in a town with buildings.",
-  "examples": [
-   {
-    "en": "I live on this <b>street</b>.",
-    "ko": "나는 이 거리에 산다."
-   }
-  ],
-  "note": "on the street가 자연스러워요."
- },
- {
-  "level": "beginner",
-  "expression": "road",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "도로, 길",
-  "meaning_en": "A way for cars to travel.",
-  "examples": [
-   {
-    "en": "The <b>road</b> is closed today.",
-    "ko": "오늘 그 도로는 통제됐다."
-   }
-  ],
-  "note": "on the road는 이동 중이에요."
- },
- {
-  "level": "beginner",
   "expression": "bridge",
   "type": "단어 · 명사",
   "context": "일상",
@@ -283,141 +133,6 @@
    }
   ],
   "note": "cross that bridge는 그때 가서 생각하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "dog",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "개, 강아지",
-  "meaning_en": "A common pet that barks.",
-  "examples": [
-   {
-    "en": "My <b>dog</b> loves walks.",
-    "ko": "우리 개는 산책을 좋아한다."
-   }
-  ],
-  "note": "puppy는 강아지예요."
- },
- {
-  "level": "beginner",
-  "expression": "cat",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "고양이",
-  "meaning_en": "A small furry pet that meows.",
-  "examples": [
-   {
-    "en": "The <b>cat</b> is sleeping on the sofa.",
-    "ko": "고양이가 소파에서 자고 있다."
-   }
-  ],
-  "note": "kitten은 새끼 고양이예요."
- },
- {
-  "level": "beginner",
-  "expression": "bird",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "새",
-  "meaning_en": "An animal with feathers and wings.",
-  "examples": [
-   {
-    "en": "A <b>bird</b> is singing outside.",
-    "ko": "밖에서 새가 지저귀고 있다."
-   }
-  ],
-  "note": "early bird는 일찍 일어나는 사람이에요."
- },
- {
-  "level": "beginner",
-  "expression": "fish",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "물고기, 생선",
-  "meaning_en": "An animal that lives in water.",
-  "examples": [
-   {
-    "en": "We caught three <b>fish</b>.",
-    "ko": "물고기 세 마리를 잡았다."
-   }
-  ],
-  "note": "복수도 보통 fish예요."
- },
- {
-  "level": "beginner",
-  "expression": "horse",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "말",
-  "meaning_en": "A large animal people ride.",
-  "examples": [
-   {
-    "en": "Have you ever ridden a <b>horse</b>?",
-    "ko": "말 타 본 적 있어?"
-   }
-  ],
-  "note": "ride a horse가 짝이에요."
- },
- {
-  "level": "beginner",
-  "expression": "cow",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "소, 젖소",
-  "meaning_en": "A farm animal that gives milk.",
-  "examples": [
-   {
-    "en": "The <b>cows</b> are in the field.",
-    "ko": "소들이 들판에 있다."
-   }
-  ],
-  "note": "beef는 소고기예요."
- },
- {
-  "level": "beginner",
-  "expression": "pig",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "돼지",
-  "meaning_en": "A pink farm animal.",
-  "examples": [
-   {
-    "en": "The <b>pig</b> rolled in the mud.",
-    "ko": "돼지가 진흙에서 뒹굴었다."
-   }
-  ],
-  "note": "pork는 돼지고기예요."
- },
- {
-  "level": "beginner",
-  "expression": "duck",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "오리",
-  "meaning_en": "A water bird with a flat beak.",
-  "examples": [
-   {
-    "en": "We fed the <b>ducks</b> at the pond.",
-    "ko": "연못에서 오리에게 먹이를 줬다."
-   }
-  ],
-  "note": "동사 duck은 몸을 숙이다예요."
- },
- {
-  "level": "beginner",
-  "expression": "rabbit",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "토끼",
-  "meaning_en": "A small animal with long ears.",
-  "examples": [
-   {
-    "en": "The <b>rabbit</b> hopped away.",
-    "ko": "토끼가 깡충깡충 뛰어갔다."
-   }
-  ],
-  "note": "bunny는 귀여운 말이에요."
  },
  {
   "level": "beginner",
@@ -436,81 +151,6 @@
  },
  {
   "level": "beginner",
-  "expression": "bear",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "곰",
-  "meaning_en": "A large, heavy wild animal.",
-  "examples": [
-   {
-    "en": "We saw a <b>bear</b> in the park.",
-    "ko": "공원에서 곰을 봤다."
-   }
-  ],
-  "note": "동사 bear는 참다예요."
- },
- {
-  "level": "beginner",
-  "expression": "tiger",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "호랑이",
-  "meaning_en": "A big wild cat with stripes.",
-  "examples": [
-   {
-    "en": "The <b>tiger</b> is Korea's symbol animal.",
-    "ko": "호랑이는 한국의 상징 동물이다."
-   }
-  ],
-  "note": "stripe는 줄무늬예요."
- },
- {
-  "level": "beginner",
-  "expression": "lion",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "사자",
-  "meaning_en": "A big wild cat; the male has a mane.",
-  "examples": [
-   {
-    "en": "The <b>lion</b> roared.",
-    "ko": "사자가 포효했다."
-   }
-  ],
-  "note": "roar는 으르렁거리다예요."
- },
- {
-  "level": "beginner",
-  "expression": "elephant",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "코끼리",
-  "meaning_en": "A huge animal with a trunk.",
-  "examples": [
-   {
-    "en": "<b>Elephants</b> never forget.",
-    "ko": "코끼리는 절대 잊지 않는다."
-   }
-  ],
-  "note": "trunk는 코끼리 코예요."
- },
- {
-  "level": "beginner",
-  "expression": "monkey",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "원숭이",
-  "meaning_en": "An animal that climbs trees and has a tail.",
-  "examples": [
-   {
-    "en": "The <b>monkey</b> stole my banana!",
-    "ko": "원숭이가 내 바나나를 훔쳤어!"
-   }
-  ],
-  "note": "monkey around는 장난치다예요."
- },
- {
-  "level": "beginner",
   "expression": "giraffe",
   "type": "단어 · 명사",
   "context": "일상",
@@ -523,21 +163,6 @@
    }
   ],
   "note": "발음은 '지래프'예요."
- },
- {
-  "level": "beginner",
-  "expression": "snake",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "뱀",
-  "meaning_en": "A long animal with no legs.",
-  "examples": [
-   {
-    "en": "I'm scared of <b>snakes</b>.",
-    "ko": "나는 뱀이 무섭다."
-   }
-  ],
-  "note": "비유로 배신자를 뜻해요."
  },
  {
   "level": "beginner",
@@ -631,66 +256,6 @@
  },
  {
   "level": "beginner",
-  "expression": "sun",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "해, 태양",
-  "meaning_en": "The star that gives Earth light and heat.",
-  "examples": [
-   {
-    "en": "The <b>sun</b> is very strong today.",
-    "ko": "오늘 햇볕이 아주 강하다."
-   }
-  ],
-  "note": "sunny는 맑은이에요."
- },
- {
-  "level": "beginner",
-  "expression": "moon",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "달",
-  "meaning_en": "The round object that shines at night.",
-  "examples": [
-   {
-    "en": "Look at the full <b>moon</b>!",
-    "ko": "보름달 좀 봐!"
-   }
-  ],
-  "note": "full moon은 보름달이에요."
- },
- {
-  "level": "beginner",
-  "expression": "star",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "별, 스타",
-  "meaning_en": "A point of light in the night sky; a famous person.",
-  "examples": [
-   {
-    "en": "You can see many <b>stars</b> in the country.",
-    "ko": "시골에선 별이 많이 보인다."
-   }
-  ],
-  "note": "movie star는 영화배우예요."
- },
- {
-  "level": "beginner",
-  "expression": "sky",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "하늘",
-  "meaning_en": "The space above the Earth.",
-  "examples": [
-   {
-    "en": "The <b>sky</b> is clear today.",
-    "ko": "오늘 하늘이 맑다."
-   }
-  ],
-  "note": "the sky's the limit은 한계가 없다예요."
- },
- {
-  "level": "beginner",
   "expression": "cloud",
   "type": "단어 · 명사",
   "context": "일상",
@@ -703,50 +268,5 @@
    }
   ],
   "note": "cloudy는 흐린이에요."
- },
- {
-  "level": "beginner",
-  "expression": "rain",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "비",
-  "meaning_en": "Water falling from clouds.",
-  "examples": [
-   {
-    "en": "I love the sound of <b>rain</b>.",
-    "ko": "빗소리를 좋아한다."
-   }
-  ],
-  "note": "동사로 It's raining이라고 해요."
- },
- {
-  "level": "beginner",
-  "expression": "snow",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "눈",
-  "meaning_en": "Soft white ice that falls from the sky.",
-  "examples": [
-   {
-    "en": "The kids played in the <b>snow</b>.",
-    "ko": "아이들이 눈밭에서 놀았다."
-   }
-  ],
-  "note": "snowman은 눈사람이에요."
- },
- {
-  "level": "beginner",
-  "expression": "wind",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "바람",
-  "meaning_en": "Moving air.",
-  "examples": [
-   {
-    "en": "The <b>wind</b> is really strong today.",
-    "ko": "오늘 바람이 정말 세다."
-   }
-  ],
-  "note": "windy는 바람 부는이에요."
  }
 ]

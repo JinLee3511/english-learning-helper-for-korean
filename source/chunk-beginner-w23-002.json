@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "How often do you exercise?",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "운동 얼마나 자주 해?",
+  "meaning_en": "Asking about frequency.",
+  "examples": [
+   {
+    "en": "<b>How often do you exercise?</b> — Twice a week.",
+    "ko": "운동 얼마나 자주 해? — 일주일에 두 번."
+   }
+  ],
+  "note": "횟수는 once, twice, three times예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How tall are you?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "키가 몇이야?",
+  "meaning_en": "Asking someone's height.",
+  "examples": [
+   {
+    "en": "<b>How tall are you?</b> — I'm 170 centimeters.",
+    "ko": "키가 몇이야? — 170센티야."
+   }
+  ],
+  "note": "미국은 피트와 인치로 답해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How was the movie?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "영화 어땠어?",
+  "meaning_en": "Asking for an opinion of a film.",
+  "examples": [
+   {
+    "en": "<b>How was the movie?</b> — So funny!",
+    "ko": "영화 어땠어? — 진짜 웃겼어!"
+   }
+  ],
+  "note": "How was ~?로 경험을 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "How's the food?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "음식 어때?",
+  "meaning_en": "Asking about taste.",
+  "examples": [
+   {
+    "en": "<b>How's the food?</b> — A little salty.",
+    "ko": "음식 어때? — 조금 짜."
+   }
+  ],
+  "note": "식당 직원도 자주 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I bumped my knee",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "무릎을 부딪혔어",
+  "meaning_en": "You hit your knee on something.",
+  "examples": [
+   {
+    "en": "<b>I bumped my knee</b> on the table.",
+    "ko": "탁자에 무릎을 부딪혔어."
+   }
+  ],
+  "note": "knee의 k는 소리 내지 않아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't eat another bite",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "한 입도 더 못 먹겠어",
+  "meaning_en": "You're very full.",
+  "examples": [
+   {
+    "en": "Thank you, but <b>I can't eat another bite</b>.",
+    "ko": "고맙지만 한 입도 더 못 먹겠어요."
+   }
+  ],
+  "note": "bite는 한 입이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't feel my toes",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "발가락에 감각이 없어",
+  "meaning_en": "Your toes are very cold.",
+  "examples": [
+   {
+    "en": "It's so cold! <b>I can't feel my toes</b>.",
+    "ko": "너무 추워! 발가락에 감각이 없어."
+   }
+  ],
+  "note": "feel은 느끼다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't get this off",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "이게 안 벗겨져",
+  "meaning_en": "Something won't come off.",
+  "examples": [
+   {
+    "en": "My ring is stuck. <b>I can't get this off</b>.",
+    "ko": "반지가 꼈어. 안 빠져."
+   }
+  ],
+  "note": "get off는 떼어 내다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't get it out of my head",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "머릿속에서 떠나질 않아",
+  "meaning_en": "You keep thinking about it.",
+  "examples": [
+   {
+    "en": "That song! <b>I can't get it out of my head</b>.",
+    "ko": "그 노래! 머릿속에서 떠나질 않아."
+   }
+  ],
+  "note": "중독성 있는 노래에 딱이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't stay long",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "오래는 못 있어",
+  "meaning_en": "You must leave soon.",
+  "examples": [
+   {
+    "en": "Hi! <b>I can't stay long</b>. I have class.",
+    "ko": "안녕! 오래는 못 있어. 수업 있거든."
+   }
+  ],
+  "note": "방문했을 때 미리 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't tell them apart",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "누가 누군지 구별이 안 돼",
+  "meaning_en": "Two people look the same.",
+  "examples": [
+   {
+    "en": "Are they twins? <b>I can't tell them apart</b>.",
+    "ko": "쌍둥이야? 구별이 안 돼."
+   }
+  ],
+  "note": "tell apart는 구별하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I didn't see you there",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "거기 있는 줄 몰랐어",
+  "meaning_en": "You didn't notice someone.",
+  "examples": [
+   {
+    "en": "Oh! Sorry, <b>I didn't see you there</b>.",
+    "ko": "앗! 미안, 거기 있는 줄 몰랐어."
+   }
+  ],
+  "note": "부딪혔을 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I didn't sleep well",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "잠을 잘 못 잤어",
+  "meaning_en": "You had a bad night.",
+  "examples": [
+   {
+    "en": "I need coffee. <b>I didn't sleep well</b>.",
+    "ko": "커피가 필요해. 잠을 잘 못 잤어."
+   }
+  ],
+  "note": "well은 잘이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I feel like pizza",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "피자가 당겨",
+  "meaning_en": "You want to eat pizza.",
+  "examples": [
+   {
+    "en": "What's for dinner? <b>I feel like pizza</b>.",
+    "ko": "저녁 뭐 먹지? 난 피자가 당겨."
+   }
+  ],
+  "note": "'피자 같은 기분'이 아니에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I feel sorry for him",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "걔가 안됐어",
+  "meaning_en": "You feel pity.",
+  "examples": [
+   {
+    "en": "He lost his job. <b>I feel sorry for him</b>.",
+    "ko": "걔 직장을 잃었대. 안됐다."
+   }
+  ],
+  "note": "I'm sorry(미안해)와 달라요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I fell off my bike",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "자전거에서 떨어졌어",
+  "meaning_en": "You had a bike accident.",
+  "examples": [
+   {
+    "en": "<b>I fell off my bike</b> and hurt my arm.",
+    "ko": "자전거에서 떨어져서 팔을 다쳤어."
+   }
+  ],
+  "note": "fall off는 ~에서 떨어지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I got bitten by a mosquito",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "모기에 물렸어",
+  "meaning_en": "A mosquito bit you.",
+  "examples": [
+   {
+    "en": "So itchy! <b>I got bitten by a mosquito</b>.",
+    "ko": "가려워! 모기에 물렸어."
+   }
+  ],
+  "note": "get + 과거분사는 당한 일이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I got food poisoning",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "식중독에 걸렸어",
+  "meaning_en": "Bad food made you sick.",
+  "examples": [
+   {
+    "en": "Don't eat there. <b>I got food poisoning</b>.",
+    "ko": "거기서 먹지 마. 나 식중독 걸렸어."
+   }
+  ],
+  "note": "poison은 독이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I got it for free",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "공짜로 받았어",
+  "meaning_en": "You didn't pay.",
+  "examples": [
+   {
+    "en": "Nice bag! — <b>I got it for free</b>!",
+    "ko": "가방 예쁘다! — 공짜로 받았어!"
+   }
+  ],
+  "note": "for free는 공짜로예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I got this for you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너 주려고 샀어",
+  "meaning_en": "Giving someone a present.",
+  "examples": [
+   {
+    "en": "Here, <b>I got this for you</b>. Open it!",
+    "ko": "자, 너 주려고 샀어. 열어 봐!"
+   }
+  ],
+  "note": "선물을 건넬 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I had a big lunch",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "점심을 많이 먹었어",
+  "meaning_en": "You ate a lot at lunch.",
+  "examples": [
+   {
+    "en": "No dinner for me. <b>I had a big lunch</b>.",
+    "ko": "난 저녁 안 먹을래. 점심을 많이 먹었어."
+   }
+  ],
+  "note": "식사에는 have를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I hate Mondays",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "난 월요일이 싫어",
+  "meaning_en": "You dislike the start of the week.",
+  "examples": [
+   {
+    "en": "I'm so tired. <b>I hate Mondays</b>.",
+    "ko": "너무 피곤해. 난 월요일이 싫어."
+   }
+  ],
+  "note": "직장인의 단골 멘트예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I have an extra one",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "나 하나 더 있어",
+  "meaning_en": "You have one more than you need.",
+  "examples": [
+   {
+    "en": "No umbrella? <b>I have an extra one</b>.",
+    "ko": "우산 없어? 나 하나 더 있어."
+   }
+  ],
+  "note": "extra는 여분의예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I have nothing to wear",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "입을 게 없어",
+  "meaning_en": "You can't find good clothes.",
+  "examples": [
+   {
+    "en": "The party's tonight and <b>I have nothing to wear</b>!",
+    "ko": "오늘 밤 파티인데 입을 게 없어!"
+   }
+  ],
+  "note": "옷장이 꽉 차도 하는 말이죠."
+ },
+ {
+  "level": "beginner",
+  "expression": "I have to pee",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 쉬 마려워",
+  "meaning_en": "You need the bathroom (casual).",
+  "examples": [
+   {
+    "en": "Can we stop? <b>I have to pee</b>.",
+    "ko": "좀 세우면 안 돼? 나 쉬 마려워."
+   }
+  ],
+  "note": "친한 사이에만 쓰세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I haven't eaten yet",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "아직 안 먹었어",
+  "meaning_en": "You're ready for a meal.",
+  "examples": [
+   {
+    "en": "Lunch? Yes! <b>I haven't eaten yet</b>.",
+    "ko": "점심? 좋아! 아직 안 먹었어."
+   }
+  ],
+  "note": "yet은 '아직'이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I haven't decided yet",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "아직 못 정했어",
+  "meaning_en": "You're still thinking.",
+  "examples": [
+   {
+    "en": "Where are you going? — <b>I haven't decided yet</b>.",
+    "ko": "어디로 가? — 아직 못 정했어."
+   }
+  ],
+  "note": "주문할 때도 쓸 수 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I hope you like it",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "마음에 들었으면 좋겠다",
+  "meaning_en": "Said when giving something.",
+  "examples": [
+   {
+    "en": "I made this. <b>I hope you like it</b>.",
+    "ko": "내가 만든 거야. 마음에 들었으면 좋겠다."
+   }
+  ],
+  "note": "선물 줄 때 딱이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I just moved here",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "여기로 막 이사 왔어요",
+  "meaning_en": "You're new in the area.",
+  "examples": [
+   {
+    "en": "Hi, <b>I just moved here</b>. I'm your neighbor.",
+    "ko": "안녕하세요, 막 이사 왔어요. 이웃이에요."
+   }
+  ],
+  "note": "이웃에게 인사할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I know a shortcut",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "내가 지름길을 알아",
+  "meaning_en": "You know a faster way.",
+  "examples": [
+   {
+    "en": "Follow me. <b>I know a shortcut</b>.",
+    "ko": "따라와. 내가 지름길을 알아."
+   }
+  ],
+  "note": "키보드 단축키도 shortcut이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I know her from school",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "걔랑 학교에서 알게 됐어",
+  "meaning_en": "Telling how you know someone.",
+  "examples": [
+   {
+    "en": "You know Yuna? — Yes, <b>I know her from school</b>.",
+    "ko": "유나 알아? — 응, 학교 때 알던 사이야."
+   }
+  ],
+  "note": "from + 알게 된 곳이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I look terrible in photos",
+  "type": "회화 표현",
+  "context": "SNS·인터넷",
+  "meaning_ko": "난 사진발이 안 받아",
+  "meaning_en": "You don't like your photos.",
+  "examples": [
+   {
+    "en": "No pictures! <b>I look terrible in photos</b>.",
+    "ko": "사진 찍지 마! 난 사진발이 안 받아."
+   }
+  ],
+  "note": "사진 잘 받는 건 photogenic이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I made it myself",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "내가 직접 만들었어",
+  "meaning_en": "You made something alone.",
+  "examples": [
+   {
+    "en": "Do you like the cake? <b>I made it myself</b>.",
+    "ko": "케이크 맛있어? 내가 직접 만들었어."
+   }
+  ],
+  "note": "myself가 '직접'을 강조해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I need a hug",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "나 좀 안아 줘",
+  "meaning_en": "You want comfort.",
+  "examples": [
+   {
+    "en": "I had a bad day. <b>I need a hug</b>.",
+    "ko": "힘든 하루였어. 나 좀 안아 줘."
+   }
+  ],
+  "note": "위로가 필요할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I need to lie down",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "좀 누워야겠어",
+  "meaning_en": "You feel tired or sick.",
+  "examples": [
+   {
+    "en": "I feel dizzy. <b>I need to lie down</b>.",
+    "ko": "어지러워. 좀 누워야겠어."
+   }
+  ],
+  "note": "lie의 과거형은 lay예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I need a bigger size",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "더 큰 사이즈가 필요해요",
+  "meaning_en": "The clothes are too small.",
+  "examples": [
+   {
+    "en": "These are tight. <b>I need a bigger size</b>.",
+    "ko": "꽉 끼네요. 더 큰 사이즈가 필요해요."
+   }
+  ],
+  "note": "더 작은 건 a smaller size예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I never eat breakfast",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "난 아침을 안 먹어",
+  "meaning_en": "You always skip breakfast.",
+  "examples": [
+   {
+    "en": "<b>I never eat breakfast</b>. Just coffee.",
+    "ko": "난 아침을 안 먹어. 커피만 마셔."
+   }
+  ],
+  "note": "never가 있으면 don't를 안 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I ordered too much",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "너무 많이 시켰어",
+  "meaning_en": "There's more food than you need.",
+  "examples": [
+   {
+    "en": "Help me eat this. <b>I ordered too much</b>.",
+    "ko": "이거 같이 먹어 줘. 너무 많이 시켰어."
+   }
+  ],
+  "note": "order는 주문하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I ran all the way",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "여기까지 내내 뛰어왔어",
+  "meaning_en": "You ran without stopping.",
+  "examples": [
+   {
+    "en": "Am I late? <b>I ran all the way</b>.",
+    "ko": "나 늦었어? 내내 뛰어왔어."
+   }
+  ],
+  "note": "all the way는 '끝까지, 내내'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I saw it on TV",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "TV에서 봤어",
+  "meaning_en": "You learned it from TV.",
+  "examples": [
+   {
+    "en": "How do you know? — <b>I saw it on TV</b>.",
+    "ko": "어떻게 알아? — TV에서 봤어."
+   }
+  ],
+  "note": "TV 앞에는 on을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I stubbed my toe",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "발가락을 찧었어",
+  "meaning_en": "You hit your toe hard.",
+  "examples": [
+   {
+    "en": "Ouch! <b>I stubbed my toe</b> on the bed!",
+    "ko": "아야! 침대에 발가락을 찧었어!"
+   }
+  ],
+  "note": "이 동작만을 위한 동사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I think it's broken",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "고장 난 것 같아; 부러진 것 같아",
+  "meaning_en": "Something doesn't work or is broken.",
+  "examples": [
+   {
+    "en": "Don't use that chair. <b>I think it's broken</b>.",
+    "ko": "그 의자 쓰지 마. 부러진 것 같아."
+   }
+  ],
+  "note": "뼈에도 기계에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I tried my best",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "최선을 다했어",
+  "meaning_en": "You did all you could.",
+  "examples": [
+   {
+    "en": "I lost, but <b>I tried my best</b>.",
+    "ko": "졌지만 최선을 다했어."
+   }
+  ],
+  "note": "do my best도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I used to live here",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "나 예전에 여기 살았어",
+  "meaning_en": "You lived here before.",
+  "examples": [
+   {
+    "en": "See that house? <b>I used to live here</b>.",
+    "ko": "저 집 보여? 나 예전에 저기 살았어."
+   }
+  ],
+  "note": "used to는 지금은 아니라는 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I was here first",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "내가 먼저 왔어요",
+  "meaning_en": "You arrived before someone.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>I was here first</b>.",
+    "ko": "저기요, 제가 먼저 왔어요."
+   }
+  ],
+  "note": "새치기당했을 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I wasn't listening",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "못 들었어, 딴생각했어",
+  "meaning_en": "You didn't pay attention.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I wasn't listening</b>. What did you say?",
+    "ko": "미안, 딴생각했어. 뭐라고?"
+   }
+  ],
+  "note": "솔직하게 인정하는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'd like a refund",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "환불받고 싶어요",
+  "meaning_en": "Asking for money back.",
+  "examples": [
+   {
+    "en": "This is broken. <b>I'd like a refund</b>, please.",
+    "ko": "이거 고장 났어요. 환불받고 싶어요."
+   }
+  ],
+  "note": "교환은 exchange예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'd like to order",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "주문할게요",
+  "meaning_en": "Telling a waiter you're ready.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>I'd like to order</b>.",
+    "ko": "저기요, 주문할게요."
+   }
+  ],
+  "note": "I want to보다 공손해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'll be right there",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "금방 갈게",
+  "meaning_en": "You'll come in a moment.",
+  "examples": [
+   {
+    "en": "Dinner! — <b>I'll be right there</b>!",
+    "ko": "밥 먹어! — 금방 갈게!"
+   }
+  ],
+  "note": "부르는 소리에 답할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'll eat it later",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "나중에 먹을게",
+  "meaning_en": "You'll have it another time.",
+  "examples": [
+   {
+    "en": "Put it in the fridge. <b>I'll eat it later</b>.",
+    "ko": "냉장고에 넣어 둬. 나중에 먹을게."
+   }
+  ],
+  "note": "later는 나중에예요."
+ }
+]

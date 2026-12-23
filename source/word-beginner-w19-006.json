@@ -1,21 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "safe",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "안전한",
-  "meaning_en": "Not in danger.",
-  "examples": [
-   {
-    "en": "Is it <b>safe</b> to swim here?",
-    "ko": "여기서 수영해도 안전해?"
-   }
-  ],
-  "note": "명사 safe는 금고예요."
- },
- {
-  "level": "beginner",
   "expression": "healthy",
   "type": "단어 · 형용사",
   "context": "건강",
@@ -61,81 +46,6 @@
  },
  {
   "level": "beginner",
-  "expression": "dry",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "마른, 건조한",
-  "meaning_en": "Not wet.",
-  "examples": [
-   {
-    "en": "The air is <b>dry</b> in winter.",
-    "ko": "겨울엔 공기가 건조해."
-   }
-  ],
-  "note": "동사로 말리다예요."
- },
- {
-  "level": "beginner",
-  "expression": "soft",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "부드러운",
-  "meaning_en": "Not hard; smooth.",
-  "examples": [
-   {
-    "en": "This pillow is so <b>soft</b>.",
-    "ko": "이 베개 정말 푹신하다."
-   }
-  ],
-  "note": "soft drink는 탄산음료예요."
- },
- {
-  "level": "beginner",
-  "expression": "important",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "중요한",
-  "meaning_en": "Having great value or meaning.",
-  "examples": [
-   {
-    "en": "This is very <b>important</b>.",
-    "ko": "이건 아주 중요해."
-   }
-  ],
-  "note": "명사는 importance예요."
- },
- {
-  "level": "beginner",
-  "expression": "interesting",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "흥미로운, 재미있는",
-  "meaning_en": "Making you want to know more.",
-  "examples": [
-   {
-    "en": "That's an <b>interesting</b> idea.",
-    "ko": "그거 흥미로운 생각이다."
-   }
-  ],
-  "note": "interested는 관심 있는이에요."
- },
- {
-  "level": "beginner",
-  "expression": "sorry",
-  "type": "단어 · 형용사",
-  "context": "감정",
-  "meaning_ko": "미안한, 안된",
-  "meaning_en": "Feeling bad about something.",
-  "examples": [
-   {
-    "en": "I'm <b>sorry</b> I'm late.",
-    "ko": "늦어서 미안해."
-   }
-  ],
-  "note": "I'm sorry to hear that은 안됐다예요."
- },
- {
-  "level": "beginner",
   "expression": "ready",
   "type": "단어 · 형용사",
   "context": "일상",
@@ -148,21 +58,6 @@
    }
   ],
   "note": "get ready는 준비하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "sure",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "확실한",
-  "meaning_en": "Certain.",
-  "examples": [
-   {
-    "en": "Are you <b>sure</b>?",
-    "ko": "확실해?"
-   }
-  ],
-  "note": "Sure!는 물론이지!예요."
  },
  {
   "level": "beginner",
@@ -196,36 +91,6 @@
  },
  {
   "level": "beginner",
-  "expression": "fat",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "뚱뚱한, 기름진",
-  "meaning_en": "Having a lot of body fat.",
-  "examples": [
-   {
-    "en": "My cat is getting <b>fat</b>.",
-    "ko": "우리 고양이가 살찌고 있어."
-   }
-  ],
-  "note": "사람에게 쓰면 무례할 수 있어요."
- },
- {
-  "level": "beginner",
-  "expression": "smart",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "똑똑한",
-  "meaning_en": "Clever.",
-  "examples": [
-   {
-    "en": "She's a <b>smart</b> girl.",
-    "ko": "그녀는 똑똑한 아이야."
-   }
-  ],
-  "note": "smartphone의 smart예요."
- },
- {
-  "level": "beginner",
   "expression": "favorite",
   "type": "단어 · 형용사",
   "context": "일상",
@@ -238,306 +103,6 @@
    }
   ],
   "note": "영국 철자는 favourite예요."
- },
- {
-  "level": "beginner",
-  "expression": "real",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "진짜의",
-  "meaning_en": "True; not fake.",
-  "examples": [
-   {
-    "en": "Is this a <b>real</b> diamond?",
-    "ko": "이거 진짜 다이아몬드야?"
-   }
-  ],
-  "note": "really는 정말로예요."
- },
- {
-  "level": "beginner",
-  "expression": "perfect",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "완벽한",
-  "meaning_en": "Without any mistakes.",
-  "examples": [
-   {
-    "en": "The weather is <b>perfect</b>.",
-    "ko": "날씨가 완벽해."
-   }
-  ],
-  "note": "Perfect!는 딱 좋아!예요."
- },
- {
-  "level": "beginner",
-  "expression": "great",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "훌륭한, 아주 좋은",
-  "meaning_en": "Very good.",
-  "examples": [
-   {
-    "en": "You did a <b>great</b> job.",
-    "ko": "정말 잘했어."
-   }
-  ],
-  "note": "great-grandmother는 증조할머니예요."
- },
- {
-  "level": "beginner",
-  "expression": "okay",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "괜찮은",
-  "meaning_en": "All right.",
-  "examples": [
-   {
-    "en": "Are you <b>okay</b>?",
-    "ko": "괜찮아?"
-   }
-  ],
-  "note": "OK로도 써요."
- },
- {
-  "level": "beginner",
-  "expression": "always",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "항상",
-  "meaning_en": "At all times.",
-  "examples": [
-   {
-    "en": "I <b>always</b> drink coffee in the morning.",
-    "ko": "나는 항상 아침에 커피를 마셔."
-   }
-  ],
-  "note": "never의 반대예요."
- },
- {
-  "level": "beginner",
-  "expression": "never",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "절대 ~않다",
-  "meaning_en": "Not at any time.",
-  "examples": [
-   {
-    "en": "I <b>never</b> eat breakfast.",
-    "ko": "나는 아침을 절대 안 먹어."
-   }
-  ],
-  "note": "Never mind는 신경 쓰지 마예요."
- },
- {
-  "level": "beginner",
-  "expression": "often",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "자주",
-  "meaning_en": "Many times.",
-  "examples": [
-   {
-    "en": "I <b>often</b> go to the park.",
-    "ko": "나는 공원에 자주 가."
-   }
-  ],
-  "note": "how often은 얼마나 자주예요."
- },
- {
-  "level": "beginner",
-  "expression": "sometimes",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "가끔",
-  "meaning_en": "Not always; now and then.",
-  "examples": [
-   {
-    "en": "I <b>sometimes</b> cook at home.",
-    "ko": "가끔 집에서 요리해."
-   }
-  ],
-  "note": "some time과 구분하세요."
- },
- {
-  "level": "beginner",
-  "expression": "again",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "다시",
-  "meaning_en": "One more time.",
-  "examples": [
-   {
-    "en": "Can you say that <b>again</b>?",
-    "ko": "다시 말해 줄래?"
-   }
-  ],
-  "note": "See you again은 또 봐요예요."
- },
- {
-  "level": "beginner",
-  "expression": "soon",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "곧",
-  "meaning_en": "In a short time.",
-  "examples": [
-   {
-    "en": "See you <b>soon</b>.",
-    "ko": "곧 보자."
-   }
-  ],
-  "note": "as soon as는 ~하자마자예요."
- },
- {
-  "level": "beginner",
-  "expression": "here",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "여기에",
-  "meaning_en": "In this place.",
-  "examples": [
-   {
-    "en": "Come <b>here</b>.",
-    "ko": "이리 와."
-   }
-  ],
-  "note": "Here you go는 여기 있어요예요."
- },
- {
-  "level": "beginner",
-  "expression": "there",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "거기에",
-  "meaning_en": "In that place.",
-  "examples": [
-   {
-    "en": "Put it over <b>there</b>.",
-    "ko": "저기에 둬."
-   }
-  ],
-  "note": "There is ~는 ~이 있다예요."
- },
- {
-  "level": "beginner",
-  "expression": "very",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "매우",
-  "meaning_en": "Extremely.",
-  "examples": [
-   {
-    "en": "It's <b>very</b> cold today.",
-    "ko": "오늘 매우 추워."
-   }
-  ],
-  "note": "Thank you very much처럼 써요."
- },
- {
-  "level": "beginner",
-  "expression": "really",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "정말로",
-  "meaning_en": "Truly; very.",
-  "examples": [
-   {
-    "en": "I <b>really</b> like it.",
-    "ko": "정말 좋아."
-   }
-  ],
-  "note": "Really?는 정말?이에요."
- },
- {
-  "level": "beginner",
-  "expression": "too",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "너무, ~도",
-  "meaning_en": "More than needed; also.",
-  "examples": [
-   {
-    "en": "It's <b>too</b> hot.",
-    "ko": "너무 더워."
-   }
-  ],
-  "note": "Me too는 나도예요."
- },
- {
-  "level": "beginner",
-  "expression": "also",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "또한",
-  "meaning_en": "In addition.",
-  "examples": [
-   {
-    "en": "She <b>also</b> speaks Japanese.",
-    "ko": "그녀는 일본어도 해."
-   }
-  ],
-  "note": "too보다 문장 중간에 와요."
- },
- {
-  "level": "beginner",
-  "expression": "together",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "함께",
-  "meaning_en": "With each other.",
-  "examples": [
-   {
-    "en": "Let's go <b>together</b>.",
-    "ko": "같이 가자."
-   }
-  ],
-  "note": "get together는 모이다예요."
- },
- {
-  "level": "beginner",
-  "expression": "quickly",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "빨리",
-  "meaning_en": "At a fast speed.",
-  "examples": [
-   {
-    "en": "Come <b>quickly</b>!",
-    "ko": "빨리 와!"
-   }
-  ],
-  "note": "quick의 부사예요."
- },
- {
-  "level": "beginner",
-  "expression": "slowly",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "천천히",
-  "meaning_en": "At a slow speed.",
-  "examples": [
-   {
-    "en": "Please speak <b>slowly</b>.",
-    "ko": "천천히 말해 주세요."
-   }
-  ],
-  "note": "slow의 부사예요."
- },
- {
-  "level": "beginner",
-  "expression": "tonight",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "오늘 밤에",
-  "meaning_en": "During this night.",
-  "examples": [
-   {
-    "en": "What are you doing <b>tonight</b>?",
-    "ko": "오늘 밤에 뭐 해?"
-   }
-  ],
-  "note": "명사로도 써요."
  },
  {
   "level": "beginner",
@@ -568,21 +133,6 @@
    }
   ],
   "note": "Just kidding은 농담이야예요."
- },
- {
-  "level": "beginner",
-  "expression": "only",
-  "type": "단어 · 부사",
-  "context": "일상",
-  "meaning_ko": "오직, ~만",
-  "meaning_en": "No more than.",
-  "examples": [
-   {
-    "en": "I <b>only</b> have five dollars.",
-    "ko": "5달러밖에 없어."
-   }
-  ],
-  "note": "형용사로 유일한이에요."
  },
  {
   "level": "beginner",
@@ -646,21 +196,6 @@
  },
  {
   "level": "beginner",
-  "expression": "kiss",
-  "type": "단어 · 동사",
-  "context": "관계",
-  "meaning_ko": "키스하다, 뽀뽀하다",
-  "meaning_en": "To touch with your lips.",
-  "examples": [
-   {
-    "en": "She <b>kissed</b> the baby.",
-    "ko": "그녀는 아기에게 뽀뽀했다."
-   }
-  ],
-  "note": "명사로도 써요."
- },
- {
-  "level": "beginner",
   "expression": "miss",
   "type": "단어 · 동사",
   "context": "감정",
@@ -673,21 +208,6 @@
    }
   ],
   "note": "miss the bus는 버스를 놓치다예요."
- },
- {
-  "level": "beginner",
-  "expression": "shop",
-  "type": "단어 · 동사",
-  "context": "쇼핑",
-  "meaning_ko": "쇼핑하다",
-  "meaning_en": "To look for and buy things.",
-  "examples": [
-   {
-    "en": "I like to <b>shop</b> online.",
-    "ko": "나는 온라인 쇼핑을 좋아해."
-   }
-  ],
-  "note": "명사로 가게예요."
  },
  {
   "level": "beginner",

@@ -76,36 +76,6 @@
  },
  {
   "level": "beginner",
-  "expression": "watch videos",
-  "type": "단어 · 연어",
-  "context": "SNS·인터넷",
-  "meaning_ko": "영상을 보다",
-  "meaning_en": "To look at videos.",
-  "examples": [
-   {
-    "en": "I <b>watch videos</b> on my phone.",
-    "ko": "폰으로 영상을 봐."
-   }
-  ],
-  "note": "video는 동영상이에요."
- },
- {
-  "level": "beginner",
-  "expression": "watch the news",
-  "type": "단어 · 연어",
-  "context": "뉴스",
-  "meaning_ko": "뉴스를 보다",
-  "meaning_en": "To see news on TV.",
-  "examples": [
-   {
-    "en": "My dad <b>watches the news</b> every night.",
-    "ko": "아빠는 매일 밤 뉴스를 보셔."
-   }
-  ],
-  "note": "news는 단수 취급해요."
- },
- {
-  "level": "beginner",
   "expression": "speak slowly",
   "type": "단어 · 연어",
   "context": "일상",
@@ -118,96 +88,6 @@
    }
   ],
   "note": "외국어 대화에서 꼭 필요한 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "draw a circle",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "원을 그리다",
-  "meaning_en": "To make a round shape on paper.",
-  "examples": [
-   {
-    "en": "<b>Draw a circle</b> on the paper.",
-    "ko": "종이에 원을 그려."
-   }
-  ],
-  "note": "circle은 원이에요."
- },
- {
-  "level": "beginner",
-  "expression": "color a picture",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "그림에 색칠하다",
-  "meaning_en": "To add colors to a drawing.",
-  "examples": [
-   {
-    "en": "The kids <b>colored a picture</b>.",
-    "ko": "아이들이 그림에 색칠했어."
-   }
-  ],
-  "note": "color는 색칠하다라는 동사도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "fold paper",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "종이를 접다",
-  "meaning_en": "To bend paper over.",
-  "examples": [
-   {
-    "en": "<b>Fold the paper</b> in half.",
-    "ko": "종이를 반으로 접어."
-   }
-  ],
-  "note": "origami는 종이접기예요."
- },
- {
-  "level": "beginner",
-  "expression": "count to ten",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "열까지 세다",
-  "meaning_en": "To say numbers from one to ten.",
-  "examples": [
-   {
-    "en": "Can you <b>count to ten</b> in English?",
-    "ko": "영어로 열까지 셀 수 있어?"
-   }
-  ],
-  "note": "화를 참을 때도 써요."
- },
- {
-  "level": "beginner",
-  "expression": "count money",
-  "type": "단어 · 연어",
-  "context": "돈",
-  "meaning_ko": "돈을 세다",
-  "meaning_en": "To find out how much money there is.",
-  "examples": [
-   {
-    "en": "She <b>counted</b> the <b>money</b> twice.",
-    "ko": "그녀는 돈을 두 번 셌어."
-   }
-  ],
-  "note": "count는 세다예요."
- },
- {
-  "level": "beginner",
-  "expression": "say hello",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "인사하다",
-  "meaning_en": "To greet someone.",
-  "examples": [
-   {
-    "en": "<b>Say hello</b> to your mom for me.",
-    "ko": "어머니께 안부 전해 줘."
-   }
-  ],
-  "note": "say hello to ~는 안부 전하다예요."
  },
  {
   "level": "beginner",
@@ -241,96 +121,6 @@
  },
  {
   "level": "beginner",
-  "expression": "say yes",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "좋다고 하다",
-  "meaning_en": "To agree.",
-  "examples": [
-   {
-    "en": "She <b>said yes</b>!",
-    "ko": "그녀가 좋다고 했어!"
-   }
-  ],
-  "note": "청혼 승낙에도 써요."
- },
- {
-  "level": "beginner",
-  "expression": "say no",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "싫다고 하다",
-  "meaning_en": "To refuse.",
-  "examples": [
-   {
-    "en": "It's okay to <b>say no</b>.",
-    "ko": "싫다고 해도 괜찮아."
-   }
-  ],
-  "note": "거절할 때 써요."
- },
- {
-  "level": "beginner",
-  "expression": "help a friend",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "친구를 돕다",
-  "meaning_en": "To give a friend help.",
-  "examples": [
-   {
-    "en": "I <b>helped a friend</b> move.",
-    "ko": "친구 이사를 도와줬어."
-   }
-  ],
-  "note": "help는 돕다예요."
- },
- {
-  "level": "beginner",
-  "expression": "help my mom",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "엄마를 돕다",
-  "meaning_en": "To help your mother.",
-  "examples": [
-   {
-    "en": "I <b>help my mom</b> cook.",
-    "ko": "나는 엄마 요리를 도와."
-   }
-  ],
-  "note": "help + 사람 + 동사원형이에요."
- },
- {
-  "level": "beginner",
-  "expression": "thank a friend",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "친구에게 고마워하다",
-  "meaning_en": "To say thanks to a friend.",
-  "examples": [
-   {
-    "en": "I <b>thanked a friend</b> for the gift.",
-    "ko": "친구한테 선물 고맙다고 했어."
-   }
-  ],
-  "note": "thank A for B 형태예요."
- },
- {
-  "level": "beginner",
-  "expression": "hug my mom",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "엄마를 안아 드리다",
-  "meaning_en": "To put your arms around your mother.",
-  "examples": [
-   {
-    "en": "I <b>hugged my mom</b> at the airport.",
-    "ko": "공항에서 엄마를 안아 드렸어."
-   }
-  ],
-  "note": "hug는 포옹이에요."
- },
- {
-  "level": "beginner",
   "expression": "kiss goodnight",
   "type": "단어 · 연어",
   "context": "관계",
@@ -358,81 +148,6 @@
    }
   ],
   "note": "laugh at someone은 비웃다예요."
- },
- {
-  "level": "beginner",
-  "expression": "cry a lot",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "많이 울다",
-  "meaning_en": "To cry many times.",
-  "examples": [
-   {
-    "en": "The baby <b>cries a lot</b> at night.",
-    "ko": "아기가 밤에 많이 울어."
-   }
-  ],
-  "note": "cry는 울다예요."
- },
- {
-  "level": "beginner",
-  "expression": "shout loudly",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "크게 소리치다",
-  "meaning_en": "To yell.",
-  "examples": [
-   {
-    "en": "He <b>shouted loudly</b> for help.",
-    "ko": "그는 도와 달라고 크게 소리쳤어."
-   }
-  ],
-  "note": "shout는 외치다예요."
- },
- {
-  "level": "beginner",
-  "expression": "clean the table",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "식탁을 닦다",
-  "meaning_en": "To wipe the table clean.",
-  "examples": [
-   {
-    "en": "Please <b>clean the table</b> after dinner.",
-    "ko": "저녁 먹고 식탁 닦아 줘."
-   }
-  ],
-  "note": "clean은 청소하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "clean the kitchen",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "부엌을 청소하다",
-  "meaning_en": "To tidy the kitchen.",
-  "examples": [
-   {
-    "en": "I <b>cleaned the kitchen</b> this morning.",
-    "ko": "오늘 아침에 부엌을 청소했어."
-   }
-  ],
-  "note": "kitchen은 부엌이에요."
- },
- {
-  "level": "beginner",
-  "expression": "clean the bathroom",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "화장실을 청소하다",
-  "meaning_en": "To clean the room with the toilet.",
-  "examples": [
-   {
-    "en": "It's my turn to <b>clean the bathroom</b>.",
-    "ko": "이번엔 내가 화장실 청소할 차례야."
-   }
-  ],
-  "note": "bathroom은 욕실, 화장실이에요."
  },
  {
   "level": "beginner",
@@ -511,36 +226,6 @@
  },
  {
   "level": "beginner",
-  "expression": "feel hungry",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "배고프다",
-  "meaning_en": "To want food.",
-  "examples": [
-   {
-    "en": "I <b>feel hungry</b> already.",
-    "ko": "벌써 배고파."
-   }
-  ],
-  "note": "hungry는 배고픈이에요."
- },
- {
-  "level": "beginner",
-  "expression": "feel thirsty",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "목마르다",
-  "meaning_en": "To want a drink.",
-  "examples": [
-   {
-    "en": "I <b>feel thirsty</b>. Is there water?",
-    "ko": "목말라. 물 있어?"
-   }
-  ],
-  "note": "thirsty는 목마른이에요."
- },
- {
-  "level": "beginner",
   "expression": "feel bored",
   "type": "단어 · 연어",
   "context": "감정",
@@ -586,51 +271,6 @@
  },
  {
   "level": "beginner",
-  "expression": "go to the bank",
-  "type": "단어 · 연어",
-  "context": "돈",
-  "meaning_ko": "은행에 가다",
-  "meaning_en": "To visit a bank.",
-  "examples": [
-   {
-    "en": "I need to <b>go to the bank</b>.",
-    "ko": "은행에 가야 해."
-   }
-  ],
-  "note": "bank는 은행이에요."
- },
- {
-  "level": "beginner",
-  "expression": "go to the mall",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "쇼핑몰에 가다",
-  "meaning_en": "To visit a shopping center.",
-  "examples": [
-   {
-    "en": "Let's <b>go to the mall</b> on Saturday.",
-    "ko": "토요일에 쇼핑몰 가자."
-   }
-  ],
-  "note": "mall은 쇼핑몰이에요."
- },
- {
-  "level": "beginner",
-  "expression": "go to the market",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "시장에 가다",
-  "meaning_en": "To visit a market.",
-  "examples": [
-   {
-    "en": "My mom <b>goes to the market</b> every morning.",
-    "ko": "엄마는 매일 아침 시장에 가셔."
-   }
-  ],
-  "note": "market은 시장이에요."
- },
- {
-  "level": "beginner",
   "expression": "buy groceries",
   "type": "단어 · 연어",
   "context": "쇼핑",
@@ -658,50 +298,5 @@
    }
   ],
   "note": "예배 목적이면 the를 안 써요."
- },
- {
-  "level": "beginner",
-  "expression": "go to a party",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "파티에 가다",
-  "meaning_en": "To attend a party.",
-  "examples": [
-   {
-    "en": "I'm <b>going to a party</b> tonight.",
-    "ko": "오늘 밤에 파티 가."
-   }
-  ],
-  "note": "party는 파티예요."
- },
- {
-  "level": "beginner",
-  "expression": "go to a wedding",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "결혼식에 가다",
-  "meaning_en": "To attend a wedding.",
-  "examples": [
-   {
-    "en": "We <b>went to a wedding</b> last weekend.",
-    "ko": "지난 주말에 결혼식에 갔어."
-   }
-  ],
-  "note": "wedding은 결혼식이에요."
- },
- {
-  "level": "beginner",
-  "expression": "go to the airport",
-  "type": "단어 · 연어",
-  "context": "여행",
-  "meaning_ko": "공항에 가다",
-  "meaning_en": "To travel to the airport.",
-  "examples": [
-   {
-    "en": "I'll <b>go to the airport</b> by bus.",
-    "ko": "버스 타고 공항에 갈 거야."
-   }
-  ],
-  "note": "airport는 공항이에요."
  }
 ]

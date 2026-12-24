@@ -1,51 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "today's date",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "오늘 날짜",
-  "meaning_en": "The date of today.",
-  "examples": [
-   {
-    "en": "What's <b>today's date</b>?",
-    "ko": "오늘 며칠이야?"
-   }
-  ],
-  "note": "date는 날짜예요."
- },
- {
-  "level": "beginner",
-  "expression": "open your mouth",
-  "type": "단어 · 연어",
-  "context": "건강",
-  "meaning_ko": "입을 벌리다",
-  "meaning_en": "To move your lips apart.",
-  "examples": [
-   {
-    "en": "<b>Open your mouth</b> and say \"ah.\"",
-    "ko": "입을 벌리고 '아' 해 보세요."
-   }
-  ],
-  "note": "병원에서 자주 듣는 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "close your eyes",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "눈을 감다",
-  "meaning_en": "To shut your eyes.",
-  "examples": [
-   {
-    "en": "<b>Close your eyes</b> and make a wish.",
-    "ko": "눈을 감고 소원을 빌어."
-   }
-  ],
-  "note": "close는 닫다, 감다예요."
- },
- {
-  "level": "beginner",
   "expression": "full marks",
   "type": "단어 · 연어",
   "context": "학교",

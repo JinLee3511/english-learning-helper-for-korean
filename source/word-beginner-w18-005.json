@@ -1,21 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "cafe",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "카페",
-  "meaning_en": "A small place serving coffee and light food.",
-  "examples": [
-   {
-    "en": "Let's meet at the <b>cafe</b> on the corner.",
-    "ko": "모퉁이 카페에서 만나자."
-   }
-  ],
-  "note": "café로 쓰기도 해요."
- },
- {
-  "level": "beginner",
   "expression": "gym",
   "type": "단어 · 명사",
   "context": "건강",
@@ -31,36 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "swimming pool",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "수영장",
-  "meaning_en": "A pool of water for swimming.",
-  "examples": [
-   {
-    "en": "The hotel has a <b>swimming pool</b>.",
-    "ko": "그 호텔엔 수영장이 있다."
-   }
-  ],
-  "note": "pool만 써도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "lake",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "호수",
-  "meaning_en": "A large area of water surrounded by land.",
-  "examples": [
-   {
-    "en": "We went fishing on the <b>lake</b>.",
-    "ko": "호수에서 낚시를 했다."
-   }
-  ],
-  "note": "pond는 연못이에요."
- },
- {
-  "level": "beginner",
   "expression": "island",
   "type": "단어 · 명사",
   "context": "여행",
@@ -73,66 +28,6 @@
    }
   ],
   "note": "s는 소리 나지 않아요."
- },
- {
-  "level": "beginner",
-  "expression": "forest",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "숲",
-  "meaning_en": "A large area of trees.",
-  "examples": [
-   {
-    "en": "Don't get lost in the <b>forest</b>.",
-    "ko": "숲에서 길 잃지 마."
-   }
-  ],
-  "note": "woods는 작은 숲이에요."
- },
- {
-  "level": "beginner",
-  "expression": "town",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "마을, 소도시",
-  "meaning_en": "A place with houses and shops, smaller than a city.",
-  "examples": [
-   {
-    "en": "I grew up in a small <b>town</b>.",
-    "ko": "나는 작은 마을에서 자랐다."
-   }
-  ],
-  "note": "downtown은 시내예요."
- },
- {
-  "level": "beginner",
-  "expression": "village",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "마을, 시골 마을",
-  "meaning_en": "A very small town in the country.",
-  "examples": [
-   {
-    "en": "The <b>village</b> has only one shop.",
-    "ko": "그 마을엔 가게가 하나뿐이다."
-   }
-  ],
-  "note": "villager는 마을 사람이에요."
- },
- {
-  "level": "beginner",
-  "expression": "bridge",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "다리",
-  "meaning_en": "A structure that crosses over water or a road.",
-  "examples": [
-   {
-    "en": "We walked across the <b>bridge</b>.",
-    "ko": "다리를 걸어서 건넜다."
-   }
-  ],
-  "note": "cross that bridge는 그때 가서 생각하다예요."
  },
  {
   "level": "beginner",
@@ -166,21 +61,6 @@
  },
  {
   "level": "beginner",
-  "expression": "frog",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "개구리",
-  "meaning_en": "A small green animal that jumps.",
-  "examples": [
-   {
-    "en": "<b>Frogs</b> croak at night.",
-    "ko": "개구리가 밤에 운다."
-   }
-  ],
-  "note": "frog in my throat은 목이 잠긴 상태예요."
- },
- {
-  "level": "beginner",
   "expression": "turtle",
   "type": "단어 · 명사",
   "context": "일상",
@@ -196,36 +76,6 @@
  },
  {
   "level": "beginner",
-  "expression": "butterfly",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "나비",
-  "meaning_en": "An insect with colorful wings.",
-  "examples": [
-   {
-    "en": "A <b>butterfly</b> landed on my hand.",
-    "ko": "나비가 내 손에 앉았다."
-   }
-  ],
-  "note": "butterflies in my stomach은 긴장감이에요."
- },
- {
-  "level": "beginner",
-  "expression": "bee",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "벌",
-  "meaning_en": "A flying insect that makes honey.",
-  "examples": [
-   {
-    "en": "A <b>bee</b> stung me.",
-    "ko": "벌에 쏘였다."
-   }
-  ],
-  "note": "busy as a bee는 아주 바쁜이에요."
- },
- {
-  "level": "beginner",
   "expression": "ant",
   "type": "단어 · 명사",
   "context": "일상",
@@ -238,35 +88,5 @@
    }
   ],
   "note": "aunt와 발음이 비슷해요."
- },
- {
-  "level": "beginner",
-  "expression": "spider",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "거미",
-  "meaning_en": "A small animal with eight legs.",
-  "examples": [
-   {
-    "en": "A <b>spider</b> made a web in the corner.",
-    "ko": "거미가 구석에 거미줄을 쳤다."
-   }
-  ],
-  "note": "web은 거미줄이에요."
- },
- {
-  "level": "beginner",
-  "expression": "cloud",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "구름",
-  "meaning_en": "A white or gray mass in the sky.",
-  "examples": [
-   {
-    "en": "Dark <b>clouds</b> are coming.",
-    "ko": "먹구름이 몰려온다."
-   }
-  ],
-  "note": "cloudy는 흐린이에요."
  }
 ]

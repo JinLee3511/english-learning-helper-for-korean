@@ -1,21 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "take a photo",
-  "type": "단어 · 연어",
-  "context": "여행",
-  "meaning_ko": "사진을 찍다",
-  "meaning_en": "To use a camera to make a picture.",
-  "examples": [
-   {
-    "en": "Can you <b>take a photo</b> of us?",
-    "ko": "저희 사진 좀 찍어 주실래요?"
-   }
-  ],
-  "note": "take a picture도 같아요."
- },
- {
-  "level": "beginner",
   "expression": "take a test",
   "type": "단어 · 연어",
   "context": "학교",
@@ -28,21 +13,6 @@
    }
   ],
   "note": "make a test는 시험을 출제하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "take a walk",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "산책하다",
-  "meaning_en": "To go for a walk.",
-  "examples": [
-   {
-    "en": "Let's <b>take a walk</b> after dinner.",
-    "ko": "저녁 먹고 산책하자."
-   }
-  ],
-  "note": "go for a walk도 같아요."
  },
  {
   "level": "beginner",
@@ -181,36 +151,6 @@
  },
  {
   "level": "beginner",
-  "expression": "have fun",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "재미있게 놀다",
-  "meaning_en": "To enjoy yourself.",
-  "examples": [
-   {
-    "en": "<b>Have fun</b> at the party!",
-    "ko": "파티에서 재밌게 놀아!"
-   }
-  ],
-  "note": "헤어질 때 자주 하는 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "have lunch",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "점심을 먹다",
-  "meaning_en": "To eat lunch.",
-  "examples": [
-   {
-    "en": "Let's <b>have lunch</b> together.",
-    "ko": "같이 점심 먹자."
-   }
-  ],
-  "note": "have는 먹다라는 뜻도 있어요."
- },
- {
-  "level": "beginner",
   "expression": "have breakfast",
   "type": "단어 · 연어",
   "context": "음식",
@@ -223,21 +163,6 @@
    }
   ],
   "note": "식사 앞에 a를 안 붙여요."
- },
- {
-  "level": "beginner",
-  "expression": "have dinner",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "저녁을 먹다",
-  "meaning_en": "To eat dinner.",
-  "examples": [
-   {
-    "en": "What time do you <b>have dinner</b>?",
-    "ko": "저녁 몇 시에 먹어?"
-   }
-  ],
-  "note": "have a nice dinner처럼 형용사가 붙으면 a를 써요."
  },
  {
   "level": "beginner",
@@ -313,21 +238,6 @@
    }
   ],
   "note": "I have no idea는 전혀 몰라예요."
- },
- {
-  "level": "beginner",
-  "expression": "do homework",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "숙제하다",
-  "meaning_en": "To work on school tasks at home.",
-  "examples": [
-   {
-    "en": "I <b>do homework</b> after school.",
-    "ko": "방과 후에 숙제를 해."
-   }
-  ],
-  "note": "make homework는 틀린 표현이에요."
  },
  {
   "level": "beginner",

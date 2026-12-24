@@ -1,36 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "first prize",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "1등 상",
-  "meaning_en": "The top award.",
-  "examples": [
-   {
-    "en": "She won <b>first prize</b> in the contest.",
-    "ko": "그녀는 대회에서 1등 상을 받았다."
-   }
-  ],
-  "note": "prize는 상이에요."
- },
- {
-  "level": "beginner",
-  "expression": "second prize",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "2등 상",
-  "meaning_en": "The award for second place.",
-  "examples": [
-   {
-    "en": "Our team got <b>second prize</b>.",
-    "ko": "우리 팀이 2등 상을 받았다."
-   }
-  ],
-  "note": "runner-up은 준우승자예요."
- },
- {
-  "level": "beginner",
   "expression": "school play",
   "type": "단어 · 연어",
   "context": "학교",
@@ -76,156 +46,6 @@
  },
  {
   "level": "beginner",
-  "expression": "blank page",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "빈 페이지",
-  "meaning_en": "A page with nothing on it.",
-  "examples": [
-   {
-    "en": "Start on a <b>blank page</b>.",
-    "ko": "빈 페이지에서 시작해."
-   }
-  ],
-  "note": "blank는 빈이에요."
- },
- {
-  "level": "beginner",
-  "expression": "page number",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "쪽 번호",
-  "meaning_en": "The number on a page.",
-  "examples": [
-   {
-    "en": "What's the <b>page number</b>?",
-    "ko": "몇 쪽이에요?"
-   }
-  ],
-  "note": "page는 쪽이에요."
- },
- {
-  "level": "beginner",
-  "expression": "right answer",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "정답",
-  "meaning_en": "The correct answer.",
-  "examples": [
-   {
-    "en": "That's the <b>right answer</b>!",
-    "ko": "그게 정답이야!"
-   }
-  ],
-  "note": "wrong answer는 오답이에요."
- },
- {
-  "level": "beginner",
-  "expression": "correct answer",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "맞는 답",
-  "meaning_en": "The answer that is right.",
-  "examples": [
-   {
-    "en": "Circle the <b>correct answer</b>.",
-    "ko": "맞는 답에 동그라미 하세요."
-   }
-  ],
-  "note": "correct는 정확한이에요."
- },
- {
-  "level": "beginner",
-  "expression": "share toys",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "장난감을 나눠 쓰다",
-  "meaning_en": "To let others play with your toys.",
-  "examples": [
-   {
-    "en": "Kids should learn to <b>share toys</b>.",
-    "ko": "아이들은 장난감을 나눠 쓰는 법을 배워야 한다."
-   }
-  ],
-  "note": "share는 나누다예요."
- },
- {
-  "level": "beginner",
-  "expression": "pick up toys",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "장난감을 줍다",
-  "meaning_en": "To lift toys from the floor.",
-  "examples": [
-   {
-    "en": "Please <b>pick up</b> your <b>toys</b>.",
-    "ko": "장난감 좀 주워."
-   }
-  ],
-  "note": "pick up은 줍다예요."
- },
- {
-  "level": "beginner",
-  "expression": "put away toys",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "장난감을 치우다",
-  "meaning_en": "To put toys back where they belong.",
-  "examples": [
-   {
-    "en": "<b>Put away</b> your <b>toys</b> before dinner.",
-    "ko": "저녁 먹기 전에 장난감 치워."
-   }
-  ],
-  "note": "put away는 정리하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "feed the fish",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "물고기 밥을 주다",
-  "meaning_en": "To give food to fish.",
-  "examples": [
-   {
-    "en": "It's my job to <b>feed the fish</b>.",
-    "ko": "물고기 밥 주는 건 내 일이다."
-   }
-  ],
-  "note": "feed는 먹이를 주다예요."
- },
- {
-  "level": "beginner",
-  "expression": "walk to the park",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "공원까지 걸어가다",
-  "meaning_en": "To go to the park on foot.",
-  "examples": [
-   {
-    "en": "Let's <b>walk to the park</b>.",
-    "ko": "공원까지 걸어가자."
-   }
-  ],
-  "note": "walk는 걷다예요."
- },
- {
-  "level": "beginner",
-  "expression": "ride a scooter",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "킥보드를 타다",
-  "meaning_en": "To travel on a scooter.",
-  "examples": [
-   {
-    "en": "My son loves to <b>ride a scooter</b>.",
-    "ko": "아들은 킥보드 타는 걸 좋아한다."
-   }
-  ],
-  "note": "kickboard는 콩글리시예요."
- },
- {
-  "level": "beginner",
   "expression": "play tag",
   "type": "단어 · 연어",
   "context": "일상",
@@ -256,36 +76,6 @@
  },
  {
   "level": "beginner",
-  "expression": "make a snowball",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "눈뭉치를 만들다",
-  "meaning_en": "To press snow into a ball.",
-  "examples": [
-   {
-    "en": "He <b>made a snowball</b> and threw it.",
-    "ko": "그는 눈뭉치를 만들어 던졌다."
-   }
-  ],
-  "note": "snowball fight는 눈싸움이에요."
- },
- {
-  "level": "beginner",
-  "expression": "fly a paper plane",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "종이비행기를 날리다",
-  "meaning_en": "To throw a folded paper plane.",
-  "examples": [
-   {
-    "en": "We <b>flew paper planes</b> in the park.",
-    "ko": "공원에서 종이비행기를 날렸다."
-   }
-  ],
-  "note": "paper plane은 종이비행기예요."
- },
- {
-  "level": "beginner",
   "expression": "come inside",
   "type": "단어 · 연어",
   "context": "일상",
@@ -298,96 +88,6 @@
    }
   ],
   "note": "come in과 비슷해요."
- },
- {
-  "level": "beginner",
-  "expression": "stay inside",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "실내에 있다",
-  "meaning_en": "To not go out.",
-  "examples": [
-   {
-    "en": "We <b>stayed inside</b> because of the storm.",
-    "ko": "폭풍 때문에 실내에 있었다."
-   }
-  ],
-  "note": "stay in도 같아요."
- },
- {
-  "level": "beginner",
-  "expression": "eat outside",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "밖에서 먹다",
-  "meaning_en": "To have a meal outdoors.",
-  "examples": [
-   {
-    "en": "Let's <b>eat outside</b> today.",
-    "ko": "오늘은 밖에서 먹자."
-   }
-  ],
-  "note": "outside는 밖에서예요."
- },
- {
-  "level": "beginner",
-  "expression": "wait outside",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "밖에서 기다리다",
-  "meaning_en": "To wait outside a building.",
-  "examples": [
-   {
-    "en": "I'll <b>wait outside</b>.",
-    "ko": "밖에서 기다릴게."
-   }
-  ],
-  "note": "wait for는 ~을 기다리다예요."
- },
- {
-  "level": "beginner",
-  "expression": "talk loudly",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "크게 말하다",
-  "meaning_en": "To speak with a loud voice.",
-  "examples": [
-   {
-    "en": "Please don't <b>talk loudly</b> in the library.",
-    "ko": "도서관에서는 크게 떠들지 마세요."
-   }
-  ],
-  "note": "loudly는 크게예요."
- },
- {
-  "level": "beginner",
-  "expression": "speak quietly",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "조용히 말하다",
-  "meaning_en": "To talk in a soft voice.",
-  "examples": [
-   {
-    "en": "<b>Speak quietly</b>; the baby is sleeping.",
-    "ko": "조용히 말해, 아기 자고 있어."
-   }
-  ],
-  "note": "quietly는 조용히예요."
- },
- {
-  "level": "beginner",
-  "expression": "cry loudly",
-  "type": "단어 · 연어",
-  "context": "감정",
-  "meaning_ko": "큰 소리로 울다",
-  "meaning_en": "To cry with a lot of noise.",
-  "examples": [
-   {
-    "en": "The baby <b>cried loudly</b> all night.",
-    "ko": "아기가 밤새 크게 울었다."
-   }
-  ],
-  "note": "cry는 울다예요."
  },
  {
   "level": "beginner",
@@ -436,36 +136,6 @@
  },
  {
   "level": "beginner",
-  "expression": "eat fast",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "빨리 먹다",
-  "meaning_en": "To eat quickly.",
-  "examples": [
-   {
-    "en": "Don't <b>eat</b> so <b>fast</b>.",
-    "ko": "그렇게 빨리 먹지 마."
-   }
-  ],
-  "note": "eat slowly는 천천히 먹다예요."
- },
- {
-  "level": "beginner",
-  "expression": "drive slowly",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "천천히 운전하다",
-  "meaning_en": "To drive at a low speed.",
-  "examples": [
-   {
-    "en": "<b>Drive slowly</b> near schools.",
-    "ko": "학교 근처에서는 천천히 운전해라."
-   }
-  ],
-  "note": "slowly는 천천히예요."
- },
- {
-  "level": "beginner",
   "expression": "think hard",
   "type": "단어 · 연어",
   "context": "학교",
@@ -508,21 +178,6 @@
    }
   ],
   "note": "work hard, play hard는 유명한 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "practice every day",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "매일 연습하다",
-  "meaning_en": "To practice daily.",
-  "examples": [
-   {
-    "en": "You need to <b>practice every day</b>.",
-    "ko": "매일 연습해야 해."
-   }
-  ],
-  "note": "practice는 연습하다예요."
  },
  {
   "level": "beginner",

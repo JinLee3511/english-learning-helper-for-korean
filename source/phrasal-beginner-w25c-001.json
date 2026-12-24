@@ -1,0 +1,347 @@
+[
+ {
+  "level": "beginner",
+  "expression": "Pop some popcorn",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "팝콘을 튀기다",
+  "meaning_en": "To make popcorn.",
+  "examples": [
+   {
+    "en": "I'll <b>pop some popcorn</b> for the movie.",
+    "ko": "영화 보게 팝콘 튀길게."
+   }
+  ],
+  "note": "pop은 톡톡 튀기다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Pack up the car",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "차에 짐을 다 싣다",
+  "meaning_en": "To put all your things in the car.",
+  "examples": [
+   {
+    "en": "We <b>packed up the car</b> and left.",
+    "ko": "우리는 차에 짐을 싣고 떠났어."
+   }
+  ],
+  "note": "여행 출발 장면에 어울려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Polish off a pizza",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "피자를 싹 먹어 치우다",
+  "meaning_en": "To eat a whole pizza fast.",
+  "examples": [
+   {
+    "en": "We <b>polished off a pizza</b> in minutes.",
+    "ko": "몇 분 만에 피자를 해치웠어."
+   }
+  ],
+  "note": "polish는 원래 윤내다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Take your time getting ready",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "천천히 준비하다",
+  "meaning_en": "To get ready without hurry.",
+  "examples": [
+   {
+    "en": "<b>Take your time getting ready</b>. We're early.",
+    "ko": "천천히 준비해. 시간 많아."
+   }
+  ],
+  "note": "take your time -ing 꼴이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Scrape off the ice",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "얼음을 긁어내다",
+  "meaning_en": "To remove ice with a hard tool.",
+  "examples": [
+   {
+    "en": "I had to <b>scrape the ice off</b> my car.",
+    "ko": "차에 낀 얼음을 긁어내야 했어."
+   }
+  ],
+  "note": "겨울 아침 출근길 얘기예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Shake off the snow",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "눈을 털다",
+  "meaning_en": "To remove snow by shaking.",
+  "examples": [
+   {
+    "en": "<b>Shake off the snow</b> before you come in.",
+    "ko": "들어오기 전에 눈 털어."
+   }
+  ],
+  "note": "감기나 걱정을 떨치다도 shake off예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Sneak a cookie",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "쿠키를 몰래 집어 먹다",
+  "meaning_en": "To take a cookie secretly.",
+  "examples": [
+   {
+    "en": "Did you <b>sneak a cookie</b>?",
+    "ko": "너 쿠키 몰래 먹었지?"
+   }
+  ],
+  "note": "sneak은 몰래 하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Spread out a blanket",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "담요를 펴다",
+  "meaning_en": "To open a blanket on the ground.",
+  "examples": [
+   {
+    "en": "Let's <b>spread out a blanket</b> on the grass.",
+    "ko": "잔디에 담요 펴자."
+   }
+  ],
+  "note": "소풍 때 쓰기 좋아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Bundle up for winter",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "겨울옷으로 따뜻하게 껴입다",
+  "meaning_en": "To wear many warm clothes.",
+  "examples": [
+   {
+    "en": "You need to <b>bundle up for winter</b> in Chicago.",
+    "ko": "시카고에선 겨울에 단단히 껴입어야 해."
+   }
+  ],
+  "note": "bundle은 꾸러미예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Fill up fast",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "금방 차다",
+  "meaning_en": "To become full quickly.",
+  "examples": [
+   {
+    "en": "Come early. Seats <b>fill up fast</b>.",
+    "ko": "일찍 와. 자리가 금방 차."
+   }
+  ],
+  "note": "예약, 강좌에 자주 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Fold down the seat",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "의자를 눕혀 접다",
+  "meaning_en": "To push a car seat flat.",
+  "examples": [
+   {
+    "en": "<b>Fold down the seat</b> and it'll fit.",
+    "ko": "의자 접으면 들어갈 거야."
+   }
+  ],
+  "note": "차에 큰 짐 실을 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Sort out your clothes",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "옷을 정리하다",
+  "meaning_en": "To put clothes into groups.",
+  "examples": [
+   {
+    "en": "<b>Sort out your clothes</b> and give some away.",
+    "ko": "옷 정리해서 몇 벌은 나눠 줘."
+   }
+  ],
+  "note": "sort out은 문제 해결에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Sort through old photos",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "옛날 사진을 뒤적이며 정리하다",
+  "meaning_en": "To look at old photos one by one.",
+  "examples": [
+   {
+    "en": "We <b>sorted through old photos</b> all night.",
+    "ko": "우리는 밤새 옛날 사진을 정리했어."
+   }
+  ],
+  "note": "하나하나 살피는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Set out the chairs",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "의자를 늘어놓다",
+  "meaning_en": "To put chairs in place for an event.",
+  "examples": [
+   {
+    "en": "Can you help me <b>set out the chairs</b>?",
+    "ko": "의자 놓는 것 좀 도와줄래?"
+   }
+  ],
+  "note": "행사 준비할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Switch off your brain",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "머리를 비우다",
+  "meaning_en": "To stop thinking and relax.",
+  "examples": [
+   {
+    "en": "It's a good movie to <b>switch off your brain</b> to.",
+    "ko": "머리 비우고 보기 좋은 영화야."
+   }
+  ],
+  "note": "기계처럼 뇌를 끄는 거예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "See your friend off",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "친구를 배웅하다",
+  "meaning_en": "To say goodbye to a friend who is leaving.",
+  "examples": [
+   {
+    "en": "I went to the airport to <b>see my friend off</b>.",
+    "ko": "친구 배웅하러 공항에 갔어."
+   }
+  ],
+  "note": "배웅하다는 see off예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Get your coat off",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "외투를 벗다",
+  "meaning_en": "To remove your coat.",
+  "examples": [
+   {
+    "en": "<b>Get your coat off</b> and warm up.",
+    "ko": "외투 벗고 몸 좀 녹여."
+   }
+  ],
+  "note": "get off는 옷에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Go past the store",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "가게를 지나가다",
+  "meaning_en": "To pass the store.",
+  "examples": [
+   {
+    "en": "<b>Go past the store</b> and it's on your left.",
+    "ko": "가게 지나면 왼쪽에 있어요."
+   }
+  ],
+  "note": "길 안내에 유용해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Drop your bag off",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "가방을 맡기다",
+  "meaning_en": "To leave your bag at a place.",
+  "examples": [
+   {
+    "en": "You can <b>drop your bag off</b> at the hotel.",
+    "ko": "호텔에 가방 맡겨 둬도 돼."
+   }
+  ],
+  "note": "체크인 전에 유용한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Lift up the lid",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "뚜껑을 들어 올리다",
+  "meaning_en": "To raise the cover.",
+  "examples": [
+   {
+    "en": "<b>Lift up the lid</b> and look inside.",
+    "ko": "뚜껑 들고 안을 봐."
+   }
+  ],
+  "note": "변기 뚜껑도 lid예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Shut the door on me",
+  "type": "구동사",
+  "context": "감정",
+  "meaning_ko": "내 앞에서 문을 닫아 버리다",
+  "meaning_en": "To close the door in front of me.",
+  "examples": [
+   {
+    "en": "He <b>shut the door on me</b>!",
+    "ko": "걔가 내 앞에서 문을 닫아 버렸어!"
+   }
+  ],
+  "note": "거절당한 상황에도 비유로 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Talk through the plan",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "계획을 차근차근 얘기하다",
+  "meaning_en": "To discuss each part of a plan.",
+  "examples": [
+   {
+    "en": "Let's <b>talk through the plan</b> again.",
+    "ko": "계획을 다시 차근차근 얘기해 보자."
+   }
+  ],
+  "note": "through는 처음부터 끝까지예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Wrap a towel around you",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "몸에 수건을 두르다",
+  "meaning_en": "To cover yourself with a towel.",
+  "examples": [
+   {
+    "en": "You're wet! <b>Wrap a towel around you</b>.",
+    "ko": "다 젖었네! 수건 둘러."
+   }
+  ],
+  "note": "스카프에도 써요."
+ }
+]

@@ -46,21 +46,6 @@
  },
  {
   "level": "beginner",
-  "expression": "change clothes",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "옷을 갈아입다",
-  "meaning_en": "To put on different clothes.",
-  "examples": [
-   {
-    "en": "I need to <b>change clothes</b> before dinner.",
-    "ko": "저녁 먹기 전에 옷 갈아입어야 해."
-   }
-  ],
-  "note": "get changed도 같아요."
- },
- {
-  "level": "beginner",
   "expression": "lose your keys",
   "type": "단어 · 연어",
   "context": "일상",
@@ -133,96 +118,6 @@
    }
   ],
   "note": "hands는 복수로 써요."
- },
- {
-  "level": "beginner",
-  "expression": "draw a picture",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "그림을 그리다",
-  "meaning_en": "To make a drawing.",
-  "examples": [
-   {
-    "en": "The kids <b>drew a picture</b> of their family.",
-    "ko": "아이들이 가족 그림을 그렸다."
-   }
-  ],
-  "note": "paint a picture는 물감으로 그리다예요."
- },
- {
-  "level": "beginner",
-  "expression": "draw a map",
-  "type": "단어 · 연어",
-  "context": "여행",
-  "meaning_ko": "약도를 그리다",
-  "meaning_en": "To make a simple map.",
-  "examples": [
-   {
-    "en": "Can you <b>draw a map</b> for me?",
-    "ko": "약도 좀 그려 줄래?"
-   }
-  ],
-  "note": "draw는 선으로 그리다예요."
- },
- {
-  "level": "beginner",
-  "expression": "go shopping",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "쇼핑하러 가다",
-  "meaning_en": "To go to stores to buy things.",
-  "examples": [
-   {
-    "en": "Let's <b>go shopping</b> this weekend.",
-    "ko": "이번 주말에 쇼핑 가자."
-   }
-  ],
-  "note": "go to shopping은 틀린 표현이에요."
- },
- {
-  "level": "beginner",
-  "expression": "go fishing",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "낚시하러 가다",
-  "meaning_en": "To go out to catch fish.",
-  "examples": [
-   {
-    "en": "My dad <b>goes fishing</b> on Sundays.",
-    "ko": "아빠는 일요일마다 낚시하러 가."
-   }
-  ],
-  "note": "go + -ing는 활동하러 가다예요."
- },
- {
-  "level": "beginner",
-  "expression": "go camping",
-  "type": "단어 · 연어",
-  "context": "여행",
-  "meaning_ko": "캠핑하러 가다",
-  "meaning_en": "To go and stay in a tent outdoors.",
-  "examples": [
-   {
-    "en": "We <b>went camping</b> by the lake.",
-    "ko": "우리는 호숫가로 캠핑 갔어."
-   }
-  ],
-  "note": "camping car는 캠핑카예요."
- },
- {
-  "level": "beginner",
-  "expression": "go hiking",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "등산하러 가다",
-  "meaning_en": "To go for a long walk in nature.",
-  "examples": [
-   {
-    "en": "Do you want to <b>go hiking</b> tomorrow?",
-    "ko": "내일 등산 갈래?"
-   }
-  ],
-  "note": "climbing은 암벽 등반에 가까워요."
  },
  {
   "level": "beginner",
@@ -313,36 +208,6 @@
    }
   ],
   "note": "get better는 나아지다예요."
- },
- {
-  "level": "beginner",
-  "expression": "win a prize",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "상을 받다",
-  "meaning_en": "To get an award for winning.",
-  "examples": [
-   {
-    "en": "She <b>won a prize</b> in the contest.",
-    "ko": "그녀는 대회에서 상을 받았다."
-   }
-  ],
-  "note": "prize는 상, 상품이에요."
- },
- {
-  "level": "beginner",
-  "expression": "win a race",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "경주에서 이기다",
-  "meaning_en": "To come first in a race.",
-  "examples": [
-   {
-    "en": "The turtle <b>won the race</b>.",
-    "ko": "거북이가 경주에서 이겼다."
-   }
-  ],
-  "note": "race는 경주예요."
  },
  {
   "level": "beginner",
@@ -463,51 +328,6 @@
    }
   ],
   "note": "한국은 112, 미국은 911이에요."
- },
- {
-  "level": "beginner",
-  "expression": "clean the house",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "집을 청소하다",
-  "meaning_en": "To make the house clean.",
-  "examples": [
-   {
-    "en": "We <b>clean the house</b> every Saturday.",
-    "ko": "우리는 토요일마다 집 청소를 해."
-   }
-  ],
-  "note": "tidy up은 정리하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "spend money",
-  "type": "단어 · 연어",
-  "context": "돈",
-  "meaning_ko": "돈을 쓰다",
-  "meaning_en": "To use money to buy things.",
-  "examples": [
-   {
-    "en": "I <b>spend</b> too much <b>money</b> on coffee.",
-    "ko": "커피에 돈을 너무 많이 써."
-   }
-  ],
-  "note": "spend money on ~처럼 써요."
- },
- {
-  "level": "beginner",
-  "expression": "save money",
-  "type": "단어 · 연어",
-  "context": "돈",
-  "meaning_ko": "돈을 모으다, 아끼다",
-  "meaning_en": "To keep money instead of spending it.",
-  "examples": [
-   {
-    "en": "I'm <b>saving money</b> for a trip.",
-    "ko": "여행 가려고 돈 모으는 중이야."
-   }
-  ],
-  "note": "save up도 같아요."
  },
  {
   "level": "beginner",

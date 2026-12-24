@@ -1,36 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "bus stop",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "버스 정류장",
-  "meaning_en": "A place where buses stop for passengers.",
-  "examples": [
-   {
-    "en": "I'll wait at the <b>bus stop</b>.",
-    "ko": "버스 정류장에서 기다릴게."
-   }
-  ],
-  "note": "stop만 써도 문맥상 통해요."
- },
- {
-  "level": "beginner",
-  "expression": "traffic light",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "신호등",
-  "meaning_en": "Lights that control traffic.",
-  "examples": [
-   {
-    "en": "Turn left at the next <b>traffic light</b>.",
-    "ko": "다음 신호등에서 좌회전해."
-   }
-  ],
-  "note": "stoplight라고도 해요."
- },
- {
-  "level": "beginner",
   "expression": "driver's license",
   "type": "단어 · 명사",
   "context": "일상",
@@ -136,111 +106,6 @@
  },
  {
   "level": "beginner",
-  "expression": "tunnel",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "터널",
-  "meaning_en": "A passage under the ground or through a mountain.",
-  "examples": [
-   {
-    "en": "The phone lost signal in the <b>tunnel</b>.",
-    "ko": "터널에서 휴대폰 신호가 끊겼다."
-   }
-  ],
-  "note": "강세는 첫 음절이에요."
- },
- {
-  "level": "beginner",
-  "expression": "guidebook",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "여행 안내서",
-  "meaning_en": "A book with information for tourists.",
-  "examples": [
-   {
-    "en": "The <b>guidebook</b> recommends this café.",
-    "ko": "여행 안내서가 이 카페를 추천한다."
-   }
-  ],
-  "note": "guide는 안내예요."
- },
- {
-  "level": "beginner",
-  "expression": "tent",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "텐트",
-  "meaning_en": "A cloth shelter for camping.",
-  "examples": [
-   {
-    "en": "We put up the <b>tent</b> before dark.",
-    "ko": "어두워지기 전에 텐트를 쳤다."
-   }
-  ],
-  "note": "put up a tent가 '텐트를 치다'예요."
- },
- {
-  "level": "beginner",
-  "expression": "rainbow",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "무지개",
-  "meaning_en": "An arc of colors in the sky after rain.",
-  "examples": [
-   {
-    "en": "Look, there's a <b>rainbow</b>!",
-    "ko": "봐, 무지개야!"
-   }
-  ],
-  "note": "rain + bow(활)예요."
- },
- {
-  "level": "beginner",
-  "expression": "sunrise",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "일출, 해돋이",
-  "meaning_en": "The time when the sun comes up.",
-  "examples": [
-   {
-    "en": "We climbed the hill to see the <b>sunrise</b>.",
-    "ko": "해돋이를 보려고 언덕에 올랐다."
-   }
-  ],
-  "note": "반대는 sunset이에요."
- },
- {
-  "level": "beginner",
-  "expression": "seashell",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "조개껍데기",
-  "meaning_en": "The shell of a sea animal.",
-  "examples": [
-   {
-    "en": "The kids collected <b>seashells</b> on the beach.",
-    "ko": "아이들이 해변에서 조개껍데기를 모았다."
-   }
-  ],
-  "note": "shell만 써도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "sand castle",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "모래성",
-  "meaning_en": "A castle made of sand.",
-  "examples": [
-   {
-    "en": "The wave knocked down our <b>sand castle</b>.",
-    "ko": "파도가 우리 모래성을 무너뜨렸다."
-   }
-  ],
-  "note": "sandcastle로 붙여 쓰기도 해요."
- },
- {
-  "level": "beginner",
   "expression": "snorkel",
   "type": "단어 · 명사",
   "context": "여행",
@@ -313,51 +178,6 @@
    }
   ],
   "note": "영국은 rubber예요."
- },
- {
-  "level": "beginner",
-  "expression": "ruler",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "자",
-  "meaning_en": "A strip for measuring and drawing lines.",
-  "examples": [
-   {
-    "en": "Draw a line with a <b>ruler</b>.",
-    "ko": "자로 선을 그어."
-   }
-  ],
-  "note": "통치자라는 뜻도 있어요."
- },
- {
-  "level": "beginner",
-  "expression": "calculator",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "계산기",
-  "meaning_en": "A device that does math.",
-  "examples": [
-   {
-    "en": "You can use a <b>calculator</b> on the test.",
-    "ko": "시험에 계산기를 써도 된다."
-   }
-  ],
-  "note": "calculate는 계산하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "textbook",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "교과서",
-  "meaning_en": "A book used for studying a subject.",
-  "examples": [
-   {
-    "en": "Open your <b>textbook</b> to page 40.",
-    "ko": "교과서 40쪽을 펴세요."
-   }
-  ],
-  "note": "text + book이에요."
  },
  {
   "level": "beginner",

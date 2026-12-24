@@ -1,51 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "skin",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "피부",
-  "meaning_en": "The outer layer of the body.",
-  "examples": [
-   {
-    "en": "This cream is good for dry <b>skin</b>.",
-    "ko": "이 크림은 건성 피부에 좋다."
-   }
-  ],
-  "note": "skin and bones는 뼈만 남은이에요."
- },
- {
-  "level": "beginner",
-  "expression": "bone",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "뼈",
-  "meaning_en": "One of the hard parts inside the body.",
-  "examples": [
-   {
-    "en": "He broke a <b>bone</b> in his hand.",
-    "ko": "그는 손뼈가 부러졌다."
-   }
-  ],
-  "note": "bone dry는 바싹 마른이에요."
- },
- {
-  "level": "beginner",
-  "expression": "blood",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "피",
-  "meaning_en": "The red liquid in your body.",
-  "examples": [
-   {
-    "en": "There's <b>blood</b> on your shirt.",
-    "ko": "셔츠에 피가 묻었어."
-   }
-  ],
-  "note": "blood type은 혈액형이에요."
- },
- {
-  "level": "beginner",
   "expression": "back",
   "type": "단어 · 명사",
   "context": "건강",
@@ -91,36 +46,6 @@
  },
  {
   "level": "beginner",
-  "expression": "husband",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "남편",
-  "meaning_en": "The man you are married to.",
-  "examples": [
-   {
-    "en": "Her <b>husband</b> is a chef.",
-    "ko": "그녀의 남편은 요리사다."
-   }
-  ],
-  "note": "hubby는 친근한 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "wife",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "아내",
-  "meaning_en": "The woman you are married to.",
-  "examples": [
-   {
-    "en": "His <b>wife</b> works at a bank.",
-    "ko": "그의 아내는 은행에서 일한다."
-   }
-  ],
-  "note": "복수는 wives예요."
- },
- {
-  "level": "beginner",
   "expression": "neighbor",
   "type": "단어 · 명사",
   "context": "관계",
@@ -136,36 +61,6 @@
  },
  {
   "level": "beginner",
-  "expression": "police officer",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "경찰관",
-  "meaning_en": "A member of the police.",
-  "examples": [
-   {
-    "en": "Ask that <b>police officer</b> for directions.",
-    "ko": "저 경찰관에게 길을 물어봐."
-   }
-  ],
-  "note": "cop은 구어 표현이에요."
- },
- {
-  "level": "beginner",
-  "expression": "farmer",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "농부",
-  "meaning_en": "A person who runs a farm.",
-  "examples": [
-   {
-    "en": "The <b>farmer</b> grows rice.",
-    "ko": "그 농부는 쌀농사를 짓는다."
-   }
-  ],
-  "note": "farm은 농장이에요."
- },
- {
-  "level": "beginner",
   "expression": "cook",
   "type": "단어 · 명사",
   "context": "음식",
@@ -178,126 +73,6 @@
    }
   ],
   "note": "cooker는 조리 기구예요."
- },
- {
-  "level": "beginner",
-  "expression": "driver",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "운전자, 기사",
-  "meaning_en": "A person who drives.",
-  "examples": [
-   {
-    "en": "The bus <b>driver</b> said hello.",
-    "ko": "버스 기사님이 인사하셨다."
-   }
-  ],
-  "note": "driver's license는 운전면허증이에요."
- },
- {
-  "level": "beginner",
-  "expression": "artist",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "예술가, 화가",
-  "meaning_en": "A person who makes art.",
-  "examples": [
-   {
-    "en": "The <b>artist</b> painted the mural.",
-    "ko": "그 화가가 벽화를 그렸다."
-   }
-  ],
-  "note": "아이돌도 artist라고 해요."
- },
- {
-  "level": "beginner",
-  "expression": "writer",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "작가",
-  "meaning_en": "A person who writes books or articles.",
-  "examples": [
-   {
-    "en": "He's a famous <b>writer</b>.",
-    "ko": "그는 유명한 작가다."
-   }
-  ],
-  "note": "author는 특정 책의 저자예요."
- },
- {
-  "level": "beginner",
-  "expression": "apartment",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "아파트",
-  "meaning_en": "A set of rooms in a large building.",
-  "examples": [
-   {
-    "en": "I live in a small <b>apartment</b>.",
-    "ko": "나는 작은 아파트에 산다."
-   }
-  ],
-  "note": "영국은 flat이에요."
- },
- {
-  "level": "beginner",
-  "expression": "post office",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "우체국",
-  "meaning_en": "A place where you send mail.",
-  "examples": [
-   {
-    "en": "Is there a <b>post office</b> nearby?",
-    "ko": "근처에 우체국 있어요?"
-   }
-  ],
-  "note": "post는 우편이에요."
- },
- {
-  "level": "beginner",
-  "expression": "library",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "도서관",
-  "meaning_en": "A place where you borrow books.",
-  "examples": [
-   {
-    "en": "I study at the <b>library</b>.",
-    "ko": "도서관에서 공부한다."
-   }
-  ],
-  "note": "bookstore는 서점이에요."
- },
- {
-  "level": "beginner",
-  "expression": "museum",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "박물관, 미술관",
-  "meaning_en": "A building that shows art or history.",
-  "examples": [
-   {
-    "en": "The <b>museum</b> is free on Sundays.",
-    "ko": "그 박물관은 일요일에 무료다."
-   }
-  ],
-  "note": "강세는 '지'에 있어요."
- },
- {
-  "level": "beginner",
-  "expression": "station",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "역",
-  "meaning_en": "A place where trains or buses stop.",
-  "examples": [
-   {
-    "en": "Meet me at the <b>station</b>.",
-    "ko": "역에서 만나."
-   }
-  ],
-  "note": "gas station은 주유소예요."
  },
  {
   "level": "beginner",
@@ -328,35 +103,5 @@
    }
   ],
   "note": "미국 편의점은 한국만큼 흔하지 않아요."
- },
- {
-  "level": "beginner",
-  "expression": "bakery",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "빵집",
-  "meaning_en": "A shop that sells bread and cakes.",
-  "examples": [
-   {
-    "en": "The <b>bakery</b> opens at seven.",
-    "ko": "빵집은 7시에 문을 연다."
-   }
-  ],
-  "note": "baker는 제빵사예요."
- },
- {
-  "level": "beginner",
-  "expression": "restaurant",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "식당, 레스토랑",
-  "meaning_en": "A place where you buy and eat meals.",
-  "examples": [
-   {
-    "en": "Let's try that new <b>restaurant</b>.",
-    "ko": "새로 생긴 식당 가 보자."
-   }
-  ],
-  "note": "발음은 '레스터런트'예요."
  }
 ]

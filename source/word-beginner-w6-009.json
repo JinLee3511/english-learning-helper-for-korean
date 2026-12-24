@@ -646,21 +646,6 @@
  },
  {
   "level": "beginner",
-  "expression": "printer",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "프린터",
-  "meaning_en": "A machine that prints documents.",
-  "examples": [
-   {
-    "en": "The <b>printer</b> is jammed again.",
-    "ko": "프린터에 또 종이 걸렸어."
-   }
-  ],
-  "note": "종이가 걸리는 건 jammed. 잉크가 떨어지면 out of ink."
- },
- {
-  "level": "beginner",
   "expression": "productive",
   "type": "단어 · 형용사",
   "context": "직장",

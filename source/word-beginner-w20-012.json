@@ -16,36 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "family photo",
-  "type": "단어 · 명사",
-  "context": "관계",
-  "meaning_ko": "가족사진",
-  "meaning_en": "A picture of a family.",
-  "examples": [
-   {
-    "en": "We take a <b>family photo</b> every year.",
-    "ko": "우리는 매년 가족사진을 찍는다."
-   }
-  ],
-  "note": "family picture도 같아요."
- },
- {
-  "level": "beginner",
-  "expression": "school friend",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "학교 친구",
-  "meaning_en": "A friend from school.",
-  "examples": [
-   {
-    "en": "I met an old <b>school friend</b> today.",
-    "ko": "오늘 옛날 학교 친구를 만났다."
-   }
-  ],
-  "note": "classmate는 반 친구예요."
- },
- {
-  "level": "beginner",
   "expression": "half price",
   "type": "단어 · 연어",
   "context": "쇼핑",
@@ -58,36 +28,6 @@
    }
   ],
   "note": "50% off와 같아요."
- },
- {
-  "level": "beginner",
-  "expression": "dream house",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "꿈의 집",
-  "meaning_en": "The house you most want to live in.",
-  "examples": [
-   {
-    "en": "They built their <b>dream house</b>.",
-    "ko": "그들은 꿈꾸던 집을 지었다."
-   }
-  ],
-  "note": "dream은 '꿈에 그리던'이에요."
- },
- {
-  "level": "beginner",
-  "expression": "dream car",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "꿈의 차",
-  "meaning_en": "The car you most want to own.",
-  "examples": [
-   {
-    "en": "A red sports car is my <b>dream car</b>.",
-    "ko": "빨간 스포츠카가 내 꿈의 차다."
-   }
-  ],
-  "note": "dream job도 같은 구조예요."
  },
  {
   "level": "beginner",
@@ -133,21 +73,6 @@
    }
   ],
   "note": "fast internet은 빠른 인터넷이에요."
- },
- {
-  "level": "beginner",
-  "expression": "download an app",
-  "type": "단어 · 연어",
-  "context": "SNS·인터넷",
-  "meaning_ko": "앱을 내려받다",
-  "meaning_en": "To put a new app on your phone.",
-  "examples": [
-   {
-    "en": "<b>Download the app</b> to order food.",
-    "ko": "음식을 주문하려면 앱을 내려받아."
-   }
-  ],
-  "note": "install도 비슷해요."
  },
  {
   "level": "beginner",

@@ -16,21 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "shut",
-  "type": "단어 · 동사",
-  "context": "일상",
-  "meaning_ko": "닫다",
-  "meaning_en": "To close.",
-  "examples": [
-   {
-    "en": "<b>Shut</b> the door, please.",
-    "ko": "문 좀 닫아 줘."
-   }
-  ],
-  "note": "Shut up은 무례한 표현이에요."
- },
- {
-  "level": "beginner",
   "expression": "spend",
   "type": "단어 · 동사",
   "context": "돈",
@@ -181,21 +166,6 @@
  },
  {
   "level": "beginner",
-  "expression": "area",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "지역, 구역",
-  "meaning_en": "A part of a place.",
-  "examples": [
-   {
-    "en": "Is there a bank in this <b>area</b>?",
-    "ko": "이 근처에 은행 있어요?"
-   }
-  ],
-  "note": "parking area는 주차 구역이에요."
- },
- {
-  "level": "beginner",
   "expression": "point",
   "type": "단어 · 명사",
   "context": "일상",
@@ -271,21 +241,6 @@
  },
  {
   "level": "beginner",
-  "expression": "hobby",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "취미",
-  "meaning_en": "Something you do for fun in free time.",
-  "examples": [
-   {
-    "en": "My <b>hobby</b> is baking.",
-    "ko": "내 취미는 베이킹이야."
-   }
-  ],
-  "note": "복수형은 hobbies예요."
- },
- {
-  "level": "beginner",
   "expression": "exercise",
   "type": "단어 · 명사",
   "context": "건강",
@@ -328,140 +283,5 @@
    }
   ],
   "note": "직장 대화에 자주 나와요."
- },
- {
-  "level": "beginner",
-  "expression": "teenager",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "십대",
-  "meaning_en": "Someone aged 13 to 19.",
-  "examples": [
-   {
-    "en": "My son is a <b>teenager</b> now.",
-    "ko": "우리 아들이 이제 십대야."
-   }
-  ],
-  "note": "teen이라고 줄여요."
- },
- {
-  "level": "beginner",
-  "expression": "parent",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "부모",
-  "meaning_en": "A mother or father.",
-  "examples": [
-   {
-    "en": "My <b>parents</b> live in Daegu.",
-    "ko": "우리 부모님은 대구에 사셔."
-   }
-  ],
-  "note": "보통 parents로 써요."
- },
- {
-  "level": "beginner",
-  "expression": "grandparent",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "조부모",
-  "meaning_en": "A parent of your mother or father.",
-  "examples": [
-   {
-    "en": "I visit my <b>grandparents</b> every Chuseok.",
-    "ko": "추석마다 조부모님 댁에 가."
-   }
-  ],
-  "note": "보통 복수형으로 써요."
- },
- {
-  "level": "beginner",
-  "expression": "grandma",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "할머니",
-  "meaning_en": "Grandmother.",
-  "examples": [
-   {
-    "en": "My <b>grandma</b> makes the best kimchi.",
-    "ko": "우리 할머니 김치가 최고야."
-   }
-  ],
-  "note": "grandmother의 친근한 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "grandpa",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "할아버지",
-  "meaning_en": "Grandfather.",
-  "examples": [
-   {
-    "en": "<b>Grandpa</b> tells funny stories.",
-    "ko": "할아버지는 재미있는 얘기를 해 주셔."
-   }
-  ],
-  "note": "grandfather의 친근한 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "calendar",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "달력",
-  "meaning_en": "A chart of days, weeks and months.",
-  "examples": [
-   {
-    "en": "Mark it on the <b>calendar</b>.",
-    "ko": "달력에 표시해 둬."
-   }
-  ],
-  "note": "철자 끝이 -ar예요."
- },
- {
-  "level": "beginner",
-  "expression": "inch",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "인치",
-  "meaning_en": "A unit of length, about 2.5 cm.",
-  "examples": [
-   {
-    "en": "It's a 15-<b>inch</b> laptop.",
-    "ko": "15인치 노트북이야."
-   }
-  ],
-  "note": "미국에서 자주 써요."
- },
- {
-  "level": "beginner",
-  "expression": "kilogram",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "킬로그램",
-  "meaning_en": "A unit of weight, 1,000 grams.",
-  "examples": [
-   {
-    "en": "I lost two <b>kilograms</b>.",
-    "ko": "2킬로 빠졌어."
-   }
-  ],
-  "note": "kilo라고 줄여요."
- },
- {
-  "level": "beginner",
-  "expression": "cent",
-  "type": "단어 · 명사",
-  "context": "돈",
-  "meaning_ko": "센트",
-  "meaning_en": "One hundredth of a dollar.",
-  "examples": [
-   {
-    "en": "It's ninety-nine <b>cents</b>.",
-    "ko": "99센트예요."
-   }
-  ],
-  "note": "percent의 cent도 100이에요."
  }
 ]

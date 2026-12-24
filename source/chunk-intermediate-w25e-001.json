@@ -1,0 +1,32 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Read too much into it",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "지나치게 의미를 부여하다",
+  "meaning_en": "To see a meaning that isn't there.",
+  "examples": [
+   {
+    "en": "He just said hi. Don't <b>read too much into it</b>.",
+    "ko": "그냥 인사한 거야. 너무 의미 부여하지 마."
+   }
+  ],
+  "note": "문자 분석하는 친구에게 딱이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Come off as rude",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "무례해 보이다",
+  "meaning_en": "To seem rude even if you don't mean it.",
+  "examples": [
+   {
+    "en": "I didn't mean to <b>come off as rude</b>.",
+    "ko": "무례해 보이려던 건 아니었어요."
+   }
+  ],
+  "note": "come across as도 같아요."
+ }
+]

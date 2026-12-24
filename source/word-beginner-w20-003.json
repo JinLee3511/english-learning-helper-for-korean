@@ -211,21 +211,6 @@
  },
  {
   "level": "beginner",
-  "expression": "close the curtains",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "커튼을 치다",
-  "meaning_en": "To pull curtains shut.",
-  "examples": [
-   {
-    "en": "Please <b>close the curtains</b>.",
-    "ko": "커튼 좀 쳐 줘."
-   }
-  ],
-  "note": "curtain은 커튼이에요."
- },
- {
-  "level": "beginner",
   "expression": "turn on the heater",
   "type": "단어 · 연어",
   "context": "일상",
@@ -451,21 +436,6 @@
  },
  {
   "level": "beginner",
-  "expression": "spill water",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "물을 쏟다",
-  "meaning_en": "To drop water by accident.",
-  "examples": [
-   {
-    "en": "Oops, I <b>spilled water</b>.",
-    "ko": "앗, 물 쏟았어."
-   }
-  ],
-  "note": "spill은 엎지르다예요."
- },
- {
-  "level": "beginner",
   "expression": "stay in bed",
   "type": "단어 · 연어",
   "context": "건강",
@@ -553,66 +523,6 @@
    }
   ],
   "note": "diary는 일기장이에요."
- },
- {
-  "level": "beginner",
-  "expression": "plant flowers",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "꽃을 심다",
-  "meaning_en": "To put flowers in the ground.",
-  "examples": [
-   {
-    "en": "We <b>planted flowers</b> in the garden.",
-    "ko": "정원에 꽃을 심었어."
-   }
-  ],
-  "note": "plant는 식물이라는 명사도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "water the garden",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "정원에 물을 주다",
-  "meaning_en": "To give water to plants outside.",
-  "examples": [
-   {
-    "en": "I <b>water the garden</b> every morning.",
-    "ko": "매일 아침 정원에 물을 줘."
-   }
-  ],
-  "note": "water는 물을 주다라는 동사도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "feed the birds",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "새에게 먹이를 주다",
-  "meaning_en": "To give food to birds.",
-  "examples": [
-   {
-    "en": "We <b>fed the birds</b> in the park.",
-    "ko": "공원에서 새에게 먹이를 줬어."
-   }
-  ],
-  "note": "feed는 먹이를 주다예요."
- },
- {
-  "level": "beginner",
-  "expression": "pick fruit",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "과일을 따다",
-  "meaning_en": "To take fruit from a tree.",
-  "examples": [
-   {
-    "en": "We <b>picked fruit</b> at the farm.",
-    "ko": "농장에서 과일을 땄어."
-   }
-  ],
-  "note": "pick은 따다예요."
  },
  {
   "level": "beginner",

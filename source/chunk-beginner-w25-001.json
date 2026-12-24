@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "Can I squeeze by?",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "좀 지나갈게요",
+  "meaning_en": "Asking to pass through a small space.",
+  "examples": [
+   {
+    "en": "Sorry, <b>can I squeeze by?</b> My seat's in the middle.",
+    "ko": "죄송해요, 좀 지나갈게요. 제 자리가 가운데라서요."
+   }
+  ],
+  "note": "극장, 비행기에서 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I tap?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "카드 대도 돼요?",
+  "meaning_en": "Asking to pay by touching your card.",
+  "examples": [
+   {
+    "en": "<b>Can I tap?</b> — Yes, right here.",
+    "ko": "카드 대도 돼요? — 네, 여기요."
+   }
+  ],
+  "note": "비접촉 결제를 tap이라고 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do I insert or tap?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "카드를 꽂아요, 대요?",
+  "meaning_en": "Asking how to use the card reader.",
+  "examples": [
+   {
+    "en": "It's a new machine. <b>Do I insert or tap?</b>",
+    "ko": "기계가 바뀌었네요. 꽂아요, 대요?"
+   }
+  ],
+  "note": "긁는 건 swipe예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It says declined",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "승인 거절이라고 나와요",
+  "meaning_en": "The machine refused the card.",
+  "examples": [
+   {
+    "en": "Try another card. <b>It says declined</b>.",
+    "ko": "다른 카드로 해 보세요. 거절이라고 나와요."
+   }
+  ],
+  "note": "화면에 쓰인 내용은 It says로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I split it on two cards?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "카드 두 장으로 나눠 내도 돼요?",
+  "meaning_en": "Asking to pay with two cards.",
+  "examples": [
+   {
+    "en": "It's a lot of money. <b>Can I split it on two cards?</b>",
+    "ko": "금액이 크네요. 카드 두 장으로 나눠 내도 돼요?"
+   }
+  ],
+  "note": "split은 나누다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you double-bag it?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "봉지 두 겹으로 해 주실래요?",
+  "meaning_en": "Asking for two bags, one inside the other.",
+  "examples": [
+   {
+    "en": "The milk is heavy. <b>Can you double-bag it?</b>",
+    "ko": "우유가 무거워요. 두 겹으로 싸 주실래요?"
+   }
+  ],
+  "note": "double-bag이 동사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I don't have a membership",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "회원은 아니에요",
+  "meaning_en": "I'm not a member.",
+  "examples": [
+   {
+    "en": "Phone number? — <b>I don't have a membership</b>.",
+    "ko": "전화번호요? — 회원은 아니에요."
+   }
+  ],
+  "note": "계산대에서 자주 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "The tag says ten dollars",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "가격표엔 10달러라고 돼 있어요",
+  "meaning_en": "The price on the tag is $10.",
+  "examples": [
+   {
+    "en": "Fifteen? <b>The tag says ten dollars</b>.",
+    "ko": "15달러요? 가격표엔 10달러라고 돼 있는데요."
+   }
+  ],
+  "note": "가격이 다를 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It rang up wrong",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "계산이 잘못 찍혔어요",
+  "meaning_en": "The register showed the wrong price.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>it rang up wrong</b>.",
+    "ko": "저기요, 금액이 잘못 찍혔어요."
+   }
+  ],
+  "note": "ring up은 계산대에 찍다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It runs small",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "사이즈가 작게 나왔어요",
+  "meaning_en": "The clothes are smaller than usual.",
+  "examples": [
+   {
+    "en": "Get a large. <b>It runs small</b>.",
+    "ko": "라지로 하세요. 작게 나왔어요."
+   }
+  ],
+  "note": "run이 '사이즈가 ~하게 나오다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It runs big",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "사이즈가 크게 나왔어요",
+  "meaning_en": "The clothes are bigger than usual.",
+  "examples": [
+   {
+    "en": "Try a small. <b>It runs big</b>.",
+    "ko": "스몰 입어 보세요. 크게 나왔어요."
+   }
+  ],
+  "note": "신발에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I return this without a receipt?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "영수증 없이 반품돼요?",
+  "meaning_en": "Asking to give something back with no receipt.",
+  "examples": [
+   {
+    "en": "It was a gift. <b>Can I return this without a receipt?</b>",
+    "ko": "선물받은 거예요. 영수증 없이 반품돼요?"
+   }
+  ],
+  "note": "교환은 exchange예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "There's a stain on this",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "여기 얼룩이 있어요",
+  "meaning_en": "This has a dirty mark.",
+  "examples": [
+   {
+    "en": "Do you have another? <b>There's a stain on this</b>.",
+    "ko": "다른 거 있어요? 여기 얼룩이 있어요."
+   }
+  ],
+  "note": "새 옷 흠을 말할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's missing a button",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "단추가 하나 없어요",
+  "meaning_en": "A button is gone.",
+  "examples": [
+   {
+    "en": "I like this coat, but <b>it's missing a button</b>.",
+    "ko": "이 코트 마음에 드는데 단추가 하나 없어요."
+   }
+  ],
+  "note": "missing은 빠진이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'll take two",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "두 개 주세요",
+  "meaning_en": "I want to buy two.",
+  "examples": [
+   {
+    "en": "They're so cheap! <b>I'll take two</b>.",
+    "ko": "엄청 싸네요! 두 개 주세요."
+   }
+  ],
+  "note": "살 때는 buy보다 take예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "That's all for me",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "저는 이게 다예요",
+  "meaning_en": "I don't need anything else.",
+  "examples": [
+   {
+    "en": "Anything else? — No, <b>that's all for me</b>.",
+    "ko": "더 필요하신 거요? — 아뇨, 이게 다예요."
+   }
+  ],
+  "note": "주문이나 계산을 끝낼 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you ring me up?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "계산해 주실래요?",
+  "meaning_en": "Asking a clerk to take your payment.",
+  "examples": [
+   {
+    "en": "I'm ready. <b>Can you ring me up?</b>",
+    "ko": "다 골랐어요. 계산해 주실래요?"
+   }
+  ],
+  "note": "전화하다가 아니라 계산하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is there a warranty?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "보증 되나요?",
+  "meaning_en": "Asking if repairs are covered.",
+  "examples": [
+   {
+    "en": "It's a nice laptop. <b>Is there a warranty?</b>",
+    "ko": "노트북 좋네요. 보증 되나요?"
+   }
+  ],
+  "note": "기간은 How long is it?으로 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I get a discount?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "할인돼요?",
+  "meaning_en": "Asking for a lower price.",
+  "examples": [
+   {
+    "en": "I'm buying five. <b>Can I get a discount?</b>",
+    "ko": "다섯 개 사는데 할인돼요?"
+   }
+  ],
+  "note": "명사 discount는 get과 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is that your best price?",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "더 안 깎아 줘요?",
+  "meaning_en": "Asking for a lower price politely.",
+  "examples": [
+   {
+    "en": "Hmm, fifty. <b>Is that your best price?</b>",
+    "ko": "음, 50이요. 더 안 될까요?"
+   }
+  ],
+  "note": "흥정할 때 부드러운 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's a rip-off",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "완전 바가지야",
+  "meaning_en": "It's far too expensive.",
+  "examples": [
+   {
+    "en": "Ten dollars for water? <b>It's a rip-off</b>!",
+    "ko": "물이 10달러? 완전 바가지네!"
+   }
+  ],
+  "note": "동사로는 rip me off예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I got it on sale",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "세일할 때 샀어",
+  "meaning_en": "I bought it at a lower price.",
+  "examples": [
+   {
+    "en": "Nice bag! — Thanks, <b>I got it on sale</b>.",
+    "ko": "가방 예쁘다! — 고마워, 세일할 때 샀어."
+   }
+  ],
+  "note": "on sale은 할인 중이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm broke this week",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "이번 주는 돈이 없어",
+  "meaning_en": "I have no money now.",
+  "examples": [
+   {
+    "en": "Can we cook at home? <b>I'm broke this week</b>.",
+    "ko": "집에서 해 먹을까? 이번 주는 돈이 없어."
+   }
+  ],
+  "note": "broke는 형용사로 빈털터리예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I get paid on Friday",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "금요일이 월급날이야",
+  "meaning_en": "My salary comes on Friday.",
+  "examples": [
+   {
+    "en": "I'll pay you back. <b>I get paid on Friday</b>.",
+    "ko": "갚을게. 금요일이 월급날이야."
+   }
+  ],
+  "note": "월급날은 payday예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You owe me lunch",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너 나한테 점심 사야 해",
+  "meaning_en": "You should buy me lunch.",
+  "examples": [
+   {
+    "en": "I won! <b>You owe me lunch</b>.",
+    "ko": "내가 이겼다! 너 점심 사."
+   }
+  ],
+  "note": "owe는 빚지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Let me get this one",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "이번엔 내가 낼게",
+  "meaning_en": "I'll pay this time.",
+  "examples": [
+   {
+    "en": "No, no. <b>Let me get this one</b>.",
+    "ko": "아니야, 이번엔 내가 낼게."
+   }
+  ],
+  "note": "get이 '계산하다'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I slept like a rock",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "정신없이 푹 잤어",
+  "meaning_en": "I slept very deeply.",
+  "examples": [
+   {
+    "en": "How was the bed? — <b>I slept like a rock</b>.",
+    "ko": "침대 어땠어? — 정신없이 푹 잤어."
+   }
+  ],
+  "note": "like a log도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You were snoring",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "너 코 골더라",
+  "meaning_en": "You made noise while sleeping.",
+  "examples": [
+   {
+    "en": "I couldn't sleep. <b>You were snoring</b>!",
+    "ko": "잠을 못 잤어. 너 코 골더라!"
+   }
+  ],
+  "note": "snore는 코 골다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You hogged the blanket",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "네가 이불 다 가져갔어",
+  "meaning_en": "You took all the blanket.",
+  "examples": [
+   {
+    "en": "I was freezing. <b>You hogged the blanket</b>!",
+    "ko": "추워 죽는 줄 알았어. 네가 이불 다 가져갔잖아!"
+   }
+  ],
+  "note": "hog는 독차지하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Turn off your alarm",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "알람 좀 꺼",
+  "meaning_en": "Stop your alarm clock.",
+  "examples": [
+   {
+    "en": "It's Sunday! <b>Turn off your alarm</b>!",
+    "ko": "일요일이잖아! 알람 좀 꺼!"
+   }
+  ],
+  "note": "snooze는 다시 울림이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Have you seen my glasses?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내 안경 봤어?",
+  "meaning_en": "Asking where your glasses are.",
+  "examples": [
+   {
+    "en": "<b>Have you seen my glasses?</b> — They're on your head.",
+    "ko": "내 안경 봤어? — 네 머리 위에 있잖아."
+   }
+  ],
+  "note": "물건 찾을 때 현재완료로 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Where did I put my phone?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "내가 폰을 어디 뒀지?",
+  "meaning_en": "Wondering where your phone is.",
+  "examples": [
+   {
+    "en": "<b>Where did I put my phone?</b> I just had it.",
+    "ko": "내가 폰을 어디 뒀지? 방금 있었는데."
+   }
+  ],
+  "note": "혼잣말로 자주 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Did I leave the stove on?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 가스 불 켜 놨나?",
+  "meaning_en": "Worrying the stove is still on.",
+  "examples": [
+   {
+    "en": "Wait. <b>Did I leave the stove on?</b>",
+    "ko": "잠깐. 나 가스 불 켜 놨나?"
+   }
+  ],
+  "note": "leave + 물건 + on은 켜 둔 채 두다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's a little bland",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "좀 싱거워",
+  "meaning_en": "It doesn't have much taste.",
+  "examples": [
+   {
+    "en": "Pass the salt? <b>It's a little bland</b>.",
+    "ko": "소금 좀 줄래? 좀 싱거워."
+   }
+  ],
+  "note": "bland는 싱거운이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's too salty",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "너무 짜",
+  "meaning_en": "There's too much salt.",
+  "examples": [
+   {
+    "en": "Can I have some water? <b>It's too salty</b>.",
+    "ko": "물 좀 줄래? 너무 짜다."
+   }
+  ],
+  "note": "salt의 형용사예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "It's still frozen in the middle",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "가운데가 아직 얼어 있어",
+  "meaning_en": "The center isn't warm yet.",
+  "examples": [
+   {
+    "en": "Put it back. <b>It's still frozen in the middle</b>.",
+    "ko": "다시 넣어. 가운데가 아직 얼었어."
+   }
+  ],
+  "note": "전자레인지 쓸 때 딱이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Blow on it first",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "먼저 호호 불어",
+  "meaning_en": "Cool hot food with your breath.",
+  "examples": [
+   {
+    "en": "It's hot. <b>Blow on it first</b>.",
+    "ko": "뜨거워. 먼저 호호 불어."
+   }
+  ],
+  "note": "blow on은 ~에 입김을 불다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I ate too much",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "너무 많이 먹었어",
+  "meaning_en": "I had more food than I should.",
+  "examples": [
+   {
+    "en": "Ugh, <b>I ate too much</b>.",
+    "ko": "으, 너무 많이 먹었어."
+   }
+  ],
+  "note": "I'm stuffed와 짝이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Are you going to finish that?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "그거 다 먹을 거야?",
+  "meaning_en": "Asking for someone's leftover food.",
+  "examples": [
+   {
+    "en": "<b>Are you going to finish that?</b> — No, go ahead.",
+    "ko": "그거 다 먹을 거야? — 아니, 먹어."
+   }
+  ],
+  "note": "남은 음식을 탐낼 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You have sauce on your face",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "얼굴에 소스 묻었어",
+  "meaning_en": "There's sauce on your skin.",
+  "examples": [
+   {
+    "en": "Here's a napkin. <b>You have sauce on your face</b>.",
+    "ko": "여기 냅킨. 얼굴에 소스 묻었어."
+   }
+  ],
+  "note": "묻은 건 have + 물건 + on으로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You've got spinach in your teeth",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "이에 시금치 꼈어",
+  "meaning_en": "Food is stuck in your teeth.",
+  "examples": [
+   {
+    "en": "Don't smile yet. <b>You've got spinach in your teeth</b>.",
+    "ko": "아직 웃지 마. 이에 시금치 꼈어."
+   }
+  ],
+  "note": "got something in your teeth로도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Who's doing the dishes?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "설거지 누가 해?",
+  "meaning_en": "Asking whose job it is to wash dishes.",
+  "examples": [
+   {
+    "en": "That was great. <b>Who's doing the dishes?</b>",
+    "ko": "잘 먹었다. 설거지 누가 해?"
+   }
+  ],
+  "note": "현재진행형으로 정해진 일을 물어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I cooked, you clean",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "내가 요리했으니 네가 치워",
+  "meaning_en": "A fair way to split housework.",
+  "examples": [
+   {
+    "en": "Deal's a deal. <b>I cooked, you clean</b>.",
+    "ko": "약속은 약속이야. 내가 요리했으니 네가 치워."
+   }
+  ],
+  "note": "집안일 나눌 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Just leave it in the sink",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그냥 싱크대에 둬",
+  "meaning_en": "Put it in the sink and don't wash it.",
+  "examples": [
+   {
+    "en": "Don't worry about the plate. <b>Just leave it in the sink</b>.",
+    "ko": "접시 신경 쓰지 마. 그냥 싱크대에 둬."
+   }
+  ],
+  "note": "손님에게 자주 하는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Let it soak",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "물에 불려 둬",
+  "meaning_en": "Leave it in water for a while.",
+  "examples": [
+   {
+    "en": "The pan is burnt. <b>Let it soak</b>.",
+    "ko": "냄비가 탔어. 물에 불려 둬."
+   }
+  ],
+  "note": "soak은 푹 담그다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "The dishwasher is full",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "식기세척기가 꽉 찼어",
+  "meaning_en": "There's no more space in the dishwasher.",
+  "examples": [
+   {
+    "en": "<b>The dishwasher is full</b>. Can you run it?",
+    "ko": "식기세척기 꽉 찼어. 돌려 줄래?"
+   }
+  ],
+  "note": "돌리다는 run이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Does this smell bad to you?",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "이거 냄새 이상하지 않아?",
+  "meaning_en": "Asking if food has gone bad.",
+  "examples": [
+   {
+    "en": "<b>Does this smell bad to you?</b> — Yeah, throw it out.",
+    "ko": "이거 냄새 이상하지 않아? — 응, 버려."
+   }
+  ],
+  "note": "상했는지 확인할 때 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'll run to the store",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "얼른 가게 다녀올게",
+  "meaning_en": "I'll go to the store quickly.",
+  "examples": [
+   {
+    "en": "We're out of eggs. <b>I'll run to the store</b>.",
+    "ko": "달걀이 떨어졌네. 얼른 다녀올게."
+   }
+  ],
+  "note": "run은 뛰는 게 아니라 잠깐 다녀오다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't mix whites and colors",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "흰옷이랑 색깔 옷 섞지 마",
+  "meaning_en": "Wash light and colored clothes apart.",
+  "examples": [
+   {
+    "en": "<b>Don't mix whites and colors</b>. My shirt turned pink!",
+    "ko": "흰옷이랑 색깔 옷 섞지 마. 셔츠가 분홍색 됐잖아!"
+   }
+  ],
+  "note": "whites는 흰 빨래예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Should I change?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "나 옷 갈아입을까?",
+  "meaning_en": "Asking if you should wear something else.",
+  "examples": [
+   {
+    "en": "It's a fancy place? <b>Should I change?</b>",
+    "ko": "고급스러운 데야? 나 옷 갈아입을까?"
+   }
+  ],
+  "note": "change만으로 옷 갈아입다예요."
+ }
+]

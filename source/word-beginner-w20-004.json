@@ -61,21 +61,6 @@
  },
  {
   "level": "beginner",
-  "expression": "grow vegetables",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "채소를 기르다",
-  "meaning_en": "To plant and raise vegetables.",
-  "examples": [
-   {
-    "en": "My grandma <b>grows vegetables</b>.",
-    "ko": "할머니는 채소를 기르셔."
-   }
-  ],
-  "note": "grow는 기르다예요."
- },
- {
-  "level": "beginner",
   "expression": "make a to-do list",
   "type": "단어 · 연어",
   "context": "일상",
@@ -166,51 +151,6 @@
  },
  {
   "level": "beginner",
-  "expression": "write a poem",
-  "type": "단어 · 연어",
-  "context": "학교",
-  "meaning_ko": "시를 쓰다",
-  "meaning_en": "To write poetry.",
-  "examples": [
-   {
-    "en": "She <b>wrote a poem</b> for her mom.",
-    "ko": "그녀는 엄마를 위해 시를 썼어."
-   }
-  ],
-  "note": "poem은 시예요."
- },
- {
-  "level": "beginner",
-  "expression": "write a song",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "노래를 만들다",
-  "meaning_en": "To create a song.",
-  "examples": [
-   {
-    "en": "He <b>wrote a song</b> about love.",
-    "ko": "그는 사랑 노래를 만들었어."
-   }
-  ],
-  "note": "songwriter는 작곡가예요."
- },
- {
-  "level": "beginner",
-  "expression": "go to the gym",
-  "type": "단어 · 연어",
-  "context": "건강",
-  "meaning_ko": "헬스장에 가다",
-  "meaning_en": "To visit a gym to exercise.",
-  "examples": [
-   {
-    "en": "I <b>go to the gym</b> three times a week.",
-    "ko": "일주일에 세 번 헬스장에 가."
-   }
-  ],
-  "note": "gym은 헬스장이에요."
- },
- {
-  "level": "beginner",
   "expression": "go for a swim",
   "type": "단어 · 연어",
   "context": "일상",
@@ -223,51 +163,6 @@
    }
   ],
   "note": "swim은 수영이에요."
- },
- {
-  "level": "beginner",
-  "expression": "ride a bike",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "자전거를 타다",
-  "meaning_en": "To travel on a bicycle.",
-  "examples": [
-   {
-    "en": "I <b>ride a bike</b> to school.",
-    "ko": "나는 자전거 타고 학교 가."
-   }
-  ],
-  "note": "bike는 bicycle의 줄임말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "go bowling",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "볼링 치러 가다",
-  "meaning_en": "To play bowling.",
-  "examples": [
-   {
-    "en": "Let's <b>go bowling</b> tonight.",
-    "ko": "오늘 밤에 볼링 치러 가자."
-   }
-  ],
-  "note": "go + -ing는 ~하러 가다예요."
- },
- {
-  "level": "beginner",
-  "expression": "fly a kite",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "연을 날리다",
-  "meaning_en": "To make a kite go up in the wind.",
-  "examples": [
-   {
-    "en": "We <b>flew a kite</b> at the beach.",
-    "ko": "해변에서 연을 날렸어."
-   }
-  ],
-  "note": "kite는 연이에요."
  },
  {
   "level": "beginner",
@@ -286,36 +181,6 @@
  },
  {
   "level": "beginner",
-  "expression": "go to the zoo",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "동물원에 가다",
-  "meaning_en": "To visit a zoo.",
-  "examples": [
-   {
-    "en": "We <b>went to the zoo</b> on Sunday.",
-    "ko": "일요일에 동물원에 갔어."
-   }
-  ],
-  "note": "zoo는 동물원이에요."
- },
- {
-  "level": "beginner",
-  "expression": "visit a museum",
-  "type": "단어 · 연어",
-  "context": "여행",
-  "meaning_ko": "박물관에 가다",
-  "meaning_en": "To go to a museum.",
-  "examples": [
-   {
-    "en": "Let's <b>visit a museum</b> today.",
-    "ko": "오늘 박물관 가자."
-   }
-  ],
-  "note": "museum은 박물관, 미술관이에요."
- },
- {
-  "level": "beginner",
   "expression": "take a selfie",
   "type": "단어 · 연어",
   "context": "일상",
@@ -328,21 +193,6 @@
    }
   ],
   "note": "selfie stick은 셀카봉이에요."
- },
- {
-  "level": "beginner",
-  "expression": "print photos",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "사진을 인화하다",
-  "meaning_en": "To make paper copies of photos.",
-  "examples": [
-   {
-    "en": "I want to <b>print</b> these <b>photos</b>.",
-    "ko": "이 사진들 인화하고 싶어."
-   }
-  ],
-  "note": "print는 인쇄하다예요."
  },
  {
   "level": "beginner",
@@ -391,21 +241,6 @@
  },
  {
   "level": "beginner",
-  "expression": "win a medal",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "메달을 따다",
-  "meaning_en": "To get a medal in a competition.",
-  "examples": [
-   {
-    "en": "She <b>won a</b> gold <b>medal</b>.",
-    "ko": "그녀는 금메달을 땄어."
-   }
-  ],
-  "note": "gold, silver, bronze 순이에요."
- },
- {
-  "level": "beginner",
   "expression": "win first place",
   "type": "단어 · 연어",
   "context": "일상",
@@ -418,51 +253,6 @@
    }
   ],
   "note": "first place는 1위예요."
- },
- {
-  "level": "beginner",
-  "expression": "throw a ball",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "공을 던지다",
-  "meaning_en": "To send a ball through the air.",
-  "examples": [
-   {
-    "en": "<b>Throw the ball</b> to me!",
-    "ko": "공 나한테 던져!"
-   }
-  ],
-  "note": "throw는 던지다예요."
- },
- {
-  "level": "beginner",
-  "expression": "kick a ball",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "공을 차다",
-  "meaning_en": "To hit a ball with your foot.",
-  "examples": [
-   {
-    "en": "He <b>kicked the ball</b> hard.",
-    "ko": "그는 공을 세게 찼어."
-   }
-  ],
-  "note": "kick은 차다예요."
- },
- {
-  "level": "beginner",
-  "expression": "pass the ball",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "공을 패스하다",
-  "meaning_en": "To give the ball to a teammate.",
-  "examples": [
-   {
-    "en": "<b>Pass the ball</b>!",
-    "ko": "공 패스해!"
-   }
-  ],
-  "note": "pass는 건네주다예요."
  },
  {
   "level": "beginner",
@@ -511,141 +301,6 @@
  },
  {
   "level": "beginner",
-  "expression": "play cards",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "카드놀이를 하다",
-  "meaning_en": "To play a game with cards.",
-  "examples": [
-   {
-    "en": "Let's <b>play cards</b>.",
-    "ko": "카드놀이 하자."
-   }
-  ],
-  "note": "card는 카드예요."
- },
- {
-  "level": "beginner",
-  "expression": "play video games",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "비디오 게임을 하다",
-  "meaning_en": "To play games on a screen.",
-  "examples": [
-   {
-    "en": "He <b>plays video games</b> every night.",
-    "ko": "그는 매일 밤 게임을 해."
-   }
-  ],
-  "note": "gamer는 게이머예요."
- },
- {
-  "level": "beginner",
-  "expression": "play a board game",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "보드게임을 하다",
-  "meaning_en": "To play a game on a board.",
-  "examples": [
-   {
-    "en": "Let's <b>play a board game</b> tonight.",
-    "ko": "오늘 밤에 보드게임 하자."
-   }
-  ],
-  "note": "board는 판이에요."
- },
- {
-  "level": "beginner",
-  "expression": "close the door",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "문을 닫다",
-  "meaning_en": "To shut the door.",
-  "examples": [
-   {
-    "en": "Please <b>close the door</b>.",
-    "ko": "문 닫아 주세요."
-   }
-  ],
-  "note": "shut the door도 같아요."
- },
- {
-  "level": "beginner",
-  "expression": "turn on the TV",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "TV를 켜다",
-  "meaning_en": "To start the television.",
-  "examples": [
-   {
-    "en": "Can you <b>turn on the TV</b>?",
-    "ko": "TV 좀 켜 줄래?"
-   }
-  ],
-  "note": "turn on은 켜다예요."
- },
- {
-  "level": "beginner",
-  "expression": "turn off the TV",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "TV를 끄다",
-  "meaning_en": "To stop the television.",
-  "examples": [
-   {
-    "en": "<b>Turn off the TV</b> and go to bed.",
-    "ko": "TV 끄고 자."
-   }
-  ],
-  "note": "turn off는 끄다예요."
- },
- {
-  "level": "beginner",
-  "expression": "turn off the radio",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "라디오를 끄다",
-  "meaning_en": "To stop the radio.",
-  "examples": [
-   {
-    "en": "Please <b>turn off the radio</b>.",
-    "ko": "라디오 좀 꺼 줘."
-   }
-  ],
-  "note": "radio는 라디오예요."
- },
- {
-  "level": "beginner",
-  "expression": "watch TV",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "TV를 보다",
-  "meaning_en": "To look at television programs.",
-  "examples": [
-   {
-    "en": "I <b>watch TV</b> after dinner.",
-    "ko": "저녁 먹고 TV 봐."
-   }
-  ],
-  "note": "TV 앞에는 the를 안 써요."
- },
- {
-  "level": "beginner",
-  "expression": "listen to music",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "음악을 듣다",
-  "meaning_en": "To hear music.",
-  "examples": [
-   {
-    "en": "I <b>listen to music</b> on the bus.",
-    "ko": "버스에서 음악을 들어."
-   }
-  ],
-  "note": "listen to ~를 듣다예요."
- },
- {
-  "level": "beginner",
   "expression": "listen to the radio",
   "type": "단어 · 연어",
   "context": "일상",
@@ -661,21 +316,6 @@
  },
  {
   "level": "beginner",
-  "expression": "read a book",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "책을 읽다",
-  "meaning_en": "To look at and understand a book.",
-  "examples": [
-   {
-    "en": "I <b>read a book</b> before bed.",
-    "ko": "자기 전에 책을 읽어."
-   }
-  ],
-  "note": "read-read-read로 발음만 바뀌어요."
- },
- {
-  "level": "beginner",
   "expression": "read the news",
   "type": "단어 · 연어",
   "context": "뉴스",
@@ -688,65 +328,5 @@
    }
   ],
   "note": "news는 단수 취급해요."
- },
- {
-  "level": "beginner",
-  "expression": "read a magazine",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "잡지를 읽다",
-  "meaning_en": "To read a magazine.",
-  "examples": [
-   {
-    "en": "She <b>reads a magazine</b> at the café.",
-    "ko": "그녀는 카페에서 잡지를 읽어."
-   }
-  ],
-  "note": "magazine은 잡지예요."
- },
- {
-  "level": "beginner",
-  "expression": "write a letter",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "편지를 쓰다",
-  "meaning_en": "To write a message on paper.",
-  "examples": [
-   {
-    "en": "I <b>wrote a letter</b> to my grandma.",
-    "ko": "할머니께 편지를 썼어."
-   }
-  ],
-  "note": "letter는 편지, 글자예요."
- },
- {
-  "level": "beginner",
-  "expression": "send a letter",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "편지를 보내다",
-  "meaning_en": "To mail a letter.",
-  "examples": [
-   {
-    "en": "I <b>sent a letter</b> to my friend.",
-    "ko": "친구에게 편지를 보냈어."
-   }
-  ],
-  "note": "mail은 우편이에요."
- },
- {
-  "level": "beginner",
-  "expression": "send an email",
-  "type": "단어 · 연어",
-  "context": "직장",
-  "meaning_ko": "이메일을 보내다",
-  "meaning_en": "To send a message by email.",
-  "examples": [
-   {
-    "en": "I'll <b>send</b> you <b>an email</b>.",
-    "ko": "이메일 보낼게."
-   }
-  ],
-  "note": "email은 동사로도 써요."
  }
 ]

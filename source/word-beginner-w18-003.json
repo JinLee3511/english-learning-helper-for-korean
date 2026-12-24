@@ -1,66 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "living room",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "거실",
-  "meaning_en": "The main room for relaxing in a home.",
-  "examples": [
-   {
-    "en": "We watch TV in the <b>living room</b>.",
-    "ko": "거실에서 TV를 본다."
-   }
-  ],
-  "note": "영국은 lounge라고도 해요."
- },
- {
-  "level": "beginner",
-  "expression": "dining room",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "식사 공간, 다이닝룸",
-  "meaning_en": "A room for eating meals.",
-  "examples": [
-   {
-    "en": "Dinner is in the <b>dining room</b>.",
-    "ko": "저녁은 식당 방에서 먹는다."
-   }
-  ],
-  "note": "dine은 식사하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "front door",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "현관문",
-  "meaning_en": "The main entrance door of a house.",
-  "examples": [
-   {
-    "en": "Lock the <b>front door</b>.",
-    "ko": "현관문 잠가."
-   }
-  ],
-  "note": "back door는 뒷문이에요."
- },
- {
-  "level": "beginner",
-  "expression": "back door",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "뒷문, 편법",
-  "meaning_en": "A door at the back; a secret way in.",
-  "examples": [
-   {
-    "en": "He got the job through the <b>back door</b>.",
-    "ko": "그는 뒷문으로 취직했다."
-   }
-  ],
-  "note": "비유로 편법 경로를 뜻해요."
- },
- {
-  "level": "beginner",
   "expression": "garden",
   "type": "단어 · 명사",
   "context": "일상",
@@ -91,51 +31,6 @@
  },
  {
   "level": "beginner",
-  "expression": "stairs",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "계단",
-  "meaning_en": "Steps that go up or down.",
-  "examples": [
-   {
-    "en": "Take the <b>stairs</b>, not the elevator.",
-    "ko": "엘리베이터 말고 계단으로 가."
-   }
-  ],
-  "note": "downstairs는 아래층이에요."
- },
- {
-  "level": "beginner",
-  "expression": "carpet",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "카펫",
-  "meaning_en": "A thick floor covering.",
-  "examples": [
-   {
-    "en": "Don't spill juice on the <b>carpet</b>.",
-    "ko": "카펫에 주스 흘리지 마."
-   }
-  ],
-  "note": "rug는 작은 깔개예요."
- },
- {
-  "level": "beginner",
-  "expression": "armchair",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "안락의자",
-  "meaning_en": "A comfortable chair with arm rests.",
-  "examples": [
-   {
-    "en": "Grandpa reads in his <b>armchair</b>.",
-    "ko": "할아버지는 안락의자에서 책을 읽으신다."
-   }
-  ],
-  "note": "arm은 팔걸이예요."
- },
- {
-  "level": "beginner",
   "expression": "coffee table",
   "type": "단어 · 명사",
   "context": "일상",
@@ -148,51 +43,6 @@
    }
   ],
   "note": "커피 전용 탁자가 아니에요."
- },
- {
-  "level": "beginner",
-  "expression": "mirror",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "거울",
-  "meaning_en": "Glass that shows your reflection.",
-  "examples": [
-   {
-    "en": "She checked her hair in the <b>mirror</b>.",
-    "ko": "그녀는 거울로 머리를 확인했다."
-   }
-  ],
-  "note": "reflection은 비친 모습이에요."
- },
- {
-  "level": "beginner",
-  "expression": "lamp",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "램프, 스탠드",
-  "meaning_en": "A device that gives light.",
-  "examples": [
-   {
-    "en": "Turn on the <b>lamp</b>; it's dark.",
-    "ko": "어두우니까 등 좀 켜."
-   }
-  ],
-  "note": "desk lamp는 책상 스탠드예요."
- },
- {
-  "level": "beginner",
-  "expression": "battery",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "배터리, 건전지",
-  "meaning_en": "A device that stores electricity.",
-  "examples": [
-   {
-    "en": "The remote needs new <b>batteries</b>.",
-    "ko": "리모컨 건전지를 갈아야 한다."
-   }
-  ],
-  "note": "AA battery는 AA 건전지예요."
  },
  {
   "level": "beginner",
@@ -226,21 +76,6 @@
  },
  {
   "level": "beginner",
-  "expression": "hammer",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "망치",
-  "meaning_en": "A tool for hitting nails.",
-  "examples": [
-   {
-    "en": "Hand me the <b>hammer</b>.",
-    "ko": "망치 좀 건네줘."
-   }
-  ],
-  "note": "nail은 못이에요."
- },
- {
-  "level": "beginner",
   "expression": "tape",
   "type": "단어 · 명사",
   "context": "일상",
@@ -268,51 +103,6 @@
    }
   ],
   "note": "코딩에선 문자열이에요."
- },
- {
-  "level": "beginner",
-  "expression": "closet door",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "옷장 문",
-  "meaning_en": "The door of a closet.",
-  "examples": [
-   {
-    "en": "Close the <b>closet door</b>.",
-    "ko": "옷장 문 닫아."
-   }
-  ],
-  "note": "closet은 붙박이장이에요."
- },
- {
-  "level": "beginner",
-  "expression": "freezer door",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "냉동실 문",
-  "meaning_en": "The door of a freezer.",
-  "examples": [
-   {
-    "en": "Someone left the <b>freezer door</b> open.",
-    "ko": "누가 냉동실 문을 열어 놨다."
-   }
-  ],
-  "note": "freezer는 냉동실이에요."
- },
- {
-  "level": "beginner",
-  "expression": "cheese slice",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "슬라이스 치즈",
-  "meaning_en": "A thin square of cheese.",
-  "examples": [
-   {
-    "en": "Add a <b>cheese slice</b> to the burger.",
-    "ko": "버거에 슬라이스 치즈 하나 추가해."
-   }
-  ],
-  "note": "slice는 얇은 조각이에요."
  },
  {
   "level": "beginner",
@@ -346,66 +136,6 @@
  },
  {
   "level": "beginner",
-  "expression": "teeth",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "이들, 치아(복수)",
-  "meaning_en": "More than one tooth.",
-  "examples": [
-   {
-    "en": "Brush your <b>teeth</b> before bed.",
-    "ko": "자기 전에 이 닦아."
-   }
-  ],
-  "note": "brush one's teeth가 '양치하다'예요."
- },
- {
-  "level": "beginner",
-  "expression": "tongue",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "혀",
-  "meaning_en": "The soft part in your mouth used for tasting.",
-  "examples": [
-   {
-    "en": "I burned my <b>tongue</b> on the soup.",
-    "ko": "국 먹다 혀를 데었다."
-   }
-  ],
-  "note": "tongue-tied는 말문이 막힌이에요."
- },
- {
-  "level": "beginner",
-  "expression": "neck",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "목",
-  "meaning_en": "The part between the head and the body.",
-  "examples": [
-   {
-    "en": "My <b>neck</b> is stiff.",
-    "ko": "목이 뻐근하다."
-   }
-  ],
-  "note": "목구멍은 throat예요."
- },
- {
-  "level": "beginner",
-  "expression": "shoulder",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "어깨",
-  "meaning_en": "The part where the arm joins the body.",
-  "examples": [
-   {
-    "en": "He carried the bag on his <b>shoulder</b>.",
-    "ko": "그는 가방을 어깨에 멨다."
-   }
-  ],
-  "note": "shoulder to cry on은 기댈 사람이에요."
- },
- {
-  "level": "beginner",
   "expression": "stomach",
   "type": "단어 · 명사",
   "context": "건강",
@@ -433,20 +163,5 @@
    }
   ],
   "note": "k는 소리 내지 않아요."
- },
- {
-  "level": "beginner",
-  "expression": "toe",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "발가락",
-  "meaning_en": "One of the five small parts at the end of the foot.",
-  "examples": [
-   {
-    "en": "I stubbed my <b>toe</b> on the table.",
-    "ko": "탁자에 발가락을 찧었다."
-   }
-  ],
-  "note": "stub은 부딪치다예요."
  }
 ]

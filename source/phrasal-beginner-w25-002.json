@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "mop up the water",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "물을 닦아 내다",
+  "meaning_en": "To clean water with a mop.",
+  "examples": [
+   {
+    "en": "<b>Mop up the water</b> before someone slips.",
+    "ko": "누가 미끄러지기 전에 물 닦아."
+   }
+  ],
+  "note": "up은 싹 없애는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "throw out old food",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "오래된 음식을 버리다",
+  "meaning_en": "To put old food in the trash.",
+  "examples": [
+   {
+    "en": "I <b>throw out old food</b> on Sundays.",
+    "ko": "난 일요일마다 오래된 음식을 버려."
+   }
+  ],
+  "note": "throw away와 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "throw on a jacket",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "재킷을 얼른 걸치다",
+  "meaning_en": "To put on a jacket quickly.",
+  "examples": [
+   {
+    "en": "<b>Throw on a jacket</b> and let's go.",
+    "ko": "재킷 얼른 걸치고 가자."
+   }
+  ],
+  "note": "대충 입는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "throw up in the car",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "차에서 토하다",
+  "meaning_en": "To vomit in the car.",
+  "examples": [
+   {
+    "en": "The dog <b>threw up in the car</b>.",
+    "ko": "개가 차에서 토했어."
+   }
+  ],
+  "note": "vomit보다 회화에서 흔해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "throw your arms around me",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "나를 와락 껴안다",
+  "meaning_en": "To hug me suddenly.",
+  "examples": [
+   {
+    "en": "She <b>threw her arms around me</b>.",
+    "ko": "그녀가 나를 와락 껴안았어."
+   }
+  ],
+  "note": "던지듯 팔을 두르는 거예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "zip up your coat",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "외투 지퍼를 올리다",
+  "meaning_en": "To close your coat with the zipper.",
+  "examples": [
+   {
+    "en": "It's cold. <b>Zip up your coat</b>.",
+    "ko": "춥다. 외투 지퍼 올려."
+   }
+  ],
+  "note": "내리는 건 unzip이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "dress up for a party",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "파티에 가려고 차려입다",
+  "meaning_en": "To wear nice clothes for a party.",
+  "examples": [
+   {
+    "en": "I love to <b>dress up for a party</b>.",
+    "ko": "파티 가려고 차려입는 거 좋아해."
+   }
+  ],
+  "note": "dress up as는 분장하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "try on glasses",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "안경을 써 보다",
+  "meaning_en": "To test glasses before buying.",
+  "examples": [
+   {
+    "en": "Can I <b>try on glasses</b> here?",
+    "ko": "여기서 안경 써 봐도 돼요?"
+   }
+  ],
+  "note": "신발, 모자에도 try on이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hang out at the mall",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "쇼핑몰에서 놀다",
+  "meaning_en": "To spend free time at the mall.",
+  "examples": [
+   {
+    "en": "We used to <b>hang out at the mall</b>.",
+    "ko": "우리는 쇼핑몰에서 놀곤 했어."
+   }
+  ],
+  "note": "play는 아이들 놀이에만 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hang on to the rail",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "난간을 꼭 잡다",
+  "meaning_en": "To hold the rail firmly.",
+  "examples": [
+   {
+    "en": "It's icy. <b>Hang on to the rail</b>.",
+    "ko": "얼었어. 난간 꼭 잡아."
+   }
+  ],
+  "note": "hang on to는 버리지 않다도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hand out flyers",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "전단지를 나눠 주다",
+  "meaning_en": "To give flyers to people.",
+  "examples": [
+   {
+    "en": "I <b>handed out flyers</b> all day.",
+    "ko": "온종일 전단지를 돌렸어."
+   }
+  ],
+  "note": "flyer는 전단지예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "give up on a diet",
+  "type": "구동사",
+  "context": "건강",
+  "meaning_ko": "다이어트를 포기하다",
+  "meaning_en": "To stop trying to lose weight.",
+  "examples": [
+   {
+    "en": "I <b>gave up on my diet</b> after two days.",
+    "ko": "이틀 만에 다이어트 포기했어."
+   }
+  ],
+  "note": "on은 기대를 접는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "give in to your kids",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "아이들에게 져 주다",
+  "meaning_en": "To finally let your kids have their way.",
+  "examples": [
+   {
+    "en": "Don't always <b>give in to your kids</b>.",
+    "ko": "애들한테 늘 져 주지 마."
+   }
+  ],
+  "note": "give in은 굴복하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "give out candy",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "사탕을 나눠 주다",
+  "meaning_en": "To hand candy to people.",
+  "examples": [
+   {
+    "en": "We <b>give out candy</b> on Halloween.",
+    "ko": "핼러윈에 사탕을 나눠 줘."
+   }
+  ],
+  "note": "hand out과 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "break up a fight",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "싸움을 말리다",
+  "meaning_en": "To stop people from fighting.",
+  "examples": [
+   {
+    "en": "The teacher <b>broke up a fight</b>.",
+    "ko": "선생님이 싸움을 말렸어."
+   }
+  ],
+  "note": "헤어지다와는 다른 뜻이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "break off a piece",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "한 조각 떼어 내다",
+  "meaning_en": "To separate a small part by hand.",
+  "examples": [
+   {
+    "en": "<b>Break off a piece</b> and try it.",
+    "ko": "한 조각 떼서 먹어 봐."
+   }
+  ],
+  "note": "초콜릿, 빵에 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cut up vegetables",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "채소를 썰다",
+  "meaning_en": "To cut vegetables into pieces.",
+  "examples": [
+   {
+    "en": "Can you <b>cut up the vegetables</b>?",
+    "ko": "채소 좀 썰어 줄래?"
+   }
+  ],
+  "note": "up은 잘게 다 써는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "cut off a branch",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "나뭇가지를 잘라 내다",
+  "meaning_en": "To remove a branch by cutting.",
+  "examples": [
+   {
+    "en": "He <b>cut off a branch</b> with a saw.",
+    "ko": "그는 톱으로 가지를 잘라 냈어."
+   }
+  ],
+  "note": "cut off는 떼어 내다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "warm up leftovers",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "남은 음식을 데우다",
+  "meaning_en": "To heat food from before.",
+  "examples": [
+   {
+    "en": "I'll just <b>warm up leftovers</b>.",
+    "ko": "그냥 남은 거 데워 먹을게."
+   }
+  ],
+  "note": "heat up도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drink up your milk",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "우유를 다 마시다",
+  "meaning_en": "To finish all your milk.",
+  "examples": [
+   {
+    "en": "<b>Drink up your milk</b> before school.",
+    "ko": "학교 가기 전에 우유 다 마셔."
+   }
+  ],
+  "note": "up은 끝까지예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fill up on snacks",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "간식으로 배를 채우다",
+  "meaning_en": "To eat so many snacks you get full.",
+  "examples": [
+   {
+    "en": "Don't <b>fill up on snacks</b> before dinner.",
+    "ko": "저녁 전에 간식으로 배 채우지 마."
+   }
+  ],
+  "note": "on 뒤에 음식이 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "mix up the keys",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "열쇠를 헷갈리다",
+  "meaning_en": "To take one key for another.",
+  "examples": [
+   {
+    "en": "I always <b>mix up the keys</b>.",
+    "ko": "난 맨날 열쇠를 헷갈려."
+   }
+  ],
+  "note": "mix up은 뒤바꾸다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "tear out a page",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "한 장을 찢어 내다",
+  "meaning_en": "To pull a page from a book.",
+  "examples": [
+   {
+    "en": "Who <b>tore out a page</b>?",
+    "ko": "누가 한 장 찢었어?"
+   }
+  ],
+  "note": "tear는 '테어', 과거는 tore예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "rip up paper",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "종이를 갈기갈기 찢다",
+  "meaning_en": "To tear paper into pieces.",
+  "examples": [
+   {
+    "en": "The cat loves to <b>rip up paper</b>.",
+    "ko": "고양이가 종이 찢는 걸 좋아해."
+   }
+  ],
+  "note": "up이 붙으면 여러 조각이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "fold up a chair",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "의자를 접다",
+  "meaning_en": "To close a folding chair.",
+  "examples": [
+   {
+    "en": "<b>Fold up the chair</b> and put it away.",
+    "ko": "의자 접어서 치워."
+   }
+  ],
+  "note": "접이식 의자는 folding chair예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lock up at night",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "밤에 문단속하다",
+  "meaning_en": "To lock all the doors at night.",
+  "examples": [
+   {
+    "en": "Who <b>locks up at night</b>?",
+    "ko": "밤에 문단속은 누가 해?"
+   }
+  ],
+  "note": "가게 문 닫을 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "unplug the toaster",
+  "type": "구동사",
+  "context": "음식",
+  "meaning_ko": "토스터 플러그를 뽑다",
+  "meaning_en": "To take the toaster's plug out.",
+  "examples": [
+   {
+    "en": "<b>Unplug the toaster</b> before you clean it.",
+    "ko": "닦기 전에 토스터 플러그 뽑아."
+   }
+  ],
+  "note": "꽂기는 plug in이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "log in to your account",
+  "type": "구동사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "계정에 로그인하다",
+  "meaning_en": "To enter your account online.",
+  "examples": [
+   {
+    "en": "I can't <b>log in to my account</b>.",
+    "ko": "로그인이 안 돼."
+   }
+  ],
+  "note": "동사는 log in으로 띄어 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "type in your password",
+  "type": "구동사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "비밀번호를 입력하다",
+  "meaning_en": "To enter your password with keys.",
+  "examples": [
+   {
+    "en": "<b>Type in your password</b> again.",
+    "ko": "비밀번호 다시 입력해."
+   }
+  ],
+  "note": "enter보다 편한 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "swipe up on the screen",
+  "type": "구동사",
+  "context": "SNS·인터넷",
+  "meaning_ko": "화면을 위로 쓸어 올리다",
+  "meaning_en": "To move your finger up on a phone.",
+  "examples": [
+   {
+    "en": "<b>Swipe up on the screen</b> to unlock it.",
+    "ko": "화면을 위로 밀면 열려."
+   }
+  ],
+  "note": "왼쪽은 swipe left예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "show up on time",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "제시간에 나타나다",
+  "meaning_en": "To arrive when you should.",
+  "examples": [
+   {
+    "en": "Please <b>show up on time</b> for once.",
+    "ko": "한 번이라도 제시간에 좀 와."
+   }
+  ],
+  "note": "show up은 나타나다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "show off your car",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "네 차를 자랑하다",
+  "meaning_en": "To let people see your car proudly.",
+  "examples": [
+   {
+    "en": "Stop trying to <b>show off your car</b>.",
+    "ko": "차 자랑 좀 그만해."
+   }
+  ],
+  "note": "자랑쟁이는 a show-off예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "speak up in class",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "수업 중에 말하다",
+  "meaning_en": "To say your ideas in class.",
+  "examples": [
+   {
+    "en": "I was too shy to <b>speak up in class</b>.",
+    "ko": "수줍어서 수업 때 말을 못 했어."
+   }
+  ],
+  "note": "크게 말하다도 speak up이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "shout out an answer",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "답을 큰 소리로 외치다",
+  "meaning_en": "To say an answer loudly.",
+  "examples": [
+   {
+    "en": "Don't <b>shout out the answer</b>. Raise your hand.",
+    "ko": "답 외치지 말고 손을 들어."
+   }
+  ],
+  "note": "a shout-out은 고맙다는 언급이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "read out the names",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "이름을 소리 내어 읽다",
+  "meaning_en": "To say the names aloud.",
+  "examples": [
+   {
+    "en": "The teacher <b>read out the names</b>.",
+    "ko": "선생님이 이름을 불렀어."
+   }
+  ],
+  "note": "과거형 read는 '레드'예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "make up with a friend",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "친구와 화해하다",
+  "meaning_en": "To be friends again after a fight.",
+  "examples": [
+   {
+    "en": "Did you <b>make up with your friend</b>?",
+    "ko": "친구랑 화해했어?"
+   }
+  ],
+  "note": "화장하다, 지어내다도 make up이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "figure out a puzzle",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "퍼즐을 풀어내다",
+  "meaning_en": "To find how a puzzle works.",
+  "examples": [
+   {
+    "en": "It took me hours to <b>figure out the puzzle</b>.",
+    "ko": "퍼즐 푸는 데 몇 시간 걸렸어."
+   }
+  ],
+  "note": "생각해서 알아내는 거예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "sell out of tickets",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "표가 매진되다",
+  "meaning_en": "To have no more tickets to sell.",
+  "examples": [
+   {
+    "en": "They <b>sold out of tickets</b> in minutes.",
+    "ko": "몇 분 만에 표가 매진됐어."
+   }
+  ],
+  "note": "표가 주어면 sell out만 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "move into a new place",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "새집으로 이사 들어가다",
+  "meaning_en": "To start living in a new home.",
+  "examples": [
+   {
+    "en": "We <b>move into our new place</b> Friday.",
+    "ko": "우리 금요일에 새집으로 들어가."
+   }
+  ],
+  "note": "나가는 건 move out이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check in for a flight",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "탑승 수속을 하다",
+  "meaning_en": "To register for your plane.",
+  "examples": [
+   {
+    "en": "You can <b>check in for your flight</b> online.",
+    "ko": "온라인으로 탑승 수속할 수 있어."
+   }
+  ],
+  "note": "명사는 check-in이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "check on the baby",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "아기를 살펴보다",
+  "meaning_en": "To see if the baby is OK.",
+  "examples": [
+   {
+    "en": "I'll go <b>check on the baby</b>.",
+    "ko": "아기 좀 보고 올게."
+   }
+  ],
+  "note": "on을 빼면 검사하다가 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "drop by the office",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "사무실에 잠깐 들르다",
+  "meaning_en": "To visit the office for a short time.",
+  "examples": [
+   {
+    "en": "<b>Drop by the office</b> anytime.",
+    "ko": "언제든 사무실에 들러."
+   }
+  ],
+  "note": "약속 없이 들르는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "push in your chair",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "의자를 밀어 넣다",
+  "meaning_en": "To move your chair under the table.",
+  "examples": [
+   {
+    "en": "<b>Push in your chair</b> when you leave.",
+    "ko": "일어날 때 의자 밀어 넣어."
+   }
+  ],
+  "note": "식당, 교실 예절이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "let go of my arm",
+  "type": "구동사",
+  "context": "영화·드라마",
+  "meaning_ko": "내 팔을 놓다",
+  "meaning_en": "To stop holding my arm.",
+  "examples": [
+   {
+    "en": "<b>Let go of my arm</b>! You're hurting me.",
+    "ko": "팔 놔! 아프잖아."
+   }
+  ],
+  "note": "of를 꼭 넣어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "lean on the wall",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "벽에 기대다",
+  "meaning_en": "To rest your body on the wall.",
+  "examples": [
+   {
+    "en": "Don't <b>lean on the wall</b>. The paint is wet.",
+    "ko": "벽에 기대지 마. 페인트 안 말랐어."
+   }
+  ],
+  "note": "against도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "bump into a chair",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "의자에 부딪치다",
+  "meaning_en": "To hit a chair by accident.",
+  "examples": [
+   {
+    "en": "I <b>bumped into a chair</b> in the dark.",
+    "ko": "어두워서 의자에 부딪쳤어."
+   }
+  ],
+  "note": "사람이면 우연히 만나다도 돼요."
+ },
+ {
+  "level": "beginner",
+  "expression": "crash into a tree",
+  "type": "구동사",
+  "context": "뉴스",
+  "meaning_ko": "나무를 들이받다",
+  "meaning_en": "To hit a tree hard.",
+  "examples": [
+   {
+    "en": "The car <b>crashed into a tree</b>.",
+    "ko": "차가 나무를 들이받았어."
+   }
+  ],
+  "note": "bump보다 훨씬 세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "jump in the car",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "차에 얼른 타다",
+  "meaning_en": "To get into the car quickly.",
+  "examples": [
+   {
+    "en": "<b>Jump in the car</b>! We're late.",
+    "ko": "얼른 타! 늦었어."
+   }
+  ],
+  "note": "hop in도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "climb into bed",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "침대에 들어가다",
+  "meaning_en": "To get into bed.",
+  "examples": [
+   {
+    "en": "I <b>climbed into bed</b> at eight.",
+    "ko": "8시에 침대에 들어갔어."
+   }
+  ],
+  "note": "피곤할 때 기어 들어가는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "hop on a bus",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "버스에 얼른 올라타다",
+  "meaning_en": "To get on a bus quickly.",
+  "examples": [
+   {
+    "en": "Just <b>hop on a bus</b>. It's two stops.",
+    "ko": "그냥 버스 타. 두 정거장이야."
+   }
+  ],
+  "note": "가볍게 타는 느낌이에요."
+ }
+]

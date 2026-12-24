@@ -16,51 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "market",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "시장",
-  "meaning_en": "A place where people buy and sell things.",
-  "examples": [
-   {
-    "en": "I bought fruit at the <b>market</b>.",
-    "ko": "시장에서 과일을 샀다."
-   }
-  ],
-  "note": "stock market은 주식 시장이에요."
- },
- {
-  "level": "beginner",
-  "expression": "ocean",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "바다, 대양",
-  "meaning_en": "A very large area of sea.",
-  "examples": [
-   {
-    "en": "The <b>ocean</b> was calm today.",
-    "ko": "오늘 바다는 잔잔했다."
-   }
-  ],
-  "note": "sea보다 큰 바다예요."
- },
- {
-  "level": "beginner",
-  "expression": "hill",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "언덕",
-  "meaning_en": "A small mountain.",
-  "examples": [
-   {
-    "en": "We walked up the <b>hill</b>.",
-    "ko": "우리는 언덕을 걸어 올라갔다."
-   }
-  ],
-  "note": "uphill은 오르막이에요."
- },
- {
-  "level": "beginner",
   "expression": "leaf",
   "type": "단어 · 명사",
   "context": "일상",
@@ -73,66 +28,6 @@
    }
   ],
   "note": "복수형은 leaves예요."
- },
- {
-  "level": "beginner",
-  "expression": "rock",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "바위, 돌",
-  "meaning_en": "A large hard piece of stone.",
-  "examples": [
-   {
-    "en": "He sat on a big <b>rock</b>.",
-    "ko": "그는 큰 바위에 앉았다."
-   }
-  ],
-  "note": "rock music은 록 음악이에요."
- },
- {
-  "level": "beginner",
-  "expression": "sand",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "모래",
-  "meaning_en": "Tiny grains on a beach.",
-  "examples": [
-   {
-    "en": "The kids played in the <b>sand</b>.",
-    "ko": "아이들은 모래에서 놀았다."
-   }
-  ],
-  "note": "sandcastle은 모래성이에요."
- },
- {
-  "level": "beginner",
-  "expression": "smoke",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "연기",
-  "meaning_en": "Gray gas from something burning.",
-  "examples": [
-   {
-    "en": "I see <b>smoke</b> from the kitchen!",
-    "ko": "부엌에서 연기가 나!"
-   }
-  ],
-  "note": "동사로 담배 피우다예요."
- },
- {
-  "level": "beginner",
-  "expression": "earth",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "지구, 흙",
-  "meaning_en": "The planet we live on; soil.",
-  "examples": [
-   {
-    "en": "The <b>Earth</b> goes around the sun.",
-    "ko": "지구는 태양 주위를 돈다."
-   }
-  ],
-  "note": "행성은 대문자로 써요."
  },
  {
   "level": "beginner",
@@ -163,80 +58,5 @@
    }
   ],
   "note": "영국은 holiday를 써요."
- },
- {
-  "level": "beginner",
-  "expression": "roof",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "지붕",
-  "meaning_en": "The top covering of a building.",
-  "examples": [
-   {
-    "en": "There's a cat on the <b>roof</b>.",
-    "ko": "지붕에 고양이가 있어."
-   }
-  ],
-  "note": "rooftop은 옥상이에요."
- },
- {
-  "level": "beginner",
-  "expression": "cap",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "모자, 뚜껑",
-  "meaning_en": "A soft hat with a front visor; a lid.",
-  "examples": [
-   {
-    "en": "He wore a baseball <b>cap</b>.",
-    "ko": "그는 야구 모자를 썼다."
-   }
-  ],
-  "note": "병뚜껑도 cap이에요."
- },
- {
-  "level": "beginner",
-  "expression": "glove",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "장갑",
-  "meaning_en": "A covering for your hand.",
-  "examples": [
-   {
-    "en": "Wear <b>gloves</b>, it's cold.",
-    "ko": "장갑 껴, 추워."
-   }
-  ],
-  "note": "mitten은 벙어리장갑이에요."
- },
- {
-  "level": "beginner",
-  "expression": "belt",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "벨트, 허리띠",
-  "meaning_en": "A strip worn around the waist.",
-  "examples": [
-   {
-    "en": "This <b>belt</b> is too tight.",
-    "ko": "이 벨트 너무 꽉 껴."
-   }
-  ],
-  "note": "seat belt는 안전벨트예요."
- },
- {
-  "level": "beginner",
-  "expression": "button",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "단추, 버튼",
-  "meaning_en": "A small fastener; a thing you press.",
-  "examples": [
-   {
-    "en": "Press the red <b>button</b>.",
-    "ko": "빨간 버튼을 눌러."
-   }
-  ],
-  "note": "셔츠 단추도 button이에요."
  }
 ]

@@ -226,21 +226,6 @@
  },
  {
   "level": "intermediate",
-  "expression": "cancer",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "암",
-  "meaning_en": "A serious disease where cells grow out of control.",
-  "examples": [
-   {
-    "en": "Smoking causes lung <b>cancer</b>.",
-    "ko": "흡연은 폐암을 유발한다."
-   }
-  ],
-  "note": "별자리 게자리도 Cancer예요."
- },
- {
-  "level": "intermediate",
   "expression": "stress level",
   "type": "단어 · 명사",
   "context": "건강",

@@ -391,36 +391,6 @@
  },
  {
   "level": "beginner",
-  "expression": "cook dinner",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "저녁을 하다",
-  "meaning_en": "To make the evening meal.",
-  "examples": [
-   {
-    "en": "I'll <b>cook dinner</b> tonight.",
-    "ko": "오늘 저녁은 내가 할게."
-   }
-  ],
-  "note": "cook은 요리하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "bake bread",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "빵을 굽다",
-  "meaning_en": "To make bread in an oven.",
-  "examples": [
-   {
-    "en": "My mom <b>bakes bread</b> on Sundays.",
-    "ko": "엄마는 일요일마다 빵을 구우셔."
-   }
-  ],
-  "note": "bakery는 빵집이에요."
- },
- {
-  "level": "beginner",
   "expression": "have a snack",
   "type": "단어 · 연어",
   "context": "음식",
@@ -433,21 +403,6 @@
    }
   ],
   "note": "snack은 간식이에요."
- },
- {
-  "level": "beginner",
-  "expression": "make tea",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "차를 끓이다",
-  "meaning_en": "To prepare tea.",
-  "examples": [
-   {
-    "en": "I'll <b>make</b> some <b>tea</b>.",
-    "ko": "차 좀 끓일게."
-   }
-  ],
-  "note": "make coffee도 같아요."
  },
  {
   "level": "beginner",
@@ -538,21 +493,6 @@
    }
   ],
   "note": "dentist는 치과 의사예요."
- },
- {
-  "level": "beginner",
-  "expression": "wear glasses",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "안경을 쓰다",
-  "meaning_en": "To have glasses on.",
-  "examples": [
-   {
-    "en": "I <b>wear glasses</b> to read.",
-    "ko": "나는 책 읽을 때 안경을 써."
-   }
-  ],
-  "note": "glasses는 항상 복수형이에요."
  },
  {
   "level": "beginner",

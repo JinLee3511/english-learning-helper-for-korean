@@ -1,21 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "weather",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "날씨",
-  "meaning_en": "The condition of the air, like sun or rain.",
-  "examples": [
-   {
-    "en": "How's the <b>weather</b> today?",
-    "ko": "오늘 날씨 어때?"
-   }
-  ],
-  "note": "under the weather는 몸이 안 좋은이에요."
- },
- {
-  "level": "beginner",
   "expression": "autumn",
   "type": "단어 · 명사",
   "context": "일상",
@@ -31,66 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "afternoon",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "오후",
-  "meaning_en": "The time from noon to evening.",
-  "examples": [
-   {
-    "en": "I'll call you this <b>afternoon</b>.",
-    "ko": "오늘 오후에 전화할게."
-   }
-  ],
-  "note": "Good afternoon은 오후 인사예요."
- },
- {
-  "level": "beginner",
-  "expression": "evening",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "저녁",
-  "meaning_en": "The time from late afternoon to night.",
-  "examples": [
-   {
-    "en": "We take a walk every <b>evening</b>.",
-    "ko": "매일 저녁 산책한다."
-   }
-  ],
-  "note": "in the evening으로 써요."
- },
- {
-  "level": "beginner",
-  "expression": "jeans",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "청바지",
-  "meaning_en": "Pants made of denim.",
-  "examples": [
-   {
-    "en": "These <b>jeans</b> are too tight.",
-    "ko": "이 청바지 너무 꽉 껴."
-   }
-  ],
-  "note": "항상 복수형이에요."
- },
- {
-  "level": "beginner",
-  "expression": "skirt",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "치마",
-  "meaning_en": "Clothing that hangs from the waist.",
-  "examples": [
-   {
-    "en": "She wore a long <b>skirt</b>.",
-    "ko": "그녀는 긴 치마를 입었다."
-   }
-  ],
-  "note": "mini skirt는 미니스커트예요."
- },
- {
-  "level": "beginner",
   "expression": "jacket",
   "type": "단어 · 명사",
   "context": "쇼핑",
@@ -103,21 +28,6 @@
    }
   ],
   "note": "'점퍼'는 영어로 jacket이 자연스러워요."
- },
- {
-  "level": "beginner",
-  "expression": "coat",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "코트, 외투",
-  "meaning_en": "A long warm piece of outer clothing.",
-  "examples": [
-   {
-    "en": "Hang your <b>coat</b> by the door.",
-    "ko": "코트는 문 옆에 걸어."
-   }
-  ],
-  "note": "coat of paint는 페인트 한 겹이에요."
  },
  {
   "level": "beginner",

@@ -1,0 +1,92 @@
+[
+ {
+  "level": "intermediate",
+  "expression": "Get talked into it",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "설득에 넘어가 하게 되다",
+  "meaning_en": "To agree to something because someone persuaded you.",
+  "examples": [
+   {
+    "en": "I didn't want a tattoo, but I <b>got talked into it</b>.",
+    "ko": "문신할 생각 없었는데 설득에 넘어갔어."
+   }
+  ],
+  "note": "설득하는 쪽은 talk someone into it이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Back out at the last minute",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "막판에 발을 빼다",
+  "meaning_en": "To cancel a promise just before it happens.",
+  "examples": [
+   {
+    "en": "He always <b>backs out at the last minute</b>.",
+    "ko": "걔는 늘 막판에 발을 빼."
+   }
+  ],
+  "note": "약속, 계약 모두에 써요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Push back on the idea",
+  "type": "구동사",
+  "context": "직장",
+  "meaning_ko": "그 생각에 반대 의견을 내다",
+  "meaning_en": "To disagree with an idea politely but firmly.",
+  "examples": [
+   {
+    "en": "Don't be afraid to <b>push back on the idea</b>.",
+    "ko": "그 생각에 반대 의견 내는 걸 겁내지 마세요."
+   }
+  ],
+  "note": "회의에서 자주 쓰는 말이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Fall back on savings",
+  "type": "구동사",
+  "context": "돈",
+  "meaning_ko": "저축에 의지하다",
+  "meaning_en": "To use saved money when there is nothing else.",
+  "examples": [
+   {
+    "en": "When I lost my job, I had to <b>fall back on savings</b>.",
+    "ko": "실직했을 때 저축해 둔 돈으로 버텨야 했어."
+   }
+  ],
+  "note": "fall back on은 비상시에 기대다예요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Brush up on my French",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "프랑스어를 다시 다지다",
+  "meaning_en": "To practice French you have partly forgotten.",
+  "examples": [
+   {
+    "en": "I need to <b>brush up on my French</b> before the trip.",
+    "ko": "여행 가기 전에 프랑스어를 다시 다져야겠어."
+   }
+  ],
+  "note": "처음 배우는 게 아니라 복습이에요."
+ },
+ {
+  "level": "intermediate",
+  "expression": "Hold off on buying",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "사는 걸 미루다",
+  "meaning_en": "To wait before buying something.",
+  "examples": [
+   {
+    "en": "I'd <b>hold off on buying</b> until the new model comes out.",
+    "ko": "나라면 새 모델 나올 때까지 사는 걸 미루겠어."
+   }
+  ],
+  "note": "on 뒤에 명사나 -ing가 와요."
+ }
+]

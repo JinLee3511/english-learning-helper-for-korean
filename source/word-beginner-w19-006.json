@@ -1,36 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "healthy",
-  "type": "단어 · 형용사",
-  "context": "건강",
-  "meaning_ko": "건강한",
-  "meaning_en": "Strong and well; good for your body.",
-  "examples": [
-   {
-    "en": "Eat <b>healthy</b> food.",
-    "ko": "건강한 음식을 먹어."
-   }
-  ],
-  "note": "health는 건강이에요."
- },
- {
-  "level": "beginner",
-  "expression": "bright",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "밝은, 똑똑한",
-  "meaning_en": "Full of light; clever.",
-  "examples": [
-   {
-    "en": "The room is very <b>bright</b>.",
-    "ko": "방이 아주 밝아."
-   }
-  ],
-  "note": "bright student는 똑똑한 학생이에요."
- },
- {
-  "level": "beginner",
   "expression": "wet",
   "type": "단어 · 형용사",
   "context": "일상",
@@ -43,51 +13,6 @@
    }
   ],
   "note": "dry의 반대예요."
- },
- {
-  "level": "beginner",
-  "expression": "ready",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "준비된",
-  "meaning_en": "Prepared.",
-  "examples": [
-   {
-    "en": "Are you <b>ready</b>?",
-    "ko": "준비됐어?"
-   }
-  ],
-  "note": "get ready는 준비하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "wide",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "넓은",
-  "meaning_en": "Large from side to side.",
-  "examples": [
-   {
-    "en": "The road is very <b>wide</b>.",
-    "ko": "도로가 아주 넓어."
-   }
-  ],
-  "note": "narrow의 반대예요."
- },
- {
-  "level": "beginner",
-  "expression": "thin",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "얇은, 마른",
-  "meaning_en": "Not thick; not fat.",
-  "examples": [
-   {
-    "en": "He's tall and <b>thin</b>.",
-    "ko": "그는 키가 크고 말랐어."
-   }
-  ],
-  "note": "thin pancake는 얇은 팬케이크예요."
  },
  {
   "level": "beginner",
@@ -148,36 +73,6 @@
    }
   ],
   "note": "kick off는 시작하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "shout",
-  "type": "단어 · 동사",
-  "context": "일상",
-  "meaning_ko": "소리치다",
-  "meaning_en": "To say something very loudly.",
-  "examples": [
-   {
-    "en": "Don't <b>shout</b> at me.",
-    "ko": "나한테 소리 지르지 마."
-   }
-  ],
-  "note": "yell과 비슷해요."
- },
- {
-  "level": "beginner",
-  "expression": "hide",
-  "type": "단어 · 동사",
-  "context": "일상",
-  "meaning_ko": "숨다, 숨기다",
-  "meaning_en": "To go or put where no one can see.",
-  "examples": [
-   {
-    "en": "The cat <b>hid</b> under the bed.",
-    "ko": "고양이가 침대 밑에 숨었다."
-   }
-  ],
-  "note": "hide-and-seek는 숨바꼭질이에요."
  },
  {
   "level": "beginner",
@@ -253,20 +148,5 @@
    }
   ],
   "note": "fill out은 작성하다예요."
- },
- {
-  "level": "beginner",
-  "expression": "mix",
-  "type": "단어 · 동사",
-  "context": "음식",
-  "meaning_ko": "섞다",
-  "meaning_en": "To put things together.",
-  "examples": [
-   {
-    "en": "<b>Mix</b> the eggs and milk.",
-    "ko": "달걀이랑 우유를 섞어."
-   }
-  ],
-  "note": "명사로 혼합이에요."
  }
 ]

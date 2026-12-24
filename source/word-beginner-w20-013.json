@@ -31,21 +31,6 @@
  },
  {
   "level": "beginner",
-  "expression": "family trip",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "가족 여행",
-  "meaning_en": "A trip taken with your family.",
-  "examples": [
-   {
-    "en": "We took a <b>family trip</b> to Gangwon-do.",
-    "ko": "우리는 강원도로 가족 여행을 갔다."
-   }
-  ],
-  "note": "family vacation도 같아요."
- },
- {
-  "level": "beginner",
   "expression": "black coffee",
   "type": "단어 · 연어",
   "context": "음식",
@@ -103,20 +88,5 @@
    }
   ],
   "note": "dry는 말리다예요."
- },
- {
-  "level": "beginner",
-  "expression": "pack a bag",
-  "type": "단어 · 연어",
-  "context": "여행",
-  "meaning_ko": "가방을 싸다",
-  "meaning_en": "To put things into a bag for a trip.",
-  "examples": [
-   {
-    "en": "<b>Pack a bag</b>; we leave tonight.",
-    "ko": "가방 싸, 오늘 밤에 떠나."
-   }
-  ],
-  "note": "pack은 짐을 싸다예요."
  }
 ]

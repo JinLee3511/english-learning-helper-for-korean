@@ -1,21 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "light switch",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "전등 스위치",
-  "meaning_en": "A switch that turns a light on or off.",
-  "examples": [
-   {
-    "en": "The <b>light switch</b> is next to the door.",
-    "ko": "전등 스위치는 문 옆에 있다."
-   }
-  ],
-  "note": "switch만 써도 돼요."
- },
- {
-  "level": "beginner",
   "expression": "mailbox",
   "type": "단어 · 명사",
   "context": "일상",
@@ -28,21 +13,6 @@
    }
   ],
   "note": "영국은 letterbox라고도 해요."
- },
- {
-  "level": "beginner",
-  "expression": "alarm clock",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "알람 시계, 자명종",
-  "meaning_en": "A clock that makes a sound to wake you.",
-  "examples": [
-   {
-    "en": "My <b>alarm clock</b> didn't go off.",
-    "ko": "알람 시계가 안 울렸다."
-   }
-  ],
-  "note": "alarm만 써도 통해요."
  },
  {
   "level": "beginner",
@@ -61,51 +31,6 @@
  },
  {
   "level": "beginner",
-  "expression": "toilet paper",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "화장지, 휴지",
-  "meaning_en": "Paper used in the bathroom.",
-  "examples": [
-   {
-    "en": "We're out of <b>toilet paper</b>.",
-    "ko": "휴지가 다 떨어졌다."
-   }
-  ],
-  "note": "미국은 TP라고 줄여 말하기도 해요."
- },
- {
-  "level": "beginner",
-  "expression": "frying pan",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "프라이팬",
-  "meaning_en": "A flat pan for frying food.",
-  "examples": [
-   {
-    "en": "Heat the <b>frying pan</b> first.",
-    "ko": "프라이팬을 먼저 달궈."
-   }
-  ],
-  "note": "pan만 써도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "rice cooker",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "전기밥솥",
-  "meaning_en": "A machine that cooks rice.",
-  "examples": [
-   {
-    "en": "Just press start on the <b>rice cooker</b>.",
-    "ko": "밥솥 시작 버튼만 눌러."
-   }
-  ],
-  "note": "한국 가정의 필수품이죠."
- },
- {
-  "level": "beginner",
   "expression": "blender",
   "type": "단어 · 명사",
   "context": "일상",
@@ -118,21 +43,6 @@
    }
   ],
   "note": "한국어 '믹서기'는 영어로 blender예요."
- },
- {
-  "level": "beginner",
-  "expression": "toaster",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "토스터",
-  "meaning_en": "A machine that toasts bread.",
-  "examples": [
-   {
-    "en": "The <b>toaster</b> burned my bread.",
-    "ko": "토스터가 빵을 태웠다."
-   }
-  ],
-  "note": "toast는 굽다, 구운 빵이에요."
  },
  {
   "level": "beginner",
@@ -253,21 +163,6 @@
    }
   ],
   "note": "plant pot이라고도 해요."
- },
- {
-  "level": "beginner",
-  "expression": "garden hose",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "정원용 호스",
-  "meaning_en": "A long tube for watering plants.",
-  "examples": [
-   {
-    "en": "Turn on the <b>garden hose</b>.",
-    "ko": "호스 물 좀 틀어."
-   }
-  ],
-  "note": "hose만 써도 돼요."
  },
  {
   "level": "beginner",
@@ -451,96 +346,6 @@
  },
  {
   "level": "beginner",
-  "expression": "pencil case",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "필통",
-  "meaning_en": "A small case for pens and pencils.",
-  "examples": [
-   {
-    "en": "My <b>pencil case</b> is full of pens.",
-    "ko": "내 필통엔 펜이 가득하다."
-   }
-  ],
-  "note": "pencil pouch라고도 해요."
- },
- {
-  "level": "beginner",
-  "expression": "school uniform",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "교복",
-  "meaning_en": "Clothes students must wear at school.",
-  "examples": [
-   {
-    "en": "I hated my <b>school uniform</b>.",
-    "ko": "나는 교복이 싫었다."
-   }
-  ],
-  "note": "uniform은 제복이에요."
- },
- {
-  "level": "beginner",
-  "expression": "school bus",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "스쿨버스",
-  "meaning_en": "A bus that takes students to school.",
-  "examples": [
-   {
-    "en": "The <b>school bus</b> comes at 7:30.",
-    "ko": "스쿨버스는 7시 30분에 온다."
-   }
-  ],
-  "note": "미국 스쿨버스는 노란색이 상징이에요."
- },
- {
-  "level": "beginner",
-  "expression": "gym class",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "체육 시간",
-  "meaning_en": "A school class for exercise.",
-  "examples": [
-   {
-    "en": "We played dodgeball in <b>gym class</b>.",
-    "ko": "체육 시간에 피구를 했다."
-   }
-  ],
-  "note": "영국은 PE라고 해요."
- },
- {
-  "level": "beginner",
-  "expression": "library card",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "도서관 카드",
-  "meaning_en": "A card that lets you borrow books.",
-  "examples": [
-   {
-    "en": "You need a <b>library card</b> to borrow books.",
-    "ko": "책을 빌리려면 도서관 카드가 필요하다."
-   }
-  ],
-  "note": "borrow books가 짝이에요."
- },
- {
-  "level": "beginner",
-  "expression": "fish tank",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "어항",
-  "meaning_en": "A glass tank for keeping fish.",
-  "examples": [
-   {
-    "en": "Clean the <b>fish tank</b> every week.",
-    "ko": "어항을 매주 청소해."
-   }
-  ],
-  "note": "aquarium은 수족관이에요."
- },
- {
-  "level": "beginner",
   "expression": "birdcage",
   "type": "단어 · 명사",
   "context": "일상",
@@ -553,21 +358,6 @@
    }
   ],
   "note": "cage는 우리예요."
- },
- {
-  "level": "beginner",
-  "expression": "pet food",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "반려동물 사료",
-  "meaning_en": "Food made for pets.",
-  "examples": [
-   {
-    "en": "<b>Pet food</b> is on aisle 9.",
-    "ko": "반려동물 사료는 9번 통로에 있다."
-   }
-  ],
-  "note": "dog food, cat food처럼 구체적으로도 말해요."
  },
  {
   "level": "beginner",
@@ -643,21 +433,6 @@
    }
   ],
   "note": "bedtime은 잘 시간이에요."
- },
- {
-  "level": "beginner",
-  "expression": "phone case",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "휴대폰 케이스",
-  "meaning_en": "A cover that protects a phone.",
-  "examples": [
-   {
-    "en": "I dropped it, but the <b>phone case</b> saved it.",
-    "ko": "떨어뜨렸지만 케이스 덕분에 멀쩡했다."
-   }
-  ],
-  "note": "case는 덮개예요."
  },
  {
   "level": "beginner",

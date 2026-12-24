@@ -1,0 +1,77 @@
+[
+ {
+  "level": "beginner",
+  "expression": "slam on the brakes",
+  "type": "구동사",
+  "context": "일상",
+  "meaning_ko": "브레이크를 급히 밟다",
+  "meaning_en": "To stop a car suddenly.",
+  "examples": [
+   {
+    "en": "A cat ran out, so I <b>slammed on the brakes</b>.",
+    "ko": "고양이가 튀어나와서 급브레이크를 밟았어."
+   }
+  ],
+  "note": "slam은 쾅 치다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "stop by the store",
+  "type": "구동사",
+  "context": "쇼핑",
+  "meaning_ko": "가게에 잠깐 들르다",
+  "meaning_en": "To visit a store on the way.",
+  "examples": [
+   {
+    "en": "Can we <b>stop by the store</b> first?",
+    "ko": "먼저 가게에 좀 들러도 돼?"
+   }
+  ],
+  "note": "drop by와 비슷해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "swing by my place",
+  "type": "구동사",
+  "context": "관계",
+  "meaning_ko": "우리 집에 들르다",
+  "meaning_en": "To visit my home briefly.",
+  "examples": [
+   {
+    "en": "<b>Swing by my place</b> at seven.",
+    "ko": "7시에 우리 집에 들러."
+   }
+  ],
+  "note": "swing by는 지나는 길에 들르다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "work on your English",
+  "type": "구동사",
+  "context": "학교",
+  "meaning_ko": "영어 실력을 키우다",
+  "meaning_en": "To try to improve your English.",
+  "examples": [
+   {
+    "en": "I'm <b>working on my English</b>.",
+    "ko": "영어 실력 키우는 중이야."
+   }
+  ],
+  "note": "study보다 꾸준히 갈고닦는 느낌이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "zip up a bag",
+  "type": "구동사",
+  "context": "여행",
+  "meaning_ko": "가방 지퍼를 잠그다",
+  "meaning_en": "To close a bag with a zipper.",
+  "examples": [
+   {
+    "en": "<b>Zip up your bag</b> on the subway.",
+    "ko": "지하철에선 가방 지퍼 잠가."
+   }
+  ],
+  "note": "지갑 지퍼에도 써요."
+ }
+]

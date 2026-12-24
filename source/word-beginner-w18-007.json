@@ -1,81 +1,6 @@
 [
  {
   "level": "beginner",
-  "expression": "future",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "미래",
-  "meaning_en": "The time that is coming.",
-  "examples": [
-   {
-    "en": "What do you want to do in the <b>future</b>?",
-    "ko": "나중에 뭐 하고 싶어?"
-   }
-  ],
-  "note": "in the future는 미래에예요."
- },
- {
-  "level": "beginner",
-  "expression": "history",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "역사",
-  "meaning_en": "Things that happened in the past.",
-  "examples": [
-   {
-    "en": "I love Korean <b>history</b>.",
-    "ko": "나는 한국사를 좋아한다."
-   }
-  ],
-  "note": "history class는 역사 수업이에요."
- },
- {
-  "level": "beginner",
-  "expression": "science",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "과학",
-  "meaning_en": "The study of the natural world.",
-  "examples": [
-   {
-    "en": "<b>Science</b> is my favorite subject.",
-    "ko": "과학이 제일 좋아하는 과목이다."
-   }
-  ],
-  "note": "scientist는 과학자예요."
- },
- {
-  "level": "beginner",
-  "expression": "language",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "언어",
-  "meaning_en": "A system of words people use to communicate.",
-  "examples": [
-   {
-    "en": "How many <b>languages</b> do you speak?",
-    "ko": "몇 개 국어 해?"
-   }
-  ],
-  "note": "body language는 몸짓 언어예요."
- },
- {
-  "level": "beginner",
-  "expression": "message",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "메시지",
-  "meaning_en": "Written or spoken information sent to someone.",
-  "examples": [
-   {
-    "en": "Did you get my <b>message</b>?",
-    "ko": "내 메시지 받았어?"
-   }
-  ],
-  "note": "text message는 문자예요."
- },
- {
-  "level": "beginner",
   "expression": "mistake",
   "type": "단어 · 명사",
   "context": "일상",
@@ -88,36 +13,6 @@
    }
   ],
   "note": "make a mistake가 짝이에요."
- },
- {
-  "level": "beginner",
-  "expression": "price",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "가격",
-  "meaning_en": "The money you pay for something.",
-  "examples": [
-   {
-    "en": "What's the <b>price</b> of this bag?",
-    "ko": "이 가방 가격이 얼마예요?"
-   }
-  ],
-  "note": "price tag는 가격표예요."
- },
- {
-  "level": "beginner",
-  "expression": "voice",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "목소리",
-  "meaning_en": "The sound of a person speaking or singing.",
-  "examples": [
-   {
-    "en": "You have a beautiful <b>voice</b>.",
-    "ko": "목소리가 정말 예쁘다."
-   }
-  ],
-  "note": "lose one's voice는 목이 쉬다예요."
  },
  {
   "level": "beginner",
@@ -151,21 +46,6 @@
  },
  {
   "level": "beginner",
-  "expression": "health",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "건강",
-  "meaning_en": "The condition of your body and mind.",
-  "examples": [
-   {
-    "en": "Smoking is bad for your <b>health</b>.",
-    "ko": "흡연은 건강에 나쁘다."
-   }
-  ],
-  "note": "healthy는 건강한이에요."
- },
- {
-  "level": "beginner",
   "expression": "luck",
   "type": "단어 · 명사",
   "context": "일상",
@@ -178,21 +58,6 @@
    }
   ],
   "note": "Good luck은 행운을 빌어요예요."
- },
- {
-  "level": "beginner",
-  "expression": "event",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "행사, 사건",
-  "meaning_en": "Something that happens, often planned.",
-  "examples": [
-   {
-    "en": "The <b>event</b> starts at seven.",
-    "ko": "행사는 7시에 시작한다."
-   }
-  ],
-  "note": "in any event는 어쨌든이에요."
  },
  {
   "level": "beginner",
@@ -226,21 +91,6 @@
  },
  {
   "level": "beginner",
-  "expression": "leader",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "지도자, 리더",
-  "meaning_en": "A person who guides a group.",
-  "examples": [
-   {
-    "en": "She's a natural <b>leader</b>.",
-    "ko": "그녀는 타고난 리더다."
-   }
-  ],
-  "note": "lead는 이끌다예요."
- },
- {
-  "level": "beginner",
   "expression": "manager",
   "type": "단어 · 명사",
   "context": "직장",
@@ -253,21 +103,6 @@
    }
   ],
   "note": "불만 제기할 때 자주 쓰는 말이에요."
- },
- {
-  "level": "beginner",
-  "expression": "fact",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "사실",
-  "meaning_en": "Something that is true.",
-  "examples": [
-   {
-    "en": "It's a <b>fact</b>, not an opinion.",
-    "ko": "그건 의견이 아니라 사실이야."
-   }
-  ],
-  "note": "in fact는 사실은이에요."
  },
  {
   "level": "beginner",
@@ -313,36 +148,6 @@
    }
   ],
   "note": "piece(조각)와 발음이 같아요."
- },
- {
-  "level": "beginner",
-  "expression": "power",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "힘, 전기",
-  "meaning_en": "Strength or control; electricity.",
-  "examples": [
-   {
-    "en": "The <b>power</b> went out last night.",
-    "ko": "어젯밤 정전이 됐다."
-   }
-  ],
-  "note": "power outage는 정전이에요."
- },
- {
-  "level": "beginner",
-  "expression": "nature",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "자연, 본성",
-  "meaning_en": "Plants, animals and the natural world.",
-  "examples": [
-   {
-    "en": "I feel calm in <b>nature</b>.",
-    "ko": "자연 속에 있으면 마음이 편하다."
-   }
-  ],
-  "note": "human nature는 인간의 본성이에요."
  },
  {
   "level": "beginner",
@@ -511,21 +316,6 @@
  },
  {
   "level": "beginner",
-  "expression": "dangerous",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "위험한",
-  "meaning_en": "Likely to cause harm.",
-  "examples": [
-   {
-    "en": "Swimming here is <b>dangerous</b>.",
-    "ko": "여기서 수영하는 건 위험하다."
-   }
-  ],
-  "note": "danger의 형용사예요."
- },
- {
-  "level": "beginner",
   "expression": "delicious",
   "type": "단어 · 형용사",
   "context": "음식",
@@ -553,21 +343,6 @@
    }
   ],
   "note": "different from으로 써요."
- },
- {
-  "level": "beginner",
-  "expression": "difficult",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "어려운",
-  "meaning_en": "Not easy.",
-  "examples": [
-   {
-    "en": "The test was really <b>difficult</b>.",
-    "ko": "시험이 정말 어려웠다."
-   }
-  ],
-  "note": "hard와 비슷해요."
  },
  {
   "level": "beginner",
@@ -616,21 +391,6 @@
  },
  {
   "level": "beginner",
-  "expression": "lazy",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "게으른",
-  "meaning_en": "Not wanting to work.",
-  "examples": [
-   {
-    "en": "I feel <b>lazy</b> on Sundays.",
-    "ko": "일요일엔 게을러진다."
-   }
-  ],
-  "note": "lazy Sunday는 느긋한 일요일이에요."
- },
- {
-  "level": "beginner",
   "expression": "lonely",
   "type": "단어 · 형용사",
   "context": "감정",
@@ -643,21 +403,6 @@
    }
   ],
   "note": "alone은 '혼자인'으로 감정이 없어요."
- },
- {
-  "level": "beginner",
-  "expression": "lucky",
-  "type": "단어 · 형용사",
-  "context": "일상",
-  "meaning_ko": "운이 좋은",
-  "meaning_en": "Having good luck.",
-  "examples": [
-   {
-    "en": "You're so <b>lucky</b>!",
-    "ko": "너 진짜 운 좋다!"
-   }
-  ],
-  "note": "Lucky you!는 좋겠다!예요."
  },
  {
   "level": "beginner",

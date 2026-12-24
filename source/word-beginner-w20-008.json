@@ -16,51 +16,6 @@
  },
  {
   "level": "beginner",
-  "expression": "every day",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "매일",
-  "meaning_en": "Each day.",
-  "examples": [
-   {
-    "en": "I walk my dog <b>every day</b>.",
-    "ko": "나는 매일 개를 산책시켜."
-   }
-  ],
-  "note": "everyday(형용사)와 띄어쓰기가 달라요."
- },
- {
-  "level": "beginner",
-  "expression": "every morning",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "매일 아침",
-  "meaning_en": "Each morning.",
-  "examples": [
-   {
-    "en": "I drink coffee <b>every morning</b>.",
-    "ko": "매일 아침 커피를 마셔."
-   }
-  ],
-  "note": "every + 시간은 매 ~마다예요."
- },
- {
-  "level": "beginner",
-  "expression": "every night",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "매일 밤",
-  "meaning_en": "Each night.",
-  "examples": [
-   {
-    "en": "I read <b>every night</b>.",
-    "ko": "매일 밤 책을 읽어."
-   }
-  ],
-  "note": "night은 밤이에요."
- },
- {
-  "level": "beginner",
   "expression": "all day",
   "type": "단어 · 연어",
   "context": "일상",
@@ -196,36 +151,6 @@
  },
  {
   "level": "beginner",
-  "expression": "next week",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "다음 주",
-  "meaning_en": "The week after this one.",
-  "examples": [
-   {
-    "en": "I'm free <b>next week</b>.",
-    "ko": "다음 주엔 시간 있어."
-   }
-  ],
-  "note": "next 앞에 on, in을 안 써요."
- },
- {
-  "level": "beginner",
-  "expression": "last week",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "지난주",
-  "meaning_en": "The week before this one.",
-  "examples": [
-   {
-    "en": "I saw him <b>last week</b>.",
-    "ko": "지난주에 그를 봤어."
-   }
-  ],
-  "note": "last는 지난이에요."
- },
- {
-  "level": "beginner",
   "expression": "next year",
   "type": "단어 · 연어",
   "context": "일상",
@@ -253,21 +178,6 @@
    }
   ],
   "note": "last year 앞에 전치사가 없어요."
- },
- {
-  "level": "beginner",
-  "expression": "fresh fruit",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "신선한 과일",
-  "meaning_en": "Fruit that is new and not old.",
-  "examples": [
-   {
-    "en": "I buy <b>fresh fruit</b> at the market.",
-    "ko": "시장에서 신선한 과일을 사."
-   }
-  ],
-  "note": "fresh는 신선한이에요."
  },
  {
   "level": "beginner",

@@ -91,21 +91,6 @@
  },
  {
   "level": "beginner",
-  "expression": "become friends",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "친구가 되다",
-  "meaning_en": "To start being friends.",
-  "examples": [
-   {
-    "en": "We <b>became friends</b> in school.",
-    "ko": "우리는 학교에서 친구가 됐어."
-   }
-  ],
-  "note": "friends는 복수형이에요."
- },
- {
-  "level": "beginner",
   "expression": "feel free",
   "type": "단어 · 연어",
   "context": "일상",
@@ -361,36 +346,6 @@
  },
  {
   "level": "beginner",
-  "expression": "peel an orange",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "오렌지 껍질을 까다",
-  "meaning_en": "To take the skin off an orange.",
-  "examples": [
-   {
-    "en": "Can you <b>peel an orange</b> for me?",
-    "ko": "오렌지 좀 까 줄래?"
-   }
-  ],
-  "note": "peel은 껍질을 벗기다예요."
- },
- {
-  "level": "beginner",
-  "expression": "slice an apple",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "사과를 썰다",
-  "meaning_en": "To cut an apple into thin pieces.",
-  "examples": [
-   {
-    "en": "Mom <b>sliced an apple</b> for us.",
-    "ko": "엄마가 사과를 썰어 주셨어."
-   }
-  ],
-  "note": "slice는 얇게 썰다예요."
- },
- {
-  "level": "beginner",
   "expression": "crack an egg",
   "type": "단어 · 연어",
   "context": "음식",
@@ -433,21 +388,6 @@
    }
   ],
   "note": "menu는 메뉴판이에요."
- },
- {
-  "level": "beginner",
-  "expression": "ask for water",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "물을 달라고 하다",
-  "meaning_en": "To request water.",
-  "examples": [
-   {
-    "en": "Can I <b>ask for</b> some <b>water</b>?",
-    "ko": "물 좀 주실 수 있나요?"
-   }
-  ],
-  "note": "ask for는 요청하다예요."
  },
  {
   "level": "beginner",
@@ -586,51 +526,6 @@
  },
  {
   "level": "beginner",
-  "expression": "come early",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "일찍 오다",
-  "meaning_en": "To arrive before the time.",
-  "examples": [
-   {
-    "en": "Please <b>come early</b> tomorrow.",
-    "ko": "내일 일찍 와 주세요."
-   }
-  ],
-  "note": "early는 일찍이에요."
- },
- {
-  "level": "beginner",
-  "expression": "come late",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "늦게 오다",
-  "meaning_en": "To arrive after the time.",
-  "examples": [
-   {
-    "en": "Don't <b>come late</b> again.",
-    "ko": "다시는 늦게 오지 마."
-   }
-  ],
-  "note": "late는 늦게예요."
- },
- {
-  "level": "beginner",
-  "expression": "sit on the floor",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "바닥에 앉다",
-  "meaning_en": "To sit on the ground inside.",
-  "examples": [
-   {
-    "en": "We <b>sat on the floor</b> and ate.",
-    "ko": "우리는 바닥에 앉아서 먹었어."
-   }
-  ],
-  "note": "floor는 바닥이에요."
- },
- {
-  "level": "beginner",
   "expression": "sit at the table",
   "type": "단어 · 연어",
   "context": "음식",
@@ -673,21 +568,6 @@
    }
   ],
   "note": "by는 옆에예요."
- },
- {
-  "level": "beginner",
-  "expression": "lie on the bed",
-  "type": "단어 · 연어",
-  "context": "일상",
-  "meaning_ko": "침대에 눕다",
-  "meaning_en": "To rest flat on a bed.",
-  "examples": [
-   {
-    "en": "I <b>lay on the bed</b> and read.",
-    "ko": "침대에 누워서 책을 읽었어."
-   }
-  ],
-  "note": "lie-lay-lain이에요."
  },
  {
   "level": "beginner",

@@ -61,36 +61,6 @@
  },
  {
   "level": "beginner",
-  "expression": "a box of popcorn",
-  "type": "단어 · 연어",
-  "context": "영화·드라마",
-  "meaning_ko": "팝콘 한 통",
-  "meaning_en": "Popcorn in a box.",
-  "examples": [
-   {
-    "en": "Let's share <b>a box of popcorn</b>.",
-    "ko": "팝콘 한 통 나눠 먹자."
-   }
-  ],
-  "note": "큰 통은 a bucket이에요."
- },
- {
-  "level": "beginner",
-  "expression": "a scary movie",
-  "type": "단어 · 연어",
-  "context": "영화·드라마",
-  "meaning_ko": "무서운 영화",
-  "meaning_en": "A movie that scares you.",
-  "examples": [
-   {
-    "en": "I can't watch <b>a scary movie</b> alone.",
-    "ko": "무서운 영화는 혼자 못 봐."
-   }
-  ],
-  "note": "horror movie와 같아요."
- },
- {
-  "level": "beginner",
   "expression": "a romantic comedy",
   "type": "단어 · 연어",
   "context": "영화·드라마",
@@ -118,36 +88,6 @@
    }
   ],
   "note": "karaoke는 '캐리오키'처럼 읽어요."
- },
- {
-  "level": "beginner",
-  "expression": "a birthday card",
-  "type": "단어 · 연어",
-  "context": "관계",
-  "meaning_ko": "생일 카드",
-  "meaning_en": "A card for a birthday.",
-  "examples": [
-   {
-    "en": "Everyone signed <b>a birthday card</b>.",
-    "ko": "모두가 생일 카드에 적었어."
-   }
-  ],
-  "note": "미국에선 선물에 카드를 꼭 붙여요."
- },
- {
-  "level": "beginner",
-  "expression": "a gift bag",
-  "type": "단어 · 연어",
-  "context": "쇼핑",
-  "meaning_ko": "선물용 쇼핑백",
-  "meaning_en": "A pretty bag for a present.",
-  "examples": [
-   {
-    "en": "Just put it in <b>a gift bag</b>.",
-    "ko": "그냥 선물 봉투에 넣어."
-   }
-  ],
-  "note": "얇은 종이는 tissue paper예요."
  },
  {
   "level": "beginner",
@@ -346,36 +286,6 @@
  },
  {
   "level": "beginner",
-  "expression": "a double cheeseburger",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "더블 치즈버거",
-  "meaning_en": "A cheeseburger with two patties.",
-  "examples": [
-   {
-    "en": "I'll have <b>a double cheeseburger</b>, no pickles.",
-    "ko": "더블 치즈버거요, 피클 빼고요."
-   }
-  ],
-  "note": "빼 달라는 건 no + 재료예요."
- },
- {
-  "level": "beginner",
-  "expression": "onion rings",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "양파링",
-  "meaning_en": "Fried rings of onion.",
-  "examples": [
-   {
-    "en": "Can I get <b>onion rings</b> instead of fries?",
-    "ko": "감자튀김 대신 어니언링 돼요?"
-   }
-  ],
-  "note": "instead of로 바꿔 달라고 해요."
- },
- {
-  "level": "beginner",
   "expression": "ground beef",
   "type": "단어 · 연어",
   "context": "음식",
@@ -541,21 +451,6 @@
  },
  {
   "level": "beginner",
-  "expression": "red wine",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "레드 와인",
-  "meaning_en": "Wine made from dark grapes.",
-  "examples": [
-   {
-    "en": "A glass of <b>red wine</b>, please.",
-    "ko": "레드 와인 한 잔 주세요."
-   }
-  ],
-  "note": "병째는 a bottle of예요."
- },
- {
-  "level": "beginner",
   "expression": "salt and pepper",
   "type": "단어 · 연어",
   "context": "음식",
@@ -598,36 +493,6 @@
    }
   ],
   "note": "take-out cup보다 자연스러워요."
- },
- {
-  "level": "beginner",
-  "expression": "a wooden spoon",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "나무 주걱",
-  "meaning_en": "A spoon made of wood.",
-  "examples": [
-   {
-    "en": "Stir it with <b>a wooden spoon</b>.",
-    "ko": "나무 주걱으로 저어."
-   }
-  ],
-  "note": "wood spoon보다 wooden이에요."
- },
- {
-  "level": "beginner",
-  "expression": "a paper plate",
-  "type": "단어 · 연어",
-  "context": "음식",
-  "meaning_ko": "종이 접시",
-  "meaning_en": "A plate you throw away.",
-  "examples": [
-   {
-    "en": "Let's use <b>paper plates</b>.",
-    "ko": "종이 접시 쓰자."
-   }
-  ],
-  "note": "종이컵은 paper cup이에요."
  },
  {
   "level": "beginner",

@@ -1,0 +1,752 @@
+[
+ {
+  "level": "beginner",
+  "expression": "Best two out of three?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "삼판이선승 어때?",
+  "meaning_en": "Asking to play until someone wins twice.",
+  "examples": [
+   {
+    "en": "You won? <b>Best two out of three?</b>",
+    "ko": "네가 이겼어? 삼판이선승 어때?"
+   }
+  ],
+  "note": "가위바위보에서 진 사람이 꼭 해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "No fair!",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "불공평해!",
+  "meaning_en": "Complaining that something isn't fair.",
+  "examples": [
+   {
+    "en": "She got two? <b>No fair!</b>",
+    "ko": "쟤는 두 개야? 불공평해!"
+   }
+  ],
+  "note": "That's not fair의 줄임말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "That's cheating",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "그건 반칙이지",
+  "meaning_en": "You broke the rules.",
+  "examples": [
+   {
+    "en": "You looked! <b>That's cheating</b>!",
+    "ko": "너 봤잖아! 그건 반칙이지!"
+   }
+  ],
+  "note": "cheat은 속임수를 쓰다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Not it!",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "난 안 해!",
+  "meaning_en": "Said fast to avoid a job.",
+  "examples": [
+   {
+    "en": "Who's going to call? — <b>Not it!</b>",
+    "ko": "누가 전화할래? — 난 안 해!"
+   }
+  ],
+  "note": "술래를 피하던 놀이에서 왔어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Tag, you're it",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "잡았다, 네가 술래야",
+  "meaning_en": "You touched someone in a chasing game.",
+  "examples": [
+   {
+    "en": "Got you! <b>Tag, you're it</b>!",
+    "ko": "잡았다! 네가 술래야!"
+   }
+  ],
+  "note": "술래는 영어로 it이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is that with a K or a C?",
+  "type": "회화 표현",
+  "context": "직장",
+  "meaning_ko": "K예요, C예요?",
+  "meaning_en": "Asking about spelling.",
+  "examples": [
+   {
+    "en": "Katherine? <b>Is that with a K or a C?</b>",
+    "ko": "캐서린이요? K예요, C예요?"
+   }
+  ],
+  "note": "이름 받아 적을 때 유용해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I can't read your handwriting",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "글씨를 못 알아보겠어",
+  "meaning_en": "Your writing isn't clear.",
+  "examples": [
+   {
+    "en": "What's this? <b>I can't read your handwriting</b>.",
+    "ko": "이거 뭐야? 글씨를 못 알아보겠어."
+   }
+  ],
+  "note": "손글씨는 handwriting이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "My English is rusty",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "영어를 오래 안 써서 녹슬었어요",
+  "meaning_en": "I haven't used English for a while.",
+  "examples": [
+   {
+    "en": "Sorry, <b>my English is rusty</b>.",
+    "ko": "죄송해요, 영어가 좀 녹슬었어요."
+   }
+  ],
+  "note": "I'm poor at English보다 좋은 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I understand a little",
+  "type": "회화 표현",
+  "context": "여행",
+  "meaning_ko": "조금은 알아들어요",
+  "meaning_en": "I can follow some of it.",
+  "examples": [
+   {
+    "en": "Do you speak English? — <b>I understand a little</b>.",
+    "ko": "영어 하세요? — 조금은 알아들어요."
+   }
+  ],
+  "note": "a little은 긍정, little은 부정이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is this on the test?",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "이거 시험에 나와요?",
+  "meaning_en": "Asking if you need to study this.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>is this on the test</b>?",
+    "ko": "선생님, 이거 시험에 나와요?"
+   }
+  ],
+  "note": "시험에 나오다는 be on the test예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can I hand it in tomorrow?",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "내일 내도 돼요?",
+  "meaning_en": "Asking to give homework late.",
+  "examples": [
+   {
+    "en": "I left it at home. <b>Can I hand it in tomorrow?</b>",
+    "ko": "집에 두고 왔어요. 내일 내도 돼요?"
+   }
+  ],
+  "note": "turn it in도 같아요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I aced it",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "완전 잘 봤어",
+  "meaning_en": "I did very well.",
+  "examples": [
+   {
+    "en": "How was the test? — <b>I aced it</b>!",
+    "ko": "시험 어땠어? — 완전 잘 봤어!"
+   }
+  ],
+  "note": "ace는 A를 받다에서 왔어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I totally bombed it",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "완전 망쳤어",
+  "meaning_en": "I did very badly.",
+  "examples": [
+   {
+    "en": "The interview? <b>I totally bombed it</b>.",
+    "ko": "면접? 완전 망쳤어."
+   }
+  ],
+  "note": "bomb은 시험·공연을 망치다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I barely passed",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "간신히 붙었어",
+  "meaning_en": "I almost failed.",
+  "examples": [
+   {
+    "en": "I got a sixty. <b>I barely passed</b>.",
+    "ko": "60점 받았어. 간신히 붙었지."
+   }
+  ],
+  "note": "barely는 겨우예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm a freshman",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "1학년이에요",
+  "meaning_en": "I'm in my first year.",
+  "examples": [
+   {
+    "en": "Are you new? — Yes, <b>I'm a freshman</b>.",
+    "ko": "새로 왔어요? — 네, 1학년이에요."
+   }
+  ],
+  "note": "순서는 freshman, sophomore, junior, senior예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Eyes on me",
+  "type": "회화 표현",
+  "context": "학교",
+  "meaning_ko": "선생님 보세요",
+  "meaning_en": "Telling students to look at you.",
+  "examples": [
+   {
+    "en": "Quiet, please. <b>Eyes on me</b>.",
+    "ko": "조용. 선생님 보세요."
+   }
+  ],
+  "note": "교실에서 쓰는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Lights out",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "불 끄고 자자",
+  "meaning_en": "Time to turn off the lights and sleep.",
+  "examples": [
+   {
+    "en": "It's nine. <b>Lights out</b>!",
+    "ko": "9시야. 불 끄고 자자!"
+   }
+  ],
+  "note": "캠프, 군대에서도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "There's a monster under my bed",
+  "type": "회화 표현",
+  "context": "영화·드라마",
+  "meaning_ko": "침대 밑에 괴물이 있어요",
+  "meaning_en": "A child's fear at night.",
+  "examples": [
+   {
+    "en": "Mom! <b>There's a monster under my bed</b>!",
+    "ko": "엄마! 침대 밑에 괴물 있어요!"
+   }
+  ],
+  "note": "아이들의 단골 핑계예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You started it",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "네가 먼저 시작했잖아",
+  "meaning_en": "You caused the fight.",
+  "examples": [
+   {
+    "en": "Stop yelling! — <b>You started it</b>!",
+    "ko": "소리 지르지 마! — 네가 먼저 시작했잖아!"
+   }
+  ],
+  "note": "싸움에서 자주 나와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Stay where I can see you",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "엄마 보이는 데 있어",
+  "meaning_en": "Don't go too far.",
+  "examples": [
+   {
+    "en": "You can play, but <b>stay where I can see you</b>.",
+    "ko": "놀아도 되는데 엄마 보이는 데 있어."
+   }
+  ],
+  "note": "부모가 자주 하는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Don't talk to strangers",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "모르는 사람이랑 말하지 마",
+  "meaning_en": "A safety rule for children.",
+  "examples": [
+   {
+    "en": "Remember, <b>don't talk to strangers</b>.",
+    "ko": "기억해, 모르는 사람이랑 말하지 마."
+   }
+  ],
+  "note": "stranger는 낯선 사람이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Chew with your mouth closed",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "입 다물고 씹어",
+  "meaning_en": "A table manner.",
+  "examples": [
+   {
+    "en": "That's gross. <b>Chew with your mouth closed</b>.",
+    "ko": "지저분해. 입 다물고 씹어."
+   }
+  ],
+  "note": "서양에서 중요한 식사 예절이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you need to go potty?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "쉬하러 갈래?",
+  "meaning_en": "Asking a child about the toilet.",
+  "examples": [
+   {
+    "en": "You're dancing. <b>Do you need to go potty?</b>",
+    "ko": "몸을 배배 꼬네. 쉬하러 갈래?"
+   }
+  ],
+  "note": "아이에게만 쓰는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "She's teething",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "아기 이가 나고 있어",
+  "meaning_en": "A baby's first teeth are coming.",
+  "examples": [
+   {
+    "en": "Why is she crying? — <b>She's teething</b>.",
+    "ko": "왜 울어? — 이가 나고 있어."
+   }
+  ],
+  "note": "teethe는 이가 나다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He's fussy today",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "오늘 애가 보채",
+  "meaning_en": "The baby cries easily today.",
+  "examples": [
+   {
+    "en": "Sorry, <b>he's fussy today</b>.",
+    "ko": "미안, 애가 오늘 보채네."
+   }
+  ],
+  "note": "입맛 까다로운에도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "She has your eyes",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "눈이 널 닮았네",
+  "meaning_en": "Her eyes look like yours.",
+  "examples": [
+   {
+    "en": "Aw, <b>she has your eyes</b>.",
+    "ko": "어머, 눈이 널 닮았네."
+   }
+  ],
+  "note": "닮은 부위를 have로 말해요."
+ },
+ {
+  "level": "beginner",
+  "expression": "He popped the question",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "걔가 청혼했어",
+  "meaning_en": "He asked me to marry him.",
+  "examples": [
+   {
+    "en": "Guess what? <b>He popped the question</b>!",
+    "ko": "있잖아, 걔가 청혼했어!"
+   }
+  ],
+  "note": "the question은 청혼이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm single",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "저 혼자예요",
+  "meaning_en": "I don't have a partner.",
+  "examples": [
+   {
+    "en": "Do you have a boyfriend? — No, <b>I'm single</b>.",
+    "ko": "남자 친구 있어요? — 아뇨, 혼자예요."
+   }
+  ],
+  "note": "solo는 콩글리시예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is he into me?",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "걔 나 좋아하는 걸까?",
+  "meaning_en": "Wondering if someone likes you.",
+  "examples": [
+   {
+    "en": "He texts me daily. <b>Is he into me?</b>",
+    "ko": "매일 문자해. 걔 나 좋아하는 걸까?"
+   }
+  ],
+  "note": "be into는 ~에게 빠지다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm here with someone",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "저 일행 있어요",
+  "meaning_en": "I came with another person.",
+  "examples": [
+   {
+    "en": "Can I sit? — Sorry, <b>I'm here with someone</b>.",
+    "ko": "앉아도 돼요? — 죄송해요, 일행 있어요."
+   }
+  ],
+  "note": "작업을 거절할 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I said I was sorry",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "미안하다고 했잖아",
+  "meaning_en": "I already apologized.",
+  "examples": [
+   {
+    "en": "Why are you still mad? <b>I said I was sorry</b>!",
+    "ko": "왜 아직 화났어? 미안하다고 했잖아!"
+   }
+  ],
+  "note": "말투에 따라 짜증으로 들려요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I need some alone time",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "혼자 있는 시간이 필요해",
+  "meaning_en": "I want to be by myself.",
+  "examples": [
+   {
+    "en": "I'm fine. <b>I need some alone time</b>.",
+    "ko": "괜찮아. 혼자 있고 싶을 뿐이야."
+   }
+  ],
+  "note": "alone time은 혼자만의 시간이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Hug it out",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "안고 풀어",
+  "meaning_en": "End a fight with a hug.",
+  "examples": [
+   {
+    "en": "You two, <b>hug it out</b>.",
+    "ko": "너희 둘, 안고 풀어."
+   }
+  ],
+  "note": "농담 섞인 화해 권유예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "What's bothering you?",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "뭐가 문제야?",
+  "meaning_en": "Asking what is wrong.",
+  "examples": [
+   {
+    "en": "You're quiet. <b>What's bothering you?</b>",
+    "ko": "말이 없네. 뭐가 마음에 걸려?"
+   }
+  ],
+  "note": "bother는 신경 쓰이게 하다예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I'm not feeling up to it",
+  "type": "회화 표현",
+  "context": "감정",
+  "meaning_ko": "그럴 기운이 없어",
+  "meaning_en": "I don't have the energy for it.",
+  "examples": [
+   {
+    "en": "Party? Sorry, <b>I'm not feeling up to it</b>.",
+    "ko": "파티? 미안, 그럴 기운이 없어."
+   }
+  ],
+  "note": "아플 때나 지칠 때 거절하는 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "You pick",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "네가 골라",
+  "meaning_en": "You choose.",
+  "examples": [
+   {
+    "en": "Pizza or tacos? — <b>You pick</b>.",
+    "ko": "피자, 타코? — 네가 골라."
+   }
+  ],
+  "note": "choose보다 가벼운 말이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Anything but pizza",
+  "type": "회화 표현",
+  "context": "음식",
+  "meaning_ko": "피자만 빼고 아무거나",
+  "meaning_en": "Everything is fine except pizza.",
+  "examples": [
+   {
+    "en": "What do you want? — <b>Anything but pizza</b>.",
+    "ko": "뭐 먹을래? — 피자만 빼고 아무거나."
+   }
+  ],
+  "note": "anything but은 ~만 빼고예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Let's flip a coin",
+  "type": "회화 표현",
+  "context": "관계",
+  "meaning_ko": "동전 던져서 정하자",
+  "meaning_en": "Decide by throwing a coin.",
+  "examples": [
+   {
+    "en": "We can't agree. <b>Let's flip a coin</b>.",
+    "ko": "의견이 안 맞네. 동전 던져서 정하자."
+   }
+  ],
+  "note": "앞면 heads, 뒷면 tails예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Where do I return the cart?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "카트는 어디에 갖다 놔요?",
+  "meaning_en": "Asking where shopping carts go.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>where do I return the cart</b>?",
+    "ko": "저기요, 카트는 어디에 갖다 놔요?"
+   }
+  ],
+  "note": "cart는 '카트', card와 구별하세요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Is this lane open?",
+  "type": "회화 표현",
+  "context": "쇼핑",
+  "meaning_ko": "이 계산대 열려 있어요?",
+  "meaning_en": "Asking if a checkout is working.",
+  "examples": [
+   {
+    "en": "<b>Is this lane open?</b> — Yes, come on over.",
+    "ko": "이 계산대 돼요? — 네, 이리 오세요."
+   }
+  ],
+  "note": "lane은 계산대 줄이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Do you have change for a twenty?",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "20달러 바꿔 줄 수 있어요?",
+  "meaning_en": "Asking for smaller bills.",
+  "examples": [
+   {
+    "en": "Excuse me, <b>do you have change for a twenty</b>?",
+    "ko": "실례지만 20달러 잔돈으로 바꿔 주실래요?"
+   }
+  ],
+  "note": "for 뒤에 큰돈이 와요."
+ },
+ {
+  "level": "beginner",
+  "expression": "I only have big bills",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "큰돈밖에 없어요",
+  "meaning_en": "I don't have small money.",
+  "examples": [
+   {
+    "en": "Sorry, <b>I only have big bills</b>.",
+    "ko": "죄송해요, 큰돈밖에 없어요."
+   }
+  ],
+  "note": "잔돈은 small bills, change예요."
+ },
+ {
+  "level": "beginner",
+  "expression": "The vending machine ate my money",
+  "type": "회화 표현",
+  "context": "돈",
+  "meaning_ko": "자판기가 돈을 먹었어",
+  "meaning_en": "The machine took money but gave nothing.",
+  "examples": [
+   {
+    "en": "Ugh! <b>The vending machine ate my money</b>!",
+    "ko": "아! 자판기가 돈 먹었어!"
+   }
+  ],
+  "note": "한국어처럼 eat을 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Push, don't pull",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "당기지 말고 미세요",
+  "meaning_en": "The door opens the other way.",
+  "examples": [
+   {
+    "en": "<b>Push, don't pull</b>! It says so.",
+    "ko": "당기지 말고 미세요! 써 있잖아요."
+   }
+  ],
+  "note": "문에는 PUSH, PULL로 적혀 있어요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Fifth floor, please",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "5층이요",
+  "meaning_en": "Asking someone to press a button.",
+  "examples": [
+   {
+    "en": "Which floor? — <b>Fifth floor, please</b>.",
+    "ko": "몇 층이세요? — 5층이요."
+   }
+  ],
+  "note": "엘리베이터에서 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "The elevator's stuck",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "엘리베이터가 멈췄어요",
+  "meaning_en": "The elevator isn't moving.",
+  "examples": [
+   {
+    "en": "Help! <b>The elevator's stuck</b>!",
+    "ko": "도와주세요! 엘리베이터가 멈췄어요!"
+   }
+  ],
+  "note": "stuck은 꼼짝 못 하는이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Let's take the stairs",
+  "type": "회화 표현",
+  "context": "건강",
+  "meaning_ko": "계단으로 가자",
+  "meaning_en": "Walk up instead of using the elevator.",
+  "examples": [
+   {
+    "en": "It's one floor. <b>Let's take the stairs</b>.",
+    "ko": "한 층인데 계단으로 가자."
+   }
+  ],
+  "note": "교통수단처럼 take를 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you get the door?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "문 좀 열어 줄래?",
+  "meaning_en": "Asking someone to open or answer the door.",
+  "examples": [
+   {
+    "en": "My hands are full. <b>Can you get the door?</b>",
+    "ko": "손이 없어. 문 좀 열어 줄래?"
+   }
+  ],
+  "note": "초인종이 울릴 때도 써요."
+ },
+ {
+  "level": "beginner",
+  "expression": "Can you grab the other end?",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "반대쪽 좀 들어 줄래?",
+  "meaning_en": "Asking for help carrying something.",
+  "examples": [
+   {
+    "en": "This couch is heavy. <b>Can you grab the other end?</b>",
+    "ko": "소파 무겁다. 반대쪽 좀 들어 줄래?"
+   }
+  ],
+  "note": "end는 여기서 끝부분이에요."
+ },
+ {
+  "level": "beginner",
+  "expression": "A little to the left",
+  "type": "회화 표현",
+  "context": "일상",
+  "meaning_ko": "조금 왼쪽으로",
+  "meaning_en": "Move it slightly left.",
+  "examples": [
+   {
+    "en": "Is it straight? — <b>A little to the left</b>.",
+    "ko": "똑바로 됐어? — 조금만 왼쪽으로."
+   }
+  ],
+  "note": "그림 걸 때 써요."
+ }
+]

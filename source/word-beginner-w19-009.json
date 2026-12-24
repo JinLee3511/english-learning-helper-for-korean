@@ -361,36 +361,6 @@
  },
  {
   "level": "beginner",
-  "expression": "train station",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "기차역",
-  "meaning_en": "A place where trains stop.",
-  "examples": [
-   {
-    "en": "Where's the <b>train station</b>?",
-    "ko": "기차역이 어디예요?"
-   }
-  ],
-  "note": "station만 써도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "credit card",
-  "type": "단어 · 명사",
-  "context": "돈",
-  "meaning_ko": "신용카드",
-  "meaning_en": "A card for buying now and paying later.",
-  "examples": [
-   {
-    "en": "Can I pay with a <b>credit card</b>?",
-    "ko": "신용카드로 계산할 수 있어요?"
-   }
-  ],
-  "note": "debit card는 체크카드예요."
- },
- {
-  "level": "beginner",
   "expression": "high school",
   "type": "단어 · 명사",
   "context": "학교",
@@ -451,96 +421,6 @@
  },
  {
   "level": "beginner",
-  "expression": "blackboard",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "칠판",
-  "meaning_en": "A dark board you write on with chalk.",
-  "examples": [
-   {
-    "en": "The teacher wrote on the <b>blackboard</b>.",
-    "ko": "선생님이 칠판에 썼다."
-   }
-  ],
-  "note": "whiteboard는 화이트보드예요."
- },
- {
-  "level": "beginner",
-  "expression": "vitamin",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "비타민",
-  "meaning_en": "A substance in food that keeps you healthy.",
-  "examples": [
-   {
-    "en": "I take <b>vitamins</b> every morning.",
-    "ko": "매일 아침 비타민을 먹어."
-   }
-  ],
-  "note": "'바이타민'으로 읽어요(미국)."
- },
- {
-  "level": "beginner",
-  "expression": "mask",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "마스크, 가면",
-  "meaning_en": "A covering for the face.",
-  "examples": [
-   {
-    "en": "Wear a <b>mask</b> when you're sick.",
-    "ko": "아플 땐 마스크를 써."
-   }
-  ],
-  "note": "Halloween mask는 핼러윈 가면이에요."
- },
- {
-  "level": "beginner",
-  "expression": "jogging",
-  "type": "단어 · 명사",
-  "context": "건강",
-  "meaning_ko": "조깅",
-  "meaning_en": "Running slowly for exercise.",
-  "examples": [
-   {
-    "en": "I go <b>jogging</b> every morning.",
-    "ko": "나는 매일 아침 조깅해."
-   }
-  ],
-  "note": "go jogging처럼 써요."
- },
- {
-  "level": "beginner",
-  "expression": "running shoes",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "운동화, 러닝화",
-  "meaning_en": "Shoes made for running.",
-  "examples": [
-   {
-    "en": "I need new <b>running shoes</b>.",
-    "ko": "새 러닝화가 필요해."
-   }
-  ],
-  "note": "sneakers도 운동화예요."
- },
- {
-  "level": "beginner",
-  "expression": "shopping mall",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "쇼핑몰",
-  "meaning_en": "A large building with many stores.",
-  "examples": [
-   {
-    "en": "Let's meet at the <b>shopping mall</b>.",
-    "ko": "쇼핑몰에서 만나자."
-   }
-  ],
-  "note": "mall만 써도 돼요."
- },
- {
-  "level": "beginner",
   "expression": "grocery store",
   "type": "단어 · 명사",
   "context": "쇼핑",
@@ -553,51 +433,6 @@
    }
   ],
   "note": "groceries는 장 본 식료품이에요."
- },
- {
-  "level": "beginner",
-  "expression": "department store",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "백화점",
-  "meaning_en": "A big store with many sections.",
-  "examples": [
-   {
-    "en": "The <b>department store</b> has a big sale.",
-    "ko": "백화점이 큰 세일을 해."
-   }
-  ],
-  "note": "department는 부서, 매장이에요."
- },
- {
-  "level": "beginner",
-  "expression": "fast food",
-  "type": "단어 · 명사",
-  "context": "음식",
-  "meaning_ko": "패스트푸드",
-  "meaning_en": "Food that is made and served quickly.",
-  "examples": [
-   {
-    "en": "I try not to eat <b>fast food</b>.",
-    "ko": "패스트푸드는 안 먹으려고 해."
-   }
-  ],
-  "note": "junk food는 불량 식품이에요."
- },
- {
-  "level": "beginner",
-  "expression": "shopping bag",
-  "type": "단어 · 명사",
-  "context": "쇼핑",
-  "meaning_ko": "쇼핑백",
-  "meaning_en": "A bag for carrying things you buy.",
-  "examples": [
-   {
-    "en": "Do you need a <b>shopping bag</b>?",
-    "ko": "쇼핑백 필요하세요?"
-   }
-  ],
-  "note": "plastic bag은 비닐봉지예요."
  },
  {
   "level": "beginner",
@@ -631,21 +466,6 @@
  },
  {
   "level": "beginner",
-  "expression": "bank account",
-  "type": "단어 · 명사",
-  "context": "돈",
-  "meaning_ko": "은행 계좌",
-  "meaning_en": "An arrangement to keep money at a bank.",
-  "examples": [
-   {
-    "en": "I opened a new <b>bank account</b>.",
-    "ko": "새 은행 계좌를 만들었어."
-   }
-  ],
-  "note": "open an account는 계좌를 열다예요."
- },
- {
-  "level": "beginner",
   "expression": "cash machine",
   "type": "단어 · 명사",
   "context": "돈",
@@ -658,95 +478,5 @@
    }
   ],
   "note": "ATM이라고도 해요."
- },
- {
-  "level": "beginner",
-  "expression": "tour guide",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "관광 가이드",
-  "meaning_en": "A person who shows tourists around.",
-  "examples": [
-   {
-    "en": "Our <b>tour guide</b> was very funny.",
-    "ko": "우리 가이드는 아주 재미있었어."
-   }
-  ],
-  "note": "guide만 써도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "newborn baby",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "신생아",
-  "meaning_en": "A baby that was just born.",
-  "examples": [
-   {
-    "en": "The <b>newborn baby</b> sleeps all day.",
-    "ko": "신생아는 하루 종일 잔다."
-   }
-  ],
-  "note": "newborn만 써도 돼요."
- },
- {
-  "level": "beginner",
-  "expression": "college student",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "대학생",
-  "meaning_en": "A student at a college or university.",
-  "examples": [
-   {
-    "en": "My brother is a <b>college student</b>.",
-    "ko": "형은 대학생이야."
-   }
-  ],
-  "note": "미국은 대학을 college라고 많이 해요."
- },
- {
-  "level": "beginner",
-  "expression": "local food",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "현지 음식",
-  "meaning_en": "Food that is typical of a place.",
-  "examples": [
-   {
-    "en": "I always try <b>local food</b> when I travel.",
-    "ko": "여행 가면 항상 현지 음식을 먹어 봐."
-   }
-  ],
-  "note": "local은 그 지역의예요."
- },
- {
-  "level": "beginner",
-  "expression": "train ticket",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "기차표",
-  "meaning_en": "A ticket for a train ride.",
-  "examples": [
-   {
-    "en": "I bought a <b>train ticket</b> to Busan.",
-    "ko": "부산 가는 기차표를 샀어."
-   }
-  ],
-  "note": "bus ticket은 버스표예요."
- },
- {
-  "level": "beginner",
-  "expression": "hotel lobby",
-  "type": "단어 · 명사",
-  "context": "여행",
-  "meaning_ko": "호텔 로비",
-  "meaning_en": "The entrance hall of a hotel.",
-  "examples": [
-   {
-    "en": "Let's meet in the <b>hotel lobby</b>.",
-    "ko": "호텔 로비에서 만나자."
-   }
-  ],
-  "note": "lobby는 현관 홀이에요."
  }
 ]

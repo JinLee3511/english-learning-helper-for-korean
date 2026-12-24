@@ -301,21 +301,6 @@
  },
  {
   "level": "intermediate",
-  "expression": "hero",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "영웅",
-  "meaning_en": "A person admired for bravery.",
-  "examples": [
-   {
-    "en": "My dad is my <b>hero</b>.",
-    "ko": "아빠는 나의 영웅이다."
-   }
-  ],
-  "note": "여성형 heroine도 써요."
- },
- {
-  "level": "intermediate",
   "expression": "hunger",
   "type": "단어 · 명사",
   "context": "일상",
@@ -358,21 +343,6 @@
    }
   ],
   "note": "bug는 구어 표현이에요."
- },
- {
-  "level": "intermediate",
-  "expression": "joke",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "농담",
-  "meaning_en": "Something said to make people laugh.",
-  "examples": [
-   {
-    "en": "Is that a <b>joke</b>?",
-    "ko": "그거 농담이야?"
-   }
-  ],
-  "note": "tell a joke가 짝이에요."
  },
  {
   "level": "intermediate",
@@ -493,36 +463,6 @@
    }
   ],
   "note": "section은 부문이에요."
- },
- {
-  "level": "intermediate",
-  "expression": "shock",
-  "type": "단어 · 명사",
-  "context": "감정",
-  "meaning_ko": "충격",
-  "meaning_en": "A sudden upsetting surprise.",
-  "examples": [
-   {
-    "en": "The news came as a <b>shock</b>.",
-    "ko": "그 소식은 충격이었다."
-   }
-  ],
-  "note": "in shock는 충격에 빠진이에요."
- },
- {
-  "level": "intermediate",
-  "expression": "smell",
-  "type": "단어 · 명사",
-  "context": "일상",
-  "meaning_ko": "냄새",
-  "meaning_en": "What you sense with your nose.",
-  "examples": [
-   {
-    "en": "What's that <b>smell</b>?",
-    "ko": "이게 무슨 냄새야?"
-   }
-  ],
-  "note": "동사로도 써요."
  },
  {
   "level": "intermediate",
@@ -703,21 +643,6 @@
    }
   ],
   "note": "apartment unit은 아파트 한 세대예요."
- },
- {
-  "level": "intermediate",
-  "expression": "university",
-  "type": "단어 · 명사",
-  "context": "학교",
-  "meaning_ko": "대학교",
-  "meaning_en": "A school for higher education.",
-  "examples": [
-   {
-    "en": "She studies law at <b>university</b>.",
-    "ko": "그녀는 대학에서 법을 공부한다."
-   }
-  ],
-  "note": "미국은 college를 더 자주 써요."
  },
  {
   "level": "intermediate",

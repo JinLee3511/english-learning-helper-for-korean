@@ -32,7 +32,7 @@
     width: 100%; max-width: 680px; background: var(--card);
     border: 1px solid var(--line); border-radius: 28px;
     padding: clamp(24px, 6vw, 48px);
-    flex: 0 1 auto; min-height: 0;
+    flex: 1 1 0; min-height: 0; max-height: 640px;  /* 높이를 고정해 아래 버튼이 움직이지 않게 */
     overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch;
     animation: in .25s ease;
   }
@@ -73,8 +73,8 @@
     -webkit-tap-highlight-color: transparent;
   }
   .next:active { transform: scale(.98); }
-  @media (hover: none) { .hint { display: none; } }
-  .hint { position: fixed; top: 14px; right: 18px; font-size: 13px; color: #52525b; }
+  .hint { display: none; position: fixed; top: 18px; right: 18px; max-width: 190px; text-align: right; white-space: pre-line; font-size: 13px; line-height: 1.7; color: #71717a; }
+  @media (hover: hover) and (min-width: 1120px) { .hint { display: block; } }
   .levels {
     width: 100%; max-width: 680px; display: grid; grid-template-columns: repeat(4, 1fr);
     gap: 6px; padding: 6px; margin-bottom: 14px; flex: none;
@@ -87,7 +87,7 @@
   }
   .levels button[aria-pressed="true"] { background: var(--chip); color: var(--accent); }
   .tools {
-    width: 100%; max-width: 680px; display: grid; grid-template-columns: 1fr auto;
+    width: 100%; max-width: 680px; display: grid; grid-template-columns: 1fr auto auto;
     gap: 8px; margin: -6px 0 14px; flex: none;
   }
   .tool {
@@ -136,9 +136,73 @@
   .sheet-actions button { border: 0; font: inherit; font-size: 18px; font-weight: 800; padding: 16px 20px; border-radius: 16px; cursor: pointer; }
   .reset { background: var(--chip); color: var(--muted); }
   .done { background: var(--accent); color: #1a1405; }
+  .modes { width: 100%; max-width: 680px; display: grid; grid-template-columns: repeat(3, 1fr) auto; gap: 6px; margin-bottom: 10px; flex: none; }
+  .modes button {
+    border: 1px solid var(--line); background: var(--card); color: var(--muted); cursor: pointer;
+    font: inherit; font-size: 17px; font-weight: 700; padding: 10px 14px; border-radius: 14px; white-space: nowrap;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .modes button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+  .badge { font-size: 13px; background: var(--accent); color: #1a1405; border-radius: 999px; padding: 1px 7px; margin-left: 3px; }
+  .badge[hidden] { display: none; }
+  body[data-mode="review"] .levels, body[data-mode="review"] #filterBtn, body[data-mode="review"] #favBtn { display: none; }
+  body[data-mode="review"] .tools { grid-template-columns: 1fr; margin-top: 0; }
+  .actions { gap: 8px; }
+  .actions .next { flex: 1; line-height: 30px; width: auto; min-width: 0; padding: 18px 6px; }
+  .actions .side { flex: none; width: 56px; background: var(--card); color: var(--ink); border: 1px solid var(--line); }
+  .actions .side:disabled { opacity: .3; cursor: default; }
+  .actions .again { background: var(--chip); color: var(--ink); }
+  .actions .two { font-size: 19px; }
+  .actions .picked { outline: 3px solid var(--ink); outline-offset: -3px; }
+  .think { color: var(--muted); font-size: 18px; margin: 28px 0 4px; }
+  .card.tap { cursor: pointer; }
+  .q { font-size: clamp(22px, 5.6vw, 30px); line-height: 1.45; font-weight: 700; margin: 0 0 8px; }
+  .blank { display: inline-block; min-width: 3.2em; border-bottom: 3px solid var(--accent); line-height: 1; }
+  .opts { display: grid; gap: 8px; margin-top: 20px; }
+  .opts button {
+    border: 1px solid var(--line); background: var(--chip); color: var(--ink); text-align: left; cursor: pointer;
+    font: inherit; font-size: 18px; line-height: 1.4; padding: 13px 16px; border-radius: 14px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .opts button:disabled { cursor: default; color: var(--muted); }
+  .opts button.ok { border-color: #4ade80; color: #4ade80; font-weight: 700; }
+  .opts button.no { border-color: #f87171; color: #f87171; }
+  .answer h1 { font-size: clamp(28px, 7vw, 40px); }
+  .search-box {
+    width: 100%; font: inherit; font-size: 19px; color: var(--ink); background: var(--bg);
+    border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px;
+  }
+  .sheet.search { height: 85dvh; display: flex; flex-direction: column; overflow: hidden; }
+  .search-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; flex: none; }
+  .search-row button { border: 0; background: var(--chip); color: var(--ink); font: inherit; font-size: 17px; font-weight: 700; border-radius: 14px; padding: 0 16px; cursor: pointer; }
+  .search-info { color: var(--muted); font-size: 15px; margin: 14px 4px 8px; flex: none; }
+  .results { overflow-y: auto; flex: 1; min-height: 0; overscroll-behavior: contain; }
+  .results button {
+    display: block; width: 100%; text-align: left; border: 0; border-bottom: 1px solid var(--line); background: none;
+    color: var(--ink); font: inherit; font-size: 18px; line-height: 1.4; padding: 12px 4px; cursor: pointer;
+  }
+  .results b { display: block; }
+  .results span { color: var(--muted); font-size: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 22px; }
+  .stats div { background: var(--chip); border-radius: 14px; padding: 12px 4px; text-align: center; font-size: 14px; color: var(--muted); }
+  .stats b { display: block; font-size: 24px; color: var(--ink); }
+  .fine { color: var(--muted); font-size: 15px; line-height: 1.6; margin: 0 0 20px; }
+  @media (max-height: 740px) {
+    .levels { margin-bottom: 12px; padding: 4px; } .levels button { padding: 8px 0; font-size: 17px; }
+    .modes { margin-bottom: 8px; } .modes button, .tool { padding-top: 8px; padding-bottom: 8px; }
+    .tools { margin-bottom: 10px; } .actions { margin-top: 10px; } .actions .next { padding-top: 14px; padding-bottom: 14px; }
+    .meta { margin-bottom: 16px; }
+  }
 </style>
 </head>
-<body>
+<body data-mode="learn">
+
+<nav class="modes" id="modes" aria-label="학습 방식">
+  <button data-mode="learn">학습</button>
+  <button data-mode="review">복습 <span class="badge" id="dueBadge" hidden></span></button>
+  <button data-mode="quiz">퀴즈</button>
+  <button id="searchBtn" aria-label="검색" title="검색" aria-haspopup="dialog">🔍</button>
+</nav>
 
 <nav class="levels" id="levels" aria-label="난이도 선택">
   <button data-level="all">전체</button>
@@ -150,16 +214,15 @@
 <div class="tools">
   <button class="tool" id="filterBtn" aria-haspopup="dialog"></button>
   <button class="tool" id="favBtn" aria-pressed="false"></button>
+  <button class="tool" id="goalBtn" aria-haspopup="dialog"></button>
 </div>
 
 <main class="card" id="card" aria-live="polite"></main>
 
-<span class="hint">스페이스바 / → 다음 · F 즐겨찾기</span>
-<div class="actions">
-  <button class="next" id="next">다음 표현 →</button>
-</div>
+<span class="hint" id="hint"></span>
+<div class="actions" id="actions"></div>
 
-<div class="sheet-bg" id="sheetBg" hidden>
+<div class="sheet-bg" id="filterSheet" hidden>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
     <h2 id="sheetTitle">분류별로 보기</h2>
     <div class="group">
@@ -172,8 +235,38 @@
     </div>
     <div class="sheet-actions">
       <button class="reset" id="resetBtn">초기화</button>
-      <button class="done" id="doneBtn">보기</button>
+      <button class="done" data-close>보기</button>
     </div>
+  </div>
+</div>
+
+<div class="sheet-bg" id="goalSheet" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="goalTitle">
+    <h2 id="goalTitle">학습 현황</h2>
+    <div class="stats" id="stats"></div>
+    <div class="group">
+      <div class="label">하루 목표</div>
+      <div class="chips" id="goalChips"></div>
+    </div>
+    <div class="group">
+      <div class="label">뜻 가리기</div>
+      <div class="chips" id="hideChips"></div>
+    </div>
+    <p class="fine">'외웠어요'나 '헷갈려요'를 누른 카드와 퀴즈에서 푼 문제를 세요. 하루에 하나만 해도 연속 학습일이 이어져요. 기록은 이 브라우저에만 저장돼요.</p>
+    <div class="sheet-actions" style="grid-template-columns: 1fr">
+      <button class="done" data-close>닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="sheet-bg" id="searchSheet" hidden>
+  <div class="sheet search" role="dialog" aria-modal="true" aria-label="표현 검색">
+    <div class="search-row">
+      <input class="search-box" id="searchBox" type="search" placeholder="영어나 한국어로 검색" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button data-close>닫기</button>
+    </div>
+    <div class="search-info" id="searchInfo" role="status"></div>
+    <div class="results" id="results"></div>
   </div>
 </div>
 
@@ -181,9 +274,15 @@
 // 데이터 구조
 //   data/manifest.json                  난이도별 조각 수
 //   data/{beginner|intermediate|advanced}/{n}.json   표현 500개씩
+//   data/search.json                    난이도별 [id, 표현, 뜻], 조각과 같은 순서. 처음 검색할 때 한 번 불러옴
 // 분류 필터가 없으면 선택한 난이도의 조각 하나만 불러와서 섞어 보여주고, 거의 다 보면 다른 조각을 미리 불러옵니다.
 // 분류 필터가 있으면 선택한 난이도의 조각을 모두 불러와서 걸러 냅니다.
-// 즐겨찾기는 표현 전체를 localStorage('favorites')에 저장합니다 (데이터를 다시 불러오지 않아도 볼 수 있게).
+//
+// localStorage
+//   favorites  표현 전체 (데이터를 다시 불러오지 않아도 볼 수 있게)
+//   srs        { id: [단계, 다음 복습 시각(분), 난이도, 조각 번호] }. 조각 번호는 힌트일 뿐이라 틀리면 search.json 에서 찾음
+//   days       { 'YYYY-MM-DD': 그날 학습한 개수 }
+//   goal, hideMeaning, mode, level, type, context, favOnly
 const LEVELS = { all: '전체', beginner: '초급', intermediate: '중급', advanced: '고급' };
 const TYPES = ['회화 표현', '관용구', '구동사', '슬랭', '단어'];
 const CONTEXTS = ['일상', '직장', '영화·드라마', '뉴스', '관계', '감정', '건강', '음식', '여행', '학교', '돈', '쇼핑', 'SNS·인터넷'];
@@ -191,35 +290,63 @@ const CONTEXT_ALIAS = {
   '연애': '관계', '대화': '일상', '스포츠': '일상', '음악': '일상',
   'SNS': 'SNS·인터넷', '문자': 'SNS·인터넷', '인터넷': 'SNS·인터넷', '온라인': 'SNS·인터넷',
 };
+const MODES = ['learn', 'review', 'quiz'];
+const GOALS = ['10', '20', '30', '50', '100'];
+// 단계별 복습 간격(일). 0단계는 '헷갈려요'로 5분 뒤, 처음 보고 바로 외운 카드는 2단계(3일)부터
+const STEPS = [0, 1, 3, 7, 14, 30, 60, 120];
+const AGAIN_MIN = 5;
+const MIX_EVERY = 4;    // 학습 모드에서 복습할 카드를 몇 장마다 한 번 섞을지
+const HISTORY_MAX = 200;
+
 const typeGroup = t => t.startsWith('단어') ? '단어' : t === '감탄 표현' ? '회화 표현' : t;
 const ctxGroup = c => { const f = c.split(' · ')[0]; return CONTEXT_ALIAS[f] || f; };
 
-const card = document.getElementById('card');
-const levelNav = document.getElementById('levels');
-const filterBtn = document.getElementById('filterBtn');
-const favBtn = document.getElementById('favBtn');
-const sheetBg = document.getElementById('sheetBg');
-const typeChips = document.getElementById('typeChips');
-const ctxChips = document.getElementById('ctxChips');
+const $ = id => document.getElementById(id);
+const card = $('card'), actions = $('actions'), levelNav = $('levels'), modeNav = $('modes');
+const filterBtn = $('filterBtn'), favBtn = $('favBtn'), goalBtn = $('goalBtn'), searchBtn = $('searchBtn');
+const typeChips = $('typeChips'), ctxChips = $('ctxChips'), goalChips = $('goalChips'), hideChips = $('hideChips');
 
 function load(key, ok, fallback) {
   const v = localStorage.getItem(key);
   return ok(v) ? v : fallback;
 }
+function loadJson(key, fallback) {
+  try {
+    const v = JSON.parse(localStorage.getItem(key));
+    return v && typeof v === 'object' && Array.isArray(v) === Array.isArray(fallback) ? v : fallback;
+  } catch { return fallback; }
+}
+function save(key, value) {
+  try { localStorage.setItem(key, typeof value === 'string' ? value : JSON.stringify(value)); } catch {}
+}
+
 let manifest = null;
-let level = load('level', v => LEVELS[v], 'all');
+let mode = load('mode', v => MODES.includes(v), 'learn');
+let level = load('level', v => Object.hasOwn(LEVELS, v), 'all');
 let type = load('type', v => TYPES.includes(v), 'all');
 let ctx = load('context', v => CONTEXTS.includes(v), 'all');
 let favOnly = localStorage.getItem('favOnly') === '1';
-let favorites = new Map();
-try {
-  for (const e of JSON.parse(localStorage.getItem('favorites') || '[]')) if (e && e.id) favorites.set(e.id, e);
-} catch {}
+let hideMeaning = localStorage.getItem('hideMeaning') !== '0';
+let goal = load('goal', v => GOALS.includes(v), '20');
+let favorites, srs, days;
+function loadRecords() {
+  favorites = new Map(loadJson('favorites', []).filter(e => e && e.id).map(e => [e.id, e]));
+  srs = loadJson('srs', {});
+  days = loadJson('days', {});
+}
+loadRecords();
 
-let queue = [];
-let last = null;
+let queue = [];         // 학습·퀴즈: 표현, 복습: id
+let hist = [];          // 본 카드 { e, revealed, before, grade }
+let pos = -1;           // hist 에서 지금 보는 위치
+let quiz = null;        // 지금 문제 { e, kind, options, picked }
+let score = { ok: 0, total: 0 };
+let asked = [];         // 최근에 낸 문제 id (같은 문제가 금방 또 나오지 않게)
+let fed = 0;
 let token = 0;          // 조건을 바꾸면 증가: 이전 조건의 늦은 응답을 무시하기 위함
+let nav = 0;            // 카드를 넘길 때마다 증가: 빠르게 연타하면 마지막 것만 보여줌
 const chunkCache = new Map();
+const loaded = { beginner: [], intermediate: [], advanced: [] };  // 불러온 표현 (퀴즈 보기용)
 const usedChunks = {};  // 난이도별로 이미 쓴 조각 번호
 
 function shuffle(a) {
@@ -247,17 +374,42 @@ function speak(text) {
   speechSynthesis.speak(u);
 }
 
-function saveFavorites() {
-  try { localStorage.setItem('favorites', JSON.stringify([...favorites.values()])); } catch {}
-  updateTools();
+// ───────── 학습 기록 ─────────
+const nowMin = () => Math.floor(Date.now() / 60000);
+const dayKey = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const dayFrom = n => { const d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); };
+const today = () => days[dayKey(new Date())] || 0;
+
+function streak() {
+  let n = 0;
+  for (let i = today() ? 0 : -1; days[dayKey(dayFrom(i))]; i--) n++;
+  return n;
 }
 
+function countToday() {
+  days[dayKey(new Date())] = today() + 1;
+  save('days', days);
+}
+
+// before(누르기 전 기록)에서 계산하므로, 이전 카드로 돌아가 다시 골라도 단계가 두 번 오르지 않음
+function setGrade(e, ok, before) {
+  const step = !ok ? 0 : before ? Math.min(before[0] + 1, STEPS.length - 1) : 2;
+  const due = step ? Math.floor(dayFrom(STEPS[step]).getTime() / 60000) : nowMin() + AGAIN_MIN;
+  srs[e.id] = [step, due, e.lv, e.n ?? before?.[3] ?? -1];
+  save('srs', srs);
+}
+
+const isDue = r => r && (r[0] === 0 || r[1] <= nowMin());
+const dueIds = () => Object.keys(srs).filter(id => isDue(srs[id])).sort((a, b) => srs[a][1] - srs[b][1]);
+
+// ───────── 즐겨찾기 ─────────
 function toggleFavorite(e) {
   if (favorites.has(e.id)) favorites.delete(e.id);
   else favorites.set(e.id, e);
-  saveFavorites();
+  save('favorites', [...favorites.values()]);
+  updateTools();
   const b = card.querySelector('.star');
-  if (b && last && last.id === e.id) setStar(b, favorites.has(e.id));
+  if (b && shown()?.id === e.id) setStar(b, favorites.has(e.id));
 }
 
 function setStar(b, on) {
@@ -266,10 +418,12 @@ function setStar(b, on) {
   b.title = b.ariaLabel = on ? '즐겨찾기 해제' : '즐겨찾기에 추가';
 }
 
+// ───────── 데이터 불러오기 ─────────
 const levelKeys = () => level === 'all' ? Object.keys(manifest.levels) : [level];
 const matches = e =>
   (type === 'all' || typeGroup(e.type) === type) &&
   (ctx === 'all' || ctxGroup(e.context) === ctx);
+const finite = () => favOnly || type !== 'all' || ctx !== 'all';
 
 function pickChunk(lv) {
   const total = manifest.levels[lv].chunks;
@@ -282,29 +436,77 @@ function pickChunk(lv) {
   return n;
 }
 
+function getJson(url) {
+  return fetch(url).then(r => { if (!r.ok) throw new Error(url); return r.json(); });
+}
+
 function loadChunk(lv, n) {
   const url = `data/${lv}/${n}.json`;
   if (!chunkCache.has(url)) {
-    chunkCache.set(url, fetch(url)
-      .then(r => { if (!r.ok) throw new Error(url); return r.json(); })
-      .then(list => list.map(e => ({ ...e, lv, level: LEVELS[lv] })))
+    chunkCache.set(url, getJson(url)
+      .then(list => {
+        const out = list.map(e => ({ ...e, lv, n, level: LEVELS[lv] }));
+        loaded[lv].push(...out);
+        return out;
+      })
       .catch(err => { chunkCache.delete(url); throw err; }));
   }
   return chunkCache.get(url);
 }
+
+let indexPromise = null;
+function loadIndex() {
+  return indexPromise ||= getJson('data/search.json')
+    .then(data => {
+      const list = [];
+      for (const [lv, rows] of Object.entries(data)) {
+        rows.forEach(([id, en, ko], i) => list.push({
+          id, en, ko, lv, n: Math.floor(i / manifest.chunkSize), enKey: enKey(en), koKey: ko.replace(/\s+/g, ''),
+        }));
+      }
+      return list;
+    })
+    .catch(err => { indexPromise = null; throw err; });
+}
+
+// id 로 표현 하나 찾기. 지금 데이터에 없으면 null (연결 실패는 예외)
+async function getEntry(id, lv, n) {
+  if (manifest.levels[lv] && n >= 0 && n < manifest.levels[lv].chunks) {
+    const e = (await loadChunk(lv, n)).find(x => x.id === id);
+    if (e) return e;
+  }
+  const row = (await loadIndex()).find(x => x.id === id);
+  const e = row && (await loadChunk(row.lv, row.n)).find(x => x.id === id);
+  return e || favorites.get(id) || null;
+}
+
+async function getStudied(id) {
+  const r = srs[id];
+  const e = await getEntry(id, r[2], r[3]);
+  if (!e) { delete srs[id]; save('srs', srs); updateTools(); }   // 데이터에서 빠진 표현
+  return e;
+}
+
+// 학습 모드에서는 이미 외우는 중인 카드를 빼고 새 표현만 (즐겨찾기만 볼 때는 그대로)
+const fresh = e => mode !== 'learn' || favOnly || !srs[e.id];
 
 async function fetchBatch() {
   const lvs = levelKeys();
   if (favOnly) {
     return shuffle([...favorites.values()].filter(e => lvs.includes(e.lv) && matches(e)));
   }
-  if (type !== 'all' || ctx !== 'all') {
+  if (finite()) {
     const all = [];
     for (const lv of lvs) for (let n = 0; n < manifest.levels[lv].chunks; n++) all.push(loadChunk(lv, n));
-    return shuffle((await Promise.all(all)).flat().filter(matches));
+    return shuffle((await Promise.all(all)).flat().filter(e => matches(e) && fresh(e)));
   }
-  const lists = await Promise.all(lvs.map(lv => loadChunk(lv, pickChunk(lv))));
-  return shuffle(lists.flat());
+  // 조각 하나를 이미 다 외웠으면 다른 조각으로
+  for (let i = Math.max(...lvs.map(lv => manifest.levels[lv].chunks)); i > 0; i--) {
+    const lists = await Promise.all(lvs.map(lv => loadChunk(lv, pickChunk(lv))));
+    const batch = lists.flat().filter(fresh);
+    if (batch.length) return shuffle(batch);
+  }
+  return [];
 }
 
 // 진행 중인 불러오기가 있으면 그걸 같이 기다림 (빠르게 연타해도 빈 화면이 안 나오게)
@@ -319,22 +521,121 @@ function refill() {
   return p;
 }
 
-function render(e) {
-  card.style.animation = 'none'; card.offsetHeight; card.style.animation = '';
-  card.scrollTop = 0;
-  card.innerHTML = `
-    <div class="meta">
-      <span class="chip type">${esc(e.type)}</span>
-      <span class="chip">${esc(e.context)}</span>
-      <span class="chip">${esc(e.level)}</span>
-    </div>
-    <div class="expr-row">
-      <h1>${esc(e.expression)}</h1>
-      <div class="btns">
-        <button class="speak" title="발음 듣기" aria-label="발음 듣기">🔊</button>
-        <button class="star"></button>
-      </div>
-    </div>
+// ───────── 카드 고르기 ─────────
+const current = () => pos >= 0 ? hist[pos] : null;
+const shown = () => mode === 'quiz' ? (quiz && quiz.picked !== null ? quiz.e : null) : current()?.e;
+
+// 큐에서 다음 표현. 방금 본 표현은 다른 게 있으면 뒤로 미룸
+async function takeFromQueue(lastId, my) {
+  const drop = () => { queue = queue.filter(e => favOnly ? favorites.has(e.id) : fresh(e)); };
+  drop();
+  if (!queue.length) { await refill(); if (my !== nav) return null; drop(); }
+  if (!queue.length) return null;
+  let e = queue.shift();
+  if (e.id === lastId && queue.length) { queue.push(e); e = queue.shift(); }
+  if (!finite() && queue.length < 20) refill().catch(() => {});
+  return e;
+}
+
+async function pickLearn(my) {
+  const recent = hist.slice(-5).map(h => h.e.id);
+  if (!favOnly && ++fed % MIX_EVERY === 0) {
+    const id = Object.keys(srs).filter(id => srs[id][1] <= nowMin() && levelKeys().includes(srs[id][2]) && !recent.includes(id))
+      .sort((a, b) => srs[a][1] - srs[b][1])[0];
+    const e = id && await getStudied(id).catch(() => null);
+    if (my !== nav) return null;
+    if (e && matches(e)) return e;
+  }
+  return takeFromQueue(recent.at(-1), my);
+}
+
+async function pickReview(my) {
+  for (;;) {
+    if (!queue.length) queue = dueIds();
+    if (!queue.length) return null;
+    const id = queue.shift();
+    if (!isDue(srs[id])) continue;
+    let e;
+    try { e = await getStudied(id); } catch (err) { queue.unshift(id); throw err; }
+    if (my !== nav) return null;
+    if (e) return e;
+  }
+}
+
+// 퀴즈는 공부한 표현과 새 표현을 번갈아 냄
+async function pickQuiz(my) {
+  if (!favOnly && ++fed % 2 === 0) {
+    const ids = shuffle(Object.keys(srs).filter(id => levelKeys().includes(srs[id][2]) && !asked.includes(id)));
+    const e = ids.length ? await getStudied(ids[0]).catch(() => null) : null;
+    if (my !== nav) return null;
+    if (e && matches(e)) return e;
+  }
+  return takeFromQueue(quiz?.e.id, my);
+}
+
+async function next() {
+  if (!manifest) return;
+  const my = ++nav;
+  if (mode !== 'quiz' && pos < hist.length - 1) { pos++; renderCard(); return; }
+  try {
+    if (!hist.length && !quiz) message('불러오는 중…', '');
+    const e = await (mode === 'review' ? pickReview : mode === 'quiz' ? pickQuiz : pickLearn)(my);
+    if (my !== nav) return;
+    if (!e) return showEmpty();
+    if (mode === 'quiz') {
+      const q = await makeQuestion(e);
+      if (my !== nav) return;
+      quiz = q;
+      asked = [...asked.slice(-29), e.id];
+      renderQuiz();
+    } else showEntry(e, !hideMeaning);
+  } catch {
+    if (my === nav) showError();
+  }
+}
+
+function showEntry(e, revealed) {
+  hist.push({ e, revealed, before: srs[e.id], grade: null });
+  if (hist.length > HISTORY_MAX) hist.shift();
+  pos = hist.length - 1;
+  renderCard();
+}
+
+function prev() {
+  if (mode === 'quiz' || pos <= 0) return;
+  nav++;
+  pos--;
+  renderCard();
+}
+
+// 복습 중에 평가하지 않고 넘긴 카드는 맨 뒤로 보냄
+function skip() {
+  const c = current();
+  if (mode === 'review' && c && c.grade === null && pos === hist.length - 1) queue.push(c.e.id);
+  next();
+}
+
+function reveal() {
+  const c = current();
+  if (!c || c.revealed) return;
+  c.revealed = true;
+  renderCard(true);
+}
+
+function grade(ok) {
+  const c = current();
+  if (!c || !c.revealed) return;
+  if (c.grade === null) countToday();
+  c.grade = ok;
+  setGrade(c.e, ok, c.before);
+  if (!ok && mode === 'review') queue.push(c.e.id);
+  updateTools();
+  next();
+}
+
+// ───────── 화면 그리기 ─────────
+function detailsHtml(e) {
+  return `
     <p class="ko">${esc(e.meaning_ko)}</p>
     <p class="en">${esc(e.meaning_en)}</p>
     <div class="section">
@@ -349,131 +650,401 @@ function render(e) {
       <div class="label">뉘앙스 · 팁</div>
       <div class="note">${esc(e.note)}</div>
     </div>`;
+}
+
+const headHtml = e => `
+    <div class="expr-row">
+      <h1>${esc(e.expression)}</h1>
+      <div class="btns">
+        <button class="speak" title="발음 듣기" aria-label="발음 듣기">🔊</button>
+        <button class="star"></button>
+      </div>
+    </div>`;
+
+function bindHead(e) {
   card.querySelector('.speak').onclick = () => speak(e.expression);
   const star = card.querySelector('.star');
   setStar(star, favorites.has(e.id));
   star.onclick = () => toggleFavorite(e);
 }
 
-function message(title, sub) {
+function animate() {
+  card.style.animation = 'none'; card.offsetHeight; card.style.animation = '';
+  card.scrollTop = 0;
+}
+
+function renderCard(still) {
+  const c = current(), e = c.e;
+  if (!still) animate();
+  card.classList.toggle('tap', !c.revealed);
+  card.innerHTML = `
+    <div class="meta">
+      <span class="chip type">${esc(e.type)}</span>
+      <span class="chip">${esc(e.context)}</span>
+      <span class="chip">${esc(e.level)}</span>
+      ${c.before ? '<span class="chip">복습</span>' : ''}
+    </div>
+    ${headHtml(e)}
+    ${c.revealed ? detailsHtml(e) : '<p class="think">무슨 뜻인지 떠올려 보세요</p>'}`;
+  bindHead(e);
+  const btn = (act, cls, label, extra = '') => `<button class="next ${cls}" data-act="${act}" ${extra}>${label}</button>`;
+  const picked = v => c.grade === v ? 'picked' : '';
+  setActions(
+    btn('prev', 'side', '←', `aria-label="이전 표현" title="이전 표현" ${pos > 0 ? '' : 'disabled'}`) +
+    (c.revealed
+      ? btn('again', `two again ${picked(false)}`, '헷갈려요') + btn('known', `two ${picked(true)}`, '외웠어요')
+      : btn('reveal', '', '뜻 보기')) +
+    btn('skip', 'side', '→', 'aria-label="다음 표현" title="다음 표현"'));
+}
+
+function setActions(html) { actions.innerHTML = html; }
+
+function message(title, sub, btn = '') {
+  card.classList.remove('tap');
   card.innerHTML = `<div class="empty"><p class="ko">${title}</p><p class="en">${sub}</p></div>`;
+  const back = mode !== 'quiz' && hist.length ? '<button class="next side" data-act="last" aria-label="이전 표현" title="이전 표현">←</button>' : '';
+  setActions(back + btn);
 }
 
 function showError() {
-  message('표현을 불러오지 못했어요', '인터넷 연결을 확인하고 다시 시도해 주세요.');
+  message('표현을 불러오지 못했어요', '인터넷 연결을 확인하고 다시 시도해 주세요.', '<button class="next" data-act="retry">다시 시도</button>');
 }
 
 function showEmpty() {
-  last = null;
+  if (mode === 'review') {
+    const learn = '<button class="next" data-act="learn">새 표현 학습하기</button>';
+    const later = Object.values(srs).map(r => r[1]);
+    if (!later.length) return message('아직 복습할 카드가 없어요', '학습에서 외웠어요나 헷갈려요를 누르면 여기에 모여요.', learn);
+    const first = new Date(Math.min(...later) * 60000);
+    const left = Math.max(1, Math.round((new Date(first.getFullYear(), first.getMonth(), first.getDate()) - dayFrom(0)) / 86400000));
+    return message('복습을 다 했어요 🎉', `다음 복습은 ${left === 1 ? '내일' : `${left}일 뒤`}예요.`.replace('내일예요', '내일이에요'), learn);
+  }
   if (favOnly && !favorites.size) message('아직 즐겨찾기한 표현이 없어요', '카드의 ☆ 버튼을 누르면 이 브라우저에 저장돼요.');
   else if (favOnly) message('조건에 맞는 즐겨찾기가 없어요', '난이도나 분류를 바꿔 보세요.');
+  else if (mode === 'learn' && Object.keys(srs).length) message('이 조건의 새 표현을 다 봤어요', '난이도나 분류를 바꾸거나 복습해 보세요.');
   else message('조건에 맞는 표현이 없어요', '난이도나 분류를 바꿔 보세요.');
 }
 
-async function next() {
-  const my = token;
-  try {
-    // 즐겨찾기 모드에서 해제한 표현은 건너뜀
-    const drop = () => { if (favOnly) queue = queue.filter(e => favorites.has(e.id)); };
-    drop();
-    if (!queue.length) {
-      if (!last) message('불러오는 중…', '');
-      await refill();
-      drop();
-    }
-    if (my !== token) return;
-    if (!queue.length) { showEmpty(); return; }
-    let e = queue.shift();
-    // 조각이 바뀌는 경계에서 방금 본 표현이 또 나오지 않게
-    if (last && e.id === last.id && queue.length) { queue.push(e); e = queue.shift(); }
-    last = e;
-    render(e);
-    if (queue.length < 20) refill().catch(() => {});
-  } catch {
-    if (my === token) showError();
-  }
+// ───────── 퀴즈 ─────────
+const boldOf = e => { const m = e.examples[0].en.match(/<b>([^<]+)<\/b>/g); return m && m.length === 1 ? m[0].slice(3, -4) : null; };
+const senses = e => e.meaning_ko.split(/[;,/]/).map(s => s.replace(/\s+/g, '')).filter(Boolean);
+const upper = s => /^[A-Z]/.test(s);
+// 보기의 품사와 모양: 단어 수, -ing/-ed/-s 꼬리
+const shape = s => `${s.split(' ').length > 1 ? 'n' : 1}${(s.match(/(ing|ed|[^s]s)$/) || [''])[0].slice(-3).replace(/^.s$/, 's')}`;
+const endMark = s => (s.match(/[?!.]$/) || [''])[0];
+
+function sameMeaning(a, b) {
+  const y = senses(b);
+  return senses(a).some(s => y.some(t => s.includes(t) || t.includes(s)));
 }
 
+async function makeQuestion(e) {
+  if (!loaded[e.lv].length) await loadChunk(e.lv, 0);
+  const answer = boldOf(e);
+  const rest = e.examples[0].en.replace(/<b>[^<]+<\/b>/, '');
+  const canBlank = answer && /[a-z]/i.test(rest);
+  const kind = canBlank && Math.random() < 0.5 ? 'blank' : 'meaning';
+  const text = x => kind === 'blank' ? boldOf(x) : x.meaning_ko;
+  const right = text(e);
+  // 대소문자나 문장부호만 보고 답을 맞히지 못하게 비슷한 모양끼리, 모자라면 조건을 풀어서
+  const tests = [
+    x => x.type === e.type && (kind === 'meaning' || (upper(text(x)) === upper(right) && endMark(text(x)) === endMark(right) && shape(text(x)) === shape(right))),
+    x => typeGroup(x.type) === typeGroup(e.type) && (kind === 'meaning' || (upper(text(x)) === upper(right) && endMark(text(x)) === endMark(right))),
+    x => kind === 'meaning' || upper(text(x)) === upper(right),
+    () => true,
+  ];
+  const options = [right];
+  const key = s => s.toLowerCase().replace(/\s+/g, ' ');
+  for (const test of tests) {
+    const pool = shuffle([...loaded[e.lv]]).filter(x => x.id !== e.id && text(x) && test(x) && !sameMeaning(x, e)).slice(0, 60)
+      .sort((a, b) => Math.abs(text(a).length - right.length) - Math.abs(text(b).length - right.length));
+    for (const x of pool) {
+      if (options.length === 4) break;
+      if (!options.some(o => key(o) === key(text(x)))) options.push(text(x));
+    }
+    if (options.length === 4) break;
+  }
+  return { e, kind, right, options: shuffle(options), picked: null };
+}
+
+function renderQuiz() {
+  const { e, kind, right, options, picked } = quiz;
+  const done = picked !== null;
+  if (!done) animate();
+  card.classList.remove('tap');
+  const x = e.examples[0];
+  card.innerHTML = `
+    <div class="meta">
+      <span class="chip type">${kind === 'blank' ? '빈칸 채우기' : '뜻 고르기'}</span>
+      <span class="chip">${esc(e.level)}</span>
+      ${score.total ? `<span class="chip">${score.total}문제 중 ${score.ok}개 정답</span>` : ''}
+    </div>
+    ${kind === 'blank'
+      ? `<p class="q">${esc(x.en.replace(/<b>[^<]+<\/b>/, '\u0000')).replace('\u0000', '<span class="blank" role="img" aria-label="빈칸">&nbsp;</span>')}</p><p class="en">${esc(x.ko)}</p>`
+      : `<p class="q">${esc(e.expression)}</p>`}
+    <div class="opts">
+      ${options.map((o, i) => `<button data-i="${i}" ${done ? 'disabled' : ''} class="${done && o === right ? 'ok' : done && i === picked ? 'no' : ''}">${done && o === right ? '✓ ' : done && i === picked ? '✗ ' : ''}${esc(o)}</button>`).join('')}
+    </div>
+    ${done ? `<div class="section answer">${headHtml(e)}${detailsHtml(e)}</div>` : ''}`;
+  if (done) {
+    bindHead(e);
+    card.querySelector('.answer .ko').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  }
+  setActions(done
+    ? '<button class="next" data-act="skip">다음 문제 →</button>'
+    : '<button class="next again" data-act="giveup">모르겠어요</button>');
+}
+
+// 틀린 문제는 복습에 넣고, 맞힌 문제는 복습 일정을 바꾸지 않음
+function answer(i) {
+  if (!quiz || quiz.picked !== null || i >= quiz.options.length) return;
+  quiz.picked = i;
+  const ok = i >= 0 && quiz.options[i] === quiz.right;
+  score.total++;
+  if (ok) score.ok++;
+  else setGrade(quiz.e, false, srs[quiz.e.id]);
+  countToday();
+  updateTools();
+  renderQuiz();
+}
+
+// ───────── 검색 ─────────
+const enKey = s => s.toLowerCase().replace(/[‘’`]/g, "'").replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+const RESULT_MAX = 50;
+let hits = [];
+
+function rank(row, q, ko, words) {
+  if (ko) {
+    const at = row.koKey.indexOf(ko);
+    return at < 0 ? 0 : row.koKey === ko ? 5 : at === 0 ? 4 : /[;,/]/.test(row.koKey[at - 1]) ? 3 : 2;
+  }
+  const k = row.enKey;
+  if (k === q) return 5;
+  if (k.startsWith(q)) return 4;
+  if (k.includes(' ' + q)) return 3;
+  if (k.includes(q)) return 2;
+  return words.length > 1 && words.every(w => ` ${k}`.includes(' ' + w)) ? 1 : 0;
+}
+
+let searchNo = 0;
+async function runSearch() {
+  const my = ++searchNo;
+  const raw = $('searchBox').value.trim();
+  const ko = /[ㄱ-힣]/.test(raw) ? raw.replace(/\s+/g, '') : '';
+  const q = enKey(raw);
+  const info = t => { $('searchInfo').textContent = t; };
+  hits = [];
+  $('results').innerHTML = '';
+  if (!ko && !q) return info('표현이나 뜻을 입력하세요. 예: give up, 눈치');
+  if (!indexReady) info('검색 목록을 불러오는 중…');
+  let list;
+  try { list = await loadIndex(); indexReady = true; }
+  catch { if (my === searchNo) info('검색 목록을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.'); return; }
+  if (my !== searchNo) return;
+  const words = q.split(' ');
+  const found = [];
+  for (const row of list) { const r = rank(row, q, ko, words); if (r) found.push([r, row]); }
+  found.sort((a, b) => b[0] - a[0] || a[1].en.length - b[1].en.length);
+  hits = found.slice(0, RESULT_MAX).map(f => f[1]);
+  info(!found.length ? '찾는 표현이 없어요.' : found.length > RESULT_MAX ? `${found.length.toLocaleString()}개 중 ${RESULT_MAX}개` : `${found.length}개`);
+  $('results').innerHTML = hits.map((h, i) => `<button data-i="${i}"><b>${esc(h.en)}</b><span>${esc(h.ko)} · ${LEVELS[h.lv]}</span></button>`).join('');
+  $('results').scrollTop = 0;
+}
+let indexReady = false;
+
+async function openHit(h) {
+  closeSheet();
+  if (mode !== 'learn') { mode = 'learn'; reset(); }
+  const my = ++nav;
+  try {
+    const e = await getEntry(h.id, h.lv, h.n);
+    if (my !== nav) return;
+    if (e) showEntry(e, true); else showError();
+  } catch { if (my === nav) showError(); }
+}
+
+// ───────── 위쪽 버튼과 시트 ─────────
 function updateTools() {
+  document.body.dataset.mode = mode;
   const parts = [type, ctx].filter(v => v !== 'all');
   filterBtn.innerHTML = parts.length
     ? `분류: ${esc(parts.join(' · '))}`
     : `분류 <span class="dim">· 전체</span>`;
   filterBtn.classList.toggle('on', parts.length > 0);
-  favBtn.innerHTML = `${favOnly ? '★' : '☆'} 즐겨찾기 <span class="dim">${favorites.size}</span>`;
+  favBtn.innerHTML = `${favOnly ? '★' : '☆'} <span class="dim">${favorites.size}</span>`;
+  favBtn.ariaLabel = `즐겨찾기만 보기 (${favorites.size}개)`;
+  favBtn.title = '즐겨찾기만 보기';
   favBtn.classList.toggle('on', favOnly);
   favBtn.setAttribute('aria-pressed', favOnly);
-  levelNav.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.level === level));
-  const mark = (box, cur) => box.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === cur));
-  mark(typeChips, type);
-  mark(ctxChips, ctx);
+  const n = today(), run = streak(), due = dueIds().length;
+  goalBtn.innerHTML = `${run ? `🔥${run} · ` : ''}<span class="dim">${n >= goal ? '✓ ' : ''}${n}/${goal}</span>`;
+  goalBtn.ariaLabel = `학습 현황: 오늘 ${n}개, 목표 ${goal}개, ${run}일 연속`;
+  goalBtn.title = '오늘 학습량과 목표';
+  goalBtn.classList.toggle('on', n >= goal);
+  $('dueBadge').hidden = !due;
+  $('dueBadge').textContent = due > 99 ? '99+' : due;
+  $('stats').innerHTML = [[n, '오늘'], [run, '연속 일수'], [Object.values(srs).filter(r => r[0] >= 2).length, '외운 표현'], [due, '복습 대기']]
+    .map(([v, t]) => `<div><b>${v.toLocaleString()}</b>${t}</div>`).join('');
+  const mark = (box, attr, cur) => box.querySelectorAll(`[data-${attr}]`).forEach(b => b.setAttribute('aria-pressed', b.dataset[attr] === cur));
+  mark(levelNav, 'level', level);
+  mark(modeNav, 'mode', mode);
+  mark(typeChips, 'v', type);
+  mark(ctxChips, 'v', ctx);
+  mark(goalChips, 'v', goal);
+  mark(hideChips, 'v', hideMeaning ? '1' : '0');
+  $('hint').textContent = mode === 'quiz'
+    ? '1~4 답 고르기\n스페이스바 다음 문제\nF 즐겨찾기\n/ 검색'
+    : '스페이스바 뜻 보기\n1 헷갈려요\n2 외웠어요\n← → 이동\nF 즐겨찾기\n/ 검색';
+}
+
+function reset() {
+  save('mode', mode);
+  save('level', level);
+  save('type', type);
+  save('context', ctx);
+  save('favOnly', favOnly ? '1' : '0');
+  token++; nav++;
+  queue = []; hist = []; pos = -1;
+  quiz = null; score = { ok: 0, total: 0 };
+  refillPromise = null;
+  updateTools();
 }
 
 // 조건이 바뀌면 처음부터 다시
-function restart() {
-  localStorage.setItem('level', level);
-  localStorage.setItem('type', type);
-  localStorage.setItem('context', ctx);
-  localStorage.setItem('favOnly', favOnly ? '1' : '0');
-  token++;
-  queue = [];
-  last = null;
-  refillPromise = null;
-  updateTools();
-  if (manifest) next();
-}
+function restart() { reset(); next(); }
 
 function chips(box, list, onPick) {
-  box.innerHTML = ['all', ...list].map(v => `<button data-v="${esc(v)}">${v === 'all' ? '전체' : esc(v)}</button>`).join('');
+  box.innerHTML = list.map(([v, t]) => `<button data-v="${esc(v)}">${esc(t)}</button>`).join('');
   box.addEventListener('click', ev => {
     const b = ev.target.closest('button');
-    if (b) onPick(b.dataset.v);
+    if (b) { onPick(b.dataset.v); updateTools(); }
   });
 }
 // 시트를 열어 둔 동안에는 칩만 바꾸고, 닫을 때 한 번만 다시 불러옴
-let pending = null;
-chips(typeChips, TYPES, v => { type = v; pending = true; updateTools(); });
-chips(ctxChips, CONTEXTS, v => { ctx = v; pending = true; updateTools(); });
+let pending = false;
+const withAll = list => [['all', '전체'], ...list.map(v => [v, v])];
+chips(typeChips, withAll(TYPES), v => { type = v; pending = true; });
+chips(ctxChips, withAll(CONTEXTS), v => { ctx = v; pending = true; });
+chips(goalChips, GOALS.map(v => [v, `${v}개`]), v => { goal = v; save('goal', v); });
+chips(hideChips, [['1', '켜기'], ['0', '끄기']], v => {
+  hideMeaning = v === '1';
+  save('hideMeaning', v);
+  if (!hideMeaning && mode !== 'quiz') reveal();
+});
 
-function openSheet() { pending = false; sheetBg.hidden = false; sheetBg.querySelector('.done').focus(); }
-function closeSheet() {
-  sheetBg.hidden = true;
-  if (pending) restart();
-  filterBtn.focus();
+let sheet = null, opener = null;
+function openSheet(el, from, focus) {
+  pending = false; sheet = el; opener = from;
+  updateTools();
+  el.hidden = false;
+  (focus || el.querySelector('[data-close]')).focus();
 }
-filterBtn.onclick = openSheet;
-document.getElementById('doneBtn').onclick = closeSheet;
-document.getElementById('resetBtn').onclick = () => { type = ctx = 'all'; pending = true; updateTools(); };
-sheetBg.addEventListener('click', ev => { if (ev.target === sheetBg) closeSheet(); });
+function closeSheet() {
+  if (!sheet) return;
+  sheet.hidden = true; sheet = null;
+  opener.focus();
+  if (pending) restart();
+}
+document.querySelectorAll('.sheet-bg').forEach(bg => bg.addEventListener('click', ev => {
+  if (ev.target === bg || ev.target.closest('[data-close]')) closeSheet();
+}));
+filterBtn.onclick = () => openSheet($('filterSheet'), filterBtn);
+goalBtn.onclick = () => openSheet($('goalSheet'), goalBtn);
+searchBtn.onclick = () => { openSheet($('searchSheet'), searchBtn, $('searchBox')); $('searchBox').select(); runSearch(); };
+$('resetBtn').onclick = () => { type = ctx = 'all'; pending = true; updateTools(); };
+$('searchBox').addEventListener('input', runSearch);
+$('searchBox').addEventListener('keydown', ev => {
+  if (ev.key === 'Enter' && !ev.isComposing && hits.length) { ev.preventDefault(); openHit(hits[0]); }
+});
+$('results').addEventListener('click', ev => {
+  const b = ev.target.closest('button');
+  if (b) openHit(hits[b.dataset.i]);
+});
 favBtn.onclick = () => { favOnly = !favOnly; restart(); };
 
-levelNav.addEventListener('click', e => {
-  const b = e.target.closest('button');
+levelNav.addEventListener('click', ev => {
+  const b = ev.target.closest('button');
   if (b && b.dataset.level !== level) { level = b.dataset.level; restart(); }
 });
-document.getElementById('next').onclick = next;
-document.addEventListener('keydown', ev => {
-  if (!sheetBg.hidden) { if (ev.key === 'Escape') closeSheet(); return; }
-  if (ev.target.closest('button') && ev.code === 'Space') return;
-  if (ev.code === 'Space' || ev.key === 'ArrowRight') { ev.preventDefault(); next(); }
-  else if ((ev.key === 'f' || ev.key === 'F') && last && card.querySelector('.star')) toggleFavorite(last);
+modeNav.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-mode]');
+  if (b && b.dataset.mode !== mode) { mode = b.dataset.mode; restart(); }
 });
 
-// 모바일: 왼쪽으로 스와이프하면 다음
+const ACTS = {
+  prev, skip, reveal,
+  again: () => grade(false),
+  known: () => grade(true),
+  giveup: () => answer(-1),
+  last: () => { nav++; renderCard(); },
+  learn: () => { mode = 'learn'; restart(); },
+  retry: () => manifest ? next() : start(),
+};
+actions.addEventListener('click', ev => {
+  const b = ev.target.closest('[data-act]');
+  if (b && !b.disabled) ACTS[b.dataset.act]();
+});
+card.addEventListener('click', ev => {
+  const o = ev.target.closest('.opts button');
+  if (o) answer(+o.dataset.i);
+  else if (!ev.target.closest('button') && mode !== 'quiz' && card.classList.contains('tap')) reveal();
+});
+
+// 마우스로 누른 버튼에 포커스가 남으면 스페이스바가 그 버튼을 또 누르므로 풀어 줌 (키보드로 누른 때는 detail 이 0)
+document.addEventListener('click', ev => {
+  if (ev.detail && !sheet && document.activeElement?.closest('button')) document.activeElement.blur();
+});
+
+// 빈 화면이나 오류 화면에는 넘길 카드가 없으므로 이전 카드로 돌아가기만 됨
+const onCard = () => !!card.querySelector('.meta');
+function forward() {
+  if (onCard()) { if (mode !== 'quiz') skip(); else if (quiz.picked !== null) next(); }
+}
+document.addEventListener('keydown', ev => {
+  if (ev.ctrlKey || ev.metaKey || ev.altKey || ev.isComposing) return;
+  if (sheet) { if (ev.key === 'Escape') closeSheet(); return; }
+  if (ev.key === '/') { ev.preventDefault(); searchBtn.click(); return; }
+  if (ev.target.closest('button') && (ev.code === 'Space' || ev.key === 'Enter')) return;
+  if (!onCard()) { if (ev.key === 'ArrowLeft') actions.querySelector('[data-act="last"]')?.click(); return; }
+  if (ev.code === 'Space') {
+    ev.preventDefault();
+    if (mode !== 'quiz' && !current().revealed) reveal(); else forward();
+  }
+  else if (ev.key === 'ArrowRight') { ev.preventDefault(); forward(); }
+  else if (ev.key === 'ArrowLeft') { ev.preventDefault(); prev(); }
+  else if (/^[1-4]$/.test(ev.key)) {
+    if (mode === 'quiz') answer(ev.key - 1);
+    else if (ev.key < 3) grade(ev.key === '2');
+  }
+  else if ((ev.key === 'f' || ev.key === 'F') && shown()) toggleFavorite(shown());
+});
+
+// 모바일: 왼쪽으로 스와이프하면 다음, 오른쪽은 이전
 let sx = null, sy = null;
 document.addEventListener('touchstart', e => { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }, { passive: true });
 document.addEventListener('touchend', e => {
-  if (sx === null || !sheetBg.hidden) { sx = sy = null; return; }
+  if (sx === null || sheet) { sx = sy = null; return; }
   const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
-  if (dx < -60 && Math.abs(dx) > Math.abs(dy) * 1.5) next();
+  if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+    if (dx < 0) forward();
+    else if (onCard()) prev();
+    else actions.querySelector('[data-act="last"]')?.click();
+  }
   sx = sy = null;
 }, { passive: true });
 
+// 다른 탭에서 바뀐 기록 반영, 오래 켜 둔 화면으로 돌아오면 날짜와 복습 수 새로 계산
+window.addEventListener('storage', ev => {
+  if (ev.key === null || ['favorites', 'srs', 'days'].includes(ev.key)) { loadRecords(); updateTools(); }
+});
+document.addEventListener('visibilitychange', () => { if (!document.hidden) updateTools(); });
+setInterval(() => { if (!document.hidden && !sheet) updateTools(); }, 60000);
+
+function start() {
+  getJson('data/manifest.json').then(m => { manifest = m; restart(); }).catch(showError);
+}
 updateTools();
-fetch('data/manifest.json')
-  .then(r => r.json())
-  .then(m => { manifest = m; restart(); })
-  .catch(showError);
+start();
 </script>
 </body>
 </html>

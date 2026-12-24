@@ -1,4 +1,4 @@
-// source/*.json → data/{level}/{n}.json + data/manifest.json
+// source/*.json → data/{level}/{n}.json + data/manifest.json + data/search.json
 // 사용법: node scripts/build.mjs                       전체 빌드 (data/ 다시 씀)
 //         node scripts/build.mjs --check source/a.json  검사만: 지정한 파일의 형식 오류와
 //                                                       다른 파일과의 중복만 보여주고 data/ 는 안 건드림
@@ -114,6 +114,7 @@ function rng(seed) {
 
 fs.rmSync(OUT, { recursive: true, force: true });
 const manifest = { chunkSize: CHUNK, total: 0, levels: {} };
+const search = {};         // 난이도별 [id, 표현, 뜻], 조각과 같은 순서 (조각 번호 = 순번 / CHUNK)
 LEVELS.forEach((lv, li) => {
   const list = byLevel[lv];
   const rand = rng(20261213 + li);
@@ -125,8 +126,10 @@ LEVELS.forEach((lv, li) => {
   }
   manifest.levels[lv] = { chunks, count: list.length };
   manifest.total += list.length;
+  search[lv] = list.map(e => [e.id, e.expression, e.meaning_ko]);
 });
 fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 2));
+fs.writeFileSync(path.join(OUT, 'search.json'), JSON.stringify(search));
 
 const pad = (s, n) => String(s).padStart(n);
 console.log(`\n원본 파일 ${files.length}개 → 표현 ${manifest.total}개`);

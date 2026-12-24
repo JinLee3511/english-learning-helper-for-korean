@@ -154,8 +154,6 @@
   .actions .again { background: var(--chip); color: var(--ink); }
   .actions .two { font-size: 19px; }
   .actions .picked { outline: 3px solid var(--ink); outline-offset: -3px; }
-  .think { color: var(--muted); font-size: 18px; margin: 28px 0 4px; }
-  .card.tap { cursor: pointer; }
   .q { font-size: clamp(22px, 5.6vw, 30px); line-height: 1.45; font-weight: 700; margin: 0 0 8px; }
   .blank { display: inline-block; min-width: 3.2em; border-bottom: 3px solid var(--accent); line-height: 1; }
   .opts { display: grid; gap: 8px; margin-top: 20px; }
@@ -248,10 +246,6 @@
       <div class="label">하루 목표</div>
       <div class="chips" id="goalChips"></div>
     </div>
-    <div class="group">
-      <div class="label">뜻 가리기</div>
-      <div class="chips" id="hideChips"></div>
-    </div>
     <p class="fine">'외웠어요'나 '헷갈려요'를 누른 카드와 퀴즈에서 푼 문제를 세요. 하루에 하나만 해도 연속 학습일이 이어져요. 기록은 이 브라우저에만 저장돼요.</p>
     <div class="sheet-actions" style="grid-template-columns: 1fr">
       <button class="done" data-close>닫기</button>
@@ -282,7 +276,7 @@
 //   favorites  표현 전체 (데이터를 다시 불러오지 않아도 볼 수 있게)
 //   srs        { id: [단계, 다음 복습 시각(분), 난이도, 조각 번호] }. 조각 번호는 힌트일 뿐이라 틀리면 search.json 에서 찾음
 //   days       { 'YYYY-MM-DD': 그날 학습한 개수 }
-//   goal, hideMeaning, mode, level, type, context, favOnly
+//   goal, mode, level, type, context, favOnly
 const LEVELS = { all: '전체', beginner: '초급', intermediate: '중급', advanced: '고급' };
 const TYPES = ['회화 표현', '관용구', '구동사', '슬랭', '단어'];
 const CONTEXTS = ['일상', '직장', '영화·드라마', '뉴스', '관계', '감정', '건강', '음식', '여행', '학교', '돈', '쇼핑', 'SNS·인터넷'];
@@ -304,7 +298,7 @@ const ctxGroup = c => { const f = c.split(' · ')[0]; return CONTEXT_ALIAS[f] ||
 const $ = id => document.getElementById(id);
 const card = $('card'), actions = $('actions'), levelNav = $('levels'), modeNav = $('modes');
 const filterBtn = $('filterBtn'), favBtn = $('favBtn'), goalBtn = $('goalBtn'), searchBtn = $('searchBtn');
-const typeChips = $('typeChips'), ctxChips = $('ctxChips'), goalChips = $('goalChips'), hideChips = $('hideChips');
+const typeChips = $('typeChips'), ctxChips = $('ctxChips'), goalChips = $('goalChips');
 
 function load(key, ok, fallback) {
   const v = localStorage.getItem(key);
@@ -326,7 +320,6 @@ let level = load('level', v => Object.hasOwn(LEVELS, v), 'all');
 let type = load('type', v => TYPES.includes(v), 'all');
 let ctx = load('context', v => CONTEXTS.includes(v), 'all');
 let favOnly = localStorage.getItem('favOnly') === '1';
-let hideMeaning = localStorage.getItem('hideMeaning') !== '0';
 let goal = load('goal', v => GOALS.includes(v), '20');
 let favorites, srs, days;
 function loadRecords() {
@@ -337,7 +330,7 @@ function loadRecords() {
 loadRecords();
 
 let queue = [];         // 학습·퀴즈: 표현, 복습: id
-let hist = [];          // 본 카드 { e, revealed, before, grade }
+let hist = [];          // 본 카드 { e, before, grade }
 let pos = -1;           // hist 에서 지금 보는 위치
 let quiz = null;        // 지금 문제 { e, kind, options, picked }
 let score = { ok: 0, total: 0 };
@@ -588,14 +581,14 @@ async function next() {
       quiz = q;
       asked = [...asked.slice(-29), e.id];
       renderQuiz();
-    } else showEntry(e, !hideMeaning);
+    } else showEntry(e);
   } catch {
     if (my === nav) showError();
   }
 }
 
-function showEntry(e, revealed) {
-  hist.push({ e, revealed, before: srs[e.id], grade: null });
+function showEntry(e) {
+  hist.push({ e, before: srs[e.id], grade: null });
   if (hist.length > HISTORY_MAX) hist.shift();
   pos = hist.length - 1;
   renderCard();
@@ -615,16 +608,9 @@ function skip() {
   next();
 }
 
-function reveal() {
-  const c = current();
-  if (!c || c.revealed) return;
-  c.revealed = true;
-  renderCard(true);
-}
-
 function grade(ok) {
   const c = current();
-  if (!c || !c.revealed) return;
+  if (!c) return;
   if (c.grade === null) countToday();
   c.grade = ok;
   setGrade(c.e, ok, c.before);
@@ -673,10 +659,9 @@ function animate() {
   card.scrollTop = 0;
 }
 
-function renderCard(still) {
+function renderCard() {
   const c = current(), e = c.e;
-  if (!still) animate();
-  card.classList.toggle('tap', !c.revealed);
+  animate();
   card.innerHTML = `
     <div class="meta">
       <span class="chip type">${esc(e.type)}</span>
@@ -685,22 +670,20 @@ function renderCard(still) {
       ${c.before ? '<span class="chip">복습</span>' : ''}
     </div>
     ${headHtml(e)}
-    ${c.revealed ? detailsHtml(e) : '<p class="think">무슨 뜻인지 떠올려 보세요</p>'}`;
+    ${detailsHtml(e)}`;
   bindHead(e);
   const btn = (act, cls, label, extra = '') => `<button class="next ${cls}" data-act="${act}" ${extra}>${label}</button>`;
   const picked = v => c.grade === v ? 'picked' : '';
   setActions(
     btn('prev', 'side', '←', `aria-label="이전 표현" title="이전 표현" ${pos > 0 ? '' : 'disabled'}`) +
-    (c.revealed
-      ? btn('again', `two again ${picked(false)}`, '헷갈려요') + btn('known', `two ${picked(true)}`, '외웠어요')
-      : btn('reveal', '', '뜻 보기')) +
+    btn('again', `two again ${picked(false)}`, '헷갈려요') +
+    btn('known', `two ${picked(true)}`, '외웠어요') +
     btn('skip', 'side', '→', 'aria-label="다음 표현" title="다음 표현"'));
 }
 
 function setActions(html) { actions.innerHTML = html; }
 
 function message(title, sub, btn = '') {
-  card.classList.remove('tap');
   card.innerHTML = `<div class="empty"><p class="ko">${title}</p><p class="en">${sub}</p></div>`;
   const back = mode !== 'quiz' && hist.length ? '<button class="next side" data-act="last" aria-label="이전 표현" title="이전 표현">←</button>' : '';
   setActions(back + btn);
@@ -771,7 +754,6 @@ function renderQuiz() {
   const { e, kind, right, options, picked } = quiz;
   const done = picked !== null;
   if (!done) animate();
-  card.classList.remove('tap');
   const x = e.examples[0];
   card.innerHTML = `
     <div class="meta">
@@ -859,7 +841,7 @@ async function openHit(h) {
   try {
     const e = await getEntry(h.id, h.lv, h.n);
     if (my !== nav) return;
-    if (e) showEntry(e, true); else showError();
+    if (e) showEntry(e); else showError();
   } catch { if (my === nav) showError(); }
 }
 
@@ -891,10 +873,9 @@ function updateTools() {
   mark(typeChips, 'v', type);
   mark(ctxChips, 'v', ctx);
   mark(goalChips, 'v', goal);
-  mark(hideChips, 'v', hideMeaning ? '1' : '0');
   $('hint').textContent = mode === 'quiz'
     ? '1~4 답 고르기\n스페이스바 다음 문제\nF 즐겨찾기\n/ 검색'
-    : '스페이스바 뜻 보기\n1 헷갈려요\n2 외웠어요\n← → 이동\nF 즐겨찾기\n/ 검색';
+    : '스페이스바 다음\n1 헷갈려요\n2 외웠어요\n← → 이동\nF 즐겨찾기\n/ 검색';
 }
 
 function reset() {
@@ -926,11 +907,6 @@ const withAll = list => [['all', '전체'], ...list.map(v => [v, v])];
 chips(typeChips, withAll(TYPES), v => { type = v; pending = true; });
 chips(ctxChips, withAll(CONTEXTS), v => { ctx = v; pending = true; });
 chips(goalChips, GOALS.map(v => [v, `${v}개`]), v => { goal = v; save('goal', v); });
-chips(hideChips, [['1', '켜기'], ['0', '끄기']], v => {
-  hideMeaning = v === '1';
-  save('hideMeaning', v);
-  if (!hideMeaning && mode !== 'quiz') reveal();
-});
 
 let sheet = null, opener = null;
 function openSheet(el, from, focus) {
@@ -972,7 +948,7 @@ modeNav.addEventListener('click', ev => {
 });
 
 const ACTS = {
-  prev, skip, reveal,
+  prev, skip,
   again: () => grade(false),
   known: () => grade(true),
   giveup: () => answer(-1),
@@ -987,7 +963,6 @@ actions.addEventListener('click', ev => {
 card.addEventListener('click', ev => {
   const o = ev.target.closest('.opts button');
   if (o) answer(+o.dataset.i);
-  else if (!ev.target.closest('button') && mode !== 'quiz' && card.classList.contains('tap')) reveal();
 });
 
 // 마우스로 누른 버튼에 포커스가 남으면 스페이스바가 그 버튼을 또 누르므로 풀어 줌 (키보드로 누른 때는 detail 이 0)
@@ -1006,11 +981,7 @@ document.addEventListener('keydown', ev => {
   if (ev.key === '/') { ev.preventDefault(); searchBtn.click(); return; }
   if (ev.target.closest('button') && (ev.code === 'Space' || ev.key === 'Enter')) return;
   if (!onCard()) { if (ev.key === 'ArrowLeft') actions.querySelector('[data-act="last"]')?.click(); return; }
-  if (ev.code === 'Space') {
-    ev.preventDefault();
-    if (mode !== 'quiz' && !current().revealed) reveal(); else forward();
-  }
-  else if (ev.key === 'ArrowRight') { ev.preventDefault(); forward(); }
+  if (ev.code === 'Space' || ev.key === 'ArrowRight') { ev.preventDefault(); forward(); }
   else if (ev.key === 'ArrowLeft') { ev.preventDefault(); prev(); }
   else if (/^[1-4]$/.test(ev.key)) {
     if (mode === 'quiz') answer(ev.key - 1);
